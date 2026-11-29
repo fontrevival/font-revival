@@ -11,13 +11,14 @@
     <GlyphID id="5" name="uniE003"/>
     <GlyphID id="6" name="uniE004"/>
     <GlyphID id="7" name="uniE005"/>
+    <GlyphID id="8" name="uniE006"/>
   </GlyphOrder>
 
   <head>
     <!-- Most of this table will be recalculated by the compiler -->
     <tableVersion value="1.0"/>
-    <fontRevision value="1.0"/>
-    <checkSumAdjustment value="0x92aaad0b"/>
+    <fontRevision value="1.001"/>
+    <checkSumAdjustment value="0xfd13e0fc"/>
     <magicNumber value="0x5f0f3cf5"/>
     <flags value="00000000 00000011"/>
     <unitsPerEm value="2048"/>
@@ -26,7 +27,7 @@
     <xMin value="60"/>
     <yMin value="0"/>
     <xMax value="1821"/>
-    <yMax value="908"/>
+    <yMax value="974"/>
     <macStyle value="00000000 00000000"/>
     <lowestRecPPEM value="3"/>
     <fontDirectionHint value="2"/>
@@ -56,7 +57,7 @@
 
   <maxp>
     <tableVersion value="0x5000"/>
-    <numGlyphs value="8"/>
+    <numGlyphs value="9"/>
   </maxp>
 
   <OS_2>
@@ -97,7 +98,7 @@
     <achVendID value="????"/>
     <fsSelection value="00000000 00000000"/>
     <usFirstCharIndex value="32"/>
-    <usLastCharIndex value="57349"/>
+    <usLastCharIndex value="57350"/>
     <sTypoAscender value="1830"/>
     <sTypoDescender value="-218"/>
     <sTypoLineGap value="0"/>
@@ -123,13 +124,13 @@
       Regular
     </namerecord>
     <namerecord nameID="3" platformID="3" platEncID="1" langID="0x409">
-      LindsayBrassDashes1890-Regular;1.000
+      LindsayBrassDashes1890-Regular;1.001
     </namerecord>
     <namerecord nameID="4" platformID="3" platEncID="1" langID="0x409">
       Lindsay Brass Dashes 1890 Regular
     </namerecord>
     <namerecord nameID="5" platformID="3" platEncID="1" langID="0x409">
-      Version 1.000
+      Version 1.001
     </namerecord>
     <namerecord nameID="6" platformID="3" platEncID="1" langID="0x409">
       LindsayBrassDashes1890-Regular
@@ -141,7 +142,7 @@
       Lindsay Type Foundry
     </namerecord>
     <namerecord nameID="10" platformID="3" platEncID="1" langID="0x409">
-      Six cast brass dashes from the Lindsay Type Foundry’s 1890 specimen.
+      Distinct cast brass dashes from the Lindsay Type Foundry’s 1890 specimen.
     </namerecord>
     <namerecord nameID="11" platformID="3" platEncID="1" langID="0x409">
       https://github.com/haroldus-/font-revival
@@ -319,6 +320,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       <map code="0xe003" name="uniE003"/><!-- ???? -->
       <map code="0xe004" name="uniE004"/><!-- ???? -->
       <map code="0xe005" name="uniE005"/><!-- ???? -->
+      <map code="0xe006" name="uniE006"/><!-- ???? -->
     </cmap_format_4>
     <cmap_format_4 platformID="3" platEncID="1" language="0">
       <map code="0x20" name="space"/><!-- SPACE -->
@@ -328,6 +330,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       <map code="0xe003" name="uniE003"/><!-- ???? -->
       <map code="0xe004" name="uniE004"/><!-- ???? -->
       <map code="0xe005" name="uniE005"/><!-- ???? -->
+      <map code="0xe006" name="uniE006"/><!-- ???? -->
     </cmap_format_4>
   </cmap>
 
@@ -347,7 +350,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <major value="1"/>
     <minor value="0"/>
     <CFFFont name="LindsayBrassDashes1890-Regular">
-      <version value="1.000"/>
+      <version value="1.001"/>
       <Notice value="Copyright (c) 2026 Harold Lehmann. Historical design: Lindsay Type Foundry."/>
       <Copyright value="Copyright (c) 2026 Harold Lehmann"/>
       <FullName value="Lindsay Brass Dashes 1890 Regular"/>
@@ -360,7 +363,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       <PaintType value="0"/>
       <CharstringType value="2"/>
       <FontMatrix value="0.00048828125 0 0 0.00048828125 0 0"/>
-      <FontBBox value="60 0 1821 908"/>
+      <FontBBox value="60 0 1821 974"/>
       <StrokeWidth value="0"/>
       <!-- charset is dumped separately as the 'GlyphOrder' element -->
       <Encoding name="StandardEncoding"/>
@@ -376,265 +379,349 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         <nominalWidthX value="0"/>
       </Private>
       <CharStrings>
-        <CharString name=".notdef">
-          600 60 hmoveto
-          480 700 -480 -700 hlineto
-          40 40 rmoveto
-          620 400 -620 -400 vlineto
-          endchar
+        <CharString name=".notdef" raw="1">
+          f8ecc716 f874f950 fc74fd50 06b3b315
+          f900f824 fd00fc24 070e 
         </CharString>
-        <CharString name="space">
-          512 endchar
+        <CharString name="space" raw="1">
+          f8940e   
         </CharString>
-        <CharString name="uniE000">
-          1900 791.92188 889.34375 rmoveto
-          -17.9375 -14.07812 2 0.01562 -357 -1.48438 rrcurveto
-          -187 -0.78125 -152 -1.625 0 -1 rrcurveto
-          0.01562 -2 2 -0.98438 2 -1 rrcurveto
-          2.01562 -0.98438 152 -0.375 183 -0.23438 rrcurveto
-          242 0 95.01562 -1.60938 11 -2.95312 rrcurveto
-          8.01562 -1.96875 11.01562 -4.95312 6.01562 -3.96875 rrcurveto
-          13.04688 -9.95312 6 2.03125 -0.0625 15 rrcurveto
-          -0.04688 10 rlineto
-          14 -0.95312 rlineto
-          18.01562 -1.92188 13.01562 -4.9375 9.03125 -7.96875 rrcurveto
-          8.03125 -6.96875 3.98438 2.01562 1.95312 11.01562 rrcurveto
-          0.98438 5 2 1 21 0.09375 rrcurveto
-          17 0.07812 8 -1.96875 4.01562 -2.98438 rrcurveto
-          8.03125 -6.96875 8 0.03125 9.96875 7.04688 rrcurveto
-          5.98438 5.01562 6.98438 2.03125 18 0.07812 rrcurveto
-          23 0.09375 0 0 0.03125 -8 rrcurveto
-          0.04688 -11 6.01562 -1.96875 7.96875 7.03125 rrcurveto
-          12.95312 11.04688 7.98438 3.03125 16 0.07812 rrcurveto
-          15 0.0625 1.01562 -1 0.01562 -6 rrcurveto
-          0.01562 -4 1.03125 -6 2 -1.98438 rrcurveto
-          3.01562 -4 3 1.01562 13.96875 7.0625 rrcurveto
-          8.98438 4.03125 13.98438 5.0625 7 1.03125 rrcurveto
-          6.98438 2.03125 157 1.64062 185 0.76562 rrcurveto
-          246.98438 1.03125 89 1.375 0.98438 3 rrcurveto
-          1 3 -70.01562 0.71875 -200 -0.84375 rrcurveto
-          -301.98438 -1.25 -109.01562 1.54688 -19.01562 4.92188 rrcurveto
-          -7.01562 1.98438 -9.01562 4.95312 -3.01562 2.98438 rrcurveto
-          -4.01562 2.98438 -6 2.98438 -4 -0.01562 rrcurveto
-          -6 -0.03125 -1 -2 0.03125 -8 rrcurveto
-          0.04688 -10 0 0 -17 -0.07812 rrcurveto
-          -10 -0.03125 -9.01562 1.95312 0 2 rrcurveto
-          -1 1 -4.01562 1.98438 -2 -0.01562 rrcurveto
-          -3 0 -4 1.96875 -2.01562 3 rrcurveto
-          -6.03125 6.96875 -8.98438 -4.03125 0.03125 -8 rrcurveto
-          0.03125 -6 -2 -1.01562 -23 -0.09375 rrcurveto
-          -21 -0.07812 -5 0.96875 -5.03125 5.98438 rrcurveto
-          -3.01562 2.98438 -5.01562 2.98438 -4 -0.01562 rrcurveto
-          -4 -0.01562 -5.98438 -3.03125 -2.98438 -3.01562 rrcurveto
-          -4.96875 -6.01562 -5 -1.01562 -21 -0.09375 rrcurveto
-          -25 -0.09375 rlineto
-          -0.04688 10 rlineto
-          -0.03125 10 -7.01562 2.96875 -2.96875 -8.01562 rrcurveto
-          -2.96875 -7.01562 -17.96875 -7.07812 -17 -2.0625 rrcurveto
-          -12.98438 -1.0625 -3.01562 1 -0.01562 4 rrcurveto
-          -1.04688 10.98438 -1 1 -2.01562 4 rrcurveto
-          -3.01562 4.98438 -6 -0.03125 -7.96875 -8.03125 rrcurveto
-          endchar
+        <CharString name="uniE000" raw="1">
+          1c076cff 0317ec00 ff037958 0015ffff
+          ee1000ff fff1ec00 8dff0000 0400fbf9
+          fffffe84 0008fb4f ffffff38 00fb2cff
+          fffe6000 8b8a08ff 00000400 898dffff
+          ff04008d 8a08ff00 020400ff ffff0400
+          f72cffff ffa000f7 4bffffff c40008f7
+          868bff00 5f0400ff fffe6400 96fffffd
+          0c0008ff 00080400 fffffe08 00ff000b
+          0400ffff fb0c00ff 00060400 fffffc08
+          0008ff00 0d0c00ff fff60c00 91ff0002
+          0800ffff fff0009a 08ffffff f4009505
+          99ffffff 0c0005ff 00120400 fffffe14
+          00ff000d 0400ffff fb1000ff 00090800
+          fffff808 0008ff00 080800ff fff90800
+          ff0003fc 00ff0002 0400ff00 01f400ff
+          000b0400 08ff0000 fc00908d 8ca0ff00
+          00180008 9cff0000 140093ff fffe0800
+          ff000404 00fffffd 040008ff 00080800
+          fffff908 0093ff00 000800ff 0009f800
+          ff00070c 0008ff00 05fc00ff 00050400
+          ff0006fc 00ff0002 08009dff 00001400
+          08a2ff00 0018008b 8bff0000 08008308
+          ff00000c 0080ff00 060400ff fffe0800
+          ff0007f8 00ff0007 080008ff 000cf400
+          ff000b0c 00ff0007 fc00ff00 0308009b
+          ff000014 00089aff 00001000 ff000104
+          008aff00 00040085 08ff0000 040087ff
+          00010800 858dffff fe040008 ff000304
+          00878eff 00010400 ff000df8 00ff0007
+          100008ff 0008fc00 ff000408 00ff000d
+          fc00ff00 05100092 ff000108 0008ff00
+          06fc00ff 00020800 f731ff00 01a400f7
+          4dff0000 c40008ff 00f6fc00 ff000108
+          00e4ff00 016000ff 0000fc00 8e088c8e
+          ffffb9fc 00ff0000 b800fb5c ffffff28
+          0008fffe d20400ff fffec000 ffff92fc
+          00ff0001 8c00ffff ecfc00ff 0004ec00
+          08fffff8 fc00ff00 01fc00ff fff6fc00
+          ff0004f4 00fffffc fc00ff00 02fc0008
+          fffffbfc 00ff0002 fc0085ff 0002fc00
+          87ffffff fc000885 fffffff8 008a89ff
+          00000800 8308ff00 000c0081 8b8b7aff
+          ffffec00 0881ffff fff800ff fff6fc00
+          ff0001f4 008b8d08 8a8cffff fbfc00ff
+          0001fc00 89ffffff fc000888 8b87ff00
+          01f800ff fffdfc00 8e08ffff f9f800ff
+          0006f800 fffff704 00fffffb f800ff00
+          00080083 08ff0000 08008589 fffffefc
+          0074ffff ffe80008 76ffffff ec0086ff
+          0000f800 fffffaf8 00ff0005 fc0008ff
+          fffcfc00 ff0002fc 00fffffa fc00ff00
+          02fc0087 fffffffc 000887ff fffffc00
+          fffffa04 00fffffc f800ffff fd0400ff
+          fffcfc00 08fffffb 0800ffff f9fc0086
+          fffffefc 0076ffff ffe80008 72ffffff
+          e80005ff fffff400 9505ffff fff80095
+          fffff8fc 00ff0002 f800ffff fd0800ff
+          fff7fc00 08fffffd 0800ffff f8fc00ff
+          ffee0800 fffff8ec 007affff fdf00008
+          fffff304 00fffffe f000ffff fcfc008c
+          fffffffc 008f08ff fffef400 ff000afc
+          008a8cff fffdfc00 8f08ffff fcfc00ff
+          0004fc00 85ffffff f800ffff f80800ff
+          fff7f800 080e  
         </CharString>
-        <CharString name="uniE001">
-          1900 837.92188 903.73438 rmoveto
-          -9 -2.01562 -43.98438 -3.10938 -44 -3.09375 rrcurveto
-          -44 -2.10938 -51.98438 -4.125 -21 -2.04688 rrcurveto
-          -47.98438 -5.10938 -195.98438 -6.45312 -165 -2.39062 rrcurveto
-          -72.98438 -1.17188 -60 -1.14062 -1 -2 rrcurveto
-          -3 -3.01562 5 0.01562 28 0.0625 rrcurveto
-          46 2.10938 392.03125 -13.07812 73.01562 -4.82812 rrcurveto
-          43 -2.90625 48.01562 -3.89062 16 -0.95312 rrcurveto
-          16 -0.96875 37.01562 -1.90625 29 -2.9375 rrcurveto
-          82.01562 -6.8125 -6 -1 0.95312 19 rrcurveto
-          0.96875 17 rlineto
-          97 0.21875 rlineto
-          0.03125 -14 rlineto
-          0.01562 -8 2.01562 -6.98438 4 -1 rrcurveto
-          3 -0.98438 32 2.07812 36 3.07812 rrcurveto
-          54.98438 5.125 117.98438 8.28125 28 0.0625 rrcurveto
-          5 0.01562 27.98438 2.0625 30 1.07812 rrcurveto
-          30 1.0625 37 2.09375 14 1.03125 rrcurveto
-          15 0.03125 99.98438 2.23438 106 2.25 rrcurveto
-          107 2.25 85.98438 3.20312 -2 0.98438 rrcurveto
-          -2 2 -65.01562 1.84375 -78 -0.17188 rrcurveto
-          -166 0.60938 -152 3.64062 -77.01562 5.8125 rrcurveto
-          -30.01562 2.9375 -45 1.89062 -24 1.95312 rrcurveto
-          -25 0.9375 -50.01562 2.875 -36 2.92188 rrcurveto
-          -90.01562 7.78125 6 0.01562 0.03125 -16 rrcurveto
-          0.03125 -14 rlineto
-          -97 -0.21875 rlineto
-          -0.07812 32 rlineto
-          -16 -1.04688 rlineto
-          -10 -0.01562 -14.98438 -2.03125 -10 -1.03125 rrcurveto
-          endchar
+        <CharString name="uniE001" raw="1">
+          1c076cff 0345ec00 ff0387bc 001582ff
+          fffdfc00 ffffd404 00fffffc e4005fff
+          fffce800 085fffff fde400ff ffcc0400
+          fffffbe0 0076ffff fdf40008 ffffd004
+          00fffffa e400ffff 3c0400ff fff98c00
+          fb39ffff fd9c0008 ffffb704 00fffffe
+          d4004fff fffedc00 8a890888 fffffcfc
+          0090ff00 000400a7 ff000010 0008b9ff
+          00021c00 ff018808 00fffff2 ec00ff00
+          490400ff fffb2c00 08b6ffff fd1800ff
+          00300400 fffffc1c 009bffff ff0c0008
+          9bffffff 0800ff00 250400ff fffe1800
+          a8fffffd 100008ff 00520400 fffff930
+          00858aff 0000f400 9e08ff00 00f8009c
+          05ecff00 00380005 ff000008 007d05ff
+          00000400 83ff0002 0400ffff f904008f
+          8a088eff ffff0400 abff0002 1400afff
+          00031400 08ff0036 fc00ff00 052000ff
+          0075fc00 ff000848 00a7ff00 00100008
+          90ff0000 0400ff00 1bfc00ff 00021000
+          a9ff0001 140008a9 ff000110 00b0ff00
+          02180099 ff000108 00089aff 00000800
+          ff0063fc 00ff0002 3c00f5ff 00024000
+          08f6ff00 024000ff 0055fc00 ff000334
+          0089ff00 00fc0008 898dffff befc00ff
+          0001d800 3dffffff d40008fb 3aff0000
+          9c00fb2c ff0003a4 00ffffb2 fc00ff00
+          05d00008 ffffe1fc 00ff0002 f0005eff
+          0001e400 73ff0001 f4000872 ff0000f0
+          00ffffcd fc00ff00 02e00067 ff0002ec
+          0008ffff a5fc00ff 0007c800 91ff0000
+          0400ff00 0008007b 08ff0000 08007d05
+          2affffff c80005ff ffffec00 ab057bff
+          fffef400 0581ffff fffc00ff fff10400
+          fffffdf8 0081ffff fef80008 0e
         </CharString>
-        <CharString name="uniE002">
-          1900 859.9375 892.75 rmoveto
-          -3.98438 -4 -12.98438 -6.04688 -11 -4.03125 rrcurveto
-          -17.96875 -6.04688 -11 -0.03125 -55.01562 0.85938 rrcurveto
-          -97 1.73438 -24 -0.07812 -270 -1.73438 rrcurveto
-          -138 -0.375 -119.98438 -1.32812 -7 -1.01562 rrcurveto
-          -8 -1.03125 -5 -2.01562 1 -1 rrcurveto
-          1.01562 -1.98438 158 -1.57812 192 -0.46875 rrcurveto
-          193 -0.46875 168.01562 -1.54688 12 -0.96875 rrcurveto
-          15 -0.95312 15.01562 -3.95312 13.01562 -5.96875 rrcurveto
-          21.03125 -10.9375 4.98438 2.01562 0.96875 14 rrcurveto
-          -0.03125 8 1 0 46.01562 -0.875 rrcurveto
-          47 -0.875 rlineto
-          2.03125 -10.98438 rlineto
-          1.01562 -8 3.01562 -3 4.98438 1.01562 rrcurveto
-          4 1.01562 6 2.01562 2.98438 3 rrcurveto
-          2 2.01562 11.98438 5.03125 10 3.03125 rrcurveto
-          17.98438 6.04688 37 0.09375 358.98438 0.98438 rrcurveto
-          236 0.65625 156 2.42188 -2 2 rrcurveto
-          -2.01562 0.98438 -151 2.59375 -204 0.4375 rrcurveto
-          -195 1.46875 -179.01562 0.5 -24 0.9375 rrcurveto
-          -44 0.875 -13.01562 3.96875 -22.03125 14.9375 rrcurveto
-          -6.01562 3.98438 -6 2.98438 -1 0 rrcurveto
-          -2 0 -0.98438 -6 0.01562 -7 rrcurveto
-          0.01562 -7 -1.98438 -5.01562 -2 0 rrcurveto
-          -3 -1.01562 -22 -0.0625 -24 -2.0625 rrcurveto
-          -43.98438 -1.125 rlineto
-          -0.03125 12 rlineto
-          -0.03125 7 -2.01562 7 -1 1 rrcurveto
-          -2 1 -4 -3.01562 -3.98438 -4.01562 rrcurveto
-          endchar
+        <CharString name="uniE002" raw="1">
+          1c076cff 035bf000 ff037cc0 0015ffff
+          fc040087 fffff304 00fffff9 f40080ff
+          fffbf800 08ffffee 0800ffff f9f40080
+          fffffff8 00ffffc8 fc00ff00 00dc0008
+          2aff0001 bc0073ff ffffec00 fba2ffff
+          fe440008 fb1effff ffa000ff ff880400
+          fffffeac 0084ffff fefc0008 83fffffe
+          f80086ff fffdfc00 8c8a08ff 00010400
+          fffffe04 00f732ff fffe6c00 f754ffff
+          ff880008 f755ffff ff8800ff 00a80400
+          fffffe74 0097ffff ff080008 9affffff
+          0c00ff00 0f0400ff fffc0c00 ff000d04
+          00fffffa 080008ff 00150800 fffff510
+          00ff0004 fc00ff00 020400ff 0000f800
+          9908ffff fff80093 8c8bff00 2e0400ff
+          ffff2000 08baffff ff200005 ff000208
+          00fffff5 040005ff 00010400 83ff0003
+          040088ff 0004fc00 ff000104 00088fff
+          00010400 91ff0002 0400ff00 02fc008e
+          088dff00 020400ff 000bfc00 ff000508
+          0095ff00 03080008 ff0011fc 00ff0006
+          0c00b0ff 00001800 ff0166fc 00ff0000
+          fc0008f7 80ff0000 a800f730 ff00026c
+          00898d08 fffffdfc 00ff0000 fc00fb2b
+          ff000298 00fb60ff 00007000 08fb57ff
+          00017800 ffff4cfc 00ff0000 800073ff
+          0000f000 085fff00 00e000ff fff2fc00
+          ff0003f8 00ffffe9 f800ff00 0ef00008
+          fffff9fc 00ff0003 fc0085ff 0002fc00
+          8a8b0889 8bffffff 040085ff 00000400
+          8408ff00 00040084 fffffe04 00fffffa
+          fc00898b 0888ffff fefc0075 fffffff0
+          0073ffff fdf00008 ffffd404 00fffffe
+          e00005ff fffff800 9705ffff fff80092
+          fffffdfc 00928a8c 08898c87 fffffcfc
+          00fffffc 0400ffff fbfc0008 0e
         </CharString>
-        <CharString name="uniE003">
-          1900 850.875 903.65625 rmoveto
-          -2.98438 -2.01562 -10 -2.03125 -11 -0.04688 rrcurveto
-          -9.98438 -1.03125 -10 -2.03125 -3 -0.01562 rrcurveto
-          -2 -1 -11 -1.04688 -12.98438 -1.04688 rrcurveto
-          -12 -1.03125 -13 -1.04688 -5 -1.01562 rrcurveto
-          -4 -0.01562 -17.98438 -2.0625 -17 -0.0625 rrcurveto
-          -17 -1.0625 -20.98438 -2.07812 -7 -0.01562 rrcurveto
-          -8 -1.03125 -33 -1.10938 -33 -1.125 rrcurveto
-          -33 -1.10938 -27.98438 -1.09375 -1 -1.01562 rrcurveto
-          -1 -1 -263.98438 -3.92188 -132 -0.46875 rrcurveto
-          -40 -0.125 -17 -1.0625 8.01562 -1.96875 rrcurveto
-          11 -1.96875 62.01562 -1.78125 164 -1.42188 rrcurveto
-          54 -0.8125 57 -0.8125 15.01562 -0.9375 rrcurveto
-          15 -0.95312 34 -0.875 26 -0.90625 rrcurveto
-          26 -0.92188 25.01562 -0.90625 4 0.01562 rrcurveto
-          4 -0.98438 23 -0.92188 25 -0.90625 rrcurveto
-          64.01562 -1.78125 98.03125 -8.65625 54.01562 -7.8125 rrcurveto
-          27.01562 -3.90625 0 0 -0.0625 21 rrcurveto
-          -0.04688 12 rlineto
-          19 -0.9375 rlineto
-          12.01562 -1.95312 12 -2.95312 9.01562 -3.96875 rrcurveto
-          14.03125 -6.95312 rlineto
-          11.98438 5.04688 rlineto
-          7.98438 4.01562 10.98438 2.04688 13 1.04688 rrcurveto
-          20 0.0625 rlineto
-          2.04688 -12.98438 rlineto
-          1.01562 -7 1.03125 -7 0 0 rrcurveto
-          1 -1 14 2.04688 15.98438 3.0625 rrcurveto
-          30.98438 5.10938 51.98438 5.1875 34.98438 2.10938 rrcurveto
-          11 1.04688 27 2.09375 21.98438 1.07812 rrcurveto
-          58 4.20312 133.98438 4.46875 91.98438 1.32812 rrcurveto
-          44 0.14062 61 0.21875 32 1.10938 rrcurveto
-          32 0.10938 55 1.20312 35 0.125 rrcurveto
-          36 0.125 29 1.09375 -1.01562 2 rrcurveto
-          -1 1 -44 0.84375 -54 -0.1875 rrcurveto
-          -54.01562 0.8125 -71.98438 -0.25 -35.01562 0.875 rrcurveto
-          -170.01562 3.40625 -25 0.90625 -11 0.96875 rrcurveto
-          -7 -0.03125 -24 1.92188 -23 -0.09375 rrcurveto
-          -46.01562 1.84375 -61.01562 3.78125 -50.01562 3.82812 rrcurveto
-          -19 1.9375 -22 1.92188 -8 -0.03125 rrcurveto
-          -21.01562 1.9375 -37.01562 4.85938 -15.01562 2.95312 rrcurveto
-          -7 0.96875 -7 -0.01562 -1 -1 rrcurveto
-          -0.98438 -1.01562 -0.98438 -7 -0.96875 -7 rrcurveto
-          0.04688 -14 rlineto
-          -19 -0.0625 rlineto
-          -12 0.95312 -9.01562 1.96875 -7.01562 3.96875 rrcurveto
-          -13.01562 5.95312 -10 0.96875 -12.98438 -6.04688 rrcurveto
-          -10.98438 -5.03125 -11.98438 -2.04688 -15 -1.04688 rrcurveto
-          -7 -0.03125 -1 1 -2.04688 12 rrcurveto
-          -1.03125 6.98438 -1.01562 7 -1 1 rrcurveto
-          -3.01562 3.98438 -9 -0.03125 -6 -3.01562 rrcurveto
-          endchar
+        <CharString name="uniE003" raw="1">
+          1c076cff 0352e000 ff0387a8 0015ffff
+          fd0400ff fffdfc00 81fffffd f80080ff
+          fffff400 08fffff6 0400ffff fef80081
+          fffffdf8 0088ffff fffc0008 898a80ff
+          fffef400 fffff304 00fffffe f400087f
+          fffffef8 007effff fef40086 fffffefc
+          000887ff fffffc00 ffffee04 00fffffd
+          f0007aff fffff000 087affff fef000ff
+          ffeb0400 fffffdec 0084ffff fffc0008
+          83fffffe f8006aff fffee400 6afffffe
+          e000086a fffffee4 00ffffe4 0400ffff
+          fee8008a fffffefc 00088a8a fffef804
+          00fffffc 1400fb18 ffffff88 000863ff
+          ffffe000 7afffffe f000ff00 080400ff
+          fffe0800 0896ffff fe0800ff 003e0400
+          fffffe38 00f738ff fffe9400 08c1ffff
+          ff3000c4 ffffff30 00ff000f 0400ffff
+          ff100008 9affffff 0c00adff ffff2000
+          a5ffffff 180008a5 ffffff14 00ff0019
+          0400ffff ff18008f ff000004 00088fff
+          ffff0400 a2ffffff 1400a4ff ffff1800
+          08ff0040 0400ffff fe3800ff 00620800
+          fffff758 00ff0036 0400ffff f8300008
+          ff001b04 00fffffc 18008b8b fffffff0
+          00a008ff fffff400 97059eff ffff1000
+          05ff000c 0400ffff fe0c0097 fffffd0c
+          00ff0009 0400ffff fc080008 ff000e08
+          00fffff9 0c0005ff 000bfc00 ff00050c
+          0005ff00 07fc00ff 00040400 ff000afc
+          00ff0002 0c0098ff 00010c00 089fff00
+          00100005 ff00020c 00fffff3 040005ff
+          00010400 84ff0001 0800848b 8b088c8a
+          99ff0002 0c00ff00 0ffc00ff 00031000
+          08ff001e fc00ff00 051c00ff 0033fc00
+          ff000530 00ff0022 fc00ff00 021c0008
+          96ff0001 0c00a6ff 00021800 ff0015fc
+          00ff0001 140008c5 ff000434 00ff0085
+          fc00ff00 047800ff 005bfc00 ff000154
+          0008b7ff 00002400 c8ff0000 3800abff
+          00011c00 08abff00 001c00c2 ff000134
+          00aeff00 00200008 afff0000 2000a8ff
+          00011800 fffffefc 008d088a 8c5fff00
+          00d80055 ffffffd0 0008ffff c9fc00ff
+          0000d000 ffffb804 00ffffff c000ffff
+          dcfc00ff 0000e000 08ffff55 fc00ff00
+          03680072 ff0000e8 0080ff00 00f80008
+          84ffffff f80073ff 0001ec00 74ffffff
+          e80008ff ffd1fc00 ff0001d8 00ffffc2
+          fc00ff00 03c800ff ffcdfc00 ff0003d4
+          000878ff 0001f000 75ff0001 ec0083ff
+          fffff800 08ffffea fc00ff00 01f000ff
+          ffdafc00 ff0004dc 00fffff0 fc00ff00
+          02f40008 84ff0000 f80084ff fffffc00
+          8a8a08ff ffff0400 fffffefc 00ffffff
+          040084ff ffff0800 8408ff00 000c007d
+          0578ffff fff00005 7fff0000 f400ffff
+          f6fc00ff 0001f800 fffff8fc 00ff0003
+          f80008ff fff2fc00 ff0005f4 0081ff00
+          00f800ff fff30400 fffff9f4 0008ffff
+          f50400ff fffaf800 fffff404 00fffffd
+          f4007cff fffef400 0884ffff fff8008a
+          8cfffffd f4009708 fffffef8 00ff0006
+          fc00ffff fefc0092 8a8c08ff fffcfc00
+          ff0003fc 0082ffff fff80085 fffffcfc
+          00080e   
         </CharString>
-        <CharString name="uniE004">
-          1900 789 894.04688 rmoveto
-          -3 -3 -28 -7 -27 -5.98438 rrcurveto
-          -14 -3 -182 -1.95312 -274 -0.92188 rrcurveto
-          -96 0.03125 -81 -0.98438 -4 -1 rrcurveto
-          -7 -1.98438 206 -3.0625 199 -0.0625 rrcurveto
-          232 -0.0625 28 -2 42 -14.01562 rrcurveto
-          17 -5 rlineto
-          6 6 rlineto
-          4 4 6 2.98438 3 0 rrcurveto
-          3 0 4 1 1 1 rrcurveto
-          3 6 46 2.98438 23 -3 rrcurveto
-          16 -3 19 -8.01562 7 -7 rrcurveto
-          2 -2 2 -1 1 0 rrcurveto
-          1 0 5 3 5 4 rrcurveto
-          17 13 8 1.98438 34 0 rrcurveto
-          28 -1.01562 6 0 15 -7 rrcurveto
-          10 -4 10 -5 2 -2 rrcurveto
-          4 -3 3 -1 9 2.98438 rrcurveto
-          6 2 14 3 10 3 rrcurveto
-          11 3 10 2.98438 1 1 rrcurveto
-          1 1 30 1 35 -0.01562 rrcurveto
-          61 1.98438 297 1.92188 162 -0.04688 rrcurveto
-          62 -0.01562 21 1 -1 3 rrcurveto
-          -1 2 -59 1.01562 -183 -0.95312 rrcurveto
-          -237 0.0625 -164 3.04688 -24 5 rrcurveto
-          -19 4.01562 -15 3 -14 3 rrcurveto
-          -10 3 -3 0 -4 -2.98438 rrcurveto
-          -14 -12 -21 -4 -38 0.01562 rrcurveto
-          -35 -1 rlineto
-          -17 10.01562 rlineto
-          -10 6 -9 3 -3 -1 rrcurveto
-          -2 -1 -2 -1 0 -1 rrcurveto
-          0 -1 -6 -4 -7 -4 rrcurveto
-          -11 -4.98438 -4 -1 -34 0 rrcurveto
-          -34 0.01562 -4 1 -10 5 rrcurveto
-          -6 3 -7 3 -2 0 rrcurveto
-          -2 0 -4 2.01562 -3 3 rrcurveto
-          -5 6 -4 1 -4 -4 rrcurveto
-          endchar
+        <CharString name="uniE004" raw="1">
+          1c076cf9 a9ff037e 0c001588 886f8470
+          fffffa04 00087d88 fb4affff fe0c00fb
+          a6ffffff 1400082b ff000008 003affff
+          ff040087 8a0884ff fffe0400 f762ffff
+          fcf000f7 5bffffff f00008f7 7cffffff
+          f000a789 b5fffff1 fc00089c 86059191
+          058f8f91 ff0002fc 008e8b08 8e8b8f8c
+          8c8c088e 91b9ff00 02fc00a2 88089b88
+          9efffff7 fc009284 088d898d 8a8c8b08
+          8c8b908e 908f089c 9893ff00 01fc00ad
+          8b08a7ff fffefc00 918b9a84 08958795
+          868d8908 8f888e8a 94ff0002 fc000891
+          8d998e95 8e08968e 95ff0002 fc008c8c
+          088c8ca9 8caeffff fffc0008 c8ff0001
+          fc00f7bd ff0001ec 00f736ff fffff400
+          08c9ffff fffc00a0 8c8a8e08 8a8d50ff
+          00010400 fb4bffff ff0c0008 fb81ff00
+          001000fb 38ff0003 0c007390 0878ff00
+          0404007c 8e7d8e08 818e888b 87fffffd
+          0400087d 7f768765 ff000004 0008688a
+          057aff00 0a040005 8191828e 888a0889
+          8a898a8b 8a088b8a 85878487 0880ffff
+          fb040087 8a698b08 69ff0000 0400878c
+          81900885 8e848e89 8b08898b 87ff0002
+          0400888e 08869187 8c878708 0e
         </CharString>
-        <CharString name="uniE005">
-          1900 1060.0625 898.76562 rmoveto
-          -3 -2 -6.01562 -3.98438 -3 -3 rrcurveto
-          -10.03125 -9.96875 -31 -3.9375 -42 1.09375 rrcurveto
-          -35 1.07812 -5 1.01562 -12.98438 7.01562 rrcurveto
-          -6.98438 4.01562 -5.98438 6.01562 0 1 rrcurveto
-          0 2 -4 1.01562 -4 0 rrcurveto
-          -5 0.01562 -3 -1 0 -2 rrcurveto
-          0 -1 -8.01562 -5.96875 -9.01562 -3.98438 rrcurveto
-          -17.01562 -7.96875 rlineto
-          -127 -1.71875 rlineto
-          -214 -1.53125 -407 0.90625 -11 3.01562 rrcurveto
-          -10 2.03125 -1 -1 0.98438 -6 rrcurveto
-          0.98438 -7.01562 rlineto
-          375 -1.8125 rlineto
-          206 -0.45312 173 -2.39062 5 -1.01562 rrcurveto
-          22.98438 -4.04688 6 -3.01562 8.98438 -8.01562 rrcurveto
-          4.98438 -5.01562 5.98438 -4 3 -0.01562 rrcurveto
-          2 0 5.01562 3.98438 3 4 rrcurveto
-          13.04688 15.96875 10 2.98438 49 -0.10938 rrcurveto
-          25 -0.0625 25 -1.04688 6 -2.01562 rrcurveto
-          7 -1.01562 8.98438 -5.03125 5.98438 -5 rrcurveto
-          4.98438 -6.01562 7 -4.01562 1 0 rrcurveto
-          2 0 8 4.96875 7.01562 4.98438 rrcurveto
-          8.01562 4.98438 9 3.98438 5 -0.01562 rrcurveto
-          4 0 4.01562 0.98438 1 2 rrcurveto
-          1 2 72 0.84375 91 -0.20312 rrcurveto
-          90 -0.20312 95 0.79688 26 -0.0625 rrcurveto
-          27 0.9375 86.01562 0.8125 78 -0.17188 rrcurveto
-          112 0.76562 30 -0.07812 -1 4 rrcurveto
-          -0.98438 2.01562 -72 1.15625 -273 1.59375 rrcurveto
-          -217 0.48438 -134 1.29688 -10 2.01562 rrcurveto
-          -15.98438 3.03125 -22.96875 13.0625 0 5 rrcurveto
-          0.01562 3 -7 -0.98438 -7.01562 -3.98438 rrcurveto
-          -835.03125 -15.17188 rmoveto
-          3 -1 4 -0.01562 2 1 rrcurveto
-          2 1 -2 1 -5 0.01562 rrcurveto
-          -5 0 -2 -0.98438 3 -1.01562 rrcurveto
-          endchar
+        <CharString name="uniE005" raw="1">
+          1c076cff 04241000 ff0382c4 00158889
+          fffff9fc 00fffffc 04008888 08fffff5
+          f800ffff f608006c fffffc10 0061ff00
+          01180008 68ff0001 140086ff 00010400
+          fffff304 00ff0007 040008ff fff90400
+          ff000404 00fffffa 0400ff00 0604008b
+          8c088b8d 87ff0001 0400878b 0886ff00
+          00040088 8a8b8908 8b8affff f7fc00ff
+          fffa0800 fffff6fc 00fffffc 040008ff
+          ffeefc00 fffff808 0005fb13 fffffe48
+          0005fb6a fffffe78 00fc2bff 0000e800
+          80ff0003 04000881 ff000208 008a8aff
+          0000fc00 8508ff00 00fc00ff fff8fc00
+          05f80bff fffe3000 05f762ff ffff8c00
+          f741ffff fd9c0090 fffffefc 0008ff00
+          16fc00ff fffbf400 91fffffc fc00ff00
+          08fc00ff fff7fc00 08ff0004 fc00ffff
+          fafc00ff 0005fc00 878effff fffc0008
+          8d8bff00 050400ff 0003fc00 8e8f08ff
+          000d0c00 ff000ff8 0095ff00 02fc00bc
+          ffffffe4 0008a4ff fffff000 a4fffffe
+          f40091ff fffdfc00 0892ffff fefc00ff
+          0008fc00 fffffaf8 00ff0005 fc008608
+          ff0004fc 00fffff9 fc0092ff fffbfc00
+          8c8b088d 8b93ff00 04f800ff 00070400
+          ff0004fc 0008ff00 080400ff 0004fc00
+          94ff0003 fc0090ff fffffc00 088f8bff
+          00040400 ff0000fc 008c8d08 8c8dd3ff
+          0000d800 e6ffffff cc0008e5 ffffffcc
+          00eaff00 00cc00a5 fffffff0 0008a6ff
+          0000f000 ff005604 00ff0000 d000d9ff
+          ffffd400 08f704ff 0000c400 a9ffffff
+          ec008a8f 08ffffff 0400ff00 02040043
+          ff000128 00fba5ff 00019800 08fb6dff
+          00007c00 fb1aff00 014c0081 ff000204
+          0008ffff f00400ff 00030800 ffffe908
+          00ff000d 10008b90 08ff0000 04008e84
+          ffffff04 00fffff8 fc00ffff fc040008
+          fffcbcf8 00fffff0 d400158e 8a8fffff
+          fffc008d 8c088d8c 898c86ff 00000400
+          08868b89 ffffff04 008effff fefc0008
+          0e   
+        </CharString>
+        <CharString name="uniE006" raw="1">
+          1c076cff 0386ac00 ff03bed4 0015ffff
+          c02c00ff ffcfc000 ffffd70c 00fffff2
+          d800ffff 810400ff fffb8800 08ffff7e
+          0800ffff f88000ff ffdcf800 ff0006e0
+          00ffff78 d000ff00 337c0008 ffffccec
+          00ff0013 d00005ff ffb82400 ffffd9bc
+          0005ffff d91800ff ffe9d800 ffffd010
+          00ffffef d40075ff ffffec00 083bffff
+          ffb000ff 00020c00 fffff104 00ff0052
+          1400ffff ec500008 ff002d0c 00fffff5
+          2800ff00 321400ff ffeb3000 ff00100c
+          00fffff4 100008ff 00251c00 ffffe224
+          00ff0009 fc00ff00 010c00ff 0042e400
+          ff002140 0008ff00 4bd800ff 00274800
+          ff005cf4 00ff000c 5800ff00 8d0800ff
+          fff68800 08ff0081 0c00ffff f78000ff
+          001a0800 fffff818 00ff003b 2800ffff
+          d4380008 ff00261c 00ffffe3 240005ff
+          0036dc00 ff002734 0005ff00 7cac00ff
+          00567c00 ff00fd08 00fffff8 f400ff00
+          a95800ff ffa1a000 08ff001a 1000ffff
+          f11c0089 fffffefc 00ff002a dc00ff00
+          27280008 ff0024e0 00ff0021 2400ff00
+          4be800ff 00174c00 ceff0000 4000089e
+          ff000010 00ff0011 fc00ff00 061400ff
+          0002f800 9108ff00 04fc00ff 00070800
+          fffff0fc 00ff0003 f00070ff ffffe400
+          0854ffff ffcc00ff ffcaf000 ff0011cc
+          00ffffc6 d800ff00 25cc0008 ffffdaec
+          00ff0017 dc00ffff f4fc00ff 0001f400
+          ffffed0c 00fffff2 f00008ff fff30800
+          fffff8f0 00ffffd6 1000ffff edd800ff
+          ffda0c00 fffff2dc 0008ffff c71800ff
+          ffeac800 ffffd904 00fffffb dc00ffff
+          8cfc00ff 00009000 08fb24ff ffff7800
+          ffffd3fc 00ff0007 d400ffff c1d400ff
+          0029c400 08ffffd0 e400ff00 1fd400ff
+          ffecfc00 ff0001ec 00ffffe5 1800ffff
+          e9e80008 fffdca64 00ffff96 dc0015ff
+          000c0800 fffff80c 0085ffff fcfc006b
+          ffffffe0 000871ff ffffe800 fffff0fc
+          00ff0003 f000ff00 03fc00ff 00070400
+          08ff0008 f000ff00 0f0800aa ff000020
+          00ff0017 1000ffff f1140008 ff026bf8
+          00ff0006 580015ff 00290800 fffffa28
+          00ff0008 0400ffff fc0800ff fff00400
+          fffff9f0 0008ffff d01400ff ffecd000
+          ffffa6f4 00ff000a ac00ff00 0cec00ff
+          00150c00 08ff0006 f400ff00 0d040096
+          ff00000c 00ff0049 0800ffff f6480008
+          ff02730c 00fffff6 5c0015ff ffef0400
+          fffffdf0 006cffff ffe000ff ffebfc00
+          ff0001ec 000876ff 0001ec00 ff000dfc
+          00ff0003 1000b1ff 00002400 08b0ff00
+          002400ff 00110400 fffffd10 007affff
+          fdf00008 0e  
         </CharString>
       </CharStrings>
     </CFFFont>
@@ -653,6 +740,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <mtx name="uniE003" width="1900" lsb="80"/>
     <mtx name="uniE004" width="1900" lsb="80"/>
     <mtx name="uniE005" width="1900" lsb="80"/>
+    <mtx name="uniE006" width="1900" lsb="80"/>
   </hmtx>
 
 </ttFont>

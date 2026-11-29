@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "almah-1890",
+  "name": "Almah 1890",
+  "style": "Regular",
+  "version": "1.000",
+  "postscript_name": "Almah1890-Regular",
+  "year": 1890,
+  "designer": "Henry Brehmer",
+  "foundry": "Lindsay Type Foundry",
+  "description": "Swelled italic display lettering with curled capitals, compact lower-case forms and old-style numerals.",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "license": "MIT OR OFL-1.1",
+  "sample_text": "The Lexington Savings Banks",
+  "observed": "Complete historical uppercase and lowercase alphabets, ten figures and observed punctuation. Matching enlarged impressions come from Lindsay leaf 189 and the primary alphabet from US design patent D20,192.",
+  "reconstructed": "The visible forms all follow historical impressions. A modern word space and a typographic apostrophe alias are included. Source impressions share one scalable master.",
+  "character_set": " !$&',-.0123456789:;?ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz’",
+  "character_set_notes": "The repertoire includes the complete historical bicameral alphabet, figures and observed punctuation. The historical apostrophe is also available through the typographic apostrophe character.",
+  "sources": [
+    {
+      "title": "Henry Brehmer, US design patent D20,192 (October 7, 1890), original type impression plate",
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D020192",
+      "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D020192",
+      "rights": "United States federal patent publication, 1890. Public domain. The digitized patent and extracted native plate are retained.",
+      "file": "reference/patent-D020192.pdf",
+      "sha256": "7eee794ac25741a5f1ee4c3ea74e4969c3b3e5eac072313f406685468cdd82d5"
+    },
+    {
+      "title": "Specimen of printing types made by the Lindsay Type Foundry (1890), Almah, unnumbered archive leaf 189",
+      "url": "https://archive.org/details/specimenofprinti00lind/page/n189/mode/1up",
+      "rights_url": "https://archive.org/metadata/specimenofprinti00lind",
+      "rights": "1890 United States publication in the public domain. Library of Congress copy and Internet Archive digitization.",
+      "file": "reference/lindsay-1890-leaf-189.jp2",
+      "sha256": "ccaa09d455765e3b9c07767dbb6aa3025e74d6d8c0a91eeb469fb1c8e059fda9"
+    }
+  ],
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Potrace 1.16",
+      "FontTools",
+      "Pillow"
+    ],
+    "notes": "Direct crops from the full primary patent plate and enlarged commercial specimens. Native scans and measurements provided."
+  }
+}

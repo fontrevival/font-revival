@@ -1,0 +1,12 @@
+languagesystem DFLT dflt;
+languagesystem latn dflt;
+feature dlig {
+  sub longs longs by longs_longs;
+  sub longs i by longs_i;
+  sub longs t by uniFB05;
+  sub t z by t_z;
+  sub l l by l_l;
+  sub c h by c_h;
+  sub c k by c_k;
+  sub c t by c_t;
+} dlig;

@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "lindsay-old-style-no2-1890",
+  "name": "Lindsay Old Style No. 2 1890",
+  "style": "Regular",
+  "version": "1.000",
+  "postscript_name": "LindsayOldStyleNo2-1890-Regular",
+  "year": 1890,
+  "designer": "Unidentified in the Lindsay specimen",
+  "foundry": "Lindsay Type Foundry, New York",
+  "description": "A book Roman with bracketed serifs, full-height capitals, small capitals and old-style figures.",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "sample_text": "The cold sunshine of yon narrow dell.",
+  "observed": "The 8-point showing supplies both alphabets, ten old-style figures and punctuation. Its separate small-capital alphabet and ampersand are available through OpenType small-capital substitutions. The corresponding Nonpareil showing supplies a clearer capital X.",
+  "reconstructed": "Proportional spacing and font metrics register the printed impressions. The straight apostrophe key shares the observed right apostrophe drawing.",
+  "sources": [
+    {
+      "title": "Specimen of printing types made by the Lindsay Type Foundry (1890), 8 Point Old Style No. 2, archive leaf 73",
+      "url": "https://archive.org/details/specimenofprinti00lind/page/n73/mode/1up",
+      "file": "reference/lindsay-1890-leaf-73.jp2",
+      "rights": "1890 United States publication, public domain by age. The Library of Congress contributed the scan and reports no known restrictions. Original archived JP2 member retained.",
+      "rights_url": "https://archive.org/metadata/specimenofprinti00lind"
+    },
+    {
+      "title": "Specimen of printing types made by the Lindsay Type Foundry (1890), Nonpareil Old Style No. 2, archive leaf 69",
+      "url": "https://archive.org/details/specimenofprinti00lind/page/n69/mode/1up",
+      "file": "reference/lindsay-1890-leaf-69.jp2",
+      "rights": "1890 United States publication, public domain by age. The Library of Congress contributed the scan and reports no known restrictions. Original archived JP2 member retained.",
+      "rights_url": "https://archive.org/metadata/specimenofprinti00lind"
+    }
+  ],
+  "character_style": "mixed-case",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZ&.$1234567890abcdefghijklmnopqrstuvwxyz’,-;:—!'",
+  "character_set_notes": "Both alphabets, all ten old-style figures and the observed punctuation retained in the tracing recipe. Spaces and the straight-apostrophe alias accompany the printed marks. The historical small-capital alphabet is accessed through OpenType.",
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Potrace 1.16",
+      "Pillow 12.3.0",
+      "fontTools 4.64.0"
+    ],
+    "notes": "See source/METHOD.md for printed roles and original scan measurements."
+  }
+}

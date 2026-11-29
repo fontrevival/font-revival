@@ -524,14 +524,22 @@
       "crop": "Dash 26.png",
       "center": "Dash 26-center.png",
       "specimen_number": 26,
-      "name": "Three broad central diamonds",
-      "status": "source-gap",
-      "decision": "Three diamond forms show pale breaks along the horizontal center. An ink or paper fault may account for those openings.",
-      "missing_elements": "A clean witness with an unbroken central line or a clearly intentional open diamond profile.",
+      "name": "Three broad diamonds with narrow open counters",
+      "status": "included",
+      "decision": "The native enlargement and independent thresholds show an elongated open counter in the lower half of every lozenge. The repeated openings distinguish the construction from the solid Boston No. 9 and Lindsay No. 32.",
       "related": [
         "boston-1889-p55-brass-dash-9",
         "lindsay-1890-leaf7-dash-032"
-      ]
+      ],
+      "codepoint": "E006",
+      "trace_box": [
+        2350,
+        1118,
+        2563,
+        1155
+      ],
+      "deskew_ccw_deg": 0.21572,
+      "comparison_proof": "reference/lindsay-dash-26-comparison.jpg"
     },
     {
       "id": "lindsay-1890-leaf7-dash-027",
@@ -1653,8 +1661,7 @@
   "counts": {
     "dashes": {
       "represented-construction": 35,
-      "included": 6,
-      "source-gap": 1
+      "included": 7
     },
     "rules": {
       "represented-stock": 8,

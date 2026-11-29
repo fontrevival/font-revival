@@ -217685,15 +217685,15 @@
       "kind": "icons",
       "name": "Lindsay Brass Dashes 1890",
       "style": "Regular",
-      "version": "1.000",
+      "version": "1.001",
       "postscript_name": "LindsayBrassDashes1890-Regular",
       "designer": "Lindsay Type Foundry",
       "foundry": "Lindsay Type Foundry",
       "year": 1890,
       "license": "MIT OR OFL-1.1",
       "copyright": "Copyright (c) 2026 Harold Lehmann",
-      "description": "Six cast brass dashes from the Lindsay Type Foundry’s 1890 specimen.",
-      "observed": "Six independent motifs from the complete 42-impression brass dash plate. The inventory also identifies rule stock from the companion plate.",
+      "description": "Distinct cast brass dashes from the Lindsay Type Foundry’s 1890 specimen.",
+      "observed": "Seven independent motifs from the complete 42-impression brass dash plate. The inventory also identifies rule stock from the companion plate.",
       "reconstructed": "Slight scan angles are corrected using the outer rails. The recipes identify two detached paper flecks near the rule endpoints.",
       "sources": [
         {
@@ -217819,11 +217819,29 @@
             "brass dash",
             "brass rule"
           ]
+        },
+        {
+          "id": "lindsay-1890-leaf7-dash-026",
+          "name": "Three broad diamonds with narrow open counters",
+          "specimen_number": "26",
+          "printed_page": null,
+          "pdf_page": 7,
+          "source_index": 0,
+          "source_label": "Brass Dashes No. 26, PDF p. 7",
+          "codepoint": "E006",
+          "glyph": "uniE006",
+          "recommended_min_px": 256,
+          "tags": [
+            "ornament",
+            "divider",
+            "brass dash",
+            "brass rule"
+          ]
         }
       ],
       "sample_text": "     ",
-      "characters": 7,
-      "glyphs": 8
+      "characters": 8,
+      "glyphs": 9
     },
     {
       "schema_version": 1,
@@ -220464,15 +220482,15 @@
       "kind": "icons",
       "name": "Lindsay Ornaments 1890",
       "style": "Regular",
-      "version": "1.000",
+      "version": "1.001",
       "postscript_name": "LindsayOrnaments1890-Regular",
       "designer": "Lindsay Type Foundry",
       "foundry": "Lindsay Type Foundry",
       "year": 1890,
       "license": "MIT OR OFL-1.1",
       "copyright": "Copyright (c) 2026 Harold Lehmann",
-      "description": "Separately printed border sorts, a floral cross and a weather-signal flag from the Lindsay Type Foundry.",
-      "observed": "29 independent designs from unnumbered PDF pp. 201, 203 and 205. The impression inventory links earlier Boston witnesses and preserves two remaining gaps.",
+      "description": "Border sorts, a weather signal, ornamental corners and a blind-stamped ivy corner from the Lindsay Type Foundry specimen.",
+      "observed": "29 independent designs from unnumbered PDF pp. 201, 203 and 205. The impression inventory links earlier Boston witnesses and preserves two remaining gaps. The cloth covers repeat the same foliate die in eight corner positions.",
       "reconstructed": "Small ink voids in the blue weather signal are cleared. The border components use individually proofed thresholds to preserve curled stems, rings and open areas.",
       "sample_text": "    ",
       "sources": [
@@ -220495,6 +220513,20 @@
           "title": "Lindsay Type Foundry specimen (1890), Rustic corners, ornamental dashes and ornamental corners, unnumbered PDF p. 205",
           "url": "https://archive.org/details/specimenofprinti00lind/page/n205/mode/1up",
           "rights": "1890 United States publication, public domain by age. Original native Library of Congress scan in the Internet Archive.",
+          "rights_url": "https://archive.org/metadata/specimenofprinti00lind"
+        },
+        {
+          "file": "reference/lindsay-leaf-1.jp2",
+          "title": "Lindsay 1890, front cloth cover, archive leaf 1, PDF p. 1",
+          "url": "https://archive.org/details/specimenofprinti00lind/page/n1/mode/1up",
+          "rights": "1890 United States publication in the public domain by age.",
+          "rights_url": "https://archive.org/metadata/specimenofprinti00lind"
+        },
+        {
+          "file": "reference/lindsay-leaf-212.jp2",
+          "title": "Lindsay 1890, rear cloth cover, archive leaf 212, PDF p. 212",
+          "url": "https://archive.org/details/specimenofprinti00lind/page/n212/mode/1up",
+          "rights": "1890 United States publication in the public domain by age.",
           "rights_url": "https://archive.org/metadata/specimenofprinti00lind"
         }
       ],
@@ -220991,10 +221023,29 @@
             "ornament",
             "border"
           ]
+        },
+        {
+          "id": "lindsay-1890-cover-ivy-corner",
+          "name": "Blind-stamped ivy corner with coiled tendrils",
+          "source_label": "Front cover lower-right corner, archive leaf 1",
+          "specimen_number": "front cloth cover",
+          "printed_page": null,
+          "pdf_page": 1,
+          "source_index": 3,
+          "codepoint": "E01D",
+          "glyph": "uniE01D",
+          "recommended_min_px": 64,
+          "tags": [
+            "ornament",
+            "corner",
+            "ivy",
+            "foliate",
+            "cloth binding"
+          ]
         }
       ],
-      "characters": 30,
-      "glyphs": 31
+      "characters": 31,
+      "glyphs": 32
     }
   ],
   "types": {
@@ -607344,6 +607395,43 @@
       }
     },
     {
+      "id": "lindsay-1890-leaf7-dash-026",
+      "name": "Three broad diamonds with narrow open counters",
+      "specimen_number": "26",
+      "printed_page": null,
+      "pdf_page": 7,
+      "source_index": 0,
+      "source_label": "Brass Dashes No. 26, PDF p. 7",
+      "codepoint": "E006",
+      "glyph": "uniE006",
+      "recommended_min_px": 256,
+      "tags": [
+        "ornament",
+        "divider",
+        "brass dash",
+        "brass rule"
+      ],
+      "advance_width": 1900,
+      "viewBox": "0 -1830 1900 2048",
+      "aspect_ratio": 0.927734375,
+      "collection": "lindsay-brass-dashes-1890",
+      "type": "ornaments",
+      "sections": [
+        "ornamental-metal-dashes"
+      ],
+      "page": "icons/lindsay-1890-leaf7-dash-026.html",
+      "svg": "collection/lindsay-brass-dashes-1890/svg/lindsay-1890-leaf7-dash-026.svg",
+      "sprite": "collection/lindsay-brass-dashes-1890/web/icons.svg#lindsay-1890-leaf7-dash-026",
+      "css_class": "fr-icon fr-lindsay-1890-leaf7-dash-026",
+      "source": {
+        "file": "reference/lindsay-leaf-7.jp2",
+        "url": "https://archive.org/details/specimenofprinti00lind/page/n7/mode/1up",
+        "title": "Lindsay Type Foundry specimen (1890), Brass Dashes, unnumbered PDF p. 7",
+        "rights": "1890 United States publication, public domain by age. Library of Congress original scan.",
+        "rights_url": "https://archive.org/metadata/specimenofprinti00lind"
+      }
+    },
+    {
       "id": "lindsay-1890-leaf207-cut-001",
       "name": "Tree in a planter",
       "specimen_number": "1",
@@ -612788,6 +612876,44 @@
         "title": "Lindsay Type Foundry specimen (1890), Rustic corners, ornamental dashes and ornamental corners, unnumbered PDF p. 205",
         "url": "https://archive.org/details/specimenofprinti00lind/page/n205/mode/1up",
         "rights": "1890 United States publication, public domain by age. Original native Library of Congress scan in the Internet Archive.",
+        "rights_url": "https://archive.org/metadata/specimenofprinti00lind"
+      }
+    },
+    {
+      "id": "lindsay-1890-cover-ivy-corner",
+      "name": "Blind-stamped ivy corner with coiled tendrils",
+      "source_label": "Front cover lower-right corner, archive leaf 1",
+      "specimen_number": "front cloth cover",
+      "printed_page": null,
+      "pdf_page": 1,
+      "source_index": 3,
+      "codepoint": "E01D",
+      "glyph": "uniE01D",
+      "recommended_min_px": 64,
+      "tags": [
+        "ornament",
+        "corner",
+        "ivy",
+        "foliate",
+        "cloth binding"
+      ],
+      "advance_width": 1760,
+      "viewBox": "0 -1820 1760 2048",
+      "aspect_ratio": 0.859375,
+      "collection": "lindsay-ornaments-1890",
+      "type": "ornaments",
+      "sections": [
+        "ornamental-corners"
+      ],
+      "page": "icons/lindsay-1890-cover-ivy-corner.html",
+      "svg": "collection/lindsay-ornaments-1890/svg/lindsay-1890-cover-ivy-corner.svg",
+      "sprite": "collection/lindsay-ornaments-1890/web/icons.svg#lindsay-1890-cover-ivy-corner",
+      "css_class": "fr-icon fr-lindsay-1890-cover-ivy-corner",
+      "source": {
+        "file": "reference/lindsay-leaf-1.jp2",
+        "title": "Lindsay 1890, front cloth cover, archive leaf 1, PDF p. 1",
+        "url": "https://archive.org/details/specimenofprinti00lind/page/n1/mode/1up",
+        "rights": "1890 United States publication in the public domain by age.",
         "rights_url": "https://archive.org/metadata/specimenofprinti00lind"
       }
     }

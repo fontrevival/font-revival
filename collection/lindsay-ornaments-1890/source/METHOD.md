@@ -14,3 +14,5 @@ The weather page describes the inked square as a blue flag for rain or snow.
 Its solid shape and staff come from the four-line specimen. The recipe
 removes the nearby caption and small voids caused by weak ink in the square.
 The floral cross has plain lower and right tips and two fleur-de-lis tips.
+
+The ivy corner was blind stamped into the cloth covering the boards. The measured leaf edges, veins and coil paths are in `derive_cloth_corner.py` and the editable outline is in `font.ttx`. The registered overlay uses the lower-right front impression. The rear and other corners confirm repeated die geometry. The photographed light and pebbled cloth serve as evidence of the relief and are outside the drawing.

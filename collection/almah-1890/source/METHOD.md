@@ -1,0 +1,5 @@
+# Almah 1890 source and method
+
+Henry Brehmer’s original October 7, 1890 patent D20,192 prints the entire alphabet, figures and punctuation. He assigned the design to Burr Dauchy. Robert Lindsay was a witness. Lindsay leaf 189 prints matching curls in the A, C, E, T and W and matching distinctive forms in the lower-case script. Larger Lindsay impressions are used wherever they supply the carefully preserved contours recorded in the tracing recipe. The surviving patent plate supplies the remaining letters and figures. Lindsay’s scan is read after a 270-degree turn and deskewed by 0.90 degrees. The full patent scan’s image is retained at native size. Each recorded row uses a single uniform drawing scale. The capitals descend below the measured baseline of the smaller letters as in the original printing.
+
+Run the repository’s tracing tool with Potrace 1.16 and the included tracing recipe to reproduce the source paths. The source review prints the original crop beside every retained drawing.

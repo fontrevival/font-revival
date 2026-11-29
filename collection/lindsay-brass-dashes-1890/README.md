@@ -1,10 +1,10 @@
 # Lindsay Brass Dashes 1890
 
-Six cast brass dashes from the Lindsay Type Foundry’s 1890 specimen.
+Distinct cast brass dashes from the Lindsay Type Foundry’s 1890 specimen.
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**6 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**7 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/LindsayBrassDashes1890-Regular.otf) · [TTF](fonts/LindsayBrassDashes1890-Regular.ttf) · [WOFF2](web/LindsayBrassDashes1890-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -100,7 +100,7 @@ The fonts and editable font source data are available under your choice of the [
 
 **Designer:** Lindsay Type Foundry
 
-**Observed:** Six independent motifs from the complete 42-impression brass dash plate. The inventory also identifies rule stock from the companion plate.
+**Observed:** Seven independent motifs from the complete 42-impression brass dash plate. The inventory also identifies rule stock from the companion plate.
 
 **Interpreted or new:** Slight scan angles are corrected using the outer rails. The recipes identify two detached paper flecks near the rule endpoints.
 

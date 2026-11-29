@@ -34,13 +34,14 @@
     <GlyphID id="28" name="uniE01A"/>
     <GlyphID id="29" name="uniE01B"/>
     <GlyphID id="30" name="uniE01C"/>
+    <GlyphID id="31" name="uniE01D"/>
   </GlyphOrder>
 
   <head>
     <!-- Most of this table will be recalculated by the compiler -->
     <tableVersion value="1.0"/>
-    <fontRevision value="1.0"/>
-    <checkSumAdjustment value="0x9bb98427"/>
+    <fontRevision value="1.001"/>
+    <checkSumAdjustment value="0xeba78efe"/>
     <magicNumber value="0x5f0f3cf5"/>
     <flags value="00000000 00000011"/>
     <unitsPerEm value="2048"/>
@@ -74,12 +75,12 @@
     <reserved2 value="0"/>
     <reserved3 value="0"/>
     <metricDataFormat value="0"/>
-    <numberOfHMetrics value="27"/>
+    <numberOfHMetrics value="32"/>
   </hhea>
 
   <maxp>
     <tableVersion value="0x5000"/>
-    <numGlyphs value="31"/>
+    <numGlyphs value="32"/>
   </maxp>
 
   <OS_2>
@@ -120,7 +121,7 @@
     <achVendID value="????"/>
     <fsSelection value="00000000 00000000"/>
     <usFirstCharIndex value="32"/>
-    <usLastCharIndex value="57372"/>
+    <usLastCharIndex value="57373"/>
     <sTypoAscender value="1820"/>
     <sTypoDescender value="-228"/>
     <sTypoLineGap value="0"/>
@@ -146,13 +147,13 @@
       Regular
     </namerecord>
     <namerecord nameID="3" platformID="3" platEncID="1" langID="0x409">
-      LindsayOrnaments1890-Regular;1.000
+      LindsayOrnaments1890-Regular;1.001
     </namerecord>
     <namerecord nameID="4" platformID="3" platEncID="1" langID="0x409">
       Lindsay Ornaments 1890 Regular
     </namerecord>
     <namerecord nameID="5" platformID="3" platEncID="1" langID="0x409">
-      Version 1.000
+      Version 1.001
     </namerecord>
     <namerecord nameID="6" platformID="3" platEncID="1" langID="0x409">
       LindsayOrnaments1890-Regular
@@ -164,7 +165,7 @@
       Lindsay Type Foundry
     </namerecord>
     <namerecord nameID="10" platformID="3" platEncID="1" langID="0x409">
-      Separately printed border sorts, a floral cross and a weather-signal flag from the Lindsay Type Foundry.
+      Border sorts, a weather signal, ornamental corners and a blind-stamped ivy corner from the Lindsay Type Foundry specimen.
     </namerecord>
     <namerecord nameID="11" platformID="3" platEncID="1" langID="0x409">
       https://github.com/haroldus-/font-revival
@@ -365,6 +366,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       <map code="0xe01a" name="uniE01A"/><!-- ???? -->
       <map code="0xe01b" name="uniE01B"/><!-- ???? -->
       <map code="0xe01c" name="uniE01C"/><!-- ???? -->
+      <map code="0xe01d" name="uniE01D"/><!-- ???? -->
     </cmap_format_4>
     <cmap_format_4 platformID="3" platEncID="1" language="0">
       <map code="0x20" name="space"/><!-- SPACE -->
@@ -397,6 +399,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       <map code="0xe01a" name="uniE01A"/><!-- ???? -->
       <map code="0xe01b" name="uniE01B"/><!-- ???? -->
       <map code="0xe01c" name="uniE01C"/><!-- ???? -->
+      <map code="0xe01d" name="uniE01D"/><!-- ???? -->
     </cmap_format_4>
   </cmap>
 
@@ -416,7 +419,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <major value="1"/>
     <minor value="0"/>
     <CFFFont name="LindsayOrnaments1890-Regular">
-      <version value="1.000"/>
+      <version value="1.001"/>
       <Notice value="Copyright (c) 2026 Harold Lehmann. Historical design: Lindsay Type Foundry."/>
       <Copyright value="Copyright (c) 2026 Harold Lehmann"/>
       <FullName value="Lindsay Ornaments 1890 Regular"/>
@@ -445,1949 +448,2087 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         <nominalWidthX value="0"/>
       </Private>
       <CharStrings>
-        <CharString name=".notdef">
-          600 60 hmoveto
-          480 700 -480 -700 hlineto
-          40 40 rmoveto
-          620 400 -620 -400 vlineto
-          endchar
+        <CharString name=".notdef" raw="1">
+          f8ecc716 f874f950 fc74fd50 06b3b315
+          f900f824 fd00fc24 070e 
         </CharString>
-        <CharString name="space">
-          512 endchar
+        <CharString name="space" raw="1">
+          f8940e   
         </CharString>
-        <CharString name="uniE000">
-          1535 113 1796 rmoveto
-          -42 -2 -7 -4 -12 vvcurveto
-          -8 8 -9 9 -3 vhcurveto
-          17 -5 -4 -875 rlineto
-          -3 -651 0 -223 8 -3 4 -1 10 0 6 1 10 3 2 88 -2 652 rrcurveto
-          819 -1 4 172 18 hhcurveto
-          11 1 -62 -437 1 hvcurveto
-          1 -447 -3 -197 -13 -445 rrcurveto
-          -101 -3 1 -35 7 hhcurveto
-          7 3 55 151 1 hvcurveto
-          2 113 2 94 1 1 5 5 77 0 484 -5 489 -5 118 -3 83 -10 37 -5 rcurveline
-          498 vlineto
-          1 273 2 293 4 84 rrcurveto
-          2 84 1 76 -2 7 -2 12 -22 2 -282 -1 -423 0 -551 10 -5 7 -2 4 2 10 5 8 6 13 -1 5 -12 7 -9 4 -8 3 -2 -1 -1 -1 -23 -1 -27 -2 rrcurveto
-          endchar
+        <CharString name="uniE000" raw="1">
+          1c05fff7 051c0704 15618984 877f1a83
+          93829488 1e9c8687 fdff0588 fd1f8bfb
+          7393888f 8a958b91 8c958e8d e389f920
+          08f9c78a 8ff7409d 1b968c4d fc498c1f
+          8cfc5388 fb597efc 51082688 8c68921b
+          928ec2f7 2b8c1f8d f7058de9 8c8c9090
+          d88bf878 86f87d86 f70a88de 81b08618
+          f886078c f7a58df7 b98fdf08 8ddf8cd7
+          89928997 758dfbae 8afc3b8b fcbb9586
+          92898f8d 95909391 988a907f 92828f83
+          8e898a8a 8a748a70 89080e 
         </CharString>
-        <CharString name="uniE001">
-          1928 77 1744 rmoveto
-          -51 -52 110 -952 84 -200 45 -104 104 -155 84 -78 155 -149 110 -26 324 13 155 13 20 20 -39 135 -26 117 19 58 97 52 rrcurveto
-          110 58 136 382 -64 65 -13 13 -65 -39 -65 -65 -77 -77 -46 -13 -13 52 -19 45 -52 13 -52 -20 -51 -19 -20 -45 33 -59 64 -116 -52 -499 -71 46 rrcurveto
-          -32 19 -26 71 78 vvcurveto
-          104 -19 13 -65 -52 vhcurveto
-          -149 -123 -194 200 -52 311 -26 156 -32 213 -20 104 rrcurveto
-          -32 194 472 -39 rlineto
-          525 -39 175 -58 -123 vvcurveto
-          -45 45 -59 58 -19 vhcurveto
-          71 -26 20 -58 -26 -110 -20 -91 20 -90 52 -46 rrcurveto
-          116 -97 52 71 279 vvcurveto
-          278 -175 259 -298 155 vhcurveto
-          -187 97 -1055 123 -72 -64 rrcurveto
-          557 -654 rmoveto
-          -32 32 -33 33 39 26 33 32 39 -26 26 -39 -33 -32 -26 -39 vhcurveto
-          926 -693 rmoveto
-          -117 -45 13 -227 123 -51 136 -52 162 175 -52 135 -39 111 -77 19 -149 -65 rrcurveto
-          endchar
+        <CharString name="uniE001" raw="1">
+          1c0788d8 1c06d015 5857f702 fe4cdffb
+          5cb823f3 fb2fdf3d f72ffb29 f70271f7
+          d898f72f 989f9f64 f71b71f7 099ec5ec
+          bf08f702 c5f71cf8 124bcc7e 984a644a
+          4a3e3e5d 7e7ebf78 b8579857 77587877
+          5eac50cb fb0857fc 8744b908 6b9e71d2
+          d91af378 984a571e fb29fb0f fb56f75c
+          57f7cb71 f7306bf7 6977f308 6bf756f8
+          6c6405f8 a164f743 51fb0f1a 5eb850c5
+          781ed271 9f5171fb 0277309f 31bf5d08
+          f7082abf d2f7ab1a f7aafb43 f797fbbe
+          f72f1efb 4fecfeb3 f70f434b 08f8c1fd
+          22156bab 6aacb2a5 acabb271 a5646a6b
+          71641efa 32fd4915 fb095e98 fb77f70f
+          58f71c57 f736f743 57f71b64 f7033e9e
+          fb294a08 0e  
         </CharString>
-        <CharString name="uniE002">
-          1928 193 1223 rmoveto
-          -92 -82 -25 -51 -10 -111 -16 -177 73 -159 149 -98 rrcurveto
-          -67 99 44 -6 371 hhcurveto
-          403 6 0 76 19 hvcurveto
-          41 171 276 149 159 -60 41 -16 3 -12 -32 -39 -50 -63 50 3 89 64 95 66 3 229 -95 85 -47 41 -29 10 -38 -26 -28 -19 -26 -38 -6 -34 rrcurveto
-          -67 -10 -57 -44 -82 hhcurveto
-          -32 -82 -29 -35 -73 hvcurveto
-          -124 -60 -9 0 -39 54 rrcurveto
-          85 -66 16 48 95 hhcurveto
-          63 38 25 73 42 hvcurveto
-          95 50 -3 61 -57 hhcurveto
-          -51 -73 -99 -44 16 hvcurveto
-          -32 13 -13 -16 -47 hhcurveto
-          -38 -29 13 19 16 -38 25 -48 10 hvcurveto
-          -50 13 -102 41 -79 41 rrcurveto
-          51 -92 -105 25 -98 hhcurveto
-          -127 -41 -16 -89 -95 hvcurveto
-          431 -85 rmoveto
-          67 -67 12 -79 -44 -70 -19 -32 -19 16 -29 73 -31 80 -26 15 -63 -6 rrcurveto
-          -98 -13 -51 -76 25 -101 26 -95 127 -73 98 28 149 38 73 89 16 162 19 146 0 3 41 -73 57 -102 -3 -88 -57 -83 -42 -60 0 -10 42 -15 28 -10 35 19 22 35 83 133 63 -76 -44 -177 rrcurveto
-          -64 -19 -19 -6 -229 hhcurveto
-          -323 -105 22 98 -95 hvcurveto
-          -57 54 -22 60 83 vvcurveto
-          234 260 140 152 -152 vhcurveto
-          371 -244 rmoveto
-          -13 -10 -9 10 22 vvcurveto
-          22 9 10 13 -10 vhcurveto
-          10 -13 0 -19 -10 -12 rrcurveto
-          479 -254 rmoveto
-          19 -6 38 0 22 6 rrcurveto
-          10 19 -16 6 -44 hhcurveto
-          -44 -16 -6 -10 22 hvcurveto
-          endchar
+        <CharString name="uniE002" raw="1">
+          1c0788f7 551c04c7 152f3972 5881fb03
+          7bfb45d4 fb33f729 290848ee b785f807
+          1bf82791 8bd79e1f b4f73ff7 a8f729f7
+          334fb47b 8e7f6b64 594cbd8e e4cbeacd
+          8ef7792c e05cb46e 9565716f 78716585
+          69084881 525f391b 6b396e68 421ffb10
+          4f828b64 c108e049 9bbbea1b cab1a4d4
+          b51feabd 88c8521b 5842285f 9b1f6b98
+          7e7b5c1b 656e989e 9b65a45b 951f5998
+          25b43cb4 08be2f22 a4291bfb 13627b32
+          2c1ff843 3615ce48 973c5f45 786b789b
+          6ed46cdb 719a4c85 08297e58 3fa426a5
+          2cf71342 eda7f729 b1d4e49b f7369ef7
+          268b8eb4 42c42588 33523861 4f8b81b5
+          7ca781ae 9ea1aede f719ca3f 5ffb4508
+          4b787885 fb791bfb d722a1ed 2c1f52c1
+          75c7de1a f77ef798 f720f72c fb2c1ef8
+          07fb8815 7e818295 a11aa194 9598811e
+          957e8b78 817f08f8 73fb9215 9e85b18b
+          a1910895 9e7b915f 1b5f7b85 81a11f0e
         </CharString>
-        <CharString name="uniE003">
-          1928 103 1231 rmoveto
-          6 -78 19 -28 46 -6 62 -9 3 -19 -6 -173 -6 -182 -7 -9 -77 -10 -93 -12 -12 -68 74 -105 rrcurveto
-          40 -59 28 -9 78 18 55 10 62 24 22 16 24 21 59 0 96 -27 198 -56 331 6 191 65 164 53 3 0 133 -68 139 -68 90 -7 22 62 6 22 -50 22 -74 12 rrcurveto
-          -148 25 -158 145 108 vvcurveto
-          124 43 -6 65 -136 vhcurveto
-          40 -90 62 -65 78 -40 rrcurveto
-          102 -53 18 -3 25 40 22 37 -19 19 -96 31 -111 37 -6 9 27 71 rrcurveto
-          16 44 12 80 59 vvcurveto
-          83 13 22 55 9 vhcurveto
-          37 6 38 22 6 25 15 43 -43 -3 -133 -53 -43 -18 -13 6 13 31 6 25 52 21 53 7 rrcurveto
-          62 6 37 21 28 vvcurveto
-          59 -152 -3 -89 -59 vhcurveto
-          -59 -43 -25 0 -145 43 -201 59 -445 3 -192 -59 -120 -37 -31 0 -47 37 rrcurveto
-          22 -31 -71 21 -52 hhcurveto
-          -96 -6 -6 -92 9 hvcurveto
-          176 -25 rmoveto
-          -16 25 9 -15 -18 hhcurveto
-          -16 -37 15 16 -25 hvcurveto
-          15 -24 -7 16 16 hhcurveto
-          18 34 -16 -15 25 hvcurveto
-          1116 -31 rmoveto
-          136 -71 78 -93 -90 vvcurveto
-          -46 -13 -40 -18 -16 -15 25 30 vhcurveto
-          -3 109 -105 86 -183 44 -192 46 -355 -9 -84 -53 -40 -25 40 -6 149 9 rrcurveto
-          111 10 167 -3 93 -13 145 -15 31 -16 34 -74 22 -46 12 -65 -12 -31 -25 -87 -247 -49 -276 22 -265 21 -53 43 28 180 rrcurveto
-          86 15 -6 28 -34 hhcurveto
-          -56 -77 -74 -80 -25 hvcurveto
-          -27 -87 -59 9 25 87 37 120 148 115 161 31 198 37 463 -16 93 -49 rrcurveto
-          -909 -359 rmoveto
-          -18 -111 -40 -56 -109 -55 -123 -68 -25 31 117 77 90 62 28 43 15 96 13 68 21 46 16 -9 18 -12 7 -56 -10 -56 rrcurveto
-          844 -188 rmoveto
-          -47 -62 -80 -9 -266 hhcurveto
-          -201 -142 12 22 -22 hvcurveto
-          -24 25 65 6 213 -9 158 -10 179 7 59 18 167 50 40 -7 -84 -58 rrcurveto
-          endchar
+        <CharString name="uniE003" raw="1">
+          1c0788f2 1c04cf15 913d9e6f b985c982
+          8e7885fb 4185fb4a 84823e81 2e7f7f47
+          d52208b3 50a782d9 9dc295c9 a3a19ba3
+          a0c68beb 70f75a53 f7df91f7 53ccf738
+          c08e8bf7 1947f71f 47e584a1 c991a159
+          a1419708 fb28a4fb 32f725f7 001af710
+          b685ccfb 1c1eb331 c94ad963 08f1569d
+          88a4b3a1 b0789e2b aafb03b0 8594a6d2
+          089bb797 dbc61ade 98a1c294 1eb091b1
+          a191a49a b66088fb 19566079 7e9198aa
+          91a4bfa0 c09208c9 91b0a0a7 1ac6fb2c
+          8832501e 5060728b fb25b6fb 5dc6fc51
+          8efb5450 fb0c666c 8b5cb008 a16c44a0
+          571b2b85 852f941f f7447215 7ba4947c
+          791b7b66 9a9b721f 9a73849b 9b1b9dad
+          7b7ca41f faf06c15 f71c44d9 2e311a5d
+          7e63797b 7ca4a91e 88f70122 e1fb4bb7
+          fb54b9fb f7823756 6372b385 f7299408
+          f70395f7 3b88e87e f7257caa 7bad41a1
+          5d974a7f 6c7234fb 8b5afba8 a1fb9da0
+          56b6a7f7 4808e19a 85a7691b 533e413b
+          721f7034 5094a4e2 b0f70cf7 28f707f7
+          35aaf75a b0f8637b e85a08fe 21fbfb15
+          79fb0363 53fb0154 fb0f4772 aaf709d8
+          e5c9a7b6 9aeb98cf a0b99b82 9d7f9253
+          815308f9 e0fb5015 5c4d3b82 fb9e1bfb
+          5dfb2297 a1751f73 a4cc91f7 6982f732
+          81f74792 c69df73b bdb38437 51080e
         </CharString>
-        <CharString name="uniE004">
-          1928 130 1747 rmoveto
-          -50 -31 -25 -112 12 -150 13 -193 50 -82 218 -162 175 -131 131 -56 87 19 rrcurveto
-          87 25 38 -25 -63 vvcurveto
-          -162 -300 -299 -268 -106 vhcurveto
-          -187 -75 -56 -50 50 -50 168 -169 593 400 125 368 43 137 88 100 118 50 rrcurveto
-          181 75 443 436 100 vvcurveto
-          25 -25 56 -31 50 vhcurveto
-          -44 63 -37 -38 -88 -174 -156 -337 -262 -144 -399 31 rrcurveto
-          -200 13 -174 56 -81 69 -150 131 -19 162 137 -50 rrcurveto
-          63 -25 31 25 69 vvcurveto
-          87 19 6 75 -62 vhcurveto
-          68 -56 6 -44 -43 -56 -50 -63 37 -25 163 -31 330 -62 568 324 -156 163 -75 74 -69 -43 -93 -181 -112 -212 -125 -25 -119 162 -193 268 -337 125 -193 -125 rrcurveto
-          93 -1235 rmoveto
-          -75 -75 31 -62 94 31 rrcurveto
-          50 25 44 37 31 vvcurveto
-          69 -88 6 -56 -62 vhcurveto
-          endchar
+        <CharString name="uniE004" raw="1">
+          1c0788f7 161c06d3 15596c72 fb0497fb
+          2a98fb55 bd39f76e fb36f743 fb17f717
+          53e29e08 e2a4b172 4c1afb36 fbc0fbbf
+          fba0211e fb4f4053 59bd59f7 3cfb3df8
+          e5f824f7 11f804b6 f71de3ef f70abd08
+          f749d6f8 4ff848ef 1aa472c3 6cbd1e5f
+          ca666533 fb42fb30 fbe5fb9a fb24fc23
+          aa08fb5c 98fb42c3 3ad0fb2a f71778f7
+          36f71d59 08ca72aa a4d01ae2 9e91d64d
+          1ecf5391 5f605359 4cb072f7 376cf7de
+          4df8ccf7 d8fb30f7 3740d546 602efb49
+          fb04fb68 fb1172fb 0bf736fb 55f7a0fb
+          e5f711fb 55fb1108 e81cfb2d 154040aa
+          4de9aa08 bda4b7b0 aa1ad033 91534d1e
+          0e   
         </CharString>
-        <CharString name="uniE005">
-          1928 69 1283 rmoveto
-          -16 -46 22 -43 80 -77 101 -98 9 -3 46 52 rrcurveto
-          67 61 0 28 -58 hhcurveto
-          -24 -22 25 30 126 -166 52 -33 -113 hvcurveto
-          813 43 rmoveto
-          -181 -19 -203 -61 56 -19 73 -27 -313 -230 -77 24 rrcurveto
-          -39 12 -25 -24 -40 -95 -67 -166 6 -129 73 -73 80 -80 37 3 43 92 24 55 28 19 31 -13 101 -40 141 -12 19 31 21 37 -46 15 -187 31 -68 9 -76 21 -22 13 -64 39 49 86 104 40 rrcurveto
-          52 19 40 33 19 vvcurveto
-          61 160 46 224 10 vhcurveto
-          123 3 6 -206 rlineto
-          9 -221 -37 -49 -61 147 -22 46 -43 71 -30 43 rrcurveto
-          -59 77 22 -77 rlineto
-          12 -43 31 -58 24 -28 71 -80 -55 -55 -80 70 -104 96 -129 73 -40 -15 -19 -6 46 -49 74 -56 rrcurveto
-          77 -55 67 -73 9 -37 16 -56 27 -15 126 -6 187 -15 378 64 64 55 43 37 16 -9 46 -77 rrcurveto
-          98 -169 135 68 221 vvcurveto
-          147 -129 316 -18 -98 vhcurveto
-          -31 -6 -10 -24 -9 hhcurveto
-          -6 -68 49 58 -76 hvcurveto
-          -77 59 -110 55 -59 12 -129 22 -43 49 102 6 58 3 -3 6 -77 18 -98 25 -55 3 -169 -18 rrcurveto
-          -193 -92 rmoveto
-          -13 -10 -18 0 -12 10 rrcurveto
-          12 -10 10 9 21 hhcurveto
-          22 9 -9 -12 -9 hvcurveto
-          531 -240 rmoveto
-          -43 -13 -34 -15 -15 -37 -67 -86 -31 vhcurveto
-          -83 -31 -37 -70 -12 hhcurveto
-          -12 -12 104 126 hvcurveto
-          230 107 vlineto
-          95 13 -9 -68 hvcurveto
-          224 12 rmoveto
-          36 -21 37 -18 6 -7 rrcurveto
-          -21 22 -120 -114 -43 hhcurveto
-          -21 -19 -12 -15 -37 -181 -132 -21 18 hvcurveto
-          -6 10 18 67 34 74 30 73 34 86 9 31 22 61 67 7 96 -50 rrcurveto
-          285 -196 rmoveto
-          28 -43 18 -40 -6 -6 -34 -28 -463 -85 -16 21 -12 9 6 19 22 6 21 6 74 55 73 55 74 59 83 46 28 0 30 3 46 -34 28 -43 rrcurveto
-          -1522 -215 rmoveto
-          -9 -6 -6 -10 -9 -6 6 9 9 6 7 9 10 6 -7 -9 vhcurveto
-          1556 -6 rmoveto
-          -13 -9 -18 0 -12 9 rrcurveto
-          12 -9 9 10 21 hhcurveto
-          22 9 -10 -12 -9 hvcurveto
-          -98 697 rmoveto
-          -28 -86 46 -46 92 15 rrcurveto
-          55 6 19 22 58 vvcurveto
-          61 -19 19 -64 6 vhcurveto
-          -62 6 -24 -12 -15 -49 rrcurveto
-          -1265 -114 rmoveto
-          12 -9 19 0 12 9 rrcurveto
-          12 9 -9 10 -21 hhcurveto
-          -22 -9 -10 -12 9 hvcurveto
-          endchar
+        <CharString name="uniE005" raw="1">
+          1c0788d0 1c050315 7b5da160 db3ef029
+          9488b9bf 08cec88b a7511b73 75a4a9f7
+          12fb3abf 6afb051f f9c1b615 fb4978fb
+          5f4ec378 d470fbcd fb7a3ea3 08649772
+          73632c48 fb3a91fb 15d442db 3bb08eb6
+          e7a3c2a7 9eaa7ef0 63f7217f 9eaaa0b0
+          5d9afb4f aa47943f a075984b b2bce1f3
+          b308bf9e b3ac9e1a c8f734b9 f774951e
+          f70f8e91 fb620594 fb71665a 4ef72775
+          b960d26d b60850d8 a13e0597 60aa51a3
+          6fd23b54 543bd123 ebfb15d4 637c7885
+          b95ad553 08d854ce 4294669b 53a67cf7
+          1285f74f 7cf80ecb cbc2b6b0 9b82b93e
+          08edfb3d f71bcff7 711af727 fb15f7d0
+          79291e6c 85817382 1b8547bc c53f1f3e
+          c6fb02c2 5097fb15 a160bcf1 91c58e88
+          913e9d29 a4548efb 3d7908fb 552f157e
+          81798b7f 95089781 9594a01b a194827f
+          821ff8a7 fb841560 7e697c7c 6648356c
+          1e386c66 457f1b7f 7ff3f712 1ff77af6
+          07ea9882 471ff774 9715af76 b0799184
+          0876a1fb 0cfb0660 1b76787f 7c66fb49
+          fb18769d 1f85959d ceadd5a9 d4ade194
+          aaa1c8ce 92eb5908 f7b1fb58 15a7609d
+          63858569 6ffc6336 7ba07f94 919ea191
+          a091d5c2 d4c2d5c6 deb9a78b a98eb969
+          a760081c fa0efb6b 15828585 81828591
+          94949192 94959184 821e1c06 1485157e
+          82798b7f 94089782 9495a01b a194817f
+          821f29f9 4d156f35 b95de79a 08c2919e
+          a1c51ac8 789e4b91 1e4d9173 7f7c5a08
+          1cfb0ffb 06159782 9e8b9794 08979482
+          95761b75 82817f94 1f0e 
         </CharString>
-        <CharString name="uniE006">
-          1928 564 1762 rmoveto
-          -51 -38 -138 -13 -119 19 -201 38 -7 0 76 -138 56 -107 0 -76 -50 -113 rrcurveto
-          -88 -195 0 -597 88 -88 50 -50 -6 -57 -57 -94 -69 -101 0 -44 63 -63 57 -56 37 0 57 56 44 44 126 13 169 -25 258 -32 6 0 44 208 38 157 -19 63 -81 63 rrcurveto
-          -227 169 -169 -264 226 -169 100 -82 0 0 -125 -6 -308 0 -76 408 277 220 195 151 81 -12 88 -189 82 -182 138 0 -50 188 -31 120 6 6 94 -75 95 -76 0 -25 -82 -163 rrcurveto
-          -50 -95 -44 -151 -81 vvcurveto
-          -176 163 -95 126 107 vhcurveto
-          63 51 6 50 -50 94 -114 208 107 0 120 -214 rrcurveto
-          113 -201 220 -69 163 vvcurveto
-          50 -57 82 -69 50 vhcurveto
-          -132 88 132 38 145 38 31 226 -138 50 rlinecurve
-          -50 19 -95 0 -75 -19 -82 -19 -63 19 -25 63 -19 50 -88 63 -81 19 -126 32 -32 44 19 138 rrcurveto
-          38 346 641 75 -346 vvcurveto
-          -125 -6 0 -94 94 vhcurveto
-          -95 94 -19 0 -94 -88 -75 -82 -7 -44 51 -88 100 -157 132 0 164 151 100 94 32 76 -32 100 rrcurveto
-          -25 70 -12 138 94 vvcurveto
-          151 6 -19 19 -182 hhcurveto
-          -113 -264 13 25 -208 hvcurveto
-          -220 19 -195 -7 -56 -37 rrcurveto
-          251 -585 rmoveto
-          -32 -44 -18 -50 -63 -31 62 107 164 6 0 88 -120 vhcurveto
-          50 -63 44 -75 -25 vvcurveto
-          692 -648 rmoveto
-          -18 -13 -13 -19 -19 -12 13 18 19 12 13 19 19 13 -13 -19 vhcurveto
-          endchar
+        <CharString name="uniE006" raw="1">
+          1c0788f8 c81c06e2 155865fb 1e7efb0b
+          9efb5db1 848bd7fb 1ec3208b 3f59fb05
+          0833fb57 8bfce9e3 33bd5985 52522d46
+          268b5fca 4cc453b0 8bc4c3b7 b7f71298
+          f73d72f7 966b918b b7f764b1 f73178ca
+          3aca08fb 77f73dfb 3dfb9cf7 76fb3def
+          398b8bfb 1185fbc8 8b3ff82c f7a9f770
+          f757f72b dc7fe3fb 51ddfb4a f71e8b59
+          f7506cf7 0c9191e9 40ea3f8b 7239fb37
+          08592c5f fb2b3a1a fb44f737 2cf712f6
+          1ecabe91 bd59e9fb 06f764f6 8bf70cfb
+          6a08f705 fb5df770 46f7371a bd52dd46
+          bd1efb18 e3f718b1 f725b1aa f776fb1e
+          bd19599e 2c8b4078 39784c9e 72ca78bd
+          33ca3a9e fb12ab6b b79ef71e 08b1f7ee
+          f915d6fb ee1afb11 858b2de9 1e2ce978
+          8b2d3340 39845fbe 33effb31 f7188bf7
+          38f72bef e9abd76b ef0872d1 7ff71ee9
+          1af72b91 789efb4a 1bfb05fb 9c98a4fb
+          641ffb70 9efb5784 536608f7 8ffcdd15
+          6b5f7959 4c6cc9f6 f738918b e3fb0c1e
+          bd4cb740 721af948 fd1c1579 7e7e7878
+          7f989d9e 97989e9e 987e781e 0e
         </CharString>
-        <CharString name="uniE007">
-          1917 91 1754 rmoveto
-          -18 -47 28 -208 31 -49 9 -13 41 9 40 28 71 47 7 -3 118 -106 rrcurveto
-          115 -105 74 -32 53 vvcurveto
-          16 -49 56 -63 53 vhcurveto
-          -62 56 -43 65 6 28 19 105 68 -27 65 -143 75 -159 34 -16 -56 153 rrcurveto
-          -31 81 0 34 31 50 56 87 -31 28 -134 -22 -96 -16 -25 -18 -25 -87 -28 -106 -12 -9 -65 43 -32 19 0 12 41 34 59 50 0 62 -62 25 -81 31 -56 -9 -19 -50 rrcurveto
-          721 -47 rmoveto
-          -121 -37 -18 -40 43 -128 47 -140 15 -12 134 -6 65 -3 84 -6 44 -10 43 -6 44 -9 15 -3 rrcurveto
-          13 9 -32 -37 -40 -19 -22 -34 6 hvcurveto
-          -96 10 -10 -10 38 -68 28 -53 28 -9 99 9 rrcurveto
-          65 6 56 -3 -12 vvcurveto
-          -50 -99 -47 -78 16 vhcurveto
-          -74 15 6 -3 90 -43 149 -65 302 31 99 93 96 90 3 193 -96 65 rrcurveto
-          -118 84 -143 -134 78 -124 18 -31 10 -41 -10 -15 -34 -53 -102 19 -35 65 -21 43 -31 16 -38 -12 -46 -13 -7 9 10 60 15 77 -59 69 -90 12 -34 6 -34 53 -25 103 -22 84 -18 77 -4 16 rrcurveto
-          28 -115 -3 -115 -35 vhcurveto
-          59 -208 rmoveto
-          -65 13 -3 -37 -22 hhcurveto
-          -19 -15 25 31 31 -16 40 -18 19 hvcurveto
-          -19 18 -6 35 12 18 31 50 38 -47 24 -118 rrcurveto
-          109 90 rmoveto
-          -31 16 -40 18 -19 vhcurveto
-          22 -22 0 -18 -18 -13 -19 -9 -37 34 -25 53 rrcurveto
-          121 -62 0 0 59 hhcurveto
-          24 22 -25 -31 hvcurveto
-          -910 -251 rmoveto
-          -10 -35 3 -34 10 -9 rrcurveto
-          31 -31 99 12 34 vvcurveto
-          25 41 3 77 -15 vhcurveto
-          150 -28 -53 53 -171 46 -165 47 6 0 -18 -68 rrcurveto
-          599 12 rmoveto
-          -25 13 -22 19 15 6 22 25 -9 vhcurveto
-          25 -12 -13 22 -6 hhcurveto
-          -6 -7 -22 -25 hvcurveto
-          -112 vmoveto
-          -22 -34 -6 -62 13 vhcurveto
-          -96 18 22 -124 rlineto
-          -84 15 -6 -40 -22 hhcurveto
-          -28 0 -16 -50 25 hvcurveto
-          31 -56 -3 -6 -47 10 -40 6 -16 34 -3 90 0 96 -15 32 -56 24 -112 50 -47 -71 19 -196 19 -165 rcurveline
-          164 hlineto
-          143 25 -9 -50 -84 81 -53 90 22 hvcurveto
-          90 22 10 -22 -75 -81 -53 -59 3 -3 72 -56 56 -43 12 -25 -25 -25 -25 -25 -31 0 -59 28 -65 28 -28 0 -37 -31 rrcurveto
-          -66 -53 7 -143 68 -62 71 -65 131 -3 53 62 rrcurveto
-          40 34 -9 6 -66 hhcurveto
-          -118 -59 31 66 71 50 6 25 -68 hvcurveto
-          15 -37 28 -10 69 16 rrcurveto
-          62 9 31 -6 -22 vvcurveto
-          -25 9 -3 22 22 vhcurveto
-          47 47 28 413 -38 68 -31 53 -3 0 -3 -77 rrcurveto
-          -119 -31 -62 -53 -37 -3 10 34 31 vhcurveto
-          19 25 15 62 -3 46 -12 184 12 40 71 10 103 15 6 143 -99 100 rrcurveto
-          43 -44 -62 34 -37 hhcurveto
-          -34 -28 16 15 19 -13 12 -18 -16 -16 -15 -19 hvcurveto
-          -112 vmoveto
-          -31 16 -46 16 -25 vhcurveto
-          21 -38 10 4 21 59 rrcurveto
-          28 71 69 -65 77 -75 -12 -40 -109 -41 rlinecurve
-          -56 -21 -18 -31 -72 vvcurveto
-          -62 -16 -31 -31 -68 -25 84 62 49 vhcurveto
-          38 47 0 3 -53 -19 -81 -31 -31 59 37 118 16 53 19 62 9 22 rrcurveto
-          15 56 59 -10 -62 vvcurveto
-          -326 -146 rmoveto
-          -46 -9 -47 -13 -6 vhcurveto
-          -12 -10 -12 22 34 vvcurveto
-          31 -10 53 -12 31 vhcurveto
-          -13 35 7 12 28 -9 21 -7 22 -46 3 -47 rrcurveto
-          665 246 rmoveto
-          -34 -31 53 -150 50 -15 34 -12 3 6 -31 34 -19 25 -22 53 -6 37 -3 40 -15 25 -10 -12 rrcurveto
-          endchar
+        <CharString name="uniE007" raw="1">
+          1c077de6 1c06da15 795ca7fb 64aa5a94
+          7eb494b3 a7d2ba92 88f70a21 08f70722
+          d56bc01a 9b5ac34c c01e4dc3 60cc91a7
+          9ef4cf70 ccfb23d6 fb33ad7b 53f72d08
+          6cdc8bad aabdc3e2 6ca7fb1a 752b7b72
+          7972346f 217f824a b66b9e8b 97b4adc6
+          bd8bc94d a43aaa53 82785908 f9655c15
+          fb0d6679 63b6fb14 bafb209a 7ff71a85
+          cc88df85 b781b685 b7829a88 0898946b
+          66637875 69911f2b 958181b1 47a756a7
+          82ee9408 cc91c388 7f1a5928 5c3d9b1e
+          419a9188 e560f729 4af7c2aa eee8ebe5
+          8ef7552b cc08fb0a dffb23fb 1ad9fb10
+          9d6c9562 817c6956 259e68cc 76b66c9b
+          657f5d7e 849495c7 9ad850d0 31976991
+          69c072f2 75df79d8 879b08a7 fb0788fb
+          07681ec6 fb64154a 98886675 1b787ca4
+          aaaa7bb3 799e1f78 9d85ae97 9daabdb1
+          5ca3fb0a 08f701e5 156c9b63 9d781ea1
+          758b7979 7e788266 ad72c008 f70d4d8b
+          8bc61ba3 a1726c1f fe22fb8f 1581688e
+          69958208 aa6cee97 ad1aa4b4 8ed87c1e
+          f72a6f56 c0fb3fb9 fb39ba91 8b794708
+          f8eb9715 7298759e 9a91a1a4 821ea47f
+          7ea1851b 85847572 1ffb0404 7569854d
+          981e2b9d a1fb1005 379a8563 751b6f8b
+          7b59a41f aa538885 5c956391 7bad88e5
+          8beb7cab 53a3fb04 bd5c449e fb589efb
+          3918f738 06f723a4 825937dc 56e5a11f
+          e5a19575 403a5650 8e88d353 c3609772
+          72727272 6c8b50a7 4aa76f8b 666c0849
+          5692fb23 cf4dd24a f71788c0 c908b3ad
+          8291491b fb0a50aa cdd2bd91 a4471f9a
+          66a781d0 9b08c994 aa85751a 729488a1
+          a11ebaba a7f83165 cf6cc088 8b883e08
+          fb0b6c4d 56668895 adaa1e9e a49ac988
+          b97ff74c 97b3d295 f29a91f7 2328ef08
+          b65f4dad 661b696f 9b9a9e7e 97797b7b
+          7c781ffb 04046c9b 5d9b721e a065958f
+          a0c608a7 d2d04ad8 407f63fb 01621953
+          76796c43 1a4d7b6c 6c4772df c9bc1eb1
+          ba8b8e56 783a6c6c c6b0f70a 9bc09ec9
+          94a1089a c3c6814d 1afbdafb 26155d82
+          5c7e851e 7f817fa1 ad1aaa81 c07faa1e
+          7eae9297 a782a084 a15d8e5c 08f92df7
+          8a15696c c0fb2abd 7cad7f8e 916cad78
+          a475c085 b088b37c a4817f08 0e
         </CharString>
-        <CharString name="uniE008">
-          1928 886 1228 rmoveto
-          -37 -37 -57 -34 -34 -6 -39 -5 -20 -20 6 -31 5 -31 -25 -20 -65 -14 rrcurveto
-          -105 -23 -31 -34 -88 vvcurveto
-          -36 22 -31 34 -9 vhcurveto
-          88 -23 -20 -50 -113 -49 rrcurveto
-          -116 -48 -79 14 25 66 9 22 -6 51 -14 40 -37 96 -110 0 -62 -99 -29 -40 -17 -53 6 -26 9 -37 14 12 31 62 45 93 102 23 14 -79 rrcurveto
-          -34 6 -14 -17 -40 hhcurveto
-          -71 -20 -31 -54 32 hvcurveto
-          -31 19 71 -12 193 hhcurveto
-          138 116 9 11 12 -22 11 -26 -31 -9 8 14 20 hvcurveto
-          57 37 37 99 -17 68 rrcurveto
-          -17 65 -51 -68 rlineto
-          -45 -56 -12 -6 -25 37 -48 73 28 54 90 -5 108 -9 25 -45 -17 -153 rrcurveto
-          -14 -127 43 99 rlineto
-          22 53 15 68 -9 26 -6 28 6 31 14 9 rrcurveto
-          14 8 12 -11 -20 vvcurveto
-          -23 17 -50 19 -43 vhcurveto
-          -54 23 31 -22 51 hhcurveto
-          71 3 -77 56 rlineto
-          -45 31 -34 48 29 vvcurveto
-          25 -20 48 -22 31 vhcurveto
-          -62 82 11 26 79 -51 40 -26 45 -14 14 9 40 25 -6 -45 -48 -62 rrcurveto
-          -57 -42 8 -45 59 hhcurveto
-          20 29 48 57 14 hvcurveto
-          17 67 28 43 31 6 48 8 0 -3 -54 -54 rrcurveto
-          -34 -33 -25 -57 -40 vvcurveto
-          -87 23 -3 34 85 vhcurveto
-          22 56 3 -5 3 -88 rrcurveto
-          3 -99 37 85 rlineto
-          53 124 60 43 70 -40 68 -34 9 -51 -51 -51 rrcurveto
-          -22 -23 0 -12 20 hhcurveto
-          17 28 20 23 20 hvcurveto
-          60 73 -66 99 -121 23 -79 17 -17 11 22 29 rrcurveto
-          45 37 -25 28 -74 hhcurveto
-          -28 -51 31 40 -31 hvcurveto
-          -68 88 -65 0 -82 -88 rrcurveto
-          150 -71 rmoveto
-          -14 -9 -28 -14 -23 hhcurveto
-          -22 -17 14 14 17 25 11 34 31 17 -11 -17 -8 hvcurveto
-          175 -189 rmoveto
-          -11 -9 -9 9 19 vvcurveto
-          20 9 9 11 -9 vhcurveto
-          9 -11 0 -17 -9 -11 rrcurveto
-          42 -176 rmoveto
-          9 -88 -6 -17 -28 23 rrcurveto
-          -28 23 -9 -6 -31 vvcurveto
-          -62 65 -43 80 17 vhcurveto
-          53 14 6 -2 -34 -26 rrcurveto
-          -54 -74 94 -34 223 hhcurveto
-          147 66 12 31 25 hvcurveto
-          45 54 -31 42 -48 -48 rrcurveto
-          -20 -20 -34 -14 -22 hhcurveto
-          -31 5 17 40 51 hvcurveto
-          71 53 -79 29 rlineto
-          -43 17 -34 31 22 vvcurveto
-          46 96 42 46 -28 vhcurveto
-          14 -9 14 6 17 vvcurveto
-          56 -88 9 -56 -54 vhcurveto
-          -40 -37 -14 -39 6 -54 rrcurveto
-          -71 11 -6 -8 -73 hhcurveto
-          -119 -68 45 110 -48 hvcurveto
-          -54 136 -54 -8 14 -139 rrcurveto
-          -169 -116 rmoveto
-          11 -34 -17 -11 -62 -6 -48 -3 -57 12 -20 17 -56 45 -23 -31 37 -68 37 -71 59 -22 102 19 96 20 34 85 -65 54 -37 31 -5 0 14 -37 rrcurveto
-          -886 -122 rmoveto
-          -34 26 56 -14 102 hhcurveto
-          79 85 14 15 23 hvcurveto
-          19 31 -40 9 -124 hhcurveto
-          -96 -102 8 12 -29 hvcurveto
-          -45 17 0 -3 34 -43 rrcurveto
-          endchar
+        <CharString name="uniE008" raw="1">
+          1c0788fa 0a1c04cc 15666652 69698564
+          86777791 6c906c72 774a7d08 22746c69
+          331a67a1 6cad821e e3747759 fb055a08
+          fb085b3c 99a4cd94 a185be7d b366ebfb
+          028b4d28 6e637a56 91719466 9997aac9
+          b8e8f1a2 993c0869 917d7a63 1b44776c
+          55ab1f6c 9ed27ff7 551bf71e f7089496
+          97759671 6c829399 9f1fc4b0 b0ee7acf
+          087acc58 47055e53 7f8572b0 5bd4a7c1
+          e586f700 82a45e7a fb2d087d fb13b6ee
+          05a1c09a cf82a585 a791aa99 94089993
+          9780771a 749c599e 601e55a2 aa75be1b
+          d28e3ec3 055eaa69 bba81aa4 77bb75aa
+          1e4ddd96 a5da58b3 71b87d99 94b3a485
+          5e5b4d08 5261935e c61b9fa8 bbc4991f
+          9ccea7b6 aa91bb93 8b885555 08696a72
+          52631a34 a288ade0 1ea1c38e 868e3308
+          8e28b0e0 05c0f710 c7b6d163 cf699458
+          58580875 748b7f9f 1b9ca79f a29f1fc7
+          d449eefb 0da23c9c 7a96a1a8 08b8b072
+          a7411b6f 58aab36c 1f47e34a 8b393308
+          f72a4415 7d826f7d 741b757a 99999ca4
+          96adaa9c 807a831f f743fb51 15808282
+          949e1a9f 94949682 1e94808b 7a828008
+          b5fb4415 9433857a 6fa2086f a282856c
+          1a4dcc60 db9c1ec0 99918969 71085541
+          e969f773 1bf727cd 97aaa41f b8c16cb5
+          5b5b0877 77697d75 1b6c909c b3be1fd2
+          c03ca805 609c69aa a11ab9eb b5b96f1e
+          99829991 9c1ac333 9453551e 63667d64
+          91550844 96858342 1bfb0b47 b8f7025b
+          1f55f71c 558399fb 1f08fb3d fb081596
+          697a804d 855b8852 97779c53 b8746cb0
+          47b044c6 75f19eeb 9fade04a c166aa86
+          8b996608 fe0afb0e 1569a5c3 7df11bda
+          e0999aa2 1f9eaa63 94fb101b 2b259397
+          6e1f5e9c 8b88ad60 080e 
         </CharString>
-        <CharString name="uniE009">
-          1928 133 1025 rmoveto
-          -17 -15 -22 -14 -13 hhcurveto
-          -14 -6 -22 -52 1 hvcurveto
-          -64 8 -16 39 -33 vhcurveto
-          52 -41 103 -12 11 33 5 12 -17 6 -41 2 rrcurveto
-          -59 3 54 10 rlineto
-          46 7 11 10 3 36 6 47 -6 3 -44 -27 -23 -15 -11 1 -25 22 -43 39 -12 -6 11 -56 6 -32 -2 -14 -9 10 rrcurveto
-          26 -24 -12 60 17 hhcurveto
-          10 7 11 12 33 60 27 52 -11 hvcurveto
-          48 -9 10 12 -32 31 -29 30 -69 -8 -32 -34 rrcurveto
-          326 14 rmoveto
-          -67 -12 -79 -43 -23 vvcurveto
-          -21 18 3 30 27 vhcurveto
-          14 13 47 17 42 6 100 17 935 -7 61 -19 28 -8 20 -17 2 -19 rrcurveto
-          3 -16 -3 -5 -5 11 -14 30 -34 -8 -10 -34 -9 -35 -5 0 -776 -3 -276 0 -28 2 -30 28 -28 25 -8 2 -11 -19 -25 -39 8 -36 36 -25 rrcurveto
-          -22 30 83 -4 467 hhcurveto
-          315 245 7 9 23 hvcurveto
-          22 8 19 17 13 vvcurveto
-          12 6 16 10 5 vhcurveto
-          22 12 -21 -53 -30 -33 rrcurveto
-          -17 -14 -31 -11 -36 hhcurveto
-          -83 -74 -17 -19 -24 221 25 30 27 hvcurveto
-          33 30 28 0 39 -30 41 -31 47 3 44 34 rrcurveto
-          39 35 2 11 -22 59 -16 41 -1 0 -30 -27 -30 -26 -5 -2 -51 25 rrcurveto
-          -30 14 -25 24 12 vvcurveto
-          33 75 27 63 -11 vhcurveto
-          45 -6 5 1 -16 19 -22 27 -67 3 -61 -22 -32 -13 -29 2 -54 17 -58 19 -111 5 -389 -2 -268 -1 -248 -7 -36 -6 rrcurveto
-          1292 -218 rmoveto
-          14 25 11 16 16 hvcurveto
-          34 30 22 -15 -28 -34 rrcurveto
-          -39 -47 -133 28 57 vvcurveto
-          9 14 -6 17 -18 vhcurveto
-          -17 17 27 -14 14 hhcurveto
-          -1442 44 rmoveto
-          -41 -11 53 -66 44 hhcurveto
-          39 -4 24 30 -46 hvcurveto
-          -22 14 -17 25 17 vvcurveto
-          42 -25 -3 -11 -42 vhcurveto
-          197 -96 rmoveto
-          -3 -6 6 -8 11 -4 rrcurveto
-          41 -16 756 16 15 vvcurveto
-          19 -798 3 -13 -19 vhcurveto
-          endchar
+        <CharString name="uniE009" raw="1">
+          1c0788f7 19fa9515 7a7c757d 7e1b7d85
+          75578c1f 4b937bb2 6a1ebf62 f27f96ac
+          90977a91 628d0850 8ec19505 b9929695
+          8eaf91ba 858e5f70 747c808c 72a160b2
+          7f859653 916b897d 829508a5 737fc79c
+          1b959296 97acc7a6 bf801fbb 8295976b
+          aa6ea946 836b6908 f7da9915 487f3c60
+          741a769d 8ea9a61e 9998ba9c b591ef9c
+          fa3b84c8 78a7839f 7a8d7808 8e7b8886
+          86967da9 69838169 8268868b fd9c88fb
+          a88b6f8d 6da76fa4 838d8078 72649367
+          af720875 a9de87f8 671bf7cf f7899294
+          a21fa193 9e9c981a 97919b95 901ea197
+          76566d6a 087a7d6c 80671b38 417a7873
+          f771a4a9 a61faca9 a78bb26d b46cba8e
+          b7ad08b2 ae8d9675 c67bb48a 8b6d706d
+          71868958 a4086d99 72a3971a acd6a6ca
+          801eb885 908c7b9e 75a6488e 4e756b7e
+          6e8d559c 519efb03 90fc1989 fba08afb
+          8c846785 081c050c fb6e1599 a4969b9b
+          1fada9a1 7c6f6908 645cfb19 a7c41a94
+          99859c79 1e7a9ca6 7d991b1c fa5eb715
+          6280c049 b71bb287 a3a95d1f 75997aa4
+          9c1ab572 8880611e f7592b15 88859183
+          968708b4 7bf9889b 9a1a9efd b28e7e78
+          1e0e   
         </CharString>
-        <CharString name="uniE00A">
-          1889 463 1401 rmoveto
-          -219 -212 -180 -225 -58 vvcurveto
-          -135 771 -771 135 58 225 186 232 219 vhcurveto
-          366 379 26 45 -71 135 rrcurveto
-          212 -115 -624 611 -109 hhcurveto
-          -45 -225 -180 -219 -212 hvcurveto
-          835 -160 rmoveto
-          167 -167 142 -161 -26 vvcurveto
-          -83 -579 -547 -90 -96 -521 553 103 96 514 534 90 39 167 -135 -167 167 vhcurveto
-          -623 -26 rmoveto
-          -315 -276 19 -116 405 -360 rrcurveto
-          167 -154 264 237 rlineto
-          148 135 115 142 38 vvcurveto
-          78 -456 475 -77 -20 -122 -90 -109 -128 vhcurveto
-          405 -276 rmoveto
-          32 -155 -97 -90 -135 52 -109 38 -38 187 83 83 77 77 167 -70 20 -122 rrcurveto
-          endchar
+        <CharString name="uniE00A" raw="1">
+          1c0761f8 631c0579 15fb6ffb 68fb48fb
+          75511afb 1bf997fd 97f71bc5 f775f74e
+          f77cf76f 1ef802f8 0fa5b844 f71b08f7
+          68fb07fd 04f8f7fb 011b5efb 75fb48fb
+          6ffb681f f9d7fb34 15f73bfb 3bf722fb
+          35711a38 fcd7fcb7 312bfc9d f8bdf2eb
+          f896f8aa e5b2f73b fb1bfb3b f73b1efd
+          037115fb cffba89e fb08f829 fbfc08f7
+          3bfb2ef7 9cf78105 f728f71b f707f722
+          b11ad9fc 5cf86f3e 77fb0e31 fb01fb14
+          1ef829fb a815abfb 2f2a31fb 1bbffb01
+          b165f74f deded8d8 f73b459f fb0e080e
         </CharString>
-        <CharString name="uniE00B">
-          1928 488 1165 rmoveto
-          -8 -30 -11 -1 -188 3 rrcurveto
-          -184 3 -14 -2 -26 vvcurveto
-          -28 14 -2 206 5 vhcurveto
-          120 1 112 10 15 9 21 11 23 -1 35 -16 rrcurveto
-          -14 34 93 -7 174 hhcurveto
-          201 71 7 23 78 hvcurveto
-          99 30 64 -52 36 -30 54 -31 31 -11 rlinecurve
-          63 -23 237 -7 22 vvcurveto
-          7 -61 11 -76 4 vhcurveto
-          -77 5 -73 8 -15 6 -43 17 11 25 48 -4 rrcurveto
-          -2 24 73 0 68 hhcurveto
-          5 179 -27 30 -183 hhcurveto
-          -109 -75 9 22 -68 hvcurveto
-          -97 30 0 0 -91 -33 -75 -27 -53 -6 -175 0 -189 -2 -35 5 -110 38 rrcurveto
-          23 -66 -59 19 -5 hhcurveto
-          -5 -8 -14 -19 -4 hvcurveto
-          808 -85 rmoveto
-          -126 -69 -343 -28 -173 44 rrcurveto
-          13 -52 -125 9 -151 hhcurveto
-          -206 -37 -3 -20 -21 31 -3 181 5 hvcurveto
-          144 4 118 -7 106 -18 99 -15 127 -8 120 1 103 3 163 -6 94 -9 247 -25 223 -7 9 19 5 10 -49 9 -81 5 -140 9 -77 25 -86 66 -62 47 -6 0 -56 -30 rrcurveto
-          113 -54 rmoveto
-          99 -51 -4 -19 -105 13 -153 19 -29 16 71 34 49 24 3 0 69 -36 rrcurveto
-          -1343 -65 rmoveto
-          -5 -8 6 -9 11 -3 rrcurveto
-          33 -11 513 -17 9 vvcurveto
-          33 -538 38 -20 -32 vhcurveto
-          12 -135 rmoveto
-          5 -23 14 -3 69 3 82 4 1 0 -11 -39 rrcurveto
-          -9 -41 205 -3 rlineto
-          -1 113 105 -2 15 hhcurveto
-          15 -1 22 18 11 25 21 41 6 3 75 -4 rrcurveto
-          82 -5 9 -77 rlineto
-          -86 10 31 -33 74 hhcurveto
-          72 74 53 80 39 hvcurveto
-          34 71 rlineto
-          159 hlineto
-          149 12 -3 -36 35 hvcurveto
-          -22 20 33 -18 19 hhcurveto
-          19 38 18 22 25 hvcurveto
-          22 26 35 17 19 hhcurveto
-          19 14 8 8 29 -104 -12 -30 -33 hvcurveto
-          -34 -39 -11 0 -54 37 -34 27 -39 5 -146 4 -173 4 -6 0 -30 -38 -30 -39 rcurveline
-          37 vlineto
-          35 -4 -3 -55 -62 vhcurveto
-          -68 -76 -36 0 -17 73 -8 38 -14 13 -53 14 -37 11 -65 6 -43 -3 -67 -5 -14 -6 -18 -36 rrcurveto
-          -43 -20 -3 -1 -134 hhcurveto
-          -167 -37 9 44 -6 hvcurveto
-          -4 30 -11 3 -104 5 -104 4 -11 -3 5 -25 rrcurveto
-          endchar
+        <CharString name="uniE00B" raw="1">
+          1c0788f8 7c1c048d 15836d80 8afb508e
+          08fb4c8e 7d89711a 6f9989f7 62901ef7
+          0c8cf704 959a94a0 96a28aae 7b087dad
+          e884f742 1bf75dd2 92a2d91f eea9cb57
+          af6dc16c aa8019ca 74f78184 a11a924e
+          963f8f1e 3e904293 7c91609c 96a4bb87
+          0889a3d4 8bcf1b90 f74770a9 fb4b1bfb
+          014094a1 471f2aa9 8b8b306a 40705685
+          fb438bfb 51896890 fb02b108 a249509e
+          861b8683 7d78871f f9bc3615 fb1246fb
+          eb6ffb41 b7089857 fb1194fb 2b1bfb62
+          66887776 aa88f749 901ff724 8ff70a84
+          f579ee7c f71383f7 0c8cf28e f73785e9
+          82f78b72 f7738494 9e90955a 943a90fb
+          20943ea4 35cd4dba 858b536d 08f70555
+          15ee5887 782298fb 2d9e6e9b d2adbca3
+          8e8bd067 081cfac1 4a158683 91829688
+          08ac80f8 957a941a acfcaeb1 776b1e97
+          fb1b1590 749988d0 8edd8f8c 8b806408
+          8262f761 88058af7 05f4899a 1b9a8aa1
+          9d96a4a0 b4918ed6 8708dd86 943e0535
+          95aa6ad5 1bd3d5c0 dbb21fad d205f733
+          06f72997 8867ae1f 759fac79 9e1b9eb1
+          9da1a41f a1a5ae9c 9e1b9e99 9393a823
+          7f6d6a1f 6964808b 55b069a6 6490fb26
+          8ffb418f 858b6d65 6d6418b0 07ae8788
+          544d1e47 3f678b7a d483b17d 98569966
+          964a9160 8848867d 85796708 6077888a
+          fb1a1bfb 3b6694b7 851f87a9 808e2390
+          238f8088 9072080e  
         </CharString>
-        <CharString name="uniE00C">
-          1890 486 1768 rmoveto
-          -7 -19 9 -30 19 -21 25 -29 6 -78 -2 -356 rrcurveto
-          -233 -2 4 -192 7 hhcurveto
-          23 15 209 300 305 25 131 31 -156 hvcurveto
-          11 -46 6 -133 2 -113 rrcurveto
-          -208 vlineto
-          74 -26 88 -29 7 -46 -80 -22 rlinecurve
-          -84 -23 -36 -35 -64 vvcurveto
-          -29 -9 -38 -10 -17 vhcurveto
-          -17 -25 -15 2 -59 36 -69 40 rcurveline
-          191 vlineto
-          133 -8 67 -22 25 vhcurveto
-          -25 30 -2 15 23 35 34 55 -23 305 -38 -12 -15 -7 -6 -54 6 -99 rrcurveto
-          7 -137 -5 -19 -40 -27 -61 -45 7 -31 75 -44 59 -32 4 -12 -12 -61 -6 -36 -13 -78 -6 -59 -7 -57 -12 -57 -11 -12 -12 -11 -64 -14 -65 -7 -111 -10 -9 -5 -2 -50 rrcurveto
-          -2 -29 -6 -36 -9 -13 -6 -12 2 -15 13 -9 14 -8 0 -19 -14 -27 -32 -57 49 -15 120 30 197 50 95 -42 -124 -82 -42 -27 -38 -5 -86 11 -87 8 -33 -4 -19 -23 rrcurveto
-          -40 -48 38 -30 94 9 99 12 103 -42 2 -55 0 -19 0 -56 -2 -51 -2 -84 2 -6 47 6 42 6 8 15 8 95 13 118 13 27 38 -23 12 -9 9 -52 -5 -70 rrcurveto
-          -6 -115 80 -7 55 -2 31 9 7 19 rlinecurve
-          8 23 8 2 11 -21 rrcurveto
-          34 -51 50 49 82 vvcurveto
-          75 61 133 53 36 vhcurveto
-          40 27 128 -34 57 -54 52 -51 3 0 33 38 32 34 19 4 96 -17 148 -25 126 21 53 57 rrcurveto
-          54 57 34 88 80 vvcurveto
-          74 -103 126 -74 19 vhcurveto
-          -29 6 -28 23 -8 23 -6 21 -28 28 -25 10 -80 38 -86 -29 -88 -95 -80 -82 -9 -4 -122 2 rrcurveto
-          -139 0 -153 50 -11 47 -2 14 32 34 40 27 141 91 10 145 -128 52 -110 47 -19 36 32 94 15 49 8 84 -6 71 -9 99 -12 32 -46 40 -68 57 -128 10 -21 -50 rrcurveto
-          244 -242 rmoveto
-          -2 -78 -2 -9 -15 45 -8 29 -9 57 -2 40 rrcurveto
-          54 4 11 15 -23 vhcurveto
-          10 -17 9 -57 -52 vvcurveto
-          99 -415 rmoveto
-          -17 -17 -101 30 23 vvcurveto
-          10 27 0 38 -14 vhcurveto
-          34 -13 25 -15 -6 -4 rrcurveto
-          44 -63 rmoveto
-          -9 -6 -6 6 15 vvcurveto
-          14 6 7 9 -7 vhcurveto
-          6 -8 0 -13 -6 -8 rrcurveto
-          -141 -158 rmoveto
-          -40 -38 -50 -15 14 vhcurveto
-          -8 7 4 27 15 23 rrcurveto
-          25 51 17 6 -38 vvcurveto
-          797 -78 rmoveto
-          30 -52 -40 -51 -84 -17 -57 -10 -13 4 -12 38 -17 53 17 31 61 23 69 28 23 -2 23 -45 rrcurveto
-          -225 -90 rmoveto
-          4 -32 24 -21 46 -12 55 -17 27 6 80 46 50 30 57 19 19 -6 59 -24 -48 -42 -125 -38 -119 -35 -9 0 -95 35 -56 22 -68 10 -42 -6 rrcurveto
-          -88 -15 -154 21 25 vvcurveto
-          13 59 4 78 -4 vhcurveto
-          107 -4 36 6 30 29 48 49 17 -2 8 -57 rrcurveto
-          -498 4 rmoveto
-          10 -19 -48 -84 -68 -80 -10 -15 -38 -48 -36 -46 -151 -198 -68 44 146 204 56 82 47 76 2 15 rrcurveto
-          29 82 61 38 12 19 -10 -11 7 vhcurveto
-          -272 -34 rmoveto
-          40 -27 6 -15 -18 -21 rrcurveto
-          -16 -13 -23 -13 -17 hhcurveto
-          -27 -66 78 31 28 61 -9 57 -36 hvcurveto
-          -265 -8 rmoveto
-          -10 -31 -11 -36 2 vhcurveto
-          -65 2 -3 0 51 17 rrcurveto
-          74 23 10 0 -23 vvcurveto
-          122 -76 rmoveto
-          -25 95 -53 -25 -147 hhcurveto
-          -93 -50 8 11 10 hvcurveto
-          36 33 129 17 73 -19 rrcurveto
-          882 -23 rmoveto
-          6 -17 -63 -6 -147 -2 -215 -2 -67 10 52 32 42 27 383 -12 9 -30 rrcurveto
-          427 28 rmoveto
-          -5 -32 -25 -40 -23 vhcurveto
-          -71 -46 -76 -9 -70 25 -27 11 27 15 99 25 rrcurveto
-          146 38 44 8 -14 vvcurveto
-          -379 -110 rmoveto
-          63 -25 61 -6 99 8 118 8 15 -2 -21 -27 -66 -78 -63 -10 -343 12 -185 4 -153 9 -3 0 -2 2 -6 27 -8 32 rrcurveto
-          -15 57 187 8 rlineto
-          101 2 97 6 13 3 14 2 51 -13 46 -19 rrcurveto
-          -543 -103 rmoveto
-          13 -29 4 -30 -6 -8 rrcurveto
-          -19 -17 -80 74 35 vvcurveto
-          49 63 -19 25 -55 vhcurveto
-          -109 -175 rmoveto
-          -46 -9 -21 -10 11 vhcurveto
-          -36 37 0 131 34 -21 rrcurveto
-          12 -6 9 -42 -43 vvcurveto
-          78 -113 rmoveto
-          -5 -28 -4 17 47 vvcurveto
-          -2 46 4 21 7 -19 4 -21 0 -38 -4 -25 rrcurveto
-          endchar
+        <CharString name="uniE00C" raw="1">
+          1c0762f8 7a1c06e8 15847894 6d9e76a4
+          6e913d89 fbf808fb 7d898ffb 54921ba2
+          9af765f7 c0f7c5a4 f717aafb 301f965d
+          91fb198d fb0508fb 6407d571 e36e925d
+          3b751937 7467684b 1a6e8265 817a1e7a
+          727c8d50 af46b318 f75307f7 1983ce75
+          a41e72a9 899aa2ae adc274f7 c5657f7c
+          84855591 280892fb 1d867863 704e5e92
+          6cd65fc6 6b8f7f7f 4e85677e 3d855084
+          527f5280 7f7f804b 7d4a84fb 03818286
+          89590889 6e856782 7e857f8d 7c988299
+          838b787d 706b52bc 7cf70ca9 f759bdea
+          61fb1039 61706586 35963493 6a877874
+          08635bb1 6de994ee 97f2618d 548b788b
+          53895889 378d85ba 91b59193 9a93ea98
+          f70a98a6 b1749782 94578645 0885fb07
+          db84c289 aa94929e 1993a293 8d967608
+          ad58bdbc dd1ad6c8 f719c0af 1eb3a6f7
+          1469c455 bf588e8b acb1abad 9e8feb7a
+          f72872f7 12a0c0c4 08c1c4ad e3db1ad5
+          24f71241 9e1e6e91 6fa283a2 85a06fa7
+          72953bb1 356e332c 3b398287 fb0e8d08
+          fb1f8bfb 2dbd80ba 8999abad b3a6f721
+          e695f725 fb14bffb 02ba78af abe99abc
+          93df85d2 82ee7fab 5db347c4 fb149576
+          5908f788 fb861589 3d89827c b883a882
+          c489b308 c18f969a 741e957a 9452571a
+          eefc3315 7a7a26a9 a21a95a6 8bb17d1e
+          ad7ea47c 858708b7 4c158285 85919a1a
+          99919294 841e9183 8b7e8583 08fb21fb
+          32156365 597c991e 83928fa6 9aa208a4
+          be9c9165 1af9b13d 15a95763 58377a52
+          817e8f7f b17ac09c aac8a2d0 a7a289a2
+          5e08fb75 31158f6b a376b97f c27aa691
+          dbb9bda9 c49e9e85 c6735b61 fb1165fb
+          0b68828b 2cae53a1 47956185 08337cfb
+          2ea0a41a 98c68fd9 871ef687 af91a9a8
+          bbbc9c89 935208fc 868f1595 785b3747
+          3b817c65 5b675dfb 2bfb5a47 b7f726f7
+          60c3ddba d78d9a08 a8ddc8b1 979e8180
+          921efba4 6915b370 917c7976 087b7e74
+          7e7a1b70 49d9aaa7 c882c467 1ffb9d83
+          15816c80 678d1e4a 8d888bbe 9c08d5a2
+          958b741a f70e3f15 72ea5672 fb271b2e
+          59939695 1fafacf7 159cd478 08fa0674
+          15917a4c 85fb2789 fb6b8948 95bfabb5
+          a6f8137f 946d08f8 3fa71586 6b726374
+          1e445d3f 8245a470 96a69aee a408f726
+          b1b7937d 1afc0ffb 0215ca72 c885ee93
+          f70a939a 89767049 3d4c81fb eb97fb4d
+          8ffb2d94 888b898d 85a683ab 087cc4f7
+          4f9305f0 8dec9198 8e998dbe 7eb97808
+          fcb32415 986e8f6d 85830878 7a3bd5ae
+          1abcca78 a4541efb 01fb4315 5d827681
+          961e67b0 8bf717ad 76089785 9461601a
+          d9fb0515 866f879c ba1a89b9 8fa09278
+          8f768b65 8772080e  
         </CharString>
-        <CharString name="uniE00D">
-          1925 73 1722 rmoveto
-          -95 -25 55 -73 92 hhcurveto
-          162 113 -187 -39 -140 hvcurveto
-          -120 -31 -58 9 52 vvcurveto
-          31 19 12 27 -9 vhcurveto
-          61 -25 25 49 -55 46 -110 92 -86 -190 104 -104 rrcurveto
-          34 -33 12 -83 -181 vvcurveto
-          -174 9 -61 21 30 vhcurveto
-          16 25 15 113 116 vvcurveto
-          114 9 91 15 37 263 254 95 56 vhcurveto
-          55 86 293 -12 245 -9 52 -13 28 -49 rlinecurve
-          -104 61 147 -156 37 hhcurveto
-          21 46 -30 -40 37 hvcurveto
-          58 -61 9 -46 -248 vvcurveto
-          -270 -3 -18 -77 -61 vhcurveto
-          -107 -89 -122 -119 -64 -83 -40 -49 -46 -18 -83 3 rrcurveto
-          -116 6 107 18 rlineto
-          67 13 52 30 22 43 49 101 86 92 122 76 rrcurveto
-          107 68 -6 272 rlineto
-          -3 156 -15 119 -19 7 -98 33 -144 129 -61 113 rrcurveto
-          -73 132 -279 -10 -278 -9 -89 -131 -49 -71 -92 -88 -67 -40 rlinecurve
-          -119 -68 0 -535 119 -74 rlineto
-          138 -88 153 -184 -19 -58 -9 -22 -40 37 -42 64 -126 181 -236 144 -58 -74 rrcurveto
-          -52 -43 31 -27 101 hhcurveto
-          86 92 -77 -39 -37 hvcurveto
-          -12 -13 -77 -46 -76 -42 -154 -83 -42 -92 79 -64 28 -25 52 -9 43 12 58 16 24 30 16 77 rrcurveto
-          9 58 33 70 34 31 46 43 18 0 40 -31 64 -52 -6 -33 -76 -13 -37 -6 -46 -27 -18 -31 -28 -46 6 -18 46 -37 68 -46 101 15 52 68 rrcurveto
-          30 24 89 13 220 hhcurveto
-          251 58 -10 -55 77 hvcurveto
-          52 -36 61 -19 34 12 113 34 0 147 -113 34 rrcurveto
-          -71 24 -6 40 64 24 46 19 49 -58 77 -172 rrcurveto
-          -67 30 34 -25 55 hhcurveto
-          68 9 13 88 92 -12 16 -108 36 hvcurveto
-          -180 65 -40 82 126 58 58 28 27 0 28 -28 rrcurveto
-          -27 27 -3 -9 -40 hhcurveto
-          -64 -6 -89 -22 64 hvcurveto
-          25 -12 43 12 27 22 55 46 -21 128 -74 52 -36 28 -6 64 9 251 6 245 15 76 43 49 73 80 -15 122 -86 13 rrcurveto
-          -73 9 -76 -77 30 -49 15 -24 19 0 30 27 49 40 43 -21 -33 -49 rrcurveto
-          -19 -10 -49 -15 -49 hhcurveto
-          -61 -33 19 45 -13 hvcurveto
-          -24 77 40 46 131 46 83 27 15 22 9 95 rrcurveto
-          101 10 -7 12 -64 hhcurveto
-          -58 -31 -34 -104 -52 hvcurveto
-          -73 -153 -61 -43 -71 58 rrcurveto
-          49 -58 -3 135 58 hhcurveto
-          25 15 -21 -28 -3 hvcurveto
-          -27 12 -31 22 -6 vhcurveto
-          42 -16 43 138 -30 49 -34 58 -162 -18 -40 -67 rrcurveto
-          -55 -34 -39 -7 -261 hhcurveto
-          -254 -45 10 52 -49 hvcurveto
-          -65 70 -110 9 -55 -64 -28 -34 7 -24 64 -64 rrcurveto
-          -92 92 9 -46 -74 hhcurveto
-          -61 -101 156 92 46 -21 12 -86 -89 -21 -12 -65 -15 hvcurveto
-          477 -33 rmoveto
-          -25 -15 -12 -16 9 vhcurveto
-          -18 12 -6 22 9 15 rrcurveto
-          28 43 18 -9 -55 vvcurveto
-          -346 -3 rmoveto
-          -12 -10 -18 0 -13 10 rrcurveto
-          12 -9 9 9 22 hhcurveto
-          21 9 -9 -12 -9 hvcurveto
-          1105 -447 rmoveto
-          181 -187 9 -15 -144 vvcurveto
-          -144 -9 -15 -169 -165 vhcurveto
-          -172 -171 -15 -6 -150 hhcurveto
-          -147 -22 9 138 -137 hvcurveto
-          -83 79 -89 83 -27 22 rrcurveto
-          -34 24 -18 61 89 vvcurveto
-          122 15 28 177 184 vhcurveto
-          189 184 12 10 147 hhcurveto
-          150 3 9 -7 187 -186 rrcurveto
-          159 -1108 rmoveto
-          -37 31 0 -9 -43 hhcurveto
-          -28 -21 21 25 24 6 22 6 6 22 -22 -24 21 hvcurveto
-          -612 1132 rmoveto
-          -24 15 -22 16 18 12 22 24 25 -12 21 -18 -16 -15 -21 -25 vhcurveto
-          -104 -61 rmoveto
-          -24 -9 6 -22 15 hhcurveto
-          19 12 22 24 25 -6 21 -6 -6 -13 -21 -25 -12 hvcurveto
-          141 -107 rmoveto
-          -86 -37 -49 -122 34 -98 46 -116 159 -34 79 95 86 98 3 92 -79 79 -80 80 -9 3 -104 -40 rrcurveto
-          116 -165 rmoveto
-          -62 -58 -33 -40 40 vhcurveto
-          -18 18 -3 27 9 19 rrcurveto
-          31 49 79 -9 -49 vvcurveto
-          245 39 rmoveto
-          -55 6 -3 40 31 vhcurveto
-          37 46 -9 55 -56 hhcurveto
-          -15 -12 -31 -34 hvcurveto
-          -640 -116 rmoveto
-          -24 -18 -3 -16 18 -12 19 -9 24 6 9 19 28 42 -22 19 -49 -31 rrcurveto
-          -523 -441 rmoveto
-          -104 76 -36 71 70 vhcurveto
-          40 40 3 15 -31 31 -30 30 -16 0 -18 -33 -22 -34 -12 3 -27 46 -28 52 -3 -3 -3 -77 rrcurveto
-          endchar
+        <CharString name="uniE00D" raw="1">
+          1c0785d4 1c06ba15 2c72c242 e71bf736
+          f705fb4f 64fb201f fb0c6c51 94bf1aaa
+          9e97a682 1ec872a4 bc54b9fb 02e735fb
+          52f32308 ad6a9738 fb491afb 42944ea0
+          a91e9ba4 9af705f7 081af706 94e69ab0
+          f79bf792 eac31ec2 e1f7b97f f78982bf
+          7ea75a19 23c8f727 fb30b01b a0b96d63
+          b01fc54e 945dfb8c 1afba288 793e4e1e
+          2032fb0e fb0b4b38 635a5d79 388e08fb
+          0891f69d 05ce98bf a9a1b6bc f0e1e7f7
+          0ed708f6 cf85f7a4 0588f730 7cf70b78
+          9229acfb 24f7154e f7050842 f718fbab
+          81fbaa82 32fb175a 442f3348 6319fb0b
+          478bfcab f70b4105 f71e33f7 2dfb4c78
+          51827563 b061cbfb 12f749fb 80f72451
+          41085760 aa70f01b e1e73e64 661f7f7e
+          3e5d3f61 fb2e3861 2fda4ba7 72bf82b6
+          97c59ba3 a99bd808 94c5acd1 adaab9b6
+          9d8bb36c cb57856a 3f7e6685 5d70796c
+          6f5d9179 b966cf5d f09abfcf 08a9a3e4
+          98f7701b f78fc581 54d81fbf 67c878ad
+          97f705ad 8bf727fb 05ad0844 a385b3cb
+          a3b99ebc 51d8fb40 0848a9ad 72c21bcf
+          9498e3e7 7f9bfb00 af1ffb48 cc63ddf7
+          12c5c5a7 a68ba76f 0870a688 82631b4b
+          853275cb 1fa47fb6 97a6a1c2 b976f714
+          41bf67a7 85cb94f7 8f91f789 9ad7b6bc
+          d4db7cf7 0e359808 42943f3e a95a9a73
+          9e8ba9a6 bcb3b676 6a5a0878 815a7c5a
+          1b4e6a9e b87e1f73 d8b3b9f7 17b9dea6
+          9aa194ea 08f09584 974b1b51 6c692357
+          1f42fb2d 4e6044c5 08bc5188 f71bc51b
+          a49a766f 881f7097 6ca1851e b57bb6f7
+          1e6dbc69 c5fb3679 63480854 696484fb
+          991bfb92 5e95bf5a 1f4ad1fb 0294544b
+          6f699273 cb4b082f e7945d41 1b4e26f7
+          30e7b976 97353276 7f4a7c1f f8716a15
+          727c7f7b 941e7997 85a1949a 08a7b69d
+          82541afb ee88157f 81798b7e 95089782
+          9494a11b a094827f 821ffae5 fc5315f7
+          49fb4f94 7cfb241a fb24827c fb3dfb39
+          1efb40fb 3f7c85fb 2a1bfb27 7594f71e
+          fb1d1f38 da32de70 a10869a3 79c8e41a
+          f70e9aa7 f745f74c 1ef751f7 4c9795f7
+          271bf72a 8e9484f7 4ffb4e08 f733fee8
+          1566aa8b 82601b6f 76a0a4a3 91a19191
+          a17573a0 1ffcf81c 046c1573 9a759b9d
+          97a1a3a4 7fa0797b 7c76721e 234e1573
+          8291759a 1b9e97a1 a3a485a0 85857e76
+          727f1ff7 21201535 665afb0e ad29b9fb
+          08f73369 daeae1ed 8ee73cda 3bdb828e
+          236308f7 08fb3915 4d516a63 b31e799d
+          88a6949e 08aabcda 825a1af7 89b21554
+          9188b3aa 1eb0b982 c2531b7c 7f6c691f
+          fd14fb08 15737988 7b9d7f9e 82a39194
+          9ea7b575 9e5a6c08 fc9ffc4d 1523d767
+          d2d11eb3 b38e9a6c aa6da97b 8b796a75
+          697f8e70 b96fbf88 88883e08 0e
         </CharString>
-        <CharString name="uniE00E">
-          1925 288 1772 rmoveto
-          -134 -55 -65 -95 -140 vvcurveto
-          -135 vlineto
-          147 -9 rlineto
-          141 -9 3 -3 39 -135 22 -76 43 -125 33 -83 rrcurveto
-          58 -146 -98 -40 -97 -43 180 -3 rlineto
-          101 -3 73 -6 -9 -9 -6 -9 -74 -25 -76 -24 -128 -40 -22 3 -55 43 -33 30 -31 71 -6 64 -6 64 -15 61 -9 12 rrcurveto
-          -13 10 -9 45 40 vvcurveto
-          113 -67 168 -43 -61 -15 -49 -79 30 vhcurveto
-          58 -150 110 -388 37 -202 34 -168 0 -51 -28 -16 rrcurveto
-          -21 -15 -43 12 -31 31 -39 36 -12 40 12 61 21 101 -27 141 -37 -22 -15 -9 -19 -76 -12 -86 -21 -147 6 -15 95 -98 113 -116 125 -33 208 30 104 16 67 33 73 73 rrcurveto
-          104 104 137 -122 rlineto
-          -113 132 18 -6 193 hhcurveto
-          259 129 67 150 21 hvcurveto
-          37 257 -37 262 -150 547 rrcurveto
-          300 -79 -3 36 58 hhcurveto
-          43 6 -18 -64 -16 hvcurveto
-          -15 -61 3 -13 22 34 45 70 37 -64 -46 -73 -33 -52 0 -15 36 -22 rrcurveto
-          49 -33 67 82 92 vvcurveto
-          76 -165 165 -119 46 vhcurveto
-          -128 49 -144 -9 -94 -65 rrcurveto
-          -89 -58 -177 -180 -30 vvcurveto
-          -10 18 -48 25 -52 vhcurveto
-          21 -55 37 -132 21 -110 18 -110 28 -101 15 -18 12 -15 19 -52 12 -46 rrcurveto
-          -79 18 13 -6 140 hhcurveto
-          86 67 -13 -18 -15 -43 -16 -55 -52 -37 -9 -9 13 hvcurveto
-          -12 9 107 -6 119 hhcurveto
-          189 3 28 -6 -9 -46 -10 -40 -24 -9 -82 9 rrcurveto
-          -205 25 -55 -6 -43 vvcurveto
-          -31 33 -15 74 vhcurveto
-          101 -3 6 -6 9 -104 rrcurveto
-          12 -153 -61 -46 -168 43 -70 18 -92 22 -43 9 -94 21 -101 153 -43 180 -15 77 -37 137 -24 92 -25 92 -40 161 -18 107 -21 104 -31 95 -12 9 rrcurveto
-          -15 9 -13 40 43 vvcurveto
-          39 -12 34 -18 -15 -16 21 25 79 52 -30 52 -110 vhcurveto
-          -58 28 36 -49 13 hhcurveto
-          36 31 137 61 -22 hvcurveto
-          -45 117 -370 88 -162 -67 rrcurveto
-          193 -119 rmoveto
-          39 -25 89 -149 -43 vvcurveto
-          -12 -52 -19 -61 -6 vhcurveto
-          -89 -12 -40 12 -39 46 -67 76 0 34 64 70 55 61 39 7 62 -40 rrcurveto
-          995 -40 rmoveto
-          28 -37 21 -64 -39 vvcurveto
-          -65 -12 -6 -116 9 vhcurveto
-          -119 10 -12 9 -10 76 -18 165 150 70 88 -128 rrcurveto
-          -253 -305 rmoveto
-          -70 -19 -43 0 -22 22 -24 24 31 9 97 -3 rrcurveto
-          135 -3 -104 -30 rlineto
-          137 -89 rmoveto
-          -15 10 -22 -13 -33 hhcurveto
-          -31 -46 -6 -9 -24 hvcurveto
-          -22 -9 -45 12 -34 25 -58 42 9 4 134 -4 rrcurveto
-          80 73 -12 -15 9 hvcurveto
-          28 -119 rmoveto
-          -15 -9 -43 -16 -43 hhcurveto
-          -40 -33 -12 -18 -16 43 -15 52 58 27 -12 -21 -15 hvcurveto
-          -25 -43 -174 33 -33 52 rrcurveto
-          83 -52 27 30 141 hhcurveto
-          82 49 -12 -18 -12 hvcurveto
-          46 -245 rmoveto
-          -55 -36 -199 -3 22 33 9 16 64 12 73 3 95 3 24 -6 -33 -22 rrcurveto
-          55 -107 rmoveto
-          -9 9 -58 -6 -77 hhcurveto
-          -79 -64 12 16 27 241 -9 28 -31 hvcurveto
-          -675 -97 rmoveto
-          -13 -9 -18 0 -12 9 rrcurveto
-          12 -9 9 9 21 hhcurveto
-          22 9 -9 -12 -9 hvcurveto
-          742 6 rmoveto
-          -9 -6 -6 -9 -10 -6 6 9 9 6 6 10 9 6 -6 -9 vhcurveto
-          -703 -168 rmoveto
-          -19 -46 -9 -52 3 vhcurveto
-          -100 10 rlineto
-          -184 vlineto
-          -149 -10 -34 -45 -9 vhcurveto
-          -31 -6 -49 6 -27 12 -28 12 -49 6 -27 -3 rrcurveto
-          -31 -3 -24 12 16 vvcurveto
-          18 15 15 15 19 12 58 68 113 6 12 55 -15 vhcurveto
-          43 -13 33 16 25 39 rrcurveto
-          43 27 43 15 95 hhcurveto
-          73 58 -15 -15 hvcurveto
-          171 95 rmoveto
-          -12 -16 6 -21 15 -9 16 -13 21 7 9 15 13 15 -7 22 -15 9 -15 12 -22 -6 -9 -15 rrcurveto
-          196 -156 rmoveto
-          -77 12 -18 40 9 vhcurveto
-          79 15 6 92 -73 40 rrcurveto
-          -58 30 -6 -6 -85 vvcurveto
-          -119 -49 rmoveto
-          -34 9 -9 9 25 vhcurveto
-          9 21 -3 27 -9 10 -9 12 -9 -19 3 -33 rrcurveto
-          -886 -61 rmoveto
-          -34 9 -9 9 24 vhcurveto
-          9 22 -3 27 -9 9 -9 13 -9 -19 3 -33 rrcurveto
-          endchar
+        <CharString name="uniE00E" raw="1">
+          1c0785f7 b41c06ec 15fb1a54 4a2cfb20
+          1afb1b07 f7278205 f721828e 88b2fb1b
+          a13fb6fb 11ac3808 c5fb2629 632a60f7
+          488805f0 88d48582 82858241 723f73fb
+          1463758e 54b66aa9 6cd285cb 85cb7cc8
+          8297087e 9582b8b3 1af70548 f73c604e
+          7c5a3ca9 1ec5fb2a f702fc18 b0fb5ead
+          fb3c8b58 6f7b0876 7c60976c aa64af7f
+          b397c8a0 f070f721 66757c82 783f7f35
+          76fb2791 7cea29f7 05fb08f7 116af764
+          a9f39bce acd4d408 f3f3f71d fb0e05fb
+          05f7189d 85f7551b f797f715 cef72aa0
+          1fb0f795 66f79afb 2af8b708 f7c03c88
+          afc51bb6 91794b7b 1f7c4e8e 7ea1adb8
+          d1b04b5d 426a578b 7caf7508 bc6acedd
+          e71ad7fb 39f739fb 0bb91efb 14bcfb24
+          822d4a08 3251fb45 fb486d1a 819d5ba4
+          571ea054 b0fb18a0 fb029dfb 02a7269a
+          79977c9e 57975d08 3c9d9885 f7201be1
+          ce7e797c 607b5457 66828298 1f7f94f6
+          85f70b1b f7518ea7 85825d81 63738239
+          9408fb61 a4548560 1a6cac7c d51ef088
+          91859423 0897fb2d 4e5dfb3c b6459d2f
+          a160942d a026f72d 60f7487c d866f71d
+          73e772e7 63f73579 f676f36c ea7f9408
+          7c947eb3 b61ab27f ad797c7b a0a4dabf
+          6dbffb02 1e51a7af 5a981baf aaf71dc8
+          751f5ef7 09fc06e3 fb364808 f755fb0b
+          15b272e4 fb29601a 7f57784e 851e327f
+          639764b9 48d78bad cbd1c2c8 b292c963
+          08fa7763 15a766a0 4b641a4a 7f85fb08
+          941efb0b 957f9481 d779f739 f72ad1e3
+          fb1408fb 91fbc515 4578608b 75a173a3
+          aa94ec88 08f71b88 236d05f7 1d32157c
+          95757e6a 1b6c5d85 82731f75 825e9769
+          a451b594 8ff71a87 08dbd47f 7c941fa7
+          fb0b157c 82607b60 1b636a7f 797bb67c
+          bfc5a67f 767c1f72 60fb42ac 6abf08de
+          57a6a9f7 211bddbc 7f797f1f b9fb8915
+          5467fb5b 88a1ac94 9bcb97d4 8eea8ea3
+          856a7508 c2201582 9451853e 1b3c4b97
+          9ba6f785 82a76c1f fd372a15 7e82798b
+          7f940897 829494a0 1ba19482 7f821ff9
+          7a911582 85858281 85919494 91919594
+          9185821e fd53fb3c 15785d82 578e1e27
+          9505fb4c 07fb2981 695e821e 6c855a91
+          70976f97 5a917088 086c8873 979b1a9d
+          9a9a9a9e 97c5cff7 059197c2 7c1eb67e
+          ac9ba4b2 08b6a6b6 9aea1bd4 c57c7c1f
+          f73fea15 7f7b9176 9a829b7e a092949a
+          989a84a1 7c947c97 7585827c 08f758fb
+          30153e97 79b3941e da9a91e7 42b30851
+          a9858536 1afb0b5a 15699482 94a41e94
+          a088a682 95829782 788e6a08 fe0a4e15
+          69948294 a31e94a1 88a68294 82988278
+          8e6a080e   
         </CharString>
-        <CharString name="uniE00F">
-          1928 113 1732 rmoveto
-          -74 -71 12 -174 81 -77 rrcurveto
-          -35 37 62 -28 38 hhcurveto
-          96 15 -68 -139 -71 hvcurveto
-          -96 -193 -31 -251 34 -261 rrcurveto
-          37 -273 40 -112 66 -28 56 -18 43 49 133 258 162 301 -62 6 -193 -301 -65 -99 -62 -69 -12 19 -10 16 -28 86 -21 87 rrcurveto
-          280 -75 109 617 121 hhcurveto
-          25 56 -21 -28 40 hvcurveto
-          93 -59 9 43 -83 78 -35 31 -18 43 6 22 9 22 81 56 87 49 rrcurveto
-          84 149 37 6 301 hhcurveto
-          360 199 -49 -78 -65 hvcurveto
-          -19 -25 -74 -46 -72 -31 rrcurveto
-          -68 -31 -146 -100 -105 -87 rrcurveto
-          -125 -99 -71 -40 28 vvcurveto
-          24 28 38 34 21 vhcurveto
-          34 22 28 44 31 vvcurveto
-          59 -146 211 -40 -22 -118 -171 -84 -40 vhcurveto
-          -6 -12 25 -53 34 -47 46 -68 6 -31 -24 -25 rrcurveto
-          -47 -46 -71 -3 43 vvcurveto
-          19 24 12 32 43 3 6 25 -40 vhcurveto
-          -28 16 -25 0 -12 -19 -10 -16 -31 -6 -31 13 -31 12 -68 -25 -75 -49 rrcurveto
-          -68 -44 -56 -43 -10 vvcurveto
-          -6 47 -49 56 -50 vhcurveto
-          111 -106 69 -15 59 71 52 65 22 -28 -40 -77 -41 -78 35 -105 117 -155 rrcurveto
-          84 -109 87 105 103 121 6 90 -84 78 rlinecurve
-          56 -62 -22 84 47 hhcurveto
-          12 41 -50 -62 40 hvcurveto
-          53 -81 28 -21 31 24 28 22 43 -12 81 -56 65 -44 43 -46 -9 -19 -31 -49 -47 18 -77 90 -109 127 -18 -65 102 -170 47 -81 62 -109 24 -53 38 -74 31 -22 99 -6 rrcurveto
-          161 -12 106 96 158 vvcurveto
-          134 -62 65 -146 28 vhcurveto
-          -202 37 -229 199 152 3 rrcurveto
-          56 3 121 108 50 vvcurveto
-          22 -62 56 -78 40 vhcurveto
-          -143 78 84 62 47 34 127 77 115 63 rlinecurve
-          111 62 93 71 22 vvcurveto
-          65 -192 81 -245 31 vhcurveto
-          -279 40 -342 -59 -174 -115 rrcurveto
-          -43 -62 -62 -34 -9 hhcurveto
-          -6 0 37 50 9 hvcurveto
-          127 25 -109 127 -136 hhcurveto
-          -56 -72 -22 -28 -25 hvcurveto
-          274 -77 rmoveto
-          -106 71 -53 -93 -127 hhcurveto
-          -93 -13 9 78 -9 hvcurveto
-          -18 165 152 74 90 -127 rrcurveto
-          825 -633 rmoveto
-          -10 -6 -6 -9 -10 -6 6 10 9 6 6 10 9 6 -6 -9 vhcurveto
-          -31 -249 rmoveto
-          34 -40 -3 -3 -43 15 rrcurveto
-          -28 10 -22 21 16 vvcurveto
-          40 19 -6 43 -53 vhcurveto
-          -307 -99 rmoveto
-          -37 -62 -7 19 28 80 13 28 15 16 7 -10 9 -6 -9 -34 -19 -31 rrcurveto
-          875 -354 rmoveto
-          16 -28 6 -59 -13 -43 -24 -109 -140 -40 -62 80 -50 72 -3 105 50 50 53 53 127 -19 40 -62 rrcurveto
-          endchar
+        <CharString name="uniE00F" raw="1">
+          1c0788f7 051c06c4 15414497 fb42dc3e
+          0868b0c9 6fb11beb 9a47fb1f 441f2bfb
+          556cfb8f adfb9908 b0fba5b3 fb04cd6f
+          c379b6bc f719f796 f736f7c1 4d91fb55
+          fbc14a28 4d467f9e 819b6fe1 76e208f7
+          ac40f701 f8fdf70d 1ba4c376 6fb31fe8
+          5094b638 d968aa79 b691a194 a1dcc3e2
+          bc08dff7 29b091f7 c11bf7fc f75b5a3d
+          4a1f7872 415d436c 08476cfb 26272234
+          08fb1128 4463a71a a3a7b1ad a01eada1
+          a7b7aa1a c6fb26f7 676375fb 0afb3f37
+          631e857f a456ad5c b947916c 7372085c
+          5d4488b6 1a9ea397 abb68e91 a4631e6f
+          9b728b7f 78817b6c 856c986c 97477240
+          5a08475f 5360811a 85ba5ac3 591ef703
+          21d07cc6 d2bfcca1 6f633e62 3dae22f7
+          09fb2f08 dffb01e2 f4f2f70d 91e537d9
+          19c34d75 dfba1b97 b4594db3 1fc03aa7
+          76aaa3a7 a1b67fdc 53cc5fb6 5d82786c
+          5a5c9d3e e5fb01f7 13794af1 fb3eba3a
+          c9fb01a3 56b141aa 75ee8508 f7357ff5
+          ebf7321a f71a4dcc fb26a71e fb5eb0fb
+          79f75bf7 2c8e08c3 8ef70df7 00bd1aa1
+          4dc33db3 1efb23d9 dfc9baad f713d8f7
+          07ca19f7 03c9e8d2 a11accfb 54dcfb89
+          aa1efbab b3fbea50 fb42fb07 08604d4d
+          69821b85 8bb0bd94 1ff713a4 fb01f713
+          fb1c1b53 43756f72 1ff7a63e 1521d256
+          2efb131b 2e7e94d9 821f79f7 39f72cd5
+          e5fb1308 f9cdfd0d 15818585 82818591
+          95949191 95949185 821e6cfb 8d15ad63
+          8888609a 086f9575 a09b1ab3 9e85b656
+          1efbc728 15664d84 9ea7db98 a79a9b92
+          81948582 69786c08 f9fffbf6 159b6f91
+          507e6073 fb01fb20 634ddb59 d388f4bd
+          bdc0c0f7 1378b34d 080e 
         </CharString>
-        <CharString name="uniE010">
-          1928 388 1619 rmoveto
-          -245 -60 -100 -59 40 -56 rrcurveto
-          13 -15 109 -63 118 -59 314 -152 0 0 -152 -81 -72 -40 -62 -53 -6 -32 -13 -62 140 -121 112 -22 78 -15 -3 -7 -143 -81 rrcurveto
-          -81 -46 -65 -53 -16 vvcurveto
-          -78 78 32 220 168 vhcurveto
-          137 99 116 78 6 -6 9 -6 -34 -47 -47 -50 -106 -112 10 -84 134 -128 rrcurveto
-          90 -87 99 112 rlineto
-          53 63 44 77 35 vvcurveto
-          34 -37 62 -44 47 vhcurveto
-          -44 43 -31 38 6 6 7 3 37 16 44 12 65 22 6 -3 -31 -41 -34 -37 22 -31 137 -109 rrcurveto
-          87 -75 133 -93 75 -44 rrcurveto
-          72 -43 59 -44 -15 vvcurveto
-          -106 -1068 -50 -255 96 vhcurveto
-          -99 35 -22 25 6 52 16 100 -56 12 -100 -84 -78 -68 -3 -12 41 -41 25 -25 99 -43 93 -32 231 -74 740 -16 243 62 423 109 22 60 -327 180 -124 68 -131 78 -34 28 -62 47 0 0 78 3 rrcurveto
-          43 81 41 49 53 hvcurveto
-          103 84 -97 94 rlineto
-          -71 68 -53 22 -112 3 -91 3 -37 -6 28 -19 50 -31 -3 0 -134 -12 -87 -6 -10 6 25 46 16 28 34 41 25 25 rrcurveto
-          28 22 22 46 38 vvcurveto
-          77 -118 128 -72 vhcurveto
-          -53 -162 -156 -53 -18 38 -62 43 -53 hvcurveto
-          47 -53 25 -53 -13 -13 -12 -12 -19 9 -6 22 -19 44 -395 270 -140 63 -81 34 -3 9 47 25 109 62 401 53 258 -12 rrcurveto
-          330 -13 293 -59 -50 vvcurveto
-          -21 -53 -41 -62 -28 vhcurveto
-          -137 -62 -218 -171 56 -3 22 0 68 31 65 37 66 37 124 66 84 43 rrcurveto
-          87 47 69 53 25 vvcurveto
-          84 -349 78 -445 12 vhcurveto
-          -336 13 -134 -10 -196 -46 rrcurveto
-          417 -579 rmoveto
-          -10 -6 -6 -9 -9 -7 6 10 9 7 6 9 9 6 -6 -9 vhcurveto
-          63 -63 rmoveto
-          -9 -7 -6 -9 -9 -6 6 9 10 6 6 9 9 7 -6 -10 vhcurveto
-          -41 -130 rmoveto
-          -12 -10 -19 0 -12 10 rrcurveto
-          12 -10 10 10 21 hhcurveto
-          22 10 -10 -12 -10 hvcurveto
-          414 -56 rmoveto
-          -10 -6 -6 -9 -10 -6 6 10 9 6 6 10 9 6 -6 -9 vhcurveto
-          endchar
+        <CharString name="uniE010" raw="1">
+          1c0788f8 181c0653 15fb894f 2750b353
+          08987cf7 014cf70a 50f7cefb 2c8b8bfb
+          2c3a4363 4d56856b 7e4df720 fb0df704
+          75d97c88 84fb233a 083a5d4a 567b1a3d
+          d9abf770 f73c1ef7 1deef708 d9918594
+          85695c5c 5921fb04 9537f71a fb1408e5
+          34eef704 05c0cab7 d8ae1aad 66c95fba
+          1e5fb66c b1919192 8eb09bb7 97cca191
+          886c6269 66a16cf7 1dfb0108 e240f719
+          2ed65f08 d360c65f 7c1a21fe c059fb93
+          eb1e28ae 75a491bf 9bef5397 27373d47
+          887fb462 a472ee60 e86bf77b 41f9787b
+          f787c9f8 3bf701a1 c7fbdbf7 48fb10cf
+          fb17d969 a74dba8b 8bd98e08 b6dcb4bc
+          c01ff2df 2ae90544 cf56a1fb 048e308e
+          6685a778 bd6c888b fb1a7f34 858191a4
+          b99ba7ad b4a4a408 a7a1a1b9 b11ad8fb
+          0af71443 1e56fb36 fb305679 b14db656
+          1fba56a4 567e7e7f 7f789485 a178b7fc
+          1ff7a2fb 20ca3aad 8894baa4 f701c9f8
+          25c0f796 7f08f7de 7ef7b950 591a7656
+          624d6f1e fb1d4dfb 6efb3fc3 88a18bcf
+          aaccb0cd b0f710cd dfb608e2 bad0c0a4
+          1adffbf1 d9fc5197 1efbe498 fb1a81fb
+          585d08f8 35fcd715 81858582 82849195
+          94929194 94918582 1eca4c15 82848582
+          82859194 95919194 94928581 1e62fb16
+          157f8178 8b7f9508 97819595 a01ba195
+          817f811f f8325315 81858582 81859195
+          94919195 94918582 1e0e 
         </CharString>
-        <CharString name="uniE011">
-          1928 438 1556 rmoveto
-          -156 -37 -81 -63 -76 -146 -61 -113 rcurveline
-          -210 vlineto
-          2 -119 7 -126 11 -44 27 -100 61 -90 85 -59 63 -44 12 -3 125 3 100 2 39 6 22 20 rrcurveto
-          31 28 31 -8 -37 vvcurveto
-          -13 16 -15 18 -8 vhcurveto
-          35 -12 0 0 -42 -29 -41 -26 -1 0 -27 33 rrcurveto
-          -31 37 -98 27 -30 vvcurveto
-          -11 -19 -25 -22 -20 vhcurveto
-          -36 -39 0 -3 28 hhcurveto
-          19 17 -9 -13 5 hvcurveto
-          4 -11 33 -14 36 -6 59 -9 13 4 65 55 41 33 71 53 47 31 47 31 47 33 9 8 10 7 23 11 22 5 20 6 45 19 35 15 210 96 49 12 255 23 203 18 rcurveline
-          109 vlineto
-          103 -1 6 -36 5 vhcurveto
-          -36 6 43 45 rlineto
-          33 34 11 30 6 66 5 68 -5 28 -26 42 rrcurveto
-          72 -44 -53 33 -70 hhcurveto
-          -44 -25 -13 -40 -40 hvcurveto
-          -45 -45 -8 -19 -66 vvcurveto
-          -59 8 -26 25 -22 vhcurveto
-          26 -25 8 0 11 19 rrcurveto
-          9 12 6 16 6 vvcurveto
-          22 50 37 31 46 61 -68 -41 -11 vhcurveto
-          -5 -17 -25 -30 -25 -17 rrcurveto
-          -45 -33 -83 41 rlineto
-          -54 26 -61 50 -58 66 -48 56 -60 59 -25 17 -57 41 -147 25 -78 -17 -70 -16 -62 31 -36 66 -13 23 -42 44 -39 31 rrcurveto
-          -72 56 55 -11 rlineto
-          30 -6 95 -40 85 -44 147 -73 17 -5 117 -2 rrcurveto
-          122 -1 5 1 96 66 rrcurveto
-          36 55 50 29 8 hhcurveto
-          7 8 8 9 3 hvcurveto
-          3 10 39 12 46 5 64 5 25 -3 23 -22 33 -30 -5 -25 -44 -28 -26 -16 -14 0 -38 21 rrcurveto
-          -59 31 -19 -2 -32 vvcurveto
-          -33 66 -34 61 59 64 56 50 79 -52 33 -123 -68 -28 -9 -46 -68 vhcurveto
-          -93 -62 -20 -5 42 vvcurveto
-          21 -24 20 -45 23 vhcurveto
-          -76 36 -55 -5 -42 -46 -31 -35 6 -65 36 -6 rrcurveto
-          18 -3 5 6 -6 23 -9 39 53 30 60 -13 74 -15 4 -64 -70 -38 -39 -20 -115 6 -52 28 -202 105 -96 39 -78 6 -48 5 -65 6 -30 3 -30 3 -61 -6 -42 -11 rrcurveto
-          202 -89 rmoveto
-          62 -34 134 -123 -24 vvcurveto
-          -1 -31 -49 -59 -53 -38 -34 -21 -44 -50 -20 -38 -41 -72 -1 -21 11 -259 3 -108 -5 -26 -28 -47 -42 -69 -55 -17 -62 37 -58 33 -17 67 34 53 33 49 69 3 42 -46 rrcurveto
-          28 -31 12 35 rlineto
-          22 56 -36 96 -56 33 -132 81 -158 -101 -1 -169 rrcurveto
-          -2 -68 -42 86 rlineto
-          -34 71 -8 41 -5 134 -5 125 4 51 20 53 53 136 78 61 125 3 62 0 14 -6 47 -52 44 -46 9 -22 -5 -46 rrcurveto
-          -3 -31 -12 -33 -16 -9 -20 -12 -14 4 -32 35 -104 112 -156 -133 84 -131 rrcurveto
-          -29 21 20 -11 39 hhcurveto
-          40 30 17 65 70 hvcurveto
-          73 68 18 26 7 52 16 117 -81 98 -128 18 -39 7 -56 -3 -28 -10 -66 -20 -6 26 61 44 128 94 129 18 113 -59 rrcurveto
-          588 -256 rmoveto
-          35 -31 4 -29 -33 14 -13 4 -20 10 -12 4 -14 5 -13 -8 -5 -19 -7 -20 -13 -8 -25 5 -26 5 -14 -8 -14 -30 -29 -61 -81 -43 -62 11 rrcurveto
-          -61 11 -67 -28 -38 vvcurveto
-          -22 -3 0 -13 21 vhcurveto
-          -10 17 -5 -16 -56 vvcurveto
-          -42 -8 -47 -8 -12 vhcurveto
-          -12 -19 -3 5 34 vvcurveto
-          75 -31 -45 -2 -78 vhcurveto
-          -2 -74 -15 59 rlineto
-          -10 33 -1 66 6 48 9 72 13 26 53 58 59 64 10 5 53 -8 73 -13 33 13 17 47 29 78 171 26 67 -61 rrcurveto
-          -323 16 rmoveto
-          -11 26 -11 -42 -29 hhcurveto
-          -22 -20 39 14 14 hvcurveto
-          12 11 0 0 30 -11 rrcurveto
-          794 -48 rmoveto
-          -11 -3 -19 0 -9 3 rrcurveto
-          4 -11 8 3 21 hhcurveto
-          22 8 -3 -4 -9 hvcurveto
-          -83 -28 rmoveto
-          -5 -3 -3 -5 -5 -3 3 5 4 3 3 5 5 3 -3 -4 vhcurveto
-          -348 -35 rmoveto
-          -6 -4 -5 4 11 vvcurveto
-          11 5 5 6 -5 vhcurveto
-          5 -6 0 -10 -5 -6 rrcurveto
-          67 19 rmoveto
-          -5 -3 -3 -5 -4 -3 3 5 5 3 3 4 5 3 -3 -5 vhcurveto
-          31 -31 rmoveto
-          -5 -3 -3 -4 -5 -3 3 5 4 3 4 5 4 3 -4 -4 vhcurveto
-          -945 -38 rmoveto
-          52 -57 -47 -67 -78 20 -50 12 -6 49 40 45 33 36 23 0 33 -38 rrcurveto
-          977 7 rmoveto
-          -5 -4 -3 -4 -5 -3 3 5 4 3 3 5 4 4 -3 -4 vhcurveto
-          -106 -133 rmoveto
-          -25 53 64 -22 24 hhcurveto
-          24 19 -6 -9 -8 -16 -8 -17 -19 -42 -8 -9 -33 hvcurveto
-          -67 -20 -33 -58 11 -77 10 -60 -32 0 -23 60 rrcurveto
-          35 -12 -16 12 -28 hhcurveto
-          -56 -6 39 86 43 hvcurveto
-          22 42 17 45 14 vvcurveto
-          13 3 11 3 4 48 -20 -27 55 vhcurveto
-          408 -87 rmoveto
-          22 -8 0 -5 -20 -20 rrcurveto
-          -13 -13 -11 -26 -22 vvcurveto
-          -20 -6 -17 -9 -8 -8 15 20 19 -11 33 -14 19 vhcurveto
-          32 -22 0 2 38 hhcurveto
-          20 28 -5 -4 14 hvcurveto
-          -722 -69 rmoveto
-          14 20 -11 -12 11 hvcurveto
-          17 -21 -7 -6 -50 -22 -35 -14 -65 -34 -48 -30 rrcurveto
-          -29 -49 -44 -24 -6 hhcurveto
-          -4 12 27 33 20 hvcurveto
-          22 31 22 48 6 25 6 27 11 32 8 14 13 25 3 0 48 -28 rrcurveto
-          -17 27 34 -14 14 hhcurveto
-          502 -11 rmoveto
-          -11 -73 -20 -27 -20 33 rrcurveto
-          -8 13 -8 23 14 vvcurveto
-          14 -8 17 -9 6 vhcurveto
-          14 -23 37 24 45 hhcurveto
-          32 1 -6 -52 -8 hvcurveto
-          -1065 -62 rmoveto
-          -58 -22 -36 -52 -1 -62 0 -56 -2 -3 -14 32 -8 21 -3 31 7 19 15 50 55 53 36 -2 rrcurveto
-          23 2 -3 -6 -16 hvcurveto
-          663 -67 rmoveto
-          -44 -6 -34 -7 -7 -21 17 22 -17 vhcurveto
-          21 -17 -25 18 -14 hhcurveto
-          -30 21 23 31 56 hvcurveto
-          59 33 8 -6 -81 vvcurveto
-          -219 -96 rmoveto
-          2 -20 6 -29 8 -14 17 -41 -50 3 -22 41 rrcurveto
-          17 -9 -23 14 -19 hhcurveto
-          -33 2 3 36 43 hvcurveto
-          57 45 18 -1 3 -54 rrcurveto
-          endchar
+        <CharString name="uniE011" raw="1">
+          1c0788f8 4a1c0614 15fb3066 3a4c3ffb
+          264efb05 18fb6607 8dfb0b92 fb12965f
+          a627c831 e050ca5f 9788f711 8eef8db2
+          91a19f08 aaa7aa83 661a7e9b 7c9d831e
+          ae7f8b8b 616e6271 8a8b70ac 086cb029
+          a66d1a80 78727577 1e67648b 88a71b9e
+          9c827e90 1f8f80ac 7daf85c6 82988fcc
+          c2b4acd2 c0baaaba aabaac94 939592a2
+          96a1909f 91b89eae 9af766eb bc97f793
+          a2f75f9d 18f70107 f28a9167 901e6791
+          b6b805ac ad96a991 cd90cf86 a771b508
+          d35f56ac 451b5f72 7e63631f 5e5e8378
+          491a5093 71a4751e a572938b 969e0894
+          97919b91 1aa1bdb0 aab9c847 62801e86
+          7a726d72 7a085e6a 38b40555 a54ebd51
+          cd5bc34f c6729c52 b4fb27a4 3d7a457b
+          4daa67cd 7ea261b7 64aa0843 c3c28005
+          a985ea63 e05ff727 429c86f7 098908f7
+          0e8a908c ebcd08af c2bda893 1b929393
+          948e1f8e 95b297b9 90cb90a4 88a275ac
+          6d86725f 6f717b7d 8b65a008 50aa7889
+          6b1a6acd 69c8c6cb c3bdda57 acfb0f47
+          6f825d47 1e2e4d77 86b51aa0 739f5ea2
+          1e3faf54 86615d6c 68914aaf 85089d88
+          909185a2 82b2c0a9 c77ed57c 8f4b4565
+          6477fb07 9157a7fb 5ef42bb2 3d915b90
+          4a916d8e 6d8e4e85 618008f7 5e3215c9
+          69f71afb 0f731a8a 6c5a5056 6569765f
+          59776562 438a7696 fb978efb 0086716f
+          5c614654 7a4db051 ac7acead c0acbcd0
+          8eb55d08 a76c97ae 05a1c367 eb53acfb
+          18dcfb32 268afb3d 08894761 e10569d2
+          83b486f7 1a86f711 8fbe9fc0 c0f71cd9
+          c8f7118e c98b9985 ba57b75d 9475865d
+          08886c7f 6a7b8277 7f7d8f6b ae23f704
+          fb30fb19 dffb1708 6ea09f80 b21bb3a9
+          9cccd11f d4cf9da5 92bf9bf7 093aedfb
+          149d6492 53886f81 497785a5 c8b7f714
+          e9f7159d f7055008 f8e0fb94 15ae6c8f
+          6e6a997e 8f77957f 8f7d907e 83867884
+          777e8372 9071907d 837d6d6e 4e3a604d
+          96084e96 486f651a 75888b7e a01e819c
+          867b531a 61835c83 7f1e7f78 8890ad1a
+          d66c5e89 3d1e8941 7cc60581 ac8acd91
+          bb94d398 a5c0c5c6 cb9590c0 83d47eac
+          989cbaa8 d9f73fa5 ce4e08fb d79b1580
+          a580616e 1b7577b2 99991f97 968b8ba9
+          8008f9ae 5b158088 788b828e 088f8093
+          8ea01ba1 93888782 1f386f15 86888886
+          86888e90 8f8e8e90 908e8887 1efbf068
+          15858786 8f961a96 90909186 1e90858b
+          81868508 ce9e1586 88888687 888e9090
+          8e8e8f90 8e88861e aa6c1586 88888786
+          888e908f 8e8f908f 8e87871e fe456515
+          bf525c48 3d9f5997 85bcb3b8 acafa28b
+          ac6508fa 65921586 87888786 888e908f
+          8e8e908f 8f88871e 21fb1915 72c0cb75
+          a31ba39e 8582837b 837a7861 83826a1f
+          48776a51 963e954f 6b8b74c7 08ae7f7b
+          976f1b53 85b2e1b6 1fa1b59c b8991a98
+          8e968e8f bb7770c2 1ef82c34 15a1838b
+          86777708 7e7e8071 751a7785 7a828383
+          9a9f9e80 ac7d9e1e ab758b8d b11b9fa7
+          8687991f fd664615 999f807f 961f9c76
+          84855975 687d4a69 5b6d086e 5a5f7385
+          1b8797a6 ac9f1fa1 aaa1bb91 a491a696
+          ab939998 a48e8bbb 6f087aa6 ad7d991b
+          f88a8015 80427770 77ac0883 9883a299
+          1a99839c 82911e99 74b0a3b8 1bab8c85
+          57831ffe bd4d1551 7567578a 4d8b5389
+          887dab83 a088aa92 9e9abdc2 c0af8908
+          a28d8885 7b1ff92b 48155f85 69848476
+          9ca17a1e a07a729d 7d1b6da0 a2aac31f
+          c6ac9385 3a1afb6f 2b158d77 916e937d
+          9c62598e 75b4089c 82749978 1b6a8d8e
+          afb61fc4 b89d8a8e 55080e 
         </CharString>
-        <CharString name="uniE012">
-          1917 874 1772 rmoveto
-          -29 -19 -69 -94 -56 -98 rrcurveto
-          -101 -175 -72 88 rlineto
-          -40 50 -35 85 -6 50 -7 63 -22 37 -37 6 rrcurveto
-          -47 10 -3 -10 31 -69 28 -62 0 -29 -31 -37 -50 -63 -104 3 -25 63 -9 25 9 60 19 40 31 69 -3 10 -47 -10 -41 -6 -19 -37 -6 -79 -13 -141 63 -57 163 7 rrcurveto
-          101 6 34 -16 41 -63 28 -40 29 -91 9 -73 19 -144 -41 -22 -107 101 -75 69 -210 62 -66 -25 -75 -28 53 -34 151 -22 103 -19 72 -35 91 -88 rrcurveto
-          76 -69 50 -78 -44 vvcurveto
-          -53 -13 -10 -40 19 vhcurveto
-          -95 41 -153 -13 -91 -59 rrcurveto
-          -101 -66 -72 -160 -160 vvcurveto
-          -308 427 -148 229 230 vhcurveto
-          100 97 51 210 -54 97 -56 107 141 -28 119 -119 72 -73 41 -81 28 -129 rrcurveto
-          41 -176 54 -65 128 vvcurveto
-          97 -69 214 -32 vhcurveto
-          -12 -13 38 43 79 6 3 107 -22 hvcurveto
-          201 -38 119 -106 -60 -94 -40 -63 6 -135 44 -44 44 -44 166 -6 63 41 60 37 3 195 -57 66 rrcurveto
-          28 -22 -50 22 -38 hhcurveto
-          -72 3 -135 97 54 vvcurveto
-          19 35 21 41 13 vhcurveto
-          91 22 163 169 25 95 31 131 -157 132 -238 44 -97 19 -19 16 15 47 16 44 -9 9 -35 -12 rrcurveto
-          -38 -16 -12 16 56 vvcurveto
-          107 -173 260 -97 35 vhcurveto
-          -94 37 16 0 -66 -37 rrcurveto
-          138 -189 rmoveto
-          12 13 -22 -25 -25 -16 -22 -19 -15 -7 16 16 10 hvcurveto
-          9 19 -12 21 -25 10 -29 9 -22 41 3 38 rrcurveto
-          66 0 0 35 -69 vhcurveto
-          -41 19 28 -32 16 hhcurveto
-          -101 -78 rmoveto
-          -25 16 -22 16 44 -7 -79 -131 -53 vhcurveto
-          -63 -151 -22 28 44 176 28 104 0 37 -28 10 rrcurveto
-          15 -47 -3 85 44 hhcurveto
-          19 12 -22 -25 hvcurveto
-          179 -151 rmoveto
-          -25 -40 -28 -60 -10 -31 -12 -35 0 25 9 69 10 66 25 82 19 34 31 50 9 0 7 -40 6 -29 -16 -53 -25 -38 rrcurveto
-          -260 76 rmoveto
-          9 -16 0 -57 -9 -53 -22 -100 0 0 -57 62 -72 76 -3 25 63 -22 rrcurveto
-          28 -13 19 13 28 vvcurveto
-          25 -19 32 -19 6 vhcurveto
-          9 -25 3 10 35 hhcurveto
-          28 3 31 -13 10 -15 rrcurveto
-          -132 -424 rmoveto
-          -31 -60 -35 135 19 101 rrcurveto
-          25 103 16 -125 9 -69 3 -69 -6 -16 rlinecurve
-          88 122 rmoveto
-          -25 -6 -22 -7 -6 -13 22 25 -12 vhcurveto
-          26 -10 7 21 15 hhcurveto
-          19 13 -21 -26 hvcurveto
-          863 -109 rmoveto
-          -19 -13 -41 -13 -40 hhcurveto
-          -60 -12 13 37 15 hvcurveto
-          19 54 -16 0 -204 -57 -31 -9 31 19 69 34 110 57 22 0 79 -41 50 -25 31 -35 -9 -15 rrcurveto
-          -863 -16 rmoveto
-          -10 -6 -6 -10 -9 -7 6 10 9 7 7 9 10 6 -7 -9 vhcurveto
-          932 -79 rmoveto
-          -3 -50 -16 -41 -19 4 rrcurveto
-          -75 9 -66 -57 16 -56 rrcurveto
-          -35 12 -6 -25 -19 hhcurveto
-          -19 -15 16 19 19 -25 6 -29 -6 hvcurveto
-          -31 -10 -66 -15 -50 -13 -82 -16 -6 3 38 44 22 26 34 18 19 -3 rrcurveto
-          53 -9 123 47 34 vvcurveto
-          16 -13 13 -19 -15 -16 -13 -12 -19 -66 -3 -129 12 vhcurveto
-          -15 3 -10 19 22 vvcurveto
-          44 154 88 28 -28 vhcurveto
-          10 -10 -29 -22 -40 -15 -85 -35 19 -9 182 -7 100 -3 44 16 44 56 35 38 28 31 3 4 rrcurveto
-          3 0 -41 -54 -3 hvcurveto
-          -1048 -263 rmoveto
-          56 -44 79 -217 -32 -31 -9 -9 -16 28 -9 44 -25 100 -142 132 -100 19 -60 9 7 6 84 0 60 4 75 -19 32 -22 rrcurveto
-          806 -19 rmoveto
-          -16 -12 -15 -16 -16 -34 -10 -9 -28 vhcurveto
-          -29 -10 -22 7 15 vvcurveto
-          29 51 25 84 12 vhcurveto
-          13 9 -9 -19 hvcurveto
-          -292 -50 rmoveto
-          -9 -10 -28 -3 -22 10 -25 9 9 9 35 0 34 4 19 -10 -13 -9 rrcurveto
-          -649 -98 rmoveto
-          91 -75 9 -22 -16 -110 -9 -69 -28 -75 -25 -25 -60 -63 -163 3 -94 63 -151 97 10 242 153 78 116 60 57 -9 110 -95 rrcurveto
-          1205 -238 rmoveto
-          25 -38 0 -31 -25 -38 -50 -78 -79 -10 -37 73 -22 43 3 35 34 50 54 76 47 0 50 -82 rrcurveto
-          -214 1488 rmoveto
-          -40 -44 -10 -44 13 -57 12 -50 -9 -57 -31 -43 -66 -95 6 -44 69 63 rrcurveto
-          32 31 79 22 63 hhcurveto
-          122 88 84 123 81 -57 50 -119 26 hvcurveto
-          -69 12 -38 -12 -44 -47 rrcurveto
-          242 -79 rmoveto
-          50 -41 0 -6 -56 -69 -50 -63 -22 -6 -47 28 -32 19 -28 53 -6 47 rrcurveto
-          69 -10 13 13 59 hhcurveto
-          41 57 -22 -22 31 hvcurveto
-          endchar
+        <CharString name="uniE012" raw="1">
+          1c077df9 fe1c06ec 156e7846 2d532908
+          26fb4343 e30563bd 68e085bd 84ca75b0
+          6691085c 958881aa 46a74d8b 6e6c6659
+          4c238e72 ca82a494 c79eb3aa d088955c
+          81628578 66853c7e fb21ca52 f7379208
+          f091ad7b b44ca763 a8309442 9efb2462
+          7520f040 d0fb66c9 4972406f c069f72b
+          75f278d3 68e63308 d746bd3d 5f1a567e
+          81639e1e 2cb4fb2d 7e305008 264943fb
+          34fb341a fbc8f83f fb28f779 f77a1eef
+          ecbef766 55ec53f6 f7216ff7 0bfb0bd3
+          42b43aa7 fb1508b4 fb44c14a f7141aec
+          46f76a6b 1e7f7eb1 b6da918e f6751ff7
+          5d65f70b 214f2d63 4c91fb1b b75fb75f
+          f73a85ca b4c7b08e f75752cd 08a77559
+          a1651b43 8efb1bec c11a9eae a0b4981e
+          e6a1f737 f73da4ea aaf717fb 31f718fb
+          82b72a9e 789b9aba 9bb78294 687f0865
+          7b7f9bc3 1af6fb41 f7982aae 1e2db09b
+          8b496608 f71efb51 15979875 72727b75
+          787c849b 9b951f94 9e7fa072 956e9475
+          b48eb108 cd8b8bae 461e629e a76b9b1b
+          263d1572 9b759bb7 843cfb17 561e4cfb
+          2b75a7b7 f744a7f3 8bb06f95 089a5c88
+          e0b71b9e 9775721f f747fb2b 1572636f
+          4f816c7f 688ba494 d095cda4 dd9eadaa
+          bd948b92 63916e7b 56726508 fb98d715
+          947b8b52 82567527 8b8b52c9 43d788a4
+          ca7508a7 7e9e98a7 1aa478ab 78911e94
+          728e95ae 1ba78eaa 7e957c08 fb18fc3c
+          156c4f68 f71b9ef0 08a4f29b fb119446
+          8e46857b 19e3f70e 15728575 84857ea1
+          a47f1ea5 8192a09a 1b9e9876 711ff9f3
+          fb011578 7e627e63 1b4f7f98 b09a1f9e
+          c17b8bfb 60526c82 aa9ed0ad f702c4a1
+          8bda62bd 72aa6882 7c08fdf3 7b158185
+          85818284 91959492 92949591 84821efa
+          383c1588 597b6278 8f084094 49529b53
+          08689785 72781b78 7c9b9e9e 72916e85
+          1f6c8149 7c597e39 7b858eb1 b7a1a5ad
+          9d9e8808 c082f70f baad1a9b 7e98787c
+          7b7e7f78 4988fb15 971e7c8e 819ea11a
+          b7f72ee3 a76f1e95 816e7563 7c36689e
+          82f74a84 ef88b79b b7c3aeb1 a7aa8e8f
+          088e8b62 55881ffe acfb9b15 c35fdafb
+          6d6b6c82 827ba782 b772effb 22f71827
+          9e4f9492 91df8bc7 8fd678ab 7508f9ba
+          78157b7f 7c7b7b69 81826f1e 6e817592
+          9a1aa8be a4df971e 98948278 1ffbb859
+          1582816f 88759572 949494ae 8bad8f9e
+          817e8208 fd1d2915 e6409475 7bfb0282
+          466f4072 724f4cfb 378e2dca fb2bec95
+          f786f72d d9f708c7 c482f702 2c081c04
+          b5fb8215 a4658b6c 7265593d 3c8166d4
+          75b68eae adbdc1d7 ba8bbd39 08fb6a1c
+          05d01563 5f815f98 52975982 526c6049
+          2c915fd0 ca08abaa daa1ca1b f70ee3df
+          f70fdc52 bdfb0ba5 1f469765 7f5f5c08
+          f7863c15 bd628b85 5346594c 75855ca7
+          6b9e6fc0 85ba08d0 819898c6 1bb4c475
+          75aa1f0e   
         </CharString>
-        <CharString name="uniE013">
-          1928 173 1341 rmoveto
-          -46 -7 -28 -22 -22 -40 -12 -22 6 -16 30 -30 21 -22 33 -17 21 0 rrcurveto
-          34 2 0 0 -41 23 -51 27 -3 27 42 39 53 47 141 -10 146 -62 144 -61 132 -10 87 46 rrcurveto
-          65 31 31 3 -28 vvcurveto
-          -31 -47 -38 -72 -28 vhcurveto
-          -33 -13 -11 -8 22 3 25 5 33 -8 28 -18 58 -40 25 -1 -33 37 -15 18 -5 18 8 13 rrcurveto
-          17 28 47 -17 -35 vvcurveto
-          -17 8 -4 17 6 vhcurveto
-          14 5 39 4 36 2 rrcurveto
-          66 1 -69 22 rlineto
-          -75 24 -52 39 33 vvcurveto
-          11 13 9 14 24 0 5 30 -30 vhcurveto
-          -35 33 -59 -41 rlineto
-          -107 -72 -58 1 -199 83 -73 32 -57 11 -89 3 -66 1 -70 -1 -22 -3 rrcurveto
-          1346 -3 rmoveto
-          -40 -7 -87 -28 -69 -28 rrcurveto
-          -101 -39 -37 -8 -57 8 -58 6 -7 -2 25 -14 rrcurveto
-          -11 17 59 -7 57 hhcurveto
-          75 53 10 30 72 hvcurveto
-          198 85 146 6 48 -74 19 -29 1 -13 -15 -19 -24 -28 25 -3 27 27 27 26 -4 39 -31 40 -22 25 -28 9 -88 5 -59 3 -83 -2 -39 -7 rrcurveto
-          -315 -246 rmoveto
-          11 -5 14 1 4 5 7 5 -10 5 -17 -2 rrcurveto
-          -17 -5 -5 -4 13 hvcurveto
-          426 -7 rmoveto
-          -22 -9 -36 -25 -24 -22 rrcurveto
-          -36 -35 -8 -20 -61 vvcurveto
-          -89 11 -35 30 24 22 66 33 -13 vhcurveto
-          -12 33 42 42 56 8 44 8 19 -7 38 -34 34 -31 3 -8 -23 8 -18 6 -45 8 -39 3 -66 5 8 -5 84 -19 rrcurveto
-          21 -3 26 -20 13 -19 31 -49 -23 -72 -61 -36 -79 -45 -64 12 -135 88 -36 23 -34 29 -5 11 -5 11 0 -7 5 -18 13 -57 -58 11 -71 64 -142 132 -24 11 -25 -60 rrcurveto
-          -8 -20 -20 -33 -17 -22 -29 -36 -3 -1 -28 26 -22 19 -12 3 -13 -12 -14 -14 -11 3 -19 18 rrcurveto
-          15 -14 -20 11 -10 hhcurveto
-          -12 0 4 13 12 hvcurveto
-          20 21 -11 41 -27 hhcurveto
-          -9 -29 -19 -23 -21 hvcurveto
-          -82 -85 -27 -17 -34 9 -24 5 -23 -10 -27 -23 -55 -53 -106 -52 -72 -9 -52 -8 -17 6 -33 33 rrcurveto
-          83 -83 49 132 114 hhcurveto
-          31 22 4 5 -5 hvcurveto
-          -4 5 -35 3 -37 1 rrcurveto
-          -68 hlineto
-          43 24 rlineto
-          47 23 48 -8 46 -39 20 -17 5 -20 -8 -39 rrcurveto
-          -33 -6 3 -19 11 hhcurveto
-          25 23 55 62 46 -12 25 -41 41 hvcurveto
-          42 -42 -24 11 -48 hhcurveto
-          -50 -22 -11 -50 -49 hvcurveto
-          -99 -101 5 -130 105 -105 rrcurveto
-          34 -34 -40 -5 rlineto
-          -30 -3 -16 -16 -14 -40 -17 -47 2 -14 20 -32 rrcurveto
-          25 -39 725 -3 rlineto
-          398 -3 392 0 80 3 144 5 rcurveline
-          44 vlineto
-          23 -11 33 -12 17 vhcurveto
-          39 -30 0 14 31 hhcurveto
-          13 6 7 9 -5 hvcurveto
-          10 -4 -32 6 -31 hhcurveto
-          -56 hlineto
-          61 63 rlineto
-          51 53 10 20 6 72 5 63 -5 33 -20 30 -49 75 -83 37 -64 -25 rrcurveto
-          -823 -311 rmoveto
-          -35 35 33 -28 6 hhcurveto
-          8 12 -17 -22 8 hvcurveto
-          -33 13 12 -7 55 hhcurveto
-          66 hlineto
-          -32 -34 -17 -20 -19 -35 -6 -23 rlinecurve
-          -25 -5 -11 -19 -7 hhcurveto
-          -19 -17 45 21 12 hvcurveto
-          5 7 -8 21 -14 15 -14 16 -8 22 6 8 6 12 -54 4 -127 -2 -102 -2 -55 -3 34 -3 rrcurveto
-          63 -8 -52 -20 -32 -14 -26 -25 -9 -32 rlinecurve
-          -20 -54 -41 -8 50 vvcurveto
-          45 -44 46 -44 -39 -55 -49 -48 -15 vhcurveto
-          -15 -44 -23 11 50 vvcurveto
-          27 -6 25 -10 4 vhcurveto
-          -37 24 29 12 115 8 95 6 43 11 69 38 47 27 59 44 25 25 27 26 23 22 5 0 5 -1 33 -29 34 -32 rrcurveto
-          444 -19 rmoveto
-          58 -44 45 -42 -3 -8 rrcurveto
-          -7 -2 14 -6 19 hhcurveto
-          21 31 -5 -4 20 hvcurveto
-          36 -11 -33 -30 rlineto
-          -17 -16 -14 -26 -18 vvcurveto
-          -48 -27 -2 -17 47 vhcurveto
-          -23 68 -47 48 -30 -11 -14 -6 -28 -36 -18 -38 rrcurveto
-          -39 -79 -23 -8 64 vvcurveto
-          30 -13 25 -20 15 vhcurveto
-          -33 22 1 2 66 6 44 3 -19 3 -76 2 rrcurveto
-          -74 2 -49 7 10 vvcurveto
-          14 138 153 16 4 vhcurveto
-          1 1 51 -36 58 -45 rrcurveto
-          426 -123 rmoveto
-          23 0 -6 -64 -30 hvcurveto
-          -37 -80 -35 -12 67 vvcurveto
-          25 -11 28 -12 11 vhcurveto
-          -39 33 12 19 52 -11 rrcurveto
-          -5 27 34 -5 16 hhcurveto
-          -862 -15 rmoveto
-          -8 -6 -8 -8 -8 -16 -25 -30 -9 vhcurveto
-          -20 -61 -27 2 61 vvcurveto
-          22 -11 20 -12 5 vhcurveto
-          19 -48 26 18 69 hhcurveto
-          39 31 -6 -9 hvcurveto
-          450 -121 rmoveto
-          -7 -5 -9 0 -6 5 rrcurveto
-          6 -5 5 5 11 hhcurveto
-          11 4 -5 -6 -4 hvcurveto
-          endchar
+        <CharString name="uniE013" raw="1">
+          1c0788f7 411c053d 155d846f 7575637f
+          75917ba9 6da075ac 7aa08b08 ad8d8b8b
+          62a258a6 88a6b5b2 c0baf721 81f7264d
+          f7244ef7 1881e2b9 08ccaaaa 8e6f1a6c
+          5c65436f 1e6a7e80 83a18ea4 90ac83a7
+          79c563a4 8a6ab07c 9d869d93 98089ca7
+          ba7a681a 7a93879c 911e9990 b28faf8d
+          08cd8c46 a10540a3 57b2ac1a 96989499
+          a38b90a9 6d1e68ac 50620520 43518cfb
+          5bde42ab 5296328e 498c458a 7588081c
+          05428815 6384346f 466f0826 64668352
+          93519184 89a47d08 809cc684 c41bd6c0
+          95a9d31f f75ae0f7 2691bb41 9e6e8c7e
+          7c78736f a488a6a6 a6a587b2 6cb375a4
+          6f943390 508e3889 648408fb cffb8a15
+          9686998c 8f909290 81907a89 087a8686
+          87981ff8 3e841575 82677273 75086768
+          83774e1a 329668a9 a3a1cdac 7e1e7fac
+          b5b5c393 b7939e84 b169ad6c 8e837493
+          79915e93 648e4990 9386df78 08a088a5
+          779878aa 5a74434e 673c5e4b 97fb1be3
+          67a269a8 86968696 8b849079 98525196
+          44cbfb22 f7187396 724f0883 77776a7a
+          756e6788 8a6fa575 9e7f8e7e 7f7d7d80
+          8e789d08 9a7d7796 811b7f8b 8f98971f
+          9fa080b4 701b826e 7874761f 3936707a
+          69947390 74817074 54562157 43825783
+          7a916aac 08de38bc f718f706 1baaa18f
+          90861f87 90688e66 8c084706 b6a305ba
+          a2bb83b9 649f7a90 77836408 6a858e78
+          961ba4a2 c2c9b97f a462b41f b5617396
+          5b1b5975 80595a1f 282690fb 16f42208
+          ad696386 056d887b 7b7d637a 5c8d7d9f
+          6b08a464 f9698805 f82288f8 1c8bdb8e
+          f7249018 b707a280 ac7f9c1e b26d8b99
+          aa1b9891 9294861f 95876b91 6c1b5306
+          c8ca05be c0959f91 d390ca86 ac77a95a
+          d638b04b 7208fdcb fbcb1568 aeac6f91
+          1b93977a 75931f6a 989784c2 1bcd066b
+          697a7778 68857419 72868078 841b787a
+          b8a0971f 909283a0 7d9a7d9b 83a19193
+          9197558f fb138925 895488ad 8808ca83
+          57776b7d 7172826b 19775562 83bd1ab8
+          5fb95f64 545a5b7c 1e7c5f74 96bd1aa6
+          85a4818f 1e66a3a8 97f70793 ea91b696
+          d0b1baa6 c6b7a4a4 a6a5a2a1 908b908a
+          ac6ead6b 08f85078 15c55fb8 61888308
+          84899985 9e1ba0aa 86879f1f af806a6d
+          057a7b7d 71791a5b 70897aba 1e74cf5c
+          bb6d807d 856f6779 6508643c 7483cb1a
+          a97ea477 9a1e6aa1 8c8dcd91 b78e788e
+          3f8d0841 8d5a9295 1a99f71e f72d9b8f
+          1e8c8cbe 67c55e08 f83efb0f 15a28b85
+          4b6d1f66 3b687fce 1aa480a7 7f961e64
+          ac979ebf 800886a6 ad869b1b fdf27c15
+          83858383 837b726d 821e774e 708dc81a
+          a1809f7f 901e9e5b a59dd01b b2aa8582
+          1ff856fb 0d158486 828b8590 08918690
+          90961b96 8f868587 1f0e 
         </CharString>
-        <CharString name="uniE014">
-          1904 421 1779 rmoveto
-          -16 -13 -85 -10 -88 hhcurveto
-          -164 hlineto
-          -6 -835 -4 -461 10 -394 13 -22 rlinecurve
-          -32 18 205 -9 647 hhcurveto
-          476 382 13 15 16 hvcurveto
-          18 19 -3 60 -25 79 -28 98 0 44 25 32 rrcurveto
-          63 54 -38 22 -158 hhcurveto
-          -73 -63 9 10 9 41 44 54 41 hvcurveto
-          107 92 82 236 218 vvcurveto
-          -3 303 -205 258 -309 88 -142 41 -53 4 -127 -32 -173 -41 -136 -82 -107 -123 rrcurveto
-          -72 -82 3 142 rlineto
-          3 79 0 82 22 vvcurveto
-          -3 41 -41 9 -35 -34 rrcurveto
-          754 -300 rmoveto
-          85 -38 16 -38 -60 -19 -19 -6 31 -41 57 -41 82 -57 19 -6 -16 41 -34 95 97 -73 92 -135 53 -79 35 -104 6 -89 rrcurveto
-          13 -145 -32 123 -44 171 -85 167 -31 -19 rlinecurve
-          -13 -10 16 -72 31 -79 79 -177 0 -129 -69 -120 -107 -180 -322 -6 -82 177 -54 123 13 75 91 86 95 88 104 -6 104 -95 47 -41 7 -38 -13 -94 -19 -111 3 -6 44 41 rrcurveto
-          26 28 22 70 63 vvcurveto
-          88 -22 38 -82 63 vhcurveto
-          47 -60 -79 35 -35 hhcurveto
-          -38 -28 9 16 3 hvcurveto
-          22 79 -66 139 -82 50 rrcurveto
-          -104 60 -123 13 -51 vvcurveto
-          -15 28 -16 35 38 63 -35 -44 41 vhcurveto
-          126 -123 -31 -148 -168 -89 rrcurveto
-          -53 -28 -13 -28 16 -35 9 -28 13 -48 3 -25 3 -25 22 -54 19 -38 73 -132 -22 -22 -205 6 -126 3 -76 16 -19 28 rrcurveto
-          -16 26 -12 97 101 vvcurveto
-          161 6 16 57 -16 vhcurveto
-          34 -9 38 -19 10 -16 rrcurveto
-          22 -38 117 3 38 vvcurveto
-          19 -29 13 -35 -37 -63 34 45 -41 vhcurveto
-          -60 56 -19 54 98 vvcurveto
-          110 19 38 97 91 vhcurveto
-          108 104 19 7 132 -19 82 -10 91 -12 35 -7 35 -6 9 0 -19 6 rrcurveto
-          -22 10 -19 19 16 vvcurveto
-          37 13 -3 98 -44 vhcurveto
-          -927 -120 rmoveto
-          41 -25 37 3 45 22 rrcurveto
-          56 32 7 -7 -100 vvcurveto
-          -111 0 0 -86 44 vhcurveto
-          -50 26 -63 12 -28 -9 rrcurveto
-          -45 -13 -12 13 63 vvcurveto
-          91 9 3 89 -44 vhcurveto
-          1091 10 rmoveto
-          -13 -10 -19 0 -12 10 rrcurveto
-          12 -10 10 10 22 hhcurveto
-          22 9 -10 -12 -9 hvcurveto
-          -874 -458 rmoveto
-          -78 -50 -29 -133 -104 -28 13 38 9 vhcurveto
-          7 28 31 16 44 -6 38 -4 57 10 28 19 rrcurveto
-          73 41 28 -3 -45 vvcurveto
-          -293 -315 rmoveto
-          -10 -25 -9 9 35 vvcurveto
-          -3 35 9 19 10 -13 9 -9 3 -29 -9 -22 rrcurveto
-          135 -151 rmoveto
-          32 38 15 23 12 hvcurveto
-          16 22 16 -10 19 -47 13 -38 25 -25 16 9 53 35 41 -98 -19 -117 rrcurveto
-          -19 -129 -85 -35 123 vvcurveto
-          117 -117 123 -107 -101 0 0 79 29 vhcurveto
-          19 50 6 0 25 -47 rrcurveto
-          -28 16 41 -22 31 hhcurveto
-          1152 -139 rmoveto
-          -32 -44 -16 -66 10 -35 rrcurveto
-          -41 9 -9 -22 -29 hhcurveto
-          -25 -19 31 44 41 -9 57 -10 29 hvcurveto
-          34 -12 12 16 44 hhcurveto
-          38 38 16 19 10 hvcurveto
-          12 19 16 6 9 -6 7 -10 -16 -44 -28 -44 rrcurveto
-          -445 -3 rmoveto
-          -28 -44 -16 -63 9 -35 rrcurveto
-          -41 10 -10 -22 -31 hhcurveto
-          -32 -6 19 44 12 hvcurveto
-          10 31 -3 57 -19 32 rrcurveto
-          72 -38 22 29 98 hhcurveto
-          72 0 -4 -75 -50 hvcurveto
-          -350 1003 rmoveto
-          12 -10 19 0 13 10 rrcurveto
-          12 9 -9 10 -22 hhcurveto
-          -22 -10 -10 -12 10 hvcurveto
-          endchar
+        <CharString name="uniE014" raw="1">
+          1c0770f8 391c06f3 157b7e36 81331bfb
+          380685fd d787fc61 95fc1e98 75196b9d
+          f76182f9 1b1bf870 f812989a 9b1f9d9e
+          88c772da 6fed8bb7 a4ab08ca c165a1fb
+          321b424c 949594b4 b7c1b41f f6e7ddf7
+          80f76e1a 88f7c3fb 61f796fb c9e3fb22
+          b4568ffb 136bfb41 62fb1c39 20fb0f08
+          43398ef7 22058eda 8bdda11a 88b46294
+          686908f9 86fbc015 e0659b65 4f787885
+          aa62c462 dd529e85 7bb469ea ec42e7fb
+          1bc03cae 23913208 98fb256b f70f5ff7
+          3f36f73b 6c78197e 819b43aa 3cdafb45
+          8bfb1546 fb0c20fb 48fbd685 39f74555
+          f70f98d6 e6e1eae3 f385f32c ba629265
+          7e2d78fb 038e85b7 b408a5a7 a1d1ca1a
+          e375b139 ca1eba4f 3cae681b 656f949b
+          8e1fa1da 49f71f39 bd0823c7 fb0f9858
+          1a7ca77b aeb1ca68 5fb41ef7 12fb0f6c
+          fb28fb3c 3208566f 7e6f9b68 946f985b
+          8e728e72 a1559e65 d4fb1875 75fb6191
+          fb128e3f 9b78a708 7ba57fec f01af735
+          919bc47b 1ead82b1 78957b08 a165f709
+          8eb11a9e 6e986866 4cadb862 1e4fc378
+          c1ed1af7 029eb1ec e61ef700 f39e92f7
+          1878dd81 e67fae84 ae85948b 78910875
+          95789e9b 1ab09888 ed5f1efe 33fb0c15
+          b472b08e b8a108c3 ab928427 1afb038b
+          8b35b71e 59a54c97 6f82085e 7e7f98ca
+          1ae6948e e45f1efa d795157e 81788b7f
+          95089781 9595a11b a194817f 821ffdfe
+          fc5e153d 596efb19 236f98b1 941e92a7
+          aa9bb785 b187c495 a79e08d4 b4a7885e
+          1afbb9fb cf158172 8294ae1a 88ae949e
+          957e9482 8e6e8275 08f71bfb 2b15abb1
+          9aa2971f 9ba19b81 9e5c9865 a4729b94
+          c0aeb429 78fb0908 78fb1536 68f70f1a
+          f709fb09 f70f2026 8b8bdaa8 1e9ebd91
+          8ba45c08 6f9bb475 aa1b1c04 80fb1f15
+          6b5f7b49 95680862 9482756e 1b7278aa
+          b7b482c4 81a81fad 7f979bb7 1bb1b19b
+          9e951f97 9e9b9194 8592817b 5f6f5f08
+          fc518815 6f5f7b4c 94680862 9581756c
+          1b6b859e b7971f95 aa88c478 ab08d365
+          a1a8ed1b d38b8740 591ffbf2 fa7f1597
+          819e8b98 95089794 8295751b 7581817f
+          951f0e   
         </CharString>
-        <CharString name="uniE015">
-          1928 363 1324 rmoveto
-          -86 -24 -102 -65 -57 -68 -27 -34 -11 -29 3 -35 rrcurveto
-          5 -49 140 -5 rlineto
-          -4 173 -1 -31 -175 hhcurveto
-          -134 -27 -12 -67 -69 27 -11 150 195 2 -30 -5 -194 hvcurveto
-          -147 -5 -9 -1 -5 -34 -8 -52 107 -107 113 -52 124 -59 229 -27 272 11 261 9 174 45 173 100 rrcurveto
-          54 32 21 -70 rlineto
-          11 -38 19 -40 13 -9 13 -12 44 -6 42 3 63 3 18 10 19 33 14 26 5 32 -8 27 rrcurveto
-          -11 44 -38 -41 rlineto
-          -22 -21 -27 -19 -13 hhcurveto
-          -65 -38 143 30 57 hvcurveto
-          14 8 40 3 34 -3 rrcurveto
-          33 -5 25 5 10 vvcurveto
-          9 -42 6 -61 -78 -25 -4 -18 -51 -239 -137 -129 -22 vhcurveto
-          -30 -5 -72 -16 -60 -12 -82 -19 -79 -4 -182 7 rrcurveto
-          -334 12 -116 35 -138 129 rrcurveto
-          78 -83 11 12 169 hhcurveto
-          141 8 -2 -46 51 hvcurveto
-          81 -75 62 -25 121 -8 rrcurveto
-          115 -7 132 24 29 vvcurveto
-          9 -13 2 -22 -8 vhcurveto
-          -6 -21 -60 -7 -53 hhcurveto
-          -74 -32 8 22 -26 hvcurveto
-          -35 32 -5 58 31 11 9 3 23 -11 17 -16 49 -46 24 -4 64 32 rrcurveto
-          18 35 57 13 48 hhcurveto
-          68 12 -5 -27 -40 11 0 60 40 hvcurveto
-          40 27 38 5 161 3 185 1 1 0 -114 11 -66 7 -145 6 -111 2 -186 1 -80 16 78 21 18 5 211 0 242 -5 rrcurveto
-          438 -10 -5 86 rlineto
-          -3 69 -6 16 -19 -7 -31 -9 -694 6 -66 11 rrcurveto
-          -29 5 -24 13 8 vvcurveto
-          11 70 5 126 -2 vhcurveto
-          234 -3 48 5 -150 12 rrcurveto
-          -110 10 -22 78 rlineto
-          -13 41 -6 40 5 5 4 5 50 -18 54 -27 172 -83 138 -36 104 11 54 6 54 18 24 19 rrcurveto
-          31 25 8 19 62 vvcurveto
-          85 -19 28 -60 -51 -45 -44 -53 vhcurveto
-          -1 -49 -30 -40 -53 -19 -53 -21 -98 29 -186 86 -242 113 -19 3 -296 7 -188 3 -105 -5 -53 -16 rrcurveto
-          643 -46 rmoveto
-          72 -30 84 -102 -59 vvcurveto
-          -41 -3 -4 -61 5 vhcurveto
-          -49 2 -14 8 20 vvcurveto
-          47 -35 63 -24 -13 -22 -11 -14 -13 vhcurveto
-          -27 -26 -9 0 -161 35 -78 18 -19 -2 -50 -24 -55 -25 -3 0 -47 32 -59 43 -54 0 -54 -43 rrcurveto
-          -35 -44 -11 -59 38 hhcurveto
-          13 11 -7 -9 -10 -42 -6 -52 -112 -16 21 76 51 hvcurveto
-          42 61 141 82 89 18 109 19 414 -16 63 -27 rrcurveto
-          785 5 rmoveto
-          13 -21 -66 -134 -30 -11 -38 -14 -7 17 29 32 rrcurveto
-          16 16 11 26 16 vvcurveto
-          35 29 54 19 8 9 -7 -9 7 vhcurveto
-          -1353 -131 rmoveto
-          25 -11 20 -25 6 -27 rrcurveto
-          -24 5 9 -21 5 hhcurveto
-          6 21 21 27 19 hvcurveto
-          45 59 79 16 109 -28 rrcurveto
-          -11 44 64 -8 35 hhcurveto
-          62 4 -43 -34 rlineto
-          -37 -28 -19 -4 -75 10 -97 11 -89 -21 -54 -49 -19 -18 -24 -50 -11 -47 -18 -71 -3 -5 -11 35 -6 22 -10 59 -6 53 -8 68 -13 35 -29 29 -55 56 3 9 70 -32 rrcurveto
-          1377 11 rmoveto
-          -4 -4 -4 -4 -5 -3 4 4 5 3 3 5 4 4 -3 -5 vhcurveto
-          -16 -31 rmoveto
-          -5 -3 -3 -5 -5 -3 3 5 4 3 3 5 5 3 -3 -4 vhcurveto
-          -1380 -75 rmoveto
-          21 -46 41 -236 -13 -14 -11 -16 -29 86 -15 103 -10 65 -19 66 -14 16 rrcurveto
-          23 -21 0 4 21 hhcurveto
-          12 23 -24 -27 14 hvcurveto
-          524 -32 rmoveto
-          -10 -10 -48 -11 -49 -5 -48 -3 -44 -9 -5 -8 rrcurveto
-          -8 -5 10 -7 17 hhcurveto
-          18 31 -14 -19 24 hvcurveto
-          32 -25 10 -21 -49 vvcurveto
-          -39 -7 -22 -9 6 vhcurveto
-          -8 5 -8 19 16 vvcurveto
-          16 -22 32 -29 24 vhcurveto
-          -41 35 -21 6 -51 -6 -34 -5 -41 -16 -17 -16 rrcurveto
-          -29 -25 -2 0 32 vvcurveto
-          17 18 35 21 26 vhcurveto
-          35 39 14 5 137 10 83 4 73 5 9 2 8 1 -1 -6 -11 -11 rrcurveto
-          -195 -151 rmoveto
-          50 -34 14 -19 -35 vvcurveto
-          -38 -27 2 -13 39 vhcurveto
-          -22 72 -129 -21 -75 vvcurveto
-          -44 -27 -10 -14 39 vhcurveto
-          -15 36 40 85 38 14 50 21 12 -2 43 -30 rrcurveto
-          1027 170 rmoveto
-          -11 -27 5 -3 43 hhcurveto
-          31 -2 18 6 -6 10 -12 19 -9 0 -43 -19 rrcurveto
-          -162 -11 rmoveto
-          14 -3 25 0 16 3 rrcurveto
-          5 15 -13 3 -30 hhcurveto
-          -31 -12 -3 -5 16 hvcurveto
-          -581 -366 rmoveto
-          11 -5 14 2 5 4 6 5 -9 5 -18 -2 rrcurveto
-          -17 -5 -4 -5 13 hvcurveto
-          endchar
+        <CharString name="uniE015" raw="1">
+          1c0788f7 ff1c052c 15357325 4a524770
+          69806e8e 6808905a f7208605 87f7418a
+          6cfb431b fb1a707f 4846a680 f72af757
+          8d6d86fb 561ffb27 86828a86 698357f6
+          20f70557 f71050f7 7970f7a4 96f79994
+          f742b8f7 41ef08c1 aba04505 96659e63
+          9882987f b785b58e ca8e9d95 9eac99a5
+          90ab83a6 0880b765 62057576 70787e1b
+          4a65f723 a9c41f99 93b38ead 8808ac86
+          a490951a 9461914e 3d728779 58fb83fb
+          1dfb1575 1e6d8643 7b4f7f39 783c87fb
+          4a9208fb e297fb08 aefb1ef7 1508d938
+          9697f73d 1bf72193 895dbe1f dc40c972
+          f70d8308 f70784f7 18a3a81a 947e8d75
+          831e8576 4f84561b 416b93a1 711f68ab
+          86c5aa96 948ea280 9c7bbc5d a387cbab
+          089daec4 98bb1bcf 97867063 968bc7b3
+          1fb3a6b1 90f7358e f74d8c8c 8bfb0696
+          4992fb25 91fb038d fb4e8c3b 9bd9a09d
+          90f7678b f7868608 f84a8186 e10588d0
+          859b7884 6c82fd4a 91499608 6e907398
+          931a96d1 90f71289 1ef77e88 bb90fb2a
+          9708fb02 9575d905 7eb485b3 90908f90
+          bd79c170 f74038f7 1e67f396 c191c19d
+          a39e08aa a4939ec9 1ae078a7 4f585e5f
+          561e8a5a 6d635678 567629a8 fb4ee1fb
+          86f70578 8efbbc92 fb508e22 86567b08
+          f9175d15 d36ddf25 501a6288 874e901e
+          5a8d7d93 9f1aba68 ca737e75 807d7e1e
+          7071828b fb35ae3d 9d788959 73547288
+          8b5cab50 b6558b55 6008685f 8050b11b
+          98968482 81618557 fb047ba0 d7be1fb5
+          c8f721dd e49df701 9ef8327b ca7008f9
+          a5901598 7649fb1a 6d80657d 849ca8ab
+          089b9b96 a59b1aae a8c19e93 94848292
+          1e1cfab7 fb1715a4 809f7291 70087390
+          9476901b 91a0a0a6 9e1fb8c6 da9bf701
+          6f0880b7 cb83ae1b c98f6069 05666f78
+          8740952a 96327655 5a787973 59805c79
+          44888680 ae85a181 c685c083 cf7eae6e
+          a854c38e 94d16b08 1c056196 15878787
+          8786888f 8f908e8e 908f8f88 861e7b6c
+          15868888 8686888e 908f8e8e 90908e88
+          871e1cfa 9c4015a0 5db4fb80 7e7d807b
+          6ee17cf2 81cc78cd 7d9b08a2 768b8fa0
+          1b97a273 70991ff8 a06b1581 815b805a
+          865b885f 82868308 83869584 9c1b9daa
+          7d78a31f ab729576 5a1a6484 7582911e
+          8390839e 9b1a9b75 ab6ea31e 62ae7691
+          58856986 627b7a7b 086e7289 8bab1a9c
+          9daea0a5 1eaeb299 90f71d95 de8fd490
+          948d938c 8a858080 08fb57fb 2b15bd69
+          9978681a 65708d7e b21e75d3 fb157640
+          1a5f7081 7db21e7c afb3e0b1 99bda097
+          89b66d08 fa97f73e 15807090 88b61baa
+          899d9185 957f9e82 8b607808 fb368015
+          9988a48b 9b8e0890 9a7e8e6d 1b6c7f88
+          869b1ffc d9fc0215 9686998d 908f9190
+          82907989 087a8687 86981f0e 
         </CharString>
-        <CharString name="uniE016">
-          1928 128 1330 rmoveto
-          -35 -17 -5 -15 -5 -86 -5 -91 3 -9 39 -26 38 -24 19 -1 118 16 134 17 222 67 59 40 rrcurveto
-          13 18 19 9 6 hhcurveto
-          24 -11 -43 -27 -30 hvcurveto
-          -18 -16 -19 -35 -7 -27 rrcurveto
-          -9 -48 -292 11 rlineto
-          -184 7 -113 -2 -5 -9 -6 -8 5 -13 8 -5 11 -8 -2 -10 -17 -12 -19 -13 -5 -26 3 -51 rrcurveto
-          5 -71 437 -4 rlineto
-          298 -3 146 -6 11 -13 13 -13 -69 -3 -206 6 -153 5 -161 -1 -45 -7 -77 -11 2 0 139 -11 80 -6 95 -4 40 4 64 4 14 -4 58 -56 rrcurveto
-          -75 78 102 -34 153 hhcurveto
-          173 110 35 80 88 hvcurveto
-          51 48 30 5 185 -5 rrcurveto
-          58 -2 33 -8 -12 vvcurveto
-          -32 -140 -122 -77 -35 vhcurveto
-          -150 -68 -721 9 -160 74 rrcurveto
-          17 -41 -39 16 -6 hhcurveto
-          -6 -18 10 13 -13 hvcurveto
-          -14 12 -43 27 -40 23 -40 21 -38 33 -10 18 rrcurveto
-          36 -16 -36 15 -79 hhcurveto
-          -76 6 -45 -6 75 hvcurveto
-          69 -5 27 -34 -14 -57 rrcurveto
-          -16 -59 -39 -8 -40 46 -17 21 -22 14 -8 -5 -20 -12 4 -144 22 -22 rrcurveto
-          -11 11 32 -8 29 hhcurveto
-          70 62 60 66 62 19 9 48 -36 hvcurveto
-          59 -48 147 -62 121 -31 85 -20 96 -7 247 0 343 -1 94 14 129 69 93 51 102 108 -6 43 -5 31 -13 3 -142 4 rrcurveto
-          -86 2 -70 10 8 vvcurveto
-          8 70 9 86 2 vhcurveto
-          155 5 2 103 rlineto
-          1 58 -3 67 -5 25 -11 59 -99 98 -96 44 rrcurveto
-          -95 45 -152 27 -38 -21 -26 -14 7 -3 52 -10 153 -24 66 -22 65 -46 86 -63 75 -86 -14 -22 rrcurveto
-          -11 -19 -220 -3 19 vvcurveto
-          6 9 16 11 11 vhcurveto
-          16 16 -3 8 -24 19 -41 31 -70 -2 -67 -32 -53 -25 -2 1 -51 43 rrcurveto
-          -38 32 -14 24 37 vvcurveto
-          43 -7 6 -41 5 vhcurveto
-          -34 2 -30 -13 -38 -32 -52 -41 -3 -12 2 -76 rrcurveto
-          1 -83 -49 9 rlineto
-          5 -27 -78 5 -69 hhcurveto
-          -145 -7 8 102 75 hvcurveto
-          74 102 102 40 211 13 rrcurveto
-          94 6 73 10 -5 5 -3 6 -67 6 -78 2 -164 5 -133 -27 -199 -79 -222 -86 -78 -22 -58 11 -67 13 -30 46 26 54 14 34 -2 11 -24 27 -33 37 -16 1 -54 -27 rrcurveto
-          32 -51 rmoveto
-          -4 -4 -4 -4 -5 -3 4 4 5 3 3 5 4 4 -3 -5 vhcurveto
-          35 -87 rmoveto
-          -32 4 -4 -16 -13 hhcurveto
-          -24 -11 30 38 9 hvcurveto
-          12 43 19 -11 8 -52 rrcurveto
-          1050 -189 rmoveto
-          59 -57 38 -51 6 -31 10 -44 -2 -2 -19 34 rrcurveto
-          44 -27 -72 56 -30 hhcurveto
-          -13 -30 23 27 -23 hvcurveto
-          -46 54 -11 97 37 37 16 16 4 -8 4 -46 4 -48 20 -29 75 -72 rrcurveto
-          87 66 rmoveto
-          29 -26 11 -25 -42 vvcurveto
-          -78 39 13 1 78 vhcurveto
-          2 32 11 37 11 14 rrcurveto
-          22 27 42 5 -26 vvcurveto
-          -9 9 -5 13 5 vhcurveto
-          18 8 5 -12 -5 -38 -3 -29 -8 -57 -5 -41 -7 -71 -57 -113 -19 18 -3 4 8 39 12 41 31 99 14 125 -21 -21 -8 -8 -12 -43 -8 -43 rrcurveto
-          -74 -13 -45 -124 -14 hhcurveto
-          -5 2 38 46 4 hvcurveto
-          8 85 -97 100 rlineto
-          -77 79 -20 32 38 vvcurveto
-          48 vlineto
-          48 -45 25 -25 40 -37 22 -19 rlinecurve
-          -330 -67 rmoveto
-          48 -2 35 -8 -9 vvcurveto
-          -13 -129 -2 -313 5 vhcurveto
-          -244 5 -203 5 -5 1 -4 2 9 4 15 7 22 9 415 2 354 -6 rrcurveto
-          817 -18 rmoveto
-          -11 16 -35 -5 -96 hhcurveto
-          -83 -57 7 9 21 223 0 32 -21 hvcurveto
-          -734 -83 rmoveto
-          -32 -35 -14 -100 30 19 rrcurveto
-          10 4 6 -6 -13 vvcurveto
-          -32 -8 0 -30 32 vhcurveto
-          -15 13 -11 27 19 vvcurveto
-          47 43 60 31 17 -1 -8 -27 -26 vhcurveto
-          184 -14 rmoveto
-          11 -11 -16 -2 -47 8 -46 6 -30 -3 -16 -13 rrcurveto
-          -16 -12 -8 -2 11 vvcurveto
-          48 124 13 44 -43 vhcurveto
-          39 -54 rmoveto
-          -5 -3 -3 -5 -4 -4 3 5 4 4 3 4 5 3 -3 -4 vhcurveto
-          -75 -52 rmoveto
-          -20 -3 -32 0 -19 3 rrcurveto
-          4 -21 16 3 40 hhcurveto
-          40 16 -3 -4 -20 hvcurveto
-          -172 -70 rmoveto
-          77 -35 27 -3 30 vvcurveto
-          32 59 10 24 -27 vhcurveto
-          48 -58 -177 -57 -155 24 -72 9 -94 53 -11 35 -8 22 83 13 79 -11 31 -5 54 -16 35 -16 rrcurveto
-          endchar
+        <CharString name="uniE016" raw="1">
+          1c0788f7 141c0532 15687a86 7c863586
+          308e82b2 71b1739e 8af70a9b f71a9cf7
+          72cec6b3 08989d9e 94911ba3 8060706d
+          1f797b78 68847008 825bfbb8 9605fb4c
+          92fb0589 86828583 907e9386 96838981
+          7a7f787e 86718e58 089044f8 498705f7
+          be88f726 85967e98 7e4688fb 6291fb2d
+          90fb358a 5e843e80 8d8bf71f 80db85ea
+          87b38fcb 8f9987c5 530840d9 f169f72d
+          1bf741f7 02aedbe3 1fbebba9 90f74d86
+          08c589ac 837f1a6b fb20fb0e 3e681efb
+          2a47fd65 94fb34d5 089c6264 9b851b85
+          7995987e 1f7d9760 a663a263 a065ac81
+          9d08af7b 679a3c1b 3f915e85 d61fd086
+          a6697d52 087b5064 8363b97a a0759983
+          86777f8f fb24a175 088096ab 83a81bd1
+          c9c7cdc9 9e94bb67 1fc65bf7 274df70d
+          6ce077eb 84f78b8b f7eb8ae9 99f715d0
+          e8bef1f7 0085b686 aa7e8efb 228f0835
+          8d459593 1a93d194 e18d1ef7 2f908df2
+          058cc588 ce86a480 c628ed2b b7082cb8
+          fb2ca665 76717d92 88bf81f7 2d73cd75
+          cc5de14c d6357d75 088078fb 70889e1a
+          91949b96 961e9b9b 8893739e 62aa4589
+          486b5672 898c58b6 0865ab7d a3b01ab6
+          84916290 1e698d6d 7e656b57 62887f8d
+          3f088c38 5a940590 703d9046 1bfb2584
+          93f1d61f d5f1f1b3 f7679808 e991d495
+          86908891 48913d8d fb3890fb 1970fb5b
+          3cfb7235 3d755196 48986db9 a5c199ad
+          899673a6 6ab07b8c 557008ab 58158787
+          87878688 8f8f908e 8e908f8f 88861eae
+          34156b8f 877b7e1b 7380a9b1 941f97b6
+          9e809357 08faaefb 5115c652 b158916c
+          955f8989 78ad08b7 7043c36d 1b7e6da2
+          a6741f5d c180ecb0 b09b9b8f 838f5d8f
+          5b9f6ed6 4308e2cd 15a87196 72611a3d
+          b2988cd9 1e8dab96 b0969908 a1a6b590
+          711a8294 8698901e 9d93907f 8665886e
+          83528662 844452fb 05789d88 8f93b297
+          b4aaee99 f7117676 83837f60 83600841
+          7e5efb10 7d1b868d b1b98f1f 93e02aef
+          053eda77 abb11abb 07bb5ea4 72b366a1
+          7819fbde 4815bb89 ae83821a 7efb1589
+          fbcd901e fb8890fb 5f90868c 878d948f
+          9a92a194 f8338df7 f68508f9 c5791580
+          9b68862b 1b385292 94a0f773 8bab761f
+          fd723815 6b687d27 a99e0895 8f91857e
+          1a6b838b 6dab1e7c 9880a69e 1abab6c7
+          aa9c8a83 70711ef7 4c7d1596 807b895c
+          935d916d 887b7e08 7b7f8389 961abbf7
+          1098b760 1eb25515 86888886 87878e90
+          8f8f8e8f 908e8887 1e405715 77886b8b
+          788e088f 769b8eb3 1bb39b88 87771ffb
+          404515d8 68a688a9 1aabc695 a3701ebb
+          51fb4552 fb2fa343 942dc080 ae83a1de
+          98da80aa 86c17bae 7b080e 
         </CharString>
-        <CharString name="uniE017">
-          1904 1552 1796 rmoveto
-          -25 -3 -47 -28 -33 -31 rrcurveto
-          -56 -55 -53 27 rlineto
-          61 -115 -120 25 -167 hhcurveto
-          -282 -169 -63 -165 -174 hvcurveto
-          -88 -83 -65 17 rlineto
-          -47 13 -23 0 -13 -13 -30 -29 33 -24 58 11 rrcurveto
-          50 10 195 -28 135 -36 100 -27 -12 13 -111 39 rrcurveto
-          20 -61 -61 17 -14 hhcurveto
-          -53 8 45 53 64 hvcurveto
-          239 205 431 50 278 -144 37 -20 4 -10 0 -96 1 -92 8 -31 58 -114 35 -72 30 -70 0 -14 -1 -17 -7 4 -14 25 -18 33 -4 2 -4 -24 rrcurveto
-          -5 -23 -9 3 -47 42 -30 27 -45 32 -26 13 -46 23 -335 52 -14 -14 -14 -13 83 -25 109 -17 62 -8 66 -14 20 -8 33 -14 -3 -1 -58 0 -178 -3 -157 -120 -123 -230 rrcurveto
-          -15 -24 -45 -41 -42 -25 -62 -34 -28 -8 -64 5 -42 4 -52 8 -18 6 rrcurveto
-          -27 8 -9 -3 -17 vvcurveto
-          -13 20 -14 28 -6 vhcurveto
-          182 -36 133 60 112 166 95 144 55 57 67 29 62 26 114 5 36 -24 rrcurveto
-          -12 19 -2 -3 -29 hhcurveto
-          -60 -110 -59 -49 -35 hvcurveto
-          -39 -54 -4 -110 32 -79 16 -36 25 -25 40 -17 77 -31 29 1 -67 33 rrcurveto
-          -68 34 -42 71 81 vvcurveto
-          151 182 90 145 -76 vhcurveto
-          73 -41 8 -31 -67 13 rrcurveto
-          -53 11 50 -24 72 -33 62 -101 8 -98 rlinecurve
-          -80 6 -22 -87 -25 hhcurveto
-          -6 -19 31 39 -15 hvcurveto
-          39 -17 -17 31 -7 hhcurveto
-          -6 -11 19 22 -5 hvcurveto
-          -6 22 -11 26 -9 10 -8 11 -22 28 -17 23 -45 59 -12 -18 43 -61 20 -30 10 -28 -6 -17 rrcurveto
-          -10 -24 -6 4 -33 40 -20 27 -27 39 -10 25 -24 54 -26 -1 -24 -57 -14 -37 0 -16 21 -39 32 -62 11 -6 92 0 94 1 6 -26 -73 -69 -47 -43 -11 -3 -83 6 -68 4 -31 11 -32 30 rrcurveto
-          -57 55 -27 57 77 vvcurveto
-          -1 67 -28 -83 rlineto
-          -35 -100 -42 -47 -95 -45 -59 -28 -30 -4 -90 7 -95 8 -8 -1 25 -19 31 -24 123 -7 81 17 27 4 56 39 44 41 rrcurveto
-          81 76 23 -49 rlineto
-          -58 26 85 -63 50 hhcurveto
-          17 20 -7 -10 6 hvcurveto
-          5 -9 22 -3 18 5 32 7 9 -9 26 -56 rrcurveto
-          39 -78 43 -200 -98 vvcurveto
-          -108 9 -10 83 1 vhcurveto
-          39 2 49 4 22 7 rrcurveto
-          36 9 3 9 78 vvcurveto
-          77 6 15 60 70 vhcurveto
-          82 99 72 143 30 128 34 145 -5 231 -37 124 rrcurveto
-          180 -56 -80 143 -47 hhcurveto
-          -32 8 -22 -73 59 hvcurveto
-          29 -37 25 -39 -10 vvcurveto
-          -7 14 -36 16 -35 vhcurveto
-          72 -149 7 -253 -62 -201 rrcurveto
-          -42 -136 -157 -232 -36 22 -13 9 -3 -25 5 -76 rrcurveto
-          -56 3 -2 -47 -4 hhcurveto
-          -5 -17 65 80 -14 hvcurveto
-          -16 78 -34 125 -25 73 -27 73 -25 84 -3 30 -6 51 2 -1 43 -81 25 -47 33 -79 14 -49 16 -48 18 -38 7 4 6 4 -5 35 -11 37 rrcurveto
-          -17 56 0 17 17 24 11 17 20 64 16 62 39 159 -12 217 -58 157 -63 173 -17 85 19 49 9 25 16 18 11 -4 16 -3 3 13 -10 43 -8 49 2 8 17 -14 rrcurveto
-          11 -10 36 -8 34 2 50 2 19 -10 36 -40 48 -53 6 -28 -23 -46 -22 -39 27 -37 35 22 14 9 19 20 10 18 9 15 12 17 7 5 rrcurveto
-          6 5 5 43 50 vvcurveto
-          77 -8 21 -35 38 vhcurveto
-          -32 36 -27 11 -61 6 -42 3 -56 0 -26 -5 rrcurveto
-          170 -50 rmoveto
-          25 -17 29 -29 11 -21 rrcurveto
-          -57 33 -8 -127 -36 hhcurveto
-          -8 -6 14 18 46 -44 78 -24 -13 -12 10 11 -5 hvcurveto
-          -3 10 -30 7 -45 -2 -42 -1 -28 6 4 8 14 21 100 -4 49 -25 23 -13 31 -32 13 -28 29 -60 21 24 -24 67 -11 32 -25 24 -42 19 rrcurveto
-          -33 14 -28 17 8 vvcurveto
-          21 38 -7 47 -32 vhcurveto
-          -966 -109 rmoveto
-          -74 -45 -25 -39 -11 -83 -6 -42 -13 -39 -9 -6 rrcurveto
-          -9 -13 0 -3 14 hhcurveto
-          10 20 -11 -13 12 hvcurveto
-          22 -22 2 7 -3 84 rrcurveto
-          -3 84 4 14 41 42 48 50 89 39 28 -17 9 -6 3 -25 -4 -28 -14 -71 48 -39 145 -38 64 -18 55 -12 3 3 rrcurveto
-          6 7 -146 49 -30 hhcurveto
-          -14 -31 21 25 -25 hvcurveto
-          -42 44 -2 8 18 45 9 27 5 28 -5 6 -14 25 -123 -11 -49 -30 rrcurveto
-          789 -110 rmoveto
-          14 -21 21 -20 12 -5 17 -4 -1 6 -19 28 -14 20 -20 20 -13 5 -17 5 2 -6 18 -28 rrcurveto
-          -754 4 rmoveto
-          -13 -12 14 -97 22 -39 rrcurveto
-          -15 8 17 -13 14 hhcurveto
-          22 0 3 36 -23 hvcurveto
-          -14 20 -11 42 32 vvcurveto
-          51 -13 16 -23 -24 vhcurveto
-          -722 -118 rmoveto
-          -5 -13 -1 -34 3 -28 4 -50 2 0 92 -6 rrcurveto
-          161 -11 268 -77 -34 vvcurveto
-          -22 -66 10 -120 43 vhcurveto
-          -75 27 -42 3 13 -19 4 -8 47 -18 55 -16 54 -15 58 -24 17 -11 41 -26 11 1 11 35 rrcurveto
-          37 10 103 42 86 hhcurveto
-          66 2 -47 25 rlineto
-          -25 12 -34 23 -16 13 -37 34 -301 83 -141 17 -46 6 -63 8 -26 5 -38 8 -15 -5 -8 -17 rrcurveto
-          14 -180 rmoveto
-          -5 -12 3 -14 10 -6 rrcurveto
-          11 -7 0 -26 -8 -47 -20 -100 1 -195 20 -98 10 -45 25 -75 20 -45 rrcurveto
-          20 -45 17 -41 -3 vvcurveto
-          -3 28 -47 35 -53 vhcurveto
-          34 -53 28 -56 -16 vvcurveto
-          -32 -40 -44 -32 -40 -41 56 44 8 vhcurveto
-          11 53 -26 0 -53 -53 -36 -36 -3 -11 9 -73 rrcurveto
-          -117 15 24 -19 126 hhcurveto
-          83 26 6 24 22 hvcurveto
-          38 40 18 94 -15 58 -14 45 0 1 35 -25 66 -42 165 -61 100 -17 112 -20 192 25 31 37 rrcurveto
-          14 19 -22 2 -143 -8 -192 -11 -98 17 -172 80 -73 32 -45 35 -44 54 -34 41 -31 37 -5 5 -20 17 -53 119 -25 85 -25 88 -9 263 18 94 8 37 13 13 45 10 rrcurveto
-          58 15 -83 17 -70 14 -16 -2 -6 -19 rlinecurve
-          120 -1108 rmoveto
-          36 -16 0 0 -52 3 -45 4 -11 6 -3 32 -5 36 2 0 19 -23 11 -16 26 -18 22 -8 rrcurveto
-          304 845 rmoveto
-          -27 -122 -112 -37 -87 84 -41 39 -6 2 -9 -24 -31 -79 159 -253 50 48 4 7 -17 22 -28 21 rrcurveto
-          -39 32 -58 92 31 vvcurveto
-          3 38 -2 45 -4 vhcurveto
-          104 -11 55 31 23 83 rrcurveto
-          70 19 0 9 -17 hhcurveto
-          -8 -11 -19 -23 -6 hvcurveto
-          666 12 rmoveto
-          -17 -11 1 -4 20 -8 rrcurveto
-          41 -16 14 5 25 vvcurveto
-          27 -28 3 -31 -21 vhcurveto
-          43 -589 rmoveto
-          -19 8 -20 8 -5 vhcurveto
-          20 -12 0 36 -20 31 rrcurveto
-          -12 19 -4 -2 -28 vvcurveto
-          21 -86 rmoveto
-          -33 -43 -2 -13 30 -34 rrcurveto
-          22 -25 9 -34 -52 vvcurveto
-          -73 19 -36 22 34 vhcurveto
-          11 17 -33 223 -19 36 -8 17 -4 0 -14 -17 rrcurveto
-          endchar
+        <CharString name="uniE017" raw="1">
+          1c07701c 06101c07 04157288 5c6f6a6c
+          08535456 a605c8fb 07fb0ca4 fb3b1bfb
+          aefb3d4c fb39fb42 1f33384a 9c055c98
+          748b7e7e 6d6eac73 c59608bd 95f7576f
+          f71b67ef 707f98fb 03b2089f 4e4e9c7d
+          1b5693b8 c0cb1ff7 83f761f8 43bdf7aa
+          fb24b077 8f818b2b 8c2f936c c5fb06ae
+          43a9458b 7d8a7a84 8f7da479 ac878d87
+          73088674 828e5cb5 6da65eab 71985da2
+          fbe3bf7d 7d7d7ede 72f7017a c983cd7d
+          9f83ac7d 888a518b fb4688fb 31fb0cfb
+          0ffb7a08 7c735e62 61724d69 6f834b90
+          618f5793 79910870 9382887a 1a7e9f7d
+          a7851ef7 4a67f719 c7f704f7 3aeaf724
+          c2c4cea8 c9a5f706 90af7308 7f9e8988
+          6e1b4ffb 02505a68 1f645587 fb02ab3c
+          9b67a472 b37ad86c a88c48ac 0847ad61
+          d2dc1af7 2bf74ae5 f7253f1e d462936c
+          48980856 96bd73d3 6ac92693 29193b91
+          7534721b 8578aab2 7c1fb27a 7aaa841b
+          85809ea1 861f85a1 80a58295 839675a7
+          7aa25ec6 7f79b64e 9f6d956f 857a0881
+          73858f6a b377a670 b281a473 c1718a73
+          527d668b 7ba064ab 4d9685e7 8be98c91
+          7142465c 60808838 91478f6c 966ba908
+          52c270c4 d81a8ace 6f380568 27615c2c
+          5e506f6d 8731922c 93838aa4 78aa73f7
+          0f84dc9c a68fc3b2 b7b408dc d7a25a05
+          51a5e04c bd1b9c9f 8481911f 9082a188
+          9d90ab92 9482a553 08b23db6 fb5c291a
+          fb009481 de8c1eb2 8dbc8fa1 9208af94
+          8e94d91a d8919ac7 d11eddee d3f723a9
+          f714adf7 2586f77b 66f71008 f748533b
+          f7235c1b 6b937542 c61fa866 a464811a
+          8499679b 681ed3fb 2992fb91 4dfb5d08
+          61fb1cfb 31fb7c67 a17e9488 72903f08
+          538e895c 871b867a ccdb7d1f 7bd969f7
+          1172d470 d472df88 a985be8d 8ab63aa4
+          5cac3c99 5a9b5b9d 65928f91 8f86ae80
+          b0087ac3 8b9c9ca3 969c9fcb 9bc9b2f7
+          337ff76d 51f7314c f7417ae0 9ebc94a4
+          9b9d9687 9b888e98 81b683bc 8d939c7d
+          089681af 83ad8dbd 8d9e81af 63bb5691
+          6f745d75 64a666ae a199949e 9f959d94
+          9a979c92 90089190 90b6bd1a d883a068
+          b11e6baf 70964e91 618e538b 718608f7
+          3e5915a4 7aa86e96 760852ac 83fb1367
+          1b838599 9db95fd9 737e7f95 96861f88
+          956d925e 89618a6f 918f9399 a0ef87bc
+          72a27eaa 6b986fa8 4fa0a373 ce80ab72
+          a3619e08 6a996f9c 931aa0b1 84ba6b1e
+          fe5afb01 15415e72 64803885 617e6482
+          8508827e 8b88991b 959f807e 971fa175
+          8d9288df 0888df8f 99b4b5bb bde4b2a7
+          7a94858e 72876f7d 44bb64f7 2565cb79
+          c27f8e8e 089192fb 26bc6d1b 7d6ca0a4
+          721f61b7 89939db8 94a690a7 86917da4
+          fb0f805a 6d08f9a9 fb021599 76a07797
+          869c878a 9178a77d 9f779f7e 907a908d
+          859d6f08 fd868f15 7e7f992a a164087c
+          939c7e99 1ba18b8e af741f7d 9f80b5ab
+          1abe7e9b 74731efd 66fb0a15 867e8a69
+          8e6f8f59 8d8be785 08f73580 f7a03e69
+          1a754995 fb0cb61e 40a6618e 98788f83
+          ba79c27b c17cc573 9c80b471 968c96ae
+          08b095f2 b5e11bcd 8d5ca405 729769a2
+          7b9866ad fbc1defb 219c5d91 4c937190
+          65937c86 837a0899 fb481586 7f8e7d95
+          85089684 8b71835c 77278cfb 579f2995
+          5ea4409f 5e089f5e 9c62881a 88a75cae
+          561ead56 a7537b1a 6b635f6b 6362c3b7
+          931e96c0 718b5656 67678880 944208fb
+          099aa378 f7121bde a591a3a1 1fb1b39d
+          e97cc57d b88b8cae 72cd61f7 394eef7a
+          f70477f7 54a4aab0 08999e75 8dfb2383
+          fb548029 9cfb40db 42ab5eae 5fc169b4
+          6cb08690 779c56f7 0b72e072 e382f79b
+          9de993b0 9898b895 08c59a38 9c45997b
+          89857819 f70cfee8 15af7b8b 8b578e5e
+          8f809188 ab86af8d 8b9e7496 7ba579a1
+          8308f7c4 f9e11570 fb0efb04 6634df62
+          b2858d82 736c3cf7 33fb91bd bb8f927a
+          a16fa008 64ab51e7 aa1a8eb1 89b8871e
+          f380c2aa a2de08d1 9e8b947a 1b838078
+          74851ff9 2e97157a 808c879f 8308b47b
+          9990a41a a66f8e6c 761eb6fc e1157893
+          7793861e 9f7f8baf 77aa087f 9e87896f
+          1aa03515 6a60897e a96908a1 72946957
+          1a429e67 a1ad1e96 9c6af773 78af839c
+          878b7d7a 080e  
         </CharString>
-        <CharString name="uniE018">
-          1928 467 1735 rmoveto
-          -147 -65 -178 -207 -47 -153 -38 -138 -6 -1117 41 -25 25 -16 16 44 34 219 rrcurveto
-          19 119 191 -191 rlineto
-          -103 106 103 -85 22 hhcurveto
-          78 -31 50 94 -134 hvcurveto
-          -75 53 -82 85 -25 50 -25 50 -34 50 -19 13 rrcurveto
-          15 -19 0 10 25 hhcurveto
-          22 28 -19 -22 13 hvcurveto
-          47 -75 225 -160 91 -19 50 -12 112 -44 88 -41 191 -93 160 -7 125 85 112 75 88 3 85 -63 rrcurveto
-          68 -53 69 -6 44 vvcurveto
-          19 -31 56 -34 50 vhcurveto
-          -69 88 69 87 rlineto
-          85 68 19 84 -50 hhcurveto
-          -16 -56 -50 -66 -53 hvcurveto
-          -116 -137 -6 28 103 206 rrcurveto
-          44 85 34 91 25 vvcurveto
-          25 32 103 34 103 vhcurveto
-          60 160 3 41 -32 109 -22 69 -65 110 -60 65 rrcurveto
-          -59 66 -47 63 9 vvcurveto
-          9 53 13 63 6 vhcurveto
-          62 6 57 22 9 22 13 38 -7 0 -935 12 -241 3 -113 -9 -85 -41 rrcurveto
-          404 -9 rmoveto
-          -6 -59 -35 -72 -37 vhcurveto
-          -75 -35 -116 -81 -66 -66 -128 -125 -182 -263 -31 -106 -13 -35 -3 53 10 104 25 353 275 263 382 25 rrcurveto
-          28 25 -3 -6 hvcurveto
-          454 -47 rmoveto
-          -19 -16 -69 -28 -69 -22 -112 -37 -91 -47 -122 -88 -157 -113 -353 -375 -38 -97 -65 -160 -63 -34 28 141 50 256 216 313 241 169 53 38 113 50 84 28 169 50 251 16 -47 -44 rrcurveto
-          366 -294 rmoveto
-          56 -69 32 -69 -13 -28 -19 -47 -6 0 -69 47 -69 44 -12 0 -35 -44 -31 -38 -81 -9 -329 6 -222 7 -188 12 -9 16 -10 15 26 38 40 34 rrcurveto
-          85 100 385 197 63 hhcurveto
-          31 56 -38 -47 38 hvcurveto
-          72 -81 -19 106 -22 107 72 -63 38 -34 75 -81 50 -66 rlinecurve
-          -1020 -391 rmoveto
-          -97 6 -179 6 -122 vhcurveto
-          10 -188 6 25 16 320 rrcurveto
-          15 375 485 10 rlineto
-          266 3 238 -7 28 -12 25 -16 -203 -15 -275 -10 rrcurveto
-          -501 -15 -10 -398 rlineto
-          -231 -3 -18 -169 -16 hhcurveto
-          -19 -12 15 19 19 -29 9 -34 -9 hvcurveto
-          -63 -16 -181 113 -110 125 -56 63 0 6 103 188 107 197 169 219 28 -28 9 -10 10 -87 3 -97 rrcurveto
-          920 -320 rmoveto
-          -15 -25 -88 -16 -81 hhcurveto
-          -82 -75 -16 -18 -9 hvcurveto
-          -31 -50 40 -22 47 37 50 41 238 -9 0 -41 -3 -63 -125 -219 -81 -91 -88 -93 rcurveline
-          159 vlineto
-          91 -13 81 -18 10 vhcurveto
-          -19 12 -13 -47 -3 -81 rrcurveto
-          -75 -12 -88 -16 -34 vhcurveto
-          -19 -41 -9 91 209 vvcurveto
-          -3 320 rlineto
-          244 hlineto
-          166 59 -10 -22 -31 hvcurveto
-          -31 -375 rmoveto
-          -16 -16 -15 -19 -15 -7 15 16 10 vhcurveto
-          19 9 16 12 9 hhcurveto
-          6 7 -12 -19 hvcurveto
-          endchar
+        <CharString name="uniE018" raw="1">
+          1c0788f8 671c06c7 15fb274a fb46fb63
+          5cfb2d65 fb1e85fe f1b472a4 7b9bb7ad
+          f76f089e f70bf753 fb530524 f5f236a1
+          1bd96cbd e9fb1a1f 40c039e0 72bd72bd
+          69bd7898 089a788b 95a41ba1 a7787598
+          1fba40f7 75fb34e6 78bd7ff7 045fe362
+          f7532ef7 3484f711 e0f704d6 e38ee04c
+          08cf56d0 85b71a9e 6cc369bd 1e46e3d0
+          e205e0cf 9edf591b 7b535949 561ffb08
+          fb1d85a7 f2f76208 b7e0ade6 a41aa4ab
+          f2adf21e c7f7348e b46bf701 75d04af7
+          024fcc08 50cd5cca 941a94c0 98ca911e
+          c991c4a1 94a198b1 848bfe3b 97fb858e
+          fb058236 6208f828 82158550 6843661e
+          4068fb08 3a4949fb 14fb11fb 4afb9b6c
+          217e6888 c095f3a4 f7f5f7a7 f79bf812
+          a408a7a4 88851ff8 5a5c1578 7b466f46
+          75fb0466 305cfb0e 33fb31fb 05fbf5fc
+          0b652a4a fb344c69 a7f721bd f794f76c
+          f7cdf785 f73dc0b1 f705bddf a7f73dbd
+          f78f9b5c 5f08f802 fbba15c3 46ab467e
+          6f785c85 8b46ba46 b77f8b68 5f6c653a
+          82fbdd91 fb7292fb 5097829b 819aa5b1
+          b3ad08e0 eff815f7 59ca1baa c3655cb1
+          1fd33a78 f575f6d3 4cb169d6 3abd4919
+          fe90fc1b 152a91fb 4791fb0e 1e95fb50
+          91a49bf7 d4089af8 0bf87995 05f79e8e
+          f78284a7 7fa47bfb 5f7cfba7 8108fc89
+          7c81fc22 05fb7b88 79fb3d7b 1b787f9a
+          9e9e6e94 69821f4c 7bfb49f7 05fb02f7
+          1153ca8b 91f2f750 f6f759f7 3df76fa7
+          6f948195 348e2a08 fa2cfbd4 157c7233
+          7b3a1b39 407b7982 1f6c59b3 75bab0bd
+          b4f78282 8b62884c fb11fb6f 3a30332e
+          18f73307 e67edc79 951e7897 7e5c883a
+          08407f33 7b691e78 6282e6f7 651a88f7
+          d405f788 06f73ac6 81756c1f 6cfc0b15
+          7b7b7c78 7c849a9b 951e9e94 9b97941b
+          91927f78 1f0e  
         </CharString>
-        <CharString name="uniE019">
-          1928 145 1758 rmoveto
-          -13 -15 34 -37 53 -28 rrcurveto
-          50 -25 43 -44 -21 vvcurveto
-          -22 -49 -72 -59 -62 vhcurveto
-          -75 -77 -34 -69 -62 vvcurveto
-          -50 16 -40 15 19 12 25 34 96 404 413 50 -46 vhcurveto
-          6 -9 -47 -75 -65 -84 rrcurveto
-          -158 -199 -283 -596 -133 vvcurveto
-          -72 34 -78 75 -99 vhcurveto
-          111 -143 -96 -31 rlineto
-          -49 -18 -44 -38 -25 vvcurveto
-          -37 25 -6 93 19 vhcurveto
-          78 15 74 44 81 90 199 214 59 90 105 245 224 519 137 199 205 108 127 66 3 -13 -102 -130 rrcurveto
-          -53 -65 -44 -72 -18 vvcurveto
-          -19 -12 -16 -19 -15 -16 -15 -16 -31 -31 -77 -177 -385 vhcurveto
-          -99 -221 -140 -171 -180 -115 rrcurveto
-          -84 -52 -65 -63 -18 vvcurveto
-          -41 223 -68 131 118 -19 53 22 -127 vhcurveto
-          -59 12 -56 22 -9 15 -10 16 69 90 90 99 rrcurveto
-          167 174 121 -143 rlineto
-          69 -80 53 -81 -22 vvcurveto
-          -22 -63 -46 -77 -38 vhcurveto
-          -140 -68 109 -3 rlineto
-          59 118 25 28 81 hvcurveto
-          142 53 13 0 90 -53 rrcurveto
-          115 -65 127 -3 62 vvcurveto
-          24 -18 22 -22 -22 -47 19 25 -31 vhcurveto
-          -56 40 4 6 102 109 109 118 53 121 -31 78 -10 25 -25 15 -18 -6 rrcurveto
-          -31 -12 -7 -16 -9 -124 -3 -72 -137 -155 -127 -74 -124 -72 -16 25 103 112 37 40 93 162 75 152 74 152 78 161 25 47 84 158 -44 212 -149 133 -90 84 9 47 115 31 rrcurveto
-          37 128 24 68 -118 hhcurveto
-          -46 -93 -15 -16 -62 hvcurveto
-          -91 -25 -65 3 -124 38 rrcurveto
-          -199 59 -12 0 -59 vvcurveto
-          -25 18 -22 22 25 40 -25 -31 28 vhcurveto
-          50 -53 -6 -12 -131 -127 rrcurveto
-          -136 -134 -143 146 -127 134 -35 99 100 -40 rlinecurve
-          46 -16 63 53 59 vvcurveto
-          46 -212 0 -59 -46 vhcurveto
-          -21 -16 -69 -3 -59 10 -59 9 -96 19 -59 9 -59 9 -53 -6 -12 -19 rrcurveto
-          652 -335 rmoveto
-          74 -65 63 -69 -21 vvcurveto
-          -22 -7 -19 -6 -6 -28 -9 -9 -28 vhcurveto
-          -31 -13 -47 41 -62 87 rrcurveto
-          118 -87 -34 96 44 hhcurveto
-          9 68 -53 -62 78 hvcurveto
-          873 -16 rmoveto
-          -111 115 15 -69 -87 hhcurveto
-          -34 -53 47 65 -37 hvcurveto
-          -115 193 37 31 159 -156 rrcurveto
-          -1053 -62 rmoveto
-          -53 53 -7 -65 -56 hhcurveto
-          -24 -22 -12 -19 -15 65 -16 84 81 87 -15 -16 25 hvcurveto
-          -22 31 -75 -9 -196 hhcurveto
-          -174 -114 12 19 19 18 12 25 65 28 56 50 -40 hvcurveto
-          -22 28 0 21 25 25 47 47 49 0 47 -47 rrcurveto
-          900 -25 rmoveto
-          53 -87 -25 -31 -115 19 -96 12 -22 50 63 62 52 53 44 -6 46 -72 rrcurveto
-          236 -183 rmoveto
-          -43 28 -90 -22 -217 hhcurveto
-          -155 -44 9 38 37 47 9 183 127 112 -12 -16 9 hvcurveto
-          -1074 -459 rmoveto
-          -28 6 -43 -13 -121 hhcurveto
-          -94 -121 10 12 -59 hvcurveto
-          -87 15 -6 7 50 21 99 38 360 -19 16 -43 rrcurveto
-          804 21 rmoveto
-          84 47 -12 -19 -13 hvcurveto
-          -25 -40 -487 0 37 vvcurveto
-          44 68 21 100 -15 vhcurveto
-          -9 49 100 -7 77 hhcurveto
-          -869 -158 rmoveto
-          6 -25 -25 -53 -34 -43 rrcurveto
-          -62 -78 -78 93 rlineto
-          -43 53 -34 50 12 vvcurveto
-          22 170 28 62 -9 vhcurveto
-          19 -4 16 -21 3 -25 rrcurveto
-          910 -6 rmoveto
-          -41 -94 -105 -37 -12 -13 21 25 25 -12 22 -19 -40 0 -40 -44 43 vhcurveto
-          19 -19 9 -37 -6 -28 -6 -43 -22 6 -96 68 -112 81 -62 102 37 41 13 9 49 -6 50 -19 rrcurveto
-          53 -18 40 -3 12 vvcurveto
-          31 121 25 59 -19 vhcurveto
-          19 -6 19 -22 -18 vvcurveto
-          -1180 -103 rmoveto
-          -171 74 0 4 -56 hhcurveto
-          -43 -162 220 59 16 28 15 34 41 37 -43 -100 47 hvcurveto
-          endchar
+        <CharString name="uniE019" raw="1">
+          1c0788f7 251c06de 157e7cad 66c06f08
+          bd72b65f 761a755a 43504d1e 403e6946
+          4d1a599b 639a9e97 a4adebf8 28f831bd
+          5d1e9182 5c404a37 08fb32fb 5bfbaffc
+          e8fb191a 43ad3dd6 281ef703 fb232b6c
+          055a795f 65721a66 a485e89e 1ed99ad5
+          b7dce5f7 5bf76ac6 e5f4f789 f774f89b
+          f71df75b f761f700 f713cd8e 7e25fb16
+          08564a5f 43791a78 7f7b787c 7b7c7b6c
+          6c3efb45 fc151e28 fb71fb20 fb3ffb48
+          fb070837 574a4c79 1a62f773 47f717f7
+          0a78c0a1 fb131e50 9753a182 9a819bd0
+          e5e5ee08 f73bf742 f70dfb23 05d03bc0
+          3a751a75 4c5d3e65 1efb2047 f7018805
+          c6f70aa4 a7dc1ff7 22c0988b e55608f7
+          074af713 88c91aa3 79a17575 5c9ea46c
+          1e53b38f 91f1f701 f701f70a c0f70d6c
+          d981a472 9a798508 6c7f847b 82fb1088
+          43fb1dfb 2ffb1341 fb10437b a4f2f704
+          b0b3e8f7 36d6f72c d5f72cd9 f735a4ba
+          dff7325f f768fb29 f71931df 94baf707
+          aa08b0f7 14a3cffb 0a1b5d2e 7c7b4d1f
+          30724a8e fb10b108 fb5bc67f 8b501a72
+          9d75a1a4 b3726ca7 1ebd5685 7ffb17fb
+          1308fb1c fb1afb23 f726fb13 f71a68ee
+          ef6319b9 7bcac0c6 1ab9fb68 8b505d1e
+          767b4688 50955094 2b9e5094 50945685
+          7f7808f9 20fbe315 d54aca46 761a7584
+          7885856f 82826f1e 6c7e5cb4 4de208f7
+          0a3469eb b71b94cf 564dd91f f9fd7b15
+          fb03f707 9a46341b 6956bacc 661ffb07
+          f755b0aa f733fb30 08feb14d 1556c084
+          4a531b73 757f787c cc7bdfdc e27c7ba4
+          1f75aa40 82fb581b fb42fb06 979e9e9d
+          97a4cca7 c3bd631f 75a78ba0 a4a4baba
+          bc8bba5c 08fa1872 15c03472 6cfb079e
+          2b9775bd cac9bfc0 b785b943 08f780fb
+          4b1560a7 3175fb6d 1bfb2f5f 94b1b0ba
+          94f74bf7 13f7047f 7b941ffe c6fc5f15
+          6f91607e fb0d1b2d fb0d9597 501f349a
+          8592bda0 eeb1f7fc 789b6008 f9b8a015
+          dfba7f78 7e1f7263 fc7b8bb0 1ab7cfa0
+          ef7c1e82 bcef84d8 1bfdf9fb 32159172
+          72566960 084d3d3d e80560c0 69bd971a
+          a1f73ea7 c9821e9e 879b768e 7208fa22
+          8515622d 22667f7e a0a4a47f a178638b
+          635fb61e 9e789466 856f8560 75912bcf
+          fb04dc4d f1b0b498 94bc85bd 7808c079
+          b388971a aaf70da4 c6781e9e 859e7579
+          1a1cfb64 2415fb3f d58b8f53 1b60fb36
+          f770c69b a79aadb4 b06027ba 1f0e
         </CharString>
-        <CharString name="uniE01A">
-          1928 440 1716 rmoveto
-          -134 -177 3 0 -59 100 -31 49 -40 53 -19 9 -56 34 16 -108 62 -87 rrcurveto
-          -102 71 34 -90 -31 hhcurveto
-          -24 -137 -193 -34 -12 22 -10 25 24 22 13 15 34 217 373 19 43 -52 -118 -183 -121 hvcurveto
-          -205 -301 -25 -72 -307 vvcurveto
-          -456 99 -121 385 -6 vhcurveto
-          233 -3 99 117 100 121 80 -93 rlineto
-          -114 93 112 -47 168 hhcurveto
-          161 124 65 131 81 hvcurveto
-          56 90 9 65 267 vvcurveto
-          173 -16 171 -15 34 vhcurveto
-          -22 41 -3 37 22 37 22 37 -13 53 -59 106 rrcurveto
-          -80 142 65 97 rlineto
-          37 49 31 65 28 vvcurveto
-          78 -84 -53 -37 -102 vhcurveto
-          -37 -112 -65 19 -72 145 -68 143 -81 -6 -87 -155 rrcurveto
-          -68 -40 -40 -56 -16 hhcurveto
-          -12 -47 56 68 -43 hvcurveto
-          68 -44 -56 56 -24 hhcurveto
-          -25 -53 -50 -59 -37 hvcurveto
-          -59 -41 -46 -49 -19 hhcurveto
-          -18 -53 56 68 -47 hvcurveto
-          68 -43 -50 56 -15 hhcurveto
-          -16 -43 -37 -47 -34 hvcurveto
-          645 -413 rmoveto
-          -68 -40 -47 -56 -18 hhcurveto
-          -38 -102 193 74 25 31 62 37 50 hvcurveto
-          65 90 90 -121 90 -124 -68 -125 rlineto
-          627 -18 rmoveto
-          50 -87 40 -84 -9 vvcurveto
-          -56 -68 90 -134 227 vhcurveto
-          136 -80 -84 112 -28 hhcurveto
-          -25 -9 15 22 12 hvcurveto
-          28 47 171 -193 127 -220 rrcurveto
-          -438 133 rmoveto
-          -49 -77 -44 -72 -12 vvcurveto
-          -47 -192 -248 -25 16 vhcurveto
-          -16 9 -31 46 -24 47 -22 47 -68 111 -56 90 -149 236 46 -12 165 -242 77 -112 78 -96 22 -6 21 -10 25 31 13 44 rrcurveto
-          43 9 22 37 12 hhcurveto
-          16 43 53 65 37 hvcurveto
-          87 137 75 90 12 -16 6 -6 -37 -68 -53 -78 rrcurveto
-          -689 -248 rmoveto
-          13 -62 -90 -44 -47 47 -46 47 43 90 62 -13 31 -6 28 -28 6 -31 rrcurveto
-          900 -25 rmoveto
-          13 -59 -96 -46 -44 43 -43 44 43 90 62 -13 31 -6 28 -25 6 -28 rrcurveto
-          230 -391 rmoveto
-          31 -28 40 -77 19 -69 28 -102 -3 -44 -47 -99 -74 -164 -202 -149 -118 28 rrcurveto
-          -242 52 -121 149 242 vvcurveto
-          131 16 37 80 81 vhcurveto
-          53 52 81 53 43 10 47 9 52 12 16 6 43 13 193 -84 65 -59 rrcurveto
-          -981 65 rmoveto
-          137 -65 71 -133 -3 -183 rrcurveto
-          -233 -6 -149 -143 -239 hhcurveto
-          -161 -100 53 133 -90 hvcurveto
-          -62 93 -6 38 16 133 24 168 103 146 118 21 143 28 102 -9 102 -47 rrcurveto
-          540 -99 rmoveto
-          -146 -71 -71 -190 59 -146 56 -133 43 12 -21 146 -16 103 6 25 62 43 106 71 146 -9 80 -84 59 -62 4 -25 -25 -90 rrcurveto
-          -130 -38 0 6 38 hhcurveto
-          43 81 171 99 112 -72 102 -114 59 hvcurveto
-          -115 59 -31 0 -134 -68 rrcurveto
-          -869 22 rmoveto
-          -164 -65 -68 -208 77 -202 44 -121 37 25 -13 139 -21 208 149 109 192 -81 130 -56 41 -114 -75 -112 -49 -78 31 -59 56 69 127 152 -28 254 -152 109 -96 71 -93 6 -125 -46 rrcurveto
-          endchar
+        <CharString name="uniE01A" raw="1">
+          1c0788f8 4c1c06b4 15fb1afb 458e8b50
+          ef6cbc63 c0789453 ad9bfb00 c9340825
+          d2ad316c 1b73fb1d fb55697f a181a4a3
+          a1989aad f76df809 9eb657fb 0afb4bfb
+          0d1ffb61 fbc17243 fbc71afc 5ceefb0d
+          f815851e f77d88ee f709eff7 0ddb2e05
+          fb06e8f7 045cf73c 1bf735f7 10ccf717
+          dc1fc3e5 94ccf79f 1af7417b f73f7cad
+          1e75b488 b0a1b0a1 b07ec050 f5083bf7
+          22ccec05 b0bcaacc a71ad937 5666251e
+          66fb044a 9e43f725 47f7233a 8534fb2f
+          08476363 537b1b7f 5cc3cf60 1fcf5f53
+          c3731b72 56595066 1f50625d 5a781b79
+          56c3cf5c 1fcf6059 c37c1b7b 60665c69
+          1ff919fc 31154763 5c53791b 6525f755
+          d5a4aac9 b0bd1fcc e5e5fb0d e5fb1047
+          fb1105f9 077915bd 34b33782 1a5347e5
+          fb1af777 1ef71c3b 37f7046f 1b72829a
+          a1971fa7 baf73ffb 55f713fb 7008fc4a
+          f719155a 3e5f437f 1a5cfb54 fb8c729b
+          1e7b946c b973ba75 ba47f703 53e5fb29
+          f780b97f f739fb86 d8fb04d9 2ba185a0
+          81a4aa98 b708b694 a1b0971b 9bb6c0cc
+          b01fe2f7 1dd6e597 7b918566 47563d08
+          fd45fb8c 15984d31 5f5cba5d bab6e5c9
+          7eaa85a7 6f916c08 fa187215 98502b5d
+          5fb660b7 b6e5c97e aa85a772 916f08f7
+          7afc1b15 aa6fb33e 9e46a725 885f5c28
+          41fb38fb 5efb29fb 0aa708fb 86bffb0d
+          f729f786 1af7179b b0dbdc1e c0bfdcc0
+          b695ba94 bf979b91 b698f755 37cc5008
+          fe69cc15 f71d4ad2 fb1988fb 4b08fb7d
+          85fb29fb 23fb831b fb3527c0 f719311f
+          4de885b1 9bf719a3 f73cf2f7 26f70aa0
+          f723a7f1 82f15c08 f8b02815 fb264444
+          fb52c6fb 26c3fb19 b69776f7 267bf291
+          a4c9b6f5 d2f72682 db37c64d 8f727231
+          08fb1665 8b91b11b b6dcf73f eef70443
+          f1fb06c6 1ffb07c6 6c8bfb1a 4708fdf9
+          a115fb38 4a47fb64 d8fb5eb7 fb0db0a4
+          7ef71f76 f764f729 f701f754 3af71653
+          b4fb0640 fb045a3d aa50c3d0 f713f72c
+          6ff792fb 2cf7012b d22e91fb 115d080e
         </CharString>
-        <CharString name="uniE01B">
-          1928 107 1726 rmoveto
-          -9 -25 -3 -52 6 -41 6 -53 28 -21 63 -7 rrcurveto
-          46 -6 38 -22 -18 vvcurveto
-          -22 55 -56 66 -50 vhcurveto
-          68 -49 115 -103 75 -78 127 -133 3 -4 -81 19 rrcurveto
-          -65 16 -22 -7 -37 vvcurveto
-          -25 -12 -21 -19 -15 -16 37 46 59 -9 16 -25 -25 vhcurveto
-          -15 -15 -13 -78 6 -75 7 -112 15 -24 50 -4 143 -6 3 -3 -44 -59 -21 -31 -78 -81 -75 -65 rrcurveto
-          -133 -121 -75 93 rlineto
-          -43 50 -32 65 -3 28 0 28 -12 34 -19 9 rrcurveto
-          -43 28 6 112 47 -9 21 -3 19 40 6 75 rrcurveto
-          84 6 -9 31 -34 hhcurveto
-          -25 -25 31 40 -9 hvcurveto
-          -9 66 -4 0 -34 -84 -59 -143 13 -264 74 -134 38 -65 43 -72 19 -25 28 -31 -13 -25 -65 -53 -99 -77 -7 -66 78 -71 84 -78 75 13 55 99 rrcurveto
-          50 90 184 -93 rlineto
-          164 -81 44 -9 199 12 155 10 121 28 118 56 rrcurveto
-          171 80 25 -74 rlineto
-          34 -97 100 -27 78 68 84 78 -10 80 -105 56 rrcurveto
-          -94 47 84 177 65 143 16 81 -3 171 rlinecurve
-          -3 193 -25 96 -78 134 -62 105 0 19 81 71 65 53 16 38 -16 49 -12 34 -38 41 -34 9 rrcurveto
-          -68 22 -84 -53 -65 vvcurveto
-          -65 -62 -19 -56 50 vhcurveto
-          -187 167 -478 28 -283 -139 -81 -41 -71 -28 -4 6 -3 7 -18 34 -19 34 -43 78 -150 25 -25 -69 rrcurveto
-          1272 -96 rmoveto
-          62 -31 53 -38 -12 vvcurveto
-          -43 -442 -451 -43 -25 -9 18 28 9 vhcurveto
-          32 12 -12 15 -34 hhcurveto
-          -34 -13 -15 -32 13 hvcurveto
-          -31 9 -13 -15 -37 hhcurveto
-          -65 -404 413 66 21 74 50 91 34 hvcurveto
-          208 84 419 -6 181 -87 rrcurveto
-          -1129 hmoveto
-          -28 -18 -9 -28 9 vhcurveto
-          -25 12 -22 19 16 vvcurveto
-          15 22 12 25 25 21 -21 -25 vhcurveto
-          1492 -19 rmoveto
-          -74 -71 9 -16 78 vhcurveto
-          31 -6 16 21 28 hhcurveto
-          31 18 -27 -38 hvcurveto
-          -105 -267 rmoveto
-          115 -174 21 -62 -190 vvcurveto
-          -233 -43 -162 -81 -74 vhcurveto
-          -59 -53 -6 0 -128 106 -310 258 -134 146 124 -47 56 -25 28 44 -25 68 -15 37 -13 3 -15 -24 -31 -50 -193 -6 -16 46 -9 22 19 6 40 -9 47 -13 81 56 189 178 rrcurveto
-          130 140 128 106 12 hhcurveto
-          9 38 -37 -47 31 hvcurveto
-          -339 -796 rmoveto
-          239 -227 3 -43 -220 -93 rrcurveto
-          -181 -78 -49 0 78 vvcurveto
-          34 15 28 16 18 13 15 16 18 -81 13 -103 -102 -93 -13 -18 -10 vhcurveto
-          -16 -9 6 -15 16 hhcurveto
-          18 16 -22 -28 -37 -22 -7 -78 19 hvcurveto
-          -105 22 -137 74 38 vvcurveto
-          37 336 339 37 22 6 -25 -44 -12 vhcurveto
-          -41 -124 6 -6 137 -3 rrcurveto
-          87 -3 44 12 28 vvcurveto
-          25 -41 16 -59 3 vhcurveto
-          -102 3 93 22 59 12 22 15 -25 16 rlinecurve
-          25 -41 19 90 47 hhcurveto
-          15 106 -87 -109 115 hvcurveto
-          -292 -323 rmoveto
-          -22 -6 -44 0 -28 6 rrcurveto
-          9 -31 19 7 50 hhcurveto
-          53 21 -7 -9 -18 hvcurveto
-          761 -34 rmoveto
-          -22 6 -15 -16 -28 hhcurveto
-          -28 -22 22 28 53 69 -9 18 -56 hvcurveto
-          -1485 -6 rmoveto
-          -16 -13 -16 -15 -19 -22 16 16 -9 vhcurveto
-          18 -9 12 13 25 hhcurveto
-          28 22 -13 -18 hvcurveto
-          630 1470 rmoveto
-          28 -6 44 0 22 6 rrcurveto
-          9 18 -21 6 -53 hhcurveto
-          -50 -19 -6 -9 31 hvcurveto
-          -161 -100 rmoveto
-          -34 -21 15 -13 81 -6 rrcurveto
-          106 -13 -100 -24 rlineto
-          -186 -47 81 -124 211 3 127 0 137 49 -99 10 -25 3 -56 -3 -41 -3 -43 -3 -22 9 13 22 rrcurveto
-          18 12 50 16 53 hhcurveto
-          49 41 15 16 19 -31 12 -38 -65 0 0 47 59 hvcurveto
-          53 40 -6 3 -143 3 rrcurveto
-          -84 -90 -12 -16 -25 hvcurveto
-          112 -304 rmoveto
-          -44 -47 28 -28 87 hhcurveto
-          106 46 47 28 -74 hvcurveto
-          -65 25 -56 0 -25 -28 rrcurveto
-          600 -317 rmoveto
-          -128 12 -93 19 18 13 87 112 112 -13 99 -18 10 vhcurveto
-          -19 12 -12 -75 -136 vvcurveto
-          118 195 rmoveto
-          -28 -28 -6 -369 28 -28 12 -10 40 13 41 28 rrcurveto
-          56 37 18 37 94 vvcurveto
-          136 -56 56 -31 -105 vhcurveto
-          -18 -66 -3 7 -16 102 -9 68 -16 41 -12 -13 rrcurveto
-          -240 -96 rmoveto
-          -31 13 -81 12 -68 vhcurveto
-          28 -125 0 4 3 177 rrcurveto
-          99 -9 78 -19 -15 -16 -25 -28 3 vhcurveto
-          -96 -109 rmoveto
-          -84 16 -65 15 41 0 187 62 -41 vhcurveto
-          -22 34 -9 -28 -106 vvcurveto
-          -466 -522 rmoveto
-          -19 84 -12 105 115 66 12 19 -13 vhcurveto
-          19 -9 -87 12 -93 hhcurveto
-          -94 -74 -12 -19 hvcurveto
-          -494 525 rmoveto
-          3 -127 9 -56 25 9 22 7 15 21 -3 19 rrcurveto
-          -3 22 -3 77 78 vvcurveto
-          -9 211 -56 -43 -218 vvcurveto
-          121 -9 rmoveto
-          -115 12 -90 19 19 12 81 102 103 -12 93 -19 9 vhcurveto
-          -19 13 -12 -68 -128 vvcurveto
-          endchar
+        <CharString name="uniE01B" raw="1">
+          1c0788f6 1c06be15 82728857 91629156
+          a776ca84 08b985b1 75791a75 c253cd59
+          1ecf5af7 0724d63d f713fb19 8e873a9e
+          084a9b75 84661a72 7f76787c 7bb0b9c6
+          829b7272 1e7c7c7e 3d914092 fb049a73
+          bd87f723 858e885f 50766c3d 3a404a08
+          fb19fb0d 40e80560 bd6bcc88 a78ba77f
+          ad789408 60a791f7 04ba82a0 889eb391
+          d608df91 82aa691b 7272aab3 821f82cd
+          878b6937 50fb2398 fb9cd5fb 1ab14ab6
+          439e72a7 6c7e724a 56283e84 49d944df
+          3dd698c2 ee08bde5 f74c2e05 f7383ab7
+          82f75b97 f72f95f7 0da7f70a c308f73f
+          dba44105 ad2aef70 d9cfdfd9 81db22c3
+          082dbadf f745ccf7 239bdc88 f73f1988
+          f75572eb 3df71a4d f48b9edc d2ccc09b
+          b17bbc7f ad65b469 940847a1 37564a1a
+          4a4d7853 bd1efb4f f73bfc72 a7fbaffb
+          1f3a6244 6f879188 9279ad78 ad60d9fb
+          2aa47246 081c04f8 2b15c96c c0657f1a
+          60fc4efc 57607282 9da7941e ab977f9a
+          691b697e 7c6b981f 6c947e7c 661b4afc
+          28f831cd a0d5bde6 ad1ff764 dff83785
+          f7493408 fefd166f 79826f94 1e729775
+          9e9b1a9a a197a4a4 a076721e 1c05d478
+          15414494 7bd91eaa 859ba0a7 1baa9d70
+          651f22fb 9f15f707 fb42a04d fb521afb
+          7d60fb36 3a411e50 56858bfb 14f5fbca
+          f796fb1a f726f710 5cc372a7 b772cf7c
+          b07e8e7c 736c59fb 55857bb9 82a19e91
+          b382ba7e dcc3f751 f74608f7 16f720f7
+          14f5971b 94b1665c aa1ffbe7 fdb015f7
+          83fb778e 60fb702e 08fb493d 5a8bd91a
+          ad9aa79b 9d989a9b 9d3a9824 252e7e79
+          811e7b82 917c9b1b 9d9b756f 6675843d
+          9e1f22a1 fb1dd5b1 1ab0f7e4 f7e7b0a1
+          91725f7f 1e62fb10 9185f71d 8808e288
+          b797a71a a4629b50 8e1e258e e8a1c697
+          a19a729b 19a4629e e5ba1b9a f534fb01
+          f7071ffb b8fbd715 75855f8b 6f910894
+          6c9e92bd 1bc0a084 82791ff9 8d691575
+          917c7b6f 1b6f75a1 a7c0d082 9d531f1c
+          fa338515 7b7e7b7c 78759b9b 821e9d82
+          9798a41b a7a17e79 1ff90a1c 05be15a7
+          85b78ba1 9108949d 7691561b 59788582
+          aa1ffb35 27156976 9a7edc85 08f57e27
+          7305fb4e 5cdcfb10 f7678ef7 138bf71d
+          bc289572 8e538862 88608875 9498a108
+          9d97bd9b c01bbcb4 9a9b9e6c 97654a8b
+          8bbac61f c0b3858e fb238e08 37317f7b
+          721ff704 fbc4155f 5ca76fe2 1bf5b9ba
+          a7411f4a a4538b72 6f08f8ec fbd115fb
+          14972e9e 9d98e2f7 04f7047e ee79951e
+          78977f40 fb1c1af7 0af75715 6f6f85fc
+          05a76f97 81b398b4 a708c3b0 9db0e91a
+          f71c53c3 6c221e79 4988927b f182cf7b
+          b47f7e08 fb842b15 6c983a97 471ea7fb
+          118b8f8e f74508ee 82d9787c 7b726f8e
+          1e2bfb01 15379b4a 9ab48bf7 4fc9621e
+          75ad826f 211afc66 fc9e1578 df7ff4f7
+          07cd979e 7e1e9e82 34972e1b 2d417f78
+          1ffc82f8 a1158efb 139453a4 94a1929a
+          a0889e08 88a188d8 d91a82f7 675360fb
+          6e1af70d 8215fb07 97319e9e 97dcf1f2
+          7fe87894 1e78987f 47fb141a 0e
         </CharString>
-        <CharString name="uniE01C">
-          1928 1048 1780 rmoveto
-          -23 -16 -2 -12 19 -43 34 -75 -4 -26 -42 38 -63 57 -96 -26 -28 -81 -16 -47 24 -12 39 36 20 17 24 8 12 -6 rrcurveto
-          35 -21 26 -132 -152 vvcurveto
-          -144 vlineto
-          -61 12 -124 24 -107 -109 26 -122 rlinecurve
-          12 -55 -233 12 -128 6 -112 11 -12 10 rlinecurve
-          -12 12 2 22 16 23 19 34 0 8 -23 10 -16 6 -32 -6 -23 -12 -44 -24 -2 -16 36 -114 14 -41 -2 -2 -50 21 -37 18 -22 0 -15 -16 rrcurveto
-          -29 -30 26 -53 47 hhcurveto
-          30 9 -14 -42 -55 52 -67 41 12 8 30 35 -2 hvcurveto
-          -2 63 264 6 rlineto
-          246 4 16 -2 -14 -31 -35 -85 4 -34 53 -63 45 -55 18 -8 69 6 rrcurveto
-          79 6 2 -215 rlineto
-          2 -181 6 -35 29 -20 24 -16 19 0 26 16 28 18 6 39 5 187 rrcurveto
-          6 221 60 -12 rlineto
-          72 -14 95 44 18 59 8 22 0 49 -6 37 rrcurveto
-          -14 65 232 6 233 6 0 118 -231 18 -232 18 12 75 12 65 -6 17 -56 54 rlinecurve
-          -47 49 -27 12 -50 -6 -63 -6 -2 2 -6 87 -11 149 27 188 34 11 17 8 24 -10 16 -21 23 -34 4 0 12 32 rrcurveto
-          37 14 -55 73 -46 hhcurveto
-          -17 -30 -16 -17 -21 hvcurveto
-          -36 -34 -2 0 14 75 12 55 -4 26 -20 12 -33 21 -8 0 -34 -21 rrcurveto
-          -57 -706 rmoveto
-          20 -18 15 -29 -20 vvcurveto
-          -31 -104 -105 -32 -39 -61 67 46 108 122 55 79 -73 vhcurveto
-          345 -10 rmoveto
-          53 -49 4 -39 -43 -61 -40 -60 -59 4 -69 65 -65 63 -4 16 44 61 39 55 81 2 59 -57 rrcurveto
-          -174 -264 rmoveto
-          12 -27 6 -32 -6 -10 -17 -27 -65 6 -34 35 -24 24 -2 15 14 30 30 53 59 -6 27 -61 rrcurveto
-          -214 -88 rmoveto
-          -10 21 -20 28 -12 vhcurveto
-          61 -27 0 -22 -55 -59 -49 -53 -58 -4 -51 45 -35 31 -12 85 27 40 rrcurveto
-          30 43 93 6 -43 vvcurveto
-          394 2 rmoveto
-          -75 75 -48 -123 -104 hhcurveto
-          -65 -30 20 57 -21 hvcurveto
-          -14 38 8 19 39 44 63 67 46 4 51 -51 rrcurveto
-          endchar
+        <CharString name="uniE01C" raw="1">
+          1c0788fa ac1c06f4 15747b89 7f9e60ad
+          40877161 b14cc42b 716f3a7b 5ca37fb2
+          af9f9ca3 93978508 ae76a5fb 18fb2c1a
+          fb24074e 97fb10a3 20fb01a5 fb0e1997
+          54fb7d97 fb1491fb 04967f95 197f978d
+          a19ba29e ad8b9374 957b916b 85747f5f
+          73897baf fb069962 898959a0 669d758b
+          7c7b086e 6da556ba 1ba9947d 6154bf48
+          b49793a9 ae891f89 caf79c91 05f78a8f
+          9b897d6c 68368f69 c04cb854 9d83d091
+          08da918d fb6b058d fb499168 a877a37b
+          9e8ba59b a79d91b2 90f74f08 91f771c7
+          7f05d37d eab79dc6 93a18bbc 85b0087d
+          ccf77c91 f77d918b f70afb7b 9dfb7c9d
+          97d697cc 859c53c1 195cbc70 9759854c
+          85898d85 e280f729 a6f750ad 969c93a3
+          819b76a2 698f8b97 ab08b099 54d45d1b
+          7a6d7b7a 761f6769 898b99d6 97c287a5
+          77976aa0 838b6976 0852fd56 159f799a
+          6e771a6c 23226b64 4eceb9f7 00f70ec2
+          da421ef7 ed8115c0 5a8f6460 4e634f50
+          8f46cc4a ca879bb7 c8b2c2dc 8dc65208
+          fb42fb9c 15977091 6b85817a 704a9169
+          ae73a389 9a99a9a9 c0c685a6 4e08fb6a
+          331581a0 77a77f1e c8708b75 54505a56
+          518758b8 68aa7fe0 a6b308a9 b6e89160
+          1af81e8d 1540d65b fb0f231b 4a6d9fc4
+          761f7db1 939eb2b7 caceb98f be58080e
+        </CharString>
+        <CharString name="uniE01D" raw="1">
+          1c06e0ff 0378b3f4 ff01f190 4c15ffff
+          fcb16dff ffffdf73 fffffb35 f0ffffff
+          c506ffff f9ba72ff ffffaa98 08ffffea
+          cf82ffff fb238eff ffef21ad fffffb85
+          70fffff3 73d9ffff fbe75208 ffffdd18
+          72fffff4 9ac9ffff e3dd09ff fff11bdc
+          ffffeaa1 a1ffffed 9cef08ff ffffde71
+          ffffffe3 1effffff de1affff ffe383ff
+          ffffddc3 ffffffe3 e908ffff f0e4c0ff
+          fff39ae0 ffffeb1b 6bffffec fc6cffff
+          e55215ff ffe65df9 08ffffd9 8d51ffff
+          db0f5eff ffe1d077 ffffe685 1fffffea
+          139dffff f1fadf08 ffffee0c 9ffffff4
+          853bffff ed5333ff fff6fed5 ffffec99
+          c8fffff9 786f08ff 000b46e0 fffff8c8
+          d9ff000b 7abaffff f656c5ff 000b7aba
+          fffff2e1 7308ff00 27a89aff ffd3acf9
+          ff0004aa 6dffffc8 02eaff00 12a9b2ff
+          ffdaac9c 08ffff82 068e8bff ffb0aecb
+          ff0012a9 b2ffffd3 acf9ff00 20a8f808
+          fffffa29 5bfffffd d956ffff fa4873ff
+          fffdc4a2 fffffa55 c8fffffd c9cf08ff
+          ffdaa879 fffff16b e6ffffdc ec39ffff
+          f24e42ff ffcb55ca ff001034 5f08ffff
+          e4f097ff 000301b3 ffffe6a9 7fff0008
+          2c6effff e74646ff 0007f9df 08ffffdf
+          2c36ff00 0a96eeff ffe04091 ff000a3d
+          bcffffde bbf8ffff fd56bb08 ff004aa6
+          c8ff0022 fe2eff00 0baa0fff 0027a89a
+          ff0027a8 9aff0020 a8f808ff 0027a89a
+          ff002553 64ff0035 a7e0ff00 0baa0fff
+          0043a726 fffff455 f108ff00 0dff46ff
+          0022fe2e fffff455 f1ff0030 fd73ff00
+          29fdd1ff 0027a89a 08ff0022 fe2eff00
+          255364ff 004151ef ff0012a9 b2ff0006
+          ffa3ff00 35a7e008 ff000954 d9ffffe4
+          0175ff00 06ffa3ff ffe8abe1 ff0004aa
+          6dffffdf 570808ff 0002322f ffffd878
+          b7fffff5 caefffff c3cc9fff ffddb6ae
+          ffffc0a4 1108ff00 1e05edff 0003ede0
+          ff001c2d 56ff000a 624bff00 1a54beff
+          0010d6b6 08ff0013 7869ff00 0c7389ff
+          001be8ce ff0017af e2ff0024 5934ff00
+          22ec3c08 ff001b66 b7ff001a 5392ff00
+          15b10bff 0013ba51 ff000ffb 60ff000d
+          211108ff 000b2e52 ff000998 c5ff000c
+          8cb3ff00 08c193ff 000deb14 ff0007ea
+          6108ffff d9d45cff 0006c08a ffffe4d7
+          a4ff000e c5bbffff efdaedff 0016caeb
+          08fffff0 75c8ff00 16febaff fff8409d
+          ff00178b 16ff0000 0b72ff00 18177308
+          ff00000a 57ff0015 c77cff00 063879ff
+          00142531 ff000c66 9cff0012 82e608ff
+          000b82d7 ff00112e e6ff000e f5d8ff00
+          0d2959ff 001268d9 ff000923 cc08ff00
+          12f6bbff 00096a3b ff001307 36ff0003
+          57ffff00 1317b1ff fffd45c2 08ff000d
+          f4e5ffff fde81fff 000c5913 fffffacf
+          78ff000a bd40ffff f7b6d008 ff000a8a
+          f6fffff7 dd9bff00 07d251ff fff5d4aa
+          ff000519 acfffff3 cbb808ff 00006e9e
+          fffffef7 51ff0000 68f0ffff fef758ff
+          00006342 fffffef7 5e08ff00 0b6522ff
+          fffb5795 ff000af4 36fffffc c0a1ff00
+          0a834bff fffe29ac 08ff001c 2f2effff
+          fb1317ff 0016f2ae ff0005e6 b1ff0011
+          b62eff00 10ba4b08 ff000016 0eff0000
+          14d3ff00 001666ff 00001473 ff000016
+          bfff0000 141308ff 000f2441 ff000d5c
+          3aff0004 fa24ff00 0fc211ff fffad008
+          ff001227 e808ffff fdd8ffff 0007887f
+          fffffc5b b5ff0006 68d4ffff fade6bff
+          00054928 08fffffb 3d0bff00 04e7a9ff
+          fffb0122 ff0002da d1fffffa c538ff00
+          00cdf908 fffff915 34ff0001 106fffff
+          fd12d1ff 0003fd9e ff000110 6fff0006
+          eacc08ff 0001106f ff0006ea ccff0003
+          fd9eff00 02ed2fff 0006eacc fffffeef
+          9108ff00 09df59ff fffe7b2e ff0008f3
+          f6fffffb 1a55ff00 080893ff fff7b97c
+          08ff0007 949cffff f830efff 00055976
+          fffff6a3 6dff0003 1e50ffff f515ea08
+          ff00035e 8afffff4 3519ff00 0022ceff
+          fff45931 fffffce7 12fffff4 7d4808ff
+          fffc8be5 fffff32a 7cfffff8 d528ffff
+          f4c334ff fff51e6c fffff65b ec08ffff
+          e93432ff ffea8b45 ffffe315 b3fffff8
+          5550ffff dcf734ff 00061f5a 08fffff8
+          1c2eff00 0160fbff fff7edaa ff00020f
+          d4fffff7 bf25ff00 02bead08 ff0000b6
+          3effffee 3eb4ffff fa2c31ff ffee40d6
+          fffff3a2 24ffffee 42f808ff fff84ba4
+          fffff42e 0dfffff5 cc0cffff f760f2ff
+          fff34c75 fffffa93 d708ffff f43807ff
+          fffaf868 fffff3a4 27fffffe 575dffff
+          f31047ff 0001b653 08fffff3 1f16ff00
+          01b45bff fff4a9fc ff0004c1 7bfffff6
+          34e2ff00 07ce9b08 fffff577 d3ff0008
+          6551ffff f8e76dff 000aa881 fffffc57
+          07ff000c ebb108ff fffb11f9 ff000f1a
+          59ff0002 6ef1ff00 0dd966ff 0009cbe9
+          ff000c98 7308ff00 099b29ff 000c59c7
+          ff000cea c9ff0006 2ce4ff00 103a698b
+          08ff0003 dd7c8bff 00034c94 fffffea2
+          2aff0002 bbadffff fd445308 ff0002bb
+          adfffffd 4453ff00 015dd6ff fffcb36b
+          8bfffffc 2282088b fffffc22 82fffffe
+          a22affff fcb36bff fffd4453 fffffd44
+          5308ffff fd4453ff fffd4453 fffffcb3
+          6cfffffe a228ffff fc2284ff fffffffd
+          08fffff8 e64a8bff fffa72dc fffffd6d
+          58fffffb ff6dffff fadab008 fffffc43
+          0bfffffb 31a0ffff ff1749ff fffab785
+          ff0001eb 87fffffa 3d6a08ff 0000132f
+          ffffffc6 6bff0000 11b7ffff ffc5f8ff
+          0000103f ffffffc5 8508ff00 043e65ff
+          fff0b8f9 ff000ab2 73fffff7 39f0ff00
+          112680ff fffdbae6 08ff0011 9b2bffff
+          fdab78ff 000d8cdf ff00062b e8ff0009
+          7e92ff00 0eac5708 ff000017 a2ff0000
+          2486ff00 00184aff 00002415 ff000018
+          f2ff0000 23a308ff 000c0ed6 ff001139
+          c6ff0003 4649ff00 10c7eeff fffa7dbd
+          ff001056 1608ffff f10966ff 00079161
+          fffff07f 8dff0009 9773ffff eff5b5ff
+          000b9d85 08fffffe 06a5ff00 016df1ff
+          fffe9e5c ff000186 3affffff 3613ff00
+          019e8208 fffff61b 00ffffff b307ffff
+          f5fe1aff fffd5663 fffff5e1 34fffffa
+          f9be08ff fff208f1 fffff911 15fffff4
+          a48cffff f600c6ff fff74027 fffff2f0
+          7708ffff f6bf11ff fff22fc6 fffffb5b
+          b5fffff1 07e9ffff fff858ff ffefe00b
+          08ffffff f747ffff eda42aff 000607e6
+          ffffedde 25ff000c 1885ffff ee182008
+          ff000cf3 33ffffed b7baff00 18747aff
+          fff48541 ff0023f5 c1fffffb 52c808ff
+          000a4340 fffffeaa 52ff000c bd77ffff
+          ff3f38ff 000f37ae ffffffd4 1d08ff00
+          02e17aff 0001039a ff0002eb 67ff0000
+          fd6dff00 02f554ff 0000f73f 08ff0017
+          8148ff00 07ac79ff 00249379 ff0008b9
+          0dff0031 a5a9ff00 09c5a108 ff002ad5
+          f8ff0008 6e6bff00 1f76f3ff 0007311a
+          ff001417 eeff0005 f3c808ff 00207c8c
+          ff00099f 9cff001b 0586ff00 0bff4eff
+          00158e80 ff000e5f 0108ff00 4b3c41ff
+          00313ed2 ff004224 bbff0038 cae2ff00
+          390d34ff 004056f2 08ff0000 2bbeff00
+          01118dff 00002d97 ff00011b f9ff0000
+          2f6fff00 01266408 ff0005f2 c0ff0024
+          eb27ff00 0340fdff 001b9a0f ff00008f
+          3aff0012 48f808ff 0000ea99 ff001df3
+          58fffffc 045cff00 17db8eff fff71e1e
+          ff0011c3 c308ffff f6b2a9ff 001387dd
+          ffffeff8 39ff000a e024ffff e93dc8ff
+          0002386a 08ffffe9 f089ff00 0226fbff
+          ffedfc73 fffff9ca d0fffff2 085cffff
+          f16ea508 fffff5a5 1efffff0 9080ffff
+          fcfd55ff fff060f3 ff000455 8bfffff0
+          316708ff 00043334 fffff0ae afff0009
+          ececffff f69a29ff 000fa6a3 fffffc85
+          a308ff00 003fc4ff fffff1d5 ff00003f
+          47ffffff eff3ff00 003ecbff ffffee11
+          08ff000b f0b4ffff fc96a6ff 000a3432
+          ff000162 3cff0008 77b0ff00 062dd308
+          ff000841 41ff0006 061bff00 04932eff
+          0008d440 ff0000e5 1bff000b a26508ff
+          0000057e ff000047 1eff0000 07caff00
+          0046deff 00000a16 ff000046 9e08ff00
+          00922bff 0003ff24 fffffea7 5eff0003
+          e6e7ffff fcbc92ff 0003cea9 08fffffc
+          483eff00 045664ff fffb12df ff00030b
+          8dfffff9 dd80ff00 01c0b608 fffffc97
+          daff0000 f92effff fd6fadff 00020909
+          fffffe47 81ff0003 18e508ff fffe4781
+          ff000318 e5ffffff a059ff00 034084ff
+          0000f931 ff000368 2308ff00 00f931ff
+          00036823 ff000209 0bff0002 9051ff00
+          0318e5ff 0001b87f 08ff0003 18e5ff00
+          01b87fff 00034085 ff00005f a9ff0003
+          6826ffff ff06d208 ff000b13 f4fffffc
+          d5b8ff00 091225ff fffa4c02 ff000710
+          55fffff7 c24b08ff 000833cb fffff66e
+          3bff0003 56e8ffff f57774ff fffe7a06
+          fffff480 ac08ffff fe6c19ff ffecb26c
+          fffff7f2 f5fffff1 0c91ffff f179d0ff
+          fff566b7 08fffff0 e041ffff f4f6adff
+          ffee86c7 fffffd44 3affffec 2d4dff00
+          0591c708 fffff84c cfff0001 beeaffff
+          f925fbff 0002a0dc fffff9ff 28ff0003
+          82cf08ff ffe725fa ffffe6d7 16ffffea
+          97f2ffff ee7719ff ffee09e9 fffff617
+          1d08ffff e0d5b8ff ffeece33 ffffe270
+          85fffffe 5ab3ffff e40b53ff 000de734
+          08ffffe8 f762ff00 0a4665ff fff0c59e
+          ff000d9e ccfffff8 93daff00 10f73308
+          fffff819 8fff0012 0ebbff00 02670eff
+          00117fbd ff000cb4 8dff0010 f0c008ff
+          000a4aa0 ff000d3b c6ff000d ca84ff00
+          05ffcdff 00114a68 fffffec3 d308ff00
+          118c1aff fffebf22 ff000c79 a3fffff7
+          f866ff00 07672bff fff131aa 08ff0008
+          ad4cffff eea569ff fffb0e22 fffff122
+          5cffffed 6ef8ffff f39f4f08 fffffad2
+          e9fffffc 8c9affff fbafc1ff 0000dcd8
+          fffffc8c 9aff0005 2d1708ff fffc8c9a
+          ff00052d 17ff0000 dcd8ff00 04503fff
+          00052d17 ff000373 6608ff00 0598cdff
+          0003bb32 ff000365 19ff0003 6642ff00
+          013166ff 00031153 08ff0001 0aadff00
+          02adc0ff ffff6fbd ff000382 14fffffd
+          d4ceff00 04566808 fffffbc4 7cff0008
+          7708ffff f8a556ff 00049b4c fffff586
+          2fff0000 bf9008ff fff55656 ff0000c2
+          fafffff7 a100ffff fc792fff fff9ebab
+          fffff82f 6408ffff f7a5efff fff4dd3f
+          fffffe51 effffff4 ba20ff00 04fdefff
+          fff49701 08ff0005 8224ffff f368d4ff
+          000c1e7f fffff58a e4ff0012 badaffff
+          f7acf508 ff000021 10ffffff f14fff00
+          0020b5ff fffff090 ff000020 5bffffff
+          efd108ff 001629ce fffff4eb 19ff0017
+          d648ff00 017f23ff 001982c1 ff000e13
+          2d08ff00 102669ff 0008e90d ff00139a
+          11ff0010 1218ff00 170db8ff 00173b23
+          08fffff9 d3d4ff00 07241cff fffb778c
+          ff0008d8 c9fffffd 1b45ff00 0a8d7708
+          fffff97d 4bff0017 be98ff00 046426ff
+          0016fe93 ff000f4b 00ff0016 3e8f08ff
+          00005c5e ff000086 5cff0000 65cfff00
+          007ec7ff 00006f40 ff000077 3208ff00
+          0979cfff 000a2713 ff000ba8 97ff0007
+          7cc5ff00 0dd75fff 0004d277 08ff000d
+          460dff00 049fd6ff 000da821 ff0001a0
+          97ff000e 0a35ffff fea15908 ff000e9a
+          1dfffffe 934dff00 0d2910ff fffb7e6e
+          ff000bb8 02fffff8 698e08ff 000ccc04
+          fffff7b6 d9ff0009 b0b1ffff f4f14eff
+          0006955f fffff22b c408ff00 0acff6ff
+          ffea600d ff0004e1 cbffffe4 0e2cffff
+          fef3a0ff ffddbc4b 08ffffff a010ffff
+          f3c087ff fffe859d fffff009 a4fffffd
+          6b2bffff ec52c008 ff00156a c7ff001a
+          da8fff00 13f723ff 001c0f03 ff001283
+          7fff001d 437808ff 000029f1 ff000042
+          45ff0000 2b48ff00 004160ff 00002c9e
+          ff000040 7b08ff00 06a4f2ff 000998f0
+          ff000a21 1eff000d c34eff00 0d9d4bff
+          0011edab 08ff0015 d6cbff00 1cc25dff
+          000fb714 ff001684 dbff0009 975cff00
+          10475908 ff000d83 25ff0016 ef01ff00
+          0ac0f5ff 00182991 ff0007fe c5ff0019
+          642108ff ffe7e836 fffff1dc abffffef
+          32f0ffff f96acfff ffeba5e3 ff000412
+          0608ffff d51659ff 00105903 ffffde09
+          82ff002c fcb2ffff dd945aff 0019056c
+          08ff0000 23c5ff00 0006dcff 0000246a
+          ff000007 f5ff0000 250fff00 00090f08
+          ff000a70 00ff0002 8d28ff00 0e42b2ff
+          0003a775 ff001215 64ff0004 c1c208ff
+          002ace06 ff000b42 84ff001d fc84ff00
+          05ab99ff 00112b02 ff000014 ae08ff00
+          18bb5bff 00001dcb ff001a26 9dfffff8
+          1232ff00 1b91dfff fff00698 08ff0000
+          178cffff fe4f4fff 00008e41 fffffece
+          36ff0001 04f7ffff ff4d1c08 fffffb12
+          0bfffff1 ff07ffff fb799aff fff21fa3
+          fffffbe1 29fffff2 403e08ff fffb7834
+          ff00007c a3fffffb a5f6ffff ff0e97ff
+          fffbd3b8 fffffda0 8a08ffff faae12ff
+          fffcf993 fffffc87 57fffffb 897affff
+          fe609bff fffa1960 08fffffe d712ffff
+          fbc848ff fffec430 fffffbd0 acfffffe
+          b14fffff fbd91008 ff000386 0dff0002
+          1155ff00 03adf7ff 00023ab4 ff0003de
+          97ff0002 619608ff 0004ec8c ffffec4d
+          c8ff0005 c16bffff eecc58ff 00093833
+          fffff1a4 c608ff00 060b26ff 000ebb91
+          ff000527 daff000f 203fff00 04448eff
+          000f84ed 08ff0001 9f65ff00 05e6a0ff
+          ffff4c7b ff00059c 45fffffc f990ff00
+          0551ea08 fffffdec 6dff0003 a6daffff
+          fd3efaff 0002c7de fffffc91 88ff0001
+          e8e308ff 000452b9 ff000e6e d0ff0004
+          c643ff00 0e93bfff 000539cc ff000eb8
+          ae08ff00 1d99a3ff ffff5979 ff0019b4
+          00fffff3 f18fff00 15ce5dff ffe889a6
+          08ff0016 204effff e8317eff 00107247
+          ffffde90 42ff000a c440ffff d4ef0608
+          ff000060 8cfffffe 7dbfff00 00a8fbff
+          fffef673 ff0000f1 6affffff 6f2708ff
+          0000f16a ffffff6f 27ff0001 39d6ffff
+          ffe7dcff 00018242 ff000060 9108ff00
+          030484ff 0000c121 ff000121 b3ff0001
+          e2d2ffff ff3ee2ff 00030483 08fffff4
+          d856ff00 2c9e9cff ffeed078 ff0022cc
+          b5ffffe8 c89bff00 18face08 ffffe925
+          d2ff0018 9681ffff e520a4ff 000d039d
+          ffffe11b 76ff0001 70ba08ff 000c2265
+          ff002121 72ff000e 6696ff00 21da5eff
+          0010aac6 ff002293 4b08ff00 19f6a2ff
+          0035dc36 ff001d71 52ff0033 9f1fff00
+          20ec03ff 00316207 08ff0001 b9b0ff00
+          02968cff ffff9191 ff000228 1ffffffd
+          6972ff00 01b9b208 fffffeb4 b6ff0000
+          dcdaffff fed054ff 000052d1 fffffeeb
+          f2ffffff c8c808ff fffeebf2 ffffffc8
+          c8ffffff 078dffff ff3ec2ff ffff2328
+          fffffeb4 bb08ffff ded6b3ff ffce420b
+          ffffe257 f4ffffcc 00f5ffff e5d934ff
+          ffc9bfdf 08ffffef 17acffff dced02ff
+          fff166d2 ffffdda6 8cfffff3 b5f8ffff
+          de601508 ffffe29e 0fff0011 32adffff
+          e3f3c6ff 0008893f ffffe549 7effffff
+          dfd008ff ffee0adc ffffffea 5effffe1
+          3ca8ffff fa3a36ff ffd46e74 fffff48a
+          0f08ffff edf7e1ff fffb41bc fffff1ca
+          cbfffffc 5bf6ffff f59db5ff fffd7630
+          08fffffe 7d3bffff ffa175ff fffef591
+          ffffff58 68ffffff 6de8ffff ff0f5b08
+          ffffff72 22ffffff 1655ffff ffe395ff
+          fffed172 ff000055 07fffffe 8c8f08ff
+          fffcdd88 ff000214 13fffffc db9aff00
+          01e4a7ff fffcd7c6 ff0001ab e108ff00
+          27a89aff 000baa0f ff000baa 0fff001b
+          fe8bff00 17541fff 0014fee8 08ff0029
+          fdd1ff00 255364ff 0037fd16 ff0019a9
+          55ff0030 fd73ffff e8abe108 ff0027a8
+          9aff004f 5135ff00 3a524cff 0035a7e0
+          ff0037fd 16ff0025 536408ff 0004be25
+          ffffee36 f6fffffd 82e0ffff ef6b82ff
+          fffd5304 ffffee2c c508ffff fd6940ff
+          ffeec101 fffffd3c 7dffffed 96a4ff00
+          037105ff ffea3428 08fffff9 005dffff
+          df5708ff fff9005d ffffccad 56ffffcf
+          028dffff df570808 ff001e53 c1ffffe6
+          56abff00 14fee8ff ffed564e ff0006ff
+          a3ffffd1 57c308ff 0006ffa3 ffffc802
+          eafffff9 005dffff e656abff 000954d9
+          ffffd857 6608ffff efa14fff 00022ec2
+          fffff023 fdffffff 1e96ffff f0e3d4ff
+          ffff293b 08ffffee cf76ffff ff0baeff
+          ffefc7b1 ffffff19 77fffff1 1a08ff00
+          03b97e08 ffffdfa5 96ff0008 169bffff
+          ece3abff 000e51f4 fffff361 48ff0013
+          a6d208ff fff8e21c ffffeea6 abfffff7
+          a6e2ffff ef323aff fff66ba8 ffffefbd
+          c908ffff f587a4ff ffee3ac9 ffffef52
+          6bffffe8 0bbdffff e91d32ff ffe1dcb0
+          08fffff2 f53effff eed347ff fff6564e
+          fffff2e2 bbfffff9 b75fffff f6f22f08
+          fffffd7a 87fffffc 04c5ffff fd74a9ff
+          fffc0b44 fffffd6e cafffffc 11c308ff
+          000eec53 ff000811 1dff000e f733ff00
+          061e2eff 000f0213 ff00042b 3f08ff00
+          31b153ff 000dcdb3 ff002b93 01fffff6
+          abc2ff00 2574afff ffdf89d2 08ff0000
+          4066ffff ffc832ff 00003e52 ffffffc5
+          f8ff0000 3c3effff ffc3bf08 ff000faf
+          c6fffff0 5037ff00 0b0621ff ffeefaec
+          ff00065c 7bffffed a5a208ff 00062e87
+          ffffee2a 28ff0001 54d1ffff ee5f55ff
+          fffc7b1a ffffee94 8208ffff fc83daff
+          ffeebfe0 fffff825 0afffff0 c451ffff
+          f3c63aff fff2c8c2 08fffff3 cdb6ffff
+          f2d0ddff fff0a18c fffff627 5cffffed
+          7563ffff f97dda08 ffffe626 d2fffff4
+          00ffffff e5ccdcff 00016bb0 ffffe572
+          e6ff000e d66108ff fff7c7e8 ff000497
+          cffffff8 dd53ff00 053827ff fff9f2bd
+          ff0005d8 7e08ffff ff2e94ff 00003640
+          ffffff24 fbff0000 50eaffff ff1b61ff
+          00006b94 08fffff1 176bff00 07040cff
+          ffe8c454 ffffff59 3effffe0 713cffff
+          f7ae7108 ffffec29 64fffffa c547ffff
+          dfaf9cff fff4691d ffffd335 d4ffffee
+          0cf308ff fffc8d1c fffffe9e 2ffffffd
+          5f56ffff fef29aff fffe318f ffffff47
+          0608ffff fd1ca7ff fffed843 fffffd8b
+          90ffffff db08ffff fdfa78ff 0000ddce
+          08fffffd fa78ff00 00ddceff fffe6961
+          ff0001e0 90fffffe d849ff00 02e35208
+          fffffdb0 8cff0005 c6a8ff00 01bb9cff
+          00040b0f ff0005c6 abff0002 4f7708ff
+          0001ac08 ff0000ab 36ff0002 9fb1ff00
+          010d05ff 0003935b ff00016e d408ff00
+          2d80eaff 00123c48 ff00210a e0ff000b
+          d493ff00 1494d6ff 00056cde 08ff0017
+          a0b1ff00 063a6dff 0013f7b2 ff00023f
+          50ff0010 4eb3ffff fe443308 fffffcaa
+          58ff0007 1befffff fdadd0ff 0007b1e3
+          fffffeb1 49ff0008 47d708ff fffd0a2f
+          ff00133d a3ff0004 592aff00 1018acff
+          000ba824 ff000cf3 b608ff00 0b69a4ff
+          000cae42 ff000e77 76ff0005 a052ff00
+          118549ff fffe9263 08ff000f 1731ffff
+          ffe3c9ff 000d1f54 fffffbe8 05ff000b
+          2778ffff f7ec4008 ff000de0 b4fffff5
+          f35bff00 061497ff fff33fca fffffe48
+          7afffff0 8c3908ff ffff92b8 fffffc28
+          8efffffe 4706ffff fcdf36ff fffcfb53
+          fffffd95 df08ffff fcfb53ff fffd95df
+          fffffc91 f2ffffff 0193ffff fc2891ff
+          00006d46 08fffffc 2891ff00 006d46ff
+          fffcdf37 ff0001b8 f9fffffd 95ddff00
+          0304ab08 fffffd95 ddff0003 04abffff
+          ff0193ff 00036e0d ff00006d 48ff0003
+          d76f08ff 00008445 ff0004a6 6afffffd
+          b894ff00 042993ff fffaece4 ff0003ac
+          bd08ffff f99701ff 0004a450 fffff824
+          33ff0002 5228ffff f6b1668b 08ffffff
+          93a58bff ffff93dd ff000004 e7ffffff
+          9415ff00 0009ce08 fffff780 0dff0000
+          c5d2ffff f919d8ff fffd715f fffffab3
+          a3fffffa 1ced08ff fffa4333 fffff9a0
+          02fffffd eed4ffff f799f3ff 00019a76
+          fffff593 e408ff00 02de8fff ffedd3ce
+          ff000a7f 87fffff1 d94bff00 12207fff
+          fff5dec9 08ff0012 6512ffff f5b876ff
+          0011e386 fffffefa 2cff0011 61faff00
+          083be208 ff000077 38ff0000 3876ff00
+          0079f4ff 000031bb ff00007c b0ff0000
+          2b0008ff 001d6bb5 ff000a25 24ff0011
+          5c35ff00 12306fff 00054cb4 ff001a3b
+          bb08ff00 057c17ff 001b2648 fffff64f
+          a9ff001a 1537ffff e7233bff 00190426
+          08ffffe2 31f9ff00 19a3b5ff ffdd28f5
+          ff000748 12ffffd8 1ff1ffff f4ec6f08
+          ffffdb72 58fffff5 d8a6ffff db23b5ff
+          ffe82db5 ffffdad5 12ffffda 82c308ff
+          ffbe069c ffffae2c bcffffb1 1f61ffff
+          b90ce2ff ffa43826 ffffc3ed 0708ffff
+          ecefacff fff34a74 ffffe9aa 5efffff4
+          fc46ffff e66511ff fff6ae18 08ff0044
+          2123ff00 023d18ff 0045a7b5 fffff70b
+          ebff0047 2e47ffff ebdabe08 ff000cb7
+          d8fffffc 6688ff00 0c8099ff fffc1c5c
+          ff000c49 5afffffb d23108ff 000021e0
+          ff00006e 4aff0000 288fff00 006e44ff
+          00002f3e ff00006e 3d08ff00 0144d4ff
+          0002f5e9 ff000221 39ff0002 1413ff00
+          02fd9dff 0001323d 08ff0022 ce99ff00
+          0dec3bff 0020e8f3 ff001677 c6ff001f
+          034eff00 1f035108 ff000247 12ff0002
+          4712ff00 02bfd2ff 00012389 ff000338
+          928b08ff 00033892 8bff0002 bfd2ffff
+          fedc79ff 00024712 fffffdb8 f108ff00
+          024712ff fffdb8f1 ff000123 89fffffd
+          402e8bff fffcc76b 088bffff fcc76bff
+          fffedc77 fffffd40 2dfffffd b8eeffff
+          fdb8ee08 ffffe1ec 66ffffe1 ec63ffff
+          e01599ff ffe9583a ffffde3e ccfffff0
+          c41108ff 002f1fa7 ffffede7 3cff002b
+          c932ffff e96a3dff 002872bc ffffe4ed
+          3f08ff00 0c3477ff ffff7ebf ff000cea
+          ddfffffd e228ff00 0db3e4ff fffc0a9c
+          08fffffb 7470ffff fc0ef1ff fffb72d6
+          fffffc47 23fffffb 713bffff fc7f5508
+          fffff7c2 32ff0006 1d8effff f79c18ff
+          0005ea5c fffff775 fdff0005 b72a08ff
+          fff17ddf ff000099 a4fffff2 7fa7ffff
+          fe5292ff fff36269 fffffc6e 7c08ff00
+          0f1f67ff fff6f4b9 ff000eaa 94fffff6
+          59c7ff00 0e35c1ff fff5bed4 08fffff1
+          e513ffff f72dafff fff1ae21 fffff4f6
+          befffff1 7730ffff f2bfce08 fffff411
+          2bfffff5 1ef4ffff eef4cdff ffee9320
+          ffffe9d8 6effffe8 074b08ff ffe498a8
+          ffffe259 4affffea cd01ffff eb0626ff
+          fff1015a fffff3b3 0108ffff e747bbff
+          ffebb8a9 ffffe6fc 66fffff2 7c78ffff
+          e6b111ff fff94046 08fffffc fe98ffff
+          ff32d4ff fffee5e2 fffffe18 b6ff0000
+          cd2cffff fcfe9808 ff0000cd 2cfffffc
+          fe98ff00 01e74aff fffee5e2 ff000301
+          68ff0000 cd2c08ff 001a9c12 ff000718
+          8bff001a 2f79ff00 0e1d4fff 0019c2df
+          ff001522 1208ff00 0f53bfff 000c92d0
+          ff001582 c0ff0015 4504ff00 1bb1c1ff
+          001df738 08ff0015 f979ff00 17c6d2ff
+          0010dae4 ff00113c e8ff000b bc4fff00
+          0ab2ff08 ff000f38 63ff000d e04aff00
+          0eee5eff 000b58d3 ff000ea4 59ff0008
+          d15b08ff 0000bf39 ffffff71 23ff0000
+          bf1dffff ff7084ff 0000bf01 ffffff6f
+          e608ff00 02d416ff fffdddc5 ff00032b
+          2effffff 2dc3ff00 038246ff 00007dc1
+          08ff0000 111cff00 000268ff 000010e4
+          ff000002 7bff0000 10acff00 00028d08
+          ff001cdd 0affffce b8adff00 190e9fff
+          ffda3a6c ff001540 34ffffe5 bc2a08ff
+          0018bc28 ffffe16d beff001e 1f9effff
+          e38a5fff 00238314 ffffe5a7 0008ff00
+          027f7fff fffe2588 ff00022c fbff0000
+          5283ff00 01da78ff 00027f7f 08ff0001
+          da78ff00 027f7fff ffffad7d ff00022c
+          fbfffffd 8081ff00 01da7808 ffffdd1f
+          08ff0019 e0bdffff e270f2ff 001beafe
+          ffffe7c2 ddff001d f54008ff ffeb0b6c
+          ff0019e6 60ffffe7 36acff00 256113ff
+          ffe361ec ff0030db c508ff00 0010cbff
+          00001543 ff000011 0cff0000 161aff00
+          00114dff 000016f1 08ff0002 2241ff00
+          02d416ff 0000d240 ff00032b 2fffffff
+          823fff00 03824908 ffffffba a5ff0001
+          ef74ffff ff5f9eff 0001b9eb ffffff04
+          96ff0001 846208ff 001641e9 ff001154
+          07ff0016 0f8cff00 165c4aff 0015dd2f
+          ff001b64 8d08ff00 0e5804ff 0011f892
+          ff001333 2aff001b 25d6ff00 180e50ff
+          0024531b 08ff0016 12c5ff00 2154b6ff
+          00102e3f ff001694 bfff000a 49baff00
+          0bd4c808 ff000105 42ff0001 2c71ff00
+          0078d4ff 000122a5 ffffffec 67ff0001
+          18d908ff ffffec67 ff000118 d9ffffff
+          5ffdff00 010f0cff fffed392 ff000105
+          3e08ffff fda71eff 00020a80 fffffdce
+          4effffff d8cfffff fdf57dff fffda71e
+          08fffff5 71d8ffff f3dc86ff ffef92be
+          ffffe918 6dffffe9 b3a4ffff de545408
+          ffffe818 a5ffffdb e7b7ffff ecf664ff
+          ffe5133c fffff1d4 23ffffee 3ec108ff
+          ffef09a6 ffffeabf 97ffffee f422ffff
+          eddef5ff ffeede9d fffff0fe 5408ffff
+          c78678ff 00327a74 ffffec4a afff002d
+          e900ff00 329b6dff 00271b02 08ff0037
+          fd16ff00 22fe2eff 0053fba1 ff000baa
+          0fff002e a83dff00 20a8f808 ff000d60
+          a3ffffef a652ff00 001e66ff ffeaea18
+          ff000022 98ffffe7 fd4808ff 000013af
+          fffff253 90ff0000 1512ffff f160baff
+          00028a1a fffff0c3 7a08ff00 025536ff
+          ffc3587d ffffe401 75ffffcf 028dffff
+          ba03a4ff fff200ba 08ff0017 541fffff
+          f455f1ff 0012a9b2 fffff455 f1ff0010
+          547cffff dd01d208 ff001754 1fffffcf
+          028dff00 19a955ff ffb7ae6e fffff455
+          f1ffffc8 02ea08ff ffd83036 ff000bcb
+          c7ffffe0 9377ffff febf99ff ffde5c5c
+          fffffea8 ff08ffff ec6ae8ff ffff3852
+          ffffebaa bcffffff 30abffff e8d311ff
+          0001b77d 08ffffe1 1ccfffff fe74a7ff
+          ffe844f1 ff00059c c0ffffe6 a069ff00
+          06003908 fffff30b c5ff0003 1051ffff
+          f29e32ff 00032a32 fffff104 daff0002
+          5d8f08ff ffea3382 ff000345 18ffffe2
+          0daeffff fc23f6ff ffde6cfb fffffbac
+          4b08ffff d9b6d2ff fffb10d4 ffffd4ff
+          46fffffa 7538ffff d6fbe0ff 0003ba8a
+          08ff004c fbffff00 20a8f8ff 000954d9
+          ff0022fe 2eff0022 fe2eff00 37fd1608
+          ff001e11 abff0032 a480ff00 2482bfff
+          002d4652 ff0032f6 bcff000e 6a5908ff
+          ffcef238 ff001d56 1effffca 2499ff00
+          16f81cff ffc556f9 ff00109a 1b08ffff
+          dd32e8ff 0009d96f ffffdd9a 45ff0007
+          1337ffff de01a2ff 00044d00 08ff0018
+          62c8ffff f52b0fff 00131e09 fffff51b
+          00ff000d d94affff f50af208 ff002133
+          3dffffe5 bb54ff00 124766ff ffde2908
+          ff00035b 90ffffd6 96bc08ff 0001411c
+          ffffebf3 78fffffd 0109ffff eda848ff
+          fff8c0f7 ffffef5d 1908ffff f925bdff
+          fff0447d fffff5f1 7cfffff2 f799ffff
+          f2bd3aff fff5aab5 08fffff3 1e11ffff
+          f5f62fff fff177c5 fffff98d 42ffffef
+          d179ffff fd245508 ffffef89 a4fffffd
+          17a6ffff efa4b9ff 00012574 ffffefbf
+          cfff0005 334308ff ffe2ee6c ff00093f
+          c7ffffec b517ff00 11f2a4ff fff67bc1
+          ff001aa5 8008ffff fb95c7ff 000c5c9f
+          fffffed1 05ff000c 696aff00 020c43ff
+          000c7636 08ff0002 275eff00 0d1b23ff
+          000580df ff000ba9 16ff0008 da5fff00
+          0a370a08 ff000012 2aff0000 14f2ff00
+          001273ff 000014b3 ff000012 bcff0000
+          147308ff 000f7fa6 ff0010e8 57ff0011
+          d5d6ff00 08742cff 00142c07 8b08ff00
+          159a5c8b ff001112 c5fffff6 3e6bff00
+          0c8b2eff ffec7cd7 08ff0000 3a08ffff
+          ffa5bfff 00003500 ffffffa2 e3ff0000
+          2ff8ffff ffa00608 ff000677 a6fffff3
+          10b0ffff ffe0f2ff fff30bd9 fffff94a
+          3dfffff3 070108ff fff92825 fffff2c5
+          0efffff5 4c02ffff f8936aff fff16fdf
+          fffffe61 c608ffff fccc76ff ffffa4f2
+          fffffd24 49ff0000 d407ffff fd7c1bff
+          0002031d 08fffffd 7c1bff00 02031dff
+          fffe9085 ff00029b 52ffffff a4efff00
+          03338708 ffffffa4 efff0003 3387ff00
+          00d406ff 0002dbb6 ff000203 1dff0002
+          83e508ff 0002031d ff000283 e5ff0002
+          9b53ff00 016f79ff 0003338a ff00005b
+          0e08ff00 064a61ff 0000b2ed ff0004a7
+          a7ff0003 44a2ff00 0304eeff 0005d658
+          08ff0002 fb86ff00 05c42aff 000028d3
+          ff0005b9 a8fffffd 5620ff00 05af2508
+          fffff817 4cff000b ffd1ffff f596a6ff
+          0005ffe9 fffff316 008b08ff fff2b71b
+          8bfffff3 ef2cffff fa1bc5ff fff5273e
+          fffff437 8a08ffff f3bdc8ff fff1c834
+          fffffd29 62ffffef ad1fff00 0694fbff
+          ffed9209 08ff0006 ed09ffff ec9b81ff
+          000e56e5 fffff2d7 d0ff0015 c0c1ffff
+          f9141f08 ff001a53 31fffff7 9377ff00
+          17bd35ff 00040790 ff001527 39ff0010
+          7ba808ff 001628c3 ff001144 55ff000a
+          14dfff00 189cf8ff fffe00fb ff001ff5
+          9b08ffff fd3063ff 0022ab2e fffff0a5
+          98ff001c 5eafffff e41acdff 0016122f
+          08ffffee 5464ff00 0dfb21ff ffe3fbd8
+          ff000e2e f2ffffd9 a34bff00 0e62c208
+          fffffcfb ecff0001 218bffff fdd35aff
+          0002081b fffffeaa c8ff0002 eeac08ff
+          ffff026c ff00022d dbffffff b097ff00
+          0233c2ff 00005ec3 ff000239 a808ffff
+          e8b945ff 000122c8 ffffe8ea e7ffffff
+          ce13ffff e91c8aff fffe795e 08fffffc
+          76f9ffff ffc3acff fffce62e ff00010c
+          7cfffffd 5562ff00 02554c08 fffffd55
+          62ff0002 554cffff fe8c86ff 0002ef2a
+          ffffffc3 a9ff0003 890708ff ffffe60c
+          ff000185 42ff0000 22e1ff00 0170b0ff
+          00005fb5 ff00015c 1e08ffff eaa64bff
+          fffa0bce ffffe148 cdfffff9 141cffff
+          d7eb4fff fff81c6a 08fffff5 7aa7ffff
+          fdeddfff fff61b9a fffffdfc 16fffff6
+          bc8dffff fe0a4d08 fffffff3 8cffffff
+          f22cffff fff339ff fffff204 fffffff2
+          e7ffffff f1db08ff fffd5fbc fffffd29
+          f2fffffc c17dffff fe81f4ff fffc233f
+          ffffffd9 f508ffff f48c79ff ffe1afcc
+          15ffffdf cfd2ffff fdec60ff ffdf1bc7
+          fffff301 bbffffde 67bbffff e8171608
+          ffffe0fb bdffffe9 ecd2ffff e5aaadff
+          ffe4b99e ffffea59 9dffffdf 866b08ff
+          ffffd7a9 ffffffc3 7effffff d580ffff
+          ffc509ff ffffd356 ffffffc6 9408ffff
+          f2b906ff ffeeede0 fffffca7 63fffff0
+          8389ff00 0695bfff fff21933 08ff0006
+          bc72ffff f1c780ff 000ec6f2 fffff766
+          caff0016 d171ffff fd061408 ff001816
+          a8fffffc dba6ff00 138aa9ff 00045917
+          ff000efe a9ff000b d68808ff 000ebb84
+          ff000ba1 82ff0006 6918ff00 10540fff
+          fffe16ac ff001506 9c08ffff ff18ceff
+          000bbb1e fffffca7 39ff0008 397affff
+          fa35a3ff 0004b7d6 08fffffb 1b06ff00
+          03fcf1ff fff9b307 ff0000e2 c6fffff8
+          4b08ffff fdc89b08 fffff4f4 2cfffffb
+          a957ffff f91a19ff fff9b4b3 fffffd40
+          06fffff7 c00f08ff fffdba95 fffff92f
+          c6ff0001 64c2ffff fa106cff 00050eee
+          fffffaf1 1208ff00 02470fff fffdb8f5
+          ff000123 87fffffd 40308bff fffcc76b
+          088bffff fcc76bff fffedc78 fffffd40
+          2efffffd b8f0ffff fdb8f108 fffffdb8
+          f0fffffd b8f1ffff fd402eff fffedc79
+          fffffcc7 6d8b08ff fffcc76d 8bfffffd
+          402fff00 012386ff fffdb8f1 ff000247
+          0b08ffff f42525ff 000bdadb fffffcba
+          55ff000d e4b9ff00 054f86ff 000fee97
+          08ff0005 1b15ff00 0f513fff 000b9fd0
+          ff000b25 ceff0012 248aff00 06fa5d08
+          ff000046 60ff0000 1b12ff00 00474cff
+          0000185d ff000048 39ff0000 15a708ff
+          000fcb7a ff0004bd 0aff000d 95c8ffff
+          fdbc1dff 000b6017 fffff6bb 3108ff00
+          069e75ff fffa9b56 ff0004e0 0dfffff8
+          ec57ff00 0321a4ff fff73d58 08ff0001
+          0e2dff00 0642c5ff 00028643 ff0005dc
+          e4ff0003 fe5aff00 05770308 ff000801
+          01ff000a f3e4ff00 0a9bfcff 0004cf13
+          ff000d36 f6fffffe aa4308ff 000f00f8
+          ffffffdf 92ff000b a947ffff f98232ff
+          00085196 fffff324 d208ff00 088c58ff
+          fff2ca03 ff0001b1 57fffff0 5c1cffff
+          fad657ff ffedee35 08ffffff ea7bffff
+          ffb4b1ff ffffe654 ffffffb6 20ffffff
+          e22cffff ffb78f08 ffffff77 6bfffffe
+          b452ffff ff70eeff fffeb8c8 ffffff6a
+          71fffffe bd3d08ff 0013b5b8 fffffc73
+          28ff0012 300effff f70fc8ff 0010aa63
+          fffff1ac 6808ff00 125250ff fff03ff8
+          ff000d83 5effffec 4fb3ff00 08b46dff
+          ffe85f6e 08ff0000 f0deffff fd7237ff
+          00001134 fffffdd9 72ffffff 318bffff
+          fe40ad08 ffffff31 8bfffffe 40adffff
+          fe51dfff fffea7e7 fffffd72 34ffffff
+          0f2208ff fffae46c fffffe1e 44fffffc
+          8158ff00 019cebff fffe1e44 ff00051b
+          9108ffff f84594ff 0014fa00 fffff40b
+          ceff0011 7153ffff efd208ff 000de8a6
+          08ffffef ea5fff00 0dd3b3ff ffee6853
+          ff000800 27ffffec e647ff00 022c9b08
+          fffff6d5 e9fffff3 3bfbffff f37e7eff
+          fff56c19 fffff027 13fffff7 9c3708ff
+          ffe91418 fffff3dd 75ffffe8 875bffff
+          fbd435ff ffe7fa9f ff0003ca f508ffff
+          fff6c1ff 00000175 fffffff7 66ff0000
+          0163ffff fff80bff 00000150 08ffffee
+          c41dffff f781a7ff ffebbcb1 fffffd45
+          b3ffffe8 b546ff00 0309be08 ffffe0c5
+          10ff0004 12d0ffff eb3376ff 000cfb00
+          fffff5a1 ddff0015 e33008ff fff55df1
+          ff001672 90ff0004 25b2ff00 1779a4ff
+          0012ed72 ff001880 b808ff00 1731deff
+          0022b467 ff001c37 84ff001d 2e3eff00
+          213d2aff 0017a814 08ff0025 32b8ff00
+          1a796eff 0024e65e ff000e6a f9ff0024
+          9a04ff00 025c8408 ff000336 dbff0000
+          3519ff00 02d120ff ffff0a64 ff00026b
+          64fffffd dfaf08ff 00026b64 fffffddf
+          afff0001 503dffff fd5469ff 00003516
+          fffffcc9 2208ff00 003516ff fffcc922
+          ffffff0a 62fffffd 2edfffff fddfafff
+          fffd949c 08fffffd dfafffff fd949cff
+          fffd546a fffffeaf c1fffffc c925ffff
+          ffcae708 fffe46fc dcffff52 4ba815ff
+          ffeac108 ff001556 aefffff4 4e3eff00
+          151d7aff fffddb75 ff0014e4 4608ffff
+          fdd4c3ff 0015258f ff000756 5dff0017
+          7c9eff00 10d7f6ff 0019d3ad 08ff0001
+          b2fbff00 029afbff ffff8c01 ff000226
+          fbfffffd 6507ff00 01b2fb08 fffffeb2
+          84ff0000 d97effff fecf83ff 00004fbf
+          fffffeec 83ffffff c60008ff fffeec83
+          ffffffc6 00ffffff 0982ffff ff3c41ff
+          ffff2682 fffffeb2 8308ffff edf43fff
+          ffe4545f fffff82c 7cffffe6 7f2aff00
+          0264b9ff ffe8a9f6 08ff0002 3f89ffff
+          ea148dff 000b75e1 ffffea29 abff0014
+          ac38ffff ea3ec908 ffffad9f 37ffffe6
+          3411ffff a3bbc4ff ffe16bc6 ffff99d8
+          51ffffdc a37c08ff fffd0f86 fffffefb
+          86ffffff 0a00ffff fe0587ff 00010479
+          fffffd0f 8808ff00 00823cff fffe87c7
+          ff0000bf bcffffff 0662ff00 00fd3cff
+          ffff84fe 08ff0000 fd3cffff ff84feff
+          00013abd ff000003 9fff0001 783eff00
+          00824008 ff006b42 7eff0025 20dfff00
+          605701ff 001fd945 ff00556b 84ff001a
+          91ab08ff 0000890b fffffa47 5aff0002
+          71ccffff fb3452ff 00045a8e fffffc21
+          4a08ff00 0492f6ff fffbef28 ff000557
+          7bfffffe 2591ff00 061c00ff 00005bfa
+          08ff0004 424cff00 004021ff 00043adb
+          ff00005a 5aff0004 336bff00 00749208
+          ff000c41 3dffffe3 ac1dff00 0da9e0ff
+          ffe87edd ff000f12 83ffffed 519d08ff
+          0012a09b ffffe8e9 9bff001b 779affff
+          e85a9bff 00244e99 ffffe7cb 9c08ff00
+          02968bff fffe4650 ff000228 1fff0000
+          6e6fff00 01b9b3ff 0002968e 08ff0000
+          dcdbff00 014b4aff 000052d2 ff00012f
+          acffffff c8c8ff00 01140e08 ffffffc8
+          c8ff0001 140effff ff3ec2ff 0000f873
+          fffffeb4 bcff0000 dcd808ff ffdc7c4d
+          ff0017ad 22ffffe5 3a6dff00 1702d9ff
+          ffedf88c ff001658 8f08ffff f1e3deff
+          00117d06 fffff321 22ff0015 f64dffff
+          f45e67ff 001a6f93 08ff000e 83a0ff00
+          02240dff 000e25f2 ff000363 d3ff000d
+          c844ff00 04a39808 ffffecff f1ff000c
+          284affff ed932bff 00053704 ffffef1e
+          7dff0003 1e3d08ff 00000a63 ff0000a8
+          1dffffff e584ff00 00bbbcff ffffc0a4
+          ff0000cf 5b08ffff ff91ccff 000168ab
+          ffffff56 7bff0000 f92bffff ff1b29ff
+          000089aa 08ff0001 71b2ff00 0288e6ff
+          000167d1 ff000288 19ff0001 5e03ff00
+          0286c908 fffffb0d 67ffffff 5a3fffff
+          fb00a7ff ffff871e fffffaf3 e6ffffff
+          b3fd08ff fff9e400 ffffffa4 06fffffa
+          e992ffff fd8889ff fffbef25 fffffb6d
+          0d08ffff fe2669ff fffdeb36 fffffe9b
+          adfffffd c288ffff ff10f1ff fffd99da
+          08fffffd cff0ffff ff5234ff fffdcc58
+          ffffff50 c2fffffd c8c0ffff ff4f4f08
+          ff018ea0 cfff0025 573815ff 0000a8c8
+          ffffe8b2 84fffff8 98a2ffff ecea4dff
+          fff0887b fffff122 1608ff00 0df59aff
+          0000b0ef ff000dc9 80ff0003 f310ff00
+          0d9d67ff 00073532 08ff0013 83e4ff00
+          0a54e1ff 000d7901 ff000e0a 9fff0007
+          6e1eff00 11c05c08 ff0003a8 28ff000d
+          1f3fffff feedfeff 000b0a7a fffffa33
+          d4ff0008 f5b608ff fffad0e5 ff000802
+          f9fffff8 c25bff00 04017cff fff6b3d1
+          8b08ffff ffb2d28b ffffffb3 0fff0000
+          0444ffff ffb34cff 00000888 08fffff8
+          d835ff00 00cb8bff fffa3c5d fffffd67
+          cefffffb a085ffff fa041108 fffffb73
+          8afffff9 c689ffff fe9525ff fff8cf1e
+          ff0001b6 bffffff7 d7b408ff 0001ad58
+          fffffb30 c9ff0002 b327ffff fc3307ff
+          0003b8f6 fffffd35 4508ff00 0336d2ff
+          fffd96e3 ff00033a 24fffffe cb71ff00
+          033d778b 08ff0005 717f8bff 0002b8bf
+          fffffd47 418bffff fa8e8108 8bfffffa
+          8e81ffff fd4741ff fffd4741 fffffa8e
+          818b08ff fff9218c 8bfffff9 81c2ff00
+          024b43ff fff9e1f9 ff000496 8608ffff
+          fbabf4ff 00033f08 fffffc80 e6ff0003
+          f8a1ffff fd55d8ff 0004b239 080e
         </CharString>
       </CharStrings>
     </CFFFont>
@@ -2429,6 +2570,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <mtx name="uniE01A" width="1928" lsb="64"/>
     <mtx name="uniE01B" width="1928" lsb="64"/>
     <mtx name="uniE01C" width="1928" lsb="64"/>
+    <mtx name="uniE01D" width="1760" lsb="60"/>
   </hmtx>
 
 </ttFont>

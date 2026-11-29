@@ -1,5 +1,11 @@
 # Changes
 
+## 1.003
+
+- Restore `0`, `3` and `p` from Lindsay’s Modern Antique impressions.
+- Set the advance of `3` from the measured outline and retain the other advances.
+- Retain the native specimen leaf, measured crops and review proofs.
+
 ## 1.002
 
 - Offer fonts and editable font data under the choice MIT or SIL OFL 1.1,

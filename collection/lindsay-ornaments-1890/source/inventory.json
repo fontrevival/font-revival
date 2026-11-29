@@ -5,7 +5,7 @@
   "scope": "Separate ornaments, border sorts and construction witnesses on unnumbered PDF pp. 201, 203 and 205.",
   "status_summary": {
     "represented": 80,
-    "included": 29,
+    "included": 30,
     "source-gap": 2,
     "represented-construction": 7,
     "reflected-setting": 2,
@@ -48,6 +48,28 @@
       "printed_page": null,
       "sha256": "0fec85fa5f545ff8760bcc65dab020ce0a36be94f7e6bc179c9f5973fbe3d200",
       "archive_member": "specimenofprinti00lind_jp2/specimenofprinti00lind_0205.jp2"
+    },
+    {
+      "file": "reference/lindsay-leaf-1.jp2",
+      "title": "Lindsay 1890, front cloth cover, archive leaf 1, PDF p. 1",
+      "url": "https://archive.org/details/specimenofprinti00lind/page/n1/mode/1up",
+      "rights": "1890 United States publication in the public domain by age.",
+      "rights_url": "https://archive.org/metadata/specimenofprinti00lind",
+      "archive_leaf": 1,
+      "pdf_page": 1,
+      "printed_page": null,
+      "sha256": "6fd80b9f36f2df9eb1efb1d38f908c8041ef32d3f95d84dcf983b3c7ef88391e"
+    },
+    {
+      "file": "reference/lindsay-leaf-212.jp2",
+      "title": "Lindsay 1890, rear cloth cover, archive leaf 212, PDF p. 212",
+      "url": "https://archive.org/details/specimenofprinti00lind/page/n212/mode/1up",
+      "rights": "1890 United States publication in the public domain by age.",
+      "rights_url": "https://archive.org/metadata/specimenofprinti00lind",
+      "archive_leaf": 212,
+      "pdf_page": 212,
+      "printed_page": null,
+      "sha256": "e4298a31164bec90624e640180f3077cd44630717940b9234e19ee1abea09cef"
     }
   ],
   "composed_borders": [
@@ -3350,6 +3372,40 @@
       "decision": "Four independently identical Maltese crosses face inward around the blank square. Retain the stock cross and document its composition.",
       "canonical_id": "boston-1889-p269-corner-134-left",
       "source_file": "reference/lindsay-leaf-205.jp2"
+    },
+    {
+      "id": "lindsay-1890-cover-ivy-corner",
+      "archive_leaf": 1,
+      "pdf_page": 1,
+      "printed_page": null,
+      "native_box": [
+        2912,
+        2260,
+        3690,
+        2920
+      ],
+      "rotation": 0,
+      "name": "Blind-stamped ivy corner with coiled tendrils",
+      "source_url": "https://archive.org/details/specimenofprinti00lind/page/n1/mode/1up",
+      "tags": [
+        "ornament",
+        "corner",
+        "ivy",
+        "foliate",
+        "cloth binding"
+      ],
+      "source_locator": "Front cover lower-right corner",
+      "status": "included",
+      "codepoint": "E01D",
+      "decision": "The lower-right blind-stamped impression preserves all three ivy leaves, the incisions across their surfaces, and the coiled stem edges. The other cover corners repeat the same die at reversed orientations. The straight outer frame and pebbled cloth remain binding context."
     }
-  ]
+  ],
+  "binding_comparison": {
+    "archive_leaves": [
+      1,
+      212
+    ],
+    "proof": "reference/lindsay-cover-comparison.jpg",
+    "observation": "Eight matching impressions, four on each board. The rear left ones are partially cropped or stained."
+  }
 }

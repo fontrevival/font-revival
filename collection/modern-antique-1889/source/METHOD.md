@@ -39,8 +39,8 @@ page slope preserve the position of lowercase descenders and the Q tail. The
 exact row settings and selected native crops are retained for independent review.
 Differences in width and contrast between metal sizes remain visible.
 
-The original crops for `03Qp` are retained as evidence, but their coarse
-small-size outlines are replaced by explicit drawings. Each entry in
+The original crop for `Q` are retained as evidence, but its coarse
+small-size outline is replaced by an explicit drawing. Each entry in
 `companions.json` explains its construction. Source comparisons label these
 letters and figures as redrawn. Missing letters are inferred separately.
 
@@ -58,3 +58,7 @@ Digital advances are retained except where the source-proportioned outline
 needs additional sidebearings, as recorded per glyph. Compare the retained
 source crops with `../specimens/source-review.pdf` and the revision with
 `../specimens/specimen-restoration-review.pdf`.
+
+## Lindsay observations
+
+`0`, `3` and `p` follow matching impressions from Lindsay archive leaf 155. Each crop uses a single scale measured from its nearby lining figures or capitals. The measured width of `3` requires a wider advance. The other two advances are retained. The archive leaf also prints `J` in a small text body and uses joined `ff` and `fl` ligatures. The existing `J` and `f` drawings remain pending a clearer or independent impression.

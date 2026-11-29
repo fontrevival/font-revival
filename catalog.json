@@ -3,6 +3,54 @@
   "families": [
     {
       "schema_version": 1,
+      "id": "almah-1890",
+      "name": "Almah 1890",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "Almah1890-Regular",
+      "year": 1890,
+      "designer": "Henry Brehmer",
+      "foundry": "Lindsay Type Foundry",
+      "description": "Swelled italic display lettering with curled capitals, compact lower-case forms and old-style numerals.",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "license": "MIT OR OFL-1.1",
+      "sample_text": "The Lexington Savings Banks",
+      "observed": "Complete historical uppercase and lowercase alphabets, ten figures and observed punctuation. Matching enlarged impressions come from Lindsay leaf 189 and the primary alphabet from US design patent D20,192.",
+      "reconstructed": "The visible forms all follow historical impressions. A modern word space and a typographic apostrophe alias are included. Source impressions share one scalable master.",
+      "character_set": " !$&',-.0123456789:;?ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz’",
+      "character_set_notes": "The repertoire includes the complete historical bicameral alphabet, figures and observed punctuation. The historical apostrophe is also available through the typographic apostrophe character.",
+      "sources": [
+        {
+          "title": "Henry Brehmer, US design patent D20,192 (October 7, 1890), original type impression plate",
+          "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D020192",
+          "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D020192",
+          "rights": "United States federal patent publication, 1890. Public domain. The digitized patent and extracted native plate are retained.",
+          "file": "reference/patent-D020192.pdf",
+          "sha256": "7eee794ac25741a5f1ee4c3ea74e4969c3b3e5eac072313f406685468cdd82d5"
+        },
+        {
+          "title": "Specimen of printing types made by the Lindsay Type Foundry (1890), Almah, unnumbered archive leaf 189",
+          "url": "https://archive.org/details/specimenofprinti00lind/page/n189/mode/1up",
+          "rights_url": "https://archive.org/metadata/specimenofprinti00lind",
+          "rights": "1890 United States publication in the public domain. Library of Congress copy and Internet Archive digitization.",
+          "file": "reference/lindsay-1890-leaf-189.jp2",
+          "sha256": "ccaa09d455765e3b9c07767dbb6aa3025e74d6d8c0a91eeb469fb1c8e059fda9"
+        }
+      ],
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "FontTools",
+          "Pillow"
+        ],
+        "notes": "Direct crops from the full primary patent plate and enlarged commercial specimens. Native scans and measurements provided."
+      },
+      "characters": 74,
+      "glyphs": 74
+    },
+    {
+      "schema_version": 1,
       "id": "altona-1889",
       "name": "Altona 1889",
       "style": "Regular",
@@ -2572,6 +2620,106 @@
     },
     {
       "schema_version": 1,
+      "id": "lindsay-german-no-1",
+      "name": "Lindsay German No. 1",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "LindsayGermanNo1-Regular",
+      "year": 1890,
+      "designer": "Unrecorded",
+      "foundry": "Lindsay Type Foundry",
+      "description": "A light Fraktur text face with curled capitals and the original long s and German ligatures.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789ÄÖÜäöüßſﬅ.,;:!?-’ꝛ⸗",
+      "character_set_notes": "Complete upper and lowercase alphabets, figures, German accents, long s, Fraktur punctuation and original discretionary ligatures.",
+      "sample_text": "Die Wacht am Rhein",
+      "observed": "Lindsay’s German No. 1 is shown in four historical bodies. The compatible ATF Pacific printing gives the complete character repertoire, including figures, umlauts and the separate German ligature sorts.",
+      "reconstructed": "Spacing, level baselines and the word space are editorial. The ordinary hyphen also enters the original Fraktur double hyphen. The visible printed characters and historical ligatures each have a recorded impression.",
+      "sources": [
+        {
+          "title": "Lindsay Type Foundry, Specimen of Printing Types (1890), leaf 85, Brevier German No. 1",
+          "url": "https://archive.org/details/specimenofprinti00lind/page/n85/mode/1up",
+          "rights_url": "https://www.loc.gov/item/unk83006726/",
+          "rights": "1890 New York publication in the United States public domain.",
+          "file": "reference/lindsay-1890-leaf85.jp2"
+        },
+        {
+          "title": "Lindsay Type Foundry, Specimen of Printing Types (1890), leaf 89, Long Primer German No. 1",
+          "url": "https://archive.org/details/specimenofprinti00lind/page/n89/mode/1up",
+          "rights_url": "https://www.loc.gov/item/unk83006726/",
+          "rights": "1890 New York publication in the United States public domain.",
+          "file": "reference/lindsay-1890-leaf89.jp2"
+        },
+        {
+          "title": "American Type Founders Company, Pacific Coast Blue Book (1896), printed p. 538",
+          "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n542/mode/1up",
+          "rights_url": "https://archive.org/metadata/pacificcoastblue00amerrich",
+          "rights": "1896 San Francisco publication in the United States public domain.",
+          "file": "reference/atf-pacific-1896-leaf542.jp2"
+        }
+      ],
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "FontTools",
+          "Pillow"
+        ],
+        "notes": "One scalable master drawn from the matched foundry impressions."
+      },
+      "characters": 82,
+      "glyphs": 89
+    },
+    {
+      "schema_version": 1,
+      "id": "lindsay-old-style-no2-1890",
+      "name": "Lindsay Old Style No. 2 1890",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "LindsayOldStyleNo2-1890-Regular",
+      "year": 1890,
+      "designer": "Unidentified in the Lindsay specimen",
+      "foundry": "Lindsay Type Foundry, New York",
+      "description": "A book Roman with bracketed serifs, full-height capitals, small capitals and old-style figures.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "sample_text": "The cold sunshine of yon narrow dell.",
+      "observed": "The 8-point showing supplies both alphabets, ten old-style figures and punctuation. Its separate small-capital alphabet and ampersand are available through OpenType small-capital substitutions. The corresponding Nonpareil showing supplies a clearer capital X.",
+      "reconstructed": "Proportional spacing and font metrics register the printed impressions. The straight apostrophe key shares the observed right apostrophe drawing.",
+      "sources": [
+        {
+          "title": "Specimen of printing types made by the Lindsay Type Foundry (1890), 8 Point Old Style No. 2, archive leaf 73",
+          "url": "https://archive.org/details/specimenofprinti00lind/page/n73/mode/1up",
+          "file": "reference/lindsay-1890-leaf-73.jp2",
+          "rights": "1890 United States publication, public domain by age. The Library of Congress contributed the scan and reports no known restrictions. Original archived JP2 member retained.",
+          "rights_url": "https://archive.org/metadata/specimenofprinti00lind"
+        },
+        {
+          "title": "Specimen of printing types made by the Lindsay Type Foundry (1890), Nonpareil Old Style No. 2, archive leaf 69",
+          "url": "https://archive.org/details/specimenofprinti00lind/page/n69/mode/1up",
+          "file": "reference/lindsay-1890-leaf-69.jp2",
+          "rights": "1890 United States publication, public domain by age. The Library of Congress contributed the scan and reports no known restrictions. Original archived JP2 member retained.",
+          "rights_url": "https://archive.org/metadata/specimenofprinti00lind"
+        }
+      ],
+      "character_style": "mixed-case",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZ&.$1234567890abcdefghijklmnopqrstuvwxyz’,-;:—!'",
+      "character_set_notes": "Both alphabets, all ten old-style figures and the observed punctuation retained in the tracing recipe. Spaces and the straight-apostrophe alias accompany the printed marks. The historical small-capital alphabet is accessed through OpenType.",
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "Pillow 12.3.0",
+          "fontTools 4.64.0"
+        ],
+        "notes": "See source/METHOD.md for printed roles and original scan measurements."
+      },
+      "characters": 74,
+      "glyphs": 101
+    },
+    {
+      "schema_version": 1,
       "id": "london-1889",
       "name": "London 1889",
       "style": "Regular",
@@ -2667,7 +2815,7 @@
       "id": "modern-antique-1889",
       "name": "Modern Antique 1889",
       "style": "Regular",
-      "version": "1.002",
+      "version": "1.003",
       "postscript_name": "ModernAntique1889-Regular",
       "year": 1889,
       "designer": "Unidentified in the consulted historical specimen",
@@ -2676,8 +2824,8 @@
       "license": "MIT OR OFL-1.1",
       "copyright": "Copyright (c) 2026 Harold Lehmann",
       "sample_text": "Fine Steamboat",
-      "observed": "Directly traced characters: 124568ABCDEFGHIKLMNOPRSTUVWXYabcdeghiklmnorstuvwxy. Printed page 141, PDF page 147. Larger impressions anchor the master; smaller optical sizes supply additional characters. Crops are retained for separately labelled small-source reconstructions as well. Additional directly traced impressions supply 79. Exact editions, pages, crops, scale anchors and cleanup are recorded in source/tracing.json and reference/specimen-restoration-sources.json.",
-      "reconstructed": "Inferred companion letters and figures: JZfjqz. Punctuation and remaining symbols are new project drawings. Both historical cases are retained. Spacing and harmonisation of optical sizes are modern choices. The 1889 suffix dates the source, not a claim of first release. Characters redrawn in place of coarse smaller-size traces: 03Qp; see companions.json for the construction of each.",
+      "observed": "Directly traced characters: 124568ABCDEFGHIKLMNOPRSTUVWXYabcdeghiklmnorstuvwxy. Printed page 141, PDF page 147. Larger impressions anchor the master; smaller optical sizes supply additional characters. Crops are retained for separately labelled small-source reconstructions as well. Additional directly traced impressions supply 79 and Lindsay 1890 supplies 03p. Exact editions, pages, crops, scale anchors and cleanup are recorded in source/tracing.json and reference/specimen-restoration-sources.json.",
+      "reconstructed": "Inferred companion letters and figures: JZfjqz. Punctuation and remaining symbols are new project drawings. Both historical cases are retained. Spacing and harmonisation of optical sizes are modern choices. The 1889 suffix dates the source, not a claim of first release. Characters redrawn in place of coarse smaller-size traces: Q; see companions.json for the construction of each.",
       "sources": [
         {
           "title": "Specimen book from the Boston type foundry (1889), Modern Antique; printed p. 141, one-based PDF page 147, Internet Archive leaf 147",
@@ -2699,6 +2847,14 @@
           "file": "reference/atf1898-leaf-263.jp2",
           "rights": "1898 US publication, public domain by age. Historical scan and institutional metadata retained; no modern digital font used. Native JP2 page.",
           "rights_url": "https://archive.org/metadata/deskbookofprinti00amer"
+        },
+        {
+          "title": "Specimen of printing types made by the Lindsay Type Foundry (1890), Modern Antique, unnumbered archive leaf 155",
+          "url": "https://archive.org/details/specimenofprinti00lind/page/n155/mode/1up",
+          "file": "reference/lindsay-1890-leaf-155.jp2",
+          "rights_url": "https://archive.org/metadata/specimenofprinti00lind",
+          "rights": "1890 US publication, public domain by age. Native Library of Congress JP2 and the institutional rights record are retained.",
+          "sha256": "34f0433f49b0bf8715572db3a68eb3228badeda53bb79e9f60ab316bd193daac"
         }
       ],
       "revival": {

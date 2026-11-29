@@ -3,7 +3,7 @@
   "id": "modern-antique-1889",
   "name": "Modern Antique 1889",
   "style": "Regular",
-  "version": "1.002",
+  "version": "1.003",
   "postscript_name": "ModernAntique1889-Regular",
   "year": 1889,
   "designer": "Unidentified in the consulted historical specimen",
@@ -12,8 +12,8 @@
   "license": "MIT OR OFL-1.1",
   "copyright": "Copyright (c) 2026 Harold Lehmann",
   "sample_text": "Fine Steamboat",
-  "observed": "Directly traced characters: 124568ABCDEFGHIKLMNOPRSTUVWXYabcdeghiklmnorstuvwxy. Printed page 141, PDF page 147. Larger impressions anchor the master; smaller optical sizes supply additional characters. Crops are retained for separately labelled small-source reconstructions as well. Additional directly traced impressions supply 79. Exact editions, pages, crops, scale anchors and cleanup are recorded in source/tracing.json and reference/specimen-restoration-sources.json.",
-  "reconstructed": "Inferred companion letters and figures: JZfjqz. Punctuation and remaining symbols are new project drawings. Both historical cases are retained. Spacing and harmonisation of optical sizes are modern choices. The 1889 suffix dates the source, not a claim of first release. Characters redrawn in place of coarse smaller-size traces: 03Qp; see companions.json for the construction of each.",
+  "observed": "Directly traced characters: 124568ABCDEFGHIKLMNOPRSTUVWXYabcdeghiklmnorstuvwxy. Printed page 141, PDF page 147. Larger impressions anchor the master; smaller optical sizes supply additional characters. Crops are retained for separately labelled small-source reconstructions as well. Additional directly traced impressions supply 79 and Lindsay 1890 supplies 03p. Exact editions, pages, crops, scale anchors and cleanup are recorded in source/tracing.json and reference/specimen-restoration-sources.json.",
+  "reconstructed": "Inferred companion letters and figures: JZfjqz. Punctuation and remaining symbols are new project drawings. Both historical cases are retained. Spacing and harmonisation of optical sizes are modern choices. The 1889 suffix dates the source, not a claim of first release. Characters redrawn in place of coarse smaller-size traces: Q; see companions.json for the construction of each.",
   "sources": [
     {
       "title": "Specimen book from the Boston type foundry (1889), Modern Antique; printed p. 141, one-based PDF page 147, Internet Archive leaf 147",
@@ -35,6 +35,14 @@
       "file": "reference/atf1898-leaf-263.jp2",
       "rights": "1898 US publication, public domain by age. Historical scan and institutional metadata retained; no modern digital font used. Native JP2 page.",
       "rights_url": "https://archive.org/metadata/deskbookofprinti00amer"
+    },
+    {
+      "title": "Specimen of printing types made by the Lindsay Type Foundry (1890), Modern Antique, unnumbered archive leaf 155",
+      "url": "https://archive.org/details/specimenofprinti00lind/page/n155/mode/1up",
+      "file": "reference/lindsay-1890-leaf-155.jp2",
+      "rights_url": "https://archive.org/metadata/specimenofprinti00lind",
+      "rights": "1890 US publication, public domain by age. Native Library of Congress JP2 and the institutional rights record are retained.",
+      "sha256": "34f0433f49b0bf8715572db3a68eb3228badeda53bb79e9f60ab316bd193daac"
     }
   ],
   "revival": {
