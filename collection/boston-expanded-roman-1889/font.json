@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "id": "boston-expanded-roman-1889",
+  "name": "Boston Expanded Roman 1889",
+  "style": "Regular",
+  "version": "1.000",
+  "postscript_name": "BostonExpandedRoman1889-Regular",
+  "year": 1889,
+  "designer": "Unidentified in the consulted specimen",
+  "foundry": "Boston Type Foundry (specimen publisher)",
+  "description": "An unusually wide Roman with fine cross strokes, robust verticals and tapered serifs, observed in a wood-type stock table.",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "sample_text": "Furniture and Racks",
+  "observed": "Both complete alphabets, all ten figures, ampersand, dollar, the double oblique hyphen, punctuation and five f ligatures come from the stock table on printed p. 27. Three repeated alphabet columns provide alternate impressions of the same sorts.",
+  "reconstructed": "No visible character shapes are inferred. Digital advances, bearings and baseline placements are new. The everyday hyphen and ASCII apostrophe share the observed double-hyphen and apostrophe forms. The family name describes the lettering shown in the table.",
+  "sources": [
+    {
+      "title": "Specimen book from the Boston Type Foundry (1889), wood-type stock table, printed p. 27, archive leaf 33",
+      "url": "https://archive.org/details/specimenbookfrom00unse/page/n33/mode/1up",
+      "rights": "1889 United States publication, public domain by age. The Library of Congress contributed the scan and reports no known copyright restrictions. Original JP2 archive member retained.",
+      "rights_url": "https://archive.org/metadata/specimenbookfrom00unse",
+      "file": "reference/boston-1889-leaf-33.jp2"
+    }
+  ],
+  "character_style": "mixed-case",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZ&.,;:⸗’!abcdefghijklmnopqrstuvwxyzﬁﬂﬀﬃﬄ1234567890$-'",
+  "character_set_notes": "A–Z, a–z, ten figures and the marked punctuation, ligatures and currency shown in the table. Space is a digital advance. Hyphen and straight apostrophe are glyph aliases. The five historical f ligatures are encoded and also available through OpenType standard ligatures.",
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Codex",
+      "Potrace 1.16",
+      "Pillow 12.3.0",
+      "fontTools 4.64.0"
+    ],
+    "notes": "The three repeated impressions, selected native crop boxes, tracing thresholds and exact common scale are recorded in source/."
+  }
+}

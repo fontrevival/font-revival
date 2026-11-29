@@ -1,5 +1,13 @@
 # Changes
 
+## 1.004
+
+- Restore fine strokes in thirteen existing ornaments using matching Lindsay Type Foundry impressions from 1890.
+
+## 1.003
+
+- Restore the complete tips of Santa Claus border corners Nos. 8 and 9 using the clearer detached impressions on printed p. 205.
+
 ## 1.002
 
 - Split long OpenType/CFF drawing programs into lossless subroutines so strict font sanitizers can load the OTF. Preserve every contour, character and advance.

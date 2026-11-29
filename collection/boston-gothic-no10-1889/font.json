@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "boston-gothic-no10-1889",
+  "name": "Boston Gothic No. 10 1889",
+  "style": "Regular",
+  "version": "1.000",
+  "postscript_name": "BostonGothicNo101889-Regular",
+  "year": 1889,
+  "designer": "Unidentified in the consulted specimens",
+  "foundry": "Central Type Foundry and Boston Type Foundry",
+  "description": "Light geometric capitals with curled swashes and plain alternates, revived from the Boston and American Type Founders specimens.",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "character_style": "capitals-only",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789!,'-.’",
+  "character_set_notes": "Includes the directly documented capital alphabet, ten figures, and observed punctuation. Lowercase keystrokes select the same capitals. The ASCII apostrophe and the right quotation mark share the single apostrophe from the ATF specimen.",
+  "sample_text": "Reception and Dancing",
+  "observed": "The complete capital alphabet, ten figures, exclamation mark, comma, period, hyphen, apostrophe and ten historic plain alternates are traced from original impressions. The ATF witness supplies J, X and Z. Plain alternate capitals are available through stylistic set 1.",
+  "reconstructed": "Spacing, kerning, the space width, and cross-size alignment are editorial. Measured strokes were squared and optical-body weight harmonized with the display samples. Source spots and slight page lean were removed. Lowercase and ASCII apostrophe are input aliases. No letter or digit is invented.",
+  "sources": [
+    {
+      "title": "Boston Type Foundry, Specimen Book (1889), printed p. 162",
+      "url": "https://archive.org/details/specimenbookfrom00unse/page/n168/mode/1up",
+      "rights_url": "https://archive.org/metadata/specimenbookfrom00unse",
+      "rights": "1889 United States publication in the public domain. Library of Congress copy, Internet Archive digitization.",
+      "file": "reference/boston-1889-leaf168.jp2"
+    },
+    {
+      "title": "American Type Founders, Pacific Coast Blue Book (1896), printed p. 304",
+      "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n308/mode/1up",
+      "rights_url": "https://archive.org/metadata/pacificcoastblue00amerrich",
+      "rights": "1896 United States publication in the public domain. University of California Libraries copy, Internet Archive digitization.",
+      "file": "reference/atf-pacific-1896-raw-leaf308.jp2"
+    }
+  ],
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Potrace 1.16",
+      "FontTools",
+      "Pillow"
+    ],
+    "notes": "The Boston and ATF versions share the named design and distinctive curled strokes. The master draws from multiple original stock sizes. One font scales to the intended display size."
+  }
+}

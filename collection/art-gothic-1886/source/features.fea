@@ -1,0 +1,18 @@
+languagesystem DFLT dflt;
+languagesystem latn dflt;
+
+feature ss01 {
+    featureNames { name "Historic Alternates"; };
+    sub C by C.alt;
+    sub E by E.alt;
+    sub F by F.alt;
+    sub H by H.alt;
+    sub L by L.alt;
+    sub S by S.alt;
+    sub T by T.alt;
+    sub c by c.alt;
+    sub e by e.alt;
+    sub m by m.alt;
+    sub r by r.alt;
+    sub s by s.alt;
+} ss01;

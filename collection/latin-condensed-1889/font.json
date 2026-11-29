@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "latin-condensed-1889",
+  "name": "Latin Condensed 1889",
+  "style": "Regular",
+  "version": "1.000",
+  "postscript_name": "LatinCondensed1889-Regular",
+  "year": 1889,
+  "designer": "Unidentified in the consulted historical specimens",
+  "foundry": "Boston and Central Type Foundries",
+  "description": "A narrow display Roman with wedge serifs, upright shading and a descending curled Q.",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "sample_text": "Roman Astronomical Books",
+  "observed": "All capitals, lowercase and figures trace to the 24-point Latin Condensed alphabet in the United States Government Printing Office’s 1897 Job Division specimen. Boston’s 1889 showing supplies the dollar sign and right apostrophe. Ryan’s 1894 specimen supplies the period, comma and hyphen.",
+  "reconstructed": "Digital spacing and line metrics are provided for the traced impressions. The straight apostrophe key shares the observed right apostrophe outline. Every other non-space character has its own directly traced impression.",
+  "sources": [
+    {
+      "title": "Boston Type Foundry specimen (1889), Latin Condensed, printed p. 142, archive leaf 148",
+      "url": "https://archive.org/details/specimenbookfrom00unse/page/n148/mode/1up",
+      "file": "reference/boston-1889-leaf-148.jp2",
+      "rights": "1889 United States publication, public domain by age. Library of Congress contributed the scan and reports no known copyright restrictions. Original archived JP2 member retained.",
+      "rights_url": "https://archive.org/metadata/specimenbookfrom00unse"
+    },
+    {
+      "title": "Specimens of the Job Division, Government Printing Office (1897), Latin Condensed, printed p. 40, archive leaf 89",
+      "url": "https://archive.org/details/specimensofjobdi00unit/page/n89/mode/1up",
+      "file": "reference/gpo-1897-leaf-89.jp2",
+      "rights": "1897 United States publication, public domain by age. Scan and edition provenance are recorded in the archived item metadata. Original archived JP2 member retained.",
+      "rights_url": "https://archive.org/metadata/specimensofjobdi00unit"
+    },
+    {
+      "title": "Ryan, Latest standard faces of type (1894), Latin Condensed, printed p. 180, archive leaf 186",
+      "url": "https://archive.org/details/lateststandardfa00ryan/page/n186/mode/1up",
+      "file": "reference/ryan-1894-leaf-186.jp2",
+      "rights": "1894 United States publication, public domain by age. Scan and edition provenance are recorded in the archived item metadata. Original archived JP2 member retained.",
+      "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+    }
+  ],
+  "character_style": "mixed-case",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789$’.,-'",
+  "character_set_notes": "Both alphabets, ten lining figures and the five separately observed marks. The straight apostrophe shares the right apostrophe outline.",
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Potrace 1.16",
+      "Pillow 12.3.0",
+      "fontTools 4.64.0"
+    ],
+    "notes": "See source/METHOD.md for source matching, baseline measurements and print cleanup."
+  }
+}

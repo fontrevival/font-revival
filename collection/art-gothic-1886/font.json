@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "art-gothic-1886",
+  "name": "Art Gothic 1886",
+  "style": "Regular",
+  "version": "1.000",
+  "postscript_name": "ArtGothic1886-Regular",
+  "year": 1886,
+  "designer": "Gustave F. Schroeder, after lettering identified by James A. St. John",
+  "foundry": "Central Type Foundry",
+  "description": "A late nineteenth-century display face with sharply canted strokes, spiral forms, and sweeping descenders.",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789&$,;:.-'’!?£",
+  "character_set_notes": "Includes complete uppercase and lowercase alphabets, ten oldstyle figures, the patent’s marks, and a stylistic set for the distinct historical alternate sorts. ASCII apostrophe shares the printed apostrophe outline.",
+  "sample_text": "Ninety Abstract Books",
+  "observed": "The 1886 Central printing, Boston p. 188, Palmer and Rey p. 224, later American Type Founders impressions, and the 1887 patent document the complete letters, figures, punctuation, currency, and alternate forms used here.",
+  "reconstructed": "The revival reconciles the measured heights of the different metal bodies and introduces digital spacing. The patent-only sorts have fitted Bézier curves around observed strokes and terminals where the scan damaged their edges.",
+  "sources": [
+    {
+      "title": "Central Type Foundry, Art Gothic, The Inland Printer (April 1886), vol. 3 no. 7, p. 410",
+      "url": "https://circuitousroot.com/images/artifice/letters/press/typemaking/history/typeface-index/a/art-gothic-central/inland-printer-v03n07-1886-04-uw-0600grey-410-type-specimens-central-type-foundry-crop-4392x5868.png",
+      "rights_url": "https://circuitousroot.com/artifice/letters/press/typemaking/history/typeface-index/a/art-gothic-central/index.html",
+      "rights": "1886 United States publication in the public domain. University of Wisconsin 600 dpi grayscale scan documented by CircuitousRoot.",
+      "file": "reference/inland-printer-1886-p410.png"
+    },
+    {
+      "title": "Carl Schraubstadter, U.S. design patent D17,350 (1887), printing type",
+      "url": "https://circuitousroot.com/images/artifice/letters/press/typemaking/history/typeface-index/a/art-gothic-central/us-d017350-1887-05-17-st-john-schroeder-art-gothic.pdf",
+      "rights_url": "https://patents.google.com/patent/USD17350S/en",
+      "rights": "United States patent illustration published in 1887. Public domain in the United States.",
+      "file": "reference/D17350.pdf"
+    },
+    {
+      "title": "Boston Type Foundry, Specimen Book (1889), printed p. 188",
+      "url": "https://archive.org/details/specimenbookfrom00unse/page/n194/mode/1up",
+      "rights_url": "https://archive.org/metadata/specimenbookfrom00unse",
+      "rights": "1889 United States publication in the public domain. Library of Congress copy, Internet Archive digitization.",
+      "file": "reference/boston-1889-leaf194.jp2"
+    },
+    {
+      "title": "Palmer and Rey, Fifth Revised Specimen Book (1892), Art Gothic, printed p. 224",
+      "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/palmer-rey/palmer-rey-1892-google-stanford--Specimen_Book_and_Price_List_of_Printing--also-illus-equipment-ads.pdf#page=233",
+      "rights_url": "https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/palmer-rey/index.html",
+      "rights": "1892 United States publication in the public domain. Google Books scan of the Stanford University copy. Exact 889-by-1478 JPEG 2000 page image extracted from the full PDF.",
+      "file": "reference/palmer-rey-1892-p224.jp2"
+    },
+    {
+      "title": "American Type Founders, Pacific Coast Blue Book (1896), printed p. 379",
+      "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n383/mode/1up",
+      "rights_url": "https://archive.org/metadata/pacificcoastblue00amerrich",
+      "rights": "1896 United States publication in the public domain. University of California Libraries copy, Internet Archive digitization.",
+      "file": "reference/atf-pacific-1896-leaf383.jp2"
+    },
+    {
+      "title": "American Type Founders, The Desk Book of Printing Types (1898), printed p. 431",
+      "url": "https://archive.org/details/deskbookofprinti00amer/page/n433/mode/1up",
+      "rights_url": "https://archive.org/metadata/deskbookofprinti00amer",
+      "rights": "1898 United States publication in the public domain. Internet Archive digitization.",
+      "file": "reference/atf-desk-1898-leaf433.jp2"
+    }
+  ],
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Potrace 1.16",
+      "FontTools",
+      "Pillow",
+      "SciPy"
+    ],
+    "notes": "One scalable master from original metal impressions and the patent plate. The cutting attribution follows William E. Loy's December 1898 account of Gustave F. Schroeder. Loy credited James A. St. John with identifying the commercial lettering that inspired it. Carl Schraubstadter signed the patent."
+  }
+}

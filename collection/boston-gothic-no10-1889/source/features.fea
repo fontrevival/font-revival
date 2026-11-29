@@ -1,0 +1,29 @@
+languagesystem DFLT dflt;
+languagesystem latn dflt;
+feature ss01 {
+  featureNames { name "Plain capitals"; };
+  sub A by A.plain;
+  sub B by B.plain;
+  sub C by C.plain;
+  sub D by D.plain;
+  sub G by G.plain;
+  sub J by J.plain;
+  sub L by L.plain;
+  sub N by N.plain;
+  sub P by P.plain;
+  sub R by R.plain;
+} ss01;
+feature kern {
+  pos A V -30;
+  pos A W -20;
+  pos A Y -34;
+  pos F A -22;
+  pos L T -25;
+  pos L Y -29;
+  pos T A -31;
+  pos T O -21;
+  pos V A -41;
+  pos W A -25;
+  pos Y A -43;
+  pos Y O -21;
+} kern;

@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Single radial starburst: three-tone and monochrome SVGs, icon fonts and HTML examples.">
+  <meta name="theme-color" content="#f4f0e7">
+  <title>Single radial starburst — Ornaments &amp; cuts — Font Revival</title>
+  <link rel="icon" href="../site/favicon.ico" sizes="16x16 32x32 48x48 64x64">
+  <link rel="icon" href="../site/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../site/icon-fonts/icons.css">
+  <link rel="stylesheet" href="../site/icons.css">
+  <script defer src="../site/icon-detail.js"></script>
+  <style>
+    @font-face{font-family:"erebus-1894";src:url("../collection/erebus-1894/web/Erebus1894-Regular.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"hades-1894";src:url("../collection/hades-1894/web/Hades1894-Regular.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"quaint-gothic-1894";src:url("../collection/quaint-gothic-1894/web/QuaintGothic1894-Regular.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"remington-1888";src:url("../collection/remington-1888/web/Remington1888-Regular.woff2") format("woff2");font-display:swap}
+        :root{--paper:#f4f0e7;--ink:#24251f;--muted:#68675c;--rule:#cbc6b8;--red:#a5422c;--sample-size:56px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.6}a{color:inherit;text-underline-offset:4px}a:hover{color:var(--red)}a:focus-visible,input:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:5px}.wrap{width:min(1200px,calc(100% - 80px));margin:auto}.skip{position:absolute;left:20px;top:-100px;background:var(--paper);padding:12px}.skip:focus{top:12px}header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;padding:24px 0 0;gap:18px 20px}.wordmark{display:inline-flex;align-items:center;gap:12px;white-space:nowrap;font-family:"quaint-gothic-1894",sans-serif;font-size:25px;font-weight:normal;text-decoration:none;letter-spacing:normal}nav{display:flex;gap:26px;font-size:13px}.hero{padding:32px 0 70px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px 40px;align-items:end}.eyebrow{display:grid;grid-column:1 / -1;font-family:"erebus-1894",serif;color:var(--red);font-size:clamp(24px,3vw,36px);letter-spacing:4px;text-transform:uppercase;margin:0}h1{font-family:"oriole-1894",serif;font-weight:normal;font-size:clamp(64px,8.4vw,112px);line-height:1.2;letter-spacing:normal;margin:0;position:relative;height:2.5em}h1 em{color:var(--red);font-weight:normal;font-style:normal}.intro{font-family:"remington-1888",monospace;font-size:19px;max-width:360px;justify-self:end;margin:0 0 6px;color:var(--muted)}.intro a{font-family:Arial,Helvetica,sans-serif;display:inline-block;margin-top:20px;color:var(--ink);font-size:13px}.collection-bar{border-top:1px solid var(--ink);border-bottom:1px solid var(--rule);padding:16px 0;display:flex;align-items:center;justify-content:space-between;gap:20px}.collection-bar h2{font-size:11px;font-weight:normal;letter-spacing:2px;margin:0;text-transform:uppercase}.collection-bar span{color:var(--muted);font-size:12px}.tester{display:flex;gap:32px;align-items:end;padding:28px 0 36px}.text-control{flex:1}.tester label{display:block;font-size:11px;color:var(--muted);margin-bottom:9px}input[type=text]{width:100%;border:0;border-bottom:1px solid var(--rule);border-radius:0;background:transparent;font:16px Arial;color:var(--ink);padding:10px 0}input[type=range]{accent-color:var(--red);width:160px}output{font-variant-numeric:tabular-nums}.font-card{border-top:1px solid var(--rule);padding:32px 0 36px}.card-meta{display:flex;justify-content:space-between;gap:20px;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:1.3px}.font-card h2{font-size:clamp(68px,8vw,104px);font-weight:400;line-height:1.4;margin:22px 0 8px}.description{color:var(--muted);max-width:720px;font-size:14px;margin:0 0 20px}.type-sample{font-size:var(--sample-size);line-height:1.65;padding:6px 0 20px;overflow-wrap:anywhere;min-height:130px}.coverage{font-size:11px;color:var(--muted);letter-spacing:.3px}.downloads{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.downloads a{border:1px solid var(--rule);text-decoration:none;padding:8px 14px;font-size:11px}.downloads a:hover{border-color:var(--red);background:#eee6d9}.mission{border-top:1px solid var(--ink);padding:55px 0 65px;display:grid;grid-template-columns:1fr 1fr;gap:80px;margin-top:25px}.mission h2{font-family:"quaint-gothic-1894",sans-serif;font-size:39px;line-height:1.2;font-weight:normal;letter-spacing:normal;margin:0}.mission p{font-family:"remington-1888",monospace;font-size:14px;color:var(--muted);margin:0 0 18px}.mission a{color:var(--ink)}footer{border-top:1px solid var(--rule);padding:22px 0 35px;display:flex;justify-content:space-between;gap:20px;font-size:11px;color:var(--muted)}.notice{font-size:11px!important}
+    .wordmark-stop{color:var(--red)}
+    .header-ornament{display:block;flex:none;height:40pt;width:auto;pointer-events:none}
+    .header-rule{display:flex;align-items:center;flex:0 0 100%;gap:8px}
+    .header-rule .terminal{height:28pt}
+    .header-rule > span{height:1px;background:var(--ink);flex:1}
+    .tester .field-label{display:flex;align-items:center;gap:9px}
+    .field-manicule{display:block;flex:none;width:30px;height:auto}
+    /* The generator resolves this shared ornament URL for each page's depth. */
+    details > summary{display:flex;align-items:center;gap:8px;list-style:none;cursor:pointer}
+    details > summary::marker{content:""}
+    details > summary::-webkit-details-marker{display:none}
+    details > summary::before{content:"";flex:0 0 18px;width:18px;height:18px;background:url("../collection/boston-ornaments-1889/svg/boston-1889-p258-word-1-3.svg") center / contain no-repeat;transform:rotate(0deg)}
+    details[open] > summary::before{transform:rotate(90deg)}
+    details > summary:focus-visible{outline:3px solid var(--red);outline-offset:5px}
+    /* Hades includes its shadow offset; both faces share one origin and wrapping. */
+    .eyebrow > span{grid-area:1 / 1;min-width:0}
+    .eyebrow-shadow{font-family:"hades-1894",serif;color:var(--muted);visibility:hidden;pointer-events:none;user-select:none}
+    .eyebrow.is-layered .eyebrow-shadow{visibility:visible}
+    .eyebrow-face{position:relative}
+    .hero-face{position:absolute;inset:0;display:grid;grid-template-rows:1fr 1fr;opacity:1;transition:opacity 1.4s ease}
+    .hero-face.is-hidden{opacity:0}
+    .hero-line{display:block;width:max-content;max-width:100%;white-space:nowrap;align-self:center}
+    .hero-animation-toggle{border:0;border-bottom:1px solid var(--rule);background:none;padding:0;color:var(--muted);font:11px Arial,Helvetica,sans-serif;cursor:pointer}
+    .hero-animation-control{height:22px;margin-top:12px}
+    @media(max-width:650px){.wrap{width:calc(100% - 40px)}header{padding:20px 0 0;justify-content:center;gap:16px}nav{gap:14px}.hero{grid-template-columns:1fr;padding:28px 0 55px;gap:28px}h1{font-size:clamp(50px,16vw,64px)}.intro{justify-self:start;max-width:440px;font-size:17px}.tester{flex-direction:column;align-items:stretch;gap:20px}.size-control{display:flex;gap:20px;align-items:center}.size-control label{margin:0}.font-card h2{font-size:clamp(32px,8vw,52px);overflow-wrap:anywhere}.mission{grid-template-columns:1fr;gap:24px;padding:40px 0}.mission h2{font-size:34px}.type-sample{font-size:min(var(--sample-size),64px)}footer{flex-direction:column;gap:8px}}
+    @media(max-width:360px){.wordmark{font-size:21px;gap:8px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero-face{transition:none}}
+    .editor-section{margin-bottom:55px}.editor-section .collection-bar a{font-size:12px}.editor-intro{font-family:"remington-1888",monospace;color:var(--muted);font-size:15px;max-width:700px;margin:20px 0}.editor-preview{display:block;width:100%;height:774px;border:1px solid var(--rule);background:var(--paper)}.editor-caption{font-size:11px;color:var(--muted);margin:12px 0}.editor-caption a{white-space:nowrap}
+    @media(max-width:780px){.editor-preview{height:713px}}
+    @media(max-width:480px){.editor-preview{height:660px}.site-header nav{flex-wrap:wrap;justify-content:center;gap:10px 14px}.editor-section .collection-bar{gap:10px}.editor-section .collection-bar a{font-size:10px}.editor-intro{font-size:13px}}
+
+/* This historical cut contains capitals without lowercase aliases. */
+#celtic-no2-1897 h2,#celtic-no2-1897 .type-sample{text-transform:uppercase}
+
+  </style>
+</head>
+<body class="icon-detail-page">
+  <a class="skip" href="#icon">Skip to icon</a>
+  <div class="wrap">
+    <header class="site-header">
+  <a class="wordmark" href="../index.html">
+    <img class="header-ornament ribbon" src="../site/header-ornaments/ribbon-left.svg" width="58" height="53" alt="">
+    <span>Font Revival<span class="wordmark-stop">.</span></span>
+    <img class="header-ornament ribbon" src="../site/header-ornaments/ribbon-right.svg" width="58" height="53" alt="">
+  </a>
+  <nav aria-label="Main"><a href="../index.html#collection">Typefaces</a><a href="../icons.html" aria-current="page">Ornaments &amp; cuts</a><a href="../editor/index.html">Editor ↗</a><a href="https://github.com/fontrevival/font-revival">GitHub ↗</a></nav>
+  <div class="header-rule" aria-hidden="true">
+    <img class="header-ornament terminal" src="../site/header-ornaments/terminal-left.svg" width="91" height="53" alt="">
+    <span></span>
+    <img class="header-ornament terminal" src="../site/header-ornaments/terminal-right.svg" width="91" height="53" alt="">
+  </div>
+</header>
+    <main id="icon">
+      <p class="back-link"><a href="../icons.html#collection">← All ornaments &amp; cuts</a></p>
+      <article class="icon-card" id="boston-1889-p293-star-ornaments-2-4">
+  <p class="card-meta"><a href="../icons.html?collection=boston-supplementary-ornaments-1889#collection">Boston Supplementary Ornaments 1889</a><span>No. Star Ornaments No. 2, impression 4</span></p>
+  <h1>Single radial starburst</h1>
+  <ul class="tags" aria-label="Themes and search terms"><li>ornament</li><li>star</li><li>starburst</li><li>border</li><li>repeat</li><li>union-foundry</li></ul>
+  <div class="section-links"><a href="../icons.html?section=borders-and-frames#collection">Borders and frames</a><a href="../icons.html?section=decorative-ornaments#collection">Decorative ornaments</a></div>
+  <p class="source-citation"><a href="https://archive.org/details/specimenbookfrom00unse/page/n301/mode/1up">Union Type Foundry · Star Ornaments No. 2, impression 4</a></p>
+  <div class="tester controls">
+    <div class="size-control"><label for="icon-size">ICON SIZE / <output id="size-output" for="icon-size">192</output> PX</label><input id="icon-size" type="range" min="16" max="320" value="192"></div>
+    <div class="colour-control"><label for="icon-color">COLOUR</label><input type="color" id="icon-color" value="#24251f"></div>
+  </div>
+  <div class="renderings" role="group" aria-label="Formats for Single radial starburst">
+
+    <figure><div class="art"><svg data-icon-format="monochrome" role="img" aria-label="Single radial starburst" viewBox="0 -1900 1863 2048" style="width:0.909668em;height:1em"><path fill="currentColor" transform="scale(1,-1)" d="M1557 1781C1544 1769 1490 1709 1438 1646C1310 1490 992 1151 976 1151C967 1151 963 1292 966 1466C969 1724 966 1779 948 1772C922 1763 920 1748 927 1469C928 1342 925 1248 917 1253C902 1261 805 1461 761 1569C750 1597 734 1621 727 1621C699 1621 740 1492 815 1337C870 1222 846 1222 740 1337C682 1399 635 1444 635 1438C635 1418 682 1332 695 1326C717 1316 818 1181 808 1173C803 1168 740 1193 665 1229C591 1264 500 1302 464 1315C428 1326 388 1345 373 1357C360 1368 341 1378 332 1378C324 1378 350 1349 389 1313C430 1277 471 1248 482 1248C529 1248 680 1190 732 1152L789 1110L667 1099C600 1092 441 1092 315 1097C112 1105 82 1103 82 1081C82 1061 108 1056 233 1056C315 1056 469 1055 574 1055C678 1055 764 1050 764 1047C764 1026 518 875 485 875C406 875 32 610 66 576C79 563 91 564 104 582C130 615 194 657 334 730C397 762 474 805 505 823C613 888 766 972 773 972C799 972 592 735 396 535C173 309 107 222 118 163C128 116 149 132 180 212C209 290 246 339 276 339C284 339 316 370 345 407C375 444 435 511 479 553C522 595 570 647 584 668C620 723 821 936 810 907C750 762 716 691 672 616C643 568 618 519 618 508C618 496 613 485 607 482C599 480 571 433 544 379C514 326 469 240 440 189C389 95 381 46 419 35C430 30 446 58 459 98C471 137 514 225 557 293C599 363 635 430 635 441C635 452 641 469 648 477C656 486 675 530 691 574C708 620 750 696 786 745L850 834L839 740C834 688 818 623 805 598C792 572 781 540 781 527C781 512 760 454 732 395C706 337 683 279 683 264C683 251 675 223 665 206C654 184 654 167 664 157C685 136 732 202 732 251C732 270 747 322 766 366C799 441 816 501 876 727L904 831L925 698C943 587 943 521 927 318C915 181 909 56 912 38C915 20 930 4 945 1C966 -2 969 24 969 180C967 280 977 444 987 542C1005 691 1003 735 985 806C972 852 967 891 974 891C992 891 1031 840 1055 785C1066 759 1083 725 1089 712C1096 699 1110 637 1122 574C1135 512 1157 441 1174 417C1190 394 1203 348 1203 316C1203 283 1214 240 1227 218C1242 197 1266 141 1282 93C1300 45 1325 4 1339 1C1380 -7 1370 38 1308 171C1273 248 1252 318 1252 358C1252 404 1240 438 1214 469C1187 499 1172 543 1166 611C1159 675 1138 740 1105 798C1079 847 1057 896 1057 904C1057 913 1079 899 1107 873C1135 847 1177 821 1201 816C1325 790 1464 735 1547 680C1610 634 1664 613 1724 605C1786 597 1805 598 1797 613C1791 623 1774 631 1761 631C1748 631 1726 637 1709 646C1695 654 1653 673 1617 691C1581 709 1515 746 1471 775C1419 808 1357 831 1305 837C1239 844 1211 858 1169 900C1140 931 1122 956 1131 956C1140 956 1191 941 1243 922C1304 900 1401 884 1495 879C1580 875 1671 860 1695 847C1721 834 1753 827 1768 834C1791 842 1787 849 1750 868C1726 881 1698 888 1690 883C1682 878 1672 881 1667 889C1662 896 1591 909 1508 915C1399 923 1339 936 1284 965C1243 987 1170 1011 1123 1021C1036 1037 997 1053 1042 1053C1055 1053 1131 1061 1213 1068C1333 1079 1381 1094 1472 1141C1573 1191 1580 1198 1534 1199C1507 1199 1479 1194 1472 1188C1446 1162 1268 1118 1148 1108L1018 1097L1055 1147C1075 1177 1097 1199 1104 1199C1125 1199 1297 1381 1360 1470C1394 1519 1464 1608 1516 1670C1567 1732 1609 1785 1609 1790C1609 1807 1584 1802 1557 1781ZM285 1768C274 1750 318 1706 440 1615C532 1545 568 1547 493 1617C302 1797 303 1797 285 1768ZM618 1753C618 1732 665 1696 678 1708C690 1721 654 1768 633 1768C625 1768 618 1761 618 1753ZM553 1529C553 1521 568 1500 586 1483C604 1467 618 1461 618 1470C618 1479 604 1500 586 1516C568 1532 553 1539 553 1529ZM107 1509C104 1501 108 1488 120 1479C149 1456 297 1393 305 1401C315 1410 214 1482 160 1505C136 1514 112 1516 107 1509ZM1627 1225C1589 1204 1591 1204 1654 1204C1692 1204 1731 1214 1740 1225C1755 1243 1750 1248 1713 1248C1687 1246 1648 1237 1627 1225ZM1219 777C1219 767 1237 735 1258 707C1279 678 1325 597 1359 525C1407 425 1446 371 1545 274C1614 207 1674 142 1677 129C1682 115 1695 110 1713 116C1731 124 1735 136 1727 150C1706 188 1554 342 1481 400C1443 430 1414 469 1414 486C1414 503 1407 530 1399 547C1390 561 1372 603 1355 641C1330 704 1219 814 1219 777Z"/></svg></div><figcaption>Monochrome SVG</figcaption></figure>
+    <figure><div class="art" role="img" aria-label="Single radial starburst"><span class="grid-icon" aria-hidden="true" style="font-family:'browse-boston-supplementary-ornaments-1889'">&#xE07C;</span></div><figcaption>Monochrome icon font</figcaption></figure>
+  </div>
+  <div class="downloads"><a download href="../collection/boston-supplementary-ornaments-1889/downloads/boston-supplementary-ornaments-1889-web.zip">Download web bundle (ZIP)</a><a download href="../collection/boston-supplementary-ornaments-1889/svg/boston-1889-p293-star-ornaments-2-4.svg">Monochrome SVG</a><a download href="../collection/boston-supplementary-ornaments-1889/web/icons.svg">Monochrome sprite</a><a download href="../collection/boston-supplementary-ornaments-1889/fonts/BostonSupplementaryOrnaments1889-Regular.otf">OTF</a> <a download href="../collection/boston-supplementary-ornaments-1889/fonts/BostonSupplementaryOrnaments1889-Regular.ttf">TTF</a> <a download href="../collection/boston-supplementary-ornaments-1889/web/BostonSupplementaryOrnaments1889-Regular.woff2">WOFF2</a><a href="../collection/boston-supplementary-ornaments-1889/specimens/specimen.pdf">Comparison PDF</a><a href="../collection/boston-supplementary-ornaments-1889/font.json">Source record</a></div>
+  <details><summary>Use this icon in HTML</summary>
+    <p><a download href="../collection/boston-supplementary-ornaments-1889/downloads/boston-supplementary-ornaments-1889-web.zip">Download the web bundle (ZIP)</a>, unzip it, then place the extracted <code>collection</code> folder beside your HTML file. Keep its subfolders together. The examples below will then work as written; adjust the paths if you put the folder elsewhere. The bundle includes the SVGs, PNGs, fonts, CSS, instructions and license notices.</p>
+    <h3>Monochrome image</h3>
+    <p>This displays the monochrome artwork with a transparent background. Set the height; the width follows the original proportions.</p>
+    <pre><code data-example="image">&lt;img src=&quot;collection/boston-supplementary-ornaments-1889/svg/boston-1889-p293-star-ornaments-2-4.svg&quot;
+     alt=&quot;Single radial starburst&quot; height=&quot;96&quot;&gt;</code></pre>
+    <p>An image has its own colour context, so page CSS cannot recolour its internal regions. For a decorative image beside a text label, use <code>alt=""</code>.</p>
+    <h3>SVG with your own colours</h3>
+    <p>On an HTTP(S) page, load the sprite from the same site. This complete example uses dark primary ink and two strengths of red. Each region has an independent colour and opacity; set the secondary and tertiary values alike for a two-tone appearance.</p>
+    <pre><code data-example="sprite">&lt;style&gt;
+  .revival-cut {
+    display: inline-block;
+    font-size: 96px;
+    height: 1em;
+    width: 0.909668em;
+    vertical-align: middle;
+    --fr-primary-color: #24251f;
+    --fr-secondary-color: #a5422c;
+    --fr-tertiary-color: #a5422c;
+    --fr-primary-opacity: 1;
+    --fr-secondary-opacity: 0.55;
+    --fr-tertiary-opacity: 0.25;
+  }
+&lt;/style&gt;
+&lt;svg class=&quot;revival-cut&quot; role=&quot;img&quot; aria-label=&quot;Single radial starburst&quot;&gt;
+  &lt;use href=&quot;collection/boston-supplementary-ornaments-1889/web/icons.svg#boston-1889-p293-star-ornaments-2-4&quot;&gt;&lt;/use&gt;
+&lt;/svg&gt;</code></pre>
+    <h3>Monochrome icon font</h3>
+    <p>Copy the whole <code>web/</code> folder, including CSS and webfonts. Font size and colour use ordinary CSS. The icon font draws the solid version; use SVG for three-tone artwork.</p>
+    <pre><code data-example="font">&lt;link rel=&quot;stylesheet&quot; href=&quot;collection/boston-supplementary-ornaments-1889/web/icons.css&quot;&gt;
+&lt;span class=&quot;fr-icon fr-boston-1889-p293-star-ornaments-2-4&quot; aria-hidden=&quot;true&quot;
+      style=&quot;font-size:96px;color:#a5422c&quot;&gt;&lt;/span&gt;
+&lt;span&gt;Single radial starburst&lt;/span&gt;</code></pre>
+    <p>The decorative font icon is hidden from screen readers and has a visible text label. An icon conveying meaning on its own needs <code>role="img"</code> and an <code>aria-label</code> instead of <code>aria-hidden</code>.</p>
+  </details>
+  <details><summary>Compare with the historical impression</summary><img class="comparison" loading="lazy" src="../collection/boston-supplementary-ornaments-1889/specimens/boston-1889-p293-star-ornaments-2-4.png" alt="Historical scan beside the three-tone and monochrome vector revivals"></details>
+</article>
+    </main>
+    <footer><span>© 2026 Harold Lehmann</span><span><a href="../LICENSE">Artwork: MIT</a> · <a href="../FONT-LICENSES.txt">Fonts: MIT or SIL OFL 1.1</a> · Made to be shared.</span></footer>
+  </div>
+</body>
+</html>

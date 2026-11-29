@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "id": "earle-type-writer-1889",
+  "name": "Earle Type-Writer 1889",
+  "style": "Regular",
+  "version": "1.000",
+  "postscript_name": "EarleTypeWriter1889-Regular",
+  "year": 1889,
+  "designer": "Unidentified in the Boston specimen",
+  "foundry": "Central Type Foundry, St. Louis",
+  "description": "A fixed-width metal typeface designed to imitate late nineteenth-century typewriting, with fine serifs and historical cancellation sorts.",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "sample_text": "Genuine correspondence, March 1889.",
+  "observed": "Complete capitals, lowercase and figures, plus the punctuation, currency signs and fractions shown in the character list and text of the same specimen page. The page also prints separate cancellation sorts for “a”, “the” and “and”. They are retained through optional OpenType substitutions.",
+  "reconstructed": "No alphabet, figures or punctuation outlines are inferred. Digital line metrics and a common fixed advance register the traced impressions. Minor baseline and sidebearing shifts compensate for uneven printed placement. ASCII quote and apostrophe map to the observed right quotation shapes. Two observed left single quotation marks give the opening double quotation printed in the specimen.",
+  "sources": [
+    {
+      "title": "Specimen book from the Boston Type Foundry (1889), Earle Style Type-Writer, printed p. 96, archive leaf 102",
+      "url": "https://archive.org/details/specimenbookfrom00unse/page/n102/mode/1up",
+      "rights": "1889 United States publication, public domain by age. The Library of Congress contributed the scan and reports no known copyright restrictions. Original archived JP2 member retained.",
+      "rights_url": "https://archive.org/metadata/specimenbookfrom00unse",
+      "file": "reference/boston-1889-leaf-102.jp2"
+    }
+  ],
+  "character_style": "mixed-case",
+  "character_set": " abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ&$1234567890¢%#/¼½¾,;:.-’”!?)_(‘'\"",
+  "character_set_notes": "Both alphabets, all ten figures, and the distinct marks supported by the Earle showing. Space has the common character advance. Straight ASCII quotes share the observed closing quote drawings. Unsupported marks are omitted. The optional cancelled a and the crossed-out words are unencoded alternates.",
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Codex",
+      "Potrace 1.16",
+      "Pillow 12.3.0",
+      "fontTools 4.64.0"
+    ],
+    "notes": "See source/METHOD.md and tracing.json for the native crop coordinates, cleanup and fixed-cell registration."
+  }
+}

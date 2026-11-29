@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "font_metrics": {
+    "units_per_em": 2048,
+    "ascent": 1900,
+    "descent": -148,
+    "line_gap": 0,
+    "cap_height": 1800,
+    "x_height": 1800,
+    "win_ascent": 1900,
+    "win_descent": 148
+  },
+  "glyphs": {
+    "": {
+      "file": "reference/crops/foundry-frontispiece.png",
+      "box": [
+        0,
+        0,
+        1408,
+        1499
+      ],
+      "height": 1640,
+      "max_ink_dimension": 1640,
+      "center_vertical": true,
+      "y_min": 0,
+      "bearings": [
+        60,
+        60
+      ],
+      "threshold": 148,
+      "frame_threshold": 193,
+      "blur": 0.27,
+      "component_min_area": 4,
+      "erase": [
+        [
+          85,
+          55,
+          104,
+          73
+        ]
+      ],
+      "fill_holes": 0,
+      "tolerance": 0.16,
+      "multitone": {
+        "separation": "native-mask-bands",
+        "thresholds": {
+          "primary": 94,
+          "secondary": 146,
+          "tertiary": 193
+        }
+      }
+    },
+    "": {
+      "file": "reference/crops/coin-trade-mark.png",
+      "box": [
+        0,
+        0,
+        733,
+        602
+      ],
+      "height": 1640,
+      "max_ink_dimension": 1640,
+      "center_vertical": true,
+      "y_min": 0,
+      "bearings": [
+        60,
+        60
+      ],
+      "threshold": 190,
+      "frame_threshold": 197,
+      "blur": 0.25,
+      "component_min_area": 2,
+      "fill_holes": 0,
+      "tolerance": 0.15,
+      "multitone": {
+        "separation": "native-mask-bands",
+        "thresholds": {
+          "primary": 110,
+          "secondary": 159,
+          "tertiary": 197
+        }
+      }
+    }
+  }
+}

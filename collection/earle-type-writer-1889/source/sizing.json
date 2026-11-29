@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "notes": "Bounds reflect the reviewed 1889 impressions at a single fixed character advance. The fraction sorts use a different apparent weight, and J, Q, i and j keep their separately documented proportions.",
+  "rules": [
+    {
+      "characters": "*",
+      "advance_width": [560, 560],
+      "notes": "All encoded characters, aliases and space share one fixed cell."
+    },
+    {
+      "characters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "y_max": [680, 745],
+      "notes": "The measured capitals are roughly 720 units high."
+    },
+    {
+      "characters": "ABDEFHIKLMNPRTXYZ",
+      "y_min": [-2, 2],
+      "notes": "Flat capital baselines are registered to zero."
+    },
+    {
+      "characters": "CGJOSUVW",
+      "y_min": [-10, -6],
+      "notes": "Rounded and pointed capitals receive small baseline overshoot."
+    },
+    {
+      "characters": "Q",
+      "y_min": [-135, -120],
+      "notes": "The bowl has a separate diagonal descending tail."
+    },
+    {
+      "characters": "acemnorsuvwxz",
+      "y_max": [440, 510],
+      "y_min": [-10, 2],
+      "notes": "The lowercase body is distinctly shorter than the capitals."
+    },
+    {
+      "characters": "bdfhkl",
+      "y_max": [670, 725],
+      "y_min": [-10, 2],
+      "notes": "Upright ascenders reach approximately to the capitals."
+    },
+    {
+      "characters": "gjpqy",
+      "y_min": [-245, -200],
+      "notes": "Long lower extents are visible on the five printed descenders."
+    },
+    {
+      "characters": "gpqy",
+      "y_max": [445, 510],
+      "notes": "The descenders other than j start at the lowercase body height."
+    },
+    {
+      "characters": "it",
+      "y_max": [630, 665],
+      "y_min": [-2, 2],
+      "notes": "The i dot and the short t ascender sit just below the full ascenders."
+    },
+    {
+      "characters": "j",
+      "y_max": [650, 690],
+      "notes": "The separate dot is retained above the deep descending j."
+    },
+    {
+      "characters": "0123456789",
+      "y_min": [-10, 2],
+      "y_max": [660, 725],
+      "notes": "The ten lining figures share the fixed width and nearly capital height."
+    },
+    {
+      "characters": "¼½¾",
+      "y_min": [-210, -180],
+      "y_max": [680, 745],
+      "notes": "Stacked fractions extend below the baseline while fitting the figure cell."
+    },
+    {
+      "characters": "Iil1",
+      "ink_width": [180, 275],
+      "notes": "The narrow stems and their small serifs are characteristic, with the full fixed advance."
+    },
+    {
+      "characters": "_",
+      "ink_width": [510, 540],
+      "y_max": [40, 70],
+      "notes": "The printed underscore is a long low stroke centred within a cell."
+    },
+    {
+      "characters": " ",
+      "ink_width": [0, 0],
+      "ink_height": [0, 0],
+      "notes": "The spacing sort is blank and has the same advance as the printed characters."
+    }
+  ]
+}

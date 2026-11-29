@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "condensed-geometric-1883",
+  "name": "Condensed Geometric 1883",
+  "style": "Regular",
+  "version": "1.000",
+  "postscript_name": "CondensedGeometric1883-Regular",
+  "year": 1883,
+  "designer": "James A. St. John (named patentee)",
+  "foundry": "Central Type Foundry",
+  "description": "Narrow square-countered display lettering with hairline strokes and seven optional descending capitals.",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789ÇÆŒæœ&$.,;:'’!?-",
+  "character_set_notes": "Includes both alphabets, ten figures, Ç, AE and OE ligatures, and the patent’s punctuation. The seven separately cast descending capitals are available with ss01.",
+  "sample_text": "Purchasing Machines",
+  "observed": "The complete 1883 patent inventory supplies capitals, lowercase, figures, ligatures, and marks. Boston and later Central and ATF settings corroborate exact outline construction and provide larger measurements for the hairline strokes.",
+  "reconstructed": "The linework was fitted to registered source contours and squared using the original orthogonal construction. The single master has digital spacing and preserves the historical stroke contrast and seven separately engraved descending capitals.",
+  "sources": [
+    {
+      "title": "James A. St. John, U.S. design patent D13,557 (1883), complete alphabet",
+      "url": "https://patents.google.com/patent/USD13557S/en",
+      "rights_url": "https://patents.google.com/patent/USD13557S/en",
+      "rights": "United States patent illustration published in 1883. Public domain in the United States.",
+      "file": "reference/D13557.pdf"
+    },
+    {
+      "title": "Boston Type Foundry, Specimen Book (1889), printed p. 156",
+      "url": "https://archive.org/details/specimenbookfrom00unse/page/n162/mode/1up",
+      "rights_url": "https://archive.org/metadata/specimenbookfrom00unse",
+      "rights": "1889 United States publication in the public domain. Library of Congress copy, Internet Archive digitization.",
+      "file": "reference/boston-1889-leaf162.jp2"
+    },
+    {
+      "title": "Central and Boston Type Foundries, Popular Designs for Artistic Printers (1892), archive leaf 49",
+      "url": "https://archive.org/details/CentralBoston1892Specimen/page/n49/mode/1up",
+      "rights_url": "https://archive.org/metadata/CentralBoston1892Specimen",
+      "rights": "1892 United States publication in the public domain. University of Michigan copy, Google Books and HathiTrust digitization.",
+      "file": "reference/central-boston-1892-leaf049.jp2"
+    },
+    {
+      "title": "American Type Founders, Pacific Coast Blue Book (1896), printed p. 367",
+      "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n371/mode/1up",
+      "rights_url": "https://archive.org/metadata/pacificcoastblue00amerrich",
+      "rights": "1896 United States publication in the public domain. University of California Libraries copy, Internet Archive digitization.",
+      "file": "reference/atf-pacific-1896-leaf371.jp2"
+    }
+  ],
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": ["FontTools", "Pillow", "SciPy", "Skia PathOps"],
+    "notes": "The historical identity follows the 1892 foundry’s printed patent date and the actual grant D13,557. Boston uses Condensed Geometric and ATF Pacific uses Geometric Condensed for the same design."
+  }
+}

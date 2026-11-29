@@ -4,7 +4,7 @@ Word ornaments, floral details, border components and corners from the Boston Ty
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**715 icon(s) · Version 1.002 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**715 icon(s) · Version 1.004 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/BostonOrnaments1889-Regular.otf) · [TTF](fonts/BostonOrnaments1889-Regular.ttf) · [WOFF2](web/BostonOrnaments1889-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -117,6 +117,9 @@ The fonts and editable font source data are available under your choice of the [
 - [Specimen book from the Boston type foundry (1889), printed p. 266; PDF page 274, Internet Archive leaf 274](https://archive.org/details/specimenbookfrom00unse/page/266/mode/1up) — 1889 US publication; public domain in the United States under the maximum 95-year term. Library of Congress scan hosted by Internet Archive; its recorded assessment says the Library is unaware of copyright restrictions. Metadata and page map are retained locally. No modern redraw was used. [Rights basis](https://www.copyright.gov/circs/circ15a.pdf).
 - [Specimen book from the Boston type foundry (1889), printed p. 267; PDF page 275, Internet Archive leaf 275](https://archive.org/details/specimenbookfrom00unse/page/267/mode/1up) — 1889 US publication; public domain in the United States under the maximum 95-year term. Library of Congress scan hosted by Internet Archive; its recorded assessment says the Library is unaware of copyright restrictions. Metadata and page map are retained locally. No modern redraw was used. [Rights basis](https://www.copyright.gov/circs/circ15a.pdf).
 - [Specimen book from the Boston type foundry (1889), printed p. 268; PDF page 276, Internet Archive leaf 276](https://archive.org/details/specimenbookfrom00unse/page/268/mode/1up) — 1889 US publication; public domain in the United States under the maximum 95-year term. Library of Congress scan hosted by Internet Archive; its recorded assessment says the Library is unaware of copyright restrictions. Metadata and page map are retained locally. No modern redraw was used. [Rights basis](https://www.copyright.gov/circs/circ15a.pdf).
+- [Boston Type Foundry specimen (1889), Santa Claus border, printed p. 205, PDF p. 211, archive leaf 211.](https://archive.org/details/specimenbookfrom00unse/page/n211/mode/1up) — 1889 United States publication, public domain by age. Original JP2 of the Library of Congress copy in the Internet Archive. [Rights basis](https://archive.org/metadata/specimenbookfrom00unse).
+- [Lindsay Type Foundry specimen (1890), Pica borders, unnumbered PDF p. 203, archive leaf 203](https://archive.org/details/specimenofprinti00lind/page/n203/mode/1up) — 1890 United States publication, public domain by age. Original Library of Congress copy in the Internet Archive. [Rights basis](https://archive.org/metadata/specimenofprinti00lind).
+- [Lindsay Type Foundry specimen (1890), ornamental corners, unnumbered PDF p. 205, archive leaf 205](https://archive.org/details/specimenofprinti00lind/page/n205/mode/1up) — 1890 United States publication, public domain by age. Original Library of Congress copy in the Internet Archive. [Rights basis](https://archive.org/metadata/specimenofprinti00lind).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

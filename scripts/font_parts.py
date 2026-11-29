@@ -131,9 +131,17 @@ def validate_parts(font, expected):
             raise ValueError(f'{name}: decomposition changes text advance.')
         glyphs = font.getGlyphSet()
         for private in names:
-            pen = SVGPathPen(glyphs)
-            glyphs[private].draw(pen)
-            quadratic, cubic, contours = outline_limits(pen.getCommands())
-            if (('glyf' in font and quadratic > 32763)
-                    or ('CFF ' in font and cubic > 32767) or contours >= 4095):
+            if 'glyf' in font:
+                # SVG drawing expands the implied on-curve points between
+                # adjacent TrueType controls. Check the stored points instead.
+                glyph_table = font['glyf']
+                points, contour_ends, _ = glyph_table[private].getCoordinates(glyph_table)
+                point_limit = 32763
+                point_count, contours = len(points), len(contour_ends)
+            else:
+                pen = SVGPathPen(glyphs)
+                glyphs[private].draw(pen)
+                _, point_count, contours = outline_limits(pen.getCommands())
+                point_limit = 32767
+            if point_count > point_limit or contours >= 4095:
                 raise ValueError(f'{private}: delivered piece exceeds renderer limits.')

@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "id": "boston-map-type-1889",
+  "name": "Boston Map Type 1889",
+  "style": "Regular",
+  "version": "1.000",
+  "postscript_name": "BostonMapType1889-Regular",
+  "year": 1889,
+  "designer": "Unidentified in the historical specimen",
+  "foundry": "Boston Type Foundry, Boston",
+  "description": "Light, square-set cartographic capitals with simple linework, drawn from the complete map-type alphabet in the Boston specimen of 1889.",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "sample_text": "MISSOURI RIVER",
+  "observed": "Complete uppercase A–Z, displayed as two rows of thirteen characters under Long Primer Map Type, printed p. 257. The foundry states that the characters are cast on square bodies. The example diagrams and the partial showing of Pearl half bodies are retained for context.",
+  "reconstructed": "The square digital cell, spacing and line metrics follow measured source placement. Lowercase input aliases the historical capitals. The space has the common width.",
+  "character_style": "capitals-only",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
+  "character_set_notes": "Complete observed square-bodied alphabet and matching lowercase-input aliases, with one square blank. The separate diagram rule sorts are available in Boston Symbols 1889.",
+  "sources": [
+    {
+      "title": "Boston Type Foundry specimen (1889), Type for Maps and Diagrams; printed p. 257, PDF p. 265, archive leaf 265",
+      "url": "https://archive.org/details/specimenbookfrom00unse/page/n265/mode/1up",
+      "file": "reference/boston-1889-leaf-265.jp2",
+      "rights": "1889 United States publication, public domain by age. Native page from the Library of Congress copy digitized for the Internet Archive.",
+      "rights_url": "https://archive.org/metadata/specimenbookfrom00unse"
+    }
+  ],
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Potrace 1.16",
+      "Pillow 12.3.0",
+      "fontTools 4.64.0"
+    ],
+    "notes": "Native outlines, body centers, baseline fitting and exact source crop coordinates are recorded."
+  }
+}

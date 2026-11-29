@@ -524,6 +524,11 @@ def fit_pdf(c, text, name, size, x, y, width):
     c.drawString(x, y, text)
 
 
+def fit_wide_proof_glyphs(path):
+    profile = path / "source" / "proof.json"
+    return profile.is_file() and json.loads(profile.read_text()).get("fit_wide_glyphs") is True
+
+
 def register_pdf_font(name, file):
     # ReportLab caches faces by the internal PostScript name. Two revisions of
     # the same family otherwise render as the first face in a comparison proof.
@@ -572,6 +577,7 @@ def specimen(path, m):
     c.drawString(42, 68, "Regular  /  MIT or SIL OFL 1.1  /  Desktop + web")
     c.drawRightString(800, 68, "Preserve the character. Keep the types.")
     c.showPage()
+    fit_wide = fit_wide_proof_glyphs(path)
     # Every encoded character is printed, so additions and regressions are visible.
     for start in range(0, len(codepoints), 120):
         c.setFillColor(HexColor(PAPER)); c.rect(0, 0, 842, 595, fill=1, stroke=0)
@@ -579,7 +585,10 @@ def specimen(path, m):
         c.drawString(42, 558, f'{m["name"]} / Character inventory / {len(codepoints)} encoded characters')
         for i, cp in enumerate(codepoints[start:start + 120]):
             x, y = 42 + (i % 15) * 51, 488 - (i // 15) * 60
-            c.setFont(pdfname, 27); c.drawString(x, y, chr(cp))
+            if fit_wide:
+                fit_pdf(c, chr(cp), pdfname, 27, x, y, 45)
+            else:
+                c.setFont(pdfname, 27); c.drawString(x, y, chr(cp))
             c.setFont("Helvetica", 6); c.drawString(x, y - 15, f"U+{cp:04X}")
         c.showPage()
     c.save()
@@ -620,6 +629,7 @@ def source_review(path, m):
     c.setTitle(m["name"] + " | Historical source review")
     c.setAuthor(COPYRIGHT_HOLDER)
     images = {}
+    fit_wide = fit_wide_proof_glyphs(path)
     for start in range(0, len(chars), 24):
         c.setFont("Helvetica", 14)
         c.drawString(36, 565, m["name"] + " / Source above, revival below")
@@ -649,8 +659,11 @@ def source_review(path, m):
             else:
                 c.setFont("Helvetica", 8)
                 c.drawString(x, y-35, "Inferred companion")
-            c.setFont(fontname, 53)
-            c.drawString(x, y-122, ch)
+            if fit_wide:
+                fit_pdf(c, ch, fontname, 53, x, y-122, 90)
+            else:
+                c.setFont(fontname, 53)
+                c.drawString(x, y-122, ch)
         c.showPage()
     c.setFont("Helvetica", 14)
     c.drawString(36, 555, m["name"] + " / Words and spacing")

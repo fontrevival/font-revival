@@ -1,5 +1,10 @@
 # Changes
 
+## 1.007
+
+- Use the clearer Lindsay Type Foundry impressions for the reviewed cuts.
+- Identify specimen 2615 as a wooden letterpress handpress with its frisket raised.
+
 ## 1.006
 
 - Improve the level-and-compasses emblem from a clearer Figgins 1834 impression; correct the former beehive description. Retain the original Boston witness, permanent ID, codepoint and advance.

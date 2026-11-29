@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "geometric-antique-1883",
+  "name": "Geometric Antique 1883",
+  "style": "Regular",
+  "version": "1.000",
+  "postscript_name": "GeometricAntique1883-Regular",
+  "year": 1883,
+  "designer": "James A. St. John (named patentee)",
+  "foundry": "Central Type Foundry",
+  "description": "Heavy square slab serifs and angular counters from the Central and Boston foundries.",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789ÆŒæœäöü&.,;:!-?$",
+  "character_set_notes": "Includes the complete upper- and lowercase alphabets, ten figures, the patent’s visible ligatures, lowercase umlauts and punctuation.",
+  "sample_text": "Geometric Antique",
+  "observed": "A–Z, a–z, ten figures, Æ Œ æ œ ä ö ü and & . , ; : ! - ? $ each have a directly preserved impression. The 1883 patent provides rare forms absent from the condition-matched foundry sample settings.",
+  "reconstructed": "Spacing, point-size harmonization, and the space width are editorial. Scan blemishes and measured page lean were corrected. All encoded printed forms have direct sources.",
+  "sources": [
+    {
+      "title": "James A. St. John, U.S. design patent D13,556 (1883), alphabet plate",
+      "url": "https://patents.google.com/patent/USD13556S/en",
+      "rights_url": "https://patents.google.com/patent/USD13556S/en",
+      "rights": "United States patent illustration published in 1883. Public domain in the United States.",
+      "file": "reference/D13556.pdf"
+    },
+    {
+      "title": "Boston Type Foundry, Specimen Book (1889), printed p. 157",
+      "url": "https://archive.org/details/specimenbookfrom00unse/page/n163/mode/1up",
+      "rights_url": "https://archive.org/metadata/specimenbookfrom00unse",
+      "rights": "1889 United States publication in the public domain. Library of Congress copy, Internet Archive digitization.",
+      "file": "reference/boston-1889-leaf163.jp2"
+    },
+    {
+      "title": "Central and Boston Type Foundries, Popular Designs for Artistic Printers (1892), unnumbered leaf 104",
+      "url": "https://archive.org/details/CentralBoston1892Specimen/page/n104/mode/1up",
+      "rights_url": "https://archive.org/metadata/CentralBoston1892Specimen",
+      "rights": "1892 United States publication in the public domain. University of Michigan copy, Google Books and HathiTrust digitization.",
+      "file": "reference/central-boston-1892-leaf104.jp2"
+    }
+  ],
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Potrace 1.16",
+      "FontTools",
+      "Pillow"
+    ],
+    "notes": "Full patent repertoire combined with stronger impressions of recurring forms. One scalable master."
+  }
+}

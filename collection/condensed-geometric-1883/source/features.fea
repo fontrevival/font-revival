@@ -1,0 +1,13 @@
+languagesystem DFLT dflt;
+languagesystem latn dflt;
+
+feature ss01 {
+    featureNames { name "Descending Capitals"; };
+    sub H by H.alt;
+    sub J by J.alt;
+    sub K by K.alt;
+    sub M by M.alt;
+    sub N by N.alt;
+    sub P by P.alt;
+    sub R by R.alt;
+} ss01;

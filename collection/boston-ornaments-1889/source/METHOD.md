@@ -45,3 +45,16 @@ operands remain exact; no contour is simplified. The editable master, SVGs,
 TrueType and webfont outlines, spacing, and character assignments are unchanged.
 This prevents strict font sanitizers from rejecting a drawing program exceeding
 the CFF length limit.
+
+The two recurved Santa Claus corners use the detached source impressions on
+printed p. 205. Their longest pointed loops are fully visible beside the rest
+of the numbered border stock. The distinct p. 268 impressions remain in the
+inventory. Three source-derived threshold bands retain the lighter ink at the
+edge of each corner. The CFF glyphs keep their established codepoints and
+advance widths.
+
+Thirteen existing corners also appear in the Lindsay Type Foundry specimen
+of 1890. Its clearer native examples restore engraved hairlines, shaded
+leaf details, ring openings and rounded terminal loops. Each recipe records
+the exact crop and quarter turn. The Boston source settings remain in the
+inventory. All glyph names, codepoints and advances are preserved.

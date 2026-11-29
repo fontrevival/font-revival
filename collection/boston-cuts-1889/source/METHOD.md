@@ -214,3 +214,7 @@ operands remain exact; no contour is simplified. The editable master, SVGs,
 TrueType and webfont outlines, spacing, and character assignments are unchanged.
 This prevents strict font sanitizers from rejecting a drawing program exceeding
 the CFF length limit.
+
+The clearer Lindsay impressions come from the 1890 newspaper cuts plate.
+They preserve the established codepoints and advances. The inventory records
+each earlier Boston impression and describes its sharper Lindsay witness.

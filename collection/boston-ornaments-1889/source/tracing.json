@@ -13000,13 +13000,10 @@
       }
     },
     "": {
-      "file": "reference/boston-269.jp2",
-      "box": [
-        647,
-        769,
-        847,
-        964
-      ],
+      "blur": 0.22,
+      "fill_holes": 0,
+      "component_min_area": 2,
+      "tolerance": 0.15,
       "height": 1800,
       "max_ink_dimension": 1800,
       "center_vertical": true,
@@ -13015,31 +13012,41 @@
         64,
         64
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 230,
-      "frame_threshold": 230,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Native scan crop measured against the page grid; catalogue label excluded. Observed orientation retained. Reviewed native contact sheets; recorded masks exclude nested neighbours and catalogue labels without changing ornamental linework. Retain pale hairlines in the monochrome edition at the reviewed lightest-ink threshold.",
+      "box": [
+        3145,
+        1064,
+        3372,
+        1262
+      ],
+      "rotation": 270,
+      "threshold": 210,
+      "paper_normalization_radius": 11,
+      "erase": [
+        [
+          174,
+          0,
+          199,
+          9
+        ]
+      ],
+      "center": true,
+      "advance_width": 1928,
       "multitone": {
+        "separation": "native-mask-bands",
         "thresholds": {
-          "primary": 180,
-          "secondary": 215,
-          "tertiary": 230
-        },
-        "notes": "Three disjoint regions interpret scan ink strengths after local paper correction; the printed page does not establish separately coloured inks."
-      }
+          "primary": 170,
+          "secondary": 210,
+          "tertiary": 234
+        }
+      },
+      "file": "reference/lindsay-1890-leaf-205.jp2",
+      "notes": "Preserve both terminal rules and the fine connections between the diagonal leaf and spiral. Use the clearer matching Lindsay impression. Retain the earlier Boston witness and the established glyph advance."
     },
     "": {
-      "file": "reference/boston-269.jp2",
-      "box": [
-        847,
-        769,
-        1046,
-        964
-      ],
+      "blur": 0.22,
+      "fill_holes": 0,
+      "component_min_area": 2,
+      "tolerance": 0.15,
       "height": 1800,
       "max_ink_dimension": 1800,
       "center_vertical": true,
@@ -13048,22 +13055,35 @@
         64,
         64
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 230,
-      "frame_threshold": 230,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Native scan crop measured against the page grid; catalogue label excluded. Observed orientation retained. Reviewed native contact sheets; recorded masks exclude nested neighbours and catalogue labels without changing ornamental linework. Retain pale hairlines in the monochrome edition at the reviewed lightest-ink threshold.",
+      "box": [
+        3145,
+        852,
+        3372,
+        1062
+      ],
+      "rotation": 270,
+      "threshold": 210,
+      "paper_normalization_radius": 11,
+      "center": true,
+      "advance_width": 1912,
       "multitone": {
+        "separation": "native-mask-bands",
         "thresholds": {
-          "primary": 180,
-          "secondary": 215,
-          "tertiary": 230
-        },
-        "notes": "Three disjoint regions interpret scan ink strengths after local paper correction; the printed page does not establish separately coloured inks."
-      }
+          "primary": 170,
+          "secondary": 210,
+          "tertiary": 234
+        }
+      },
+      "file": "reference/lindsay-1890-leaf-205.jp2",
+      "notes": "Preserve both terminal rules and the fine connections between the diagonal leaf and spiral. Use the clearer matching Lindsay impression. Retain the earlier Boston witness and the established glyph advance.",
+      "erase": [
+        [
+          0,
+          0,
+          46,
+          14
+        ]
+      ]
     },
     "": {
       "file": "reference/boston-269.jp2",
@@ -13330,13 +13350,10 @@
       }
     },
     "": {
-      "file": "reference/boston-269.jp2",
-      "box": [
-        520,
-        1057,
-        673,
-        1196
-      ],
+      "blur": 0.22,
+      "fill_holes": 0,
+      "component_min_area": 2,
+      "tolerance": 0.15,
       "height": 1800,
       "max_ink_dimension": 1800,
       "center_vertical": true,
@@ -13345,31 +13362,33 @@
         64,
         64
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 230,
-      "frame_threshold": 230,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Native scan crop measured against the page grid; catalogue label excluded. Observed orientation retained. Reviewed native contact sheets; recorded masks exclude nested neighbours and catalogue labels without changing ornamental linework. Retain pale hairlines in the monochrome edition at the reviewed lightest-ink threshold.",
+      "box": [
+        2450,
+        1487,
+        2604,
+        1634
+      ],
+      "rotation": 270,
+      "threshold": 190,
+      "paper_normalization_radius": 11,
+      "center": true,
+      "advance_width": 1928,
       "multitone": {
+        "separation": "native-mask-bands",
         "thresholds": {
-          "primary": 180,
-          "secondary": 215,
-          "tertiary": 230
-        },
-        "notes": "Three disjoint regions interpret scan ink strengths after local paper correction; the printed page does not establish separately coloured inks."
-      }
+          "primary": 150,
+          "secondary": 190,
+          "tertiary": 218
+        }
+      },
+      "file": "reference/lindsay-1890-leaf-205.jp2",
+      "notes": "Preserve the lighter crossing hairlines, loop openings and separate leaf tip. Use the clearer matching Lindsay impression. Retain the earlier Boston witness and the established glyph advance."
     },
     "": {
-      "file": "reference/boston-269.jp2",
-      "box": [
-        673,
-        1057,
-        825,
-        1196
-      ],
+      "blur": 0.22,
+      "fill_holes": 0,
+      "component_min_area": 2,
+      "tolerance": 0.15,
       "height": 1800,
       "max_ink_dimension": 1800,
       "center_vertical": true,
@@ -13378,22 +13397,27 @@
         64,
         64
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 230,
-      "frame_threshold": 230,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Native scan crop measured against the page grid; catalogue label excluded. Observed orientation retained. Reviewed native contact sheets; recorded masks exclude nested neighbours and catalogue labels without changing ornamental linework. Retain pale hairlines in the monochrome edition at the reviewed lightest-ink threshold.",
+      "box": [
+        2450,
+        1332,
+        2604,
+        1482
+      ],
+      "rotation": 270,
+      "threshold": 199,
+      "paper_normalization_radius": 11,
+      "center": true,
+      "advance_width": 1905,
       "multitone": {
+        "separation": "native-mask-bands",
         "thresholds": {
-          "primary": 180,
-          "secondary": 215,
-          "tertiary": 230
-        },
-        "notes": "Three disjoint regions interpret scan ink strengths after local paper correction; the printed page does not establish separately coloured inks."
-      }
+          "primary": 159,
+          "secondary": 199,
+          "tertiary": 227
+        }
+      },
+      "file": "reference/lindsay-1890-leaf-205.jp2",
+      "notes": "Preserve the lighter crossing hairlines, loop openings and separate leaf tip. Use the clearer matching Lindsay impression. Retain the earlier Boston witness and the established glyph advance."
     },
     "": {
       "file": "reference/boston-269.jp2",
@@ -13544,13 +13568,10 @@
       }
     },
     "": {
-      "file": "reference/boston-269.jp2",
-      "box": [
-        2216,
-        1057,
-        2373,
-        1207
-      ],
+      "blur": 0.22,
+      "fill_holes": 0,
+      "component_min_area": 2,
+      "tolerance": 0.15,
       "height": 1800,
       "max_ink_dimension": 1800,
       "center_vertical": true,
@@ -13559,31 +13580,33 @@
         64,
         64
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 230,
-      "frame_threshold": 230,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Native scan crop measured against the page grid; catalogue label excluded. Observed orientation retained. Reviewed native contact sheets; recorded masks exclude nested neighbours and catalogue labels without changing ornamental linework. Retain pale hairlines in the monochrome edition at the reviewed lightest-ink threshold.",
+      "box": [
+        2457,
+        536,
+        2624,
+        698
+      ],
+      "rotation": 270,
+      "threshold": 199,
+      "paper_normalization_radius": 11,
+      "center": true,
+      "advance_width": 1928,
       "multitone": {
+        "separation": "native-mask-bands",
         "thresholds": {
-          "primary": 180,
-          "secondary": 215,
-          "tertiary": 230
-        },
-        "notes": "Three disjoint regions interpret scan ink strengths after local paper correction; the printed page does not establish separately coloured inks."
-      }
+          "primary": 159,
+          "secondary": 199,
+          "tertiary": 227
+        }
+      },
+      "file": "reference/lindsay-1890-leaf-205.jp2",
+      "notes": "Separate the upper dot and restore smaller curves without filling their thin openings. Use the clearer matching Lindsay impression. Retain the earlier Boston witness and the established glyph advance."
     },
     "": {
-      "file": "reference/boston-269.jp2",
-      "box": [
-        2373,
-        1057,
-        2530,
-        1207
-      ],
+      "blur": 0.22,
+      "fill_holes": 0,
+      "component_min_area": 2,
+      "tolerance": 0.15,
       "height": 1800,
       "max_ink_dimension": 1800,
       "center_vertical": true,
@@ -13592,22 +13615,27 @@
         64,
         64
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 230,
-      "frame_threshold": 230,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Native scan crop measured against the page grid; catalogue label excluded. Observed orientation retained. Reviewed native contact sheets; recorded masks exclude nested neighbours and catalogue labels without changing ornamental linework. Retain pale hairlines in the monochrome edition at the reviewed lightest-ink threshold.",
+      "box": [
+        2457,
+        379,
+        2624,
+        538
+      ],
+      "rotation": 270,
+      "threshold": 210,
+      "paper_normalization_radius": 11,
+      "center": true,
+      "advance_width": 1928,
       "multitone": {
+        "separation": "native-mask-bands",
         "thresholds": {
-          "primary": 180,
-          "secondary": 215,
-          "tertiary": 230
-        },
-        "notes": "Three disjoint regions interpret scan ink strengths after local paper correction; the printed page does not establish separately coloured inks."
-      }
+          "primary": 170,
+          "secondary": 210,
+          "tertiary": 234
+        }
+      },
+      "file": "reference/lindsay-1890-leaf-205.jp2",
+      "notes": "Separate the upper dot and restore smaller curves without filling their thin openings. Use the clearer matching Lindsay impression. Retain the earlier Boston witness and the established glyph advance."
     },
     "": {
       "file": "reference/boston-269.jp2",
@@ -14022,70 +14050,90 @@
       ]
     },
     "": {
-      "file": "reference/boston-269.jp2",
-      "box": [
-        636,
-        1541,
-        845,
-        1747
-      ],
+      "blur": 0.22,
+      "fill_holes": 0,
+      "component_min_area": 2,
+      "tolerance": 0.15,
       "height": 1800,
-      "max_ink_dimension": 1800,
+      "max_ink_dimension": 1728,
       "center_vertical": true,
       "y_min": 0,
       "bearings": [
         64,
         64
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 230,
-      "frame_threshold": 230,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Native scan crop measured against the page grid; catalogue label excluded. Observed orientation retained. Reviewed native contact sheets; recorded masks exclude nested neighbours and catalogue labels without changing ornamental linework. Retain pale hairlines in the monochrome edition at the reviewed lightest-ink threshold.",
+      "box": [
+        3138,
+        2001,
+        3353,
+        2206
+      ],
+      "rotation": 270,
+      "threshold": 210,
+      "paper_normalization_radius": 11,
+      "erase": [
+        [
+          183,
+          0,
+          206,
+          11
+        ]
+      ],
+      "center": true,
+      "advance_width": 1819,
       "multitone": {
+        "separation": "native-mask-bands",
         "thresholds": {
-          "primary": 180,
-          "secondary": 215,
-          "tertiary": 230
-        },
-        "notes": "Three disjoint regions interpret scan ink strengths after local paper correction; the printed page does not establish separately coloured inks."
-      }
+          "primary": 170,
+          "secondary": 210,
+          "tertiary": 234
+        }
+      },
+      "file": "reference/lindsay-1890-leaf-205.jp2",
+      "notes": "Restore the long crossing hairlines and interior loop segments clearly printed in Lindsay. Use the clearer matching Lindsay impression. Retain the earlier Boston witness and the established glyph advance."
     },
     "": {
-      "file": "reference/boston-269.jp2",
-      "box": [
-        845,
-        1541,
-        1054,
-        1747
-      ],
+      "blur": 0.22,
+      "fill_holes": 0,
+      "component_min_area": 2,
+      "tolerance": 0.15,
       "height": 1800,
-      "max_ink_dimension": 1800,
+      "max_ink_dimension": 1776,
       "center_vertical": true,
       "y_min": 0,
       "bearings": [
         64,
         64
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 230,
-      "frame_threshold": 230,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Native scan crop measured against the page grid; catalogue label excluded. Observed orientation retained. Reviewed native contact sheets; recorded masks exclude nested neighbours and catalogue labels without changing ornamental linework. Retain pale hairlines in the monochrome edition at the reviewed lightest-ink threshold.",
+      "box": [
+        3138,
+        1781,
+        3355,
+        1994
+      ],
+      "rotation": 270,
+      "threshold": 210,
+      "paper_normalization_radius": 11,
+      "center": true,
+      "advance_width": 1903,
       "multitone": {
+        "separation": "native-mask-bands",
         "thresholds": {
-          "primary": 180,
-          "secondary": 215,
-          "tertiary": 230
-        },
-        "notes": "Three disjoint regions interpret scan ink strengths after local paper correction; the printed page does not establish separately coloured inks."
-      }
+          "primary": 170,
+          "secondary": 210,
+          "tertiary": 234
+        }
+      },
+      "file": "reference/lindsay-1890-leaf-205.jp2",
+      "notes": "Restore the long crossing hairlines and interior loop segments clearly printed in Lindsay. Use the clearer matching Lindsay impression. Retain the earlier Boston witness and the established glyph advance.",
+      "erase": [
+        [
+          0,
+          0,
+          49,
+          14
+        ]
+      ]
     },
     "": {
       "file": "reference/boston-269.jp2",
@@ -15520,13 +15568,10 @@
       ]
     },
     "": {
-      "file": "reference/boston-269.jp2",
-      "box": [
-        1874,
-        2346,
-        2028,
-        2496
-      ],
+      "blur": 0.22,
+      "fill_holes": 0,
+      "component_min_area": 2,
+      "tolerance": 0.15,
       "height": 1800,
       "max_ink_dimension": 1800,
       "center_vertical": true,
@@ -15535,30 +15580,27 @@
         64,
         64
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 230,
-      "frame_threshold": 230,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Native scan crop measured against the page grid; catalogue label excluded. Observed orientation retained. Reviewed native contact sheets; recorded masks exclude nested neighbours and catalogue labels without changing ornamental linework. Retain pale hairlines in the monochrome edition at the reviewed lightest-ink threshold.",
+      "box": [
+        2653,
+        939,
+        2802,
+        1081
+      ],
+      "rotation": 270,
+      "threshold": 210,
+      "paper_normalization_radius": 11,
+      "center": true,
+      "advance_width": 1928,
       "multitone": {
+        "separation": "native-mask-bands",
         "thresholds": {
-          "primary": 180,
-          "secondary": 215,
-          "tertiary": 230
-        },
-        "notes": "Three disjoint regions interpret scan ink strengths after local paper correction; the printed page does not establish separately coloured inks."
+          "primary": 170,
+          "secondary": 210,
+          "tertiary": 234
+        }
       },
-      "erase": [
-        [
-          64,
-          128,
-          154,
-          150
-        ]
-      ]
+      "file": "reference/lindsay-1890-leaf-203.jp2",
+      "notes": "Preserve the outlined steps and the thin connections between the suspended rings and curl units. Use the clearer matching Lindsay impression. Retain the earlier Boston witness and the established glyph advance."
     },
     "": {
       "file": "reference/boston-269.jp2",
@@ -15976,13 +16018,10 @@
       }
     },
     "": {
-      "file": "reference/boston-269.jp2",
-      "box": [
-        2233,
-        2567,
-        2380,
-        2703
-      ],
+      "blur": 0.22,
+      "fill_holes": 0,
+      "component_min_area": 2,
+      "tolerance": 0.15,
       "height": 1800,
       "max_ink_dimension": 1800,
       "center_vertical": true,
@@ -15991,55 +16030,62 @@
         64,
         64
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 230,
-      "frame_threshold": 230,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Native scan crop measured against the page grid; catalogue label excluded. Observed orientation retained. Reviewed native contact sheets; recorded masks exclude nested neighbours and catalogue labels without changing ornamental linework. Retain pale hairlines in the monochrome edition at the reviewed lightest-ink threshold.",
+      "box": [
+        2447,
+        1875,
+        2599,
+        2011
+      ],
+      "rotation": 270,
+      "threshold": 190,
+      "paper_normalization_radius": 11,
+      "center": true,
+      "advance_width": 1927,
       "multitone": {
+        "separation": "native-mask-bands",
         "thresholds": {
-          "primary": 180,
-          "secondary": 215,
-          "tertiary": 230
-        },
-        "notes": "Three disjoint regions interpret scan ink strengths after local paper correction; the printed page does not establish separately coloured inks."
-      }
+          "primary": 150,
+          "secondary": 190,
+          "tertiary": 218
+        }
+      },
+      "file": "reference/lindsay-1890-leaf-205.jp2",
+      "notes": "Recover the enclosed curls, rounded terminal loops and the fine separation around each branch. Use the clearer matching Lindsay impression. Retain the earlier Boston witness and the established glyph advance."
     },
     "": {
-      "file": "reference/boston-269.jp2",
-      "box": [
-        2380,
-        2567,
-        2527,
-        2703
-      ],
+      "blur": 0.22,
+      "fill_holes": 0,
+      "component_min_area": 2,
+      "tolerance": 0.15,
       "height": 1800,
-      "max_ink_dimension": 1800,
+      "max_ink_dimension": 1728,
       "center_vertical": true,
       "y_min": 0,
       "bearings": [
         64,
         64
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 230,
-      "frame_threshold": 230,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Native scan crop measured against the page grid; catalogue label excluded. Observed orientation retained. Reviewed native contact sheets; recorded masks exclude nested neighbours and catalogue labels without changing ornamental linework. Retain pale hairlines in the monochrome edition at the reviewed lightest-ink threshold.",
+      "box": [
+        2447,
+        1726,
+        2599,
+        1866
+      ],
+      "rotation": 270,
+      "threshold": 210,
+      "paper_normalization_radius": 11,
+      "center": true,
+      "advance_width": 1914,
       "multitone": {
+        "separation": "native-mask-bands",
         "thresholds": {
-          "primary": 180,
-          "secondary": 215,
-          "tertiary": 230
-        },
-        "notes": "Three disjoint regions interpret scan ink strengths after local paper correction; the printed page does not establish separately coloured inks."
-      }
+          "primary": 170,
+          "secondary": 210,
+          "tertiary": 234
+        }
+      },
+      "file": "reference/lindsay-1890-leaf-205.jp2",
+      "notes": "Recover the enclosed curls, rounded terminal loops and the fine separation around each branch. Use the clearer matching Lindsay impression. Retain the earlier Boston witness and the established glyph advance."
     },
     "": {
       "file": "reference/boston-269.jp2",
@@ -17846,13 +17892,10 @@
       }
     },
     "": {
-      "file": "reference/boston-270.jp2",
-      "box": [
-        2298,
-        704,
-        2509,
-        893
-      ],
+      "blur": 0.22,
+      "fill_holes": 0,
+      "component_min_area": 2,
+      "tolerance": 0.15,
       "height": 1800,
       "max_ink_dimension": 1800,
       "center_vertical": true,
@@ -17861,31 +17904,33 @@
         64,
         64
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 215,
-      "frame_threshold": 230,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Native scan crop measured against the page grid; catalogue label excluded. Observed orientation retained. Reviewed native contact sheets; recorded masks exclude nested neighbours and catalogue labels without changing ornamental linework.",
+      "box": [
+        3157,
+        599,
+        3374,
+        801
+      ],
+      "rotation": 270,
+      "threshold": 199,
+      "paper_normalization_radius": 11,
+      "center": true,
+      "advance_width": 1928,
       "multitone": {
+        "separation": "native-mask-bands",
         "thresholds": {
-          "primary": 180,
-          "secondary": 215,
-          "tertiary": 230
-        },
-        "notes": "Three disjoint regions interpret scan ink strengths after local paper correction; the printed page does not establish separately coloured inks."
-      }
+          "primary": 159,
+          "secondary": 199,
+          "tertiary": 227
+        }
+      },
+      "file": "reference/lindsay-1890-leaf-205.jp2",
+      "notes": "Clarify the engraved arc, leaf shadows and ring outlines along the ruled ends. Use the clearer matching Lindsay impression. Retain the earlier Boston witness and the established glyph advance."
     },
     "": {
-      "file": "reference/boston-270.jp2",
-      "box": [
-        2509,
-        704,
-        2720,
-        893
-      ],
+      "blur": 0.22,
+      "fill_holes": 0,
+      "component_min_area": 2,
+      "tolerance": 0.15,
       "height": 1800,
       "max_ink_dimension": 1800,
       "center_vertical": true,
@@ -17894,22 +17939,35 @@
         64,
         64
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 215,
-      "frame_threshold": 230,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Native scan crop measured against the page grid; catalogue label excluded. Observed orientation retained. Reviewed native contact sheets; recorded masks exclude nested neighbours and catalogue labels without changing ornamental linework.",
+      "box": [
+        3157,
+        398,
+        3374,
+        603
+      ],
+      "rotation": 270,
+      "threshold": 199,
+      "paper_normalization_radius": 11,
+      "center": true,
+      "advance_width": 1907,
       "multitone": {
+        "separation": "native-mask-bands",
         "thresholds": {
-          "primary": 180,
-          "secondary": 215,
-          "tertiary": 230
-        },
-        "notes": "Three disjoint regions interpret scan ink strengths after local paper correction; the printed page does not establish separately coloured inks."
-      }
+          "primary": 159,
+          "secondary": 199,
+          "tertiary": 227
+        }
+      },
+      "file": "reference/lindsay-1890-leaf-205.jp2",
+      "notes": "Clarify the engraved arc, leaf shadows and ring outlines along the ruled ends. Use the clearer matching Lindsay impression. Retain the earlier Boston witness and the established glyph advance.",
+      "erase": [
+        [
+          0,
+          0,
+          204,
+          13
+        ]
+      ]
     },
     "": {
       "file": "reference/boston-270.jp2",
@@ -24227,12 +24285,12 @@
       }
     },
     "": {
-      "file": "reference/boston-268.jp2",
+      "file": "reference/boston-205.jp2",
       "box": [
-        1286,
-        1970,
-        1419,
-        2061
+        1705,
+        3225,
+        1854,
+        3344
       ],
       "height": 1800,
       "max_ink_dimension": 1800,
@@ -24243,21 +24301,23 @@
         64
       ],
       "paper_normalization_radius": 12,
-      "threshold": 215,
-      "frame_threshold": 230,
-      "blur": 0.3,
+      "threshold": 184,
+      "frame_threshold": 224,
+      "blur": 0.28,
       "component_min_area": 2,
       "fill_holes": 0,
       "tolerance": 0.15,
-      "notes": "Measured from the native specimen scan; source proportions and printed spacing retained.",
+      "notes": "The detached p. 205 impression preserves the complete enclosed curl at the tip. The previous p. 268 source is retained in the inventory.",
       "multitone": {
+        "separation": "native-mask-bands",
         "thresholds": {
-          "primary": 180,
-          "secondary": 215,
-          "tertiary": 230
-        },
-        "notes": "Three disjoint regions interpret scan ink strengths after local paper correction; the printed page does not establish separately coloured inks."
-      }
+          "primary": 158,
+          "secondary": 185,
+          "tertiary": 224
+        }
+      },
+      "advance_width": 1928,
+      "center": true
     },
     "": {
       "file": "reference/boston-268.jp2",
@@ -24293,12 +24353,12 @@
       }
     },
     "": {
-      "file": "reference/boston-268.jp2",
+      "file": "reference/boston-205.jp2",
       "box": [
-        1657,
-        1968,
-        1795,
-        2064
+        2128,
+        3225,
+        2288,
+        3344
       ],
       "height": 1800,
       "max_ink_dimension": 1800,
@@ -24309,21 +24369,23 @@
         64
       ],
       "paper_normalization_radius": 12,
-      "threshold": 215,
-      "frame_threshold": 230,
-      "blur": 0.3,
+      "threshold": 184,
+      "frame_threshold": 224,
+      "blur": 0.28,
       "component_min_area": 2,
       "fill_holes": 0,
       "tolerance": 0.15,
-      "notes": "Measured from the native specimen scan; source proportions and printed spacing retained.",
+      "notes": "The detached p. 205 impression preserves the complete enclosed curl at the tip. The previous p. 268 source is retained in the inventory.",
       "multitone": {
+        "separation": "native-mask-bands",
         "thresholds": {
-          "primary": 180,
-          "secondary": 215,
-          "tertiary": 230
-        },
-        "notes": "Three disjoint regions interpret scan ink strengths after local paper correction; the printed page does not establish separately coloured inks."
-      }
+          "primary": 158,
+          "secondary": 185,
+          "tertiary": 224
+        }
+      },
+      "advance_width": 1928,
+      "center": true
     },
     "": {
       "file": "reference/boston-268.jp2",

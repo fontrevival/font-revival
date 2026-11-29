@@ -1,0 +1,464 @@
+/* Copyright (c) 2026 Harold Lehmann; MIT. Keep LICENSE with redistributed assets. */
+@import url("./font.css");
+.fr-icon { display: inline-block; font-style: normal; font-weight: 400; font-variant: normal; text-transform: none; line-height: 1; letter-spacing: 0; }
+.fr-icon::before { display: inline-block; font-style: normal; font-weight: 400; font-synthesis: none; }
+.fr-boston-1889-p287-pica-201-repeat { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p287-pica-201-repeat::before { content: "\E000"; }
+.fr-boston-1889-p287-pica-202-corner { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p287-pica-202-corner::before { content: "\E001"; }
+.fr-boston-1889-p287-pica-202-repeat { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p287-pica-202-repeat::before { content: "\E002"; }
+.fr-boston-1889-p287-pica-202-ring-terminal { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p287-pica-202-ring-terminal::before { content: "\E003"; }
+.fr-boston-1889-p287-pica-203-corner { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p287-pica-203-corner::before { content: "\E004"; }
+.fr-boston-1889-p287-pica-203-repeat { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p287-pica-203-repeat::before { content: "\E005"; }
+.fr-boston-1889-p287-pica-207-corner { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p287-pica-207-corner::before { content: "\E006"; }
+.fr-boston-1889-p287-pica-207-repeat { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p287-pica-207-repeat::before { content: "\E007"; }
+.fr-boston-1889-p287-pica-208-corner { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p287-pica-208-corner::before { content: "\E008"; }
+.fr-boston-1889-p287-pica-211-closed-spiral { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p287-pica-211-closed-spiral::before { content: "\E009"; }
+.fr-boston-1889-p287-pica-211-open-spiral-left { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p287-pica-211-open-spiral-left::before { content: "\E00A"; }
+.fr-boston-1889-p287-pica-211-repeat { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p287-pica-211-repeat::before { content: "\E00B"; }
+.fr-boston-1889-p287-pica-213-repeat { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p287-pica-213-repeat::before { content: "\E00C"; }
+.fr-boston-1889-p287-pica-214-corner { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p287-pica-214-corner::before { content: "\E00D"; }
+.fr-boston-1889-p287-pica-214-repeat { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p287-pica-214-repeat::before { content: "\E00E"; }
+.fr-boston-1889-p287-pica-215-corner { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p287-pica-215-corner::before { content: "\E00F"; }
+.fr-boston-1889-p287-pica-215-open-turn-left { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p287-pica-215-open-turn-left::before { content: "\E010"; }
+.fr-boston-1889-p287-pica-215-repeat { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p287-pica-215-repeat::before { content: "\E011"; }
+.fr-boston-1889-p287-pica-216-corner { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p287-pica-216-corner::before { content: "\E012"; }
+.fr-boston-1889-p287-pica-216-repeat { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p287-pica-216-repeat::before { content: "\E013"; }
+.fr-boston-1889-p287-pica-217-corner { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p287-pica-217-corner::before { content: "\E014"; }
+.fr-boston-1889-p287-pica-217-repeat { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p287-pica-217-repeat::before { content: "\E015"; }
+.fr-boston-1889-p288-nonp-201-corner { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p288-nonp-201-corner::before { content: "\E016"; }
+.fr-boston-1889-p288-nonp-201-repeat { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p288-nonp-201-repeat::before { content: "\E017"; }
+.fr-boston-1889-p288-nonp-202-corner { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p288-nonp-202-corner::before { content: "\E018"; }
+.fr-boston-1889-p288-nonp-202-repeat { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p288-nonp-202-repeat::before { content: "\E019"; }
+.fr-boston-1889-p288-nonp-203-corner { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p288-nonp-203-corner::before { content: "\E01A"; }
+.fr-boston-1889-p288-nonp-203-repeat { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p288-nonp-203-repeat::before { content: "\E01B"; }
+.fr-boston-1889-p288-nonp-204-corner { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p288-nonp-204-corner::before { content: "\E01C"; }
+.fr-boston-1889-p288-nonp-204-repeat { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p288-nonp-204-repeat::before { content: "\E01D"; }
+.fr-boston-1889-p288-nonp-205-corner { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p288-nonp-205-corner::before { content: "\E01E"; }
+.fr-boston-1889-p288-nonp-205-repeat { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p288-nonp-205-repeat::before { content: "\E01F"; }
+.fr-boston-1889-p288-nonp-208-corner { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p288-nonp-208-corner::before { content: "\E020"; }
+.fr-boston-1889-p288-nonp-212-corner { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p288-nonp-212-corner::before { content: "\E021"; }
+.fr-boston-1889-p288-nonp-212-repeat { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p288-nonp-212-repeat::before { content: "\E022"; }
+.fr-boston-1889-p288-nonp-213-corner { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p288-nonp-213-corner::before { content: "\E023"; }
+.fr-boston-1889-p288-nonp-213-repeat { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p288-nonp-213-repeat::before { content: "\E024"; }
+.fr-boston-1889-p288-nonp-214-corner { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p288-nonp-214-corner::before { content: "\E025"; }
+.fr-boston-1889-p288-nonp-214-repeat { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p288-nonp-214-repeat::before { content: "\E026"; }
+.fr-boston-1889-p288-nonp-216-corner { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p288-nonp-216-corner::before { content: "\E027"; }
+.fr-boston-1889-p288-nonp-216-repeat { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p288-nonp-216-repeat::before { content: "\E028"; }
+.fr-boston-1889-p288-nonp-218-corner { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p288-nonp-218-corner::before { content: "\E029"; }
+.fr-boston-1889-p288-nonp-218-repeat { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p288-nonp-218-repeat::before { content: "\E02A"; }
+.fr-boston-1889-p289-nonp-222-corner { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p289-nonp-222-corner::before { content: "\E02B"; }
+.fr-boston-1889-p289-nonp-222-repeat { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p289-nonp-222-repeat::before { content: "\E02C"; }
+.fr-boston-1889-p289-nonp-224-corner { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p289-nonp-224-corner::before { content: "\E02D"; }
+.fr-boston-1889-p289-nonp-224-repeat { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p289-nonp-224-repeat::before { content: "\E02E"; }
+.fr-boston-1889-p289-nonp-225-corner { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p289-nonp-225-corner::before { content: "\E02F"; }
+.fr-boston-1889-p289-nonp-225-repeat { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p289-nonp-225-repeat::before { content: "\E030"; }
+.fr-boston-1889-p289-nonp-226-corner { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p289-nonp-226-corner::before { content: "\E031"; }
+.fr-boston-1889-p289-nonp-226-repeat { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p289-nonp-226-repeat::before { content: "\E032"; }
+.fr-boston-1889-p289-nonp-227-oblique-corner { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p289-nonp-227-oblique-corner::before { content: "\E033"; }
+.fr-boston-1889-p289-nonp-227-rounded-corner { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p289-nonp-227-rounded-corner::before { content: "\E034"; }
+.fr-boston-1889-p289-nonp-228-corner { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p289-nonp-228-corner::before { content: "\E035"; }
+.fr-boston-1889-p289-nonp-228-repeat { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p289-nonp-228-repeat::before { content: "\E036"; }
+.fr-boston-1889-p289-nonp-229-corner { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p289-nonp-229-corner::before { content: "\E037"; }
+.fr-boston-1889-p289-nonp-230-repeat { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p289-nonp-230-repeat::before { content: "\E038"; }
+.fr-boston-1889-p289-nonp-231-corner { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p289-nonp-231-corner::before { content: "\E039"; }
+.fr-boston-1889-p289-nonp-231-repeat { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p289-nonp-231-repeat::before { content: "\E03A"; }
+.fr-boston-1889-p289-nonp-232-corner { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p289-nonp-232-corner::before { content: "\E03B"; }
+.fr-boston-1889-p289-nonp-232-repeat { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p289-nonp-232-repeat::before { content: "\E03C"; }
+.fr-boston-1889-p289-nonp-235-corner { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p289-nonp-235-corner::before { content: "\E03D"; }
+.fr-boston-1889-p289-nonp-235-repeat { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p289-nonp-235-repeat::before { content: "\E03E"; }
+.fr-boston-1889-p289-nonp-236-corner { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p289-nonp-236-corner::before { content: "\E03F"; }
+.fr-boston-1889-p289-nonp-236-repeat { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p289-nonp-236-repeat::before { content: "\E040"; }
+.fr-boston-1889-p289-nonp-237-corner { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p289-nonp-237-corner::before { content: "\E041"; }
+.fr-boston-1889-p289-nonp-237-repeat { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p289-nonp-237-repeat::before { content: "\E042"; }
+.fr-boston-1889-p290-half-10-repeat { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p290-half-10-repeat::before { content: "\E043"; }
+.fr-boston-1889-p290-half-12-corner { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p290-half-12-corner::before { content: "\E044"; }
+.fr-boston-1889-p290-half-12-repeat { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p290-half-12-repeat::before { content: "\E045"; }
+.fr-boston-1889-p290-half-15-corner { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p290-half-15-corner::before { content: "\E046"; }
+.fr-boston-1889-p290-half-15-repeat { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p290-half-15-repeat::before { content: "\E047"; }
+.fr-boston-1889-p290-half-16-corner { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p290-half-16-corner::before { content: "\E048"; }
+.fr-boston-1889-p290-half-16-repeat { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p290-half-16-repeat::before { content: "\E049"; }
+.fr-boston-1889-p290-half-28-corner { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p290-half-28-corner::before { content: "\E04A"; }
+.fr-boston-1889-p290-half-28-repeat { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p290-half-28-repeat::before { content: "\E04B"; }
+.fr-boston-1889-p290-half-3-corner { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p290-half-3-corner::before { content: "\E04C"; }
+.fr-boston-1889-p290-half-3-repeat { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p290-half-3-repeat::before { content: "\E04D"; }
+.fr-boston-1889-p290-half-31-repeat { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p290-half-31-repeat::before { content: "\E04E"; }
+.fr-boston-1889-p290-half-32-repeat { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p290-half-32-repeat::before { content: "\E04F"; }
+.fr-boston-1889-p290-half-34-repeat { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p290-half-34-repeat::before { content: "\E050"; }
+.fr-boston-1889-p290-half-9-corner { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p290-half-9-corner::before { content: "\E051"; }
+.fr-boston-1889-p290-half-9-repeat { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p290-half-9-repeat::before { content: "\E052"; }
+.fr-boston-1889-p291-half-36-corner { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p291-half-36-corner::before { content: "\E053"; }
+.fr-boston-1889-p291-half-36-repeat { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p291-half-36-repeat::before { content: "\E054"; }
+.fr-boston-1889-p291-nonp-238-corner { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p291-nonp-238-corner::before { content: "\E055"; }
+.fr-boston-1889-p291-nonp-238-repeat { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p291-nonp-238-repeat::before { content: "\E056"; }
+.fr-boston-1889-p291-nonp-239-corner { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p291-nonp-239-corner::before { content: "\E057"; }
+.fr-boston-1889-p291-nonp-239-repeat { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p291-nonp-239-repeat::before { content: "\E058"; }
+.fr-boston-1889-p291-nonp-240-corner { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p291-nonp-240-corner::before { content: "\E059"; }
+.fr-boston-1889-p291-nonp-240-repeat { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p291-nonp-240-repeat::before { content: "\E05A"; }
+.fr-boston-1889-p291-onehalf-1-repeat { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p291-onehalf-1-repeat::before { content: "\E05B"; }
+.fr-boston-1889-p291-onehalf-2-corner { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p291-onehalf-2-corner::before { content: "\E05C"; }
+.fr-boston-1889-p291-onehalf-2-repeat { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p291-onehalf-2-repeat::before { content: "\E05D"; }
+.fr-boston-1889-p291-onehalf-3-corner { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p291-onehalf-3-corner::before { content: "\E05E"; }
+.fr-boston-1889-p291-onehalf-3-repeat { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p291-onehalf-3-repeat::before { content: "\E05F"; }
+.fr-boston-1889-p291-onehalf-4-corner { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p291-onehalf-4-corner::before { content: "\E060"; }
+.fr-boston-1889-p291-onehalf-4-repeat { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p291-onehalf-4-repeat::before { content: "\E061"; }
+.fr-boston-1889-p291-onehalf-5-corner { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p291-onehalf-5-corner::before { content: "\E062"; }
+.fr-boston-1889-p291-onehalf-5-repeat { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p291-onehalf-5-repeat::before { content: "\E063"; }
+.fr-boston-1889-p292-foster-1 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p292-foster-1::before { content: "\E064"; }
+.fr-boston-1889-p292-foster-10 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p292-foster-10::before { content: "\E065"; }
+.fr-boston-1889-p292-foster-2 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p292-foster-2::before { content: "\E066"; }
+.fr-boston-1889-p292-foster-3 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p292-foster-3::before { content: "\E067"; }
+.fr-boston-1889-p292-foster-4 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p292-foster-4::before { content: "\E068"; }
+.fr-boston-1889-p292-foster-5 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p292-foster-5::before { content: "\E069"; }
+.fr-boston-1889-p292-foster-6 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p292-foster-6::before { content: "\E06A"; }
+.fr-boston-1889-p292-foster-7 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p292-foster-7::before { content: "\E06B"; }
+.fr-boston-1889-p292-foster-8 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p292-foster-8::before { content: "\E06C"; }
+.fr-boston-1889-p292-foster-9 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p292-foster-9::before { content: "\E06D"; }
+.fr-boston-1889-p292-union-type-foundry-emblem { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p292-union-type-foundry-emblem::before { content: "\E06E"; }
+.fr-boston-1889-p293-amhaggar-2 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p293-amhaggar-2::before { content: "\E06F"; }
+.fr-boston-1889-p293-amhaggar-4 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p293-amhaggar-4::before { content: "\E070"; }
+.fr-boston-1889-p293-astral-1 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p293-astral-1::before { content: "\E071"; }
+.fr-boston-1889-p293-card-broad-tree { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p293-card-broad-tree::before { content: "\E072"; }
+.fr-boston-1889-p293-card-cottage { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p293-card-cottage::before { content: "\E073"; }
+.fr-boston-1889-p293-card-fence { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p293-card-fence::before { content: "\E074"; }
+.fr-boston-1889-p293-card-grass { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p293-card-grass::before { content: "\E075"; }
+.fr-boston-1889-p293-card-knoll-tree { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p293-card-knoll-tree::before { content: "\E076"; }
+.fr-boston-1889-p293-card-mill { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p293-card-mill::before { content: "\E077"; }
+.fr-boston-1889-p293-card-pin-dot-corner { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p293-card-pin-dot-corner::before { content: "\E078"; }
+.fr-boston-1889-p293-card-pin-dot-repeat { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p293-card-pin-dot-repeat::before { content: "\E079"; }
+.fr-boston-1889-p293-card-round-tree { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p293-card-round-tree::before { content: "\E07A"; }
+.fr-boston-1889-p293-star-ornaments-2-1 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p293-star-ornaments-2-1::before { content: "\E07B"; }
+.fr-boston-1889-p293-star-ornaments-2-4 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p293-star-ornaments-2-4::before { content: "\E07C"; }
+.fr-boston-1889-p294-arabesque-tile { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p294-arabesque-tile::before { content: "\E07D"; }
+.fr-boston-1889-p294-esthetic-1 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p294-esthetic-1::before { content: "\E07E"; }
+.fr-boston-1889-p294-esthetic-2 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p294-esthetic-2::before { content: "\E07F"; }
+.fr-boston-1889-p294-esthetic-3 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p294-esthetic-3::before { content: "\E080"; }
+.fr-boston-1889-p294-esthetic-4 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p294-esthetic-4::before { content: "\E081"; }
+.fr-boston-1889-p294-esthetic-5 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p294-esthetic-5::before { content: "\E082"; }
+.fr-boston-1889-p294-polka12-tile { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p294-polka12-tile::before { content: "\E083"; }
+.fr-boston-1889-p294-polka24-tile { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p294-polka24-tile::before { content: "\E084"; }
+.fr-boston-1889-p294-stiple-tile { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p294-stiple-tile::before { content: "\E085"; }
+.fr-boston-1889-p294-underscore-1 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p294-underscore-1::before { content: "\E086"; }
+.fr-boston-1889-p294-underscore-2 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p294-underscore-2::before { content: "\E087"; }
+.fr-boston-1889-p294-underscore-3 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p294-underscore-3::before { content: "\E088"; }
+.fr-boston-1889-p294-underscore-5 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p294-underscore-5::before { content: "\E089"; }
+.fr-boston-1889-p295-card-1-1 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-card-1-1::before { content: "\E08A"; }
+.fr-boston-1889-p295-card-1-10 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-card-1-10::before { content: "\E08B"; }
+.fr-boston-1889-p295-card-1-2 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-card-1-2::before { content: "\E08C"; }
+.fr-boston-1889-p295-card-1-3 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-card-1-3::before { content: "\E08D"; }
+.fr-boston-1889-p295-card-1-4 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-card-1-4::before { content: "\E08E"; }
+.fr-boston-1889-p295-card-1-5 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-card-1-5::before { content: "\E08F"; }
+.fr-boston-1889-p295-card-1-6 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-card-1-6::before { content: "\E090"; }
+.fr-boston-1889-p295-card-1-9 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-card-1-9::before { content: "\E091"; }
+.fr-boston-1889-p295-card-2-1 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-card-2-1::before { content: "\E092"; }
+.fr-boston-1889-p295-card-2-2 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-card-2-2::before { content: "\E093"; }
+.fr-boston-1889-p295-card-2-3 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-card-2-3::before { content: "\E094"; }
+.fr-boston-1889-p295-card-2-5 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-card-2-5::before { content: "\E095"; }
+.fr-boston-1889-p295-card-2-6 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-card-2-6::before { content: "\E096"; }
+.fr-boston-1889-p295-card-3-1 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-card-3-1::before { content: "\E097"; }
+.fr-boston-1889-p295-card-3-10 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-card-3-10::before { content: "\E098"; }
+.fr-boston-1889-p295-card-3-13 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-card-3-13::before { content: "\E099"; }
+.fr-boston-1889-p295-card-3-2 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-card-3-2::before { content: "\E09A"; }
+.fr-boston-1889-p295-card-3-5 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-card-3-5::before { content: "\E09B"; }
+.fr-boston-1889-p295-card-3-6 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-card-3-6::before { content: "\E09C"; }
+.fr-boston-1889-p295-card-3-7 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-card-3-7::before { content: "\E09D"; }
+.fr-boston-1889-p295-card-3-8 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-card-3-8::before { content: "\E09E"; }
+.fr-boston-1889-p295-card-4-10 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-card-4-10::before { content: "\E09F"; }
+.fr-boston-1889-p295-card-4-2 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-card-4-2::before { content: "\E0A0"; }
+.fr-boston-1889-p295-card-4-4 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-card-4-4::before { content: "\E0A1"; }
+.fr-boston-1889-p295-card-4-5 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-card-4-5::before { content: "\E0A2"; }
+.fr-boston-1889-p295-card-4-6 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-card-4-6::before { content: "\E0A3"; }
+.fr-boston-1889-p295-card-4-9 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-card-4-9::before { content: "\E0A4"; }
+.fr-boston-1889-p295-card-5-1 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-card-5-1::before { content: "\E0A5"; }
+.fr-boston-1889-p295-card-5-10 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-card-5-10::before { content: "\E0A6"; }
+.fr-boston-1889-p295-card-5-2 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-card-5-2::before { content: "\E0A7"; }
+.fr-boston-1889-p295-card-5-4 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-card-5-4::before { content: "\E0A8"; }
+.fr-boston-1889-p295-card-5-5 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-card-5-5::before { content: "\E0A9"; }
+.fr-boston-1889-p295-card-5-6 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-card-5-6::before { content: "\E0AA"; }
+.fr-boston-1889-p295-card-5-8 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-card-5-8::before { content: "\E0AB"; }
+.fr-boston-1889-p295-card-6-1 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-card-6-1::before { content: "\E0AC"; }
+.fr-boston-1889-p295-card-6-2 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-card-6-2::before { content: "\E0AD"; }
+.fr-boston-1889-p295-card-6-4 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-card-6-4::before { content: "\E0AE"; }
+.fr-boston-1889-p295-card-6-5 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-card-6-5::before { content: "\E0AF"; }
+.fr-boston-1889-p295-card-6-6 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-card-6-6::before { content: "\E0B0"; }
+.fr-boston-1889-p295-card-6-9 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-card-6-9::before { content: "\E0B1"; }
+.fr-boston-1889-p295-card-7-2 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-card-7-2::before { content: "\E0B2"; }
+.fr-boston-1889-p295-card-7-3 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-card-7-3::before { content: "\E0B3"; }
+.fr-boston-1889-p295-card-7-4 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-card-7-4::before { content: "\E0B4"; }
+.fr-boston-1889-p295-card-7-7 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-card-7-7::before { content: "\E0B5"; }
+.fr-boston-1889-p295-card-8-1 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-card-8-1::before { content: "\E0B6"; }
+.fr-boston-1889-p295-card-8-3 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-card-8-3::before { content: "\E0B7"; }
+.fr-boston-1889-p295-card-8-4 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-card-8-4::before { content: "\E0B8"; }
+.fr-boston-1889-p295-card-8-5 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-card-8-5::before { content: "\E0B9"; }
+.fr-boston-1889-p295-card-9-1 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-card-9-1::before { content: "\E0BA"; }
+.fr-boston-1889-p295-charm-1-7 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-charm-1-7::before { content: "\E0BB"; }
+.fr-boston-1889-p295-charm-2-1 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-charm-2-1::before { content: "\E0BC"; }
+.fr-boston-1889-p295-charm-2-13 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-charm-2-13::before { content: "\E0BD"; }
+.fr-boston-1889-p295-charm-2-2 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-charm-2-2::before { content: "\E0BE"; }
+.fr-boston-1889-p295-charm-2-3 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-charm-2-3::before { content: "\E0BF"; }
+.fr-boston-1889-p295-charm-2-4 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-charm-2-4::before { content: "\E0C0"; }
+.fr-boston-1889-p295-charm-2-5 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-charm-2-5::before { content: "\E0C1"; }
+.fr-boston-1889-p295-charm-2-6 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-charm-2-6::before { content: "\E0C2"; }
+.fr-boston-1889-p295-charm-2-7 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-charm-2-7::before { content: "\E0C3"; }
+.fr-boston-1889-p295-charm-3-10 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-charm-3-10::before { content: "\E0C4"; }
+.fr-boston-1889-p295-charm-3-11 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-charm-3-11::before { content: "\E0C5"; }
+.fr-boston-1889-p295-charm-3-3 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-charm-3-3::before { content: "\E0C6"; }
+.fr-boston-1889-p295-charm-3-4 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-charm-3-4::before { content: "\E0C7"; }
+.fr-boston-1889-p295-charm-3-5 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-charm-3-5::before { content: "\E0C8"; }
+.fr-boston-1889-p295-charm-3-6 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-charm-3-6::before { content: "\E0C9"; }
+.fr-boston-1889-p295-charm-4-1 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-charm-4-1::before { content: "\E0CA"; }
+.fr-boston-1889-p295-charm-4-2 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-charm-4-2::before { content: "\E0CB"; }
+.fr-boston-1889-p295-charm-4-3 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-charm-4-3::before { content: "\E0CC"; }
+.fr-boston-1889-p295-charm-4-4 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-charm-4-4::before { content: "\E0CD"; }
+.fr-boston-1889-p295-charm-4-6 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-charm-4-6::before { content: "\E0CE"; }
+.fr-boston-1889-p295-charm-4-7 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-charm-4-7::before { content: "\E0CF"; }
+.fr-boston-1889-p295-charm-5-3 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-charm-5-3::before { content: "\E0D0"; }
+.fr-boston-1889-p295-charm-5-5 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-charm-5-5::before { content: "\E0D1"; }
+.fr-boston-1889-p295-charm-5-6 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-charm-5-6::before { content: "\E0D2"; }
+.fr-boston-1889-p295-charm-5-8 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-charm-5-8::before { content: "\E0D3"; }
+.fr-boston-1889-p295-charm-5-9 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-charm-5-9::before { content: "\E0D4"; }
+.fr-boston-1889-p295-charm-6-1 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-charm-6-1::before { content: "\E0D5"; }
+.fr-boston-1889-p295-charm-6-2 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-charm-6-2::before { content: "\E0D6"; }
+.fr-boston-1889-p295-charm-6-4 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-charm-6-4::before { content: "\E0D7"; }
+.fr-boston-1889-p295-charm-6-5 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-charm-6-5::before { content: "\E0D8"; }
+.fr-boston-1889-p295-charm-6-7 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-charm-6-7::before { content: "\E0D9"; }
+.fr-boston-1889-p295-charm-7-2 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-charm-7-2::before { content: "\E0DA"; }
+.fr-boston-1889-p295-charm-7-3 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-charm-7-3::before { content: "\E0DB"; }
+.fr-boston-1889-p295-charm-7-4 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-charm-7-4::before { content: "\E0DC"; }
+.fr-boston-1889-p295-charm-7-5 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-charm-7-5::before { content: "\E0DD"; }
+.fr-boston-1889-p295-charm-7-8 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-charm-7-8::before { content: "\E0DE"; }
+.fr-boston-1889-p295-charm-8-1 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-charm-8-1::before { content: "\E0DF"; }
+.fr-boston-1889-p295-charm-9-1 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-charm-9-1::before { content: "\E0E0"; }
+.fr-boston-1889-p295-charm-9-2 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-charm-9-2::before { content: "\E0E1"; }
+.fr-boston-1889-p295-charm-9-3 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-charm-9-3::before { content: "\E0E2"; }
+.fr-boston-1889-p295-charm-9-4 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-charm-9-4::before { content: "\E0E3"; }
+.fr-boston-1889-p295-charm-9-5 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-charm-9-5::before { content: "\E0E4"; }
+.fr-boston-1889-p295-charm-9-7 { font-family: "Boston Supplementary Ornaments 1889"; }
+.fr-boston-1889-p295-charm-9-7::before { content: "\E0E5"; }

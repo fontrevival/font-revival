@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "id": "boston-foundry-engravings-1889",
+  "kind": "icons",
+  "name": "Boston Foundry Engravings 1889",
+  "style": "Regular",
+  "version": "1.000",
+  "postscript_name": "BostonFoundryEngravings1889-Regular",
+  "year": 1889,
+  "designer": "Frontispiece signed Russell & Richardson, Boston; coin trade mark engraver unidentified",
+  "foundry": "Boston Type Foundry and Central Type Foundry",
+  "description": "The Boston Type Foundry’s engraved building and the overlapping-coin copper alloy trade mark from the 1889 specimen.",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "sample_text": "",
+  "observed": "Two complete engravings. The frontispiece retains the shop signs, carriage scene, arched plate frame and engraver’s signature. The jobbing divider shows a distinct pair of overlapping coins and trade mark captions.",
+  "reconstructed": "No pictorial components are invented. A measured rigid rotation aligns the frontispiece’s lower frame edge, and a detached paper mark outside the plate is omitted. Uniform scaling and three measured ink bands preserve the printed linework.",
+  "sources": [
+    {
+      "title": "Boston Type Foundry specimen (1889), signed Russell & Richardson frontispiece, unnumbered; PDF p. 8, archive leaf 8",
+      "url": "https://archive.org/details/specimenbookfrom00unse/page/n8/mode/1up",
+      "file": "reference/boston-1889-leaf-8.jp2",
+      "rights": "1889 United States publication, public domain by age. Library of Congress copy digitized for Internet Archive.",
+      "rights_url": "https://archive.org/metadata/specimenbookfrom00unse"
+    },
+    {
+      "title": "Boston Type Foundry specimen (1889), overlapping coin trade mark, printed p. 73; PDF p. 79, archive leaf 79",
+      "url": "https://archive.org/details/specimenbookfrom00unse/page/n79/mode/1up",
+      "file": "reference/boston-1889-leaf-79.jp2",
+      "rights": "1889 United States publication, public domain by age. Library of Congress copy digitized for Internet Archive.",
+      "rights_url": "https://archive.org/metadata/specimenbookfrom00unse"
+    },
+    {
+      "title": "Boston Type Foundry specimen (1889), comparison witness of the existing ribbon emblem, printed p. 4; PDF p. 10, archive leaf 10",
+      "url": "https://archive.org/details/specimenbookfrom00unse/page/n10/mode/1up",
+      "file": "reference/boston-1889-leaf-10.jp2",
+      "rights": "1889 United States publication, public domain by age. Library of Congress copy digitized for Internet Archive.",
+      "rights_url": "https://archive.org/metadata/specimenbookfrom00unse"
+    },
+    {
+      "title": "Boston Type Foundry specimen (1889), comparison witness of the existing ribbon emblem, printed p. 57; PDF p. 63, archive leaf 63",
+      "url": "https://archive.org/details/specimenbookfrom00unse/page/n63/mode/1up",
+      "file": "reference/boston-1889-leaf-63.jp2",
+      "rights": "1889 United States publication, public domain by age. Library of Congress copy digitized for Internet Archive.",
+      "rights_url": "https://archive.org/metadata/specimenbookfrom00unse"
+    }
+  ],
+  "icons": [
+    {
+      "id": "boston-1889-foundry-building",
+      "name": "Boston Type Foundry at Milk and Kilby Streets",
+      "codepoint": "E000",
+      "glyph": "uniE000",
+      "pdf_page": 8,
+      "printed_page": null,
+      "source_index": 0,
+      "tags": [
+        "cut",
+        "building",
+        "engraving",
+        "printing",
+        "foundry",
+        "horse",
+        "carriage",
+        "boston"
+      ],
+      "specimen_number": "Frontispiece",
+      "multitone_layers": [
+        {
+          "glyph": "uniE000.primary",
+          "role": "primary",
+          "opacity": 1
+        },
+        {
+          "glyph": "uniE000.secondary",
+          "role": "secondary",
+          "opacity": 0.55
+        },
+        {
+          "glyph": "uniE000.tertiary",
+          "role": "tertiary",
+          "opacity": 0.25
+        }
+      ],
+      "recommended_min_px": 512
+    },
+    {
+      "id": "boston-1889-p73-coin-trade-mark",
+      "name": "Boston and Central overlapping coin trade mark",
+      "codepoint": "E001",
+      "glyph": "uniE001",
+      "pdf_page": 79,
+      "printed_page": 73,
+      "source_index": 1,
+      "tags": [
+        "emblem",
+        "medallion",
+        "portrait",
+        "foundry",
+        "printing",
+        "copper",
+        "trade-mark"
+      ],
+      "specimen_number": "Coin trade mark",
+      "multitone_layers": [
+        {
+          "glyph": "uniE001.primary",
+          "role": "primary",
+          "opacity": 1
+        },
+        {
+          "glyph": "uniE001.secondary",
+          "role": "secondary",
+          "opacity": 0.55
+        },
+        {
+          "glyph": "uniE001.tertiary",
+          "role": "tertiary",
+          "opacity": 0.25
+        }
+      ],
+      "recommended_min_px": 512
+    }
+  ],
+  "font_export_glyphs": "encoded",
+  "cff_charstring_chunk_bytes": 60000,
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Potrace 1.16",
+      "Pillow 12.3.0",
+      "fontTools 4.64.0"
+    ],
+    "notes": "Full native pages and print comparisons accompany the monochrome and three-tone engravings."
+  },
+  "otf_uses_truetype_approximations": true,
+  "font_delivery_note": "The densest design uses default OpenType shaping to retain its complete outlines. Applications without shaping display a simplified compatibility drawing; use the SVG there for complete detail. Private tone layers remain available in the canonical master and SVG artwork."
+}

@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "collection": "boston-foundry-engravings-1889",
+  "version": "1.000",
+  "icons": [
+    {
+      "id": "boston-1889-foundry-building",
+      "name": "Boston Type Foundry at Milk and Kilby Streets",
+      "codepoint": "E000",
+      "glyph": "uniE000",
+      "pdf_page": 8,
+      "printed_page": null,
+      "source_index": 0,
+      "tags": [
+        "cut",
+        "building",
+        "engraving",
+        "printing",
+        "foundry",
+        "horse",
+        "carriage",
+        "boston"
+      ],
+      "specimen_number": "Frontispiece",
+      "multitone_layers": [
+        {
+          "glyph": "uniE000.primary",
+          "role": "primary",
+          "opacity": 1
+        },
+        {
+          "glyph": "uniE000.secondary",
+          "role": "secondary",
+          "opacity": 0.55
+        },
+        {
+          "glyph": "uniE000.tertiary",
+          "role": "tertiary",
+          "opacity": 0.25
+        }
+      ],
+      "recommended_min_px": 512,
+      "advance_width": 1658,
+      "viewBox": "0 -1900 1658 2048",
+      "aspect_ratio": 0.8095703125,
+      "svg": "svg/boston-1889-foundry-building.svg",
+      "sprite": "web/icons.svg#boston-1889-foundry-building",
+      "css_class": "fr-icon fr-boston-1889-foundry-building",
+      "multitone": {
+        "svg": "svg/multitone/boston-1889-foundry-building.svg",
+        "png": "png/multitone/boston-1889-foundry-building.png",
+        "sprite": "web/icons-multitone.svg#boston-1889-foundry-building"
+      }
+    },
+    {
+      "id": "boston-1889-p73-coin-trade-mark",
+      "name": "Boston and Central overlapping coin trade mark",
+      "codepoint": "E001",
+      "glyph": "uniE001",
+      "pdf_page": 79,
+      "printed_page": 73,
+      "source_index": 1,
+      "tags": [
+        "emblem",
+        "medallion",
+        "portrait",
+        "foundry",
+        "printing",
+        "copper",
+        "trade-mark"
+      ],
+      "specimen_number": "Coin trade mark",
+      "multitone_layers": [
+        {
+          "glyph": "uniE001.primary",
+          "role": "primary",
+          "opacity": 1
+        },
+        {
+          "glyph": "uniE001.secondary",
+          "role": "secondary",
+          "opacity": 0.55
+        },
+        {
+          "glyph": "uniE001.tertiary",
+          "role": "tertiary",
+          "opacity": 0.25
+        }
+      ],
+      "recommended_min_px": 512,
+      "advance_width": 1760,
+      "viewBox": "0 -1900 1760 2048",
+      "aspect_ratio": 0.859375,
+      "svg": "svg/boston-1889-p73-coin-trade-mark.svg",
+      "sprite": "web/icons.svg#boston-1889-p73-coin-trade-mark",
+      "css_class": "fr-icon fr-boston-1889-p73-coin-trade-mark",
+      "multitone": {
+        "svg": "svg/multitone/boston-1889-p73-coin-trade-mark.svg",
+        "png": "png/multitone/boston-1889-p73-coin-trade-mark.png",
+        "sprite": "web/icons-multitone.svg#boston-1889-p73-coin-trade-mark"
+      }
+    }
+  ]
+}

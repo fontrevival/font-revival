@@ -4363,13 +4363,10 @@
       "frame_threshold": 185
     },
     "": {
-      "file": "reference/boston-274.jp2",
-      "box": [
-        1659,
-        3288,
-        1877,
-        3373
-      ],
+      "blur": 0.35,
+      "fill_holes": 0,
+      "component_min_area": 2,
+      "tolerance": 0.15,
       "height": 1800,
       "max_ink_dimension": 1800,
       "center_vertical": true,
@@ -4378,21 +4375,33 @@
         64,
         64
       ],
-      "threshold": 185,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Reviewed native crop; preserve all engraving; exclude catalogue labels and prices. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform.",
-      "multitone": {
-        "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 185
-        },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
+      "box": [
+        1803,
+        2151,
+        1921,
+        2370
+      ],
+      "rotation": 270,
+      "threshold": 124,
+      "monochrome_adaptive_threshold": {
+        "radius": 7,
+        "offset": 6,
+        "minimum": 110,
+        "maximum": 227
       },
-      "frame_threshold": 185
+      "file": "reference/lindsay-1890-leaf-207.jp2",
+      "frame_threshold": 214,
+      "advance_width": 1928,
+      "center": true,
+      "notes": "Restore the low deck, railing upright details and smoke plume above the river steamboat.",
+      "multitone": {
+        "separation": "native-mask-bands",
+        "thresholds": {
+          "primary": 137,
+          "secondary": 180,
+          "tertiary": 214
+        }
+      }
     },
     "": {
       "file": "reference/boston-274.jp2",
@@ -4491,13 +4500,10 @@
       "frame_threshold": 185
     },
     "": {
-      "file": "reference/boston-274.jp2",
-      "box": [
-        2409,
-        3443,
-        2708,
-        3579
-      ],
+      "blur": 0.35,
+      "fill_holes": 0,
+      "component_min_area": 2,
+      "tolerance": 0.15,
       "height": 1800,
       "max_ink_dimension": 1800,
       "center_vertical": true,
@@ -4506,21 +4512,33 @@
         64,
         64
       ],
-      "threshold": 185,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": " Crop edges measured against native ink to retain complete extremities. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform.",
-      "multitone": {
-        "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 185
-        },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
+      "box": [
+        2899,
+        2006,
+        3094,
+        2298
+      ],
+      "rotation": 270,
+      "threshold": 124,
+      "monochrome_adaptive_threshold": {
+        "radius": 7,
+        "offset": 6,
+        "minimum": 110,
+        "maximum": 227
       },
-      "frame_threshold": 185
+      "file": "reference/lindsay-1890-leaf-207.jp2",
+      "frame_threshold": 204,
+      "advance_width": 1928,
+      "center": true,
+      "notes": "Recover the raised bridge, fine hull markings and the small rear flag in the steam vessel.",
+      "multitone": {
+        "separation": "native-mask-bands",
+        "thresholds": {
+          "primary": 135,
+          "secondary": 174,
+          "tertiary": 204
+        }
+      }
     },
     "": {
       "file": "reference/boston-275.jp2",
@@ -5867,13 +5885,10 @@
       "frame_threshold": 185
     },
     "": {
-      "file": "reference/boston-275.jp2",
-      "box": [
-        2304,
-        895,
-        2471,
-        967
-      ],
+      "blur": 0.35,
+      "fill_holes": 0,
+      "component_min_area": 2,
+      "tolerance": 0.15,
       "height": 1800,
       "max_ink_dimension": 1800,
       "center_vertical": true,
@@ -5882,21 +5897,33 @@
         64,
         64
       ],
-      "threshold": 185,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": " Crop edges measured against native ink to retain complete extremities. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform.",
-      "multitone": {
-        "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 185
-        },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
+      "box": [
+        504,
+        2126,
+        608,
+        2278
+      ],
+      "rotation": 270,
+      "threshold": 124,
+      "monochrome_adaptive_threshold": {
+        "radius": 7,
+        "offset": 6,
+        "minimum": 110,
+        "maximum": 227
       },
-      "frame_threshold": 185
+      "file": "reference/lindsay-1890-leaf-207.jp2",
+      "frame_threshold": 219,
+      "advance_width": 1928,
+      "center": true,
+      "notes": "Recover the continuous muzzle, back and lifted tail, with the fine etched hound coat.",
+      "multitone": {
+        "separation": "native-mask-bands",
+        "thresholds": {
+          "primary": 136,
+          "secondary": 182,
+          "tertiary": 219
+        }
+      }
     },
     "": {
       "file": "reference/crops/bruce-1828-p251-cut-392-upgrade.png",
@@ -6412,36 +6439,45 @@
       "frame_threshold": 185
     },
     "": {
-      "file": "reference/boston-275.jp2",
-      "box": [
-        1838,
-        2081,
-        1917,
-        2177
-      ],
+      "blur": 0.35,
+      "fill_holes": 0,
+      "component_min_area": 2,
+      "tolerance": 0.15,
       "height": 1800,
-      "max_ink_dimension": 1800,
+      "max_ink_dimension": 1600,
       "center_vertical": true,
       "y_min": 0,
       "bearings": [
         64,
         64
       ],
-      "threshold": 185,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Reviewed native crop; preserve all engraving; exclude catalogue labels and prices. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform.",
-      "multitone": {
-        "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 185
-        },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
+      "box": [
+        700,
+        572,
+        825,
+        671
+      ],
+      "rotation": 270,
+      "threshold": 124,
+      "monochrome_adaptive_threshold": {
+        "radius": 7,
+        "offset": 6,
+        "minimum": 110,
+        "maximum": 227
       },
-      "frame_threshold": 185
+      "file": "reference/lindsay-1890-leaf-207.jp2",
+      "frame_threshold": 215,
+      "advance_width": 1370,
+      "center": true,
+      "notes": "Restore the connected rows of visible laces and the angled heel on the tall boot.",
+      "multitone": {
+        "separation": "native-mask-bands",
+        "thresholds": {
+          "primary": 135,
+          "secondary": 180,
+          "tertiary": 215
+        }
+      }
     },
     "": {
       "file": "reference/boston-275.jp2",
@@ -11328,13 +11364,10 @@
       }
     },
     "": {
-      "file": "reference/boston-271.jp2",
-      "box": [
-        1566,
-        905,
-        1917,
-        1043
-      ],
+      "blur": 0.35,
+      "fill_holes": 0,
+      "component_min_area": 2,
+      "tolerance": 0.15,
       "height": 1800,
       "max_ink_dimension": 1800,
       "center_vertical": true,
@@ -11343,30 +11376,47 @@
         64,
         64
       ],
-      "threshold": 195,
-      "frame_threshold": 195,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Native crop visually reviewed. Catalogue labels excluded; extremities measured with four-pixel clearance. Retain pale outlined hand details at the lightest reviewed threshold.",
+      "box": [
+        2242,
+        717,
+        2375,
+        1038
+      ],
+      "rotation": 270,
+      "threshold": 124,
+      "monochrome_adaptive_threshold": {
+        "radius": 7,
+        "offset": 6,
+        "minimum": 110,
+        "maximum": 227
+      },
+      "file": "reference/lindsay-1890-leaf-207.jp2",
+      "frame_threshold": 213,
+      "advance_width": 1928,
+      "center": true,
+      "notes": "Recover the curled index finger, the narrow linework on the cuff and the folds between the fingers. Exclude the detached paper mark beyond the finger.",
+      "erase": [
+        [
+          302,
+          78,
+          320,
+          98
+        ]
+      ],
       "multitone": {
+        "separation": "native-mask-bands",
         "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 195
-        },
-        "notes": "Three disjoint vector regions follow observed ink strengths; no new strokes."
+          "primary": 135,
+          "secondary": 179,
+          "tertiary": 213
+        }
       }
     },
     "": {
-      "file": "reference/boston-271.jp2",
-      "box": [
-        2024,
-        905,
-        2375,
-        1043
-      ],
+      "blur": 0.35,
+      "fill_holes": 0,
+      "component_min_area": 2,
+      "tolerance": 0.15,
       "height": 1800,
       "max_ink_dimension": 1800,
       "center_vertical": true,
@@ -11375,20 +11425,32 @@
         64,
         64
       ],
-      "threshold": 195,
-      "frame_threshold": 195,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Native crop visually reviewed. Catalogue labels excluded; extremities measured with four-pixel clearance. Retain pale outlined hand details at the lightest reviewed threshold.",
+      "box": [
+        2242,
+        389,
+        2375,
+        671
+      ],
+      "rotation": 270,
+      "threshold": 124,
+      "monochrome_adaptive_threshold": {
+        "radius": 7,
+        "offset": 6,
+        "minimum": 110,
+        "maximum": 227
+      },
+      "file": "reference/lindsay-1890-leaf-207.jp2",
+      "frame_threshold": 213,
+      "advance_width": 1928,
+      "center": true,
+      "notes": "Recover the shaded pointing finger and the curved cording on the right-side sleeve.",
       "multitone": {
+        "separation": "native-mask-bands",
         "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 195
-        },
-        "notes": "Three disjoint vector regions follow observed ink strengths; no new strokes."
+          "primary": 157,
+          "secondary": 190,
+          "tertiary": 213
+        }
       }
     },
     "": {
@@ -11424,13 +11486,10 @@
       }
     },
     "": {
-      "file": "reference/boston-271.jp2",
-      "box": [
-        1789,
-        1170,
-        1948,
-        1244
-      ],
+      "blur": 0.35,
+      "fill_holes": 0,
+      "component_min_area": 2,
+      "tolerance": 0.15,
       "height": 1800,
       "max_ink_dimension": 1800,
       "center_vertical": true,
@@ -11439,20 +11498,32 @@
         64,
         64
       ],
-      "threshold": 195,
-      "frame_threshold": 195,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Native crop visually reviewed. Catalogue labels excluded; extremities measured with four-pixel clearance. Retain pale outlined hand details at the lightest reviewed threshold.",
+      "box": [
+        898,
+        997,
+        1033,
+        1149
+      ],
+      "rotation": 270,
+      "threshold": 124,
+      "monochrome_adaptive_threshold": {
+        "radius": 7,
+        "offset": 6,
+        "minimum": 110,
+        "maximum": 227
+      },
+      "file": "reference/lindsay-1890-leaf-207.jp2",
+      "frame_threshold": 218,
+      "advance_width": 1928,
+      "center": true,
+      "notes": "Retain the distinct fingertip and the shaded finger fold and cuff in the pointing hand.",
       "multitone": {
+        "separation": "native-mask-bands",
         "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 195
-        },
-        "notes": "Three disjoint vector regions follow observed ink strengths; no new strokes."
+          "primary": 173,
+          "secondary": 200,
+          "tertiary": 218
+        }
       }
     },
     "": {

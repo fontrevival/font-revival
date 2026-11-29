@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "light-face-geometric-1881",
+  "name": "Light Face Geometric 1881",
+  "style": "Regular",
+  "version": "1.000",
+  "postscript_name": "LightFaceGeometric1881-Regular",
+  "year": 1881,
+  "designer": "James A. St. John (named patentee)",
+  "foundry": "Central Type Foundry",
+  "description": "Broad square-countered capitals and lowercase with light, angular metal-cut strokes.",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789ÆŒæœ&$.,;:'’!?-",
+  "character_set_notes": "Includes both alphabets, ten lining figures, four ligatures, and the patent’s original marks. The straight apostrophe shares the printed apostrophe.",
+  "sample_text": "Exasperated Neighborhood",
+  "observed": "The complete D12,123 alphabet includes the letters, figures, ligatures and original punctuation. Boston p. 156 explicitly lists the wide design as Light Face Geometric. Central and Boston, Ryan, and A.T.F. show the same design as Geometric.",
+  "reconstructed": "Straight strokes are fitted to registered plate geometry and the line weight measured from the 24-point Central and Boston impression. Digital spacing retains the wide proportions and the sloping cross-strokes of the original S and s.",
+  "sources": [
+    {
+      "title": "James A. St. John, U.S. design patent D12,123 (1881), complete Geometric alphabet",
+      "url": "https://patents.google.com/patent/USD12123S/en",
+      "rights_url": "https://patents.google.com/patent/USD12123S/en",
+      "rights": "United States patent illustration published in 1881. Public domain in the United States.",
+      "file": "reference/D12123.pdf"
+    },
+    {
+      "title": "Boston Type Foundry, Specimen Book (1889), printed p. 156",
+      "url": "https://archive.org/details/specimenbookfrom00unse/page/n162/mode/1up",
+      "rights_url": "https://archive.org/metadata/specimenbookfrom00unse",
+      "rights": "1889 United States publication in the public domain. Library of Congress copy, Internet Archive digitization.",
+      "file": "reference/boston-1889-leaf162.jp2"
+    },
+    {
+      "title": "Central and Boston Type Foundries, Popular Designs for Artistic Printers (1892), archive leaf 51",
+      "url": "https://archive.org/details/CentralBoston1892Specimen/page/n51/mode/1up",
+      "rights_url": "https://archive.org/metadata/CentralBoston1892Specimen",
+      "rights": "1892 United States publication in the public domain. University of Michigan copy, Google Books and HathiTrust digitization.",
+      "file": "reference/central-boston-1892-leaf051.jp2"
+    },
+    {
+      "title": "John Ryan Foundry, Latest Standard Faces (1894), printed p. 220",
+      "url": "https://archive.org/details/lateststandardfa00ryan/page/n226/mode/1up",
+      "rights_url": "https://archive.org/metadata/lateststandardfa00ryan",
+      "rights": "1894 United States publication in the public domain. Internet Archive digitization.",
+      "file": "reference/ryan-1894-leaf226.jp2"
+    },
+    {
+      "title": "American Type Founders, Pacific Coast Blue Book (1896), printed p. 365",
+      "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n369/mode/1up",
+      "rights_url": "https://archive.org/metadata/pacificcoastblue00amerrich",
+      "rights": "1896 United States publication in the public domain. University of California Libraries copy, Internet Archive digitization.",
+      "file": "reference/atf-pacific-1896-leaf369.jp2"
+    }
+  ],
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": ["FontTools", "Pillow", "SciPy", "Skia PathOps"],
+    "notes": "A single release master follows all corroborated body sizes. The thin wide geometry, slanted S cross-stroke and upright rectangular figures establish the 1881 design’s identity."
+  }
+}

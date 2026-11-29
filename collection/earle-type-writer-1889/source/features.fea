@@ -1,0 +1,18 @@
+languagesystem DFLT dflt;
+languagesystem latn dflt;
+
+@Word = [A-Z a-z zero one two three four five six seven eight nine underscore];
+
+feature dlig {
+    ignore sub @Word t' h' e', t' h' e' @Word;
+    ignore sub @Word a' n' d', a' n' d' @Word;
+    sub t' h' e' by the.cancel;
+    sub a' n' d' by and.cancel;
+} dlig;
+
+feature ss01 {
+    featureNames {
+        name "Cancelled a";
+    };
+    sub a by a.cancel;
+} ss01;

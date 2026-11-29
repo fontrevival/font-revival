@@ -1,4 +1,5 @@
 """Keep dense icon decomposition faithful, registered and bound to its source."""
+from array import array
 import hashlib
 import io
 import json
@@ -12,6 +13,7 @@ from fontTools.pens.svgPathPen import SVGPathPen
 from fontTools.pens.t2CharStringPen import T2CharStringPen
 from fontTools.svgLib.path import parse_path
 from fontTools.ttLib import TTFont
+from fontTools.ttLib.tables._g_l_y_f import GlyphCoordinates
 from PIL import Image, ImageChops, ImageDraw, ImageFont, features
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
@@ -126,6 +128,25 @@ class FontPartsTests(unittest.TestCase):
         manifest.write_text(json.dumps(data))
         with self.assertRaisesRegex(ValueError, 'stale font decomposition'):
             load_parts(self.family, self.font)
+
+    def test_truetype_limits_count_stored_points_with_implied_midpoints(self):
+        parts = load_parts(self.family, self.font)
+        add_parts(self.font, parts)
+        font = to_truetype(self.font, preserve_origins=True)
+        glyph = font['glyf']['uniE000.part01']
+
+        def set_quadratic_contour(point_count):
+            glyph.coordinates = GlyphCoordinates(
+                [(i % 1000, 100 if i % 2 else 200) for i in range(point_count)])
+            glyph.flags = array('B', [1] + [0] * (point_count - 1))
+            glyph.endPtsOfContours = [point_count - 1]
+            glyph.numberOfContours = 1
+
+        set_quadratic_contour(17000)
+        validate_parts(font, parts)
+        set_quadratic_contour(32764)
+        with self.assertRaisesRegex(ValueError, 'delivered piece exceeds renderer limits'):
+            validate_parts(font, parts)
 
 
 if __name__ == '__main__':

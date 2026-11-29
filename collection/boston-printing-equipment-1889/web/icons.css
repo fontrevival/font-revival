@@ -1,0 +1,418 @@
+/* Copyright (c) 2026 Harold Lehmann; MIT. Keep LICENSE with redistributed assets. */
+@import url("./font.css");
+.fr-icon { display: inline-block; font-style: normal; font-weight: 400; font-variant: normal; text-transform: none; line-height: 1; letter-spacing: 0; }
+.fr-icon::before { display: inline-block; font-style: normal; font-weight: 400; font-synthesis: none; }
+.fr-boston-1889-p10-equipment-01 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p10-equipment-01::before { content: "\E000"; }
+.fr-boston-1889-p10-equipment-02 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p10-equipment-02::before { content: "\E001"; }
+.fr-boston-1889-p10-equipment-03 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p10-equipment-03::before { content: "\E002"; }
+.fr-boston-1889-p10-equipment-04 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p10-equipment-04::before { content: "\E003"; }
+.fr-boston-1889-p10-equipment-05 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p10-equipment-05::before { content: "\E004"; }
+.fr-boston-1889-p10-equipment-06 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p10-equipment-06::before { content: "\E005"; }
+.fr-boston-1889-p10-equipment-07 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p10-equipment-07::before { content: "\E006"; }
+.fr-boston-1889-p10-equipment-08 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p10-equipment-08::before { content: "\E007"; }
+.fr-boston-1889-p10-equipment-09 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p10-equipment-09::before { content: "\E008"; }
+.fr-boston-1889-p10-equipment-10 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p10-equipment-10::before { content: "\E009"; }
+.fr-boston-1889-p10-equipment-11 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p10-equipment-11::before { content: "\E00A"; }
+.fr-boston-1889-p10-equipment-12 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p10-equipment-12::before { content: "\E00B"; }
+.fr-boston-1889-p10-equipment-13 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p10-equipment-13::before { content: "\E00C"; }
+.fr-boston-1889-p10-equipment-14 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p10-equipment-14::before { content: "\E00D"; }
+.fr-boston-1889-p10-equipment-15 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p10-equipment-15::before { content: "\E00E"; }
+.fr-boston-1889-p11-equipment-01 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p11-equipment-01::before { content: "\E00F"; }
+.fr-boston-1889-p11-equipment-02 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p11-equipment-02::before { content: "\E010"; }
+.fr-boston-1889-p11-equipment-03 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p11-equipment-03::before { content: "\E011"; }
+.fr-boston-1889-p11-equipment-04 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p11-equipment-04::before { content: "\E012"; }
+.fr-boston-1889-p11-equipment-05 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p11-equipment-05::before { content: "\E013"; }
+.fr-boston-1889-p11-equipment-06 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p11-equipment-06::before { content: "\E014"; }
+.fr-boston-1889-p11-equipment-07 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p11-equipment-07::before { content: "\E015"; }
+.fr-boston-1889-p12-equipment-01 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p12-equipment-01::before { content: "\E016"; }
+.fr-boston-1889-p12-equipment-02 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p12-equipment-02::before { content: "\E017"; }
+.fr-boston-1889-p12-equipment-03 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p12-equipment-03::before { content: "\E018"; }
+.fr-boston-1889-p12-equipment-04 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p12-equipment-04::before { content: "\E019"; }
+.fr-boston-1889-p12-equipment-05 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p12-equipment-05::before { content: "\E01A"; }
+.fr-boston-1889-p12-equipment-06 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p12-equipment-06::before { content: "\E01B"; }
+.fr-boston-1889-p12-equipment-07 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p12-equipment-07::before { content: "\E01C"; }
+.fr-boston-1889-p13-equipment-01 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p13-equipment-01::before { content: "\E01D"; }
+.fr-boston-1889-p13-equipment-02 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p13-equipment-02::before { content: "\E01E"; }
+.fr-boston-1889-p13-equipment-03 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p13-equipment-03::before { content: "\E01F"; }
+.fr-boston-1889-p13-equipment-04 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p13-equipment-04::before { content: "\E020"; }
+.fr-boston-1889-p13-equipment-05 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p13-equipment-05::before { content: "\E021"; }
+.fr-boston-1889-p13-equipment-06 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p13-equipment-06::before { content: "\E022"; }
+.fr-boston-1889-p13-equipment-07 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p13-equipment-07::before { content: "\E023"; }
+.fr-boston-1889-p14-equipment-01 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p14-equipment-01::before { content: "\E024"; }
+.fr-boston-1889-p14-equipment-02 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p14-equipment-02::before { content: "\E025"; }
+.fr-boston-1889-p14-equipment-03 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p14-equipment-03::before { content: "\E026"; }
+.fr-boston-1889-p14-equipment-04 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p14-equipment-04::before { content: "\E027"; }
+.fr-boston-1889-p14-equipment-05 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p14-equipment-05::before { content: "\E028"; }
+.fr-boston-1889-p14-equipment-06 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p14-equipment-06::before { content: "\E029"; }
+.fr-boston-1889-p15-equipment-01 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p15-equipment-01::before { content: "\E02A"; }
+.fr-boston-1889-p15-equipment-02 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p15-equipment-02::before { content: "\E02B"; }
+.fr-boston-1889-p15-equipment-03 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p15-equipment-03::before { content: "\E02C"; }
+.fr-boston-1889-p15-equipment-04 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p15-equipment-04::before { content: "\E02D"; }
+.fr-boston-1889-p15-equipment-05 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p15-equipment-05::before { content: "\E02E"; }
+.fr-boston-1889-p15-equipment-06 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p15-equipment-06::before { content: "\E02F"; }
+.fr-boston-1889-p15-equipment-07 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p15-equipment-07::before { content: "\E030"; }
+.fr-boston-1889-p16-equipment-01 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p16-equipment-01::before { content: "\E031"; }
+.fr-boston-1889-p16-equipment-02 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p16-equipment-02::before { content: "\E032"; }
+.fr-boston-1889-p16-equipment-03 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p16-equipment-03::before { content: "\E033"; }
+.fr-boston-1889-p17-equipment-01 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p17-equipment-01::before { content: "\E034"; }
+.fr-boston-1889-p17-equipment-02 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p17-equipment-02::before { content: "\E035"; }
+.fr-boston-1889-p17-equipment-03 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p17-equipment-03::before { content: "\E036"; }
+.fr-boston-1889-p17-equipment-04 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p17-equipment-04::before { content: "\E037"; }
+.fr-boston-1889-p17-equipment-05 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p17-equipment-05::before { content: "\E038"; }
+.fr-boston-1889-p17-equipment-06 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p17-equipment-06::before { content: "\E039"; }
+.fr-boston-1889-p17-equipment-07 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p17-equipment-07::before { content: "\E03A"; }
+.fr-boston-1889-p17-equipment-08 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p17-equipment-08::before { content: "\E03B"; }
+.fr-boston-1889-p17-equipment-09 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p17-equipment-09::before { content: "\E03C"; }
+.fr-boston-1889-p18-equipment-01 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p18-equipment-01::before { content: "\E03D"; }
+.fr-boston-1889-p18-equipment-02 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p18-equipment-02::before { content: "\E03E"; }
+.fr-boston-1889-p18-equipment-03 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p18-equipment-03::before { content: "\E03F"; }
+.fr-boston-1889-p18-equipment-04 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p18-equipment-04::before { content: "\E040"; }
+.fr-boston-1889-p18-equipment-05 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p18-equipment-05::before { content: "\E041"; }
+.fr-boston-1889-p18-equipment-06 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p18-equipment-06::before { content: "\E042"; }
+.fr-boston-1889-p18-equipment-07 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p18-equipment-07::before { content: "\E043"; }
+.fr-boston-1889-p18-equipment-08 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p18-equipment-08::before { content: "\E044"; }
+.fr-boston-1889-p18-equipment-09 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p18-equipment-09::before { content: "\E045"; }
+.fr-boston-1889-p18-equipment-10 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p18-equipment-10::before { content: "\E046"; }
+.fr-boston-1889-p18-equipment-11 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p18-equipment-11::before { content: "\E047"; }
+.fr-boston-1889-p18-equipment-12 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p18-equipment-12::before { content: "\E048"; }
+.fr-boston-1889-p18-equipment-13 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p18-equipment-13::before { content: "\E049"; }
+.fr-boston-1889-p18-equipment-14 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p18-equipment-14::before { content: "\E04A"; }
+.fr-boston-1889-p18-equipment-15 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p18-equipment-15::before { content: "\E04B"; }
+.fr-boston-1889-p19-equipment-01 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p19-equipment-01::before { content: "\E04C"; }
+.fr-boston-1889-p19-equipment-02 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p19-equipment-02::before { content: "\E04D"; }
+.fr-boston-1889-p19-equipment-03 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p19-equipment-03::before { content: "\E04E"; }
+.fr-boston-1889-p19-equipment-04 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p19-equipment-04::before { content: "\E04F"; }
+.fr-boston-1889-p19-equipment-05 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p19-equipment-05::before { content: "\E050"; }
+.fr-boston-1889-p19-equipment-06 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p19-equipment-06::before { content: "\E051"; }
+.fr-boston-1889-p20-equipment-01 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p20-equipment-01::before { content: "\E052"; }
+.fr-boston-1889-p20-equipment-02 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p20-equipment-02::before { content: "\E053"; }
+.fr-boston-1889-p20-equipment-03 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p20-equipment-03::before { content: "\E054"; }
+.fr-boston-1889-p20-equipment-04 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p20-equipment-04::before { content: "\E055"; }
+.fr-boston-1889-p20-equipment-05 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p20-equipment-05::before { content: "\E056"; }
+.fr-boston-1889-p20-equipment-06 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p20-equipment-06::before { content: "\E057"; }
+.fr-boston-1889-p21-equipment-01 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p21-equipment-01::before { content: "\E058"; }
+.fr-boston-1889-p21-equipment-02 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p21-equipment-02::before { content: "\E059"; }
+.fr-boston-1889-p21-equipment-03 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p21-equipment-03::before { content: "\E05A"; }
+.fr-boston-1889-p21-equipment-04 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p21-equipment-04::before { content: "\E05B"; }
+.fr-boston-1889-p22-equipment-01 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p22-equipment-01::before { content: "\E05C"; }
+.fr-boston-1889-p22-equipment-02 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p22-equipment-02::before { content: "\E05D"; }
+.fr-boston-1889-p22-equipment-03 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p22-equipment-03::before { content: "\E05E"; }
+.fr-boston-1889-p22-equipment-04 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p22-equipment-04::before { content: "\E05F"; }
+.fr-boston-1889-p22-equipment-05 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p22-equipment-05::before { content: "\E060"; }
+.fr-boston-1889-p23-equipment-01 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p23-equipment-01::before { content: "\E061"; }
+.fr-boston-1889-p23-equipment-02 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p23-equipment-02::before { content: "\E062"; }
+.fr-boston-1889-p23-equipment-03 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p23-equipment-03::before { content: "\E063"; }
+.fr-boston-1889-p23-equipment-04 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p23-equipment-04::before { content: "\E064"; }
+.fr-boston-1889-p23-equipment-05 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p23-equipment-05::before { content: "\E065"; }
+.fr-boston-1889-p24-equipment-01 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p24-equipment-01::before { content: "\E066"; }
+.fr-boston-1889-p24-equipment-02 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p24-equipment-02::before { content: "\E067"; }
+.fr-boston-1889-p24-equipment-03 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p24-equipment-03::before { content: "\E068"; }
+.fr-boston-1889-p24-equipment-04 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p24-equipment-04::before { content: "\E069"; }
+.fr-boston-1889-p24-equipment-05 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p24-equipment-05::before { content: "\E06A"; }
+.fr-boston-1889-p24-equipment-06 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p24-equipment-06::before { content: "\E06B"; }
+.fr-boston-1889-p24-equipment-07 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p24-equipment-07::before { content: "\E06C"; }
+.fr-boston-1889-p25-equipment-01 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p25-equipment-01::before { content: "\E06D"; }
+.fr-boston-1889-p25-equipment-02 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p25-equipment-02::before { content: "\E06E"; }
+.fr-boston-1889-p25-equipment-03 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p25-equipment-03::before { content: "\E06F"; }
+.fr-boston-1889-p25-equipment-04 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p25-equipment-04::before { content: "\E070"; }
+.fr-boston-1889-p26-equipment-01 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p26-equipment-01::before { content: "\E071"; }
+.fr-boston-1889-p26-equipment-02 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p26-equipment-02::before { content: "\E072"; }
+.fr-boston-1889-p26-equipment-03 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p26-equipment-03::before { content: "\E073"; }
+.fr-boston-1889-p26-equipment-04 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p26-equipment-04::before { content: "\E074"; }
+.fr-boston-1889-p26-equipment-05 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p26-equipment-05::before { content: "\E075"; }
+.fr-boston-1889-p26-equipment-06 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p26-equipment-06::before { content: "\E076"; }
+.fr-boston-1889-p27-equipment-01 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p27-equipment-01::before { content: "\E077"; }
+.fr-boston-1889-p27-equipment-02 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p27-equipment-02::before { content: "\E078"; }
+.fr-boston-1889-p27-equipment-03 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p27-equipment-03::before { content: "\E079"; }
+.fr-boston-1889-p28-equipment-01 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p28-equipment-01::before { content: "\E07A"; }
+.fr-boston-1889-p28-equipment-03 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p28-equipment-03::before { content: "\E07B"; }
+.fr-boston-1889-p28-equipment-05 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p28-equipment-05::before { content: "\E07C"; }
+.fr-boston-1889-p28-equipment-06 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p28-equipment-06::before { content: "\E07D"; }
+.fr-boston-1889-p28-equipment-07 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p28-equipment-07::before { content: "\E07E"; }
+.fr-boston-1889-p28-equipment-08 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p28-equipment-08::before { content: "\E07F"; }
+.fr-boston-1889-p28-equipment-09 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p28-equipment-09::before { content: "\E080"; }
+.fr-boston-1889-p28-equipment-10 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p28-equipment-10::before { content: "\E081"; }
+.fr-boston-1889-p29-equipment-01 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p29-equipment-01::before { content: "\E082"; }
+.fr-boston-1889-p29-equipment-02 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p29-equipment-02::before { content: "\E083"; }
+.fr-boston-1889-p29-equipment-03 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p29-equipment-03::before { content: "\E084"; }
+.fr-boston-1889-p29-equipment-04 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p29-equipment-04::before { content: "\E085"; }
+.fr-boston-1889-p29-equipment-05 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p29-equipment-05::before { content: "\E086"; }
+.fr-boston-1889-p29-equipment-06 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p29-equipment-06::before { content: "\E087"; }
+.fr-boston-1889-p29-equipment-07 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p29-equipment-07::before { content: "\E088"; }
+.fr-boston-1889-p29-equipment-08 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p29-equipment-08::before { content: "\E089"; }
+.fr-boston-1889-p29-equipment-09 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p29-equipment-09::before { content: "\E08A"; }
+.fr-boston-1889-p29-equipment-10 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p29-equipment-10::before { content: "\E08B"; }
+.fr-boston-1889-p29-equipment-11 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p29-equipment-11::before { content: "\E08C"; }
+.fr-boston-1889-p29-equipment-12 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p29-equipment-12::before { content: "\E08D"; }
+.fr-boston-1889-p29-equipment-13 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p29-equipment-13::before { content: "\E08E"; }
+.fr-boston-1889-p29-equipment-14 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p29-equipment-14::before { content: "\E08F"; }
+.fr-boston-1889-p29-equipment-15 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p29-equipment-15::before { content: "\E090"; }
+.fr-boston-1889-p30-equipment-01 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p30-equipment-01::before { content: "\E091"; }
+.fr-boston-1889-p30-equipment-02 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p30-equipment-02::before { content: "\E092"; }
+.fr-boston-1889-p30-equipment-03 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p30-equipment-03::before { content: "\E093"; }
+.fr-boston-1889-p30-equipment-04 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p30-equipment-04::before { content: "\E094"; }
+.fr-boston-1889-p30-equipment-05 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p30-equipment-05::before { content: "\E095"; }
+.fr-boston-1889-p30-equipment-06 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p30-equipment-06::before { content: "\E096"; }
+.fr-boston-1889-p30-equipment-07 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p30-equipment-07::before { content: "\E097"; }
+.fr-boston-1889-p31-equipment-01 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p31-equipment-01::before { content: "\E098"; }
+.fr-boston-1889-p31-equipment-02 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p31-equipment-02::before { content: "\E099"; }
+.fr-boston-1889-p31-equipment-03 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p31-equipment-03::before { content: "\E09A"; }
+.fr-boston-1889-p31-equipment-04 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p31-equipment-04::before { content: "\E09B"; }
+.fr-boston-1889-p32-equipment-01 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p32-equipment-01::before { content: "\E09C"; }
+.fr-boston-1889-p33-equipment-01 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p33-equipment-01::before { content: "\E09D"; }
+.fr-boston-1889-p33-equipment-02 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p33-equipment-02::before { content: "\E09E"; }
+.fr-boston-1889-p34-equipment-01 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p34-equipment-01::before { content: "\E09F"; }
+.fr-boston-1889-p34-equipment-02 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p34-equipment-02::before { content: "\E0A0"; }
+.fr-boston-1889-p35-equipment-01 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p35-equipment-01::before { content: "\E0A1"; }
+.fr-boston-1889-p35-equipment-02 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p35-equipment-02::before { content: "\E0A2"; }
+.fr-boston-1889-p36-equipment-01 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p36-equipment-01::before { content: "\E0A3"; }
+.fr-boston-1889-p37-equipment-01 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p37-equipment-01::before { content: "\E0A4"; }
+.fr-boston-1889-p37-equipment-02 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p37-equipment-02::before { content: "\E0A5"; }
+.fr-boston-1889-p38-equipment-01 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p38-equipment-01::before { content: "\E0A6"; }
+.fr-boston-1889-p38-equipment-02 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p38-equipment-02::before { content: "\E0A7"; }
+.fr-boston-1889-p38-equipment-03 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p38-equipment-03::before { content: "\E0A8"; }
+.fr-boston-1889-p38-equipment-04 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p38-equipment-04::before { content: "\E0A9"; }
+.fr-boston-1889-p39-equipment-01 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p39-equipment-01::before { content: "\E0AA"; }
+.fr-boston-1889-p39-equipment-02 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p39-equipment-02::before { content: "\E0AB"; }
+.fr-boston-1889-p39-equipment-03 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p39-equipment-03::before { content: "\E0AC"; }
+.fr-boston-1889-p39-equipment-04 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p39-equipment-04::before { content: "\E0AD"; }
+.fr-boston-1889-p40-equipment-01 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p40-equipment-01::before { content: "\E0AE"; }
+.fr-boston-1889-p40-equipment-02 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p40-equipment-02::before { content: "\E0AF"; }
+.fr-boston-1889-p40-equipment-03 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p40-equipment-03::before { content: "\E0B0"; }
+.fr-boston-1889-p40-equipment-04 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p40-equipment-04::before { content: "\E0B1"; }
+.fr-boston-1889-p41-equipment-01 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p41-equipment-01::before { content: "\E0B2"; }
+.fr-boston-1889-p41-equipment-02 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p41-equipment-02::before { content: "\E0B3"; }
+.fr-boston-1889-p41-equipment-03 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p41-equipment-03::before { content: "\E0B4"; }
+.fr-boston-1889-p41-equipment-04 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p41-equipment-04::before { content: "\E0B5"; }
+.fr-boston-1889-p41-equipment-05 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p41-equipment-05::before { content: "\E0B6"; }
+.fr-boston-1889-p42-equipment-01 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p42-equipment-01::before { content: "\E0B7"; }
+.fr-boston-1889-p42-equipment-02 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p42-equipment-02::before { content: "\E0B8"; }
+.fr-boston-1889-p42-equipment-03 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p42-equipment-03::before { content: "\E0B9"; }
+.fr-boston-1889-p42-equipment-04 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p42-equipment-04::before { content: "\E0BA"; }
+.fr-boston-1889-p43-equipment-01 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p43-equipment-01::before { content: "\E0BB"; }
+.fr-boston-1889-p43-equipment-02 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p43-equipment-02::before { content: "\E0BC"; }
+.fr-boston-1889-p43-equipment-03 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p43-equipment-03::before { content: "\E0BD"; }
+.fr-boston-1889-p43-equipment-04 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p43-equipment-04::before { content: "\E0BE"; }
+.fr-boston-1889-p44-equipment-01 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p44-equipment-01::before { content: "\E0BF"; }
+.fr-boston-1889-p44-equipment-02 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p44-equipment-02::before { content: "\E0C0"; }
+.fr-boston-1889-p44-equipment-03 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p44-equipment-03::before { content: "\E0C1"; }
+.fr-boston-1889-p44-equipment-04 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p44-equipment-04::before { content: "\E0C2"; }
+.fr-boston-1889-p44-equipment-05 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p44-equipment-05::before { content: "\E0C3"; }
+.fr-boston-1889-p45-equipment-01 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p45-equipment-01::before { content: "\E0C4"; }
+.fr-boston-1889-p45-equipment-02 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p45-equipment-02::before { content: "\E0C5"; }
+.fr-boston-1889-p45-equipment-03 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p45-equipment-03::before { content: "\E0C6"; }
+.fr-boston-1889-p46-equipment-01 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p46-equipment-01::before { content: "\E0C7"; }
+.fr-boston-1889-p46-equipment-02 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p46-equipment-02::before { content: "\E0C8"; }
+.fr-boston-1889-p46-equipment-03 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p46-equipment-03::before { content: "\E0C9"; }
+.fr-boston-1889-p46-equipment-04 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p46-equipment-04::before { content: "\E0CA"; }
+.fr-boston-1889-p47-equipment-01 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p47-equipment-01::before { content: "\E0CB"; }
+.fr-boston-1889-p47-equipment-02 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p47-equipment-02::before { content: "\E0CC"; }
+.fr-boston-1889-p47-equipment-03 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p47-equipment-03::before { content: "\E0CD"; }
+.fr-boston-1889-p48-equipment-01 { font-family: "Boston Printing Equipment 1889"; }
+.fr-boston-1889-p48-equipment-01::before { content: "\E0CE"; }
