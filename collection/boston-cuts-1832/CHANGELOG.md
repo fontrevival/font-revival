@@ -1,5 +1,9 @@
 # Changes
 
+## 1.004
+
+- Use clearer John Ryan Foundry impressions for 1 matching cut. The source inventory links both catalogue impressions.
+
 ## 1.003
 
 - Improve two existing cuts from clearer complete Howe 1830 impressions. Preserve their permanent IDs, codepoints and spacing, and retain the source measurements and comparison evidence.
