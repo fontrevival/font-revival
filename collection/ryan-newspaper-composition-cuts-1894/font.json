@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "id": "ryan-newspaper-composition-cuts-1894",
+  "kind": "icons",
+  "name": "Ryan Newspaper Composition Cuts 1894",
+  "style": "Regular",
+  "version": "1.000",
+  "postscript_name": "RyanNewspaperCompositionCuts1894-Regular",
+  "year": 1894,
+  "designer": "Historical designer where identified",
+  "foundry": "John Ryan Foundry, Baltimore",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "description": "Small detached illustrations used in Ryan’s early newspaper page compositions.",
+  "observed": "Complete independent impressions from the Library of Congress copy of John Ryan Foundry’s 1894 specimen. The inventory links the original leaves, crop boxes and historical settings.",
+  "reconstructed": "Outline traces of the native ink preserve cast proportions and ornamental detail. Thresholds and removal of adjacent item numerals are recorded in the source recipes.",
+  "sources": [
+    {
+      "title": "Latest and Standard Faces in Type, printed p. 25",
+      "file": "reference/ryan-1894-leaf-031.jp2",
+      "url": "https://archive.org/details/lateststandardfa00ryan/page/n31/mode/1up",
+      "rights_url": "https://archive.org/metadata/lateststandardfa00ryan",
+      "rights": "United States edition, 1894, public domain. Library of Congress copy and scan.",
+      "printed_page": 25,
+      "pdf_page": null,
+      "archive_leaf": 31,
+      "archive_member": "lateststandardfa00ryan_jp2/lateststandardfa00ryan_0031.jp2",
+      "sha256": "7b3b8e551d563d325a41c59cdce813adfbabf569ab8e9f05d407825c61a9ce76",
+      "pixels": [
+        2435,
+        4078
+      ]
+    }
+  ],
+  "icons": [
+    {
+      "id": "ryan-1894-p25-agate-railway-engine",
+      "name": "Agate No. 11. Left-facing steam locomotive",
+      "specimen_number": "Agate No. 11 composition",
+      "source_label": "Agate No. 11 composition",
+      "source_index": 0,
+      "printed_page": null,
+      "pdf_page": null,
+      "source_location": "Printed p. 25, Internet Archive leaf 31",
+      "tags": [
+        "printing",
+        "typographic ornament",
+        "newspaper"
+      ],
+      "codepoint": "E000",
+      "glyph": "uniE000",
+      "recommended_min_px": 128,
+      "multitone_layers": [
+        {
+          "glyph": "uniE000.primary",
+          "role": "primary",
+          "opacity": 1
+        },
+        {
+          "glyph": "uniE000.secondary",
+          "role": "secondary",
+          "opacity": 0.55
+        },
+        {
+          "glyph": "uniE000.tertiary",
+          "role": "tertiary",
+          "opacity": 0.25
+        }
+      ]
+    },
+    {
+      "id": "ryan-1894-p25-agate-passenger-carriage",
+      "name": "Agate No. 11. Clerestory passenger carriage on two four-wheel bogies",
+      "specimen_number": "Agate No. 11 composition",
+      "source_label": "Agate No. 11 composition",
+      "source_index": 0,
+      "printed_page": null,
+      "pdf_page": null,
+      "source_location": "Printed p. 25, Internet Archive leaf 31",
+      "tags": [
+        "printing",
+        "typographic ornament",
+        "newspaper"
+      ],
+      "codepoint": "E001",
+      "glyph": "uniE001",
+      "recommended_min_px": 128,
+      "multitone_layers": [
+        {
+          "glyph": "uniE001.primary",
+          "role": "primary",
+          "opacity": 1
+        },
+        {
+          "glyph": "uniE001.secondary",
+          "role": "secondary",
+          "opacity": 0.55
+        },
+        {
+          "glyph": "uniE001.tertiary",
+          "role": "tertiary",
+          "opacity": 0.25
+        }
+      ]
+    }
+  ],
+  "sample_text": " ",
+  "font_export_glyphs": "encoded",
+  "cff_charstring_chunk_bytes": 48000,
+  "compact_svg_paths": true,
+  "sprite_max_bytes": 8000000,
+  "web_bundle_max_bytes": 95000000,
+  "proof_source_image": {
+    "max_pixels": 920,
+    "jpeg_quality": 94
+  },
+  "proof_tone_image": {
+    "max_pixels": 490,
+    "jpeg_quality": 91
+  },
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Potrace 1.16",
+      "FontTools",
+      "Pillow"
+    ],
+    "notes": "The PDF shows each original crop beside the final outline."
+  }
+}

@@ -1,0 +1,5 @@
+# Changes
+
+## 1.000
+
+- Revive 35 designs shown in John Ryan’s 1894 specimen.
