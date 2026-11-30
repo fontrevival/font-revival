@@ -26,6 +26,7 @@ DOWNLOAD_BASE = 'https://raw.githubusercontent.com/fontrevival/font-revival/main
 CSS_URL = re.compile(r'url\(\s*[\'"]?([^\s\)\'"]+)[\'"]?\s*\)')
 DETAIL_SVG = re.compile(r'(<svg\b[^>]*\bdata-icon-format="(multitone|monochrome)"[^>]*>)(.*?)(</svg>)', re.S)
 PACKED_SVG_SCRIPT = re.compile(r'<script\b[^>]*\bdata-packed-svg[^>]*>.*?</script>', re.S)
+DETAIL_STYLE = re.compile(rb'<style>(.*?)</style>', re.S)
 PACKING_VERSION = hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
 
 
@@ -41,7 +42,8 @@ def pack_detail_artwork(content, helper_url, minimum=8_192):
     def replace(match):
         nonlocal packed
         opening, kind, artwork, closing = match.groups()
-        if len(artwork.encode()) < minimum:
+        art_bytes = artwork.encode()
+        if len(art_bytes) < minimum:
             return match.group()
         prefix = 'multitone/' if kind == 'multitone' else ''
         download = re.search(r'<a download href="([^"]+/svg/' + prefix + r'[^/"<>]+\.svg)">', content)
@@ -51,13 +53,15 @@ def pack_detail_artwork(content, helper_url, minimum=8_192):
         x, y, width, height = viewbox.group(1).split()
         # Replace markup characters with symbols outside the Base85 alphabet.
         # This protects the payload from closing tags and SVG entity parsing.
-        payload = base64.b85encode(gzip.compress(artwork.encode(), compresslevel=6, mtime=0))
+        # Reserve the more expensive compression pass for dense artwork.
+        level = 9 if len(art_bytes) >= 262_144 else 6
+        payload = base64.b85encode(gzip.compress(art_bytes, compresslevel=level, mtime=0))
         payload = payload.decode('ascii').translate(str.maketrans('<>&', '[].'))
         fallback = (f'<image data-fallback-href="{download.group(1)}" x="{x}" y="{y}" '
                     f'width="{width}" height="{height}"/>')
         data = (fallback + '<script type="application/octet-stream" data-packed-encoding="base85" data-packed-svg>'
                 + payload + '</script>')
-        if len(data.encode()) >= len(artwork.encode()):
+        if len(data.encode()) >= len(art_bytes):
             return match.group()
         packed = True
         return opening + data + closing
@@ -209,6 +213,44 @@ def local_path(root, origin, url, tracked=None):
     return target
 
 
+def share_detail_styles(output, written):
+    """Store the repeated detail-page CSS once per distinct style.
+
+    The stylesheet stays beside the pages so its relative asset URLs resolve
+    exactly as they did inline. Dependencies were already collected from the
+    inline CSS, including when the staged HTML came from the cache.
+    """
+    styles = set()
+    for name in sorted(written):
+        if name.parent != Path('icons') or name.suffix != '.html':
+            continue
+        file = output / name
+        head, end, rest = file.read_bytes().partition(b'</head>')
+        if not end:
+            continue
+
+        def replace(match):
+            css = match[1]
+            if len(css) < 4_096:
+                return match[0]
+            # Document-relative fragments and query URLs must retain their
+            # original base document when the stylesheet moves.
+            if any(url.startswith(('#', '?')) for url in CSS_URL.findall(css.decode())):
+                return match[0]
+            asset = name.with_name('_detail-' + hashlib.sha256(css).hexdigest() + '.css')
+            if asset in written:
+                raise ValueError(f'Gallery style filename already exists: {asset}')
+            if asset not in styles:
+                (output / asset).write_bytes(css)
+                styles.add(asset)
+            return b'<link rel="stylesheet" href="' + asset.name.encode('ascii') + b'">'
+
+        shared = DETAIL_STYLE.sub(replace, head)
+        if shared != head:
+            file.write_bytes(shared + end + rest)
+    return styles
+
+
 def assemble(root, output, download_base=DOWNLOAD_BASE, cache=None, git_source=False):
     root, output = root.resolve(), output.resolve()
     output.mkdir(parents=True, exist_ok=True)
@@ -253,6 +295,7 @@ def assemble(root, output, download_base=DOWNLOAD_BASE, cache=None, git_source=F
                 save_staged(root, output, file, cache, key, references, dependencies)
             pending.extend(dependencies)
             written.add(relative)
+    written.update(share_detail_styles(output, written))
     total = sum((output / name).stat().st_size for name in written)
     if total > 1_000_000_000:
         raise ValueError(f'Published site exceeds 1 GB: {total:,} bytes')

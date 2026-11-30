@@ -257,7 +257,7 @@ class PublicSiteTests(unittest.TestCase):
                 site.assemble(root, output)
 
     def test_published_artwork_round_trips_without_changing_paths_or_accessibility(self):
-        artwork = '<path class="fr-primary" transform="scale(1 -1)" d="' + 'M0 0L123.015625 456.984375Z' * 5000 + '"/>'
+        artwork = '<path class="fr-primary" transform="scale(1 -1)" d="' + 'M0 0L123.015625 456.984375Z' * 12000 + '"/>'
         original = ('<body><svg data-icon-format="multitone" aria-label="Historical &amp; new" '
                     'viewBox="0 -1900 2048 2048">' + artwork + '</svg>'
                     '<a download href="../collection/cuts/svg/multitone/example.svg">SVG</a></body>')
@@ -299,6 +299,46 @@ class PublicSiteTests(unittest.TestCase):
             self.assertIn('<image data-fallback-href="https://example.test/repository/collection/cuts/svg/example.svg"', public)
             self.assertIn('data-packed-svg>', public)
             self.assertFalse((output / 'collection/cuts/svg/example.svg').exists())
+
+    def test_detail_styles_are_shared_with_relative_dependencies_and_cached_pages(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp) / 'repository'
+            output = Path(temp) / 'published'
+            restored = Path(temp) / 'restored'
+            cache = Path(temp) / 'cache'
+            css = '\n.icon{background:url("../site/decor.svg")}' + '\n.icon{color:#202020}' * 240
+            page = '<head><style>' + css + '</style></head><body><svg aria-label="Design"/></body>'
+            files = {'index.html': '<a href="icons.html">Icons</a>',
+                     'icons.html': '<a href="icons/one.html">One</a><a href="icons/two.html">Two</a>',
+                     'icons/one.html': page, 'icons/two.html': page.replace('Design', 'Another design'),
+                     'site/decor.svg': '<svg/>', 'catalog.json': '{}', 'icons.json': '{}', **LICENSE_FIXTURE}
+            for name, content in files.items():
+                path = root / name
+                path.parent.mkdir(parents=True, exist_ok=True)
+                path.write_text(content)
+            first = site.assemble(root, output, cache=cache)
+            second = site.assemble(root, restored, cache=cache)
+            self.assertEqual(first, second)
+            for destination in (output, restored):
+                styles = list((destination / 'icons').glob('_detail-*.css'))
+                self.assertEqual(len(styles), 1)
+                self.assertEqual(styles[0].read_text(), css)
+                self.assertEqual((destination / 'site/decor.svg').read_text(), '<svg/>')
+                for name in ('one', 'two'):
+                    html = (destination / 'icons' / (name + '.html')).read_text()
+                    self.assertIn('<link rel="stylesheet" href="' + styles[0].name + '">', html)
+                    self.assertNotIn('<style>', html)
+            self.assertEqual((root / 'icons/one.html').read_text(), page)
+
+    def test_document_fragment_style_stays_inline(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            page = root / 'icons' / 'example.html'
+            page.parent.mkdir()
+            html = '<head><style>.icon{filter:url(#wash)}' + '.other{color:black}' * 220 + '</style></head>'
+            page.write_text(html)
+            self.assertEqual(site.share_detail_styles(root, {Path('icons/example.html')}), set())
+            self.assertEqual(page.read_text(), html)
 
     def test_download_artwork_and_comparison_images_do_not_duplicate_the_gallery(self):
         with tempfile.TemporaryDirectory() as temp:
