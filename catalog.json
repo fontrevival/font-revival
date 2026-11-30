@@ -700,6 +700,44 @@
     },
     {
       "schema_version": 1,
+      "id": "brevet-1887",
+      "kind": "typeface",
+      "name": "Brevet 1887",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "Brevet1887-Regular",
+      "year": 1887,
+      "designer": "Ernst Lauschke",
+      "foundry": "Barnhart Bros. & Spindler",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "description": "Ernst Lauschke’s historical Brevet design.",
+      "observed": "The patent shows the complete two alphabets, figures and punctuation. It also includes alternate m and n. The larger Pony lettering confirms the angled interior rules and curved descending terminals.",
+      "reconstructed": "The patent impressions supply the shapes and relative heights. Row alignment removes the slight scan angle. Intercharacter spacing follows the measured shapes.",
+      "sources": [
+        {
+          "file": "reference/patent-specimen.png",
+          "title": "Ernst Lauschke, US design patent D17,698, September 6, 1887, p. 1",
+          "url": "https://patents.google.com/patent/USD17698S/en",
+          "rights": "United States federal patent publication, 1887. Public domain.",
+          "rights_url": "https://patents.google.com/patent/USD17698S/en"
+        },
+        {
+          "file": "reference/pony-specimen.png",
+          "title": "Barnhart Bros. & Spindler, Pony Specimen Book and Price List (1893–94), printed p. 183",
+          "url": "https://books.google.com/books?id=WQdQAAAAYAAJ&pg=PA183",
+          "rights": "1893–94 United States publication, public domain by age. New York Public Library copy digitized by Google.",
+          "rights_url": "https://hdl.handle.net/2027/nyp.33433006348530"
+        }
+      ],
+      "character_set": " !$&',-.0123456789:;?ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz’",
+      "sample_text": "Dew Drops & Sunny Morn",
+      "character_set_notes": "Complete original letters and figures with the punctuation seen in the patent. The inventory records optional historical sorts.",
+      "characters": 74,
+      "glyphs": 76
+    },
+    {
+      "schema_version": 1,
       "id": "bruce-fatface-1828",
       "name": "Bruce Fatface 1828",
       "style": "Regular",
@@ -2486,6 +2524,54 @@
     },
     {
       "schema_version": 1,
+      "id": "huron-1889",
+      "name": "Huron 1889",
+      "style": "Regular",
+      "year": 1889,
+      "version": "1.000",
+      "postscript_name": "Huron1889-Regular",
+      "designer": "Ernst Lauschke",
+      "foundry": "Barnhart Brothers & Spindler",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "license": "MIT OR OFL-1.1",
+      "sample_text": "Fine Printing Inks",
+      "description": "A wide display roman with curved terminals, curled bowls and long diagonal tails.",
+      "observed": "Complete historical capitals, lowercase, figures and punctuation from patent D18,970 and matching Huron impressions on Pony p. 278.",
+      "reconstructed": "The visible shapes follow historical impressions. The digital word space and straight apostrophe alias supplement those direct source forms.",
+      "character_set": " !$&,-.0123456789:;?ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz’'",
+      "character_set_notes": "Complete bicameral alphabet, ten figures, and directly witnessed punctuation. An apostrophe alias shares the historical shape.",
+      "sources": [
+        {
+          "title": "Ernst Lauschke, US design patent D18,970, original type impression (March 19, 1889)",
+          "file": "reference/patent-D018970.pdf",
+          "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D018970",
+          "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D018970",
+          "rights": "Federal United States patent publication, 1889. Public domain. Native extracted image retained.",
+          "sha256": "cd5924daf5c24b580e5d61b1f60baec043be04bd1c747851f875c8820b7bc12a"
+        },
+        {
+          "title": "Pony Specimen Book and Price List (1893–1894), Huron Series, printed p. 278",
+          "file": "reference/pony-p278.png",
+          "url": "https://books.google.com.au/books?id=WQdQAAAAYAAJ&focus=viewport&pg=PA278",
+          "rights_url": "https://catalog.hathitrust.org/Record/008609009",
+          "rights": "Nineteenth-century United States publication in the public domain. New York Public Library copy digitized by Google Books.",
+          "sha256": "553d3210e86fe2b7793393d6cdb4dd3dbf1c34df53cf20cd9424cbf39083766b"
+        }
+      ],
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "FontTools",
+          "Pillow"
+        ],
+        "notes": "Recorded single-glyph crops use the original historical source and five commercial glyph replacements."
+      },
+      "characters": 74,
+      "glyphs": 74
+    },
+    {
+      "schema_version": 1,
       "id": "jagged-1888",
       "name": "Jagged 1888",
       "style": "Regular",
@@ -3544,6 +3630,44 @@
       "copyright": "Copyright (c) 2026 Harold Lehmann",
       "characters": 104,
       "glyphs": 104
+    },
+    {
+      "schema_version": 1,
+      "id": "spenser-1887",
+      "kind": "typeface",
+      "name": "Spenser 1887",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "Spenser1887-Regular",
+      "year": 1887,
+      "designer": "Ernst Lauschke",
+      "foundry": "Barnhart Bros. & Spindler",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "description": "Ernst Lauschke’s historical Spenser design.",
+      "observed": "The patent identifies uppercase, figures, punctuation and ornaments. The Pony p. 234 validates the matching commercial face. Lowercase keystrokes access the historical uppercase drawings.",
+      "reconstructed": "The patent impressions supply the shapes and relative heights. Row alignment removes the slight scan angle. Intercharacter spacing follows the measured shapes.",
+      "sources": [
+        {
+          "file": "reference/patent-specimen.png",
+          "title": "Ernst Lauschke, US design patent D17,699, September 6, 1887, p. 1",
+          "url": "https://patents.google.com/patent/USD17699S/en",
+          "rights": "United States federal patent publication, 1887. Public domain.",
+          "rights_url": "https://patents.google.com/patent/USD17699S/en"
+        },
+        {
+          "file": "reference/pony-specimen.png",
+          "title": "Barnhart Bros. & Spindler, Pony Specimen Book and Price List (1893–94), printed p. 234",
+          "url": "https://books.google.com/books?id=WQdQAAAAYAAJ&pg=PA234",
+          "rights": "1893–94 United States publication, public domain by age. New York Public Library copy digitized by Google.",
+          "rights_url": "https://hdl.handle.net/2027/nyp.33433006348530"
+        }
+      ],
+      "character_set": " !$&',-.0123456789:;?ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz’",
+      "sample_text": "SPENSER SERIES & 1887",
+      "character_set_notes": "Complete original letters and figures with the punctuation seen in the patent. The inventory records optional historical sorts.",
+      "characters": 74,
+      "glyphs": 48
     },
     {
       "schema_version": 1,

@@ -121,6 +121,18 @@
     },
     "central-boston-display-ornaments-1892": {
       "type": "ornaments"
+    },
+    "pony-brownies-1893": {
+      "type": "cuts"
+    },
+    "pony-newspaper-headings-1893": {
+      "type": "symbols"
+    },
+    "pony-modern-corners-1893": {
+      "type": "ornaments"
+    },
+    "pony-wood-borders-1893": {
+      "type": "ornaments"
     }
   },
   "sections": [
@@ -4335,6 +4347,42 @@
         "boston-1889-p261-k-34",
         "boston-1889-p261-k-35"
       ]
+    },
+    {
+      "id": "pony-brownies",
+      "label": "Brownies",
+      "historical_heading": "Brownies, printed p. 353",
+      "collection": "pony-brownies-1893",
+      "pdf_pages": [
+        null
+      ]
+    },
+    {
+      "id": "pony-newspaper-mastheads",
+      "label": "Pony newspaper mastheads",
+      "historical_heading": "Newspaper Headings",
+      "collection": "pony-newspaper-headings-1893",
+      "pdf_pages": [
+        null
+      ]
+    },
+    {
+      "id": "pony-modern-corners",
+      "label": "Pony Modern Corners",
+      "historical_heading": "Modern Corners, printed p. 334",
+      "collection": "pony-modern-corners-1893",
+      "pdf_pages": [
+        null
+      ]
+    },
+    {
+      "id": "pony-wood-borders",
+      "label": "Pony wood borders",
+      "historical_heading": "Wood Rules and Borders, printed pp. 397–398",
+      "collection": "pony-wood-borders-1893",
+      "pdf_pages": [
+        null
+      ]
     }
   ],
   "categories": [
@@ -6136,6 +6184,16 @@
           "sections": [
             "central-border-plates"
           ]
+        },
+        {
+          "sections": [
+            "pony-modern-corners"
+          ]
+        },
+        {
+          "sections": [
+            "pony-wood-borders"
+          ]
         }
       ]
     },
@@ -6409,6 +6467,11 @@
           "sections": [
             "central-printer-imprints",
             "central-copper-alloy-scripts"
+          ]
+        },
+        {
+          "sections": [
+            "pony-newspaper-mastheads"
           ]
         }
       ]
@@ -7293,6 +7356,50 @@
           "tags_any": [
             "month",
             "calendar"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pony-brownies",
+      "label": "Brownies",
+      "selectors": [
+        {
+          "sections": [
+            "pony-brownies"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pony-newspaper-mastheads",
+      "label": "Pony newspaper mastheads",
+      "selectors": [
+        {
+          "sections": [
+            "pony-newspaper-mastheads"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pony-modern-corners",
+      "label": "Pony Modern Corners",
+      "selectors": [
+        {
+          "sections": [
+            "pony-modern-corners"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pony-wood-borders",
+      "label": "Pony wood borders",
+      "selectors": [
+        {
+          "sections": [
+            "pony-wood-borders"
           ]
         }
       ]
