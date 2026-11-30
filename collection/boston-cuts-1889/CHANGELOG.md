@@ -1,5 +1,9 @@
 # Changes
 
+## 1.009
+
+- Use clearer John Ryan Foundry impressions for 24 matching cuts. The source inventory links both catalogue impressions.
+
 ## 1.008
 
 - Recover the straight stem of the round signal marker from the larger Central/Boston impression.

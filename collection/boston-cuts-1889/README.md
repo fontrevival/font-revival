@@ -4,7 +4,7 @@ Historical ornaments, pictorial cuts, decorated initials and symbols from the Bo
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**478 icon(s) · Version 1.008 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**478 icon(s) · Version 1.009 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/BostonCuts1889-Regular.otf) · [TTF](fonts/BostonCuts1889-Regular.ttf) · [WOFF2](web/BostonCuts1889-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -116,6 +116,10 @@ The fonts and editable font source data are available under your choice of the [
 - [Specimen of printing types, V. Figgins (1834), Masonic emblems, unpaginated PDF page 215, archive leaf 215](https://archive.org/details/b2874231x/page/n215/mode/1up) — 1834 British publication, public domain by age. Wellcome Library archive record: Public Domain Mark 1.0. [Rights basis](https://archive.org/details/b2874231x).
 - [Lindsay Type Foundry specimen (1890), Newspaper Cuts, unnumbered PDF p. 207](https://archive.org/details/specimenofprinti00lind/page/n207/mode/1up) — 1890 United States publication, public domain by age. Library of Congress original scan. [Rights basis](https://archive.org/metadata/specimenofprinti00lind).
 - [Popular Designs for Artistic Printers (1892), New Signal Service Signs, unnumbered PDF p. 155](https://babel.hathitrust.org/cgi/pt?id=mdp.39015063770823&seq=155) — 1892 United States publication in the public domain. University of Michigan copy digitized by Google via HathiTrust. [Rights basis](https://hdl.handle.net/2027/mdp.39015063770823).
+- [John Ryan Foundry, Latest and Standard Faces in Type (1894), Newspaper Cuts, printed p. 385, archive leaf 291](https://archive.org/details/lateststandardfa00ryan/page/n291/mode/1up) — United States publication of 1894, public domain by age. Library of Congress copy digitized for Internet Archive. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
+- [John Ryan Foundry, Latest and Standard Faces in Type (1894), Newspaper Cuts, printed p. 386, archive leaf 292](https://archive.org/details/lateststandardfa00ryan/page/n292/mode/1up) — United States publication of 1894, public domain by age. Library of Congress copy digitized for Internet Archive. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
+- [John Ryan Foundry, Latest and Standard Faces in Type (1894), Newspaper Cuts, printed p. 387, archive leaf 293](https://archive.org/details/lateststandardfa00ryan/page/n293/mode/1up) — United States publication of 1894, public domain by age. Library of Congress copy digitized for Internet Archive. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
+- [John Ryan Foundry, Latest and Standard Faces in Type (1894), Newspaper Cuts, printed p. 388, archive leaf 294](https://archive.org/details/lateststandardfa00ryan/page/n294/mode/1up) — United States publication of 1894, public domain by age. Library of Congress copy digitized for Internet Archive. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and
