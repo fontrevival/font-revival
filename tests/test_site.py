@@ -263,7 +263,9 @@ class PublicSiteTests(unittest.TestCase):
                     '<a download href="../collection/cuts/svg/multitone/example.svg">SVG</a></body>')
         packed = site.pack_detail_artwork(original, '../site/unpack-art.js')
         payload = re.search(r'data-packed-svg>([^<]+)</script>', packed).group(1)
-        self.assertEqual(gzip.decompress(base64.b64decode(payload)).decode(), artwork)
+        self.assertIn('data-packed-encoding="base85"', packed)
+        self.assertNotRegex(payload, r'[<>&]')
+        self.assertEqual(gzip.decompress(base64.b85decode(payload.translate(str.maketrans('[].', '<>&')))).decode(), artwork)
         self.assertLess(len(packed), len(original) // 2)
         self.assertIn('aria-label="Historical &amp; new"', packed)
         self.assertIn('x="0" y="-1900" width="2048" height="2048"', packed)
@@ -279,9 +281,10 @@ class PublicSiteTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp) / 'repository'; root.mkdir()
             output = Path(temp) / 'published'
-            artwork = '<path d="' + 'M0 0H10V10Z' * 10000 + '"/>'
+            artwork = '<path d="' + 'M0 0H10V10Z' * 2000 + '"/>'
             page = ('<body><svg data-icon-format="monochrome" viewBox="0 -1900 2048 2048">' + artwork +
-                    '</svg><a download href="../collection/cuts/svg/example.svg">SVG</a></body>')
+                    '</svg><a download href="../collection/cuts/svg/example.svg">SVG</a>'
+                    '<script type="application/octet-stream" data-packed-svg>url(encoded-bytes)</script></body>')
             files = {'index.html': '<a href="icons.html">Icons</a>',
                      'icons.html': '<a href="icons/example.html">Example</a>',
                      'icons/example.html': page, 'site/unpack-art.js': 'unpack',

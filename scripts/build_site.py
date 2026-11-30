@@ -25,10 +25,11 @@ SITE_BASE = 'https://font-revival.com/'
 DOWNLOAD_BASE = 'https://raw.githubusercontent.com/fontrevival/font-revival/main/'
 CSS_URL = re.compile(r'url\(\s*[\'"]?([^\s\)\'"]+)[\'"]?\s*\)')
 DETAIL_SVG = re.compile(r'(<svg\b[^>]*\bdata-icon-format="(multitone|monochrome)"[^>]*>)(.*?)(</svg>)', re.S)
+PACKED_SVG_SCRIPT = re.compile(r'<script\b[^>]*\bdata-packed-svg[^>]*>.*?</script>', re.S)
 PACKING_VERSION = hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
 
 
-def pack_detail_artwork(content, helper_url, minimum=100_000):
+def pack_detail_artwork(content, helper_url, minimum=8_192):
     """Losslessly pack large preview paths in the published HTML only.
 
     The ordinary SVG download is also a visible fallback. The browser restores
@@ -48,13 +49,18 @@ def pack_detail_artwork(content, helper_url, minimum=100_000):
         if not download or not viewbox:
             return match.group()
         x, y, width, height = viewbox.group(1).split()
-        payload = base64.b64encode(gzip.compress(artwork.encode(), compresslevel=6, mtime=0)).decode('ascii')
-        if len(payload) >= len(artwork):
-            return match.group()
-        packed = True
+        # Replace markup characters with symbols outside the Base85 alphabet.
+        # This protects the payload from closing tags and SVG entity parsing.
+        payload = base64.b85encode(gzip.compress(artwork.encode(), compresslevel=6, mtime=0))
+        payload = payload.decode('ascii').translate(str.maketrans('<>&', '[].'))
         fallback = (f'<image data-fallback-href="{download.group(1)}" x="{x}" y="{y}" '
                     f'width="{width}" height="{height}"/>')
-        return opening + fallback + '<script type="application/octet-stream" data-packed-svg>' + payload + '</script>' + closing
+        data = (fallback + '<script type="application/octet-stream" data-packed-encoding="base85" data-packed-svg>'
+                + payload + '</script>')
+        if len(data.encode()) >= len(artwork.encode()):
+            return match.group()
+        packed = True
+        return opening + data + closing
 
     content = DETAIL_SVG.sub(replace, content)
     if packed:
@@ -272,7 +278,8 @@ def stage_file(root, output, file, pending, download_base, cache, tracked):
             helper = os.path.relpath(root / 'site/unpack-art.js', file.parent)
             # The outer staged-file cache also stores the packed artwork.
             content = pack_detail_artwork(content, Path(helper).as_posix())
-        references = set(CSS_URL.findall(content))
+        # Encoded artwork can contain text that looks like a CSS url().
+        references = set(CSS_URL.findall(PACKED_SVG_SCRIPT.sub('', content)))
         downloads, comparisons, inline = set(), set(), set(references)
         if file.suffix == '.html':
             parser = References(); parser.feed(content)
