@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "native_measurements": [
+    {
+      "text": "ABCDEFGHIJKLMNOPQRSTUVWXYZÆŒ&",
+      "native_row_box": [
+        222,
+        7845,
+        4164,
+        8083
+      ],
+      "file": "reference/central-boston-1892-leaf-27.jp2",
+      "baseline_native_pixels": 8016.0,
+      "normal_cap_native_pixels": 121.0,
+      "reading": "literal uppercase"
+    },
+    {
+      "text": "abcdefghijklmnopqrstuvwxyzæœ",
+      "native_row_box": [
+        871,
+        7584,
+        3531,
+        7838
+      ],
+      "file": "reference/central-boston-1892-leaf-27.jp2",
+      "baseline_native_pixels": 7775.0,
+      "normal_cap_native_pixels": 121.0,
+      "reading": "literal lowercase"
+    },
+    {
+      "text": "1234567890",
+      "native_row_box": [
+        1402,
+        3282,
+        1770,
+        3370
+      ],
+      "file": "reference/atf-deskbook-1898-leaf-123.jp2",
+      "baseline_native_pixels": 3340,
+      "normal_cap_native_pixels": 51,
+      "reading": "right old-style figure row"
+    }
+  ]
+}

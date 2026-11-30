@@ -1090,6 +1090,53 @@
     },
     {
       "schema_version": 1,
+      "id": "cushing-monotone-no2-1892",
+      "name": "Cushing Monotone No. 2 1892",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "CushingMonotoneNo2-1892-Regular",
+      "year": 1892,
+      "designer": "Unidentified in the consulted specimens",
+      "foundry": "Central Type Foundry, St. Louis",
+      "description": "An even-stroked book Roman with bracketed serifs and old-style figures.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "sample_text": "Proem to Eliot’s Romola",
+      "observed": "Both complete alphabets and the fused Æ, Œ, æ and œ, ampersand and eight punctuation signs come from the original 1892 titled showing. All ten old-style figures trace to the matching 10-point No. 2 in the ATF Dickinson specimen.",
+      "reconstructed": "Proportional advances and line metrics register the traced impressions. The ASCII apostrophe uses the observed right apostrophe drawing.",
+      "sources": [
+        {
+          "title": "Popular Designs for Artistic Printers, Central and Boston Type Foundries (1892), Cushing Monotone No. 2, archive leaf 27",
+          "url": "https://archive.org/details/CentralBoston1892Specimen/page/n27/mode/1up",
+          "file": "reference/central-boston-1892-leaf-27.jp2",
+          "rights": "1892 United States publication, public domain by age. The archived JP2 member is retained unchanged.",
+          "rights_url": "https://archive.org/metadata/CentralBoston1892Specimen"
+        },
+        {
+          "title": "Desk Book of Printing Types, Dickinson branch, American Type Founders Company (1898), Cushing Monotone No. 2, printed p. 101, archive leaf 123",
+          "url": "https://archive.org/details/deskbookofprinti00amer/page/n123/mode/1up",
+          "file": "reference/atf-deskbook-1898-leaf-123.jp2",
+          "rights": "1898 United States publication, public domain by age. The archived JP2 member is retained unchanged.",
+          "rights_url": "https://archive.org/metadata/deskbookofprinti00amer"
+        }
+      ],
+      "character_style": "mixed-case",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZÆŒ&abcdefghijklmnopqrstuvwxyzæœ1234567890’.,;-‘“”'",
+      "character_set_notes": "The character set includes supported alphabets, all ten figures, the connected historic letterforms and punctuation from the source prose.",
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "Pillow 12.3.0",
+          "fontTools 4.64.0"
+        ],
+        "notes": "Source roles, shape identity and registration are documented in source/METHOD.md."
+      },
+      "characters": 77,
+      "glyphs": 77
+    },
+    {
+      "schema_version": 1,
       "id": "de-vinne-1897",
       "name": "De Vinne",
       "style": "Regular",

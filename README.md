@@ -108,6 +108,7 @@ open bowls, and looping terminals. Lowercase input uses capitals.
 | [Almah 1890](collection/almah-1890/) | Brehmer’s ornamental mixed-case display with the full witnessed alphabets and figures. | [OTF](collection/almah-1890/fonts/Almah1890-Regular.otf) · [TTF](collection/almah-1890/fonts/Almah1890-Regular.ttf) · [Preview](collection/almah-1890/specimens/preview.png) · [PDF](collection/almah-1890/specimens/specimen.pdf) |
 | [Lindsay Old Style No. 2 1890](collection/lindsay-old-style-no2-1890/) | Historical old-style Roman with full matching small capitals and old-style figures. | [OTF](collection/lindsay-old-style-no2-1890/fonts/LindsayOldStyleNo2-1890-Regular.otf) · [TTF](collection/lindsay-old-style-no2-1890/fonts/LindsayOldStyleNo2-1890-Regular.ttf) · [Preview](collection/lindsay-old-style-no2-1890/specimens/preview.png) · [PDF](collection/lindsay-old-style-no2-1890/specimens/specimen.pdf) |
 | [Lindsay German No. 1](collection/lindsay-german-no-1/) | German Fraktur with the ordinary and accented letters, figures and historical ligatures. | [OTF](collection/lindsay-german-no-1/fonts/LindsayGermanNo1-Regular.otf) · [TTF](collection/lindsay-german-no-1/fonts/LindsayGermanNo1-Regular.ttf) · [Preview](collection/lindsay-german-no-1/specimens/preview.png) · [PDF](collection/lindsay-german-no-1/specimens/specimen.pdf) |
+| [Cushing Monotone No. 2 1892](collection/cushing-monotone-no2-1892/) | Light slab-serif display with old-style figures and the original fused capital pairs. | [OTF](collection/cushing-monotone-no2-1892/fonts/CushingMonotoneNo2-1892-Regular.otf) · [TTF](collection/cushing-monotone-no2-1892/fonts/CushingMonotoneNo2-1892-Regular.ttf) · [Preview](collection/cushing-monotone-no2-1892/specimens/preview.png) · [PDF](collection/cushing-monotone-no2-1892/specimens/specimen.pdf) |
 | [Latin Condensed 1889](collection/latin-condensed-1889/) | Condensed Roman with wedge serifs and a descending curled Q. | [OTF](collection/latin-condensed-1889/fonts/LatinCondensed1889-Regular.otf) · [TTF](collection/latin-condensed-1889/fonts/LatinCondensed1889-Regular.ttf) · [Preview](collection/latin-condensed-1889/specimens/preview.png) · [PDF](collection/latin-condensed-1889/specimens/specimen.pdf) |
 | [Boston Gothic No. 10 1889](collection/boston-gothic-no10-1889/) | Light geometric capitals with original curled and plain cuts. | [OTF](collection/boston-gothic-no10-1889/fonts/BostonGothicNo101889-Regular.otf) · [TTF](collection/boston-gothic-no10-1889/fonts/BostonGothicNo101889-Regular.ttf) · [Preview](collection/boston-gothic-no10-1889/specimens/preview.png) · [PDF](collection/boston-gothic-no10-1889/specimens/specimen.pdf) |
 | [Geometric Antique 1883](collection/geometric-antique-1883/) | Square slab serifs, angular counters and original sorts attributed to James A. St. John. | [OTF](collection/geometric-antique-1883/fonts/GeometricAntique1883-Regular.otf) · [TTF](collection/geometric-antique-1883/fonts/GeometricAntique1883-Regular.ttf) · [Preview](collection/geometric-antique-1883/specimens/preview.png) · [PDF](collection/geometric-antique-1883/specimens/specimen.pdf) |
@@ -137,7 +138,7 @@ designs retain their documented historical lowercase and inferred companions.
 
 ## Ornaments and cuts
 
-The icon collection contains **7,263 designs across 34 collections**, delivered
+The icon collection contains **7,304 designs across 37 collections**, delivered
 as SVGs, sprites, desktop fonts and CSS webfonts. Collections with recorded tonal
 separation also include three-tone SVGs and transparent PNGs. The
 **Father Christmas, No. 4202** cut retains its engraving, proportions and character
@@ -166,6 +167,9 @@ specimen section; open an icon for previews, downloads and HTML examples.
 | [Lindsay Ornaments 1890](collection/lindsay-ornaments-1890/) | 30 | [Downloads](collection/lindsay-ornaments-1890/README.md) |
 | [Lindsay Brass Dashes 1890](collection/lindsay-brass-dashes-1890/) | 7 | [Downloads](collection/lindsay-brass-dashes-1890/README.md) |
 | [Lindsay Display Ornaments 1890](collection/lindsay-display-ornaments-1890/) | 14 | [Downloads](collection/lindsay-display-ornaments-1890/README.md) |
+| [Central/Boston Printer Imprints 1892](collection/central-boston-imprints-1892/) | 14 | [Downloads](collection/central-boston-imprints-1892/README.md) |
+| [Central/Boston Ornaments 1892](collection/central-boston-ornaments-1892/) | 22 | [Downloads](collection/central-boston-ornaments-1892/README.md) |
+| [Central Eccentric Ornaments 1892](collection/central-eccentric-ornaments-1892/) | 5 | [Downloads](collection/central-eccentric-ornaments-1892/README.md) |
 | [Boston Mailing Logotypes 1889](collection/boston-mailing-logotypes-1889/) | 24 | [Downloads](collection/boston-mailing-logotypes-1889/README.md) |
 | [Boston Printing Equipment 1889](collection/boston-printing-equipment-1889/) | 207 | [ZIP parts](collection/boston-printing-equipment-1889/README.md#web-bundle-parts) |
 | [Boston Foundry Engravings 1889](collection/boston-foundry-engravings-1889/) | 2 | [Downloads](collection/boston-foundry-engravings-1889/README.md) |
