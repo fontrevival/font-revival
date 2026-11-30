@@ -118,6 +118,9 @@
     },
     "central-eccentric-ornaments-1892": {
       "type": "ornaments"
+    },
+    "central-boston-display-ornaments-1892": {
+      "type": "ornaments"
     }
   },
   "sections": [
@@ -4261,6 +4264,7 @@
       "historical_heading": "Central Type Foundry Borders",
       "collection": "central-boston-ornaments-1892",
       "pdf_pages": [
+        162,
         163,
         164,
         165
@@ -4273,6 +4277,63 @@
       "collection": "central-eccentric-ornaments-1892",
       "pdf_pages": [
         126
+      ]
+    },
+    {
+      "id": "central-series-e",
+      "label": "Word Ornaments Series E",
+      "historical_heading": "Word Ornaments Series E",
+      "collection": "central-boston-ornaments-1892",
+      "pdf_pages": [
+        160
+      ]
+    },
+    {
+      "id": "central-copper-alloy-scripts",
+      "label": "Copper Alloy scripts",
+      "historical_heading": "Copper Alloy foundry header",
+      "collection": "central-boston-display-ornaments-1892",
+      "pdf_pages": [
+        59,
+        60
+      ]
+    },
+    {
+      "id": "central-epitaph-open-pieces",
+      "label": "Open Epitaph ornaments",
+      "historical_heading": "Epitaph Open",
+      "collection": "central-boston-display-ornaments-1892",
+      "pdf_pages": [
+        110
+      ]
+    },
+    {
+      "id": "central-signal-service-source",
+      "label": "Central/Boston signal signs",
+      "historical_heading": "New Signal Service Signs",
+      "collection": "boston-cuts-1889",
+      "pdf_pages": [
+        155
+      ],
+      "icons": [
+        "boston-1889-p276-signal48-8"
+      ]
+    },
+    {
+      "id": "central-series-k-source-revisions",
+      "collection": "boston-ornaments-1889",
+      "label": "Central/Boston Series K impressions",
+      "historical_heading": "Combination Ornaments, Series K",
+      "pdf_pages": [
+        159
+      ],
+      "icons": [
+        "boston-1889-p261-k-28",
+        "boston-1889-p261-k-31-left",
+        "boston-1889-p261-k-31-right",
+        "boston-1889-p261-k-33",
+        "boston-1889-p261-k-34",
+        "boston-1889-p261-k-35"
       ]
     }
   ],
@@ -5083,6 +5144,11 @@
           "tags_any": [
             "signal service"
           ]
+        },
+        {
+          "sections": [
+            "central-signal-service-source"
+          ]
         }
       ]
     },
@@ -5273,6 +5339,19 @@
           "tags_any": [
             "flourish"
           ]
+        },
+        {
+          "sections": [
+            "central-series-e"
+          ]
+        },
+        {
+          "sections": [
+            "central-epitaph-open-pieces"
+          ],
+          "tags_any": [
+            "word ornament"
+          ]
         }
       ]
     },
@@ -5322,6 +5401,11 @@
           ],
           "tags_any": [
             "repeat"
+          ]
+        },
+        {
+          "sections": [
+            "central-series-k-source-revisions"
           ]
         }
       ]
@@ -6320,6 +6404,12 @@
           "sections": [
             "central-printer-imprints"
           ]
+        },
+        {
+          "sections": [
+            "central-printer-imprints",
+            "central-copper-alloy-scripts"
+          ]
         }
       ]
     },
@@ -7080,6 +7170,14 @@
             "central-title-divider",
             "central-series-p-and-n",
             "central-eccentric-ornaments"
+          ]
+        },
+        {
+          "sections": [
+            "central-title-divider",
+            "central-series-p-and-n",
+            "central-eccentric-ornaments",
+            "central-epitaph-open-pieces"
           ]
         }
       ]

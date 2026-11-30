@@ -542,6 +542,113 @@
           209
         ]
       ]
+    },
+    "": {
+      "file": "reference/central-boston-1892-leaf-161.jp2",
+      "box": [
+        627,
+        6840,
+        4248,
+        8214
+      ],
+      "height": 1640,
+      "max_ink_dimension": 1900,
+      "center_vertical": true,
+      "y_min": 0,
+      "bearings": [
+        60,
+        60
+      ],
+      "threshold": 162,
+      "blur": 1.7,
+      "component_min_area": 8,
+      "fill_holes": 0,
+      "tolerance": 1.1,
+      "erase": [
+        [
+          196,
+          244,
+          3429,
+          1157
+        ]
+      ]
+    },
+    "": {
+      "file": "reference/central-boston-1892-leaf-159.jp2",
+      "box": [
+        1800,
+        6580,
+        2129,
+        6861
+      ],
+      "height": 1640,
+      "max_ink_dimension": 1900,
+      "center_vertical": true,
+      "y_min": 0,
+      "bearings": [
+        60,
+        60
+      ],
+      "threshold": 184,
+      "blur": 1.0,
+      "component_min_area": 6,
+      "fill_holes": 0,
+      "tolerance": 0.74,
+      "alphamax": 0.86,
+      "notes": "Complete standalone Series E No. 29. The woven lozenges, open scrolls and taper are isolated from the specimen label."
+    },
+    "": {
+      "file": "reference/central-boston-1892-border-65-registered.png",
+      "box": [
+        0,
+        0,
+        210,
+        248
+      ],
+      "height": 1640,
+      "max_ink_dimension": 1700,
+      "center_vertical": true,
+      "y_min": 0,
+      "bearings": [
+        60,
+        60
+      ],
+      "threshold": 193,
+      "blur": 1.35,
+      "component_min_area": 50,
+      "fill_holes": 0,
+      "tolerance": 0.78,
+      "notes": "Registered 30 original impressions using their shared center. The 0.30 pixel quantile recovers the locally faint diagonals, and isolated scan flecks are removed by component area. Two locally faint parts of the upper diagonals use the lowest regional thresholds that recover continuous ink.",
+      "monochrome_threshold_regions": [
+        {
+          "shape": "ellipse",
+          "threshold": 205,
+          "points_fraction": [
+            [
+              0.07,
+              0.08
+            ],
+            [
+              0.25,
+              0.3
+            ]
+          ]
+        },
+        {
+          "shape": "ellipse",
+          "threshold": 197,
+          "points_fraction": [
+            [
+              0.65,
+              0.1
+            ],
+            [
+              0.94,
+              0.35
+            ]
+          ]
+        }
+      ]
     }
   }
 }

@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "century-1884",
+  "name": "Century 1884",
+  "style": "Regular",
+  "version": "1.000",
+  "postscript_name": "Century1884-Regular",
+  "year": 1884,
+  "designer": "John K. Rogers",
+  "foundry": "Boston Type Foundry",
+  "description": "An ornamental display roman with curled capitals, descending terminals and oldstyle figures.",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "license": "MIT OR OFL-1.1",
+  "sample_text": "Pilgrim Father 35",
+  "character_set": " $'0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz·’",
+  "sources": [
+    {
+      "title": "John K. Rogers, US design patent D15,082, original type impression plate (June 17, 1884)",
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D015082",
+      "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D015082",
+      "rights": "United States federal patent publication, 1884. Public domain. Original PDF and extracted impression image retained.",
+      "file": "reference/patent-D015082.pdf",
+      "sha256": "8040699531dfbb53bed5fe5c2af0178d444b49cabdfd8a9fe46570269cbf3681"
+    },
+    {
+      "title": "Central/Boston Series specimen (1892), Century, archive leaf 138",
+      "url": "https://archive.org/details/CentralBoston1892Specimen/page/n138/mode/1up",
+      "rights_url": "https://archive.org/details/CentralBoston1892Specimen/page/n138/mode/1up",
+      "rights": "1892 United States publication in the public domain. University of Michigan copy and Internet Archive digitization.",
+      "file": "reference/leaf-138.jp2",
+      "sha256": "6412e5d81128a05cbbb7051cf36bf988cb9f2938ad66518b15ea2f27c84ebb36"
+    },
+    {
+      "title": "Boston Type Foundry specimen (1889), Century, printed p. 202, archive leaf 208",
+      "url": "https://archive.org/details/specimenbookfrom00unse/page/n208/mode/1up",
+      "rights_url": "https://archive.org/details/specimenbookfrom00unse/page/n208/mode/1up",
+      "rights": "1889 United States publication in the public domain. Library of Congress copy and Internet Archive digitization.",
+      "file": "reference/boston-208.jp2",
+      "sha256": "cf1de01447b9f66a8e40f3ba96d28e897f6533911e6e71b07071826417fbafe3"
+    }
+  ],
+  "observed": "Complete historical uppercase and lowercase alphabets and all ten figures from United States design patent D15,082 and matched specimen impressions.",
+  "reconstructed": "The historical sorts are drawn directly from their retained impressions. A digital word space is included. The straight apostrophe also addresses the observed apostrophe drawing.",
+  "character_set_notes": "Complete bicameral alphabet and figures with the observed dollar, interpunct and apostrophe.",
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Potrace 1.16",
+      "FontTools",
+      "Pillow"
+    ],
+    "notes": "Original patent contours and clearer commercial impressions are individually documented in the source recipe."
+  }
+}

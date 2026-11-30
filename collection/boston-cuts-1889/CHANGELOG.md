@@ -1,5 +1,9 @@
 # Changes
 
+## 1.008
+
+- Recover the straight stem of the round signal marker from the larger Central/Boston impression.
+
 ## 1.007
 
 - Use the clearer Lindsay Type Foundry impressions for the reviewed cuts.

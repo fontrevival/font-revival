@@ -1,5 +1,10 @@
 # Changes
 
+## 1.005
+
+- Restore six detailed Series K ornaments from the clearer 1892 impressions.
+- Correct nine Series K and L specimen numbers from the numbered native Boston and Central plates.
+
 ## 1.004
 
 - Restore fine strokes in thirteen existing ornaments using matching Lindsay Type Foundry impressions from 1890.

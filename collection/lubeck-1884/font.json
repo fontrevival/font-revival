@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": "lubeck-1884",
+  "name": "Lubeck 1884",
+  "style": "Regular",
+  "version": "1.000",
+  "postscript_name": "Lubeck1884-Regular",
+  "year": 1884,
+  "designer": "John K. Rogers",
+  "foundry": "Boston Type Foundry",
+  "description": "A narrow high-contrast display roman with fine slab serifs, lightly waved contours and steep diagonals.",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "license": "MIT OR OFL-1.1",
+  "sample_text": "Bright Sunshine 25",
+  "character_set": " $0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
+  "sources": [
+    {
+      "title": "John K. Rogers, US design patent D15,080, original type impression plate (June 17, 1884)",
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D015080",
+      "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D015080",
+      "rights": "United States federal patent publication, 1884. Public domain. Original PDF and extracted impression image retained.",
+      "file": "reference/patent-D015080.pdf",
+      "sha256": "d41d65ecdfe28bda0a8e2b9a432fc6af25fc08eb82584977db68c6b4bdeb49f9"
+    },
+    {
+      "title": "Central/Boston Series specimen (1892), Lubeck, archive leaf 117",
+      "url": "https://archive.org/details/CentralBoston1892Specimen/page/n117/mode/1up",
+      "rights_url": "https://archive.org/details/CentralBoston1892Specimen/page/n117/mode/1up",
+      "rights": "1892 United States publication in the public domain. University of Michigan copy and Internet Archive digitization.",
+      "file": "reference/leaf-117.jp2",
+      "sha256": "64f74262c0d7e0b006115dee7dc2d60777481ce5eb0abff0e38cd157a0e6d1b3"
+    },
+    {
+      "title": "Boston Type Foundry specimen (1889), Lubeck, printed p. 197, archive leaf 203",
+      "url": "https://archive.org/details/specimenbookfrom00unse/page/n203/mode/1up",
+      "rights_url": "https://archive.org/details/specimenbookfrom00unse/page/n203/mode/1up",
+      "rights": "1889 United States publication in the public domain. Library of Congress copy and Internet Archive digitization.",
+      "file": "reference/boston-203.jp2",
+      "sha256": "187dd4be99512958cdc2835484a53b7a8d16a55de1581ef697303c1fda8f18b0"
+    },
+    {
+      "title": "American Type Founders Company collective specimen (1895–96), Lubeck, printed p. 315",
+      "url": "https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html",
+      "rights_url": "https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html",
+      "rights": "Nineteenth-century United States publication in the public domain. The retained crop is from the Garland scan.",
+      "file": "reference/atf-collective-1896-315-lubeck.png",
+      "sha256": "d164829c6c4981eaf3caabec1e2c461fa82acf78f8b5fa263c735c17c0bed8ae"
+    }
+  ],
+  "observed": "Complete historical uppercase and lowercase alphabets and all ten figures from United States design patent D15,080 and matched specimen impressions.",
+  "reconstructed": "The historical sorts are drawn directly from their retained impressions. A digital word space is included.",
+  "character_set_notes": "Complete bicameral alphabet and figures with the observed dollar.",
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Potrace 1.16",
+      "FontTools",
+      "Pillow"
+    ],
+    "notes": "Original patent contours and clearer commercial impressions are individually documented in the source recipe."
+  }
+}

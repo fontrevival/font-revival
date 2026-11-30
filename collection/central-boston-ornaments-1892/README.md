@@ -4,7 +4,7 @@ Decorative sorts, stars and border designs from Popular Designs for Artistic Pri
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**22 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**25 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/CentralBostonOrnaments1892-Regular.otf) · [TTF](fonts/CentralBostonOrnaments1892-Regular.ttf) · [WOFF2](web/CentralBostonOrnaments1892-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -106,6 +106,8 @@ The fonts and editable font source data are available under your choice of the [
 
 - [Popular Designs for Artistic Printers (1892), Title page, unnumbered PDF p. 10](https://babel.hathitrust.org/cgi/pt?id=mdp.39015063770823&seq=10) — 1892 United States publication in the public domain. University of Michigan copy digitized by Google via HathiTrust. [Rights basis](https://hdl.handle.net/2027/mdp.39015063770823).
 - [Popular Designs for Artistic Printers (1892), Stars, Combination Ornaments Series P and Word Ornaments Series N, unnumbered PDF p. 158](https://babel.hathitrust.org/cgi/pt?id=mdp.39015063770823&seq=158) — 1892 United States publication in the public domain. University of Michigan copy digitized by Google via HathiTrust. [Rights basis](https://hdl.handle.net/2027/mdp.39015063770823).
+- [Popular Designs for Artistic Printers (1892), Combination Ornaments Series L and Word Ornaments Series E, unnumbered PDF p. 160](https://babel.hathitrust.org/cgi/pt?id=mdp.39015063770823&seq=160) — 1892 United States publication in the public domain. University of Michigan copy digitized by Google via HathiTrust. [Rights basis](https://hdl.handle.net/2027/mdp.39015063770823).
+- [Popular Designs for Artistic Printers (1892), Six-point Borders, unnumbered PDF p. 162](https://babel.hathitrust.org/cgi/pt?id=mdp.39015063770823&seq=162) — 1892 United States publication in the public domain. University of Michigan copy digitized by Google via HathiTrust. [Rights basis](https://hdl.handle.net/2027/mdp.39015063770823).
 - [Popular Designs for Artistic Printers (1892), Curved teardrop borders, unnumbered PDF p. 163](https://babel.hathitrust.org/cgi/pt?id=mdp.39015063770823&seq=163) — 1892 United States publication in the public domain. University of Michigan copy digitized by Google via HathiTrust. [Rights basis](https://hdl.handle.net/2027/mdp.39015063770823).
 - [Popular Designs for Artistic Printers (1892), Borders Nos. 1, 17, 63 and 65, unnumbered PDF p. 164](https://babel.hathitrust.org/cgi/pt?id=mdp.39015063770823&seq=164) — 1892 United States publication in the public domain. University of Michigan copy digitized by Google via HathiTrust. [Rights basis](https://hdl.handle.net/2027/mdp.39015063770823).
 - [Popular Designs for Artistic Printers (1892), Borders Nos. 57–62, unnumbered PDF p. 165](https://babel.hathitrust.org/cgi/pt?id=mdp.39015063770823&seq=165) — 1892 United States publication in the public domain. University of Michigan copy digitized by Google via HathiTrust. [Rights basis](https://hdl.handle.net/2027/mdp.39015063770823).

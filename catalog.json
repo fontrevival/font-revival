@@ -982,6 +982,110 @@
     },
     {
       "schema_version": 1,
+      "id": "central-time-table-figures-1892",
+      "name": "Central Time Table Figures 1892",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "CentralTimeTableFigures1892-Regular",
+      "year": 1892,
+      "designer": "Unidentified in the historical specimen",
+      "foundry": "Central Type Foundry",
+      "description": "Tabular lining and oldstyle numerals in the light and heavy faces used to separate morning and afternoon timetable entries.",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "license": "MIT OR OFL-1.1",
+      "sample_text": "0730 1852 0123456789",
+      "observed": "All forty figures from the four historical series, light lining No. 31, heavy lining No. 32, light oldstyle No. 33 and heavy oldstyle No. 34.",
+      "reconstructed": "All numerals follow direct historical impressions. The modern figure cell is one en, with a matching figure space. OpenType features make the four styles available in a single font.",
+      "character_set": " 0123456789 ",
+      "character_set_notes": "This historical face consists of tabular figures only. It encodes decimal digits and regular and figure spaces. The OpenType oldstyle and heavy face features offer the alternate styles.",
+      "sources": [
+        {
+          "title": "Popular Designs for Artistic Printers (1892), Special Figures for Time Tables, unnumbered archive leaf 152",
+          "url": "https://archive.org/details/CentralBoston1892Specimen/page/n152/mode/1up",
+          "file": "reference/leaf-152.jp2",
+          "rights_url": "https://archive.org/metadata/CentralBoston1892Specimen",
+          "rights": "United States publication from 1892 in the public domain. University of Michigan copy digitized by HathiTrust and offered by Internet Archive.",
+          "sha256": "875682d11c0682750e7b159958b54b8bd8191c7c03180e25decf1dddbb0609af"
+        },
+        {
+          "title": "Popular Designs for Artistic Printers (1892), Special Figures for Time Tables, unnumbered archive leaf 153",
+          "url": "https://archive.org/details/CentralBoston1892Specimen/page/n153/mode/1up",
+          "file": "reference/leaf-153.jp2",
+          "rights_url": "https://archive.org/metadata/CentralBoston1892Specimen",
+          "rights": "United States publication from 1892 in the public domain. University of Michigan copy digitized by HathiTrust and offered by Internet Archive.",
+          "sha256": "b9e11a604e5849e81b27f27407dfeb26793a0278b7d8ed187717666926abc245"
+        }
+      ],
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "FontTools",
+          "Pillow"
+        ],
+        "notes": "Four authentic numeral series use their measured en-set width across two source plates."
+      },
+      "characters": 12,
+      "glyphs": 42
+    },
+    {
+      "schema_version": 1,
+      "id": "century-1884",
+      "name": "Century 1884",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "Century1884-Regular",
+      "year": 1884,
+      "designer": "John K. Rogers",
+      "foundry": "Boston Type Foundry",
+      "description": "An ornamental display roman with curled capitals, descending terminals and oldstyle figures.",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "license": "MIT OR OFL-1.1",
+      "sample_text": "Pilgrim Father 35",
+      "character_set": " $'0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz·’",
+      "sources": [
+        {
+          "title": "John K. Rogers, US design patent D15,082, original type impression plate (June 17, 1884)",
+          "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D015082",
+          "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D015082",
+          "rights": "United States federal patent publication, 1884. Public domain. Original PDF and extracted impression image retained.",
+          "file": "reference/patent-D015082.pdf",
+          "sha256": "8040699531dfbb53bed5fe5c2af0178d444b49cabdfd8a9fe46570269cbf3681"
+        },
+        {
+          "title": "Central/Boston Series specimen (1892), Century, archive leaf 138",
+          "url": "https://archive.org/details/CentralBoston1892Specimen/page/n138/mode/1up",
+          "rights_url": "https://archive.org/details/CentralBoston1892Specimen/page/n138/mode/1up",
+          "rights": "1892 United States publication in the public domain. University of Michigan copy and Internet Archive digitization.",
+          "file": "reference/leaf-138.jp2",
+          "sha256": "6412e5d81128a05cbbb7051cf36bf988cb9f2938ad66518b15ea2f27c84ebb36"
+        },
+        {
+          "title": "Boston Type Foundry specimen (1889), Century, printed p. 202, archive leaf 208",
+          "url": "https://archive.org/details/specimenbookfrom00unse/page/n208/mode/1up",
+          "rights_url": "https://archive.org/details/specimenbookfrom00unse/page/n208/mode/1up",
+          "rights": "1889 United States publication in the public domain. Library of Congress copy and Internet Archive digitization.",
+          "file": "reference/boston-208.jp2",
+          "sha256": "cf1de01447b9f66a8e40f3ba96d28e897f6533911e6e71b07071826417fbafe3"
+        }
+      ],
+      "observed": "Complete historical uppercase and lowercase alphabets and all ten figures from United States design patent D15,082 and matched specimen impressions.",
+      "reconstructed": "The historical sorts are drawn directly from their retained impressions. A digital word space is included. The straight apostrophe also addresses the observed apostrophe drawing.",
+      "character_set_notes": "Complete bicameral alphabet and figures with the observed dollar, interpunct and apostrophe.",
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "FontTools",
+          "Pillow"
+        ],
+        "notes": "Original patent contours and clearer commercial impressions are individually documented in the source recipe."
+      },
+      "characters": 67,
+      "glyphs": 67
+    },
+    {
+      "schema_version": 1,
       "id": "condensed-geometric-1883",
       "name": "Condensed Geometric 1883",
       "style": "Regular",
@@ -1087,6 +1191,53 @@
       "copyright": "Copyright (c) 2026 Harold Lehmann",
       "characters": 108,
       "glyphs": 82
+    },
+    {
+      "schema_version": 1,
+      "id": "cushing-monotone-1892",
+      "name": "Cushing Monotone 1892",
+      "year": 1892,
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "CushingMonotone-1892-Regular",
+      "foundry": "Central Type Foundry, St. Louis",
+      "designer": "Unidentified in the consulted specimens",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "sample_text": "Proemial to Eliot’s Romola",
+      "description": "The original unnumbered Cushing Monotone, an even-stroked Roman with a narrow lowercase and lining figures.",
+      "observed": "The two full alphabets, Æ, Œ, æ, œ, ampersand, six punctuation signs and figures 1, 4, 9 and 2 are traced from the 1892 specimen. Six lining figures come from the same unnumbered 10-point design in the 1898 Dickinson specimen.",
+      "reconstructed": "Native impressions keep proportional spacing in the digital design. The ASCII apostrophe uses the observed right apostrophe drawing.",
+      "sources": [
+        {
+          "title": "Popular Designs for Artistic Printers, Central and Boston Type Foundries (1892), Cushing Monotone, archive leaf 26",
+          "file": "reference/central-boston-1892-leaf-26.jp2",
+          "url": "https://archive.org/details/CentralBoston1892Specimen/page/n26/mode/1up",
+          "rights": "1892 United States publication, public domain by age. The archived JP2 member is retained unchanged.",
+          "rights_url": "https://archive.org/metadata/CentralBoston1892Specimen"
+        },
+        {
+          "title": "Desk Book of Printing Types, Dickinson branch, American Type Founders Company (1898), Cushing Monotone, printed p. 100, archive leaf 122",
+          "file": "reference/atf-deskbook-1898-leaf-122.jp2",
+          "url": "https://archive.org/details/deskbookofprinti00amer/page/n122/mode/1up",
+          "rights": "1898 United States publication, public domain by age. The archived JP2 member is retained unchanged.",
+          "rights_url": "https://archive.org/metadata/deskbookofprinti00amer"
+        }
+      ],
+      "character_style": "mixed-case",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZÆŒ&abcdefghijklmnopqrstuvwxyzæœ1492356780’.,;-—'",
+      "character_set_notes": "The encoded repertoire comprises the directly attested alphabet, lining figures, connected historic letterforms and source punctuation.",
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "Pillow 12.3.0",
+          "fontTools 4.64.0"
+        ],
+        "notes": "Exact source comparisons and the measured pairing are in source/METHOD.md."
+      },
+      "characters": 75,
+      "glyphs": 75
     },
     {
       "schema_version": 1,
@@ -1808,6 +1959,115 @@
       "character_style": "capitals-only",
       "characters": 104,
       "glyphs": 78
+    },
+    {
+      "schema_version": 1,
+      "id": "facade-condensed-1892",
+      "name": "Facade Condensed 1892",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "FacadeCondensed1892-Regular",
+      "year": 1892,
+      "designer": "Unrecorded",
+      "foundry": "Boston Type Foundry",
+      "description": "Extremely narrow display letters with rising crossbars, fine serifs and tall lowercase.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,;-$’",
+      "character_set_notes": "A–Z, a–z, ten lining figures and directly witnessed period, comma, semicolon, hyphen, dollar and apostrophe.",
+      "sample_text": "Facade Condensed",
+      "observed": "Boston’s caps and mixed-case offerings share the same capitals, as the 1898 ATF Desk Book explains. The original specimen supplies the principal designs. Cleveland’s printed p. 174 shows capital J in Justly. ATF’s New York specimens supply Q, X, Z and lowercase x. The GPO job room copy supplies lowercase j and z.",
+      "reconstructed": "Spacing, common alignment across the historic bodies, and the space sort are editorial. Every visible encoded character has a directly observed metal-type source.",
+      "sources": [
+        {
+          "title": "Central and Boston Type Foundries, Popular Designs for Artistic Printers (1892), Facade Condensed, archive leaf 68",
+          "url": "https://archive.org/details/CentralBoston1892Specimen/page/n68/mode/1up",
+          "rights_url": "https://archive.org/metadata/CentralBoston1892Specimen",
+          "rights": "Public domain in the United States. University of Michigan copy, Google Books and HathiTrust digitization.",
+          "file": "reference/central-boston-1892-leaf068.jp2"
+        },
+        {
+          "title": "Central and Boston Type Foundries, Popular Designs for Artistic Printers (1892), Facade Condensed No. 2, archive leaf 66",
+          "url": "https://archive.org/details/CentralBoston1892Specimen/page/n66/mode/1up",
+          "rights_url": "https://archive.org/metadata/CentralBoston1892Specimen",
+          "rights": "Public domain in the United States. University of Michigan copy, Google Books and HathiTrust digitization.",
+          "file": "reference/central-boston-1892-leaf066.jp2"
+        },
+        {
+          "title": "Central and Boston Type Foundries, Popular Designs for Artistic Printers (1892), Facade Condensed No. 2, archive leaf 67",
+          "url": "https://archive.org/details/CentralBoston1892Specimen/page/n67/mode/1up",
+          "rights_url": "https://archive.org/metadata/CentralBoston1892Specimen",
+          "rights": "Public domain in the United States. University of Michigan copy, Google Books and HathiTrust digitization.",
+          "file": "reference/central-boston-1892-leaf067.jp2"
+        },
+        {
+          "title": "Cleveland Type Foundry, Catalogue and Price List (1893), Facade Condensed No. 2, printed p. 174",
+          "url": "https://www.galleyrack.com/images/artifice/letters/press/noncomptype/typography/atf/cleveland-type-foundry-1893-google---Catalogue_and_Price_List_of_Type_and_Mat.pdf",
+          "rights_url": "https://www.galleyrack.com/images/artifice/letters/press/noncomptype/typography/atf/cleveland-type-foundry-1893-google---Catalogue_and_Price_List_of_Type_and_Mat.pdf",
+          "rights": "Public domain in the United States. Digitized by Google Books. The archived one-page PDF is access page 180.",
+          "file": "reference/cleveland-1893-p174.pdf"
+        },
+        {
+          "title": "American Type Founders, Pacific Coast Blue Book (1896), Facade Condensed, printed p. 385",
+          "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n389/mode/1up",
+          "rights_url": "https://archive.org/metadata/pacificcoastblue00amerrich",
+          "rights": "Public domain in the United States. University of California Libraries copy, Internet Archive digitization.",
+          "file": "reference/atf-pacific-1896-leaf389.jp2"
+        },
+        {
+          "title": "American Type Founders, Specimens of Printing Types (1897), Facade Condensed, printed p. 260",
+          "url": "https://archive.org/details/specimensofprint00amerrich/page/n312/mode/1up",
+          "rights_url": "https://archive.org/metadata/specimensofprint00amerrich",
+          "rights": "Public domain in the United States. University of California Libraries copy, Internet Archive digitization.",
+          "file": "reference/atf-new-york-1897-leaf312.jp2"
+        },
+        {
+          "title": "American Type Founders, Specimens of Printing Types (1897), Facade Condensed No. 2, printed p. 261",
+          "url": "https://archive.org/details/specimensofprint00amerrich/page/n313/mode/1up",
+          "rights_url": "https://archive.org/metadata/specimensofprint00amerrich",
+          "rights": "Public domain in the United States. University of California Libraries copy, Internet Archive digitization.",
+          "file": "reference/atf-new-york-1897-leaf313.jp2"
+        },
+        {
+          "title": "American Type Founders, Desk Book of Printing Types (1898), Facade Condensed No. 2, printed p. 342",
+          "url": "https://archive.org/details/deskbookofprinti00amer/page/n350/mode/1up",
+          "rights_url": "https://archive.org/metadata/deskbookofprinti00amer",
+          "rights": "Public domain in the United States. Internet Archive digitization. The foundry says that both names use the same capitals.",
+          "file": "reference/atf-desk-1898-leaf350.jp2"
+        },
+        {
+          "title": "American Type Founders, Desk Book of Printing Types (1898), Facade Condensed, printed p. 340",
+          "url": "https://archive.org/details/deskbookofprinti00amer/page/n348/mode/1up",
+          "rights_url": "https://archive.org/metadata/deskbookofprinti00amer",
+          "rights": "Public domain in the United States. Internet Archive digitization. Includes larger figure impressions.",
+          "file": "reference/atf-desk-1898-leaf348.jp2"
+        },
+        {
+          "title": "American Type Founders, Desk Book of Printing Types (1898), Facade Condensed, printed p. 341",
+          "url": "https://archive.org/details/deskbookofprinti00amer/page/n349/mode/1up",
+          "rights_url": "https://archive.org/metadata/deskbookofprinti00amer",
+          "rights": "Public domain in the United States. Internet Archive digitization. Includes the dollar sign in a named setting.",
+          "file": "reference/atf-desk-1898-leaf349.jp2"
+        },
+        {
+          "title": "United States Government Printing Office, Job Room Type Faces (1904), Facade, printed p. 51",
+          "url": "https://archive.org/details/123459_1904/page/n67/mode/1up",
+          "rights_url": "https://archive.org/metadata/123459_1904",
+          "rights": "Public domain in the United States. Public domain United States government publication. The diagnostic sharp crossbars and narrow tall lowercase match Facade Condensed No. 2.",
+          "file": "reference/gpo-jobroom-1904-leaf067.jp2"
+        }
+      ],
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "FontTools",
+          "Pillow"
+        ],
+        "notes": "One scalable family for the shared historic Facade Condensed and Facade Condensed No. 2 repertoire."
+      },
+      "characters": 69,
+      "glyphs": 70
     },
     {
       "schema_version": 1,
@@ -2812,6 +3072,70 @@
     },
     {
       "schema_version": 1,
+      "id": "lubeck-1884",
+      "name": "Lubeck 1884",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "Lubeck1884-Regular",
+      "year": 1884,
+      "designer": "John K. Rogers",
+      "foundry": "Boston Type Foundry",
+      "description": "A narrow high-contrast display roman with fine slab serifs, lightly waved contours and steep diagonals.",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "license": "MIT OR OFL-1.1",
+      "sample_text": "Bright Sunshine 25",
+      "character_set": " $0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
+      "sources": [
+        {
+          "title": "John K. Rogers, US design patent D15,080, original type impression plate (June 17, 1884)",
+          "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D015080",
+          "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D015080",
+          "rights": "United States federal patent publication, 1884. Public domain. Original PDF and extracted impression image retained.",
+          "file": "reference/patent-D015080.pdf",
+          "sha256": "d41d65ecdfe28bda0a8e2b9a432fc6af25fc08eb82584977db68c6b4bdeb49f9"
+        },
+        {
+          "title": "Central/Boston Series specimen (1892), Lubeck, archive leaf 117",
+          "url": "https://archive.org/details/CentralBoston1892Specimen/page/n117/mode/1up",
+          "rights_url": "https://archive.org/details/CentralBoston1892Specimen/page/n117/mode/1up",
+          "rights": "1892 United States publication in the public domain. University of Michigan copy and Internet Archive digitization.",
+          "file": "reference/leaf-117.jp2",
+          "sha256": "64f74262c0d7e0b006115dee7dc2d60777481ce5eb0abff0e38cd157a0e6d1b3"
+        },
+        {
+          "title": "Boston Type Foundry specimen (1889), Lubeck, printed p. 197, archive leaf 203",
+          "url": "https://archive.org/details/specimenbookfrom00unse/page/n203/mode/1up",
+          "rights_url": "https://archive.org/details/specimenbookfrom00unse/page/n203/mode/1up",
+          "rights": "1889 United States publication in the public domain. Library of Congress copy and Internet Archive digitization.",
+          "file": "reference/boston-203.jp2",
+          "sha256": "187dd4be99512958cdc2835484a53b7a8d16a55de1581ef697303c1fda8f18b0"
+        },
+        {
+          "title": "American Type Founders Company collective specimen (1895–96), Lubeck, printed p. 315",
+          "url": "https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html",
+          "rights_url": "https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html",
+          "rights": "Nineteenth-century United States publication in the public domain. The retained crop is from the Garland scan.",
+          "file": "reference/atf-collective-1896-315-lubeck.png",
+          "sha256": "d164829c6c4981eaf3caabec1e2c461fa82acf78f8b5fa263c735c17c0bed8ae"
+        }
+      ],
+      "observed": "Complete historical uppercase and lowercase alphabets and all ten figures from United States design patent D15,080 and matched specimen impressions.",
+      "reconstructed": "The historical sorts are drawn directly from their retained impressions. A digital word space is included.",
+      "character_set_notes": "Complete bicameral alphabet and figures with the observed dollar.",
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "FontTools",
+          "Pillow"
+        ],
+        "notes": "Original patent contours and clearer commercial impressions are individually documented in the source recipe."
+      },
+      "characters": 64,
+      "glyphs": 65
+    },
+    {
+      "schema_version": 1,
       "id": "marine-1894",
       "name": "Marine 1894",
       "style": "Regular",
@@ -2915,6 +3239,66 @@
       },
       "characters": 104,
       "glyphs": 104
+    },
+    {
+      "schema_version": 1,
+      "id": "moslem-1884",
+      "name": "Moslem 1884",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "Moslem1884-Regular",
+      "year": 1884,
+      "designer": "John K. Rogers (named patentee)",
+      "foundry": "Boston Type Foundry",
+      "description": "Tall, tightly spaced display serif with angular crossbars and alternate descending strokes.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789&.,;:!?-$’",
+      "character_set_notes": "Includes both Latin alphabets, ten figures, ten directly witnessed marks and fourteen extended sorts available through two OpenType stylistic sets.",
+      "sample_text": "Moslem",
+      "observed": "The original 1884 patent and three matching foundry showings provide the full alphabet, figures and punctuation. The 1898 ATF showing supplies uppercase Y, while the patent establishes thirteen alternate shapes. The 1892 specimen supplies the extended K.",
+      "reconstructed": "Common scale, baseline alignment, spacing and the space sort are editorial. Surface defects were removed from the original impressions.",
+      "sources": [
+        {
+          "title": "John K. Rogers, US design patent D15,117, July 1, 1884, alphabet plate",
+          "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D015117",
+          "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D015117",
+          "rights": "United States patent publication. Public domain.",
+          "file": "reference/D15117.pdf"
+        },
+        {
+          "title": "Boston Type Foundry, Specimen Book (1889), Moslem, printed p. 189",
+          "url": "https://archive.org/details/specimenbookfrom00unse/page/n195/mode/1up",
+          "rights_url": "https://archive.org/metadata/specimenbookfrom00unse",
+          "rights": "Library of Congress copy. Public domain in the United States.",
+          "file": "reference/boston-1889-leaf195.jp2"
+        },
+        {
+          "title": "Central and Boston Type Foundries, Popular Designs for Artistic Printers (1892), archive leaf 95",
+          "url": "https://archive.org/details/CentralBoston1892Specimen/page/n95/mode/1up",
+          "rights_url": "https://archive.org/metadata/CentralBoston1892Specimen",
+          "rights": "University of Michigan copy. Public domain in the United States.",
+          "file": "reference/central-boston-1892-leaf095.jp2"
+        },
+        {
+          "title": "American Type Founders, Desk Book of Printing Types (1898), printed p. 455",
+          "url": "https://archive.org/details/deskbookofprinti00amer/page/n457/mode/1up",
+          "rights_url": "https://archive.org/metadata/deskbookofprinti00amer",
+          "rights": "Internet Archive digitization. Public domain in the United States.",
+          "file": "reference/atf-desk-1898-leaf457.jp2"
+        }
+      ],
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "FontTools",
+          "Pillow"
+        ],
+        "notes": "The named historical series is revived as one scalable font, including its extended letters."
+      },
+      "characters": 73,
+      "glyphs": 88
     },
     {
       "schema_version": 1,

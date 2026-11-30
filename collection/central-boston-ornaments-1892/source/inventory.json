@@ -1038,8 +1038,9 @@
         "fill_holes": 0,
         "tolerance": 0.27
       },
-      "status": "source-quality-gap",
-      "details": "Fine diagonals lie close to the film grain. Some ends break even at higher thresholds."
+      "status": "superseded-source-trial",
+      "details": "Thirty registered repeat impressions preserve the thin diagonal arms when combined at quantile 0.30.",
+      "target": "central-boston-1892-diamond-petal-65"
     },
     {
       "id": "central-boston-1892-diamond-petal-frame",
@@ -1206,12 +1207,223 @@
       "codepoint": "E015",
       "source_url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015063770823&seq=165",
       "source_file": "reference/central-boston-1892-leaf-164.jp2"
+    },
+    {
+      "id": "central-boston-1892-bead-diamond-frame",
+      "key": "bead-diamond-frame",
+      "name": "Alternating solid beads and diamonds frame",
+      "locator": "6-point Border No. 77, frame",
+      "role": "frame",
+      "archive_leaf": 161,
+      "pdf_page": 162,
+      "printed_page": null,
+      "trace": {
+        "file": "reference/central-boston-1892-leaf-161.jp2",
+        "box": [
+          627,
+          6840,
+          4248,
+          8214
+        ],
+        "height": 1640,
+        "max_ink_dimension": 1900,
+        "center_vertical": true,
+        "y_min": 0,
+        "bearings": [
+          60,
+          60
+        ],
+        "threshold": 162,
+        "blur": 1.7,
+        "component_min_area": 8,
+        "fill_holes": 0,
+        "tolerance": 1.1,
+        "erase": [
+          [
+            196,
+            244,
+            3429,
+            1157
+          ]
+        ]
+      },
+      "status": "included",
+      "details": "Distinct foundry-numbered arrangement of the earlier solid bead and diamond sorts.",
+      "existing_components": [
+        "boston-1889-p267-border-71-unit",
+        "boston-1889-p267-border-72-unit"
+      ],
+      "codepoint": "E016",
+      "source_url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015063770823&seq=162",
+      "source_file": "reference/central-boston-1892-leaf-161.jp2"
+    },
+    {
+      "id": "central-boston-1892-eight-point-outlined-rosette",
+      "key": "eight-point-outlined-rosette",
+      "name": "Open angular eight-point rosette with ring centre",
+      "locator": "12-point Border No. 58, repeat",
+      "role": "tile",
+      "archive_leaf": 164,
+      "pdf_page": 165,
+      "printed_page": null,
+      "trace": {
+        "file": "reference/central-boston-1892-leaf-164.jp2",
+        "box": [
+          163,
+          701,
+          222,
+          756
+        ],
+        "height": 1640,
+        "max_ink_dimension": 1900,
+        "center_vertical": true,
+        "y_min": 0,
+        "bearings": [
+          60,
+          60
+        ],
+        "threshold": 158,
+        "blur": 0.6,
+        "component_min_area": 8,
+        "fill_holes": 0,
+        "tolerance": 0.27
+      },
+      "status": "size-witness",
+      "target": "boston-1889-p268-santa-claus-border-7",
+      "details": "The smaller Border No. 58 impression repeats this eight-point design without the fine lines seen at larger body in the earlier printing."
+    },
+    {
+      "id": "central-boston-1892-word-e-29",
+      "key": "word-e-29",
+      "name": "Double-diamond scroll terminal",
+      "locator": "Word Ornaments, Series E No. 29",
+      "number": "E-29",
+      "role": "flourish",
+      "archive_leaf": 159,
+      "pdf_page": 160,
+      "printed_page": null,
+      "status": "included",
+      "trace": {
+        "file": "reference/central-boston-1892-leaf-159.jp2",
+        "box": [
+          1800,
+          6580,
+          2129,
+          6861
+        ],
+        "height": 1640,
+        "max_ink_dimension": 1900,
+        "center_vertical": true,
+        "y_min": 0,
+        "bearings": [
+          60,
+          60
+        ],
+        "threshold": 184,
+        "blur": 1.0,
+        "component_min_area": 6,
+        "fill_holes": 0,
+        "tolerance": 0.74,
+        "alphamax": 0.86,
+        "notes": "Complete standalone Series E No. 29. The woven lozenges, open scrolls and taper are isolated from the specimen label."
+      },
+      "earlier_impression": {
+        "printed_page": 260,
+        "pdf_page": 268,
+        "archive_leaf": 268,
+        "historical_label": "Word Ornaments Series E No. 29",
+        "source_url": "https://archive.org/details/specimenbookfrom00unse/page/n268/mode/1up",
+        "archive_owner": "Boston Type Foundry specimen (1889)",
+        "native_box": [
+          1930,
+          2233,
+          2015,
+          2334
+        ],
+        "rotation_clockwise": 90,
+        "comparison": "reference/series-e-29-native-comparison.jpg"
+      },
+      "codepoint": "E017",
+      "source_url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015063770823&seq=160",
+      "source_file": "reference/central-boston-1892-leaf-159.jp2"
+    },
+    {
+      "id": "central-boston-1892-diamond-petal-65",
+      "key": "diamond-petal-65",
+      "name": "Four hollow diamonds and crossed hairlines",
+      "locator": "12-point Border No. 65, repeat",
+      "number": "65 repeat",
+      "role": "tile",
+      "archive_leaf": 163,
+      "pdf_page": 164,
+      "printed_page": null,
+      "status": "included",
+      "derived_crop": "ornaments/border65/quantile-0.30.png",
+      "origin": "Thirty individually registered native impressions from the top and bottom of the same specimen frame.",
+      "trace": {
+        "file": "reference/central-boston-1892-border-65-registered.png",
+        "box": [
+          0,
+          0,
+          210,
+          248
+        ],
+        "height": 1640,
+        "max_ink_dimension": 1700,
+        "center_vertical": true,
+        "y_min": 0,
+        "bearings": [
+          60,
+          60
+        ],
+        "threshold": 193,
+        "blur": 1.35,
+        "component_min_area": 50,
+        "fill_holes": 0,
+        "tolerance": 0.78,
+        "notes": "Registered 30 original impressions using their shared center. The 0.30 pixel quantile recovers the locally faint diagonals, and isolated scan flecks are removed by component area. Two locally faint parts of the upper diagonals use the lowest regional thresholds that recover continuous ink.",
+        "monochrome_threshold_regions": [
+          {
+            "shape": "ellipse",
+            "threshold": 205,
+            "points_fraction": [
+              [
+                0.07,
+                0.08
+              ],
+              [
+                0.25,
+                0.3
+              ]
+            ]
+          },
+          {
+            "shape": "ellipse",
+            "threshold": 197,
+            "points_fraction": [
+              [
+                0.65,
+                0.1
+              ],
+              [
+                0.94,
+                0.35
+              ]
+            ]
+          }
+        ]
+      },
+      "codepoint": "E018",
+      "source_url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015063770823&seq=164",
+      "source_file": "reference/central-boston-1892-border-65-registered.png"
     }
   ],
   "counts": {
-    "included": 22,
+    "included": 25,
     "mirrored-stock": 1,
-    "source-quality-gap": 7
+    "source-quality-gap": 6,
+    "superseded-source-trial": 1,
+    "size-witness": 1
   },
   "source_files": [
     {
@@ -1229,6 +1441,22 @@
       "rights": "1892 United States publication in the public domain. University of Michigan copy digitized by Google via HathiTrust.",
       "rights_url": "https://hdl.handle.net/2027/mdp.39015063770823",
       "sha256": "0c6f8aa8ea603d514f651adc2919f1ec26846da8673de100097fa1f0433c4325"
+    },
+    {
+      "file": "reference/central-boston-1892-leaf-159.jp2",
+      "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015063770823&seq=160",
+      "title": "Popular Designs for Artistic Printers (1892), Combination Ornaments Series L and Word Ornaments Series E, unnumbered PDF p. 160",
+      "rights": "1892 United States publication in the public domain. University of Michigan copy digitized by Google via HathiTrust.",
+      "rights_url": "https://hdl.handle.net/2027/mdp.39015063770823",
+      "sha256": "1a22d026457e5c65e1d37414cd3c17cca32b9e7d49f5dc4b93fd112f50b07f3b"
+    },
+    {
+      "file": "reference/central-boston-1892-leaf-161.jp2",
+      "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015063770823&seq=162",
+      "title": "Popular Designs for Artistic Printers (1892), Six-point Borders, unnumbered PDF p. 162",
+      "rights": "1892 United States publication in the public domain. University of Michigan copy digitized by Google via HathiTrust.",
+      "rights_url": "https://hdl.handle.net/2027/mdp.39015063770823",
+      "sha256": "d37d6eb084f5a2a7f20ac13a405fb069f2682de2310072808ebf3fc5853ff44d"
     },
     {
       "file": "reference/central-boston-1892-leaf-162.jp2",

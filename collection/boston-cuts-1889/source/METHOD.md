@@ -218,3 +218,5 @@ the CFF length limit.
 The clearer Lindsay impressions come from the 1890 newspaper cuts plate.
 They preserve the established codepoints and advances. The inventory records
 each earlier Boston impression and describes its sharper Lindsay witness.
+
+The separate 1892 plate preserves the round head and its short, straight-sided stem. The 1889 mark is smaller and its stem blends into the edge of the round head. The earlier advance and vertical placement are kept.

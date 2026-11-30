@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "cushing-monotone-1892",
+  "name": "Cushing Monotone 1892",
+  "year": 1892,
+  "style": "Regular",
+  "version": "1.000",
+  "postscript_name": "CushingMonotone-1892-Regular",
+  "foundry": "Central Type Foundry, St. Louis",
+  "designer": "Unidentified in the consulted specimens",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "sample_text": "Proemial to Eliot’s Romola",
+  "description": "The original unnumbered Cushing Monotone, an even-stroked Roman with a narrow lowercase and lining figures.",
+  "observed": "The two full alphabets, Æ, Œ, æ, œ, ampersand, six punctuation signs and figures 1, 4, 9 and 2 are traced from the 1892 specimen. Six lining figures come from the same unnumbered 10-point design in the 1898 Dickinson specimen.",
+  "reconstructed": "Native impressions keep proportional spacing in the digital design. The ASCII apostrophe uses the observed right apostrophe drawing.",
+  "sources": [
+    {
+      "title": "Popular Designs for Artistic Printers, Central and Boston Type Foundries (1892), Cushing Monotone, archive leaf 26",
+      "file": "reference/central-boston-1892-leaf-26.jp2",
+      "url": "https://archive.org/details/CentralBoston1892Specimen/page/n26/mode/1up",
+      "rights": "1892 United States publication, public domain by age. The archived JP2 member is retained unchanged.",
+      "rights_url": "https://archive.org/metadata/CentralBoston1892Specimen"
+    },
+    {
+      "title": "Desk Book of Printing Types, Dickinson branch, American Type Founders Company (1898), Cushing Monotone, printed p. 100, archive leaf 122",
+      "file": "reference/atf-deskbook-1898-leaf-122.jp2",
+      "url": "https://archive.org/details/deskbookofprinti00amer/page/n122/mode/1up",
+      "rights": "1898 United States publication, public domain by age. The archived JP2 member is retained unchanged.",
+      "rights_url": "https://archive.org/metadata/deskbookofprinti00amer"
+    }
+  ],
+  "character_style": "mixed-case",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZÆŒ&abcdefghijklmnopqrstuvwxyzæœ1492356780’.,;-—'",
+  "character_set_notes": "The encoded repertoire comprises the directly attested alphabet, lining figures, connected historic letterforms and source punctuation.",
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Potrace 1.16",
+      "Pillow 12.3.0",
+      "fontTools 4.64.0"
+    ],
+    "notes": "Exact source comparisons and the measured pairing are in source/METHOD.md."
+  }
+}

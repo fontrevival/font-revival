@@ -4,7 +4,7 @@ Word ornaments, floral details, border components and corners from the Boston Ty
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**715 icon(s) · Version 1.004 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**715 icon(s) · Version 1.005 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/BostonOrnaments1889-Regular.otf) · [TTF](fonts/BostonOrnaments1889-Regular.ttf) · [WOFF2](web/BostonOrnaments1889-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -120,6 +120,7 @@ The fonts and editable font source data are available under your choice of the [
 - [Boston Type Foundry specimen (1889), Santa Claus border, printed p. 205, PDF p. 211, archive leaf 211.](https://archive.org/details/specimenbookfrom00unse/page/n211/mode/1up) — 1889 United States publication, public domain by age. Original JP2 of the Library of Congress copy in the Internet Archive. [Rights basis](https://archive.org/metadata/specimenbookfrom00unse).
 - [Lindsay Type Foundry specimen (1890), Pica borders, unnumbered PDF p. 203, archive leaf 203](https://archive.org/details/specimenofprinti00lind/page/n203/mode/1up) — 1890 United States publication, public domain by age. Original Library of Congress copy in the Internet Archive. [Rights basis](https://archive.org/metadata/specimenofprinti00lind).
 - [Lindsay Type Foundry specimen (1890), ornamental corners, unnumbered PDF p. 205, archive leaf 205](https://archive.org/details/specimenofprinti00lind/page/n205/mode/1up) — 1890 United States publication, public domain by age. Original Library of Congress copy in the Internet Archive. [Rights basis](https://archive.org/metadata/specimenofprinti00lind).
+- [Popular Designs for Artistic Printers (1892), Combination Ornaments Series K, unnumbered archive leaf 158](https://babel.hathitrust.org/cgi/pt?id=mdp.39015063770823&seq=159) — 1892 United States publication in the public domain. University of Michigan copy digitized by Google via HathiTrust. [Rights basis](https://hdl.handle.net/2027/mdp.39015063770823).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

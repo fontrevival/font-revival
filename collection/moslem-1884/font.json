@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "moslem-1884",
+  "name": "Moslem 1884",
+  "style": "Regular",
+  "version": "1.000",
+  "postscript_name": "Moslem1884-Regular",
+  "year": 1884,
+  "designer": "John K. Rogers (named patentee)",
+  "foundry": "Boston Type Foundry",
+  "description": "Tall, tightly spaced display serif with angular crossbars and alternate descending strokes.",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789&.,;:!?-$’",
+  "character_set_notes": "Includes both Latin alphabets, ten figures, ten directly witnessed marks and fourteen extended sorts available through two OpenType stylistic sets.",
+  "sample_text": "Moslem",
+  "observed": "The original 1884 patent and three matching foundry showings provide the full alphabet, figures and punctuation. The 1898 ATF showing supplies uppercase Y, while the patent establishes thirteen alternate shapes. The 1892 specimen supplies the extended K.",
+  "reconstructed": "Common scale, baseline alignment, spacing and the space sort are editorial. Surface defects were removed from the original impressions.",
+  "sources": [
+    {
+      "title": "John K. Rogers, US design patent D15,117, July 1, 1884, alphabet plate",
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D015117",
+      "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D015117",
+      "rights": "United States patent publication. Public domain.",
+      "file": "reference/D15117.pdf"
+    },
+    {
+      "title": "Boston Type Foundry, Specimen Book (1889), Moslem, printed p. 189",
+      "url": "https://archive.org/details/specimenbookfrom00unse/page/n195/mode/1up",
+      "rights_url": "https://archive.org/metadata/specimenbookfrom00unse",
+      "rights": "Library of Congress copy. Public domain in the United States.",
+      "file": "reference/boston-1889-leaf195.jp2"
+    },
+    {
+      "title": "Central and Boston Type Foundries, Popular Designs for Artistic Printers (1892), archive leaf 95",
+      "url": "https://archive.org/details/CentralBoston1892Specimen/page/n95/mode/1up",
+      "rights_url": "https://archive.org/metadata/CentralBoston1892Specimen",
+      "rights": "University of Michigan copy. Public domain in the United States.",
+      "file": "reference/central-boston-1892-leaf095.jp2"
+    },
+    {
+      "title": "American Type Founders, Desk Book of Printing Types (1898), printed p. 455",
+      "url": "https://archive.org/details/deskbookofprinti00amer/page/n457/mode/1up",
+      "rights_url": "https://archive.org/metadata/deskbookofprinti00amer",
+      "rights": "Internet Archive digitization. Public domain in the United States.",
+      "file": "reference/atf-desk-1898-leaf457.jp2"
+    }
+  ],
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Potrace 1.16",
+      "FontTools",
+      "Pillow"
+    ],
+    "notes": "The named historical series is revived as one scalable font, including its extended letters."
+  }
+}

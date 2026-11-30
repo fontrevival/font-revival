@@ -9169,36 +9169,44 @@
       "frame_threshold": 185
     },
     "": {
-      "file": "reference/boston-276.jp2",
+      "file": "reference/central-boston-1892-leaf-154.jp2",
       "box": [
-        2471,
-        1207,
-        2513,
-        1252
+        3414,
+        3879,
+        3504,
+        4006
       ],
+      "threshold": 155,
+      "blur": 1.45,
+      "component_min_area": 16,
+      "fill_holes": 0,
+      "tolerance": 0.56,
       "height": 1800,
       "max_ink_dimension": 1800,
-      "center_vertical": true,
+      "center_vertical": false,
       "y_min": 0,
       "bearings": [
-        64,
-        64
+        60,
+        60
       ],
-      "threshold": 185,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Lower label excluded after native crop review. Crop edges measured against native ink to retain complete extremities. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform.",
+      "advance_width": 1517,
+      "frame_threshold": 175,
       "multitone": {
         "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 185
-        },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
+          "primary": 105,
+          "secondary": 137,
+          "tertiary": 175
+        }
       },
-      "frame_threshold": 185
+      "notes": "The separate 1892 plate preserves the round head and its short, straight-sided stem. The 1889 mark is smaller and its stem blends into the edge of the round head.",
+      "post_trace_transform": [
+        1,
+        0,
+        0,
+        1,
+        18.8090812197878,
+        0
+      ]
     },
     "": {
       "file": "reference/boston-276.jp2",

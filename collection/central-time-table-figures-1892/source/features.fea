@@ -1,0 +1,19 @@
+languagesystem DFLT dflt;
+languagesystem latn dflt;
+@series31 = [zero one two three four five six seven eight nine];
+@series32 = [zero.heavy one.heavy two.heavy three.heavy four.heavy five.heavy six.heavy seven.heavy eight.heavy nine.heavy];
+@series33 = [zero.oldstyle one.oldstyle two.oldstyle three.oldstyle four.oldstyle five.oldstyle six.oldstyle seven.oldstyle eight.oldstyle nine.oldstyle];
+@series34 = [zero.heavy.oldstyle one.heavy.oldstyle two.heavy.oldstyle three.heavy.oldstyle four.heavy.oldstyle five.heavy.oldstyle six.heavy.oldstyle seven.heavy.oldstyle eight.heavy.oldstyle nine.heavy.oldstyle];
+feature ss01 {
+    featureNames { name "Heavy Face"; };
+    sub @series31 by @series32;
+    sub @series33 by @series34;
+} ss01;
+feature onum {
+    sub @series31 by @series33;
+    sub @series32 by @series34;
+} onum;
+feature lnum {
+    sub @series33 by @series31;
+    sub @series34 by @series32;
+} lnum;

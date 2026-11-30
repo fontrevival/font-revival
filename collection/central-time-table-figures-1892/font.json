@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "central-time-table-figures-1892",
+  "name": "Central Time Table Figures 1892",
+  "style": "Regular",
+  "version": "1.000",
+  "postscript_name": "CentralTimeTableFigures1892-Regular",
+  "year": 1892,
+  "designer": "Unidentified in the historical specimen",
+  "foundry": "Central Type Foundry",
+  "description": "Tabular lining and oldstyle numerals in the light and heavy faces used to separate morning and afternoon timetable entries.",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "license": "MIT OR OFL-1.1",
+  "sample_text": "0730 1852 0123456789",
+  "observed": "All forty figures from the four historical series, light lining No. 31, heavy lining No. 32, light oldstyle No. 33 and heavy oldstyle No. 34.",
+  "reconstructed": "All numerals follow direct historical impressions. The modern figure cell is one en, with a matching figure space. OpenType features make the four styles available in a single font.",
+  "character_set": " 0123456789 ",
+  "character_set_notes": "This historical face consists of tabular figures only. It encodes decimal digits and regular and figure spaces. The OpenType oldstyle and heavy face features offer the alternate styles.",
+  "sources": [
+    {
+      "title": "Popular Designs for Artistic Printers (1892), Special Figures for Time Tables, unnumbered archive leaf 152",
+      "url": "https://archive.org/details/CentralBoston1892Specimen/page/n152/mode/1up",
+      "file": "reference/leaf-152.jp2",
+      "rights_url": "https://archive.org/metadata/CentralBoston1892Specimen",
+      "rights": "United States publication from 1892 in the public domain. University of Michigan copy digitized by HathiTrust and offered by Internet Archive.",
+      "sha256": "875682d11c0682750e7b159958b54b8bd8191c7c03180e25decf1dddbb0609af"
+    },
+    {
+      "title": "Popular Designs for Artistic Printers (1892), Special Figures for Time Tables, unnumbered archive leaf 153",
+      "url": "https://archive.org/details/CentralBoston1892Specimen/page/n153/mode/1up",
+      "file": "reference/leaf-153.jp2",
+      "rights_url": "https://archive.org/metadata/CentralBoston1892Specimen",
+      "rights": "United States publication from 1892 in the public domain. University of Michigan copy digitized by HathiTrust and offered by Internet Archive.",
+      "sha256": "b9e11a604e5849e81b27f27407dfeb26793a0278b7d8ed187717666926abc245"
+    }
+  ],
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Potrace 1.16",
+      "FontTools",
+      "Pillow"
+    ],
+    "notes": "Four authentic numeral series use their measured en-set width across two source plates."
+  }
+}

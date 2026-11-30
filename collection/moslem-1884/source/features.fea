@@ -1,0 +1,24 @@
+languagesystem DFLT dflt;
+languagesystem latn dflt;
+
+feature ss01 {
+  featureNames { name "Extended forms"; };
+  sub A by A.alt1;
+  sub H by H.alt1;
+  sub M by M.alt1;
+  sub N by N.alt1;
+  sub R by R.alt1;
+  sub S by S.alt1;
+  sub h by h.alt1;
+  sub k by k.alt1;
+  sub m by m.alt1;
+  sub n by n.alt1;
+  sub K by K.alt1;
+} ss01;
+
+feature ss02 {
+  featureNames { name "Second extensions"; };
+  sub A by A.alt2;
+  sub H by H.alt2;
+  sub M by M.alt2;
+} ss02;

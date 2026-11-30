@@ -58,3 +58,9 @@ of 1890. Its clearer native examples restore engraved hairlines, shaded
 leaf details, ring openings and rounded terminal loops. Each recipe records
 the exact crop and quarter turn. The Boston source settings remain in the
 inventory. All glyph names, codepoints and advances are preserved.
+
+The 1892 Central and Boston specimen provides the preferred detached impressions
+for six Series K Combination Ornaments. Rotation preserves the existing
+orientation. The original Boston witness and native 1892 crop both remain
+documented. Direct readings of the Boston labels also correct nine stock
+numbers while preserving established IDs, codepoints and advances.
