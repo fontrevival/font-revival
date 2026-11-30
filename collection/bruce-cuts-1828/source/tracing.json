@@ -144,27 +144,36 @@
       ]
     },
     "": {
-      "file": "reference/crops/bruce-1828-p237-cut-164.png",
+      "file": "reference/ryan-1894-leaf-291.jp2",
       "box": [
-        0,
-        0,
-        416,
-        296
+        1749,
+        1492,
+        1893,
+        1580
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
+      "threshold": 153,
+      "frame_threshold": 202,
+      "blur": 0.24,
+      "component_min_area": 3,
+      "fill_holes": 0,
+      "alphamax": 0.8,
+      "tolerance": 0.34,
+      "height": 1500,
       "y_min": 0,
       "bearings": [
-        64,
-        64
+        0,
+        0
       ],
-      "threshold": 135,
-      "blur": 0.4,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Observed White L S lettering in an outlined dark seal. Native crop and source orientation recorded in crops.json. No invented pictorial content or stretched proportions. Retain the independent border and dark lettered field.",
-      "keep_components": 2
+      "advance_width": 1928,
+      "post_trace_transform": [
+        0.7183182685503654,
+        0,
+        0,
+        0.8778204728288185,
+        51.185424398250206,
+        245.09961574454064
+      ],
+      "notes": "Ryan No. 6173. The source fit retains the earlier icon frame and advance."
     },
     "": {
       "file": "reference/howe1830-crops/howe-1830-p188-metal-104.png",

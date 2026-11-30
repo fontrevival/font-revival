@@ -4,7 +4,7 @@ Pictorial cuts, framed scenes, animals, tools, heraldry and pointing hands from 
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**499 icon(s) · Version 1.007 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**499 icon(s) · Version 1.008 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/BruceCuts1828-Regular.otf) · [TTF](fonts/BruceCuts1828-Regular.ttf) · [WOFF2](web/BruceCuts1828-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -187,6 +187,7 @@ The fonts and editable font source data are available under your choice of the [
 - [Specimen of printing types and ornaments, J. Howe & Co. (1830), unpaginated PDF page 280, archive leaf 280](https://archive.org/details/specimenofprinti00jhow/page/n280/mode/1up) — 1830 US publication, public domain by age. Library of Congress scan; the retained archive record states that the Library is unaware of copyright restrictions. [Rights basis](https://archive.org/details/specimenofprinti00jhow).
 - [Specimen of printing types and ornaments, J. Howe & Co. (1830), unpaginated PDF page 282, archive leaf 282](https://archive.org/details/specimenofprinti00jhow/page/n282/mode/1up) — 1830 US publication, public domain by age. Library of Congress scan; the retained archive record states that the Library is unaware of copyright restrictions. [Rights basis](https://archive.org/details/specimenofprinti00jhow).
 - [Specimen of printing types and ornaments, J. Howe & Co. (1830), unpaginated PDF page 289, archive leaf 289](https://archive.org/details/specimenofprinti00jhow/page/n289/mode/1up) — 1830 US publication, public domain by age. Library of Congress scan; the retained archive record states that the Library is unaware of copyright restrictions. [Rights basis](https://archive.org/details/specimenofprinti00jhow).
+- [John Ryan Foundry, Latest and Standard Faces in Type (1894), Newspaper Cuts, printed p. 385, archive leaf 291](https://archive.org/details/lateststandardfa00ryan/page/n291/mode/1up) — United States publication of 1894, public domain by age. Library of Congress copy digitized for Internet Archive. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and
