@@ -481,7 +481,8 @@ class IconWorkflowTests(unittest.TestCase):
             with self.subTest(section=section['id']):
                 self.assertTrue(section['historical_heading'])
                 page_key = 'pdf_page' if 'pdf_pages' in section else 'printed_page'
-                self.assertTrue(set(section[page_key + 's']) <= {i[page_key] for i in m['icons']})
+                self.assertTrue(set(section[page_key + 's']) <= {
+                    i.get('catalogue_location', i)[page_key] for i in m['icons']})
                 self.assertTrue(set(section.get('icons', [])) <= {i['id'] for i in m['icons']})
                 selected = [i for i in m['icons'] if section in revival.icon_specimen_sections(m, i, taxonomy)]
                 self.assertTrue(selected)
@@ -531,6 +532,8 @@ class IconWorkflowTests(unittest.TestCase):
         self.assertEqual(revival.icon_specimen_sections(m, m['icons'][0], taxonomy), [section])
         other = m['icons'][0] | {'pdf_page': 282}
         self.assertEqual(revival.icon_specimen_sections(m, other, taxonomy), [])
+        earlier = {key: m['icons'][0][key] for key in ('source_index', 'pdf_page', 'printed_page')}
+        self.assertEqual(revival.icon_specimen_sections(m, other | {'catalogue_location': earlier}, taxonomy), [section])
         revival.build_family(self.family)
         self.assertTrue((self.family / 'specimens/specimen.pdf').exists())
         for invalid in (0, -1, '121', True):

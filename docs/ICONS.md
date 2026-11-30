@@ -305,6 +305,12 @@ Each `font.json` icon entry records:
 Gallery search uses names, these tags, collections and specimen section headings.
 Prefer familiar words such as Christmas, Santa, winter, portrait, beard and pipe over catalogue numbers or foundry names.
 Keep specimen numbers and page references in the source records for provenance.
+When a clearer impression from another book supplies the outline, the icon's
+`source_index`, `printed_page` and `pdf_page` identify that impression.
+An optional `catalogue_location` records the earlier source index and page
+locators that identify the icon's historical section. For a non-PDF witness,
+include its `source_location`. The gallery links both impressions and retains
+the original section membership.
 Omit tags that describe the entire collection, such as Victorian and vintage;
 tags should help distinguish one cut from another.
 

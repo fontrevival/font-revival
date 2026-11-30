@@ -199,6 +199,20 @@ def validate_icon_metadata(path, m):
         index = icon.get("source_index")
         if type(index) is not int or not 0 <= index < len(m["sources"]):
             raise ValueError("Icon needs a valid source_index.")
+        location = icon.get("catalogue_location")
+        if location is not None:
+            if not isinstance(location, dict) or not {"source_index", "printed_page", "pdf_page"} <= location.keys():
+                raise ValueError("An earlier catalogue location needs its source index and page locators.")
+            earlier = location["source_index"]
+            if type(earlier) is not int or not 0 <= earlier < len(m["sources"]):
+                raise ValueError("Invalid earlier catalogue source index.")
+            for key in ("printed_page", "pdf_page"):
+                page = location[key]
+                if page is not None and (type(page) is not int or page < 1):
+                    raise ValueError("Invalid earlier catalogue page.")
+            if location["pdf_page"] is None and not (
+                    isinstance(location.get("source_location"), str) and location["source_location"].strip()):
+                raise ValueError("An earlier non-PDF witness needs a source location.")
         if not isinstance(icon.get("tags"), list) or any(not isinstance(t, str) for t in icon["tags"]):
             raise ValueError("Icon tags must be a list of strings.")
         entry = recipe["glyphs"].get(chr(int(cp, 16)))
@@ -524,9 +538,13 @@ def fit_pdf(c, text, name, size, x, y, width):
     c.drawString(x, y, text)
 
 
-def fit_wide_proof_glyphs(path):
+def proof_profile(path):
     profile = path / "source" / "proof.json"
-    return profile.is_file() and json.loads(profile.read_text()).get("fit_wide_glyphs") is True
+    return json.loads(profile.read_text()) if profile.is_file() else {}
+
+
+def fit_wide_proof_glyphs(path):
+    return proof_profile(path).get("fit_wide_glyphs") is True
 
 
 def register_pdf_font(name, file):
@@ -552,7 +570,8 @@ def specimen(path, m):
         return (''.join(ch for ch in text if ord(ch) in codepoints).strip()
                 if "character_set" in m else text)
     title = m["name"]
-    if ("character_set" in m and m.get("character_style") == "capitals-only"
+    neutral_title = proof_profile(path).get("specimen_title") == "neutral"
+    if (not neutral_title and "character_set" in m and m.get("character_style") == "capitals-only"
             and not any(ord(ch) in codepoints for ch in "abcdefghijklmnopqrstuvwxyz")):
         title = title.upper()
     pdfname = m["id"]
@@ -564,7 +583,10 @@ def specimen(path, m):
     c.setFillColor(HexColor(ACCENT)); c.setFont("Helvetica", 10)
     c.drawString(42, 550, f'FONT REVIVAL     /     {m["year"]}     /     {m["version"]}')
     c.setFillColor(HexColor(INK))
-    fit_pdf(c, supported(title), pdfname, 82, 42, 431, 758)
+    if neutral_title:
+        fit_pdf(c, title, "Helvetica", 54, 42, 431, 758)
+    else:
+        fit_pdf(c, supported(title), pdfname, 82, 42, 431, 758)
     fit_pdf(c, m["sample_text"], pdfname, 43, 42, 339, 758)
     for line, y in [("ABCDEFGHIJKLMNOPQRSTUVWXYZ", 253), ("abcdefghijklmnopqrstuvwxyz", 200),
                     ("0123456789  & ! ? @ $ % ( )", 147)]:
@@ -599,11 +621,14 @@ def specimen(path, m):
     for text, y, size in [(title, 260, 155), (m["sample_text"], 422, 92),
                            ("ABCDEFGHIJKLMNOPQRSTUVWXYZ", 561, 64),
                            ("abcdefghijklmnopqrstuvwxyz 0123456789", 681, 64)]:
-        text = supported(text)
-        font = ImageFont.truetype(str(ttf), size)
-        width = draw.textlength(text, font=font)
-        if width > 1460:
-            font = ImageFont.truetype(str(ttf), int(size * 1460 / width))
+        if y == 260 and neutral_title:
+            font = ImageFont.load_default(size=91)
+        else:
+            text = supported(text)
+            font = ImageFont.truetype(str(ttf), size)
+            width = draw.textlength(text, font=font)
+            if width > 1460:
+                font = ImageFont.truetype(str(ttf), int(size * 1460 / width))
         draw.text((70, y), text, font=font, fill=INK, anchor="ls")
     draw.line((70, 754, 1530, 754), fill=ACCENT, width=2)
     draw.text((70, 779), "PRESERVE THE CHARACTER. KEEP THE TYPES.", font=label, fill=ACCENT)
@@ -1645,9 +1670,16 @@ def catalog_outputs():
         styles.append(f'@font-face{{font-family:"{m["id"]}";src:url("{base}/web/{m["postscript_name"]}.woff2") format("woff2");font-display:swap}}')
         links = " ".join(f'<a download href="{base}/{folder}/{m["postscript_name"]}.{ext}">{ext.upper()} <span aria-hidden="true">↗</span></a>'
                          for folder, ext in [("fonts", "otf"), ("fonts", "ttf"), ("web", "woff2")])
+        heading = e["name"]
+        heading_face = f"'{m['id']}',serif"
+        title_style = proof_profile(path).get("gallery_title")
+        if title_style == "neutral":
+            heading_face = "Arial,Helvetica,sans-serif"
+        elif title_style == "capitals":
+            heading = html.escape(m["name"].upper())
         cards.append(f'''<article class="font-card" id="{m["id"]}">
   <div class="card-meta"><span>{e["year"]} / {e["foundry"]}</span><span>{len(entries):02d}</span></div>
-  <h2 style="font-family:'{m["id"]}',serif">{e["name"]}</h2>
+  <h2 style="font-family:{heading_face}">{heading}</h2>
   <p class="description">{e["description"]}</p>
   <div class="type-sample" style="font-family:'{m["id"]}',serif" data-default="{e["sample_text"]}">{e["sample_text"]}</div>
   <p class="coverage">{m["characters"]} characters{ ' · Capitals only' if m.get('character_style') == 'capitals-only' else ''} · Regular · v{e["version"]}</p>
@@ -1667,11 +1699,12 @@ def catalog_outputs():
 def icon_specimen_sections(m, record, taxonomy):
     """Resolve historical headings independently of shared browsing categories."""
     sections = []
+    location = record.get('catalogue_location', record)
     for section in taxonomy['sections']:
         if section['collection'] != m['id']:
             continue
         page_key = 'pdf_page' if 'pdf_pages' in section else 'printed_page'
-        if record[page_key] not in section[page_key + 's']:
+        if location[page_key] not in section[page_key + 's']:
             continue
         if 'icons' in section and record['id'] not in section['icons']:
             continue
@@ -1759,6 +1792,11 @@ def icon_detail(m, r, sections):
         source = m['sources'][r['source_index']]
         source_page += (f'  <p class="source-citation"><a href="{html.escape(source["url"], quote=True)}">'
                         f'{html.escape(r["source_label"])}</a></p>\n')
+    if earlier := r.get('catalogue_location'):
+        witness = m['sources'][earlier['source_index']]
+        source_page += (f'  <p class="source-citation">Earlier catalogue impression · '
+                        f'<a href="{html.escape(witness["url"], quote=True)}">'
+                        f'{html.escape(witness["title"])}</a></p>\n')
     bundle_links = f'<a download href="{base}/downloads/{m["id"]}-web.zip">Download web bundle (ZIP)</a>'
     bundle_instruction = f'<a download href="{base}/downloads/{m["id"]}-web.zip">Download the web bundle (ZIP)</a>, unzip it, then place the extracted <code>collection</code> folder beside your HTML file. Keep its subfolders together. The examples below will then work as written; adjust the paths if you put the folder elsewhere. The bundle includes the SVGs, PNGs, fonts, CSS, instructions and license notices.'
     if len(m.get('web_bundle_parts', [])) > 1:
