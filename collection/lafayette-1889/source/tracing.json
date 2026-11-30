@@ -1187,26 +1187,28 @@
       "notes": "Observed 54-point f; ATF 1897, leaf 241. Row: Butterfly. Uniform scale from 151-pixel ordinary cap body; original digital advance retained."
     },
     "x": {
-      "file": "reference/pdf-191.jp2",
+      "file": "reference/ryan-1894-leaf-144.jp2",
       "box": [
-        1157,
-        3377,
-        1179,
-        3407
+        1807,
+        1325,
+        1858,
+        1424
       ],
       "rotation": 0,
-      "height": 519,
-      "y_min": 27,
+      "threshold": 232,
+      "paper_normalization_radius": 8,
+      "keep_components": 1,
+      "blur": 0.31,
+      "fill_holes": 2,
+      "tolerance": 0.54,
+      "alphamax": 0.95,
+      "notes": "Original Lafayette impression in Ryan printed p. 138, 24-point Executions.",
+      "height": 665.32,
+      "y_min": -17.74,
       "bearings": [
         35,
         35
-      ],
-      "blur": 0.45,
-      "threshold": 150,
-      "fill_holes": 12,
-      "component_min_area": 4,
-      "tolerance": 0.25,
-      "notes": "Observed impression; transcribed row 14, sort 14. Pixel measurements retained in source/rows.json."
+      ]
     },
     "K": {
       "file": "reference/atf1897-handy-leaf-241.jp2",
@@ -1276,6 +1278,54 @@
       "height": 593,
       "y_min": -47,
       "notes": "Observed 24-point w; ATF Desk Book 1898, printed p. 449, leaf 451. Growing Prosperous Rapidly 567. Uniform scale from 105 native pixels in the same line; original digital advance retained."
+    },
+    "q": {
+      "file": "reference/ryan-1894-leaf-144.jp2",
+      "box": [
+        1066,
+        1854,
+        1140,
+        2024
+      ],
+      "rotation": 0,
+      "threshold": 227,
+      "paper_normalization_radius": 8,
+      "keep_components": 1,
+      "blur": 0.31,
+      "fill_holes": 6,
+      "tolerance": 0.54,
+      "alphamax": 0.95,
+      "notes": "Original Lafayette impression in Ryan printed p. 138, 36-point Banquet.",
+      "height": 801.87,
+      "y_min": -272.43,
+      "bearings": [
+        35,
+        35
+      ]
+    },
+    "z": {
+      "file": "reference/ryan-1894-leaf-144.jp2",
+      "box": [
+        2015,
+        2226,
+        2093,
+        2390
+      ],
+      "rotation": 0,
+      "threshold": 229,
+      "paper_normalization_radius": 8,
+      "keep_components": 1,
+      "blur": 0.31,
+      "fill_holes": 8,
+      "tolerance": 0.54,
+      "alphamax": 0.95,
+      "notes": "Original Lafayette impression in Ryan printed p. 138, 48-point Breeze.",
+      "height": 550.0,
+      "y_min": -4.17,
+      "bearings": [
+        35,
+        35
+      ]
     }
   }
 }

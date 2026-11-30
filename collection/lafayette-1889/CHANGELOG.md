@@ -1,5 +1,9 @@
 # Changes
 
+## 1.003
+
+- Restore lowercase `qxz` from clearly printed original Ryan Lafayette impressions.
+
 ## 1.002
 
 - Offer fonts and editable font data under the choice MIT or SIL OFL 1.1,

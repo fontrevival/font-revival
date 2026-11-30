@@ -7,3 +7,5 @@ Three separately fitted masks interpret the observed ink levels. The portable mo
 The shared trace_specimen helper can replay the native artwork. The empty tone slots in the committed master receive their original curves from the source glyph files during artwork generation.
 
 The Diamond cutter and two additional Babcock presses retain their full ink-tone recipes in source/tone-recipes.json. Moderate monochrome threshold and curve adjustments keep the standard fonts within tested point limits.
+
+The Ryan revisions preserve encoded IDs and advance widths. Exact original scan rectangles and native ink band thresholds are recorded in ryan-1894-revisions.json.

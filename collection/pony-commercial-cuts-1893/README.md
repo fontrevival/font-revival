@@ -4,7 +4,7 @@ Pointing hands, advertising illustrations and an engraved divider from the Pony 
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**20 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**20 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/PonyCommercialCuts1893-Regular.otf) · [TTF](fonts/PonyCommercialCuts1893-Regular.ttf) · [WOFF2](web/PonyCommercialCuts1893-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -110,6 +110,7 @@ The fonts and editable font source data are available under your choice of the [
 - [Pony Specimen Book and Price List, printed p. 473](https://books.google.com.au/books?id=WQdQAAAAYAAJ&pg=PA473) — United States publication, 1893–1894, public domain. NYPL Robinson-Pforzheimer copy 33433006348530, digitized by Google. [Rights basis](https://catalog.hathitrust.org/Record/008609009).
 - [Pony Specimen Book and Price List, printed p. 474](https://books.google.com.au/books?id=WQdQAAAAYAAJ&pg=PA474) — United States publication, 1893–1894, public domain. NYPL Robinson-Pforzheimer copy 33433006348530, digitized by Google. [Rights basis](https://catalog.hathitrust.org/Record/008609009).
 - [Pony Specimen Book and Price List, printed p. 476](https://books.google.com.au/books?id=WQdQAAAAYAAJ&pg=PA476) — United States publication, 1893–1894, public domain. NYPL Robinson-Pforzheimer copy 33433006348530, digitized by Google. [Rights basis](https://catalog.hathitrust.org/Record/008609009).
+- [John Ryan Foundry, Latest and Standard Faces in Type (1894), Newspaper Cuts, printed p. 388, archive leaf 294](https://archive.org/details/lateststandardfa00ryan/page/n294/mode/1up) — United States publication of 1894, public domain by age. Library of Congress copy digitized for Internet Archive. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

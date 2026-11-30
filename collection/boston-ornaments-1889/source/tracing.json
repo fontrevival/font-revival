@@ -20436,37 +20436,40 @@
       }
     },
     "": {
-      "file": "reference/boston-270.jp2",
       "box": [
-        775,
-        2457,
-        1218,
-        2513
+        379,
+        851,
+        910,
+        927
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "rotation": 0,
+      "erase": [],
+      "height": 136.91987244317335,
+      "y_min": 830.5951567010947,
+      "center_vertical": false,
       "bearings": [
-        64,
+        66.00864176154391,
         64
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 215,
-      "frame_threshold": 230,
-      "blur": 0.3,
+      "blur": 0.16,
+      "threshold": 180,
       "component_min_area": 2,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Native scan crop measured against the page grid; catalogue label excluded. Observed orientation retained. Reviewed native contact sheets; recorded masks exclude nested neighbours and catalogue labels without changing ornamental linework.",
+      "alphamax": 0.82,
+      "tolerance": 0.31,
+      "frame_threshold": 200,
       "multitone": {
+        "separation": "native-mask-bands",
         "thresholds": {
-          "primary": 180,
-          "secondary": 215,
-          "tertiary": 230
-        },
-        "notes": "Three disjoint regions interpret scan ink strengths after local paper correction; the printed page does not establish separately coloured inks."
-      }
+          "primary": 127,
+          "secondary": 160,
+          "tertiary": 197
+        }
+      },
+      "file": "reference/ryan-1894-leaf-021.jp2",
+      "advance_width": 1928,
+      "center": false,
+      "ink_width": 1803.098389060558
     },
     "": {
       "file": "reference/boston-270.jp2",

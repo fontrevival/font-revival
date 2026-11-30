@@ -1,5 +1,9 @@
 # Changes
 
+## 1.006
+
+- Restore the open center and connecting hairlines of Fancy Dash No. 73 from Ryan's 1894 Fancy Dash No. 126, retaining U+E259, its placement and advance.
+
 ## 1.005
 
 - Restore six detailed Series K ornaments from the clearer 1892 impressions.

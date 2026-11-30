@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "impressions": [
+    {
+      "id": "boston-1889-p270-dash-73",
+      "glyph": "uniE259",
+      "source_index": 17,
+      "previous_source_index": 7,
+      "original_ryan_id": "ryan-1894-p15-fancy-dash-126",
+      "notes": "Matching twin narrow panels, open center and shoulder rosettes. Ryan restores the well-registered hairlines missing in the earlier impression.",
+      "recipe": {
+        "box": [
+          379,
+          851,
+          910,
+          927
+        ],
+        "rotation": 0,
+        "erase": [],
+        "height": 136.91987244317335,
+        "y_min": 830.5951567010947,
+        "center_vertical": false,
+        "bearings": [
+          66.00864176154391,
+          64
+        ],
+        "blur": 0.16,
+        "threshold": 180,
+        "component_min_area": 2,
+        "fill_holes": 0,
+        "alphamax": 0.82,
+        "tolerance": 0.31,
+        "frame_threshold": 200,
+        "multitone": {
+          "separation": "native-mask-bands",
+          "thresholds": {
+            "primary": 127,
+            "secondary": 160,
+            "tertiary": 197
+          }
+        },
+        "file": "reference/ryan-1894-leaf-021.jp2",
+        "advance_width": 1928,
+        "center": false,
+        "ink_width": 1803.098389060558
+      },
+      "registered_box": [
+        379,
+        851,
+        910,
+        927
+      ],
+      "source_sha256": "edcada4a000d03b2be6c0e731048749dd6b5309e75f5a7717edae718ff192e5e",
+      "original_and_replacement": {
+        "canonical_id": "boston-1889-p270-dash-73",
+        "source_upgrade_reason": "Matching twin narrow panels, open center and shoulder rosettes. Ryan restores the well-registered hairlines missing in the earlier impression.",
+        "exact_matching_proof": "opening-stock/exact-review.jpg"
+      },
+      "previous_recipe": {
+        "file": "reference/boston-270.jp2",
+        "box": [
+          775,
+          2457,
+          1218,
+          2513
+        ],
+        "height": 1800,
+        "max_ink_dimension": 1800,
+        "center_vertical": true,
+        "y_min": 0,
+        "bearings": [
+          64,
+          64
+        ],
+        "paper_normalization_radius": 12,
+        "threshold": 215,
+        "frame_threshold": 230,
+        "blur": 0.3,
+        "component_min_area": 2,
+        "fill_holes": 0,
+        "tolerance": 0.15,
+        "notes": "Native scan crop measured against the page grid; catalogue label excluded. Observed orientation retained. Reviewed native contact sheets; recorded masks exclude nested neighbours and catalogue labels without changing ornamental linework.",
+        "multitone": {
+          "thresholds": {
+            "primary": 180,
+            "secondary": 215,
+            "tertiary": 230
+          },
+          "notes": "Three disjoint regions interpret scan ink strengths after local paper correction; the printed page does not establish separately coloured inks."
+        }
+      },
+      "retained_ink_box": [
+        66,
+        833.9246602395156,
+        1861.375,
+        965.2872536767062
+      ],
+      "native_to_existing_ink_scale": [
+        0.3715225939503184,
+        0.33630240015791046
+      ],
+      "calibration_reason": "The clearer Ryan strokes use the established Boston ink box and advance. The small horizontal and vertical adjustments retain the catalogued metrics."
+    }
+  ]
+}

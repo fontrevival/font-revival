@@ -1,5 +1,9 @@
 # Changes
 
+## 1.002
+
+- Retrace 3 established engravings from the clearer 1894 Ryan impressions.
+
 ## 1.001
 
 - Add the Diamond paper cutter and Babcock Dispatch and Optimus presses.

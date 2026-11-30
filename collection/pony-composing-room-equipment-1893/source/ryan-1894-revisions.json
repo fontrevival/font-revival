@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "impressions": [
+    {
+      "id": "pony-1893-p422-chicago-border-ornament-case",
+      "glyph": "uniE004",
+      "source_index": 17,
+      "previous_source_index": 2,
+      "original_ryan_id": "ryan-1894-p411-border-case",
+      "notes": "The lower-right rail and corners remain intact while finer diagonals separate at the higher resolution.",
+      "recipe": {
+        "box": [
+          182,
+          640,
+          1170,
+          994
+        ],
+        "rotation": 0,
+        "erase": [],
+        "height": 825,
+        "y_min": 25,
+        "center_vertical": true,
+        "max_ink_dimension": 1375,
+        "bearings": [
+          40,
+          40
+        ],
+        "blur": 0.46,
+        "threshold": 165,
+        "component_min_area": 4,
+        "fill_holes": 0,
+        "alphamax": 0.94,
+        "tolerance": 0.31,
+        "frame_threshold": 199,
+        "multitone": {
+          "thresholds": {
+            "primary": 104,
+            "secondary": 167,
+            "tertiary": 199
+          },
+          "separation": "native-mask-bands"
+        },
+        "file": "reference/ryan-1894-leaf-317.jp2",
+        "advance_width": 1455,
+        "center": true
+      },
+      "registered_box": [
+        182,
+        640,
+        1170,
+        994
+      ],
+      "source_sha256": "6033527ca52dbf1097538c06dbeb300a02be6277baa0f2d66ae4c6a4a9b061f9",
+      "original_and_replacement": {
+        "canonical_id": "pony-1893-p422-chicago-border-ornament-case",
+        "evidence": "The narrow contiguous border slots and bold right-front foot match. The Ryan cut shows more of the lower-right rail.",
+        "source_status": "native historical stock",
+        "previous_file": "collection/pony-composing-room-equipment-1893/reference/pony-1893-p422.jpg",
+        "previous_crop": [
+          174,
+          190,
+          635,
+          350
+        ],
+        "prior_ink": {
+          "crop_pixels": [
+            461,
+            160
+          ],
+          "measured_ink_span": [
+            443,
+            148
+          ],
+          "strong_ink_area": 40065,
+          "significant_ink_at_crop_edges": {},
+          "line_density": 0.61108
+        },
+        "native_resolution_ratio": 2.135,
+        "source_upgrade_reason": "The lower-right rail and corners remain intact while finer diagonals separate at the higher resolution."
+      },
+      "previous_recipe": {
+        "file": "reference/pony-1893-p422.jpg",
+        "box": [
+          174,
+          190,
+          635,
+          350
+        ],
+        "rotation": 0,
+        "erase": [],
+        "height": 825,
+        "y_min": 25,
+        "center_vertical": true,
+        "max_ink_dimension": 1375,
+        "bearings": [
+          40,
+          40
+        ],
+        "blur": 0.42,
+        "threshold": 157,
+        "frame_threshold": 206,
+        "component_min_area": 3,
+        "fill_holes": 0,
+        "alphamax": 0.9,
+        "tolerance": 0.29,
+        "multitone": {
+          "thresholds": {
+            "primary": 61,
+            "secondary": 150,
+            "tertiary": 206
+          },
+          "separation": "native-mask-bands"
+        },
+        "notes": "Registered whole catalogue engraving with historical shadows and proportions."
+      }
+    }
+  ]
+}

@@ -4,7 +4,7 @@ Engraved paper cutters, illustrated presses, overhead fittings and bindery machi
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**37 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**37 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/PonyPressroomAndBinderyEquipment1893-Regular.otf) · [TTF](fonts/PonyPressroomAndBinderyEquipment1893-Regular.ttf) · [WOFF2](web/PonyPressroomAndBinderyEquipment1893-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -127,6 +127,14 @@ The fonts and editable font source data are available under your choice of the [
 - [Pony Specimen Book and Price List, printed p. 489](https://books.google.com.au/books?id=WQdQAAAAYAAJ&pg=PA489) — United States publication, 1893–1894, public domain. NYPL Robinson-Pforzheimer copy 33433006348530, digitized by Google. [Rights basis](https://catalog.hathitrust.org/Record/008609009).
 - [Pony Specimen Book and Price List, printed p. 490](https://books.google.com.au/books?id=WQdQAAAAYAAJ&pg=PA490) — United States publication, 1893–1894, public domain. NYPL Robinson-Pforzheimer copy 33433006348530, digitized by Google. [Rights basis](https://catalog.hathitrust.org/Record/008609009).
 - [Pony Specimen Book and Price List, printed p. 491](https://books.google.com.au/books?id=WQdQAAAAYAAJ&pg=PA491) — United States publication, 1893–1894, public domain. NYPL Robinson-Pforzheimer copy 33433006348530, digitized by Google. [Rights basis](https://catalog.hathitrust.org/Record/008609009).
+- [Latest and Standard Faces in Type, printed p. 392](https://archive.org/details/lateststandardfa00ryan/page/n298/mode/1up) — United States edition, 1894, public domain. Library of Congress copy and scan. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
+- [Latest and Standard Faces in Type, printed p. 427](https://archive.org/details/lateststandardfa00ryan/page/n333/mode/1up) — United States edition, 1894, public domain. Library of Congress copy and scan. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
+- [Latest and Standard Faces in Type, printed p. 433](https://archive.org/details/lateststandardfa00ryan/page/n339/mode/1up) — United States edition, 1894, public domain. Library of Congress copy and scan. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
+- [Latest and Standard Faces in Type, printed p. 434](https://archive.org/details/lateststandardfa00ryan/page/n340/mode/1up) — United States edition, 1894, public domain. Library of Congress copy and scan. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
+- [Latest and Standard Faces in Type, printed p. 435](https://archive.org/details/lateststandardfa00ryan/page/n341/mode/1up) — United States edition, 1894, public domain. Library of Congress copy and scan. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
+- [Latest and Standard Faces in Type, printed p. 436](https://archive.org/details/lateststandardfa00ryan/page/n342/mode/1up) — United States edition, 1894, public domain. Library of Congress copy and scan. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
+- [Latest and Standard Faces in Type, printed p. 454](https://archive.org/details/lateststandardfa00ryan/page/n360/mode/1up) — United States edition, 1894, public domain. Library of Congress copy and scan. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
+- [Latest and Standard Faces in Type, printed p. 455](https://archive.org/details/lateststandardfa00ryan/page/n361/mode/1up) — United States edition, 1894, public domain. Library of Congress copy and scan. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and
@@ -143,3 +151,7 @@ python scripts/fontrevival.py glyph pony-pressroom-bindery-equipment-1893 uniE00
 ## Sprite files
 
 The sprites span numbered SVG files in `web/`. Each icon’s manifest entry and gallery example names the file containing it. Keep all sprite files together when distributing the collection.
+
+## Detailed engravings and font limits
+
+SVG and the editable CFF master retain the full outlines. The OTF, TTF and webfonts use reviewed approximations for outlines exceeding font renderer limits. Their measurements and master fingerprints are recorded in `source/truetype-glyphs/`; see `source/METHOD.md` for display-size review.

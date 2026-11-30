@@ -3,7 +3,7 @@
   "id": "lafayette-1889",
   "name": "Lafayette 1889",
   "style": "Regular",
-  "version": "1.002",
+  "version": "1.003",
   "postscript_name": "Lafayette1889-Regular",
   "year": 1889,
   "designer": "Unidentified in the consulted historical specimen",
@@ -12,8 +12,8 @@
   "license": "MIT OR OFL-1.1",
   "copyright": "Copyright (c) 2026 Harold Lehmann",
   "sample_text": "Mechanical Emporium",
-  "observed": "Directly traced characters: 0123456789ABCDEFGHILMNOPQRSTUWXYacdeghiklmnoprstuvy. Printed page 185, PDF page 191. Larger impressions anchor the master; smaller sizes supply additional characters. Original crops are also retained for separately labelled reconstructions. Additional directly traced impressions supply KVbfw. Exact editions, pages, crops, scale anchors and cleanup are recorded in source/tracing.json and reference/specimen-restoration-sources.json.",
-  "reconstructed": "Inferred companion letters and figures: JZjqz. Punctuation and remaining symbols are new project drawings. Both historical cases are retained. Spacing and harmonisation of optical sizes are modern choices. The 1889 suffix dates the source, not a claim of first release. Characters redrawn in place of coarse small-size traces: x; see companions.json for the construction of each.",
+  "observed": "Directly traced characters: 0123456789ABCDEFGHILMNOPQRSTUWXYacdeghiklmnoprstuvy. Printed page 185, PDF page 191. Larger impressions anchor the master; smaller sizes supply additional characters. Original crops are also retained for separately labelled reconstructions. Additional directly traced impressions supply KVbfw. Exact editions, pages, crops, scale anchors and cleanup are recorded in source/tracing.json and reference/specimen-restoration-sources.json. Original Ryan impressions directly supply lowercase q, x and z.",
+  "reconstructed": "Inferred companion letters JZ and j. Punctuation and remaining symbols are project drawings. Both historical cases are retained. Spacing and harmonisation of optical sizes are modern choices. The 1889 suffix dates the specimen.",
   "sources": [
     {
       "title": "Specimen book from the Boston type foundry (1889), Lafayette; printed p. 185, one-based PDF page 191, Internet Archive leaf 191",
@@ -35,6 +35,13 @@
       "file": "reference/atf1898-leaf-451.jp2",
       "rights": "1898 US publication, public domain by age. Historical scan and institutional metadata retained; no modern digital font used. Native JP2 page.",
       "rights_url": "https://archive.org/metadata/deskbookofprinti00amer"
+    },
+    {
+      "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), Lafayette, printed p. 138, archive leaf 144",
+      "url": "https://archive.org/details/lateststandardfa00ryan/page/n144/mode/1up",
+      "file": "reference/ryan-1894-leaf-144.jp2",
+      "rights": "1894 United States publication, public domain by age. Original Internet Archive JP2 member.",
+      "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
     }
   ],
   "revival": {

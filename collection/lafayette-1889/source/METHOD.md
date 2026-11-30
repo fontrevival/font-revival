@@ -33,13 +33,6 @@ python scripts/fontrevival.py build lafayette-1889
 Normal release builds use the canonical `font.ttx`, not the tracing recipe.
 Inspect source comparisons, the full inventory and words at several sizes.
 
-## Small-source reconstructions
-
-The following original crops are retained for comparison, but their enlarged
-scan outlines are replaced with explicit drawings: `x`. Each entry
-in `companions.json` explains its source relationships and inferred details.
-The source-comparison proof labels these as redrawn.
-
 The uncial capital W is an observed historical form, not a lowercase alias. The
 observed 24-point lowercase w preserves that double-bowl construction.
 The dotted i/j are shorter than the spurred h/k/l ascenders in the large source.
@@ -58,3 +51,7 @@ Digital advances are retained except where the source-proportioned outline
 needs additional sidebearings, as recorded per glyph. Compare the retained
 source crops with `../specimens/source-review.pdf` and the revision with
 `../specimens/specimen-restoration-review.pdf`.
+
+## Ryan Lafayette impressions
+
+The John Ryan Foundry sells the same Lafayette design on printed p. 138. Its 36-point Banquet, 24-point Executions and 48-point Breeze supply directly observed lowercase q, x and z. The measured x-height and baseline from each source row register the impressions to the family. The native JP2 page and exact crops accompany the replacement drawings.

@@ -64,3 +64,5 @@ for six Series K Combination Ornaments. Rotation preserves the existing
 orientation. The original Boston witness and native 1892 crop both remain
 documented. Direct readings of the Boston labels also correct nine stock
 numbers while preserving established IDs, codepoints and advances.
+
+The Ryan revisions preserve encoded IDs and advance widths. Exact original scan rectangles and native ink band thresholds are recorded in ryan-1894-revisions.json.
