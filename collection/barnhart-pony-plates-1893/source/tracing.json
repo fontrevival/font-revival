@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "font_metrics": {
+    "units_per_em": 2048,
+    "ascent": 1880,
+    "descent": -168,
+    "line_gap": 0,
+    "win_ascent": 1880,
+    "win_descent": 168,
+    "cap_height": 1640,
+    "x_height": 1090
+  },
+  "glyphs": {
+    "": {
+      "file": "reference/pony-reader-p002.png",
+      "box": [
+        230,
+        395,
+        1251,
+        1851
+      ],
+      "height": 1640,
+      "max_ink_dimension": 1900,
+      "center_vertical": true,
+      "y_min": 0,
+      "bearings": [
+        64,
+        64
+      ],
+      "blur": 0.43,
+      "threshold": 135,
+      "fill_holes": 0,
+      "component_min_area": 3,
+      "tolerance": 0.34,
+      "frame_threshold": 222,
+      "notes": "The outer frame and signed composite encompass five overlapping named views. The central Chicago frame overlaps the four partner scenes. The crop follows the complete outer engraving.",
+      "multitone": {
+        "thresholds": {
+          "primary": 116,
+          "secondary": 167,
+          "tertiary": 222
+        },
+        "notes": "Disjoint graded outline bands retain shaded details from the monochrome source.",
+        "separation": "native-mask-bands"
+      },
+      "monochrome_threshold_regions": [
+        {
+          "points_fraction": [
+            [
+              0.04,
+              0.947
+            ],
+            [
+              0.98,
+              0.947
+            ],
+            [
+              0.98,
+              0.994
+            ],
+            [
+              0.04,
+              0.994
+            ]
+          ],
+          "threshold": 174
+        },
+        {
+          "points_fraction": [
+            [
+              0.032,
+              0.391
+            ],
+            [
+              0.236,
+              0.391
+            ],
+            [
+              0.236,
+              0.431
+            ],
+            [
+              0.032,
+              0.431
+            ]
+          ],
+          "threshold": 160
+        },
+        {
+          "points_fraction": [
+            [
+              0.5,
+              0.827
+            ],
+            [
+              0.723,
+              0.827
+            ],
+            [
+              0.723,
+              0.891
+            ],
+            [
+              0.5,
+              0.891
+            ]
+          ],
+          "threshold": 159
+        }
+      ],
+      "post_trace_transform": [
+        1,
+        0.014,
+        -0.005,
+        1,
+        4.1,
+        -8.5
+      ]
+    },
+    "": {
+      "file": "reference/pony-reader-p060.png",
+      "box": [
+        588,
+        262,
+        880,
+        502
+      ],
+      "height": 1640,
+      "max_ink_dimension": 1900,
+      "center_vertical": true,
+      "y_min": 0,
+      "bearings": [
+        64,
+        64
+      ],
+      "blur": 0.28,
+      "threshold": 134,
+      "fill_holes": 0,
+      "component_min_area": 1,
+      "tolerance": 0.25,
+      "frame_threshold": 184,
+      "notes": "The top ribbon is intentionally blank in the Old Style Expanded heading. Its separate Patent Pending text lies below the marked plate.",
+      "multitone": {
+        "thresholds": {
+          "primary": 114,
+          "secondary": 145,
+          "tertiary": 184
+        },
+        "notes": "Disjoint graded outline bands retain shaded details from the monochrome source."
+      },
+      "monochrome_adaptive_threshold": {
+        "radius": 3,
+        "offset": 18,
+        "minimum": 94,
+        "maximum": 175
+      }
+    },
+    "": {
+      "file": "reference/pony-reader-p049.png",
+      "box": [
+        489,
+        248,
+        790,
+        480
+      ],
+      "height": 1640,
+      "max_ink_dimension": 1900,
+      "center_vertical": true,
+      "y_min": 0,
+      "bearings": [
+        64,
+        64
+      ],
+      "blur": 0.28,
+      "threshold": 138,
+      "fill_holes": 0,
+      "component_min_area": 1,
+      "tolerance": 0.25,
+      "frame_threshold": 188,
+      "notes": "The Universal Specimen heading preserves fine ribbon lettering and hatchwork. Its separately printed September 26, 1882 date is outside both ribbons and is masked. The Racine Circular heading witnesses the same complete mark without a date.",
+      "multitone": {
+        "thresholds": {
+          "primary": 116,
+          "secondary": 145,
+          "tertiary": 188
+        },
+        "notes": "Disjoint graded outline bands retain shaded details from the monochrome source."
+      },
+      "monochrome_adaptive_threshold": {
+        "radius": 3,
+        "offset": 18,
+        "minimum": 94,
+        "maximum": 175
+      },
+      "erase": [
+        [
+          5,
+          105,
+          73,
+          127
+        ],
+        [
+          226,
+          105,
+          295,
+          131
+        ]
+      ]
+    },
+    "": {
+      "file": "reference/pony-reader-p196.png",
+      "box": [
+        566,
+        263,
+        860,
+        500
+      ],
+      "height": 1640,
+      "max_ink_dimension": 1900,
+      "center_vertical": true,
+      "y_min": 0,
+      "bearings": [
+        64,
+        64
+      ],
+      "blur": 0.28,
+      "threshold": 137,
+      "fill_holes": 0,
+      "component_min_area": 1,
+      "tolerance": 0.25,
+      "frame_threshold": 188,
+      "notes": "The Vincent heading supplies the clean repeated curved Patent banner plus the visible Applied For wording at its sides.",
+      "multitone": {
+        "thresholds": {
+          "primary": 118,
+          "secondary": 145,
+          "tertiary": 188
+        },
+        "notes": "Disjoint graded outline bands retain shaded details from the monochrome source."
+      },
+      "monochrome_adaptive_threshold": {
+        "radius": 3,
+        "offset": 18,
+        "minimum": 94,
+        "maximum": 175
+      }
+    }
+  }
+}

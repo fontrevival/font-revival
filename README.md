@@ -115,6 +115,9 @@ open bowls, and looping terminals. Lowercase input uses capitals.
 | [Central Time Table Figures 1892](collection/central-time-table-figures-1892/) | Four en-set figure styles from the original timetable specimens, accessible through OpenType features. | [OTF](collection/central-time-table-figures-1892/fonts/CentralTimeTableFigures1892-Regular.otf) · [TTF](collection/central-time-table-figures-1892/fonts/CentralTimeTableFigures1892-Regular.ttf) · [Preview](collection/central-time-table-figures-1892/specimens/preview.png) · [PDF](collection/central-time-table-figures-1892/specimens/specimen.pdf) |
 | [Cushing Monotone 1892](collection/cushing-monotone-1892/) | A light slab-serif display with descending J, lining figures and the complete original mixed-case alphabet. | [OTF](collection/cushing-monotone-1892/fonts/CushingMonotone-1892-Regular.otf) · [TTF](collection/cushing-monotone-1892/fonts/CushingMonotone-1892-Regular.ttf) · [Preview](collection/cushing-monotone-1892/specimens/preview.png) · [PDF](collection/cushing-monotone-1892/specimens/specimen.pdf) |
 | [Cushing Monotone No. 2 1892](collection/cushing-monotone-no2-1892/) | Light slab-serif display with old-style figures and the original fused capital pairs. | [OTF](collection/cushing-monotone-no2-1892/fonts/CushingMonotoneNo2-1892-Regular.otf) · [TTF](collection/cushing-monotone-no2-1892/fonts/CushingMonotoneNo2-1892-Regular.ttf) · [Preview](collection/cushing-monotone-no2-1892/specimens/preview.png) · [PDF](collection/cushing-monotone-no2-1892/specimens/specimen.pdf) |
+| [Arcade 1889](collection/arcade-1889/) | Heyer’s wide show capitals, with curled finishing strokes and all ten historical figures. | [OTF](collection/arcade-1889/fonts/Arcade1889-Regular.otf) · [TTF](collection/arcade-1889/fonts/Arcade1889-Regular.ttf) · [Preview](collection/arcade-1889/specimens/preview.png) · [PDF](collection/arcade-1889/specimens/specimen.pdf) |
+| [Dante 1889](collection/dante-1889/) | Lauschke’s angular display capitals, figures and original directional ornaments. | [OTF](collection/dante-1889/fonts/Dante1889-Regular.otf) · [TTF](collection/dante-1889/fonts/Dante1889-Regular.ttf) · [Preview](collection/dante-1889/specimens/preview.png) · [PDF](collection/dante-1889/specimens/specimen.pdf) |
+| [Freak 1889](collection/freak-1889/) | Lauschke’s deliberately irregular mixed-case display with its historic asterisk and directional ornaments. | [OTF](collection/freak-1889/fonts/Freak1889-Regular.otf) · [TTF](collection/freak-1889/fonts/Freak1889-Regular.ttf) · [Preview](collection/freak-1889/specimens/preview.png) · [PDF](collection/freak-1889/specimens/specimen.pdf) |
 | [Brevet 1887](collection/brevet-1887/) | Lauschke’s ornamental display with the full historical alphabets, figures and two lowercase alternates. | [OTF](collection/brevet-1887/fonts/Brevet1887-Regular.otf) · [TTF](collection/brevet-1887/fonts/Brevet1887-Regular.ttf) · [Preview](collection/brevet-1887/specimens/preview.png) · [PDF](collection/brevet-1887/specimens/specimen.pdf) |
 | [Spenser 1887](collection/spenser-1887/) | Lauschke’s capitals with fine bracketed terminals, original figures and witnessed punctuation. | [OTF](collection/spenser-1887/fonts/Spenser1887-Regular.otf) · [TTF](collection/spenser-1887/fonts/Spenser1887-Regular.ttf) · [Preview](collection/spenser-1887/specimens/preview.png) · [PDF](collection/spenser-1887/specimens/specimen.pdf) |
 | [Huron 1889](collection/huron-1889/) | Lauschke’s ornamental Huron with both original alphabets, ten figures and witnessed punctuation. | [OTF](collection/huron-1889/fonts/Huron1889-Regular.otf) · [TTF](collection/huron-1889/fonts/Huron1889-Regular.ttf) · [Preview](collection/huron-1889/specimens/preview.png) · [PDF](collection/huron-1889/specimens/specimen.pdf) |
@@ -147,7 +150,7 @@ designs retain their documented historical lowercase and inferred companions.
 
 ## Ornaments and cuts
 
-The icon collection contains **7,365 designs across 42 collections**, delivered
+The icon collection contains **7,444 designs across 46 collections**, delivered
 as SVGs, sprites, desktop fonts and CSS webfonts. Collections with recorded tonal
 separation also include three-tone SVGs and transparent PNGs. The
 **Father Christmas, No. 4202** cut retains its engraving, proportions and character
@@ -180,6 +183,10 @@ specimen section; open an icon for previews, downloads and HTML examples.
 | [Central/Boston Ornaments 1892](collection/central-boston-ornaments-1892/) | 25 | [Downloads](collection/central-boston-ornaments-1892/README.md) |
 | [Central and Boston Display Ornaments 1892](collection/central-boston-display-ornaments-1892/) | 5 | [Downloads](collection/central-boston-display-ornaments-1892/README.md) |
 | [Central Eccentric Ornaments 1892](collection/central-eccentric-ornaments-1892/) | 5 | [Downloads](collection/central-eccentric-ornaments-1892/README.md) |
+| [Barnhart Pony Decorative Plates 1893](collection/barnhart-pony-plates-1893/) | 4 | [Downloads](collection/barnhart-pony-plates-1893/README.md) |
+| [Pony Printing Machines 1893](collection/pony-printing-machines-1893/) | 14 | [Downloads](collection/pony-printing-machines-1893/README.md) |
+| [Pony Date Lines 1893](collection/pony-date-lines-1893/) | 17 | [Downloads](collection/pony-date-lines-1893/README.md) |
+| [Pony Combination Ornaments 1893](collection/pony-combination-ornaments-1893/) | 44 | [Downloads](collection/pony-combination-ornaments-1893/README.md) |
 | [Pony Modern Corners 1893](collection/pony-modern-corners-1893/) | 12 | [Downloads](collection/pony-modern-corners-1893/README.md) |
 | [Pony Wood Borders 1893](collection/pony-wood-borders-1893/) | 11 | [Downloads](collection/pony-wood-borders-1893/README.md) |
 | [Pony Brownies 1893](collection/pony-brownies-1893/) | 19 | [Downloads](collection/pony-brownies-1893/README.md) |

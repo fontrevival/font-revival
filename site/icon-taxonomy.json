@@ -133,6 +133,18 @@
     },
     "pony-wood-borders-1893": {
       "type": "ornaments"
+    },
+    "barnhart-pony-plates-1893": {
+      "type": "cuts"
+    },
+    "pony-printing-machines-1893": {
+      "type": "cuts"
+    },
+    "pony-date-lines-1893": {
+      "type": "symbols"
+    },
+    "pony-combination-ornaments-1893": {
+      "type": "ornaments"
     }
   },
   "sections": [
@@ -4383,6 +4395,42 @@
       "pdf_pages": [
         null
       ]
+    },
+    {
+      "id": "pony-decorative-plates",
+      "label": "Barnhart decorative plates",
+      "historical_heading": "Branch houses and Great Western Type Foundry marks",
+      "collection": "barnhart-pony-plates-1893",
+      "pdf_pages": [
+        null
+      ]
+    },
+    {
+      "id": "pony-printing-equipment",
+      "label": "Pony printing equipment",
+      "historical_heading": "Printing and finishing equipment",
+      "collection": "pony-printing-machines-1893",
+      "pdf_pages": [
+        null
+      ]
+    },
+    {
+      "id": "pony-date-lines",
+      "label": "Pony date lines",
+      "historical_heading": "Electrotyped date lines, printed pp. 386–387",
+      "collection": "pony-date-lines-1893",
+      "pdf_pages": [
+        null
+      ]
+    },
+    {
+      "id": "pony-combination-ornaments",
+      "label": "Pony combination ornaments",
+      "historical_heading": "Combination Series Nos. 2 and 3, printed pp. 330–331",
+      "collection": "pony-combination-ornaments-1893",
+      "pdf_pages": [
+        null
+      ]
     }
   ],
   "categories": [
@@ -6473,6 +6521,16 @@
           "sections": [
             "pony-newspaper-mastheads"
           ]
+        },
+        {
+          "sections": [
+            "pony-decorative-plates"
+          ]
+        },
+        {
+          "sections": [
+            "pony-printing-equipment"
+          ]
         }
       ]
     },
@@ -7357,6 +7415,11 @@
             "month",
             "calendar"
           ]
+        },
+        {
+          "sections": [
+            "pony-date-lines"
+          ]
         }
       ]
     },
@@ -7400,6 +7463,50 @@
         {
           "sections": [
             "pony-wood-borders"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pony-decorative-plates",
+      "label": "Barnhart decorative plates",
+      "selectors": [
+        {
+          "sections": [
+            "pony-decorative-plates"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pony-printing-equipment",
+      "label": "Pony printing equipment",
+      "selectors": [
+        {
+          "sections": [
+            "pony-printing-equipment"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pony-date-lines",
+      "label": "Pony date lines",
+      "selectors": [
+        {
+          "sections": [
+            "pony-date-lines"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pony-combination-ornaments",
+      "label": "Pony combination ornaments",
+      "selectors": [
+        {
+          "sections": [
+            "pony-combination-ornaments"
           ]
         }
       ]
