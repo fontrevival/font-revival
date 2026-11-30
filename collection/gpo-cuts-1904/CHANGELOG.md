@@ -1,5 +1,9 @@
 # Changes
 
+## 1.002
+
+- Use clearer John Ryan Foundry impressions for 1 matching cut. The source inventory links both catalogue impressions.
+
 ## 1.001
 
 - Refresh the three Capitol compact font outlines against their aligned masters; document coverage-preserving reductions for Nos. 29 and 32 and compare all three at four display sizes.

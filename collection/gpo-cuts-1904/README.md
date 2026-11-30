@@ -4,7 +4,7 @@ Historical pictorial cuts, seals, ornamental wordmarks, borders, binding ornamen
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**597 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**597 icon(s) · Version 1.002 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/GPOCuts1904-Regular.otf) · [TTF](fonts/GPOCuts1904-Regular.ttf) · [WOFF2](web/GPOCuts1904-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -171,6 +171,7 @@ The fonts and editable font source data are available under your choice of the [
 - [Specimen book of the type faces in use in the Government Printing Office (1904), Document Division, unnumbered leaf wreath below Celtic type specimens; printed page40, Internet Archive leaf85](https://archive.org/details/specimenbookofty00unit_0/page/n85/mode/1up) — Historical United States Government Printing Office publication,1904. Public domain by age. Only the historical impression was traced; no modern digital font or artwork was used. [Rights basis](https://archive.org/metadata/specimenbookofty00unit_0).
 - [Job room type faces (1904), Celtic No. 2 business-card composition and four plain rules; printed page 39, PDF page 55, archive leaf 55](https://archive.org/details/123459_1904/page/n55/mode/1up) — 1904 United States publication, public domain by age. Historical native scan retained for comparison; no modern digital typeface used. [Rights basis](https://archive.org/metadata/123459_1904).
 - [A specimen of printing types, and ornaments cast in the letter-foundry of George Bruce (1828), unnumbered PDF page 255, No.452](https://hdl.handle.net/2027/nyp.33433006349736) — 1828 United States publication; historical artwork is public domain by age. New York Public Library copy digitized by Google, distributed by HathiTrust and mirrored by Circuitous Root. A faithful scan of the historical page, not a modern digital typeface. [Rights basis](https://circuitousroot.com/artifice/letters/press/noncomptype/typography/bruce/index.html).
+- [John Ryan Foundry, Latest and Standard Faces in Type (1894), Newspaper Cuts, printed p. 388, archive leaf 294](https://archive.org/details/lateststandardfa00ryan/page/n294/mode/1up) — United States publication of 1894, public domain by age. Library of Congress copy digitized for Internet Archive. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

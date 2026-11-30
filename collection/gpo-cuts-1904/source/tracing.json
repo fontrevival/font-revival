@@ -3077,65 +3077,44 @@
       }
     },
     "": {
-      "file": "reference/leaf-180.png",
+      "file": "reference/ryan-1894-leaf-294.jp2",
       "box": [
-        1208,
-        821,
-        1454,
-        1040
+        1792,
+        2356,
+        2058,
+        2603
       ],
-      "rotation": 0,
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
+      "threshold": 154,
+      "frame_threshold": 192,
+      "blur": 0.24,
+      "component_min_area": 3,
+      "fill_holes": 0,
+      "alphamax": 0.8,
+      "tolerance": 0.34,
+      "height": 1500,
       "y_min": 0,
       "bearings": [
-        64,
-        64
+        0,
+        0
       ],
-      "paper_normalization_radius": 0,
-      "threshold": 215,
-      "frame_threshold": 215,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Native monochrome threshold 215 retains the observed fine stripes, staff and finial. Rectangular masks remove four detached paper specks outside the complete engraving; source page retained. No unobserved content reconstructed.",
+      "advance_width": 1928,
+      "post_trace_transform": [
+        -1.1222462291401039,
+        0,
+        0,
+        1.0701894876009135,
+        1867.449690228147,
+        98.82768091900205
+      ],
+      "notes": "Ryan No. 6472. The source fit retains the earlier icon frame and advance.",
       "multitone": {
         "thresholds": {
-          "primary": 110,
-          "secondary": 155,
-          "tertiary": 210
+          "primary": 63,
+          "secondary": 139,
+          "tertiary": 192
         },
-        "separation": "native-mask-bands",
-        "round_inputs": false
-      },
-      "erase": [
-        [
-          215,
-          47,
-          245,
-          90
-        ],
-        [
-          90,
-          0,
-          120,
-          15
-        ],
-        [
-          0,
-          103,
-          36,
-          145
-        ],
-        [
-          100,
-          208,
-          150,
-          219
-        ]
-      ]
+        "separation": "native-mask-bands"
+      }
     },
     "": {
       "file": "reference/leaf-194.png",
