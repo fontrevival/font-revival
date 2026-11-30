@@ -15,14 +15,16 @@
     <GlyphID id="9" name="uniE008"/>
     <GlyphID id="10" name="uniE009"/>
     <GlyphID id="11" name="uniE00A"/>
-    <GlyphID id="12" name="space"/>
+    <GlyphID id="12" name="uniE00B"/>
+    <GlyphID id="13" name="uniE00C"/>
+    <GlyphID id="14" name="space"/>
   </GlyphOrder>
 
   <head>
     <!-- Most of this table will be recalculated by the compiler -->
     <tableVersion value="1.0"/>
-    <fontRevision value="1.0"/>
-    <checkSumAdjustment value="0xe578fc16"/>
+    <fontRevision value="1.001"/>
+    <checkSumAdjustment value="0xc17cc2c5"/>
     <magicNumber value="0x5f0f3cf5"/>
     <flags value="00000000 00000011"/>
     <unitsPerEm value="1000"/>
@@ -56,19 +58,19 @@
     <reserved2 value="0"/>
     <reserved3 value="0"/>
     <metricDataFormat value="0"/>
-    <numberOfHMetrics value="13"/>
+    <numberOfHMetrics value="15"/>
   </hhea>
 
   <maxp>
     <tableVersion value="0x5000"/>
-    <numGlyphs value="13"/>
+    <numGlyphs value="15"/>
   </maxp>
 
   <OS_2>
     <!-- The fields 'usFirstCharIndex' and 'usLastCharIndex'
          will be recalculated by the compiler -->
     <version value="3"/>
-    <xAvgCharWidth value="489"/>
+    <xAvgCharWidth value="514"/>
     <usWeightClass value="400"/>
     <usWidthClass value="5"/>
     <fsType value="00000000 00000000"/>
@@ -102,7 +104,7 @@
     <achVendID value="????"/>
     <fsSelection value="00000000 00000000"/>
     <usFirstCharIndex value="32"/>
-    <usLastCharIndex value="57354"/>
+    <usLastCharIndex value="57356"/>
     <sTypoAscender value="900"/>
     <sTypoDescender value="-100"/>
     <sTypoLineGap value="0"/>
@@ -128,13 +130,13 @@
       Regular
     </namerecord>
     <namerecord nameID="3" platformID="3" platEncID="1" langID="0x409">
-      PonyWoodBorders1893-Regular;1.000
+      PonyWoodBorders1893-Regular;1.001
     </namerecord>
     <namerecord nameID="4" platformID="3" platEncID="1" langID="0x409">
       Pony Wood Borders 1893 Regular
     </namerecord>
     <namerecord nameID="5" platformID="3" platEncID="1" langID="0x409">
-      Version 1.000
+      Version 1.001
     </namerecord>
     <namerecord nameID="6" platformID="3" platEncID="1" langID="0x409">
       PonyWoodBorders1893-Regular
@@ -146,7 +148,7 @@
       Unrecorded
     </namerecord>
     <namerecord nameID="10" platformID="3" platEncID="1" langID="0x409">
-      Nine wooden border motifs and two star rule compositions from the Pony specimen.
+      Nine wooden border motifs, two star rules and two plain wood rail layouts from the Pony specimen.
     </namerecord>
     <namerecord nameID="11" platformID="3" platEncID="1" langID="0x409">
       https://github.com/haroldus-/font-revival
@@ -329,6 +331,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       <map code="0xe008" name="uniE008"/><!-- ???? -->
       <map code="0xe009" name="uniE009"/><!-- ???? -->
       <map code="0xe00a" name="uniE00A"/><!-- ???? -->
+      <map code="0xe00b" name="uniE00B"/><!-- ???? -->
+      <map code="0xe00c" name="uniE00C"/><!-- ???? -->
     </cmap_format_4>
     <cmap_format_4 platformID="3" platEncID="1" language="0">
       <map code="0x20" name="space"/><!-- SPACE -->
@@ -343,6 +347,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       <map code="0xe008" name="uniE008"/><!-- ???? -->
       <map code="0xe009" name="uniE009"/><!-- ???? -->
       <map code="0xe00a" name="uniE00A"/><!-- ???? -->
+      <map code="0xe00b" name="uniE00B"/><!-- ???? -->
+      <map code="0xe00c" name="uniE00C"/><!-- ???? -->
     </cmap_format_4>
   </cmap>
 
@@ -362,7 +368,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <major value="1"/>
     <minor value="0"/>
     <CFFFont name="PonyWoodBorders1893-Regular">
-      <version value="1.000"/>
+      <version value="1.001"/>
       <Notice value="Copyright (c) 2026 Harold Lehmann. Historical design: Unrecorded."/>
       <Copyright value="Copyright (c) 2026 Harold Lehmann"/>
       <FullName value="Pony Wood Borders 1893 Regular"/>
@@ -611,6 +617,22 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
           -26 116 52 -116 -26 vlineto
           endchar
         </CharString>
+        <CharString name="uniE00B">
+          675 460 vmoveto
+          -221 675 441 -675 -220 vlineto
+          -347 vmoveto
+          -33 675 66 -675 -33 vlineto
+          endchar
+        </CharString>
+        <CharString name="uniE00C">
+          686 651 vmoveto
+          -28 686 57 -686 -29 vlineto
+          -271 vmoveto
+          -138 686 276 -686 -138 vlineto
+          -271 vmoveto
+          -29 686 57 -686 -28 vlineto
+          endchar
+        </CharString>
       </CharStrings>
     </CFFFont>
 
@@ -633,6 +655,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <mtx name="uniE008" width="89" lsb="0"/>
     <mtx name="uniE009" width="630" lsb="0"/>
     <mtx name="uniE00A" width="116" lsb="0"/>
+    <mtx name="uniE00B" width="675" lsb="0"/>
+    <mtx name="uniE00C" width="686" lsb="0"/>
   </hmtx>
 
 </ttFont>

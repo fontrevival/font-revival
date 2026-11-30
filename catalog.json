@@ -570,6 +570,84 @@
     },
     {
       "schema_version": 1,
+      "id": "barnhart-cancelled-figures-1893",
+      "name": "Barnhart Cancelled Figures 1893",
+      "style": "Regular",
+      "postscript_name": "BarnhartCancelledFigures1893-Regular",
+      "year": 1893,
+      "version": "1.000",
+      "designer": "Unidentified in the historical specimen",
+      "foundry": "Barnhart Brothers & Spindler",
+      "description": "Ten independently cast decimal figures with individual cancellation strokes.",
+      "observed": "All ten digits match the stock shown in the 1893–94 Pony. The later Barnhart impression preserves their separate cancellation strokes more clearly.",
+      "reconstructed": "All outlines derive from the clearer second impression at a common scale and baseline. The digital font uses equal advances for the complete set.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "character_set": " 0123456789 ",
+      "sample_text": "1234567890  1893",
+      "character_set_notes": "This complete historical stock contains ten cancelled figures. It includes standard and figure spaces.",
+      "sources": [
+        {
+          "file": "reference/pony-1893-p008.png",
+          "title": "Pony Specimen Book and Price List (1893–4), printed p. 8, Superior and Cancelled Figures",
+          "url": "https://books.google.com.au/books?id=WQdQAAAAYAAJ&pg=PA8&focus=viewport",
+          "rights_url": "https://catalog.hathitrust.org/Record/008609009",
+          "rights": "Printed in the United States before 1931 and in the public domain.",
+          "sha256": "3781716eac98ed63022d4824fd12ffc79591b2fda5303c4d3fed3ee8c9b05233"
+        },
+        {
+          "file": "reference/barnhart-specimen-9-2star-p694.jpg",
+          "title": "Specimen Book No. 9** ([1907]), printed p. 694 / PDF page 734, Cancelled Letters and Figures",
+          "url": "https://archive.org/details/bookoftypespecim00barnrich/page/694/mode/1up",
+          "rights_url": "https://archive.org/metadata/bookoftypespecim00barnrich",
+          "rights": "Printed in the United States before 1931 and in the public domain.",
+          "sha256": "23a88165c674b388bdd76747f67fea8c2d251a122c6d8629e57eab3a5d2050d8"
+        }
+      ],
+      "characters": 12,
+      "glyphs": 13
+    },
+    {
+      "schema_version": 1,
+      "id": "barnhart-piece-fractions-1893",
+      "name": "Barnhart Piece Fractions 1893",
+      "style": "Regular",
+      "postscript_name": "BarnhartPieceFractions1893-Regular",
+      "year": 1893,
+      "version": "1.000",
+      "designer": "Unidentified in the historical specimen",
+      "foundry": "Barnhart Brothers & Spindler",
+      "description": "A complete decimal numerator series and matching denominators cast with the fraction bar.",
+      "observed": "Ten separate plain figures and ten matching figures cast with an overbar appear under Piece Fractions. Both collections preserve the same complete ten-point stock.",
+      "reconstructed": "The later clearer impression supplies the numeral outlines. The source repeats each numeral below its cast rule. Measured, straightened rules keep the stroke clear of the digit. A shared digital cell aligns the two rows.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "character_set": " 0123456789 ",
+      "sample_text": "1234567890  1893",
+      "character_set_notes": "The complete stock uses standard decimal codepoints for plain numerator forms. Select Denominators with Bars (ss01) or the denominators feature (dnom) for the ten overbar forms.",
+      "sources": [
+        {
+          "file": "reference/pony-1893-p009.png",
+          "title": "Pony Specimen Book and Price List (1893–4), printed p. 9, Piece Fractions",
+          "url": "https://books.google.com.au/books?id=WQdQAAAAYAAJ&pg=PA9&focus=viewport",
+          "rights_url": "https://catalog.hathitrust.org/Record/008609009",
+          "rights": "Printed in the United States before 1931 and in the public domain.",
+          "sha256": "2b1db2b37ce2d81ce75109f0203e7fab670864943f0478f77b521132f7a6cfa2"
+        },
+        {
+          "file": "reference/barnhart-specimen-9-2star-p694.jpg",
+          "title": "Specimen Book No. 9** ([1907]), printed p. 694 / PDF page 734, Piece Fractions",
+          "url": "https://archive.org/details/bookoftypespecim00barnrich/page/694/mode/1up",
+          "rights_url": "https://archive.org/metadata/bookoftypespecim00barnrich",
+          "rights": "Printed in the United States before 1931 and in the public domain.",
+          "sha256": "23a88165c674b388bdd76747f67fea8c2d251a122c6d8629e57eab3a5d2050d8"
+        }
+      ],
+      "characters": 12,
+      "glyphs": 23
+    },
+    {
+      "schema_version": 1,
       "id": "boston-expanded-roman-1889",
       "name": "Boston Expanded Roman 1889",
       "style": "Regular",
@@ -1159,6 +1237,51 @@
       },
       "characters": 67,
       "glyphs": 67
+    },
+    {
+      "schema_version": 1,
+      "id": "climax-1888",
+      "kind": "typeface",
+      "name": "Climax 1888",
+      "style": "Regular",
+      "version": "1.000",
+      "year": 1888,
+      "postscript_name": "Climax1888-Regular",
+      "designer": "Charles E. Heyer",
+      "foundry": "Barnhart Bros. & Spindler",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "description": "Charles E. Heyer’s historical Climax design.",
+      "observed": "The Pony labels the plain design as Climax and the design with detached ring-and-dot ornaments as Solar. The commercial showings on pp. 215 and 217 agree with the original patent forms. The two designs share one alphabet, and the stylistic set selects the original Solar letterforms.",
+      "reconstructed": "The outline sources record individual patent and catalogue images. Measured patent proportions set the advance and letter height. The larger catalogue impressions supply clearer outlines where registered.",
+      "sample_text": "EASTERN POSTAGE & 1888",
+      "character_set": " !$&',-.0123456789:;?ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz·’",
+      "character_set_notes": "Complete historical capitals, ten figures and the original punctuation. Lowercase keystrokes access the capitals. Stylistic Set 1 selects the associated Solar lettering. The original ring and triple ring ornaments are available at U+00B7 and U+E002.",
+      "sources": [
+        {
+          "file": "reference/patent-specimen.png",
+          "title": "Charles E. Heyer, United States design patent D18,024, January 24, 1888, p. 1",
+          "url": "https://patents.google.com/patent/USD18024S/en",
+          "rights": "United States federal patent publication, 1888. Public domain.",
+          "rights_url": "https://patents.google.com/patent/USD18024S/en"
+        },
+        {
+          "file": "reference/pony-specimen.png",
+          "title": "Barnhart Bros. & Spindler, Pony Specimen Book and Price List (1893–94), printed p. 215",
+          "url": "https://books.google.com/books?id=WQdQAAAAYAAJ&pg=PA215",
+          "rights": "1893–94 United States publication, public domain by age. New York Public Library copy digitized by Google.",
+          "rights_url": "https://hdl.handle.net/2027/nyp.33433006348530"
+        },
+        {
+          "file": "reference/pony-solar-specimen.png",
+          "title": "Barnhart Bros. & Spindler, Pony Specimen Book and Price List (1893–94), printed p. 217",
+          "url": "https://books.google.com/books?id=WQdQAAAAYAAJ&pg=PA217",
+          "rights": "1893–94 United States publication, public domain by age. New York Public Library copy digitized by Google.",
+          "rights_url": "https://hdl.handle.net/2027/nyp.33433006348530"
+        }
+      ],
+      "characters": 76,
+      "glyphs": 64
     },
     {
       "schema_version": 1,
@@ -1819,6 +1942,62 @@
     },
     {
       "schema_version": 1,
+      "id": "dearborn-initials-1893",
+      "name": "Dearborn Initials 1893",
+      "style": "Regular",
+      "version": "1.000",
+      "year": 1893,
+      "postscript_name": "DearbornInitials1893-Regular",
+      "designer": "Original designer unidentified",
+      "foundry": "Barnhart Brothers & Spindler",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "sample_text": "DEARBORN",
+      "description": "Period swash capitals sold as a separate set of initials.",
+      "observed": "Pony pp. 298–299 show the separately sold swash initials. The later Barnhart Book No. 9 p. 749 prints the matching complete 24-point alphabet and a second partial set in 36 point.",
+      "reconstructed": "Vector paths follow the independently impressed initial sorts. Letter positions, word space and bearings are digital metrics.",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "character_set_notes": "The complete original capital-only initials set. Companion ordinary Dearborn reading capitals and figures are separate stock.",
+      "sources": [
+        {
+          "file": "reference/book-no-9-p749.png",
+          "title": "Barnhart Brothers & Spindler, Specimen Book No. 9, p. 749, complete Dearborn Initials table",
+          "url": "https://archive.org/details/bookoftypespecim00barnrich/page/749/mode/1up",
+          "rights_url": "https://archive.org/details/bookoftypespecim00barnrich",
+          "rights": "Original United States foundry impressions. Historical publication in the public domain.",
+          "sha256": "04487057a93e347058b554c34f95a8a8dea0b02ddaade7c2420b4fb191822f23"
+        },
+        {
+          "file": "reference/pony-p298.png",
+          "title": "Pony Specimen Book and Price List (1893–1894), p. 298, Dearborn",
+          "url": "https://books.google.com.au/books?id=WQdQAAAAYAAJ&focus=viewport&pg=PA298",
+          "rights_url": "https://catalog.hathitrust.org/Record/008609009",
+          "rights": "Original United States foundry impressions. Historical publication in the public domain.",
+          "sha256": "f0d2c6045266886d41b086b81b39ea89cf155da8eff27556925507be15aa9d52"
+        },
+        {
+          "file": "reference/pony-p299.png",
+          "title": "Pony Specimen Book and Price List (1893–1894), p. 299, Dearborn",
+          "url": "https://books.google.com.au/books?id=WQdQAAAAYAAJ&focus=viewport&pg=PA299",
+          "rights_url": "https://catalog.hathitrust.org/Record/008609009",
+          "rights": "Original United States foundry impressions. Historical publication in the public domain.",
+          "sha256": "d8509ea49ef77e69a29bde836c33f2aff31998fe8073688d5ba39c5d3258b6a5"
+        }
+      ],
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "FontTools",
+          "Pillow"
+        ],
+        "notes": "The complete common historical body supplies one scalable digital face."
+      },
+      "characters": 27,
+      "glyphs": 28
+    },
+    {
+      "schema_version": 1,
       "id": "doric-1889",
       "name": "Doric 1889",
       "style": "Regular",
@@ -1877,6 +2056,54 @@
     },
     {
       "schema_version": 1,
+      "id": "dormer-1888",
+      "name": "Dormer 1888",
+      "style": "Regular",
+      "year": 1888,
+      "version": "1.000",
+      "postscript_name": "Dormer1888-Regular",
+      "designer": "Ernst Lauschke",
+      "foundry": "Barnhart Brothers & Spindler",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "license": "MIT OR OFL-1.1",
+      "sample_text": "American Coast Steamers",
+      "description": "An angular, high-contrast display face with low lowercase bodies and long straight vertical strokes.",
+      "observed": "Complete uppercase and lowercase, numerals and ten signs in the original patent. The matching Pony Dormer Series shows two cast bodies and four cleaner revived outlines.",
+      "reconstructed": "The historical impressions give the complete letterforms. Digital spacing and a standard apostrophe alias accompany the original outlines. The shorter h, m and n are available as a stylistic set.",
+      "character_set": " abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789&.,:;-’!?$'",
+      "character_set_notes": "Full uppercase and lowercase alphabet, ten figures, ten directly witnessed signs and an apostrophe alias. Short h, m and n forms are unencoded alternates.",
+      "sources": [
+        {
+          "title": "Ernst Lauschke, original United States design patent D18,606, September 11, 1888",
+          "file": "reference/patent-D018606.pdf",
+          "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D018606",
+          "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D018606",
+          "rights": "Federal United States patent publication, 1888. Public domain.",
+          "sha256": "c046269697ad5e8fce69c5498161ee0ca97cd1e34720d51299b7ef0cb640b8d9"
+        },
+        {
+          "title": "Pony Specimen Book and Price List (1893–1894), Dormer Series, printed p. 274",
+          "file": "reference/pony-p274.png",
+          "url": "https://books.google.com.au/books?id=WQdQAAAAYAAJ&focus=viewport&pg=PA274",
+          "rights_url": "https://catalog.hathitrust.org/Record/008609009",
+          "rights": "Nineteenth-century United States publication in the public domain. New York Public Library copy digitized by Google Books.",
+          "sha256": "9aa8cef086ed5b41d47843b500fb0d47105a7777f99fd2fdd4161fd630fa854e"
+        }
+      ],
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "FontTools",
+          "Pillow"
+        ],
+        "notes": "Native glyph and original plate coordinates accompany the digital master."
+      },
+      "characters": 74,
+      "glyphs": 77
+    },
+    {
+      "schema_version": 1,
       "id": "earle-type-writer-1889",
       "name": "Earle Type-Writer 1889",
       "style": "Regular",
@@ -1915,6 +2142,53 @@
       },
       "characters": 87,
       "glyphs": 89
+    },
+    {
+      "schema_version": 1,
+      "id": "elite-1884",
+      "name": "Elite 1884",
+      "style": "Regular",
+      "year": 1884,
+      "version": "1.000",
+      "postscript_name": "Elite1884-Regular",
+      "designer": "Charles E. Heyer",
+      "foundry": "Barnhart Brothers & Spindler",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "license": "MIT OR OFL-1.1",
+      "sample_text": "Always Perform Kind Actions",
+      "description": "An angular display face with slender strokes, hooked contours and unusual diagonal details.",
+      "observed": "Complete capitals, lowercase, figures, punctuation and original alternatives printed in D14,949 and matched by the named Pony Elite settings.",
+      "reconstructed": "Original outlines follow careful native crop measurements. The digital spacing and standard apostrophe alias accompany the printed character set.",
+      "character_set": " abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789&.,;:’-!?$'",
+      "character_set_notes": "Full historical uppercase, lowercase, digits and observed signs. The patent’s six documented alternate letters are available through ss01.",
+      "sources": [
+        {
+          "title": "Charles E. Heyer design patent D14,949, original type impressions, April 8, 1884",
+          "file": "reference/patent-D014949.pdf",
+          "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D014949",
+          "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D014949",
+          "rights": "Federal United States patent publication, 1884. Public domain.",
+          "sha256": "7c02ef65f2fbc6ea3269a5208053004c50be0b5c32c15eb70de67fa4744eb791"
+        },
+        {
+          "title": "Pony Specimen Book and Price List (1893–1894), Elite Faces, printed p. 284",
+          "file": "reference/pony-p284.png",
+          "url": "https://books.google.com.au/books?id=WQdQAAAAYAAJ&focus=viewport&pg=PA284",
+          "rights_url": "https://catalog.hathitrust.org/Record/008609009",
+          "rights": "Nineteenth-century United States publication in the public domain. New York Public Library copy digitized by Google Books.",
+          "sha256": "81f399b2b001c3ac6432614d539027c57aee7a6ceed7bcfa1fd8927b99d6ffd8"
+        }
+      ],
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "FontTools",
+          "Pillow"
+        ]
+      },
+      "characters": 74,
+      "glyphs": 80
     },
     {
       "schema_version": 1,
@@ -2933,7 +3207,7 @@
       "id": "latin-condensed-1889",
       "name": "Latin Condensed 1889",
       "style": "Regular",
-      "version": "1.000",
+      "version": "1.001",
       "postscript_name": "LatinCondensed1889-Regular",
       "year": 1889,
       "designer": "Unidentified in the consulted historical specimens",
@@ -2942,7 +3216,7 @@
       "license": "MIT OR OFL-1.1",
       "copyright": "Copyright (c) 2026 Harold Lehmann",
       "sample_text": "Roman Astronomical Books",
-      "observed": "All capitals, lowercase and figures trace to the 24-point Latin Condensed alphabet in the United States Government Printing Office’s 1897 Job Division specimen. Boston’s 1889 showing supplies the dollar sign and right apostrophe. Ryan’s 1894 specimen supplies the period, comma and hyphen.",
+      "observed": "All capitals, lowercase and figures trace to the 24-point Latin Condensed alphabet in the United States Government Printing Office’s 1897 Job Division specimen. Boston’s 1889 showing supplies the dollar sign and right apostrophe. Ryan’s 1894 specimen supplies the period, comma and hyphen. The 72-point Pony specimen supplies the current E and F outlines.",
       "reconstructed": "Digital spacing and line metrics are provided for the traced impressions. The straight apostrophe key shares the observed right apostrophe outline. Every other non-space character has its own directly traced impression.",
       "sources": [
         {
@@ -2965,6 +3239,13 @@
           "file": "reference/ryan-1894-leaf-186.jp2",
           "rights": "1894 United States publication, public domain by age. Scan and edition provenance are recorded in the archived item metadata. Original archived JP2 member retained.",
           "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+        },
+        {
+          "file": "reference/bbs-pony-1893-p153.png",
+          "title": "Barnhart Bros. & Spindler, Pony Specimen Book and Price List (1893–94), printed p. 153",
+          "url": "https://books.google.com/books?id=WQdQAAAAYAAJ&pg=PA153",
+          "rights": "1893–94 US publication, public domain by age. New York Public Library copy digitized by Google.",
+          "rights_url": "https://hdl.handle.net/2027/nyp.33433006348530"
         }
       ],
       "character_style": "mixed-case",
@@ -2981,6 +3262,54 @@
       },
       "characters": 69,
       "glyphs": 69
+    },
+    {
+      "schema_version": 1,
+      "id": "lattice-1883",
+      "name": "Lattice 1883",
+      "style": "Regular",
+      "version": "1.000",
+      "year": 1883,
+      "postscript_name": "Lattice1883-Regular",
+      "designer": "Charles E. Heyer",
+      "foundry": "Barnhart Brothers & Spindler",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "sample_text": "LIGHTS O’ LONDON",
+      "description": "Embossed display capitals with parallel engraved hairlines and hooked spurs.",
+      "observed": "The complete original historical capitals-only repertoire, figures and signs are printed in patent D14,503. Pony p. 265 gives the named commercial impression and date.",
+      "reconstructed": "Each contour follows the native source. Fitted paths correct the slight scan-line slope and supply digital spacing. Apostrophe and straight quote share the witnessed outline.",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789&$.,;:-’!?'",
+      "character_set_notes": "Complete historical uppercase alphabet, figures and witnessed signs. Lattice was cut as capitals with figures, signs and a separate ornamental end piece.",
+      "sources": [
+        {
+          "file": "reference/patent-D014503.pdf",
+          "title": "Charles E. Heyer, United States design patent D14,503, December 25, 1883",
+          "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D014503",
+          "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D014503",
+          "rights": "Federal United States patent publication, 1883. Public domain.",
+          "sha256": "b705aaccc21ddad18b16f59cb26ca873a088963c3e6de060c03619c56ea5f022"
+        },
+        {
+          "file": "reference/pony-p265.png",
+          "title": "Pony Specimen Book and Price List (1893–1894), printed p. 265, Lattice Series",
+          "url": "https://books.google.com.au/books?id=WQdQAAAAYAAJ&focus=viewport&pg=PA265",
+          "rights_url": "https://catalog.hathitrust.org/Record/008609009",
+          "rights": "Nineteenth-century published specimen in the public domain. New York Public Library copy digitized by Google Books.",
+          "sha256": "0ee66e8af355de55f99d60be1c6bd14728be5f25a94b869d0982217c5d9df036"
+        }
+      ],
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "FontTools",
+          "Pillow"
+        ],
+        "notes": "Complete original source positions are retained."
+      },
+      "characters": 48,
+      "glyphs": 48
     },
     {
       "schema_version": 1,
@@ -3124,6 +3453,62 @@
       },
       "characters": 67,
       "glyphs": 68
+    },
+    {
+      "schema_version": 1,
+      "kind": "typeface",
+      "id": "lightface-challenge-1893",
+      "name": "Lightface Challenge 1893",
+      "style": "Regular",
+      "postscript_name": "LightfaceChallenge1893-Regular",
+      "version": "1.000",
+      "year": 1893,
+      "designer": "Charles E. Heyer (Challenge design)",
+      "foundry": "Barnhart Bros. & Spindler",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "description": "The light, extended italic named Lightface Challenge in the Pony specimen.",
+      "observed": "The separately labelled light face has the same oblique crossbars, acute serif flags and extended outline proportions as the thin patent impressions. Ordinary Challenge prints comparable settings on the adjacent plate with considerably heavier strokes.",
+      "reconstructed": "Exact registered patent and catalogue impressions provide the outlines. The patent plate was straightened before its italic sorts were isolated, and the original slant was retained.",
+      "sample_text": "The Past Year  Lightface Challenge 1893",
+      "character_set": " !$&',-.0123456789:;?ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz’",
+      "character_set_notes": "Complete original upper- and lower-case letters, figures and the punctuation visible in the matched Challenge patent.",
+      "sources": [
+        {
+          "file": "reference/patent-specimen.png",
+          "title": "Charles E. Heyer, U.S. design patent D18,037, February 7, 1888, drawing sheet",
+          "url": "https://patents.google.com/patent/USD18037S/en",
+          "rights_url": "https://patents.google.com/patent/USD18037S/en",
+          "rights": "United States federal patent publication, public domain.",
+          "sha256": "e8b321b66075982ec38847b29c21445c360f18a696555ef8b61455c08abffb12"
+        },
+        {
+          "file": "reference/pony-p252.png",
+          "title": "Pony Specimen Book and Price List, 1893–94, printed p. 252. Lightface Challenge title and small body specimen",
+          "url": "https://books.google.com/books?id=WQdQAAAAYAAJ&pg=PA252",
+          "rights_url": "https://hdl.handle.net/2027/nyp.33433006348530",
+          "rights": "United States publication, 1893–94, public domain by age. New York Public Library copy.",
+          "sha256": "35e4cee2dcee9dca711f348493272449564b82fdebe49239c5d14a427a054d10"
+        },
+        {
+          "file": "reference/pony-p253.png",
+          "title": "Pony Specimen Book and Price List, 1893–94, printed p. 253. Lightface Challenge continuation",
+          "url": "https://books.google.com/books?id=WQdQAAAAYAAJ&pg=PA253",
+          "rights_url": "https://hdl.handle.net/2027/nyp.33433006348530",
+          "rights": "United States publication, 1893–94, public domain by age. New York Public Library copy.",
+          "sha256": "5ed27b6172627ee305e39acff508d41af8989fc0589fe2e9df5fe5da3958f0ee"
+        },
+        {
+          "file": "reference/pony-p251.png",
+          "title": "Pony Specimen Book and Price List, 1893–94, printed p. 251. Ordinary Challenge weight comparison",
+          "url": "https://books.google.com/books?id=WQdQAAAAYAAJ&pg=PA251",
+          "rights_url": "https://hdl.handle.net/2027/nyp.33433006348530",
+          "rights": "United States publication, 1893–94, public domain by age. New York Public Library copy.",
+          "sha256": "158efcb17f4782b4c53b309a3b8cf3f2dc73cc35a0ad7b4dbd37ffd74712971d"
+        }
+      ],
+      "characters": 74,
+      "glyphs": 74
     },
     {
       "schema_version": 1,
@@ -3600,6 +3985,46 @@
     },
     {
       "schema_version": 1,
+      "kind": "typeface",
+      "id": "olive-1886",
+      "name": "Olive 1886",
+      "style": "Regular",
+      "postscript_name": "Olive1886-Regular",
+      "version": "1.000",
+      "year": 1886,
+      "designer": "Julius Guildenstine",
+      "foundry": "Barnhart Bros. & Spindler",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "sample_text": "San Francisco 1886 & German Garden",
+      "description": "Julius Guildenstine’s ornamented Olive display face.",
+      "observed": "Olive combines ornamental curled strokes with strong straight stems. The original patent shows both cases, figures, punctuation, paired AE and OE forms, and a curved C-like logotype with a central mark.",
+      "reconstructed": "The original type specimens supply each of the digital outlines. Individual records identify larger Pony impressions chosen where they preserve the patent proportions and show cleaner strokes.",
+      "character_set": " !$&',-.0123456789:;?ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyzÆæŒœ’",
+      "character_set_notes": "Complete historical upper- and lower-case alphabets, figures, original points and logotypes. The swash s is available through Stylistic Alternates. The curved logotype is at U+E000.",
+      "sources": [
+        {
+          "file": "reference/patent-specimen.png",
+          "title": "Julius Guildenstine, U.S. design patent D16,514, February 9, 1886, drawing sheet",
+          "url": "https://patents.google.com/patent/USD16514S/en",
+          "rights_url": "https://patents.google.com/patent/USD16514S/en",
+          "rights": "United States federal patent publication, public domain.",
+          "sha256": "5a7a1841a180da4144a02a6cee9357f4e983bc6302ef40517dd86bda7edb3204"
+        },
+        {
+          "file": "reference/pony-p245.png",
+          "title": "Pony Specimen Book and Price List, 1893–94, printed p. 245",
+          "url": "https://books.google.com/books?id=WQdQAAAAYAAJ&pg=PA245",
+          "rights_url": "https://hdl.handle.net/2027/nyp.33433006348530",
+          "rights": "United States publication, 1893–94, public domain by age. New York Public Library copy.",
+          "sha256": "8f4f866d04e194a6380105b9c8b7cb3b385aab4712407f654e9d5d6ae8495b1b"
+        }
+      ],
+      "characters": 79,
+      "glyphs": 80
+    },
+    {
+      "schema_version": 1,
       "id": "oriole-1894",
       "name": "Oriole 1894",
       "style": "Regular",
@@ -3747,6 +4172,44 @@
     },
     {
       "schema_version": 1,
+      "id": "sentry-1887",
+      "kind": "typeface",
+      "name": "Sentry 1887",
+      "style": "Regular",
+      "version": "1.000",
+      "year": 1887,
+      "postscript_name": "Sentry1887-Regular",
+      "designer": "Charles E. Heyer",
+      "foundry": "Barnhart Bros. & Spindler",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "description": "Charles E. Heyer’s historical Sentry design.",
+      "observed": "The original patent and Pony show strongly condensed type with irregular, sharply cut terminals. The patent includes larger and smaller cases, figures and punctuation. Historic extended H, M and N are retained as alternatives. The right stroke of lowercase u is taller than its neighbours, as it is in the patent specimen.",
+      "reconstructed": "The outline sources record individual patent and catalogue images. Measured patent proportions set the advance and letter height. The larger catalogue impressions supply clearer outlines where registered.",
+      "sample_text": "Norsemen Traditions & 1887",
+      "character_set": " !$&',-.0123456789:;?ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz’",
+      "character_set_notes": "Complete historical upper- and lowercase alphabets, ten figures and original punctuation. Stylistic Set 1 selects the historical enlarged H, M and N.",
+      "sources": [
+        {
+          "file": "reference/patent-specimen.png",
+          "title": "Charles E. Heyer, United States design patent D17,668, August 30, 1887, p. 1",
+          "url": "https://patents.google.com/patent/USD17668S/en",
+          "rights": "United States federal patent publication, 1887. Public domain.",
+          "rights_url": "https://patents.google.com/patent/USD17668S/en"
+        },
+        {
+          "file": "reference/pony-specimen.png",
+          "title": "Barnhart Bros. & Spindler, Pony Specimen Book and Price List (1893–94), printed p. 222",
+          "url": "https://books.google.com/books?id=WQdQAAAAYAAJ&pg=PA222",
+          "rights": "1893–94 United States publication, public domain by age. New York Public Library copy digitized by Google.",
+          "rights_url": "https://hdl.handle.net/2027/nyp.33433006348530"
+        }
+      ],
+      "characters": 74,
+      "glyphs": 77
+    },
+    {
+      "schema_version": 1,
       "id": "spenser-1887",
       "kind": "typeface",
       "name": "Spenser 1887",
@@ -3782,6 +4245,54 @@
       "character_set_notes": "Complete original letters and figures with the punctuation seen in the patent. The inventory records optional historical sorts.",
       "characters": 74,
       "glyphs": 48
+    },
+    {
+      "schema_version": 1,
+      "kind": "typeface",
+      "id": "sterling-1890",
+      "name": "Sterling 1890",
+      "style": "Regular",
+      "postscript_name": "Sterling1890-Regular",
+      "version": "1.000",
+      "year": 1890,
+      "designer": "Charles E. Heyer",
+      "foundry": "Barnhart Bros. & Spindler",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "sample_text": "STERLING 1890  CHICAGO & NEW YORK",
+      "description": "Charles E. Heyer’s single-case Sterling display type.",
+      "observed": "Sterling has curled transverse strokes on A and H, an angular G, and original curled options for E and L. The patent prints the complete capitals, ten figures, and the original punctuation.",
+      "reconstructed": "The digital outlines follow the U.S. patent and matching commercial impressions. The source inventory records the original alternate sorts and the selected outline witness for each character.",
+      "character_set": " !$&',-.0123456789:;?ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz’",
+      "character_set_notes": "Complete historical capitals, figures and punctuation. Lowercase keystrokes access the capitals. The curled E and L alternates are available through Stylistic Alternates and Stylistic Set 1.",
+      "sources": [
+        {
+          "file": "reference/patent-specimen.png",
+          "title": "Charles E. Heyer, U.S. design patent D20,205, October 14, 1890, drawing sheet",
+          "url": "https://patents.google.com/patent/USD20205S/en",
+          "rights_url": "https://patents.google.com/patent/USD20205S/en",
+          "rights": "United States federal patent publication, public domain.",
+          "sha256": "887f4f63a14308f68d2a005e855ba65c87a5e53f64b7a41981f6da01a1719e25"
+        },
+        {
+          "file": "reference/pony-p237.png",
+          "title": "Pony Specimen Book and Price List, 1893–94, printed p. 237",
+          "url": "https://books.google.com/books?id=WQdQAAAAYAAJ&pg=PA237",
+          "rights_url": "https://hdl.handle.net/2027/nyp.33433006348530",
+          "rights": "United States publication, 1893–94, public domain by age. New York Public Library copy.",
+          "sha256": "675c27449b0b2c849e7d6d6271621e39ea278146d95ccae754d4a796021b7107"
+        },
+        {
+          "file": "reference/no9-p317.png",
+          "title": "Barnhart No. 9 specimen book, Lining Sterling, printed p. 317, PDF leaf 335",
+          "url": "https://archive.org/details/bookoftypespecim00barnrich/page/317/mode/2up",
+          "rights_url": "https://archive.org/details/bookoftypespecim00barnrich",
+          "rights": "United States historical specimen, public domain by age. University of California Libraries copy.",
+          "sha256": "d03c7fd125e03360ea21f4a8662ef667064f76a3e32b2afcd9e943e8c8492e31"
+        }
+      ],
+      "characters": 74,
+      "glyphs": 50
     },
     {
       "schema_version": 1,

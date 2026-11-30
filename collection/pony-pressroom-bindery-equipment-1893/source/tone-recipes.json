@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "crops": {
+    "": {
+      "file": "reference/pony-1893-p458.jpg",
+      "box": [
+        56,
+        190,
+        784,
+        961
+      ],
+      "rotation": 0,
+      "erase": [
+        [
+          21,
+          0,
+          28,
+          603
+        ],
+        [
+          20,
+          693,
+          27,
+          773
+        ],
+        [
+          706,
+          0,
+          714,
+          306
+        ],
+        [
+          700,
+          693,
+          710,
+          773
+        ]
+      ],
+      "height": 825,
+      "y_min": 25,
+      "center_vertical": true,
+      "max_ink_dimension": 1375,
+      "bearings": [
+        40,
+        40
+      ],
+      "blur": 0.42,
+      "threshold": 142,
+      "frame_threshold": 206,
+      "component_min_area": 3,
+      "fill_holes": 0,
+      "alphamax": 0.9,
+      "tolerance": 0.39,
+      "multitone": {
+        "thresholds": {
+          "primary": 61,
+          "secondary": 150,
+          "tertiary": 206
+        },
+        "separation": "native-mask-bands"
+      },
+      "notes": "Registered whole catalogue engraving with historical shadows and proportions."
+    }
+  }
+}

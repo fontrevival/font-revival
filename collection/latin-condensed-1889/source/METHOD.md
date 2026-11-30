@@ -30,3 +30,7 @@ The paragraphs and proof words use proportional digital spacing. The regular
 apostrophe outline also serves the straight apostrophe key.
 
 [Archive members and digests](../reference/specimen-restoration-sources.json)
+
+## Pony source for E and F
+
+The original settings in the 72-point Latin Condensed on Pony p. 153 supply the restored outlines. The settings in TRAINERS and Fierce Snakes preserve their winged serifs and thin horizontal rules. The existing advances and measured ink bounds set the digital placement. The retained detail image and exact source boxes are recorded in `pony-letter-crops.json`.

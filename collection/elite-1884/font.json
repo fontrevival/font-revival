@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "elite-1884",
+  "name": "Elite 1884",
+  "style": "Regular",
+  "year": 1884,
+  "version": "1.000",
+  "postscript_name": "Elite1884-Regular",
+  "designer": "Charles E. Heyer",
+  "foundry": "Barnhart Brothers & Spindler",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "license": "MIT OR OFL-1.1",
+  "sample_text": "Always Perform Kind Actions",
+  "description": "An angular display face with slender strokes, hooked contours and unusual diagonal details.",
+  "observed": "Complete capitals, lowercase, figures, punctuation and original alternatives printed in D14,949 and matched by the named Pony Elite settings.",
+  "reconstructed": "Original outlines follow careful native crop measurements. The digital spacing and standard apostrophe alias accompany the printed character set.",
+  "character_set": " abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789&.,;:’-!?$'",
+  "character_set_notes": "Full historical uppercase, lowercase, digits and observed signs. The patent’s six documented alternate letters are available through ss01.",
+  "sources": [
+    {
+      "title": "Charles E. Heyer design patent D14,949, original type impressions, April 8, 1884",
+      "file": "reference/patent-D014949.pdf",
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D014949",
+      "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D014949",
+      "rights": "Federal United States patent publication, 1884. Public domain.",
+      "sha256": "7c02ef65f2fbc6ea3269a5208053004c50be0b5c32c15eb70de67fa4744eb791"
+    },
+    {
+      "title": "Pony Specimen Book and Price List (1893–1894), Elite Faces, printed p. 284",
+      "file": "reference/pony-p284.png",
+      "url": "https://books.google.com.au/books?id=WQdQAAAAYAAJ&focus=viewport&pg=PA284",
+      "rights_url": "https://catalog.hathitrust.org/Record/008609009",
+      "rights": "Nineteenth-century United States publication in the public domain. New York Public Library copy digitized by Google Books.",
+      "sha256": "81f399b2b001c3ac6432614d539027c57aee7a6ceed7bcfa1fd8927b99d6ffd8"
+    }
+  ],
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Potrace 1.16",
+      "FontTools",
+      "Pillow"
+    ]
+  }
+}

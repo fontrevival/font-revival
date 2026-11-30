@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "dormer-1888",
+  "name": "Dormer 1888",
+  "style": "Regular",
+  "year": 1888,
+  "version": "1.000",
+  "postscript_name": "Dormer1888-Regular",
+  "designer": "Ernst Lauschke",
+  "foundry": "Barnhart Brothers & Spindler",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "license": "MIT OR OFL-1.1",
+  "sample_text": "American Coast Steamers",
+  "description": "An angular, high-contrast display face with low lowercase bodies and long straight vertical strokes.",
+  "observed": "Complete uppercase and lowercase, numerals and ten signs in the original patent. The matching Pony Dormer Series shows two cast bodies and four cleaner revived outlines.",
+  "reconstructed": "The historical impressions give the complete letterforms. Digital spacing and a standard apostrophe alias accompany the original outlines. The shorter h, m and n are available as a stylistic set.",
+  "character_set": " abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789&.,:;-’!?$'",
+  "character_set_notes": "Full uppercase and lowercase alphabet, ten figures, ten directly witnessed signs and an apostrophe alias. Short h, m and n forms are unencoded alternates.",
+  "sources": [
+    {
+      "title": "Ernst Lauschke, original United States design patent D18,606, September 11, 1888",
+      "file": "reference/patent-D018606.pdf",
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D018606",
+      "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D018606",
+      "rights": "Federal United States patent publication, 1888. Public domain.",
+      "sha256": "c046269697ad5e8fce69c5498161ee0ca97cd1e34720d51299b7ef0cb640b8d9"
+    },
+    {
+      "title": "Pony Specimen Book and Price List (1893–1894), Dormer Series, printed p. 274",
+      "file": "reference/pony-p274.png",
+      "url": "https://books.google.com.au/books?id=WQdQAAAAYAAJ&focus=viewport&pg=PA274",
+      "rights_url": "https://catalog.hathitrust.org/Record/008609009",
+      "rights": "Nineteenth-century United States publication in the public domain. New York Public Library copy digitized by Google Books.",
+      "sha256": "9aa8cef086ed5b41d47843b500fb0d47105a7777f99fd2fdd4161fd630fa854e"
+    }
+  ],
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Potrace 1.16",
+      "FontTools",
+      "Pillow"
+    ],
+    "notes": "Native glyph and original plate coordinates accompany the digital master."
+  }
+}

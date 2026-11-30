@@ -1,5 +1,9 @@
 # Changes
 
+## 1.001
+
+- Add the double and triple plain wood rule designs.
+
 ## 1.000
 
-- Revive eleven repeat designs from the Pony specimen’s wood border and star rule sheets.
+- Revive eleven measured wood border and star rule repeats.

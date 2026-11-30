@@ -1,0 +1,13 @@
+languagesystem DFLT dflt;
+languagesystem latn dflt;
+@Numerators = [one two three four five six seven eight nine zero];
+@Denominators = [one.bar two.bar three.bar four.bar five.bar six.bar seven.bar eight.bar nine.bar zero.bar];
+feature dnom {
+    sub @Numerators by @Denominators;
+} dnom;
+feature ss01 {
+    featureNames {
+        name "Denominators with Bars";
+    };
+    sub @Numerators by @Denominators;
+} ss01;

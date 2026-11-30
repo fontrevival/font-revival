@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "kind": "typeface",
+  "id": "sterling-1890",
+  "name": "Sterling 1890",
+  "style": "Regular",
+  "postscript_name": "Sterling1890-Regular",
+  "version": "1.000",
+  "year": 1890,
+  "designer": "Charles E. Heyer",
+  "foundry": "Barnhart Bros. & Spindler",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "sample_text": "STERLING 1890  CHICAGO & NEW YORK",
+  "description": "Charles E. Heyer’s single-case Sterling display type.",
+  "observed": "Sterling has curled transverse strokes on A and H, an angular G, and original curled options for E and L. The patent prints the complete capitals, ten figures, and the original punctuation.",
+  "reconstructed": "The digital outlines follow the U.S. patent and matching commercial impressions. The source inventory records the original alternate sorts and the selected outline witness for each character.",
+  "character_set": " !$&',-.0123456789:;?ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz’",
+  "character_set_notes": "Complete historical capitals, figures and punctuation. Lowercase keystrokes access the capitals. The curled E and L alternates are available through Stylistic Alternates and Stylistic Set 1.",
+  "sources": [
+    {
+      "file": "reference/patent-specimen.png",
+      "title": "Charles E. Heyer, U.S. design patent D20,205, October 14, 1890, drawing sheet",
+      "url": "https://patents.google.com/patent/USD20205S/en",
+      "rights_url": "https://patents.google.com/patent/USD20205S/en",
+      "rights": "United States federal patent publication, public domain.",
+      "sha256": "887f4f63a14308f68d2a005e855ba65c87a5e53f64b7a41981f6da01a1719e25"
+    },
+    {
+      "file": "reference/pony-p237.png",
+      "title": "Pony Specimen Book and Price List, 1893–94, printed p. 237",
+      "url": "https://books.google.com/books?id=WQdQAAAAYAAJ&pg=PA237",
+      "rights_url": "https://hdl.handle.net/2027/nyp.33433006348530",
+      "rights": "United States publication, 1893–94, public domain by age. New York Public Library copy.",
+      "sha256": "675c27449b0b2c849e7d6d6271621e39ea278146d95ccae754d4a796021b7107"
+    },
+    {
+      "file": "reference/no9-p317.png",
+      "title": "Barnhart No. 9 specimen book, Lining Sterling, printed p. 317, PDF leaf 335",
+      "url": "https://archive.org/details/bookoftypespecim00barnrich/page/317/mode/2up",
+      "rights_url": "https://archive.org/details/bookoftypespecim00barnrich",
+      "rights": "United States historical specimen, public domain by age. University of California Libraries copy.",
+      "sha256": "d03c7fd125e03360ea21f4a8662ef667064f76a3e32b2afcd9e943e8c8492e31"
+    }
+  ]
+}

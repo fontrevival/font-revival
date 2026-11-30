@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "dearborn-initials-1893",
+  "name": "Dearborn Initials 1893",
+  "style": "Regular",
+  "version": "1.000",
+  "year": 1893,
+  "postscript_name": "DearbornInitials1893-Regular",
+  "designer": "Original designer unidentified",
+  "foundry": "Barnhart Brothers & Spindler",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "sample_text": "DEARBORN",
+  "description": "Period swash capitals sold as a separate set of initials.",
+  "observed": "Pony pp. 298–299 show the separately sold swash initials. The later Barnhart Book No. 9 p. 749 prints the matching complete 24-point alphabet and a second partial set in 36 point.",
+  "reconstructed": "Vector paths follow the independently impressed initial sorts. Letter positions, word space and bearings are digital metrics.",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+  "character_set_notes": "The complete original capital-only initials set. Companion ordinary Dearborn reading capitals and figures are separate stock.",
+  "sources": [
+    {
+      "file": "reference/book-no-9-p749.png",
+      "title": "Barnhart Brothers & Spindler, Specimen Book No. 9, p. 749, complete Dearborn Initials table",
+      "url": "https://archive.org/details/bookoftypespecim00barnrich/page/749/mode/1up",
+      "rights_url": "https://archive.org/details/bookoftypespecim00barnrich",
+      "rights": "Original United States foundry impressions. Historical publication in the public domain.",
+      "sha256": "04487057a93e347058b554c34f95a8a8dea0b02ddaade7c2420b4fb191822f23"
+    },
+    {
+      "file": "reference/pony-p298.png",
+      "title": "Pony Specimen Book and Price List (1893–1894), p. 298, Dearborn",
+      "url": "https://books.google.com.au/books?id=WQdQAAAAYAAJ&focus=viewport&pg=PA298",
+      "rights_url": "https://catalog.hathitrust.org/Record/008609009",
+      "rights": "Original United States foundry impressions. Historical publication in the public domain.",
+      "sha256": "f0d2c6045266886d41b086b81b39ea89cf155da8eff27556925507be15aa9d52"
+    },
+    {
+      "file": "reference/pony-p299.png",
+      "title": "Pony Specimen Book and Price List (1893–1894), p. 299, Dearborn",
+      "url": "https://books.google.com.au/books?id=WQdQAAAAYAAJ&focus=viewport&pg=PA299",
+      "rights_url": "https://catalog.hathitrust.org/Record/008609009",
+      "rights": "Original United States foundry impressions. Historical publication in the public domain.",
+      "sha256": "d8509ea49ef77e69a29bde836c33f2aff31998fe8073688d5ba39c5d3258b6a5"
+    }
+  ],
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Potrace 1.16",
+      "FontTools",
+      "Pillow"
+    ],
+    "notes": "The complete common historical body supplies one scalable digital face."
+  }
+}

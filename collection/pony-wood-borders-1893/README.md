@@ -1,10 +1,10 @@
 # Pony Wood Borders 1893
 
-Nine wooden border motifs and two star rule compositions from the Pony specimen.
+Nine wooden border motifs, two star rules and two plain wood rail layouts from the Pony specimen.
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**11 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**13 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/PonyWoodBorders1893-Regular.otf) · [TTF](fonts/PonyWoodBorders1893-Regular.ttf) · [WOFF2](web/PonyWoodBorders1893-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 

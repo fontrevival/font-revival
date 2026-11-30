@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Small Modern Corner No. 44: three-tone and monochrome SVGs, icon fonts and HTML examples.">
+  <meta name="theme-color" content="#f4f0e7">
+  <title>Small Modern Corner No. 44 — Ornaments &amp; cuts — Font Revival</title>
+  <link rel="icon" href="../site/favicon.ico" sizes="16x16 32x32 48x48 64x64">
+  <link rel="icon" href="../site/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../site/icon-fonts/icons.css">
+  <link rel="stylesheet" href="../site/icons.css">
+  <script defer src="../site/icon-detail.js"></script>
+  <style>
+    @font-face{font-family:"erebus-1894";src:url("../collection/erebus-1894/web/Erebus1894-Regular.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"hades-1894";src:url("../collection/hades-1894/web/Hades1894-Regular.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"quaint-gothic-1894";src:url("../collection/quaint-gothic-1894/web/QuaintGothic1894-Regular.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"remington-1888";src:url("../collection/remington-1888/web/Remington1888-Regular.woff2") format("woff2");font-display:swap}
+        :root{--paper:#f4f0e7;--ink:#24251f;--muted:#68675c;--rule:#cbc6b8;--red:#a5422c;--sample-size:56px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.6}a{color:inherit;text-underline-offset:4px}a:hover{color:var(--red)}a:focus-visible,input:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:5px}.wrap{width:min(1200px,calc(100% - 80px));margin:auto}.skip{position:absolute;left:20px;top:-100px;background:var(--paper);padding:12px}.skip:focus{top:12px}header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;padding:24px 0 0;gap:18px 20px}.wordmark{display:inline-flex;align-items:center;gap:12px;white-space:nowrap;font-family:"quaint-gothic-1894",sans-serif;font-size:25px;font-weight:normal;text-decoration:none;letter-spacing:normal}nav{display:flex;gap:26px;font-size:13px}.hero{padding:32px 0 70px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px 40px;align-items:end}.eyebrow{display:grid;grid-column:1 / -1;font-family:"erebus-1894",serif;color:var(--red);font-size:clamp(24px,3vw,36px);letter-spacing:4px;text-transform:uppercase;margin:0}h1{font-family:"oriole-1894",serif;font-weight:normal;font-size:clamp(64px,8.4vw,112px);line-height:1.2;letter-spacing:normal;margin:0;position:relative;height:2.5em}h1 em{color:var(--red);font-weight:normal;font-style:normal}.intro{font-family:"remington-1888",monospace;font-size:19px;max-width:360px;justify-self:end;margin:0 0 6px;color:var(--muted)}.intro a{font-family:Arial,Helvetica,sans-serif;display:inline-block;margin-top:20px;color:var(--ink);font-size:13px}.collection-bar{border-top:1px solid var(--ink);border-bottom:1px solid var(--rule);padding:16px 0;display:flex;align-items:center;justify-content:space-between;gap:20px}.collection-bar h2{font-size:11px;font-weight:normal;letter-spacing:2px;margin:0;text-transform:uppercase}.collection-bar span{color:var(--muted);font-size:12px}.tester{display:flex;gap:32px;align-items:end;padding:28px 0 36px}.text-control{flex:1}.tester label{display:block;font-size:11px;color:var(--muted);margin-bottom:9px}input[type=text]{width:100%;border:0;border-bottom:1px solid var(--rule);border-radius:0;background:transparent;font:16px Arial;color:var(--ink);padding:10px 0}input[type=range]{accent-color:var(--red);width:160px}output{font-variant-numeric:tabular-nums}.font-card{border-top:1px solid var(--rule);padding:32px 0 36px}.card-meta{display:flex;justify-content:space-between;gap:20px;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:1.3px}.font-card h2{font-size:clamp(68px,8vw,104px);font-weight:400;line-height:1.4;margin:22px 0 8px}.description{color:var(--muted);max-width:720px;font-size:14px;margin:0 0 20px}.type-sample{font-size:var(--sample-size);line-height:1.65;padding:6px 0 20px;overflow-wrap:anywhere;min-height:130px}.coverage{font-size:11px;color:var(--muted);letter-spacing:.3px}.downloads{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.downloads a{border:1px solid var(--rule);text-decoration:none;padding:8px 14px;font-size:11px}.downloads a:hover{border-color:var(--red);background:#eee6d9}.mission{border-top:1px solid var(--ink);padding:55px 0 65px;display:grid;grid-template-columns:1fr 1fr;gap:80px;margin-top:25px}.mission h2{font-family:"quaint-gothic-1894",sans-serif;font-size:39px;line-height:1.2;font-weight:normal;letter-spacing:normal;margin:0}.mission p{font-family:"remington-1888",monospace;font-size:14px;color:var(--muted);margin:0 0 18px}.mission a{color:var(--ink)}footer{border-top:1px solid var(--rule);padding:22px 0 35px;display:flex;justify-content:space-between;gap:20px;font-size:11px;color:var(--muted)}.notice{font-size:11px!important}
+    .wordmark-stop{color:var(--red)}
+    .header-ornament{display:block;flex:none;height:40pt;width:auto;pointer-events:none}
+    .header-rule{display:flex;align-items:center;flex:0 0 100%;gap:8px}
+    .header-rule .terminal{height:28pt}
+    .header-rule > span{height:1px;background:var(--ink);flex:1}
+    .tester .field-label{display:flex;align-items:center;gap:9px}
+    .field-manicule{display:block;flex:none;width:30px;height:auto}
+    /* The generator resolves this shared ornament URL for each page's depth. */
+    details > summary{display:flex;align-items:center;gap:8px;list-style:none;cursor:pointer}
+    details > summary::marker{content:""}
+    details > summary::-webkit-details-marker{display:none}
+    details > summary::before{content:"";flex:0 0 18px;width:18px;height:18px;background:url("../collection/boston-ornaments-1889/svg/boston-1889-p258-word-1-3.svg") center / contain no-repeat;transform:rotate(0deg)}
+    details[open] > summary::before{transform:rotate(90deg)}
+    details > summary:focus-visible{outline:3px solid var(--red);outline-offset:5px}
+    /* Hades includes its shadow offset; both faces share one origin and wrapping. */
+    .eyebrow > span{grid-area:1 / 1;min-width:0}
+    .eyebrow-shadow{font-family:"hades-1894",serif;color:var(--muted);visibility:hidden;pointer-events:none;user-select:none}
+    .eyebrow.is-layered .eyebrow-shadow{visibility:visible}
+    .eyebrow-face{position:relative}
+    .hero-face{position:absolute;inset:0;display:grid;grid-template-rows:1fr 1fr;opacity:1;transition:opacity 1.4s ease}
+    .hero-face.is-hidden{opacity:0}
+    .hero-line{display:block;width:max-content;max-width:100%;white-space:nowrap;align-self:center}
+    .hero-animation-toggle{border:0;border-bottom:1px solid var(--rule);background:none;padding:0;color:var(--muted);font:11px Arial,Helvetica,sans-serif;cursor:pointer}
+    .hero-animation-control{height:22px;margin-top:12px}
+    @media(max-width:650px){.wrap{width:calc(100% - 40px)}header{padding:20px 0 0;justify-content:center;gap:16px}nav{gap:14px}.hero{grid-template-columns:1fr;padding:28px 0 55px;gap:28px}h1{font-size:clamp(50px,16vw,64px)}.intro{justify-self:start;max-width:440px;font-size:17px}.tester{flex-direction:column;align-items:stretch;gap:20px}.size-control{display:flex;gap:20px;align-items:center}.size-control label{margin:0}.font-card h2{font-size:clamp(32px,8vw,52px);overflow-wrap:anywhere}.mission{grid-template-columns:1fr;gap:24px;padding:40px 0}.mission h2{font-size:34px}.type-sample{font-size:min(var(--sample-size),64px)}footer{flex-direction:column;gap:8px}}
+    @media(max-width:360px){.wordmark{font-size:21px;gap:8px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero-face{transition:none}}
+    .editor-section{margin-bottom:55px}.editor-section .collection-bar a{font-size:12px}.editor-intro{font-family:"remington-1888",monospace;color:var(--muted);font-size:15px;max-width:700px;margin:20px 0}.editor-preview{display:block;width:100%;height:774px;border:1px solid var(--rule);background:var(--paper)}.editor-caption{font-size:11px;color:var(--muted);margin:12px 0}.editor-caption a{white-space:nowrap}
+    @media(max-width:780px){.editor-preview{height:713px}}
+    @media(max-width:480px){.editor-preview{height:660px}.site-header nav{flex-wrap:wrap;justify-content:center;gap:10px 14px}.editor-section .collection-bar{gap:10px}.editor-section .collection-bar a{font-size:10px}.editor-intro{font-size:13px}}
+
+/* This historical cut contains capitals without lowercase aliases. */
+#celtic-no2-1897 h2,#celtic-no2-1897 .type-sample{text-transform:uppercase}
+
+  </style>
+</head>
+<body class="icon-detail-page">
+  <a class="skip" href="#icon">Skip to icon</a>
+  <div class="wrap">
+    <header class="site-header">
+  <a class="wordmark" href="../index.html">
+    <img class="header-ornament ribbon" src="../site/header-ornaments/ribbon-left.svg" width="58" height="53" alt="">
+    <span>Font Revival<span class="wordmark-stop">.</span></span>
+    <img class="header-ornament ribbon" src="../site/header-ornaments/ribbon-right.svg" width="58" height="53" alt="">
+  </a>
+  <nav aria-label="Main"><a href="../index.html#collection">Typefaces</a><a href="../icons.html" aria-current="page">Ornaments &amp; cuts</a><a href="../editor/index.html">Editor ↗</a><a href="https://github.com/fontrevival/font-revival">GitHub ↗</a></nav>
+  <div class="header-rule" aria-hidden="true">
+    <img class="header-ornament terminal" src="../site/header-ornaments/terminal-left.svg" width="91" height="53" alt="">
+    <span></span>
+    <img class="header-ornament terminal" src="../site/header-ornaments/terminal-right.svg" width="91" height="53" alt="">
+  </div>
+</header>
+    <main id="icon">
+      <p class="back-link"><a href="../icons.html#collection">← All ornaments &amp; cuts</a></p>
+      <article class="icon-card" id="pony-1893-p356-no-44">
+  <p class="card-meta"><a href="../icons.html?collection=pony-modern-corner-stock-1878#collection">Pony Modern Corner Stock 1878</a><span>No. Characters No. 44</span></p>
+  <h1>Small Modern Corner No. 44</h1>
+  <ul class="tags" aria-label="Themes and search terms"><li>ornament</li><li>small-modern-corners</li><li>corner</li></ul>
+  <div class="section-links"><a href="../icons.html?section=ornamental-corners#collection">Ornamental corners</a><a href="../icons.html?section=borders-and-frames#collection">Borders and frames</a><a href="../icons.html?section=pony-corner-stock#collection">Pony corner stock</a></div>
+  <p>Printed page 356, Google Books reader image PA356.</p>
+  <div class="tester controls">
+    <div class="size-control"><label for="icon-size">ICON SIZE / <output id="size-output" for="icon-size">192</output> PX</label><input id="icon-size" type="range" min="16" max="320" value="192"></div>
+    <div class="colour-control"><label for="icon-color">COLOUR</label><input type="color" id="icon-color" value="#24251f"></div>
+  </div>
+  <div class="renderings" role="group" aria-label="Formats for Small Modern Corner No. 44">
+
+    <figure><div class="art"><svg data-icon-format="monochrome" role="img" aria-label="Small Modern Corner No. 44" viewBox="0 -1830 1710 2048" style="width:0.834961em;height:1em"><path fill="currentColor" transform="scale(1,-1)" d="M57 1541C50 1465 63 1432 88 1448C97 1452 106 1445 109 1431C112 1411 129 1403 167 1403H219L233 1356C249 1297 239 1271 201 1271C136 1271 77 1121 119 1060C140 1029 207 992 239 992C280 992 292 1019 292 1101C292 1194 408 1232 478 1163L511 1130L506 1026L501 923L478 929C428 944 286 936 263 919C249 909 224 899 207 899C190 899 167 885 156 868C145 851 126 837 115 837C88 837 60 757 57 665C52 583 95 481 134 481C148 481 168 469 179 452C246 345 520 481 466 596C456 614 445 641 441 656C430 690 308 695 308 661C308 633 266 616 256 641C253 651 244 655 238 648C219 631 273 558 304 558C320 558 340 566 351 577C382 608 391 575 362 543C284 456 159 552 167 692C170 741 263 831 306 825C326 822 349 826 357 834C366 844 397 847 425 842C455 837 487 840 500 851C515 864 524 865 532 853C545 831 607 833 630 856L648 874V856C648 845 673 837 712 837H774L751 803C715 752 720 729 769 727C792 726 800 723 788 720C775 715 752 692 738 665L710 619L734 611C769 597 761 574 721 574C679 574 611 639 588 703C559 780 532 744 532 625V517H617C701 518 814 484 777 470C766 465 757 439 757 411C757 383 766 356 777 352L796 345L777 343C746 342 752 252 785 244L811 236L785 235C752 233 734 176 755 149C765 139 771 112 769 92L765 55L803 50C825 49 851 53 862 60C887 77 870 125 840 125C825 125 828 134 850 156C884 190 889 211 864 225C854 232 853 255 858 281C864 309 861 337 848 351C834 368 834 379 847 391C879 424 870 481 831 481H797L831 506C875 535 876 589 834 600L802 610L834 639C873 676 876 744 839 746C822 746 819 751 831 755C858 766 854 833 825 850L800 864L833 873C876 884 933 831 935 778V737L994 732C1025 729 1051 721 1051 713C1051 707 1065 704 1082 709C1102 715 1113 709 1113 695C1113 664 1022 574 989 574H961L952 492C937 356 937 109 954 92C964 81 969 140 968 283L966 489L1059 484C1160 478 1206 461 1206 428C1206 416 1223 396 1246 382C1268 366 1284 343 1282 329C1276 266 1288 247 1367 196C1412 165 1454 140 1460 140C1466 140 1496 122 1525 98C1590 50 1632 67 1593 129C1583 148 1548 202 1522 249C1442 385 1425 404 1384 404C1361 404 1321 428 1279 469L1211 535L1201 624C1197 673 1200 716 1208 721C1215 727 1316 730 1431 730C1547 730 1640 738 1640 746C1640 754 1499 760 1308 760C1126 760 972 766 968 774C963 782 968 809 980 837C994 871 1003 881 1009 864C1016 848 1042 840 1098 840H1178L1188 871L1195 901L1215 871L1237 840H1338C1404 840 1438 845 1438 857C1438 871 1442 871 1451 857C1457 847 1499 840 1552 840C1649 842 1666 856 1649 921L1640 958H1552C1502 957 1454 950 1443 943C1432 933 1412 936 1394 949C1369 963 1353 964 1335 952C1316 940 1296 940 1263 952C1231 964 1217 964 1208 949C1191 919 1172 1067 1184 1132L1195 1183L1158 1172C1085 1149 958 1177 958 1215C958 1225 950 1222 943 1209C935 1197 927 1135 927 1074V961H819L837 992L858 1023L839 1054C828 1070 825 1087 831 1091C853 1104 850 1302 830 1302C819 1302 820 1308 834 1316C847 1325 858 1350 859 1375C861 1398 862 1429 864 1442C865 1471 955 1521 1016 1528C1071 1534 1160 1491 1160 1459C1160 1445 1167 1424 1177 1415C1198 1393 1169 1333 1136 1333H1113L1132 1363L1150 1392L1130 1417C1118 1431 1095 1442 1078 1442C1060 1442 1050 1437 1054 1432C1060 1428 1043 1404 1017 1380L971 1335L1003 1314C1022 1304 1036 1282 1036 1268V1240H1104C1188 1240 1257 1293 1251 1352C1249 1372 1253 1400 1260 1415C1268 1432 1263 1452 1246 1471C1232 1486 1222 1510 1222 1524C1222 1539 1209 1550 1192 1550C1175 1550 1157 1564 1152 1581L1143 1612H1023C889 1612 803 1576 803 1519C803 1502 792 1483 779 1477C763 1473 757 1454 760 1426C761 1403 755 1373 744 1361C724 1336 734 1287 760 1287C768 1287 763 1276 751 1262C737 1249 726 1225 726 1209C726 1181 686 1163 622 1163C602 1163 586 1156 586 1147C586 1139 579 1132 569 1132C562 1132 559 1139 563 1147C569 1156 555 1178 534 1195C512 1212 490 1249 484 1280L475 1335L518 1381L562 1426H627C732 1426 729 1516 622 1582C541 1632 484 1600 414 1462L388 1409L418 1390C462 1363 453 1345 394 1356C339 1367 315 1342 334 1293C340 1274 337 1270 321 1274C306 1279 300 1308 298 1367C297 1414 292 1460 286 1471C280 1480 280 1502 284 1521C303 1578 253 1612 151 1612H63L57 1541ZM603 1539C628 1524 648 1503 648 1493C648 1466 636 1468 607 1497C583 1521 565 1521 506 1496C487 1488 478 1491 478 1503C478 1524 523 1564 545 1565C552 1565 579 1553 603 1539ZM213 1166C235 1125 216 1067 185 1073C145 1081 142 1194 182 1194C191 1194 205 1181 213 1166ZM768 1167C761 1163 752 1163 746 1167C741 1173 746 1178 757 1178C768 1178 772 1173 768 1167ZM737 1054C752 1009 752 930 735 930C726 932 701 941 679 954C630 981 617 981 617 954C617 923 588 924 576 955C562 991 602 1054 664 1093L718 1127L723 1102C726 1088 732 1067 737 1054ZM1139 1105C1133 1101 1124 1101 1118 1105C1113 1112 1118 1116 1129 1116C1139 1116 1144 1112 1139 1105ZM1062 1046C1113 995 1124 952 1085 955C1074 957 1042 958 1012 960L958 961V992C958 1009 966 1023 975 1023C986 1023 989 1039 983 1062C969 1116 997 1112 1062 1046ZM1476 225C1480 213 1479 202 1471 202C1463 202 1449 213 1438 225L1420 249H1443C1456 249 1469 238 1476 225ZM586 1333C586 1325 602 1318 619 1318C644 1318 650 1310 644 1287C634 1253 656 1243 669 1276C679 1307 650 1349 617 1349C600 1349 586 1342 586 1333ZM376 1129C371 1121 379 1105 394 1094C413 1081 416 1071 404 1064C379 1048 380 1023 407 1023C439 1023 466 1065 455 1098C445 1132 390 1153 376 1129ZM625 730C621 723 624 712 633 706C641 701 648 707 648 720C648 747 639 752 625 730ZM308 713C308 706 318 698 331 698C343 698 354 706 354 713C354 723 343 729 331 729C318 729 308 723 308 713ZM943 653C943 622 963 599 978 614C989 627 972 682 957 682C949 682 943 668 943 653ZM1268 583C1268 569 1279 554 1291 548C1330 534 1333 551 1299 582L1268 610V583ZM1504 571C1480 548 1480 507 1504 484C1538 450 1504 448 1437 479C1352 521 1338 509 1421 467C1531 411 1609 430 1609 512C1609 557 1584 589 1547 589C1533 589 1514 582 1504 571ZM1160 357C1160 345 1174 311 1191 283C1232 213 1231 197 1177 210C1133 219 1082 190 1082 154C1082 81 1178 52 1228 108L1256 137L1237 224C1220 306 1161 408 1160 357Z"/></svg></div><figcaption>Monochrome SVG</figcaption></figure>
+    <figure><div class="art" role="img" aria-label="Small Modern Corner No. 44"><span class="grid-icon" aria-hidden="true" style="font-family:'browse-pony-modern-corner-stock-1878'">&#xE008;</span></div><figcaption>Monochrome icon font</figcaption></figure>
+  </div>
+  <div class="downloads"><a download href="../collection/pony-modern-corner-stock-1878/downloads/pony-modern-corner-stock-1878-web.zip">Download web bundle (ZIP)</a><a download href="../collection/pony-modern-corner-stock-1878/svg/pony-1893-p356-no-44.svg">Monochrome SVG</a><a download href="../collection/pony-modern-corner-stock-1878/web/icons.svg">Monochrome sprite</a><a download href="../collection/pony-modern-corner-stock-1878/fonts/PonyModernCornerStock1878-Regular.otf">OTF</a> <a download href="../collection/pony-modern-corner-stock-1878/fonts/PonyModernCornerStock1878-Regular.ttf">TTF</a> <a download href="../collection/pony-modern-corner-stock-1878/web/PonyModernCornerStock1878-Regular.woff2">WOFF2</a><a href="../collection/pony-modern-corner-stock-1878/specimens/specimen.pdf">Comparison PDF</a><a href="../collection/pony-modern-corner-stock-1878/font.json">Source record</a></div>
+  <details><summary>Use this icon in HTML</summary>
+    <p><a download href="../collection/pony-modern-corner-stock-1878/downloads/pony-modern-corner-stock-1878-web.zip">Download the web bundle (ZIP)</a>, unzip it, then place the extracted <code>collection</code> folder beside your HTML file. Keep its subfolders together. The examples below will then work as written; adjust the paths if you put the folder elsewhere. The bundle includes the SVGs, PNGs, fonts, CSS, instructions and license notices.</p>
+    <h3>Monochrome image</h3>
+    <p>This displays the monochrome artwork with a transparent background. Set the height; the width follows the original proportions.</p>
+    <pre><code data-example="image">&lt;img src=&quot;collection/pony-modern-corner-stock-1878/svg/pony-1893-p356-no-44.svg&quot;
+     alt=&quot;Small Modern Corner No. 44&quot; height=&quot;96&quot;&gt;</code></pre>
+    <p>An image has its own colour context, so page CSS cannot recolour its internal regions. For a decorative image beside a text label, use <code>alt=""</code>.</p>
+    <h3>SVG with your own colours</h3>
+    <p>On an HTTP(S) page, load the sprite from the same site. This complete example uses dark primary ink and two strengths of red. Each region has an independent colour and opacity; set the secondary and tertiary values alike for a two-tone appearance.</p>
+    <pre><code data-example="sprite">&lt;style&gt;
+  .revival-cut {
+    display: inline-block;
+    font-size: 96px;
+    height: 1em;
+    width: 0.834961em;
+    vertical-align: middle;
+    --fr-primary-color: #24251f;
+    --fr-secondary-color: #a5422c;
+    --fr-tertiary-color: #a5422c;
+    --fr-primary-opacity: 1;
+    --fr-secondary-opacity: 0.55;
+    --fr-tertiary-opacity: 0.25;
+  }
+&lt;/style&gt;
+&lt;svg class=&quot;revival-cut&quot; role=&quot;img&quot; aria-label=&quot;Small Modern Corner No. 44&quot;&gt;
+  &lt;use href=&quot;collection/pony-modern-corner-stock-1878/web/icons.svg#pony-1893-p356-no-44&quot;&gt;&lt;/use&gt;
+&lt;/svg&gt;</code></pre>
+    <h3>Monochrome icon font</h3>
+    <p>Copy the whole <code>web/</code> folder, including CSS and webfonts. Font size and colour use ordinary CSS. The icon font draws the solid version; use SVG for three-tone artwork.</p>
+    <pre><code data-example="font">&lt;link rel=&quot;stylesheet&quot; href=&quot;collection/pony-modern-corner-stock-1878/web/icons.css&quot;&gt;
+&lt;span class=&quot;fr-icon fr-pony-1893-p356-no-44&quot; aria-hidden=&quot;true&quot;
+      style=&quot;font-size:96px;color:#a5422c&quot;&gt;&lt;/span&gt;
+&lt;span&gt;Small Modern Corner No. 44&lt;/span&gt;</code></pre>
+    <p>The decorative font icon is hidden from screen readers and has a visible text label. An icon conveying meaning on its own needs <code>role="img"</code> and an <code>aria-label</code> instead of <code>aria-hidden</code>.</p>
+  </details>
+  <details><summary>Compare with the historical impression</summary><img class="comparison" loading="lazy" src="../collection/pony-modern-corner-stock-1878/specimens/pony-1893-p356-no-44.png" alt="Historical scan beside the three-tone and monochrome vector revivals"></details>
+</article>
+    </main>
+    <footer><span>© 2026 Harold Lehmann</span><span><a href="../LICENSE">Artwork: MIT</a> · <a href="../FONT-LICENSES.txt">Fonts: MIT or SIL OFL 1.1</a> · Made to be shared.</span></footer>
+  </div>
+</body>
+</html>

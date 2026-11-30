@@ -4,7 +4,7 @@ Printing presses, paper handling machinery, engines and a stitcher engraved for 
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**14 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**17 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/PonyPrintingMachines1893-Regular.otf) · [TTF](fonts/PonyPrintingMachines1893-Regular.ttf) · [WOFF2](web/PonyPrintingMachines1893-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -113,6 +113,9 @@ The fonts and editable font source data are available under your choice of the [
 - [Pony Specimen Book and Price List, printed p. 469](https://books.google.com.au/books?id=WQdQAAAAYAAJ&pg=PA469) — United States publication, 1893–1894, public domain. NYPL Robinson-Pforzheimer copy 33433006348530, digitized by Google. [Rights basis](https://catalog.hathitrust.org/Record/008609009).
 - [Pony Specimen Book and Price List, printed p. 473](https://books.google.com.au/books?id=WQdQAAAAYAAJ&pg=PA473) — United States publication, 1893–1894, public domain. NYPL Robinson-Pforzheimer copy 33433006348530, digitized by Google. [Rights basis](https://catalog.hathitrust.org/Record/008609009).
 - [Pony Specimen Book and Price List, printed p. 492](https://books.google.com.au/books?id=WQdQAAAAYAAJ&pg=PA492) — United States publication, 1893–1894, public domain. NYPL Robinson-Pforzheimer copy 33433006348530, digitized by Google. [Rights basis](https://catalog.hathitrust.org/Record/008609009).
+- [Pony Specimen Book and Price List, printed p. 459](https://books.google.com.au/books?id=WQdQAAAAYAAJ&pg=PA459) — United States publication, 1893–1894, public domain. NYPL Robinson-Pforzheimer copy 33433006348530, digitized by Google. [Rights basis](https://catalog.hathitrust.org/Record/008609009).
+- [Pony Specimen Book and Price List, printed p. 474](https://books.google.com.au/books?id=WQdQAAAAYAAJ&pg=PA474) — United States publication, 1893–1894, public domain. NYPL Robinson-Pforzheimer copy 33433006348530, digitized by Google. [Rights basis](https://catalog.hathitrust.org/Record/008609009).
+- [Pony Specimen Book and Price List, printed p. 476](https://books.google.com.au/books?id=WQdQAAAAYAAJ&pg=PA476) — United States publication, 1893–1894, public domain. NYPL Robinson-Pforzheimer copy 33433006348530, digitized by Google. [Rights basis](https://catalog.hathitrust.org/Record/008609009).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

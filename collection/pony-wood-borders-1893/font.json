@@ -4,14 +4,14 @@
   "kind": "icons",
   "name": "Pony Wood Borders 1893",
   "style": "Regular",
-  "version": "1.000",
+  "version": "1.001",
   "year": 1893,
   "postscript_name": "PonyWoodBorders1893-Regular",
   "designer": "Unrecorded",
   "foundry": "Great Western Type Foundry, Kansas City",
   "license": "MIT OR OFL-1.1",
   "copyright": "Copyright (c) 2026 Harold Lehmann",
-  "description": "Nine wooden border motifs and two star rule compositions from the Pony specimen.",
+  "description": "Nine wooden border motifs, two star rules and two plain wood rail layouts from the Pony specimen.",
   "observed": "The reader plates document numbered printed strips. Measurements identify one complete repeating period of each distinct motif.",
   "reconstructed": "The digital repeat cells use a shared height. Measured crop edges and zero horizontal bearings preserve adjoining rules.",
   "sources": [
@@ -257,9 +257,45 @@
         "rule"
       ],
       "recommended_min_px": 112
+    },
+    {
+      "id": "pony-1893-p397-plain-wood-rule-w",
+      "name": "Unequal double wood rule",
+      "specimen_number": "W",
+      "source_label": "Wood Rule W, 24 point",
+      "source_index": 0,
+      "printed_page": null,
+      "pdf_page": null,
+      "source_location": "Printed p. 397, Google Books reader selector PA397",
+      "codepoint": "E00B",
+      "glyph": "uniE00B",
+      "tags": [
+        "wood rule",
+        "rule",
+        "repeat"
+      ],
+      "recommended_min_px": 80
+    },
+    {
+      "id": "pony-1893-p397-plain-wood-rule-j",
+      "name": "Triple wood rule with broad middle rail",
+      "specimen_number": "J",
+      "source_label": "Wood Rule J, 24 point",
+      "source_index": 0,
+      "printed_page": null,
+      "pdf_page": null,
+      "source_location": "Printed p. 397, Google Books reader selector PA397",
+      "codepoint": "E00C",
+      "glyph": "uniE00C",
+      "tags": [
+        "wood rule",
+        "rule",
+        "repeat"
+      ],
+      "recommended_min_px": 80
     }
   ],
-  "sample_text": "",
+  "sample_text": "",
   "revival": {
     "author": "Harold Lehmann",
     "tools": [

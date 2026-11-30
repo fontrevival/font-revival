@@ -1,0 +1,11 @@
+languagesystem DFLT dflt;
+languagesystem latn dflt;
+feature ss01 {
+    featureNames { name "Original alternates"; };
+    sub m by m.alt;
+    sub n by n.alt;
+    sub r by r.alt;
+    sub A by A.alt;
+    sub C by C.alt;
+    sub H by H.alt;
+} ss01;

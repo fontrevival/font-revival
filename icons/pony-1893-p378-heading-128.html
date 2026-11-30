@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Ruby Wave.: three-tone and monochrome SVGs, icon fonts and HTML examples.">
+  <meta name="theme-color" content="#f4f0e7">
+  <title>Ruby Wave. — Ornaments &amp; cuts — Font Revival</title>
+  <link rel="icon" href="../site/favicon.ico" sizes="16x16 32x32 48x48 64x64">
+  <link rel="icon" href="../site/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../site/icon-fonts/icons.css">
+  <link rel="stylesheet" href="../site/icons.css">
+  <script defer src="../site/icon-detail.js"></script>
+  <style>
+    @font-face{font-family:"erebus-1894";src:url("../collection/erebus-1894/web/Erebus1894-Regular.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"hades-1894";src:url("../collection/hades-1894/web/Hades1894-Regular.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"quaint-gothic-1894";src:url("../collection/quaint-gothic-1894/web/QuaintGothic1894-Regular.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"remington-1888";src:url("../collection/remington-1888/web/Remington1888-Regular.woff2") format("woff2");font-display:swap}
+        :root{--paper:#f4f0e7;--ink:#24251f;--muted:#68675c;--rule:#cbc6b8;--red:#a5422c;--sample-size:56px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.6}a{color:inherit;text-underline-offset:4px}a:hover{color:var(--red)}a:focus-visible,input:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:5px}.wrap{width:min(1200px,calc(100% - 80px));margin:auto}.skip{position:absolute;left:20px;top:-100px;background:var(--paper);padding:12px}.skip:focus{top:12px}header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;padding:24px 0 0;gap:18px 20px}.wordmark{display:inline-flex;align-items:center;gap:12px;white-space:nowrap;font-family:"quaint-gothic-1894",sans-serif;font-size:25px;font-weight:normal;text-decoration:none;letter-spacing:normal}nav{display:flex;gap:26px;font-size:13px}.hero{padding:32px 0 70px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px 40px;align-items:end}.eyebrow{display:grid;grid-column:1 / -1;font-family:"erebus-1894",serif;color:var(--red);font-size:clamp(24px,3vw,36px);letter-spacing:4px;text-transform:uppercase;margin:0}h1{font-family:"oriole-1894",serif;font-weight:normal;font-size:clamp(64px,8.4vw,112px);line-height:1.2;letter-spacing:normal;margin:0;position:relative;height:2.5em}h1 em{color:var(--red);font-weight:normal;font-style:normal}.intro{font-family:"remington-1888",monospace;font-size:19px;max-width:360px;justify-self:end;margin:0 0 6px;color:var(--muted)}.intro a{font-family:Arial,Helvetica,sans-serif;display:inline-block;margin-top:20px;color:var(--ink);font-size:13px}.collection-bar{border-top:1px solid var(--ink);border-bottom:1px solid var(--rule);padding:16px 0;display:flex;align-items:center;justify-content:space-between;gap:20px}.collection-bar h2{font-size:11px;font-weight:normal;letter-spacing:2px;margin:0;text-transform:uppercase}.collection-bar span{color:var(--muted);font-size:12px}.tester{display:flex;gap:32px;align-items:end;padding:28px 0 36px}.text-control{flex:1}.tester label{display:block;font-size:11px;color:var(--muted);margin-bottom:9px}input[type=text]{width:100%;border:0;border-bottom:1px solid var(--rule);border-radius:0;background:transparent;font:16px Arial;color:var(--ink);padding:10px 0}input[type=range]{accent-color:var(--red);width:160px}output{font-variant-numeric:tabular-nums}.font-card{border-top:1px solid var(--rule);padding:32px 0 36px}.card-meta{display:flex;justify-content:space-between;gap:20px;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:1.3px}.font-card h2{font-size:clamp(68px,8vw,104px);font-weight:400;line-height:1.4;margin:22px 0 8px}.description{color:var(--muted);max-width:720px;font-size:14px;margin:0 0 20px}.type-sample{font-size:var(--sample-size);line-height:1.65;padding:6px 0 20px;overflow-wrap:anywhere;min-height:130px}.coverage{font-size:11px;color:var(--muted);letter-spacing:.3px}.downloads{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.downloads a{border:1px solid var(--rule);text-decoration:none;padding:8px 14px;font-size:11px}.downloads a:hover{border-color:var(--red);background:#eee6d9}.mission{border-top:1px solid var(--ink);padding:55px 0 65px;display:grid;grid-template-columns:1fr 1fr;gap:80px;margin-top:25px}.mission h2{font-family:"quaint-gothic-1894",sans-serif;font-size:39px;line-height:1.2;font-weight:normal;letter-spacing:normal;margin:0}.mission p{font-family:"remington-1888",monospace;font-size:14px;color:var(--muted);margin:0 0 18px}.mission a{color:var(--ink)}footer{border-top:1px solid var(--rule);padding:22px 0 35px;display:flex;justify-content:space-between;gap:20px;font-size:11px;color:var(--muted)}.notice{font-size:11px!important}
+    .wordmark-stop{color:var(--red)}
+    .header-ornament{display:block;flex:none;height:40pt;width:auto;pointer-events:none}
+    .header-rule{display:flex;align-items:center;flex:0 0 100%;gap:8px}
+    .header-rule .terminal{height:28pt}
+    .header-rule > span{height:1px;background:var(--ink);flex:1}
+    .tester .field-label{display:flex;align-items:center;gap:9px}
+    .field-manicule{display:block;flex:none;width:30px;height:auto}
+    /* The generator resolves this shared ornament URL for each page's depth. */
+    details > summary{display:flex;align-items:center;gap:8px;list-style:none;cursor:pointer}
+    details > summary::marker{content:""}
+    details > summary::-webkit-details-marker{display:none}
+    details > summary::before{content:"";flex:0 0 18px;width:18px;height:18px;background:url("../collection/boston-ornaments-1889/svg/boston-1889-p258-word-1-3.svg") center / contain no-repeat;transform:rotate(0deg)}
+    details[open] > summary::before{transform:rotate(90deg)}
+    details > summary:focus-visible{outline:3px solid var(--red);outline-offset:5px}
+    /* Hades includes its shadow offset; both faces share one origin and wrapping. */
+    .eyebrow > span{grid-area:1 / 1;min-width:0}
+    .eyebrow-shadow{font-family:"hades-1894",serif;color:var(--muted);visibility:hidden;pointer-events:none;user-select:none}
+    .eyebrow.is-layered .eyebrow-shadow{visibility:visible}
+    .eyebrow-face{position:relative}
+    .hero-face{position:absolute;inset:0;display:grid;grid-template-rows:1fr 1fr;opacity:1;transition:opacity 1.4s ease}
+    .hero-face.is-hidden{opacity:0}
+    .hero-line{display:block;width:max-content;max-width:100%;white-space:nowrap;align-self:center}
+    .hero-animation-toggle{border:0;border-bottom:1px solid var(--rule);background:none;padding:0;color:var(--muted);font:11px Arial,Helvetica,sans-serif;cursor:pointer}
+    .hero-animation-control{height:22px;margin-top:12px}
+    @media(max-width:650px){.wrap{width:calc(100% - 40px)}header{padding:20px 0 0;justify-content:center;gap:16px}nav{gap:14px}.hero{grid-template-columns:1fr;padding:28px 0 55px;gap:28px}h1{font-size:clamp(50px,16vw,64px)}.intro{justify-self:start;max-width:440px;font-size:17px}.tester{flex-direction:column;align-items:stretch;gap:20px}.size-control{display:flex;gap:20px;align-items:center}.size-control label{margin:0}.font-card h2{font-size:clamp(32px,8vw,52px);overflow-wrap:anywhere}.mission{grid-template-columns:1fr;gap:24px;padding:40px 0}.mission h2{font-size:34px}.type-sample{font-size:min(var(--sample-size),64px)}footer{flex-direction:column;gap:8px}}
+    @media(max-width:360px){.wordmark{font-size:21px;gap:8px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero-face{transition:none}}
+    .editor-section{margin-bottom:55px}.editor-section .collection-bar a{font-size:12px}.editor-intro{font-family:"remington-1888",monospace;color:var(--muted);font-size:15px;max-width:700px;margin:20px 0}.editor-preview{display:block;width:100%;height:774px;border:1px solid var(--rule);background:var(--paper)}.editor-caption{font-size:11px;color:var(--muted);margin:12px 0}.editor-caption a{white-space:nowrap}
+    @media(max-width:780px){.editor-preview{height:713px}}
+    @media(max-width:480px){.editor-preview{height:660px}.site-header nav{flex-wrap:wrap;justify-content:center;gap:10px 14px}.editor-section .collection-bar{gap:10px}.editor-section .collection-bar a{font-size:10px}.editor-intro{font-size:13px}}
+
+/* This historical cut contains capitals without lowercase aliases. */
+#celtic-no2-1897 h2,#celtic-no2-1897 .type-sample{text-transform:uppercase}
+
+  </style>
+</head>
+<body class="icon-detail-page">
+  <a class="skip" href="#icon">Skip to icon</a>
+  <div class="wrap">
+    <header class="site-header">
+  <a class="wordmark" href="../index.html">
+    <img class="header-ornament ribbon" src="../site/header-ornaments/ribbon-left.svg" width="58" height="53" alt="">
+    <span>Font Revival<span class="wordmark-stop">.</span></span>
+    <img class="header-ornament ribbon" src="../site/header-ornaments/ribbon-right.svg" width="58" height="53" alt="">
+  </a>
+  <nav aria-label="Main"><a href="../index.html#collection">Typefaces</a><a href="../icons.html" aria-current="page">Ornaments &amp; cuts</a><a href="../editor/index.html">Editor ↗</a><a href="https://github.com/fontrevival/font-revival">GitHub ↗</a></nav>
+  <div class="header-rule" aria-hidden="true">
+    <img class="header-ornament terminal" src="../site/header-ornaments/terminal-left.svg" width="91" height="53" alt="">
+    <span></span>
+    <img class="header-ornament terminal" src="../site/header-ornaments/terminal-right.svg" width="91" height="53" alt="">
+  </div>
+</header>
+    <main id="icon">
+      <p class="back-link"><a href="../icons.html#collection">← All ornaments &amp; cuts</a></p>
+      <article class="icon-card" id="pony-1893-p378-heading-128">
+  <p class="card-meta"><a href="../icons.html?collection=pony-electrotyped-headings-1893#collection">Pony Electrotyped Headings 1893</a><span>No. Newspaper Heading No. 128</span></p>
+  <h1>Ruby Wave.</h1>
+  <ul class="tags" aria-label="Themes and search terms"><li>ornament</li><li>electrotyped-headings</li><li>newspaper</li><li>heading</li><li>logotype</li></ul>
+  <div class="section-links"><a href="../icons.html?section=books-and-printing#collection">Books and printing</a><a href="../icons.html?section=pony-electrotyped-headings#collection">Pony electrotyped headings</a></div>
+  <p>Printed page 378, Google Books reader image PA378.</p>
+  <div class="tester controls">
+    <div class="size-control"><label for="icon-size">ICON SIZE / <output id="size-output" for="icon-size">192</output> PX</label><input id="icon-size" type="range" min="16" max="320" value="192"></div>
+    <div class="colour-control"><label for="icon-color">COLOUR</label><input type="color" id="icon-color" value="#24251f"></div>
+  </div>
+  <div class="renderings" role="group" aria-label="Formats for Ruby Wave.">
+
+    <figure><div class="art"><svg data-icon-format="monochrome" role="img" aria-label="Ruby Wave." viewBox="0 -1830 1710 2048" style="width:0.834961em;height:1em"><path fill="currentColor" transform="scale(1,-1)" d="M60 246C60 246 59 245 60 244V243L66 242C75 241 83 236 87 229L88 226L89 210C90 191 89 114 88 97L87 85L86 82C81 73 75 70 58 69H55V67C55 64 56 64 82 65C113 66 140 66 144 65H147L148 66C151 68 149 69 143 69L136 70L133 72C129 74 125 78 124 83L123 86V152H143L147 146C149 142 153 137 154 134C156 131 159 127 160 125C161 123 162 122 162 122C162 121 175 101 180 93C183 88 186 84 187 83C187 82 190 78 193 74C196 69 198 66 199 66C200 66 210 66 220 66C230 66 242 66 246 66H253V67C253 68 252 69 250 69C240 69 234 73 224 85C222 88 219 92 217 94C210 103 202 116 191 134C188 138 185 143 184 145C180 151 180 153 188 155C204 160 218 171 223 182L226 188V193C227 219 203 241 170 245C162 246 61 247 60 246ZM164 240C183 235 191 222 191 199V189L190 184C188 179 187 177 182 169C179 164 176 162 167 158L164 156H144C132 156 123 157 123 157C122 157 123 200 123 210C125 230 127 234 136 239C142 242 154 243 164 240ZM896 244C895 243 895 243 895 242L896 241H901C916 241 926 234 933 219C935 215 942 197 942 194C943 192 944 190 944 189C945 187 947 183 948 179C949 175 951 170 952 167C953 164 955 158 957 154C959 149 961 143 962 141C967 128 971 115 974 106C975 102 978 94 979 90C980 85 982 81 982 80C982 79 988 60 988 59C990 58 993 58 993 59C994 59 996 65 998 72C1002 83 1006 94 1008 98C1008 99 1010 99 1014 99C1019 100 1019 100 1019 102C1019 102 1017 103 1016 104C1013 106 1012 108 1012 110C1012 111 1015 122 1019 131C1021 136 1023 141 1032 165C1033 168 1035 174 1036 177C1038 183 1039 185 1040 185C1041 185 1046 171 1047 167C1048 166 1056 141 1066 112L1083 58H1087L1089 62C1089 64 1091 68 1091 70C1095 83 1100 98 1101 99L1102 101L1106 102C1108 102 1110 103 1112 104C1116 107 1116 107 1109 109C1106 110 1105 113 1107 118C1108 120 1111 129 1115 139C1118 148 1122 161 1124 167C1127 172 1129 179 1129 181C1130 183 1131 185 1131 185C1132 186 1132 188 1133 190C1135 196 1145 219 1147 222C1148 224 1149 225 1149 225C1149 226 1155 233 1159 235C1163 237 1167 239 1170 239C1171 239 1173 240 1175 240L1178 241V243C1178 244 1178 244 1178 244C1177 245 1112 245 1111 245C1110 244 1109 244 1109 243V241L1114 240C1127 239 1136 230 1136 219C1136 215 1133 202 1131 199C1131 198 1129 192 1127 186C1125 180 1122 171 1120 167C1119 163 1117 158 1116 155C1108 129 1101 112 1100 112C1099 112 1098 114 1097 118C1095 124 1091 138 1086 152C1083 158 1080 169 1065 213C1062 224 1061 226 1063 230C1066 236 1071 239 1082 240H1086V245H1043C1018 244 998 244 998 244C997 244 997 244 997 243V241H1003C1010 240 1015 238 1020 234L1024 231L1027 225C1028 222 1030 217 1031 214C1032 211 1034 205 1035 201L1038 193L1036 186C1034 181 1033 177 1032 176C1030 172 1009 115 1009 113C1009 112 1009 111 1008 111L1007 110L1005 115C1004 118 1002 126 1000 132C998 139 993 153 989 164C985 174 982 185 981 187C981 189 979 195 977 200C976 205 973 212 972 216L970 223L971 227C973 232 975 235 981 238C985 240 986 241 985 244L984 245H941C909 245 897 245 896 244ZM1587 217C1587 216 1586 214 1584 212L1580 208L1519 209H1457L1456 208C1456 207 1455 206 1456 206V205H1461C1468 205 1471 204 1474 200C1479 195 1481 192 1482 186L1483 180V87L1482 83C1479 70 1473 64 1461 63H1455V61L1454 59H1578L1580 58C1582 57 1583 56 1584 56C1585 55 1587 54 1588 53L1590 52H1591C1592 53 1593 55 1593 56C1594 60 1598 73 1601 77C1606 87 1610 93 1612 95C1616 101 1612 103 1607 98C1594 84 1578 73 1565 67L1559 65H1547C1527 63 1517 65 1512 71L1510 74L1509 86C1509 92 1509 105 1509 114V131L1519 132C1530 132 1534 131 1540 127C1547 123 1553 115 1556 107C1557 102 1558 102 1560 102C1562 103 1562 104 1560 109C1554 122 1554 139 1559 153C1562 161 1562 163 1561 164C1559 164 1559 164 1555 157C1548 145 1540 139 1530 137C1526 136 1512 136 1510 137H1509V163C1509 192 1509 192 1513 197C1517 202 1521 203 1534 204C1552 204 1563 202 1576 196C1585 191 1589 189 1598 180C1604 173 1608 171 1609 172C1610 172 1609 174 1608 175C1604 180 1599 189 1597 196C1595 199 1592 214 1592 217C1592 218 1587 217 1587 217ZM441 213C440 211 441 211 446 211C458 211 467 204 468 193C469 187 469 116 469 100C468 79 462 72 447 72C443 72 442 71 441 70L440 69L442 68C443 67 444 67 448 67C450 68 472 68 496 68L539 69L547 71C560 75 568 80 576 92C588 110 578 132 555 140L550 142L551 143C552 143 553 144 554 144C559 144 573 156 577 164L580 170V183L578 187C573 198 562 205 543 211L536 213H510C444 214 441 214 441 213ZM528 209C539 207 547 201 550 193L552 188V179L553 170L551 164C547 152 541 147 530 145C524 144 495 145 493 146H492L493 173V199L494 201C500 209 512 212 528 209ZM507 141C520 141 534 140 538 138C542 136 548 130 550 126C555 116 554 95 547 85C540 75 535 73 517 73C501 73 497 74 493 81L492 83V112C492 128 493 141 493 142C493 142 494 142 495 142C496 142 502 142 507 141ZM394 213C381 213 371 212 371 212V211V209H374C375 209 378 208 381 208L385 206L388 201C391 199 393 195 394 193L395 190V103L394 99C392 91 390 87 384 81L378 76L373 73L367 71H347L342 73C334 76 325 86 322 96L320 101V134C319 168 320 190 322 195C325 201 332 206 341 207C347 209 348 210 346 211C345 212 328 212 307 212H269V208H274C282 208 288 204 292 197C295 191 295 187 295 160C295 145 296 126 296 117L297 101L299 95C301 89 303 87 308 80C310 78 318 73 322 71C324 70 328 68 332 67L339 65H366L371 67C385 72 394 82 399 95L400 100V189L402 194C405 201 412 208 417 208C419 208 422 210 422 211C422 212 419 214 417 213C417 213 406 213 394 213ZM599 212C599 211 600 210 604 209C607 208 612 206 615 204L622 201L626 197C630 192 634 187 637 181C638 179 641 174 643 171C646 168 648 164 648 164C649 163 651 159 653 155C656 152 660 145 663 140L668 131V127C669 120 668 87 667 84C666 82 664 80 659 77C655 74 651 72 643 72L636 71V68H679C707 68 722 68 723 69C724 70 721 72 717 72C706 72 700 74 697 81L694 86V96C693 111 696 133 698 138C700 141 709 157 712 161C713 162 714 164 714 164C714 165 715 166 716 168C719 171 725 179 727 183C732 192 746 205 755 208L758 209V212L747 213C741 213 730 212 722 212H707V210L706 209L712 208C719 207 721 206 724 201C729 195 728 191 715 171C710 164 705 156 703 154C695 139 695 139 693 142C692 143 688 150 684 156C673 173 664 186 661 192L659 197L660 199C661 205 668 209 676 208C681 208 681 208 681 210C681 211 681 211 680 212C678 212 600 212 599 212ZM1234 210C1233 210 1233 208 1232 206C1232 205 1230 200 1228 196L1224 188L1222 186C1220 185 1218 184 1217 184C1216 184 1215 183 1215 182L1214 181L1217 179C1219 178 1220 177 1220 176C1220 175 1217 168 1215 163C1214 161 1214 160 1214 160C1214 159 1212 156 1204 134C1201 127 1197 117 1196 112C1182 75 1179 71 1163 67C1161 67 1159 65 1160 64C1161 63 1208 63 1212 63L1214 64V67L1209 68C1202 69 1196 72 1193 78L1192 80V87L1193 94L1196 102C1197 106 1199 110 1199 111L1200 112H1220C1231 112 1242 112 1243 112L1245 111L1248 106C1249 103 1250 99 1251 96C1252 94 1253 91 1254 89C1254 88 1255 84 1255 81V76L1254 73L1252 69L1247 68C1244 66 1241 66 1239 66H1235V64C1235 63 1235 63 1236 62C1236 62 1252 62 1271 62C1305 62 1308 63 1308 65C1308 66 1303 68 1302 68C1301 68 1299 68 1298 68H1294L1291 71C1287 74 1283 79 1281 86C1281 88 1279 93 1278 96C1276 100 1274 106 1273 109C1271 113 1269 119 1268 122C1259 145 1256 155 1243 193C1237 209 1236 212 1234 210ZM1227 166C1229 162 1232 151 1235 143C1238 134 1241 125 1242 122C1243 119 1244 117 1244 116C1244 115 1233 115 1214 116H1202L1201 117C1201 118 1203 123 1207 132C1208 135 1209 138 1209 138C1209 138 1211 144 1214 150C1216 157 1219 164 1220 166C1224 176 1223 176 1227 166ZM1318 207 1288 206 1287 205C1285 203 1286 202 1293 202C1303 202 1311 199 1314 194C1314 192 1315 191 1316 190C1316 190 1320 181 1324 171C1328 162 1332 151 1333 149C1334 146 1339 135 1343 124C1347 113 1351 102 1352 99C1354 94 1361 74 1363 66C1365 59 1370 58 1372 64C1376 82 1378 85 1385 88C1389 89 1389 90 1385 93C1384 94 1382 95 1382 95C1382 96 1384 101 1389 116C1390 118 1392 124 1395 130C1397 136 1400 144 1402 148C1403 152 1405 157 1406 158C1406 160 1407 163 1408 165C1417 190 1424 198 1438 202C1442 203 1443 205 1442 206L1441 208H1415C1401 208 1389 207 1388 207C1388 207 1388 205 1388 204V203L1394 202H1401L1404 199C1409 196 1410 193 1410 188V183L1408 176C1406 173 1403 165 1401 158C1398 152 1396 145 1395 143C1392 134 1381 102 1381 101C1381 100 1380 99 1380 98L1379 97L1377 100C1375 103 1373 110 1369 120C1367 127 1363 138 1361 143C1360 144 1358 150 1356 155C1353 161 1350 169 1349 173L1346 180V193L1348 196C1351 200 1354 201 1362 201L1369 202V204C1369 204 1369 205 1369 206C1367 207 1352 207 1318 207ZM1631 85C1620 81 1618 59 1627 52C1633 49 1637 49 1643 54C1645 56 1648 57 1650 58C1654 59 1655 61 1655 68C1654 78 1651 83 1644 85C1640 86 1634 86 1631 85Z"/></svg></div><figcaption>Monochrome SVG</figcaption></figure>
+    <figure><div class="art" role="img" aria-label="Ruby Wave."><span class="grid-icon" aria-hidden="true" style="font-family:'browse-pony-electrotyped-headings-1893'">&#xE010;</span></div><figcaption>Monochrome icon font</figcaption></figure>
+  </div>
+  <div class="downloads"><a download href="../collection/pony-electrotyped-headings-1893/downloads/pony-electrotyped-headings-1893-web.zip">Download web bundle (ZIP)</a><a download href="../collection/pony-electrotyped-headings-1893/svg/pony-1893-p378-heading-128.svg">Monochrome SVG</a><a download href="../collection/pony-electrotyped-headings-1893/web/icons.svg">Monochrome sprite</a><a download href="../collection/pony-electrotyped-headings-1893/fonts/PonyElectrotypedHeadings1893-Regular.otf">OTF</a> <a download href="../collection/pony-electrotyped-headings-1893/fonts/PonyElectrotypedHeadings1893-Regular.ttf">TTF</a> <a download href="../collection/pony-electrotyped-headings-1893/web/PonyElectrotypedHeadings1893-Regular.woff2">WOFF2</a><a href="../collection/pony-electrotyped-headings-1893/specimens/specimen.pdf">Comparison PDF</a><a href="../collection/pony-electrotyped-headings-1893/font.json">Source record</a></div>
+  <details><summary>Use this icon in HTML</summary>
+    <p><a download href="../collection/pony-electrotyped-headings-1893/downloads/pony-electrotyped-headings-1893-web.zip">Download the web bundle (ZIP)</a>, unzip it, then place the extracted <code>collection</code> folder beside your HTML file. Keep its subfolders together. The examples below will then work as written; adjust the paths if you put the folder elsewhere. The bundle includes the SVGs, PNGs, fonts, CSS, instructions and license notices.</p>
+    <h3>Monochrome image</h3>
+    <p>This displays the monochrome artwork with a transparent background. Set the height; the width follows the original proportions.</p>
+    <pre><code data-example="image">&lt;img src=&quot;collection/pony-electrotyped-headings-1893/svg/pony-1893-p378-heading-128.svg&quot;
+     alt=&quot;Ruby Wave.&quot; height=&quot;96&quot;&gt;</code></pre>
+    <p>An image has its own colour context, so page CSS cannot recolour its internal regions. For a decorative image beside a text label, use <code>alt=""</code>.</p>
+    <h3>SVG with your own colours</h3>
+    <p>On an HTTP(S) page, load the sprite from the same site. This complete example uses dark primary ink and two strengths of red. Each region has an independent colour and opacity; set the secondary and tertiary values alike for a two-tone appearance.</p>
+    <pre><code data-example="sprite">&lt;style&gt;
+  .revival-cut {
+    display: inline-block;
+    font-size: 96px;
+    height: 1em;
+    width: 0.834961em;
+    vertical-align: middle;
+    --fr-primary-color: #24251f;
+    --fr-secondary-color: #a5422c;
+    --fr-tertiary-color: #a5422c;
+    --fr-primary-opacity: 1;
+    --fr-secondary-opacity: 0.55;
+    --fr-tertiary-opacity: 0.25;
+  }
+&lt;/style&gt;
+&lt;svg class=&quot;revival-cut&quot; role=&quot;img&quot; aria-label=&quot;Ruby Wave.&quot;&gt;
+  &lt;use href=&quot;collection/pony-electrotyped-headings-1893/web/icons.svg#pony-1893-p378-heading-128&quot;&gt;&lt;/use&gt;
+&lt;/svg&gt;</code></pre>
+    <h3>Monochrome icon font</h3>
+    <p>Copy the whole <code>web/</code> folder, including CSS and webfonts. Font size and colour use ordinary CSS. The icon font draws the solid version; use SVG for three-tone artwork.</p>
+    <pre><code data-example="font">&lt;link rel=&quot;stylesheet&quot; href=&quot;collection/pony-electrotyped-headings-1893/web/icons.css&quot;&gt;
+&lt;span class=&quot;fr-icon fr-pony-1893-p378-heading-128&quot; aria-hidden=&quot;true&quot;
+      style=&quot;font-size:96px;color:#a5422c&quot;&gt;&lt;/span&gt;
+&lt;span&gt;Ruby Wave.&lt;/span&gt;</code></pre>
+    <p>The decorative font icon is hidden from screen readers and has a visible text label. An icon conveying meaning on its own needs <code>role="img"</code> and an <code>aria-label</code> instead of <code>aria-hidden</code>.</p>
+  </details>
+  <details><summary>Compare with the historical impression</summary><img class="comparison" loading="lazy" src="../collection/pony-electrotyped-headings-1893/specimens/pony-1893-p378-heading-128.png" alt="Historical scan beside the three-tone and monochrome vector revivals"></details>
+</article>
+    </main>
+    <footer><span>© 2026 Harold Lehmann</span><span><a href="../LICENSE">Artwork: MIT</a> · <a href="../FONT-LICENSES.txt">Fonts: MIT or SIL OFL 1.1</a> · Made to be shared.</span></footer>
+  </div>
+</body>
+</html>

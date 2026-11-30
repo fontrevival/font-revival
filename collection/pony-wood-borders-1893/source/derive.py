@@ -35,6 +35,15 @@ def square_tile(crop, threshold):
     return Image.fromarray(np.uint8(~ink)*255)
 
 
+def square_plain_rails(crop, threshold, expected):
+    ink = np.asarray(crop.convert("L")) < threshold
+    active = ink.mean(axis=1) >= .75
+    transitions = np.flatnonzero(np.diff(np.r_[False, active, False]))
+    if len(transitions) != 2 * expected:
+        raise ValueError(f"Expected {expected} separate horizontal rails.")
+    return Image.fromarray(np.uint8(np.broadcast_to(~active[:, None], ink.shape)) * 255)
+
+
 def derive(family, output, potrace):
     trace.require_potrace(potrace)
     source=family/"source"
@@ -47,7 +56,10 @@ def derive(family, output, potrace):
             with Image.open(family/file) as image:
                 images[file]=image.convert("L")
         historical=images[file].crop(entry["box"])
-        rectified=square_tile(historical,entry["threshold"])
+        if "plain_rail_count" in entry:
+            rectified=square_plain_rails(historical,entry["threshold"],entry["plain_rail_count"])
+        else:
+            rectified=square_tile(historical,entry["threshold"])
         prepared=entry|{"box":(0,0,*rectified.size),"blur":0}
         drawings[ch]=trace.trace(rectified,prepared,potrace)
     drawings.update(companions["glyphs"])

@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "lattice-1883",
+  "name": "Lattice 1883",
+  "style": "Regular",
+  "version": "1.000",
+  "year": 1883,
+  "postscript_name": "Lattice1883-Regular",
+  "designer": "Charles E. Heyer",
+  "foundry": "Barnhart Brothers & Spindler",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "sample_text": "LIGHTS O’ LONDON",
+  "description": "Embossed display capitals with parallel engraved hairlines and hooked spurs.",
+  "observed": "The complete original historical capitals-only repertoire, figures and signs are printed in patent D14,503. Pony p. 265 gives the named commercial impression and date.",
+  "reconstructed": "Each contour follows the native source. Fitted paths correct the slight scan-line slope and supply digital spacing. Apostrophe and straight quote share the witnessed outline.",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789&$.,;:-’!?'",
+  "character_set_notes": "Complete historical uppercase alphabet, figures and witnessed signs. Lattice was cut as capitals with figures, signs and a separate ornamental end piece.",
+  "sources": [
+    {
+      "file": "reference/patent-D014503.pdf",
+      "title": "Charles E. Heyer, United States design patent D14,503, December 25, 1883",
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D014503",
+      "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D014503",
+      "rights": "Federal United States patent publication, 1883. Public domain.",
+      "sha256": "b705aaccc21ddad18b16f59cb26ca873a088963c3e6de060c03619c56ea5f022"
+    },
+    {
+      "file": "reference/pony-p265.png",
+      "title": "Pony Specimen Book and Price List (1893–1894), printed p. 265, Lattice Series",
+      "url": "https://books.google.com.au/books?id=WQdQAAAAYAAJ&focus=viewport&pg=PA265",
+      "rights_url": "https://catalog.hathitrust.org/Record/008609009",
+      "rights": "Nineteenth-century published specimen in the public domain. New York Public Library copy digitized by Google Books.",
+      "sha256": "0ee66e8af355de55f99d60be1c6bd14728be5f25a94b869d0982217c5d9df036"
+    }
+  ],
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Potrace 1.16",
+      "FontTools",
+      "Pillow"
+    ],
+    "notes": "Complete original source positions are retained."
+  }
+}
