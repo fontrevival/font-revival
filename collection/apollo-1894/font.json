@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "apollo-1894",
+  "name": "Apollo 1894",
+  "style": "Regular",
+  "version": "1.000",
+  "postscript_name": "Apollo1894-Regular",
+  "year": 1894,
+  "designer": "Unidentified in the consulted specimens",
+  "foundry": "John Ryan Foundry and American Type Founders, specimen sellers",
+  "description": "An even-stroked display face with pointed terminals and distinctive descending lowercase strokes.",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "sample_text": "Artisans and their talents",
+  "observed": "Ryan's twelve-point alphabet gives A–Z and a separately printed round E. Native matching ATF samples supply a–z, all ten figures, dollar, period, comma, semicolon and hyphen.",
+  "reconstructed": "Spacing and metrics align the printed evidence at one digital size. The space advance and OpenType mapping are digital additions.",
+  "sources": [
+    {
+      "title": "Latest and Standard Faces in Type, John Ryan Foundry (1894), Apollo, printed p. 208, archive leaf 214",
+      "url": "https://archive.org/details/lateststandardfa00ryan/page/n214/mode/1up",
+      "file": "reference/ryan-1894-leaf-214.jp2",
+      "rights": "1894 United States publication, public domain by age. Original archives retain the exact JP2 member.",
+      "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+    },
+    {
+      "title": "American Type Founders Desk Book (1898), New York Public Library copy, Apollo Series, printed p. 497, archive leaf 514",
+      "url": "https://archive.org/details/ATF1898DeskBook/page/n514/mode/1up",
+      "file": "reference/atf-desk-nypl-1898-leaf-514.jp2",
+      "rights": "1898 United States publication digitized from the New York Public Library copy. The archived institutional source is marked public domain.",
+      "rights_url": "https://archive.org/metadata/ATF1898DeskBook"
+    }
+  ],
+  "character_style": "mixed-case",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789$.,;-",
+  "character_set_notes": "Both alphabets, ten figures and the five directly witnessed signs are encoded. The printed round E is an OpenType alternate in ss01.",
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Potrace 1.16",
+      "Pillow 12.3.0",
+      "fontTools 4.64.0"
+    ],
+    "notes": "The exact rows, native crops, figure witnesses and cross-source geometry are preserved in source/."
+  }
+}

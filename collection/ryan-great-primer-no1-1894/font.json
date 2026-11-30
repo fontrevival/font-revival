@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "ryan-great-primer-no1-1894",
+  "name": "Ryan Great Primer No. 1 1894",
+  "style": "Regular",
+  "version": "1.000",
+  "postscript_name": "RyanGreatPrimerNo1-1894-Regular",
+  "year": 1894,
+  "designer": "Unidentified in the consulted specimen",
+  "foundry": "John Ryan Foundry, Baltimore",
+  "description": "A high-contrast Roman with fine bracketed serifs, ball terminals, mixed case, small capitals and lining figures.",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "sample_text": "Many remarkable men, from our Nation",
+  "observed": "Printed p. 40 supplies uppercase, lowercase, small capitals, lining figures and comma. Pica No. 6 on printed p. 39 has the corresponding Roman letterforms and supplies æ, œ and the five ff, fi, ffi, fl and ffl ligatures.",
+  "reconstructed": "The digital spacing and metrics register the printed impressions. The space has a digital advance.",
+  "sources": [
+    {
+      "title": "Latest and Standard Faces in Type, John Ryan Foundry, September 1894, printed p. 40, Great Primer No. 1, archive leaf 46",
+      "url": "https://archive.org/details/lateststandardfa00ryan/page/n46/mode/1up",
+      "file": "reference/ryan-1894-leaf-46.jp2",
+      "rights": "1894 United States publication, public domain by age. Original JP2 member retained from the Internet Archive copy.",
+      "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+    },
+    {
+      "title": "Latest and Standard Faces in Type, John Ryan Foundry, September 1894, printed p. 39, Pica No. 6, archive leaf 45",
+      "url": "https://archive.org/details/lateststandardfa00ryan/page/n45/mode/1up",
+      "file": "reference/ryan-1894-leaf-45.jp2",
+      "rights": "1894 United States publication, public domain by age. Original JP2 member retained from the Internet Archive copy.",
+      "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+    }
+  ],
+  "character_style": "mixed-case",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz1234567890,æœﬀﬁﬃﬂﬄ",
+  "character_set_notes": "Both alphabets, ten lining figures, comma, æ, œ and five printed ligatures are encoded. OpenType links the full small-cap alphabet and the corresponding letter-sequence ligatures.",
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Potrace 1.16",
+      "Pillow 12.3.0",
+      "fontTools 4.64.0"
+    ],
+    "notes": "The source crop boxes and native row geometry are retained with the preparation script."
+  }
+}

@@ -1,0 +1,7 @@
+@filled = [B C E F K L Q R S T V W];
+@outline = [B.outline C.outline E.outline F.outline K.outline L.outline Q.outline R.outline S.outline T.outline V.outline W.outline];
+
+feature ss01 {
+    featureNames { name "Outline Initials"; };
+    sub @filled by @outline;
+} ss01;

@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "eastlake-1879",
+  "name": "Eastlake 1879",
+  "style": "Regular",
+  "version": "1.000",
+  "postscript_name": "Eastlake1879-Regular",
+  "year": 1879,
+  "designer": "Attributed to William W. Jackson",
+  "foundry": "MacKellar, Smiths & Jordan, Philadelphia. Also shown by John Ryan Foundry and American Type Founders.",
+  "description": "Narrow decorated capitals with hairline strokes, angular terminals and diamond details.",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "sample_text": "PERFUMED ZEPHYRS",
+  "observed": "All twenty-six capitals and ten figures. The Collective Specimen supplies Z, the Pacific Coast Blue Book supplies J and K, and the Ryan specimen supplies Q.",
+  "reconstructed": "Digital spacing and baseline alignment. The outlines follow the original printed impressions.",
+  "sources": [
+    {
+      "title": "American Type Founders Collective Specimen (1896), Eastlake Series, p. 298",
+      "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-smallpart-196-eastlake-series-msj-publicdomain.pdf",
+      "file": "reference/atf-collective-1896-eastlake-p298.jpg",
+      "rights": "Nineteenth-century United States publication, public domain by age.",
+      "rights_url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-smallpart-196-eastlake-series-msj-publicdomain.pdf"
+    },
+    {
+      "title": "American Type Founders Pacific Coast Blue Book (1896), Eastlake, p. 364, archive leaf 368",
+      "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n368/mode/1up",
+      "file": "reference/atf-pacific-1896-leaf-368.jp2",
+      "rights": "Nineteenth-century United States publication, public domain by age.",
+      "rights_url": "https://archive.org/details/pacificcoastblue00amerrich/page/n368/mode/1up"
+    },
+    {
+      "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), Eastlake, p. 99, archive leaf 105",
+      "url": "https://archive.org/details/lateststandardfa00ryan/page/n105/mode/1up",
+      "file": "reference/ryan-1894-leaf-105.jp2",
+      "rights": "Nineteenth-century United States publication, public domain by age.",
+      "rights_url": "https://archive.org/details/lateststandardfa00ryan/page/n105/mode/1up"
+    }
+  ],
+  "character_style": "capitals-only",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789",
+  "character_set_notes": "The complete capitals and figure stock shown by the historical witnesses is encoded.",
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Potrace 1.16",
+      "Pillow 12.3.0",
+      "fontTools 4.64.0"
+    ],
+    "notes": "Native sources selected by common terminal shapes and proportions. Exact glyph crops and alignment are retained."
+  }
+}

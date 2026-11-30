@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "spencerian-ornamented-capitals-1894",
+  "name": "Spencerian Ornamented Capitals 1894",
+  "style": "Regular",
+  "version": "1.000",
+  "postscript_name": "SpencerianOrnamentedCapitals1894-Regular",
+  "year": 1894,
+  "designer": "Unidentified in the consulted specimen",
+  "foundry": "John Ryan Foundry, specimen seller",
+  "description": "Sloping ornamental Spencerian initials with fine pen strokes and individual floral scrolls.",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "sample_text": "A B C",
+  "observed": "All 26 separately sold capitals pictured in the labelled ornamented stock across Ryan printed pp. 239–241.",
+  "reconstructed": "Digital spacing and alignment of the printed initials across sizes. The space advance is a digital addition.",
+  "sources": [
+    {
+      "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), Spencerian Script No. 2 Ornamented Capitals, printed p. 239, archive leaf 245",
+      "url": "https://archive.org/details/lateststandardfa00ryan/page/n245/mode/1up",
+      "file": "reference/ryan-1894-leaf-245.jp2",
+      "rights": "1894 United States publication, public domain by age. Original Library of Congress scan from the Internet Archive.",
+      "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+    },
+    {
+      "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), Spencerian Script No. 2 Ornamented Capitals, printed p. 240, archive leaf 246",
+      "url": "https://archive.org/details/lateststandardfa00ryan/page/n246/mode/1up",
+      "file": "reference/ryan-1894-leaf-246.jp2",
+      "rights": "1894 United States publication, public domain by age. Original Library of Congress scan from the Internet Archive.",
+      "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+    },
+    {
+      "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), Spencerian Script No. 2 Ornamented Capitals, printed p. 241, archive leaf 247",
+      "url": "https://archive.org/details/lateststandardfa00ryan/page/n247/mode/1up",
+      "file": "reference/ryan-1894-leaf-247.jp2",
+      "rights": "1894 United States publication, public domain by age. Original Library of Congress scan from the Internet Archive.",
+      "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+    }
+  ],
+  "character_style": "capitals-only",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+  "character_set_notes": "A–Z covers the full separately advertised ornamented capital stock, supplied here as a family of initials.",
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Potrace 1.16",
+      "Pillow 12.3.0",
+      "fontTools 4.64.0"
+    ],
+    "notes": "Native crop, quarter-turn rotation and per-letter cleanup are documented in source/tracing.json."
+  }
+}

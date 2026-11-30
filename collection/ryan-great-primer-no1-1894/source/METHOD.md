@@ -1,0 +1,7 @@
+# Great Primer No. 1
+
+The lower section of printed p. 40, archive leaf 46, shows the Roman Great Primer No. 1 at eighteen points. The upper Pica No. 12 and the short italic below the Roman sample are separate stock. The four letter and figure rows provide full capitals, small capitals, lowercase and lining figures. The second running-text line supplies the comma. Pica No. 6 on printed p. 39 shares the internal Q loop, curved R leg, lowercase bowls and distinctive 7 and 9. The archived size comparison shows the optical spacing and proportion variations. The larger primary showing supplies the shared forms. The Pica row extends the repertoire with æ, œ and five printed ligatures.
+
+Exact pixel crops are recorded in tracing.json. The capital row supplies a median height of 64 native pixels. A single conversion factor retains the relative sizes of all four rows. Measured row baselines account for the slight rise or fall across the original paper. Local paper normalization and a low blur retain the printed hairlines. The V right stroke, lowercase r and x and figure 3 use individually reviewed thresholds. The lowercase f hook and j tail are isolated where adjacent sorts approach the crop.
+
+From the repository root, prepare with `PYTHONPATH=scripts python collection/ryan-great-primer-no1-1894/source/prepare.py --output workspace/RyanGreatPrimerNo1-Regular.otf`. The small capitals are unencoded drawing slots linked by smcp and c2sc. The liga feature uses the directly printed connected letters.

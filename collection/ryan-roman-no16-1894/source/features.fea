@@ -1,0 +1,11 @@
+@uppercase = [A B C D E F G H I J K L M N O P Q R S T U V W X Y Z];
+@lowercase = [a b c d e f g h i j k l m n o p q r s t u v w x y z];
+@smallcap = [a.sc b.sc c.sc d.sc e.sc f.sc g.sc h.sc i.sc j.sc k.sc l.sc m.sc n.sc o.sc p.sc q.sc r.sc s.sc t.sc u.sc v.sc w.sc x.sc y.sc z.sc];
+
+feature smcp { sub @lowercase by @smallcap; } smcp;
+feature c2sc { sub @uppercase by @smallcap; } c2sc;
+
+feature ss01 {
+    featureNames { name "Wide Specimen Figures"; };
+    sub [zero one two three four five six seven eight nine] by [zero.wide one.wide two.wide three.wide four.wide five.wide six.wide seven.wide eight.wide nine.wide];
+} ss01;

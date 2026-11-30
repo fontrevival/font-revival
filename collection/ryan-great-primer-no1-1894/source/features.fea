@@ -1,0 +1,13 @@
+@uppercase = [A B C D E F G H I J K L M N O P Q R S T U V W X Y Z];
+@lowercase = [a b c d e f g h i j k l m n o p q r s t u v w x y z];
+@smallcap = [a.sc b.sc c.sc d.sc e.sc f.sc g.sc h.sc i.sc j.sc k.sc l.sc m.sc n.sc o.sc p.sc q.sc r.sc s.sc t.sc u.sc v.sc w.sc x.sc y.sc z.sc];
+
+feature smcp { sub @lowercase by @smallcap; } smcp;
+feature c2sc { sub @uppercase by @smallcap; } c2sc;
+feature liga {
+    sub f f l by uniFB04;
+    sub f f i by uniFB03;
+    sub f f by uniFB00;
+    sub f i by uniFB01;
+    sub f l by uniFB02;
+} liga;

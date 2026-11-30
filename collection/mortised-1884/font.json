@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "mortised-1884",
+  "name": "Mortised 1884",
+  "style": "Regular",
+  "version": "1.000",
+  "postscript_name": "Mortised1884-Regular",
+  "year": 1884,
+  "designer": "Herman Ihlenburg",
+  "foundry": "MacKellar, Smiths & Jordan. Also shown by the John Ryan Foundry.",
+  "description": "High-contrast display capitals with recessed shapes formerly used to fit smaller metal sorts between larger letters.",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "sample_text": "VANISHMENT",
+  "observed": "A–Z and six alternate widths in the Ryan specimen and original design patent. The native ATF witness supplies improved impressions of all ten printed figures.",
+  "reconstructed": "Digital spacing, alignment and alternate-width mapping. Each letter and figure is directly traced.",
+  "sources": [
+    {
+      "title": "Latest and Standard Faces in Type, John Ryan Foundry (1894), Mortised, printed p. 94, archive leaf 100",
+      "url": "https://archive.org/details/lateststandardfa00ryan/page/n100/mode/1up",
+      "file": "reference/ryan-1894-leaf-100.jp2",
+      "rights": "1894 United States publication, public domain by age. This copy retains the original Internet Archive JP2 member.",
+      "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+    },
+    {
+      "title": "Latest and Standard Faces in Type, John Ryan Foundry (1894), Mortised, printed p. 95, archive leaf 101",
+      "url": "https://archive.org/details/lateststandardfa00ryan/page/n101/mode/1up",
+      "file": "reference/ryan-1894-leaf-101.jp2",
+      "rights": "1894 United States publication, public domain by age. This copy retains the original Internet Archive JP2 member.",
+      "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+    },
+    {
+      "title": "U.S. design patent D15,556, Herman Ihlenburg, November 18, 1884",
+      "url": "https://patentimages.storage.googleapis.com/pdfs/USD15556.pdf",
+      "file": "reference/USD15556.pdf",
+      "rights": "U.S. federal patent from 1884, public domain.",
+      "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D015556"
+    },
+    {
+      "title": "American Type Founders Desk Book (1898), New York Public Library copy, Mortised Series, printed p. 375, archive leaf 388",
+      "url": "https://archive.org/details/ATF1898DeskBook/page/n388/mode/1up",
+      "file": "reference/atf-desk-nypl-1898-leaf-388.jp2",
+      "rights": "1898 United States publication, digitized from the New York Public Library copy, marked public domain.",
+      "rights_url": "https://archive.org/metadata/ATF1898DeskBook"
+    }
+  ],
+  "character_style": "capitals-only",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789",
+  "character_set_notes": "The stock shown is capitals only. The wider C, E, F, L, Q and T are available as stylistic set 1.",
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Potrace 1.16",
+      "Pillow 12.3.0",
+      "fontTools 4.64.0"
+    ],
+    "notes": "Direct original impressions with outline, spacing and vertical placement calibrated to the large Ryan display setting."
+  }
+}

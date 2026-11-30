@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "columbus-initials-1894",
+  "name": "Columbus Initials 1894",
+  "style": "Regular",
+  "version": "1.000",
+  "postscript_name": "ColumbusInitials1894-Regular",
+  "year": 1894,
+  "designer": "Unidentified in the consulted specimen",
+  "foundry": "John Ryan Foundry, Baltimore, specimen seller",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "description": "Twelve ornamental initials with swash terminals. The OpenType Outline Initials set switches to the separately printed hollow cut.",
+  "sample_text": "CREST WEST FELT",
+  "observed": "The separate Columbus Initials and Columbus Outline Initials columns each print the complete sold set of twelve characters. Every filled and outline form comes from its own native impression.",
+  "reconstructed": "Proportional spacing, paired advance widths and baseline placement are digital interpretations of the original separate initial settings.",
+  "sources": [
+    {
+      "title": "Latest and Standard Faces in Type, John Ryan Foundry (September 1894), Columbus Initials, printed p. 70, archive leaf 76",
+      "url": "https://archive.org/details/lateststandardfa00ryan/page/n76/mode/1up",
+      "file": "reference/ryan-1894-leaf-76.jp2",
+      "rights": "1894 United States publication, public domain by age. Original archived JP2 retained.",
+      "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+    },
+    {
+      "title": "Latest and Standard Faces in Type, John Ryan Foundry (September 1894), Columbus Outline Initials, printed p. 71, archive leaf 77",
+      "url": "https://archive.org/details/lateststandardfa00ryan/page/n77/mode/1up",
+      "file": "reference/ryan-1894-leaf-77.jp2",
+      "rights": "1894 United States publication, public domain by age. Original archived JP2 retained.",
+      "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+    }
+  ],
+  "character_style": "capitals-only",
+  "character_set": " BCEFKLQRSTVW",
+  "character_set_notes": "The two 1894 columns specify the displayed capitals only. All twelve are encoded. The matching outline set is available as OpenType ss01, Outline Initials.",
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Potrace 1.16",
+      "Pillow 12.3.0",
+      "fontTools 4.64.0"
+    ],
+    "notes": "Both native initial impressions are retained, with crop and trace reproducibility details."
+  }
+}

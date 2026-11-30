@@ -1,0 +1,126 @@
+{
+  "great_primer_no_1": {
+    "median_cap_height_pixels": 64.0,
+    "units_per_native_pixel": 10.9375,
+    "rows": {
+      "capitals": {
+        "letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "native_roi": [
+          408,
+          2839,
+          2205,
+          2940
+        ],
+        "baseline": [
+          2915.0,
+          0.0
+        ]
+      },
+      "small_capitals": {
+        "letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "native_roi": [
+          640,
+          2990,
+          1950,
+          3062
+        ],
+        "baseline": [
+          3046.0,
+          0.0005
+        ]
+      },
+      "lowercase": {
+        "letters": "abcdefghijklmnopqrstuvwxyz",
+        "native_roi": [
+          660,
+          3107,
+          1940,
+          3205
+        ],
+        "baseline": [
+          3177.4,
+          0.0013
+        ]
+      },
+      "figures": {
+        "letters": "1234567890",
+        "native_roi": [
+          1050,
+          3240,
+          1560,
+          3318
+        ],
+        "baseline": [
+          3311.0,
+          0.002
+        ]
+      }
+    }
+  },
+  "pica_no_6": {
+    "median_cap_height_pixels": 50.0,
+    "units_per_native_pixel": 14.0,
+    "rows": [
+      {
+        "role": "capitals",
+        "native_roi": [
+          440,
+          2216,
+          1810,
+          2300
+        ],
+        "letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "native_baseline_at_x1150": 2277.0,
+        "baseline_slope": 0.0
+      },
+      {
+        "role": "small_capitals",
+        "native_roi": [
+          627,
+          2319,
+          1656,
+          2395
+        ],
+        "letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "native_baseline_at_x1150": 2376.873477929985,
+        "baseline_slope": 0.00076103500761035
+      },
+      {
+        "role": "figures",
+        "native_roi": [
+          186,
+          2318,
+          364,
+          2395
+        ],
+        "letters": "12345",
+        "native_baseline_at_x1150": 2375.4803459119494,
+        "baseline_slope": -0.0006289308176100629
+      },
+      {
+        "role": "figures",
+        "native_roi": [
+          1859,
+          2318,
+          2062,
+          2395
+        ],
+        "letters": "67890",
+        "native_baseline_at_x1150": 2375.4803459119494,
+        "baseline_slope": -0.0006289308176100629
+      },
+      {
+        "role": "lowercase",
+        "native_roi": [
+          462,
+          2415,
+          1788,
+          2500
+        ],
+        "letters": "abcdefghijklmnopqrstuvwxyzæœﬀﬁﬃﬂﬄ",
+        "native_baseline_at_x1150": 2476.0,
+        "baseline_slope": 0.0
+      }
+    ]
+  }
+}
