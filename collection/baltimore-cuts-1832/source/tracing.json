@@ -402,46 +402,44 @@
       }
     },
     "": {
-      "file": "reference/pdf-121.png",
+      "file": "reference/ryan-1894-leaf-293.jp2",
       "box": [
-        3467,
-        2045,
-        3908,
-        2367
+        364,
+        1228,
+        617,
+        1426
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
-      ],
-      "paper_normalization_radius": 0,
-      "threshold": 170,
-      "frame_threshold": 200,
-      "blur": 0.3,
+      "threshold": 150,
+      "frame_threshold": 202,
+      "blur": 0.24,
       "component_min_area": 3,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Observed historical impression. Direct grayscale thresholds preserve broad solid ink; no local paper normalization. Uniform scaling preserves proportions. Catalogue captions excluded; three tones interpret scanned ink strength.",
+      "alphamax": 0.8,
+      "tolerance": 0.34,
+      "height": 1500,
+      "y_min": 0,
+      "bearings": [
+        0,
+        0
+      ],
+      "advance_width": 1928,
+      "post_trace_transform": [
+        0.9563156995321471,
+        0,
+        0,
+        0.930138426709008,
+        40.606683687048886,
+        127.48992707003302
+      ],
+      "notes": "Ryan No. 6388. The source fit retains the earlier icon frame and advance.",
       "multitone": {
         "thresholds": {
-          "primary": 135,
-          "secondary": 170,
-          "tertiary": 200
+          "primary": 92,
+          "secondary": 152,
+          "tertiary": 202
         },
-        "round_inputs": false
-      },
-      "post_trace_transform": [
-        0.999974020968148,
-        -0.0072081473898577145,
-        0.0072081473898577145,
-        0.999974020968148,
-        -6.462288864166661,
-        6.972035212489573
-      ],
-      "straightening_note": "-0.413 degrees; bottom edge; see straightening.json."
+        "separation": "native-mask-bands"
+      }
     },
     "": {
       "file": "reference/pdf-121.png",
