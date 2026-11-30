@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Domino 0–3: three-tone and monochrome SVGs, icon fonts and HTML examples.">
+  <meta name="theme-color" content="#f4f0e7">
+  <title>Domino 0–3 — Ornaments &amp; cuts — Font Revival</title>
+  <link rel="icon" href="../site/favicon.ico" sizes="16x16 32x32 48x48 64x64">
+  <link rel="icon" href="../site/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../site/icon-fonts/icons.css">
+  <link rel="stylesheet" href="../site/icons.css">
+  <script defer src="../site/icon-detail.js"></script>
+  <style>
+    @font-face{font-family:"erebus-1894";src:url("../collection/erebus-1894/web/Erebus1894-Regular.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"hades-1894";src:url("../collection/hades-1894/web/Hades1894-Regular.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"quaint-gothic-1894";src:url("../collection/quaint-gothic-1894/web/QuaintGothic1894-Regular.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"remington-1888";src:url("../collection/remington-1888/web/Remington1888-Regular.woff2") format("woff2");font-display:swap}
+        :root{--paper:#f4f0e7;--ink:#24251f;--muted:#68675c;--rule:#cbc6b8;--red:#a5422c;--sample-size:56px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.6}a{color:inherit;text-underline-offset:4px}a:hover{color:var(--red)}a:focus-visible,input:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:5px}.wrap{width:min(1200px,calc(100% - 80px));margin:auto}.skip{position:absolute;left:20px;top:-100px;background:var(--paper);padding:12px}.skip:focus{top:12px}header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;padding:24px 0 0;gap:18px 20px}.wordmark{display:inline-flex;align-items:center;gap:12px;white-space:nowrap;font-family:"quaint-gothic-1894",sans-serif;font-size:25px;font-weight:normal;text-decoration:none;letter-spacing:normal}nav{display:flex;gap:26px;font-size:13px}.hero{padding:32px 0 70px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px 40px;align-items:end}.eyebrow{display:grid;grid-column:1 / -1;font-family:"erebus-1894",serif;color:var(--red);font-size:clamp(24px,3vw,36px);letter-spacing:4px;text-transform:uppercase;margin:0}h1{font-family:"oriole-1894",serif;font-weight:normal;font-size:clamp(64px,8.4vw,112px);line-height:1.2;letter-spacing:normal;margin:0;position:relative;height:2.5em}h1 em{color:var(--red);font-weight:normal;font-style:normal}.intro{font-family:"remington-1888",monospace;font-size:19px;max-width:360px;justify-self:end;margin:0 0 6px;color:var(--muted)}.intro a{font-family:Arial,Helvetica,sans-serif;display:inline-block;margin-top:20px;color:var(--ink);font-size:13px}.collection-bar{border-top:1px solid var(--ink);border-bottom:1px solid var(--rule);padding:16px 0;display:flex;align-items:center;justify-content:space-between;gap:20px}.collection-bar h2{font-size:11px;font-weight:normal;letter-spacing:2px;margin:0;text-transform:uppercase}.collection-bar span{color:var(--muted);font-size:12px}.tester{display:flex;gap:32px;align-items:end;padding:28px 0 36px}.text-control{flex:1}.tester label{display:block;font-size:11px;color:var(--muted);margin-bottom:9px}input[type=text]{width:100%;border:0;border-bottom:1px solid var(--rule);border-radius:0;background:transparent;font:16px Arial;color:var(--ink);padding:10px 0}input[type=range]{accent-color:var(--red);width:160px}output{font-variant-numeric:tabular-nums}.font-card{border-top:1px solid var(--rule);padding:32px 0 36px}.card-meta{display:flex;justify-content:space-between;gap:20px;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:1.3px}.font-card h2{font-size:clamp(68px,8vw,104px);font-weight:400;line-height:1.4;margin:22px 0 8px}.description{color:var(--muted);max-width:720px;font-size:14px;margin:0 0 20px}.type-sample{font-size:var(--sample-size);line-height:1.65;padding:6px 0 20px;overflow-wrap:anywhere;min-height:130px}.coverage{font-size:11px;color:var(--muted);letter-spacing:.3px}.downloads{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.downloads a{border:1px solid var(--rule);text-decoration:none;padding:8px 14px;font-size:11px}.downloads a:hover{border-color:var(--red);background:#eee6d9}.mission{border-top:1px solid var(--ink);padding:55px 0 65px;display:grid;grid-template-columns:1fr 1fr;gap:80px;margin-top:25px}.mission h2{font-family:"quaint-gothic-1894",sans-serif;font-size:39px;line-height:1.2;font-weight:normal;letter-spacing:normal;margin:0}.mission p{font-family:"remington-1888",monospace;font-size:14px;color:var(--muted);margin:0 0 18px}.mission a{color:var(--ink)}footer{border-top:1px solid var(--rule);padding:22px 0 35px;display:flex;justify-content:space-between;gap:20px;font-size:11px;color:var(--muted)}.notice{font-size:11px!important}
+    .wordmark-stop{color:var(--red)}
+    .header-ornament{display:block;flex:none;height:40pt;width:auto;pointer-events:none}
+    .header-rule{display:flex;align-items:center;flex:0 0 100%;gap:8px}
+    .header-rule .terminal{height:28pt}
+    .header-rule > span{height:1px;background:var(--ink);flex:1}
+    .tester .field-label{display:flex;align-items:center;gap:9px}
+    .field-manicule{display:block;flex:none;width:30px;height:auto}
+    /* The generator resolves this shared ornament URL for each page's depth. */
+    details > summary{display:flex;align-items:center;gap:8px;list-style:none;cursor:pointer}
+    details > summary::marker{content:""}
+    details > summary::-webkit-details-marker{display:none}
+    details > summary::before{content:"";flex:0 0 18px;width:18px;height:18px;background:url("../collection/boston-ornaments-1889/svg/boston-1889-p258-word-1-3.svg") center / contain no-repeat;transform:rotate(0deg)}
+    details[open] > summary::before{transform:rotate(90deg)}
+    details > summary:focus-visible{outline:3px solid var(--red);outline-offset:5px}
+    /* Hades includes its shadow offset; both faces share one origin and wrapping. */
+    .eyebrow > span{grid-area:1 / 1;min-width:0}
+    .eyebrow-shadow{font-family:"hades-1894",serif;color:var(--muted);visibility:hidden;pointer-events:none;user-select:none}
+    .eyebrow.is-layered .eyebrow-shadow{visibility:visible}
+    .eyebrow-face{position:relative}
+    .hero-face{position:absolute;inset:0;display:grid;grid-template-rows:1fr 1fr;opacity:1;transition:opacity 1.4s ease}
+    .hero-face.is-hidden{opacity:0}
+    .hero-line{display:block;width:max-content;max-width:100%;white-space:nowrap;align-self:center}
+    .hero-animation-toggle{border:0;border-bottom:1px solid var(--rule);background:none;padding:0;color:var(--muted);font:11px Arial,Helvetica,sans-serif;cursor:pointer}
+    .hero-animation-control{height:22px;margin-top:12px}
+    @media(max-width:650px){.wrap{width:calc(100% - 40px)}header{padding:20px 0 0;justify-content:center;gap:16px}nav{gap:14px}.hero{grid-template-columns:1fr;padding:28px 0 55px;gap:28px}h1{font-size:clamp(50px,16vw,64px)}.intro{justify-self:start;max-width:440px;font-size:17px}.tester{flex-direction:column;align-items:stretch;gap:20px}.size-control{display:flex;gap:20px;align-items:center}.size-control label{margin:0}.font-card h2{font-size:clamp(32px,8vw,52px);overflow-wrap:anywhere}.mission{grid-template-columns:1fr;gap:24px;padding:40px 0}.mission h2{font-size:34px}.type-sample{font-size:min(var(--sample-size),64px)}footer{flex-direction:column;gap:8px}}
+    @media(max-width:360px){.wordmark{font-size:21px;gap:8px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero-face{transition:none}}
+    .editor-section{margin-bottom:55px}.editor-section .collection-bar a{font-size:12px}.editor-intro{font-family:"remington-1888",monospace;color:var(--muted);font-size:15px;max-width:700px;margin:20px 0}.editor-preview{display:block;width:100%;height:774px;border:1px solid var(--rule);background:var(--paper)}.editor-caption{font-size:11px;color:var(--muted);margin:12px 0}.editor-caption a{white-space:nowrap}
+    @media(max-width:780px){.editor-preview{height:713px}}
+    @media(max-width:480px){.editor-preview{height:660px}.site-header nav{flex-wrap:wrap;justify-content:center;gap:10px 14px}.editor-section .collection-bar{gap:10px}.editor-section .collection-bar a{font-size:10px}.editor-intro{font-size:13px}}
+
+/* This historical cut contains capitals without lowercase aliases. */
+#celtic-no2-1897 h2,#celtic-no2-1897 .type-sample{text-transform:uppercase}
+
+  </style>
+</head>
+<body class="icon-detail-page">
+  <a class="skip" href="#icon">Skip to icon</a>
+  <div class="wrap">
+    <header class="site-header">
+  <a class="wordmark" href="../index.html">
+    <img class="header-ornament ribbon" src="../site/header-ornaments/ribbon-left.svg" width="58" height="53" alt="">
+    <span>Font Revival<span class="wordmark-stop">.</span></span>
+    <img class="header-ornament ribbon" src="../site/header-ornaments/ribbon-right.svg" width="58" height="53" alt="">
+  </a>
+  <nav aria-label="Main"><a href="../index.html#collection">Typefaces</a><a href="../icons.html" aria-current="page">Ornaments &amp; cuts</a><a href="../editor/index.html">Editor ↗</a><a href="https://github.com/fontrevival/font-revival">GitHub ↗</a></nav>
+  <div class="header-rule" aria-hidden="true">
+    <img class="header-ornament terminal" src="../site/header-ornaments/terminal-left.svg" width="91" height="53" alt="">
+    <span></span>
+    <img class="header-ornament terminal" src="../site/header-ornaments/terminal-right.svg" width="91" height="53" alt="">
+  </div>
+</header>
+    <main id="icon">
+      <p class="back-link"><a href="../icons.html#collection">← All ornaments &amp; cuts</a></p>
+      <article class="icon-card" id="ryan-1894-p379-domino-0-3">
+  <p class="card-meta"><a href="../icons.html?collection=ryan-board-games-1894#collection">Ryan Board Games 1894</a><span>No. Domino 0–3</span></p>
+  <h1>Domino 0–3</h1>
+  <ul class="tags" aria-label="Themes and search terms"><li>board game</li><li>domino</li><li>domino</li></ul>
+  <div class="section-links"><a href="../icons.html?section=sport-and-games#collection">Sport and games</a><a href="../icons.html?section=ryan-board-games#collection">Ryan Board Games</a></div>
+  <div class="tester controls">
+    <div class="size-control"><label for="icon-size">ICON SIZE / <output id="size-output" for="icon-size">192</output> PX</label><input id="icon-size" type="range" min="16" max="320" value="192"></div>
+    <div class="colour-control"><label for="icon-color">COLOUR</label><input type="color" id="icon-color" value="#24251f"></div>
+  </div>
+  <div class="renderings" role="group" aria-label="Formats for Domino 0–3">
+
+    <figure><div class="art"><svg data-icon-format="monochrome" role="img" aria-label="Domino 0–3" viewBox="0 -1830 967 2048" style="width:0.472168em;height:1em"><path fill="currentColor" transform="scale(1,-1)" d="M768.25 1566.828125C736.265625 1563.625 598.296875 1558.765625 462.3125 1555.921875C326.328125 1552.0625 185.34375 1548.1875 149.359375 1545.96875L84.390625 1541.5625L84.84375 1309.5625C84.640625 1181.546875 84.328125 1070.546875 82.375 1063.53125C80.4375 1053.53125 73.953125 492.46875 74.703125 372.46875C74.234375 287.46875 88.421875 96.5625 94.546875 76.59375L101.6875 53.640625L143.734375 45.90625C166.765625 42.046875 237.78125 39.484375 300.78125 38.875L416.78125 39.609375L431.6875 53.703125C441.625 63.765625 447.625 65.796875 453.65625 60.84375C457.671875 56.859375 468.6875 54.9375 478.671875 57.0C491.65625 60.078125 497.671875 58.109375 497.703125 53.109375C497.78125 41.109375 551.71875 49.453125 583.625 65.65625L607.546875 78.796875L685.5625 76.28125L764.5625 74.78125L775.5 84.84375C782.46875 91.890625 791.453125 92.953125 802.46875 91.015625C811.484375 89.078125 830.46875 91.1875 845.4375 96.28125C860.40625 101.375 875.390625 104.46875 880.390625 102.5L889.421875 99.5625L886.3125 595.546875C884.609375 868.546875 885.1875 1095.546875 887.171875 1098.5625C894.109375 1109.609375 892.296875 1557.609375 885.25 1566.5625C878.203125 1574.515625 860.203125 1574.40625 768.25 1566.828125ZM838.53125 1521.265625C842.5625 1517.296875 851.328125 1394.34375 850.546875 1358.34375C847.21875 1252.3125 844.1875 1097.296875 841.9375 975.28125C841.46875 892.28125 838.90625 820.265625 836.9375 815.25L834.0 806.234375L783.96875 810.921875C756.953125 812.75 592.9375 814.71875 418.953125 812.640625L104.953125 810.671875L109.546875 876.703125C112.328125 911.71875 113.375 1064.734375 111.421875 1216.71875L109.703125 1490.71875L118.625 1502.765625L126.5625 1514.828125L411.53125 1518.609375C568.53125 1519.578125 697.515625 1522.390625 698.515625 1523.390625C701.484375 1527.421875 835.515625 1524.25 838.53125 1521.265625ZM753.15625 781.71875C792.15625 781.96875 828.171875 779.1875 832.1875 777.21875C838.203125 773.25 840.6875 695.265625 843.265625 444.28125L846.3125 117.296875L834.328125 113.21875C827.34375 110.171875 773.359375 107.828125 712.375 106.453125C653.375 105.078125 600.390625 102.75 597.40625 100.734375C594.421875 97.71875 553.453125 93.46875 507.46875 91.171875C461.484375 87.890625 382.515625 82.390625 333.546875 78.09375C244.578125 70.53125 130.546875 75.8125 114.46875 88.71875C107.4375 94.671875 104.828125 350.65625 110.53125 558.703125C113.046875 635.71875 111.671875 695.71875 107.5625 714.6875C103.4375 734.65625 103.328125 750.65625 107.265625 761.6875L113.15625 777.71875L378.140625 781.375C524.140625 782.296875 652.140625 784.09375 663.140625 783.15625C673.140625 782.21875 713.15625 781.46875 753.15625 781.71875ZM667.796875 679.1875C652.890625 664.09375 647.953125 654.0625 648.0625 636.0625L648.203125 613.0625L669.25 605.1875C689.3125 596.3125 727.28125 601.5625 740.203125 613.640625C745.171875 617.671875 732.796875 677.59375 725.75 685.546875C722.734375 688.53125 713.71875 691.46875 703.703125 693.40625L685.671875 698.296875L667.796875 679.1875ZM460.953125 491.890625C445.0 484.796875 424.1875 453.65625 424.3125 435.65625C424.703125 371.65625 481.765625 362.015625 518.40625 420.25L535.234375 448.359375L509.078125 472.1875C480.921875 498.015625 478.90625 499.0 460.953125 491.890625ZM231.4375 254.453125C207.5625 233.296875 206.8125 195.296875 228.9375 174.4375C248.046875 156.546875 266.046875 156.671875 289.921875 177.8125L309.8125 194.9375L309.671875 217.9375C309.484375 245.9375 305.453125 252.921875 285.375 263.78125C265.3125 273.65625 250.328125 271.5625 231.4375 254.453125Z"/></svg></div><figcaption>Monochrome SVG</figcaption></figure>
+    <figure><div class="art" role="img" aria-label="Domino 0–3"><span class="grid-icon" aria-hidden="true" style="font-family:'browse-ryan-board-games-1894'">&#xE03D;</span></div><figcaption>Monochrome icon font</figcaption></figure>
+  </div>
+  <div class="downloads"><a download href="../collection/ryan-board-games-1894/downloads/ryan-board-games-1894-web.zip">Download web bundle (ZIP)</a><a download href="../collection/ryan-board-games-1894/svg/ryan-1894-p379-domino-0-3.svg">Monochrome SVG</a><a download href="../collection/ryan-board-games-1894/web/icons.svg">Monochrome sprite</a><a download href="../collection/ryan-board-games-1894/fonts/RyanBoardGames1894-Regular.otf">OTF</a> <a download href="../collection/ryan-board-games-1894/fonts/RyanBoardGames1894-Regular.ttf">TTF</a> <a download href="../collection/ryan-board-games-1894/web/RyanBoardGames1894-Regular.woff2">WOFF2</a><a href="../collection/ryan-board-games-1894/specimens/specimen.pdf">Comparison PDF</a><a href="../collection/ryan-board-games-1894/font.json">Source record</a></div>
+  <details><summary>Use this icon in HTML</summary>
+    <p><a download href="../collection/ryan-board-games-1894/downloads/ryan-board-games-1894-web.zip">Download the web bundle (ZIP)</a>, unzip it, then place the extracted <code>collection</code> folder beside your HTML file. Keep its subfolders together. The examples below will then work as written; adjust the paths if you put the folder elsewhere. The bundle includes the SVGs, PNGs, fonts, CSS, instructions and license notices.</p>
+    <h3>Monochrome image</h3>
+    <p>This displays the monochrome artwork with a transparent background. Set the height; the width follows the original proportions.</p>
+    <pre><code data-example="image">&lt;img src=&quot;collection/ryan-board-games-1894/svg/ryan-1894-p379-domino-0-3.svg&quot;
+     alt=&quot;Domino 0–3&quot; height=&quot;96&quot;&gt;</code></pre>
+    <p>An image has its own colour context, so page CSS cannot recolour its internal regions. For a decorative image beside a text label, use <code>alt=""</code>.</p>
+    <h3>SVG with your own colours</h3>
+    <p>On an HTTP(S) page, load the sprite from the same site. This complete example uses dark primary ink and two strengths of red. Each region has an independent colour and opacity; set the secondary and tertiary values alike for a two-tone appearance.</p>
+    <pre><code data-example="sprite">&lt;style&gt;
+  .revival-cut {
+    display: inline-block;
+    font-size: 96px;
+    height: 1em;
+    width: 0.472168em;
+    vertical-align: middle;
+    --fr-primary-color: #24251f;
+    --fr-secondary-color: #a5422c;
+    --fr-tertiary-color: #a5422c;
+    --fr-primary-opacity: 1;
+    --fr-secondary-opacity: 0.55;
+    --fr-tertiary-opacity: 0.25;
+  }
+&lt;/style&gt;
+&lt;svg class=&quot;revival-cut&quot; role=&quot;img&quot; aria-label=&quot;Domino 0–3&quot;&gt;
+  &lt;use href=&quot;collection/ryan-board-games-1894/web/icons.svg#ryan-1894-p379-domino-0-3&quot;&gt;&lt;/use&gt;
+&lt;/svg&gt;</code></pre>
+    <h3>Monochrome icon font</h3>
+    <p>Copy the whole <code>web/</code> folder, including CSS and webfonts. Font size and colour use ordinary CSS. The icon font draws the solid version; use SVG for three-tone artwork.</p>
+    <pre><code data-example="font">&lt;link rel=&quot;stylesheet&quot; href=&quot;collection/ryan-board-games-1894/web/icons.css&quot;&gt;
+&lt;span class=&quot;fr-icon fr-ryan-1894-p379-domino-0-3&quot; aria-hidden=&quot;true&quot;
+      style=&quot;font-size:96px;color:#a5422c&quot;&gt;&lt;/span&gt;
+&lt;span&gt;Domino 0–3&lt;/span&gt;</code></pre>
+    <p>The decorative font icon is hidden from screen readers and has a visible text label. An icon conveying meaning on its own needs <code>role="img"</code> and an <code>aria-label</code> instead of <code>aria-hidden</code>.</p>
+  </details>
+  <details><summary>Compare with the historical impression</summary><img class="comparison" loading="lazy" src="../collection/ryan-board-games-1894/specimens/ryan-1894-p379-domino-0-3.png" alt="Historical scan beside the three-tone and monochrome vector revivals"></details>
+</article>
+    </main>
+    <footer><span>© 2026 Harold Lehmann</span><span><a href="../LICENSE">Artwork: MIT</a> · <a href="../FONT-LICENSES.txt">Fonts: MIT or SIL OFL 1.1</a> · Made to be shared.</span></footer>
+  </div>
+</body>
+</html>

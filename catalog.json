@@ -95,6 +95,53 @@
     },
     {
       "schema_version": 1,
+      "id": "apollo-1894",
+      "name": "Apollo 1894",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "Apollo1894-Regular",
+      "year": 1894,
+      "designer": "Unidentified in the consulted specimens",
+      "foundry": "John Ryan Foundry and American Type Founders, specimen sellers",
+      "description": "An even-stroked display face with pointed terminals and distinctive descending lowercase strokes.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "sample_text": "Artisans and their talents",
+      "observed": "Ryan's twelve-point alphabet gives A–Z and a separately printed round E. Native matching ATF samples supply a–z, all ten figures, dollar, period, comma, semicolon and hyphen.",
+      "reconstructed": "Spacing and metrics align the printed evidence at one digital size. The space advance and OpenType mapping are digital additions.",
+      "sources": [
+        {
+          "title": "Latest and Standard Faces in Type, John Ryan Foundry (1894), Apollo, printed p. 208, archive leaf 214",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n214/mode/1up",
+          "file": "reference/ryan-1894-leaf-214.jp2",
+          "rights": "1894 United States publication, public domain by age. Original archives retain the exact JP2 member.",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+        },
+        {
+          "title": "American Type Founders Desk Book (1898), New York Public Library copy, Apollo Series, printed p. 497, archive leaf 514",
+          "url": "https://archive.org/details/ATF1898DeskBook/page/n514/mode/1up",
+          "file": "reference/atf-desk-nypl-1898-leaf-514.jp2",
+          "rights": "1898 United States publication digitized from the New York Public Library copy. The archived institutional source is marked public domain.",
+          "rights_url": "https://archive.org/metadata/ATF1898DeskBook"
+        }
+      ],
+      "character_style": "mixed-case",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789$.,;-",
+      "character_set_notes": "Both alphabets, ten figures and the five directly witnessed signs are encoded. The printed round E is an OpenType alternate in ss01.",
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "Pillow 12.3.0",
+          "fontTools 4.64.0"
+        ],
+        "notes": "The exact rows, native crops, figure witnesses and cross-source geometry are preserved in source/."
+      },
+      "characters": 68,
+      "glyphs": 70
+    },
+    {
+      "schema_version": 1,
       "id": "arcade-1889",
       "kind": "typeface",
       "name": "Arcade 1889",
@@ -1285,6 +1332,53 @@
     },
     {
       "schema_version": 1,
+      "id": "columbus-initials-1894",
+      "name": "Columbus Initials 1894",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "ColumbusInitials1894-Regular",
+      "year": 1894,
+      "designer": "Unidentified in the consulted specimen",
+      "foundry": "John Ryan Foundry, Baltimore, specimen seller",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "description": "Twelve ornamental initials with swash terminals. The OpenType Outline Initials set switches to the separately printed hollow cut.",
+      "sample_text": "CREST WEST FELT",
+      "observed": "The separate Columbus Initials and Columbus Outline Initials columns each print the complete sold set of twelve characters. Every filled and outline form comes from its own native impression.",
+      "reconstructed": "Proportional spacing, paired advance widths and baseline placement are digital interpretations of the original separate initial settings.",
+      "sources": [
+        {
+          "title": "Latest and Standard Faces in Type, John Ryan Foundry (September 1894), Columbus Initials, printed p. 70, archive leaf 76",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n76/mode/1up",
+          "file": "reference/ryan-1894-leaf-76.jp2",
+          "rights": "1894 United States publication, public domain by age. Original archived JP2 retained.",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+        },
+        {
+          "title": "Latest and Standard Faces in Type, John Ryan Foundry (September 1894), Columbus Outline Initials, printed p. 71, archive leaf 77",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n77/mode/1up",
+          "file": "reference/ryan-1894-leaf-77.jp2",
+          "rights": "1894 United States publication, public domain by age. Original archived JP2 retained.",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+        }
+      ],
+      "character_style": "capitals-only",
+      "character_set": " BCEFKLQRSTVW",
+      "character_set_notes": "The two 1894 columns specify the displayed capitals only. All twelve are encoded. The matching outline set is available as OpenType ss01, Outline Initials.",
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "Pillow 12.3.0",
+          "fontTools 4.64.0"
+        ],
+        "notes": "Both native initial impressions are retained, with crop and trace reproducibility details."
+      },
+      "characters": 13,
+      "glyphs": 26
+    },
+    {
+      "schema_version": 1,
       "id": "condensed-geometric-1883",
       "name": "Condensed Geometric 1883",
       "style": "Regular",
@@ -2142,6 +2236,60 @@
       },
       "characters": 87,
       "glyphs": 89
+    },
+    {
+      "schema_version": 1,
+      "id": "eastlake-1879",
+      "name": "Eastlake 1879",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "Eastlake1879-Regular",
+      "year": 1879,
+      "designer": "Attributed to William W. Jackson",
+      "foundry": "MacKellar, Smiths & Jordan, Philadelphia. Also shown by John Ryan Foundry and American Type Founders.",
+      "description": "Narrow decorated capitals with hairline strokes, angular terminals and diamond details.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "sample_text": "PERFUMED ZEPHYRS",
+      "observed": "All twenty-six capitals and ten figures. The Collective Specimen supplies Z, the Pacific Coast Blue Book supplies J and K, and the Ryan specimen supplies Q.",
+      "reconstructed": "Digital spacing and baseline alignment. The outlines follow the original printed impressions.",
+      "sources": [
+        {
+          "title": "American Type Founders Collective Specimen (1896), Eastlake Series, p. 298",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-smallpart-196-eastlake-series-msj-publicdomain.pdf",
+          "file": "reference/atf-collective-1896-eastlake-p298.jpg",
+          "rights": "Nineteenth-century United States publication, public domain by age.",
+          "rights_url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-smallpart-196-eastlake-series-msj-publicdomain.pdf"
+        },
+        {
+          "title": "American Type Founders Pacific Coast Blue Book (1896), Eastlake, p. 364, archive leaf 368",
+          "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n368/mode/1up",
+          "file": "reference/atf-pacific-1896-leaf-368.jp2",
+          "rights": "Nineteenth-century United States publication, public domain by age.",
+          "rights_url": "https://archive.org/details/pacificcoastblue00amerrich/page/n368/mode/1up"
+        },
+        {
+          "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), Eastlake, p. 99, archive leaf 105",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n105/mode/1up",
+          "file": "reference/ryan-1894-leaf-105.jp2",
+          "rights": "Nineteenth-century United States publication, public domain by age.",
+          "rights_url": "https://archive.org/details/lateststandardfa00ryan/page/n105/mode/1up"
+        }
+      ],
+      "character_style": "capitals-only",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789",
+      "character_set_notes": "The complete capitals and figure stock shown by the historical witnesses is encoded.",
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "Pillow 12.3.0",
+          "fontTools 4.64.0"
+        ],
+        "notes": "Native sources selected by common terminal shapes and proportions. Exact glyph crops and alignment are retained."
+      },
+      "characters": 37,
+      "glyphs": 38
     },
     {
       "schema_version": 1,
@@ -3098,7 +3246,7 @@
       "id": "lafayette-1889",
       "name": "Lafayette 1889",
       "style": "Regular",
-      "version": "1.002",
+      "version": "1.003",
       "postscript_name": "Lafayette1889-Regular",
       "year": 1889,
       "designer": "Unidentified in the consulted historical specimen",
@@ -3107,8 +3255,8 @@
       "license": "MIT OR OFL-1.1",
       "copyright": "Copyright (c) 2026 Harold Lehmann",
       "sample_text": "Mechanical Emporium",
-      "observed": "Directly traced characters: 0123456789ABCDEFGHILMNOPQRSTUWXYacdeghiklmnoprstuvy. Printed page 185, PDF page 191. Larger impressions anchor the master; smaller sizes supply additional characters. Original crops are also retained for separately labelled reconstructions. Additional directly traced impressions supply KVbfw. Exact editions, pages, crops, scale anchors and cleanup are recorded in source/tracing.json and reference/specimen-restoration-sources.json.",
-      "reconstructed": "Inferred companion letters and figures: JZjqz. Punctuation and remaining symbols are new project drawings. Both historical cases are retained. Spacing and harmonisation of optical sizes are modern choices. The 1889 suffix dates the source, not a claim of first release. Characters redrawn in place of coarse small-size traces: x; see companions.json for the construction of each.",
+      "observed": "Directly traced characters: 0123456789ABCDEFGHILMNOPQRSTUWXYacdeghiklmnoprstuvy. Printed page 185, PDF page 191. Larger impressions anchor the master; smaller sizes supply additional characters. Original crops are also retained for separately labelled reconstructions. Additional directly traced impressions supply KVbfw. Exact editions, pages, crops, scale anchors and cleanup are recorded in source/tracing.json and reference/specimen-restoration-sources.json. Original Ryan impressions directly supply lowercase q, x and z.",
+      "reconstructed": "Inferred companion letters JZ and j. Punctuation and remaining symbols are project drawings. Both historical cases are retained. Spacing and harmonisation of optical sizes are modern choices. The 1889 suffix dates the specimen.",
       "sources": [
         {
           "title": "Specimen book from the Boston type foundry (1889), Lafayette; printed p. 185, one-based PDF page 191, Internet Archive leaf 191",
@@ -3130,6 +3278,13 @@
           "file": "reference/atf1898-leaf-451.jp2",
           "rights": "1898 US publication, public domain by age. Historical scan and institutional metadata retained; no modern digital font used. Native JP2 page.",
           "rights_url": "https://archive.org/metadata/deskbookofprinti00amer"
+        },
+        {
+          "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), Lafayette, printed p. 138, archive leaf 144",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n144/mode/1up",
+          "file": "reference/ryan-1894-leaf-144.jp2",
+          "rights": "1894 United States publication, public domain by age. Original Internet Archive JP2 member.",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
         }
       ],
       "revival": {
@@ -3827,6 +3982,67 @@
     },
     {
       "schema_version": 1,
+      "id": "mortised-1884",
+      "name": "Mortised 1884",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "Mortised1884-Regular",
+      "year": 1884,
+      "designer": "Herman Ihlenburg",
+      "foundry": "MacKellar, Smiths & Jordan. Also shown by the John Ryan Foundry.",
+      "description": "High-contrast display capitals with recessed shapes formerly used to fit smaller metal sorts between larger letters.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "sample_text": "VANISHMENT",
+      "observed": "A–Z and six alternate widths in the Ryan specimen and original design patent. The native ATF witness supplies improved impressions of all ten printed figures.",
+      "reconstructed": "Digital spacing, alignment and alternate-width mapping. Each letter and figure is directly traced.",
+      "sources": [
+        {
+          "title": "Latest and Standard Faces in Type, John Ryan Foundry (1894), Mortised, printed p. 94, archive leaf 100",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n100/mode/1up",
+          "file": "reference/ryan-1894-leaf-100.jp2",
+          "rights": "1894 United States publication, public domain by age. This copy retains the original Internet Archive JP2 member.",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+        },
+        {
+          "title": "Latest and Standard Faces in Type, John Ryan Foundry (1894), Mortised, printed p. 95, archive leaf 101",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n101/mode/1up",
+          "file": "reference/ryan-1894-leaf-101.jp2",
+          "rights": "1894 United States publication, public domain by age. This copy retains the original Internet Archive JP2 member.",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+        },
+        {
+          "title": "U.S. design patent D15,556, Herman Ihlenburg, November 18, 1884",
+          "url": "https://patentimages.storage.googleapis.com/pdfs/USD15556.pdf",
+          "file": "reference/USD15556.pdf",
+          "rights": "U.S. federal patent from 1884, public domain.",
+          "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D015556"
+        },
+        {
+          "title": "American Type Founders Desk Book (1898), New York Public Library copy, Mortised Series, printed p. 375, archive leaf 388",
+          "url": "https://archive.org/details/ATF1898DeskBook/page/n388/mode/1up",
+          "file": "reference/atf-desk-nypl-1898-leaf-388.jp2",
+          "rights": "1898 United States publication, digitized from the New York Public Library copy, marked public domain.",
+          "rights_url": "https://archive.org/metadata/ATF1898DeskBook"
+        }
+      ],
+      "character_style": "capitals-only",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789",
+      "character_set_notes": "The stock shown is capitals only. The wider C, E, F, L, Q and T are available as stylistic set 1.",
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "Pillow 12.3.0",
+          "fontTools 4.64.0"
+        ],
+        "notes": "Direct original impressions with outline, spacing and vertical placement calibrated to the large Ryan display setting."
+      },
+      "characters": 37,
+      "glyphs": 44
+    },
+    {
+      "schema_version": 1,
       "id": "moslem-1884",
       "name": "Moslem 1884",
       "style": "Regular",
@@ -4172,6 +4388,752 @@
     },
     {
       "schema_version": 1,
+      "id": "ryan-calendar-figures-1894",
+      "name": "Ryan Calendar Figures 1894",
+      "style": "Regular",
+      "year": 1894,
+      "postscript_name": "RyanCalendarFigures1894-Regular",
+      "version": "1.000",
+      "foundry": "John Ryan Foundry, Baltimore",
+      "designer": "Individual punchcutter unidentified",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "license": "MIT OR OFL-1.1",
+      "sample_text": "1893  7 14 21 28",
+      "character_set": " 0123456789",
+      "character_set_notes": "The ten Unique Gothic calendar numerals and a word space. The figures are individually cast and set in the specimen.",
+      "description": "Tabular calendar numerals with chamfered bowls, an angled four and an open-topped seven.",
+      "observed": "The Perpetual Calendar specimen identifies its larger figures as Unique Gothic. Six individual sorts and a complete dated calendar provide all ten outlines. The type specimen also shows the larger 2, 3 and 5 beside its alphabetic matter.",
+      "reconstructed": "The native impressions provide the outlines. Equal digital advances support tabular use.",
+      "sources": [
+        {
+          "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 384, archive leaf 290",
+          "file": "reference/ryan-p384.jp2",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n290/mode/1up",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan",
+          "rights": "1894 United States publication in the public domain by age. Library of Congress scan held by Internet Archive.",
+          "sha256": "d2998a40d9449ea2b831a5119301212aa289786c37667c16db4a1f8d15edc207"
+        },
+        {
+          "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 167, archive leaf 173",
+          "file": "reference/ryan-p167.jp2",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n173/mode/1up",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan",
+          "rights": "1894 United States publication in the public domain by age. Library of Congress scan held by Internet Archive.",
+          "sha256": "aa8bac0c8803254c2f8f42cd67d4b7d8eb38b46ebd04c5a7b4a356c1a7e7eb44"
+        }
+      ],
+      "characters": 11,
+      "glyphs": 12
+    },
+    {
+      "schema_version": 1,
+      "id": "ryan-card-indicators-1894",
+      "name": "Ryan Card Indicators 1894",
+      "style": "Regular",
+      "version": "1.000",
+      "year": 1894,
+      "postscript_name": "RyanCardIndicators1894-Regular",
+      "designer": "Individual punchcutter unidentified",
+      "foundry": "John Ryan Foundry, Baltimore",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "license": "MIT OR OFL-1.1",
+      "sample_text": "A♠ K♥ Q♦ J♣ 10",
+      "character_set": " 0123456789AJQK♠♣♦♥",
+      "character_set_notes": "A, J, Q and K, all four suit indicators, the accompanying ten figures and word space. Six independently cut companion forms are available in Stylistic Set 1.",
+      "description": "The four suit marks, four rank initials and decimal figures from the John Ryan Foundry’s Card Pips plate.",
+      "observed": "Series Two and Series Three each print eight rank and suit characters and ten figures. Series Two supplies the principal drawings. Series Three gives alternate 2, 4, 7, Q, spade and club forms.",
+      "reconstructed": "The original orientations and proportions follow the printed examples. Digital spacing, keyboard mappings and the stylistic set provide access to the observed stock.",
+      "sources": [
+        {
+          "title": "Latest and Standard Faces in Type, John Ryan Foundry (September 1894), printed p. 378, Card Pips Series Two and Three, archive leaf 284",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n284/mode/1up",
+          "file": "reference/ryan-p378.jp2",
+          "sha256": "7750c65e6a6f42e059959ab64c3b025336e7e8495b0f122892e0c3b6b9770769",
+          "rights": "United States printing of 1894, public domain by age. Library of Congress copy held by Internet Archive.",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+        }
+      ],
+      "characters": 19,
+      "glyphs": 26
+    },
+    {
+      "schema_version": 1,
+      "id": "ryan-great-primer-no1-1894",
+      "name": "Ryan Great Primer No. 1 1894",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "RyanGreatPrimerNo1-1894-Regular",
+      "year": 1894,
+      "designer": "Unidentified in the consulted specimen",
+      "foundry": "John Ryan Foundry, Baltimore",
+      "description": "A high-contrast Roman with fine bracketed serifs, ball terminals, mixed case, small capitals and lining figures.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "sample_text": "Many remarkable men, from our Nation",
+      "observed": "Printed p. 40 supplies uppercase, lowercase, small capitals, lining figures and comma. Pica No. 6 on printed p. 39 has the corresponding Roman letterforms and supplies æ, œ and the five ff, fi, ffi, fl and ffl ligatures.",
+      "reconstructed": "The digital spacing and metrics register the printed impressions. The space has a digital advance.",
+      "sources": [
+        {
+          "title": "Latest and Standard Faces in Type, John Ryan Foundry, September 1894, printed p. 40, Great Primer No. 1, archive leaf 46",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n46/mode/1up",
+          "file": "reference/ryan-1894-leaf-46.jp2",
+          "rights": "1894 United States publication, public domain by age. Original JP2 member retained from the Internet Archive copy.",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+        },
+        {
+          "title": "Latest and Standard Faces in Type, John Ryan Foundry, September 1894, printed p. 39, Pica No. 6, archive leaf 45",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n45/mode/1up",
+          "file": "reference/ryan-1894-leaf-45.jp2",
+          "rights": "1894 United States publication, public domain by age. Original JP2 member retained from the Internet Archive copy.",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+        }
+      ],
+      "character_style": "mixed-case",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz1234567890,æœﬀﬁﬃﬂﬄ",
+      "character_set_notes": "Both alphabets, ten lining figures, comma, æ, œ and five printed ligatures are encoded. OpenType links the full small-cap alphabet and the corresponding letter-sequence ligatures.",
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "Pillow 12.3.0",
+          "fontTools 4.64.0"
+        ],
+        "notes": "The source crop boxes and native row geometry are retained with the preparation script."
+      },
+      "characters": 71,
+      "glyphs": 98
+    },
+    {
+      "schema_version": 1,
+      "id": "ryan-old-style-no1-1894",
+      "name": "Ryan Old Style No. 1 1894",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "RyanOldStyleNo1-1894-Regular",
+      "year": 1894,
+      "designer": "Unidentified in the consulted specimen",
+      "foundry": "John Ryan Foundry, Baltimore",
+      "description": "A bracketed Old Style Roman with a short Q tail, floating shoulders and descending figures.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "sample_text": "A quiet garden near the river",
+      "observed": "The Small Pica specimen provides both alphabets, true small capitals and the comma. The matching Brevier setting supplies all ten original old-style figures. Nonpareil supplies the sharper small-cap W and Y and figure 4.",
+      "reconstructed": "Digital metrics and spacing register the directly observed forms. Space has a digital advance.",
+      "sources": [
+        {
+          "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 45, Small Pica Old Style No. 1",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n51/mode/1up",
+          "file": "reference/ryan-1894-leaf-51.jp2",
+          "rights": "1894 United States publication, public domain by age. Original Internet Archive JP2 member.",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+        },
+        {
+          "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 43, Brevier Old Style No. 1",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n49/mode/1up",
+          "file": "reference/ryan-1894-leaf-49.jp2",
+          "rights": "1894 United States publication, public domain by age. Original Internet Archive JP2 member.",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+        },
+        {
+          "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 41, Nonpareil Old Style No. 1",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n47/mode/1up",
+          "file": "reference/ryan-1894-leaf-47.jp2",
+          "rights": "1894 United States publication, public domain by age. Original Internet Archive JP2 member.",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+        }
+      ],
+      "character_style": "mixed-case",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz1234567890,",
+      "character_set_notes": "The complete directly witnessed upper and lower alphabets, ten figures and listed punctuation are encoded. OpenType links the separately printed small capitals.",
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "Pillow 12.3.0",
+          "fontTools 4.64.0"
+        ],
+        "notes": "Exact original crop boxes, cleanup and row alignment are documented in source/."
+      },
+      "characters": 64,
+      "glyphs": 91
+    },
+    {
+      "schema_version": 1,
+      "id": "ryan-old-style-no2-1894",
+      "name": "Ryan Old Style No. 2 1894",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "RyanOldStyleNo2-1894-Regular",
+      "year": 1894,
+      "designer": "Unidentified in the consulted specimen",
+      "foundry": "John Ryan Foundry, Baltimore",
+      "description": "A bracketed book Roman with a waved capital Q tail, separate small capitals and original old-style figures.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "sample_text": "A quiet garden near the river",
+      "observed": "The Small Pica No. 2 specimen supplies both alphabets, a complete small-cap alphabet and the comma. The Brevier supplies ten original old-style figures. The Long Primer provides the sharper small-cap Y.",
+      "reconstructed": "Digital metrics and spacing register the directly observed forms. Space has a digital advance.",
+      "sources": [
+        {
+          "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 46, Small Pica Old Style No. 2",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n52/mode/1up",
+          "file": "reference/ryan-1894-leaf-52.jp2",
+          "rights": "1894 United States publication, public domain by age. Original Internet Archive JP2 member.",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+        },
+        {
+          "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 43, Brevier Old Style No. 2",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n49/mode/1up",
+          "file": "reference/ryan-1894-leaf-49.jp2",
+          "rights": "1894 United States publication, public domain by age. Original Internet Archive JP2 member.",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+        },
+        {
+          "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 44, Long Primer Old Style No. 2",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n50/mode/1up",
+          "file": "reference/ryan-1894-leaf-50.jp2",
+          "rights": "1894 United States publication, public domain by age. Original Internet Archive JP2 member.",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+        },
+        {
+          "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 47, Pica Old Style No. 2",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n53/mode/1up",
+          "file": "reference/ryan-1894-leaf-53.jp2",
+          "rights": "1894 United States publication, public domain by age. Original Internet Archive JP2 member.",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+        }
+      ],
+      "character_style": "mixed-case",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz1234567890,",
+      "character_set_notes": "The complete directly witnessed upper and lower alphabets, ten figures and listed punctuation are encoded. OpenType links the separately printed small capitals.",
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "Pillow 12.3.0",
+          "fontTools 4.64.0"
+        ],
+        "notes": "Exact original crop boxes, cleanup and row alignment are documented in source/."
+      },
+      "characters": 64,
+      "glyphs": 91
+    },
+    {
+      "schema_version": 1,
+      "id": "ryan-old-style-no4-1894",
+      "name": "Ryan Old Style No. 4 1894",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "RyanOldStyleNo4-1894-Regular",
+      "year": 1894,
+      "designer": "Unidentified in the consulted specimen",
+      "foundry": "John Ryan Foundry, Baltimore",
+      "description": "A bracketed book Roman with a long descending J, distinct Q forms and old-style figures.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "sample_text": "A quiet garden near the river.",
+      "observed": "The Long Primer showing supplies both alphabets, the complete small-cap line, figures 1–7, comma and period. Brevier adds the same design’s figures 8, 9 and 0.",
+      "reconstructed": "Digital metrics and spacing register the directly observed forms. Space has a digital advance.",
+      "sources": [
+        {
+          "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 45, Long Primer Old Style No. 4",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n51/mode/1up",
+          "file": "reference/ryan-1894-leaf-51.jp2",
+          "rights": "1894 United States publication, public domain by age. Original Internet Archive JP2 member.",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+        },
+        {
+          "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 44, Brevier Old Style No. 4",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n50/mode/1up",
+          "file": "reference/ryan-1894-leaf-50.jp2",
+          "rights": "1894 United States publication, public domain by age. Original Internet Archive JP2 member.",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+        },
+        {
+          "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 42, Nonpareil Old Style No. 4",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n48/mode/1up",
+          "file": "reference/ryan-1894-leaf-48.jp2",
+          "rights": "1894 United States publication, public domain by age. Original Internet Archive JP2 member.",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+        },
+        {
+          "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 46, Small Pica Old Style No. 4",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n52/mode/1up",
+          "file": "reference/ryan-1894-leaf-52.jp2",
+          "rights": "1894 United States publication, public domain by age. Original Internet Archive JP2 member.",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+        },
+        {
+          "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 47, Pica Old Style No. 4",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n53/mode/1up",
+          "file": "reference/ryan-1894-leaf-53.jp2",
+          "rights": "1894 United States publication, public domain by age. Original Internet Archive JP2 member.",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+        }
+      ],
+      "character_style": "mixed-case",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz1234567890,.",
+      "character_set_notes": "The complete directly witnessed upper and lower alphabets, ten figures and listed punctuation are encoded. OpenType links the separately printed small capitals.",
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "Pillow 12.3.0",
+          "fontTools 4.64.0"
+        ],
+        "notes": "Exact original crop boxes, cleanup and row alignment are documented in source/."
+      },
+      "characters": 65,
+      "glyphs": 92
+    },
+    {
+      "schema_version": 1,
+      "id": "ryan-roman-no11-1894",
+      "name": "Ryan Roman No. 11 1894",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "RyanRomanNo11-1894-Regular",
+      "year": 1894,
+      "designer": "Unidentified in the consulted specimen",
+      "foundry": "John Ryan Foundry, Baltimore",
+      "description": "A high-contrast text Roman with narrow lowercase proportions and lining figures.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "sample_text": "A quiet garden near the river.",
+      "observed": "The Long Primer specimen supplies both complete alphabets, a separate small-cap alphabet and ten figures. The period comes from an adjacent passage.",
+      "reconstructed": "Digital metrics and spacing register the directly observed forms. Space has a digital advance.",
+      "sources": [
+        {
+          "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 34, Long Primer No. 11",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n40/mode/1up",
+          "file": "reference/ryan-1894-leaf-40.jp2",
+          "rights": "1894 United States publication, public domain by age. Original Internet Archive JP2 member.",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+        },
+        {
+          "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 27, Nonpareil No. 11",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n33/mode/1up",
+          "file": "reference/ryan-1894-leaf-33.jp2",
+          "rights": "1894 United States publication, public domain by age. Original Internet Archive JP2 member.",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+        },
+        {
+          "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 30, Minion No. 11",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n36/mode/1up",
+          "file": "reference/ryan-1894-leaf-36.jp2",
+          "rights": "1894 United States publication, public domain by age. Original Internet Archive JP2 member.",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+        }
+      ],
+      "character_style": "mixed-case",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz1234567890.",
+      "character_set_notes": "The complete directly witnessed upper and lower alphabets, ten figures and listed punctuation are encoded. OpenType links the separately printed small capitals.",
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "Pillow 12.3.0",
+          "fontTools 4.64.0"
+        ],
+        "notes": "Exact original crop boxes, cleanup and row alignment are documented in source/."
+      },
+      "characters": 64,
+      "glyphs": 91
+    },
+    {
+      "schema_version": 1,
+      "id": "ryan-roman-no12-1894",
+      "name": "Ryan Roman No. 12 1894",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "RyanRomanNo12-1894-Regular",
+      "year": 1894,
+      "designer": "Unidentified in the consulted specimen",
+      "foundry": "John Ryan Foundry, Baltimore",
+      "description": "A high-contrast text Roman with compact rounded Q and separately cast small capitals.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "sample_text": "A quiet garden near the river",
+      "observed": "The Bourgeois type stock line supplies the complete capitals, small capitals, lowercase and ten lining figures. The Brevier stock line provides a clearer figure 2. The comma comes from the adjacent prose.",
+      "reconstructed": "Digital metrics and spacing register the directly observed forms. Space has a digital advance.",
+      "sources": [
+        {
+          "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 33, Bourgeois No. 12",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n39/mode/1up",
+          "file": "reference/ryan-1894-leaf-39.jp2",
+          "rights": "1894 United States publication, public domain by age. Original Internet Archive JP2 member.",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+        },
+        {
+          "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 31, Brevier No. 12",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n37/mode/1up",
+          "file": "reference/ryan-1894-leaf-37.jp2",
+          "rights": "1894 United States publication, public domain by age. Original Internet Archive JP2 member.",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+        },
+        {
+          "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 35, Long Primer No. 12",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n41/mode/1up",
+          "file": "reference/ryan-1894-leaf-41.jp2",
+          "rights": "1894 United States publication, public domain by age. Original Internet Archive JP2 member.",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+        },
+        {
+          "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 17, Brevier Roman No. 12 newspaper specimens",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n23/mode/1up",
+          "file": "reference/ryan-1894-leaf-23.jp2",
+          "rights": "1894 United States publication, public domain by age. Original Internet Archive JP2 member.",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+        },
+        {
+          "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 19, Long Primer Roman No. 12 newspaper specimens",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n25/mode/1up",
+          "file": "reference/ryan-1894-leaf-25.jp2",
+          "rights": "1894 United States publication, public domain by age. Original Internet Archive JP2 member.",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+        }
+      ],
+      "character_style": "mixed-case",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz1234567890,",
+      "character_set_notes": "The complete directly witnessed upper and lower alphabets, ten figures and listed punctuation are encoded. OpenType links the separately printed small capitals.",
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "Pillow 12.3.0",
+          "fontTools 4.64.0"
+        ],
+        "notes": "Exact original crop boxes, cleanup and row alignment are documented in source/."
+      },
+      "characters": 64,
+      "glyphs": 91
+    },
+    {
+      "schema_version": 1,
+      "id": "ryan-roman-no13-1894",
+      "name": "Ryan Roman No. 13 1894",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "RyanRomanNo13-1894-Regular",
+      "year": 1894,
+      "designer": "Unidentified in the consulted specimen",
+      "foundry": "John Ryan Foundry, Baltimore",
+      "description": "A narrow text Roman with a squared G spur and lining figures.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "sample_text": "A quiet garden near the river",
+      "observed": "The complete Bourgeois No. 13 stock lines supply both alphabets, true small capitals and ten lining figures. The comma comes from the corresponding prose.",
+      "reconstructed": "Digital metrics and spacing register the directly observed forms. Space has a digital advance.",
+      "sources": [
+        {
+          "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 33, Bourgeois No. 13",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n39/mode/1up",
+          "file": "reference/ryan-1894-leaf-39.jp2",
+          "rights": "1894 United States publication, public domain by age. Original Internet Archive JP2 member.",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+        },
+        {
+          "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 32, Brevier No. 13",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n38/mode/1up",
+          "file": "reference/ryan-1894-leaf-38.jp2",
+          "rights": "1894 United States publication, public domain by age. Original Internet Archive JP2 member.",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+        },
+        {
+          "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 38, Small Pica No. 13",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n44/mode/1up",
+          "file": "reference/ryan-1894-leaf-44.jp2",
+          "rights": "1894 United States publication, public domain by age. Original Internet Archive JP2 member.",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+        },
+        {
+          "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 28, Nonpareil No. 13",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n34/mode/1up",
+          "file": "reference/ryan-1894-leaf-34.jp2",
+          "rights": "1894 United States publication, public domain by age. Original Internet Archive JP2 member.",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+        }
+      ],
+      "character_style": "mixed-case",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz1234567890,",
+      "character_set_notes": "The complete directly witnessed upper and lower alphabets, ten figures and listed punctuation are encoded. OpenType links the separately printed small capitals.",
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "Pillow 12.3.0",
+          "fontTools 4.64.0"
+        ],
+        "notes": "Exact original crop boxes, cleanup and row alignment are documented in source/."
+      },
+      "characters": 64,
+      "glyphs": 91
+    },
+    {
+      "schema_version": 1,
+      "id": "ryan-roman-no14-1894",
+      "name": "Ryan Roman No. 14 1894",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "RyanRomanNo14-1894-Regular",
+      "year": 1894,
+      "designer": "Unidentified in the consulted specimen",
+      "foundry": "John Ryan Foundry, Baltimore",
+      "description": "A text Roman with broad lowercase proportions, a recurved Q tail and lining figures.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "sample_text": "A quiet garden near the river.",
+      "observed": "The Brevier No. 14 stock line shows the complete original alphabets, true small capitals and ten lining figures. Nonpareil provides stronger F and T, and the period comes from the adjacent Brevier text.",
+      "reconstructed": "Digital metrics and spacing register the directly observed forms. Space has a digital advance.",
+      "sources": [
+        {
+          "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 32, Brevier No. 14",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n38/mode/1up",
+          "file": "reference/ryan-1894-leaf-38.jp2",
+          "rights": "1894 United States publication, public domain by age. Original Internet Archive JP2 member.",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+        },
+        {
+          "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 28, Nonpareil No. 14",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n34/mode/1up",
+          "file": "reference/ryan-1894-leaf-34.jp2",
+          "rights": "1894 United States publication, public domain by age. Original Internet Archive JP2 member.",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+        }
+      ],
+      "character_style": "mixed-case",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz1234567890.",
+      "character_set_notes": "The complete directly witnessed upper and lower alphabets, ten figures and listed punctuation are encoded. OpenType links the separately printed small capitals.",
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "Pillow 12.3.0",
+          "fontTools 4.64.0"
+        ],
+        "notes": "Exact original crop boxes, cleanup and row alignment are documented in source/."
+      },
+      "characters": 64,
+      "glyphs": 91
+    },
+    {
+      "schema_version": 1,
+      "id": "ryan-roman-no15-1894",
+      "name": "Ryan Roman No. 15 1894",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "RyanRomanNo15-1894-Regular",
+      "year": 1894,
+      "designer": "Unidentified in the consulted specimen",
+      "foundry": "John Ryan Foundry, Baltimore",
+      "description": "A high-contrast newspaper and book Roman with a long curled capital Q and lining figures.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "sample_text": "A quiet garden near the river.",
+      "observed": "The Small Pica No. 15 specimen provides the complete original alphabets, separate small capitals and four punctuation marks. The separately labelled Brevier No. 15 supplies the complete lining figures.",
+      "reconstructed": "Digital metrics and spacing register the directly observed forms. Space has a digital advance.",
+      "sources": [
+        {
+          "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 38, Small Pica No. 15",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n44/mode/1up",
+          "file": "reference/ryan-1894-leaf-44.jp2",
+          "rights": "1894 United States publication, public domain by age. Original Internet Archive JP2 member.",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+        },
+        {
+          "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 32, Brevier No. 15",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n38/mode/1up",
+          "file": "reference/ryan-1894-leaf-38.jp2",
+          "rights": "1894 United States publication, public domain by age. Original Internet Archive JP2 member.",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+        },
+        {
+          "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 16, Brevier Roman No. 15 newspaper specimens",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n22/mode/1up",
+          "file": "reference/ryan-1894-leaf-22.jp2",
+          "rights": "1894 United States publication, public domain by age. Original Internet Archive JP2 member.",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+        }
+      ],
+      "character_style": "mixed-case",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz1234567890,.;-",
+      "character_set_notes": "The complete directly witnessed upper and lower alphabets, ten figures and listed punctuation are encoded. OpenType links the separately printed small capitals.",
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "Pillow 12.3.0",
+          "fontTools 4.64.0"
+        ],
+        "notes": "Exact original crop boxes, cleanup and row alignment are documented in source/."
+      },
+      "characters": 67,
+      "glyphs": 94
+    },
+    {
+      "schema_version": 1,
+      "id": "ryan-roman-no16-1894",
+      "name": "Ryan Roman No. 16 1894",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "RyanRomanNo16-1894-Regular",
+      "year": 1894,
+      "designer": "Unidentified in the consulted specimen",
+      "foundry": "John Ryan Foundry, Baltimore",
+      "description": "A broadly proportioned text Roman with tall capitals, true small capitals and two widths of lining figures.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "sample_text": "A quiet garden near the river",
+      "observed": "The complete Nonpareil No. 16 stock line provides both alphabets, true small capitals and two original lining numeral widths. The corresponding prose supplies a comma. The repeated wide 7 sorts above No. 16 in this section retain the full impression of that figure.",
+      "reconstructed": "Digital metrics and spacing register the directly observed forms. Space has a digital advance.",
+      "sources": [
+        {
+          "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 29, Nonpareil No. 16",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n35/mode/1up",
+          "file": "reference/ryan-1894-leaf-35.jp2",
+          "rights": "1894 United States publication, public domain by age. Original Internet Archive JP2 member.",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+        },
+        {
+          "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 28, Nonpareil No. 14",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n34/mode/1up",
+          "file": "reference/ryan-1894-leaf-34.jp2",
+          "rights": "1894 United States publication, public domain by age. Original Internet Archive JP2 member.",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+        }
+      ],
+      "character_style": "mixed-case",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz1234567890,",
+      "character_set_notes": "The complete directly witnessed upper and lower alphabets, ten figures and listed punctuation are encoded. OpenType links the separately printed small capitals.",
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "Pillow 12.3.0",
+          "fontTools 4.64.0"
+        ],
+        "notes": "Exact original crop boxes, cleanup and row alignment are documented in source/."
+      },
+      "characters": 64,
+      "glyphs": 101
+    },
+    {
+      "schema_version": 1,
+      "id": "ryan-roman-no5-1894",
+      "name": "Ryan Roman No. 5 1894",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "RyanRomanNo5-1894-Regular",
+      "year": 1894,
+      "designer": "Unidentified in the consulted specimen",
+      "foundry": "John Ryan Foundry, Baltimore",
+      "description": "A text Roman with a rounded capital Q, broad W and complete true small capitals.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "sample_text": "A quiet garden near the river",
+      "observed": "The Pica No. 5 shows all three original alphabets. The corresponding Brevier showing supplies the complete original lining figure stock. Agate provides the sharper 2 and Pica prose supplies the comma.",
+      "reconstructed": "Digital metrics and spacing register the directly observed forms. Space has a digital advance.",
+      "sources": [
+        {
+          "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 39, Pica No. 5",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n45/mode/1up",
+          "file": "reference/ryan-1894-leaf-45.jp2",
+          "rights": "1894 United States publication, public domain by age. Original Internet Archive JP2 member.",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+        },
+        {
+          "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 30, Brevier No. 5",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n36/mode/1up",
+          "file": "reference/ryan-1894-leaf-36.jp2",
+          "rights": "1894 United States publication, public domain by age. Original Internet Archive JP2 member.",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+        },
+        {
+          "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 26, Agate No. 5, Nonpareil No. 5",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n32/mode/1up",
+          "file": "reference/ryan-1894-leaf-32.jp2",
+          "rights": "1894 United States publication, public domain by age. Original Internet Archive JP2 member.",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+        },
+        {
+          "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 36, Small Pica No. 5",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n42/mode/1up",
+          "file": "reference/ryan-1894-leaf-42.jp2",
+          "rights": "1894 United States publication, public domain by age. Original Internet Archive JP2 member.",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+        }
+      ],
+      "character_style": "mixed-case",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz1234567890,",
+      "character_set_notes": "The complete directly witnessed upper and lower alphabets, ten figures and listed punctuation are encoded. OpenType links the separately printed small capitals.",
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "Pillow 12.3.0",
+          "fontTools 4.64.0"
+        ],
+        "notes": "Exact original crop boxes, cleanup and row alignment are documented in source/."
+      },
+      "characters": 64,
+      "glyphs": 91
+    },
+    {
+      "schema_version": 1,
+      "id": "ryan-roman-no7-1894",
+      "name": "Ryan Roman No. 7 1894",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "RyanRomanNo7-1894-Regular",
+      "year": 1894,
+      "designer": "Unidentified in the consulted specimen",
+      "foundry": "John Ryan Foundry, Baltimore",
+      "description": "A text Roman with rounded lowercase forms, a broad capital G and complete separate small capitals.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "sample_text": "A quiet garden near the river.",
+      "observed": "The Brevier No. 7 stock line provides the complete original upper and lower alphabets, true small capitals and lining figures. The period and comma come from the corresponding prose. The Minion setting supplies the clearer G, small-cap M and N and figure 0.",
+      "reconstructed": "Digital metrics and spacing register the directly observed forms. Space has a digital advance.",
+      "sources": [
+        {
+          "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 31, Brevier No. 7",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n37/mode/1up",
+          "file": "reference/ryan-1894-leaf-37.jp2",
+          "rights": "1894 United States publication, public domain by age. Original Internet Archive JP2 member.",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+        },
+        {
+          "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 29, Minion No. 7",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n35/mode/1up",
+          "file": "reference/ryan-1894-leaf-35.jp2",
+          "rights": "1894 United States publication, public domain by age. Original Internet Archive JP2 member.",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+        },
+        {
+          "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 37, Small Pica No. 7",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n43/mode/1up",
+          "file": "reference/ryan-1894-leaf-43.jp2",
+          "rights": "1894 United States publication, public domain by age. Original Internet Archive JP2 member.",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+        }
+      ],
+      "character_style": "mixed-case",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz1234567890.,",
+      "character_set_notes": "The complete directly witnessed upper and lower alphabets, ten figures and listed punctuation are encoded. OpenType links the separately printed small capitals.",
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "Pillow 12.3.0",
+          "fontTools 4.64.0"
+        ],
+        "notes": "Exact original crop boxes, cleanup and row alignment are documented in source/."
+      },
+      "characters": 65,
+      "glyphs": 92
+    },
+    {
+      "schema_version": 1,
       "id": "sentry-1887",
       "kind": "typeface",
       "name": "Sentry 1887",
@@ -4210,6 +5172,60 @@
     },
     {
       "schema_version": 1,
+      "id": "spencerian-ornamented-capitals-1894",
+      "name": "Spencerian Ornamented Capitals 1894",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "SpencerianOrnamentedCapitals1894-Regular",
+      "year": 1894,
+      "designer": "Unidentified in the consulted specimen",
+      "foundry": "John Ryan Foundry, specimen seller",
+      "description": "Sloping ornamental Spencerian initials with fine pen strokes and individual floral scrolls.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "sample_text": "A B C",
+      "observed": "All 26 separately sold capitals pictured in the labelled ornamented stock across Ryan printed pp. 239–241.",
+      "reconstructed": "Digital spacing and alignment of the printed initials across sizes. The space advance is a digital addition.",
+      "sources": [
+        {
+          "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), Spencerian Script No. 2 Ornamented Capitals, printed p. 239, archive leaf 245",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n245/mode/1up",
+          "file": "reference/ryan-1894-leaf-245.jp2",
+          "rights": "1894 United States publication, public domain by age. Original Library of Congress scan from the Internet Archive.",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+        },
+        {
+          "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), Spencerian Script No. 2 Ornamented Capitals, printed p. 240, archive leaf 246",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n246/mode/1up",
+          "file": "reference/ryan-1894-leaf-246.jp2",
+          "rights": "1894 United States publication, public domain by age. Original Library of Congress scan from the Internet Archive.",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+        },
+        {
+          "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), Spencerian Script No. 2 Ornamented Capitals, printed p. 241, archive leaf 247",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n247/mode/1up",
+          "file": "reference/ryan-1894-leaf-247.jp2",
+          "rights": "1894 United States publication, public domain by age. Original Library of Congress scan from the Internet Archive.",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+        }
+      ],
+      "character_style": "capitals-only",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "character_set_notes": "A–Z covers the full separately advertised ornamented capital stock, supplied here as a family of initials.",
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "Pillow 12.3.0",
+          "fontTools 4.64.0"
+        ],
+        "notes": "Native crop, quarter-turn rotation and per-letter cleanup are documented in source/tracing.json."
+      },
+      "characters": 27,
+      "glyphs": 28
+    },
+    {
+      "schema_version": 1,
       "id": "spenser-1887",
       "kind": "typeface",
       "name": "Spenser 1887",
@@ -4245,6 +5261,46 @@
       "character_set_notes": "Complete original letters and figures with the punctuation seen in the patent. The inventory records optional historical sorts.",
       "characters": 74,
       "glyphs": 48
+    },
+    {
+      "schema_version": 1,
+      "id": "spiral-art-initials-1889",
+      "name": "Spiral Art Initials 1889",
+      "style": "Regular",
+      "version": "1.000",
+      "year": 1889,
+      "postscript_name": "SpiralArtInitials1889-Regular",
+      "designer": "Individual artist uncredited",
+      "foundry": "Boston Type Foundry",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "license": "MIT OR OFL-1.1",
+      "description": "A complete decorative capital alphabet with fine spiral swashes and pendants.",
+      "sample_text": "ART INITIALS FLOWERS AND VINES",
+      "character_style": "capitals-only",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "character_set_notes": "Both specimens show a complete A–Z initials font. The seven accompanying ornamental pieces retain their established icon assignments.",
+      "observed": "Boston p. 237 identifies the 72-point and 48-point Art Initials as original design. Ryan p. 382 shows the same complete alphabet and seven flourishes in both printed sizes.",
+      "reconstructed": "The larger original character impressions share a measured baseline and proportional spacing. Descending swashes preserve their relationships to smaller cap-height-only letters.",
+      "sources": [
+        {
+          "title": "Specimen book from the Boston type foundry (1889), printed p. 237; PDF page 243, Internet Archive leaf 243",
+          "url": "https://archive.org/details/specimenbookfrom00unse/page/237/mode/1up",
+          "file": "reference/boston-237.jp2",
+          "rights": "1889 US publication; public domain in the United States under the maximum 95-year term. Library of Congress scan hosted by Internet Archive; its recorded assessment says the Library is unaware of copyright restrictions. Metadata and page map are retained locally. No modern redraw was used.",
+          "rights_url": "https://www.copyright.gov/circs/circ15a.pdf",
+          "sha256": "7edd3b716580b9541bebe0de5f12d84d237f402512ad1d7f604eabe60bcf368b"
+        },
+        {
+          "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), Art Initials, printed p. 382, archive leaf 288",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n288/mode/1up",
+          "rights": "1894 United States publication in the public domain by age. Library of Congress copy digitized by Internet Archive.",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan",
+          "file": "reference/ryan-p382.jp2",
+          "sha256": "d4ac9259849d7ba4343c54df45ebc55f3916e5719e9b3dfe6d655025998b2cf9"
+        }
+      ],
+      "characters": 27,
+      "glyphs": 28
     },
     {
       "schema_version": 1,
