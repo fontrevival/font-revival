@@ -1,5 +1,9 @@
 # Changes
 
+## 1.002
+
+- Use clearer ATF Collective impressions for 7 matching border pieces.
+
 ## 1.001
 
 - Add 2 source-verified original stock pieces.
