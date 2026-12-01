@@ -1,5 +1,18 @@
 # Changes
 
+## 1.011
+
+- Restore “Interlaced L and G monogram in a beaded circle” from ATF Collective 1896, p. 807, No. 208B.
+- Restore “Skull above crossed bones” from MacKellar, Smiths & Jordan 1878, printed p. 938, No. 2681.
+
+## 1.010
+
+- Restore fine details in the zodiac-man panel No. 1101 from the original 1892 Philadelphia impression, also identified in the 1896 specimen.
+
+## 1.009
+
+- Restore detail in 1 cuts from the ATF Collective Specimen's Newspaper Cuts plate. Keep their assigned characters and original catalogue citations.
+
 ## 1.008
 
 - Use clearer John Ryan Foundry impressions for 1 matching cut. The source inventory links both catalogue impressions.
