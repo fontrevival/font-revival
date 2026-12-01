@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "kind": "icons",
+  "id": "atf-newspaper-and-advertising-illustrations-1896",
+  "name": "ATF Newspaper and Advertising Illustrations 1896",
+  "version": "1.000",
+  "style": "Regular",
+  "postscript_name": "ATFNewspaperAndAdvertisingIllustrations1896-Regular",
+  "year": 1896,
+  "designer": "Individual engravers uncredited",
+  "foundry": "American Type Founders Company",
+  "description": "Two independent illustrations in Philadelphia specimen settings, The World’s masthead emblem and a six-line ornamental column.",
+  "observed": "Artwork printed within a newspaper specimen and a printing-press advertisement. The surviving native ink and repeated advertisements establish the motifs and their proportions.",
+  "reconstructed": "The original references determine the deskew angle and the bounds of separately set advertising text. Digital sidebearings are editorial.",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "sample_text": " ",
+  "sources": [
+    {
+      "title": "ATF Collective Specimen Book, printed p. 53, part 6 PDF page 5",
+      "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-06-newspaper-showings-publicdomain.pdf#page=5",
+      "rights_url": "https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html",
+      "rights": "Original United States plate published in 1895/6, public domain. CircuitousRoot scan from the Garland facsimile. The original historical page is retained.",
+      "file": "reference/atf-collective-1896-part06-page005.jpg",
+      "printed_page": 53,
+      "pdf_part": 6,
+      "pdf_page": 5,
+      "sha256": "a2ce71f7f1ad342863c9b0bc534a11c614dc7a8cd6612a1ac25be92b7de6c832",
+      "pixels": [
+        5080,
+        7007
+      ],
+      "provider_pdf_sha256": "dba1409add205af32e27bd3fb1e586babfe06762f435abd1962255ac2494bc69"
+    },
+    {
+      "title": "ATF Collective Specimen Book, part 35 PDF page 9, unnumbered",
+      "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-35-ads-publicdomain.pdf#page=9",
+      "rights_url": "https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html",
+      "rights": "Original United States plate published in 1895/6, public domain. CircuitousRoot scan from the Garland facsimile. The original historical page is retained.",
+      "file": "reference/atf-collective-1896-part35-page009.jpg",
+      "printed_page": null,
+      "pdf_part": 35,
+      "pdf_page": 9,
+      "sha256": "df192d0bbbf21e313647886559dd25f7f196eda15ea084fd7c5843467964dba8",
+      "pixels": [
+        5096,
+        7019
+      ],
+      "provider_pdf_sha256": "db6a2c206bd7e6b3d60b10bfa65a7c89d24654b9055797d2aea0f08967dd32c7"
+    }
+  ],
+  "icons": [
+    {
+      "id": "atf-1896-p53-world-masthead-globes",
+      "name": "Liberty between the two hemispheres",
+      "source_index": 0,
+      "source_label": "ATF Collective Specimen Book, printed p. 53, part 6 PDF page 5",
+      "printed_page": 53,
+      "pdf_page": 5,
+      "specimen_number": "Unnumbered",
+      "tags": [
+        "newspaper masthead",
+        "Statue of Liberty",
+        "globe",
+        "engraving"
+      ],
+      "codepoint": "E000",
+      "glyph": "uniE000",
+      "recommended_min_px": 220,
+      "multitone_layers": [
+        {
+          "glyph": "uniE000.primary",
+          "role": "primary",
+          "opacity": 1
+        },
+        {
+          "glyph": "uniE000.secondary",
+          "role": "secondary",
+          "opacity": 0.55
+        },
+        {
+          "glyph": "uniE000.tertiary",
+          "role": "tertiary",
+          "opacity": 0.25
+        }
+      ]
+    },
+    {
+      "id": "atf-1896-part35-six-line-column",
+      "name": "Six-line column with curled terminals and a dotted finial",
+      "source_index": 1,
+      "source_label": "ATF Collective Specimen Book, part 35 PDF page 9, unnumbered",
+      "printed_page": null,
+      "pdf_page": 9,
+      "specimen_number": "Unnumbered",
+      "tags": [
+        "ornamental rule",
+        "column",
+        "finial",
+        "advertising"
+      ],
+      "codepoint": "E001",
+      "glyph": "uniE001",
+      "recommended_min_px": 80,
+      "multitone_layers": [
+        {
+          "glyph": "uniE001.primary",
+          "role": "primary",
+          "opacity": 1
+        },
+        {
+          "glyph": "uniE001.secondary",
+          "role": "secondary",
+          "opacity": 0.55
+        },
+        {
+          "glyph": "uniE001.tertiary",
+          "role": "tertiary",
+          "opacity": 0.25
+        }
+      ]
+    }
+  ],
+  "font_export_glyphs": "encoded",
+  "compact_svg_paths": true,
+  "proof_source_image": {
+    "max_pixels": 800,
+    "jpeg_quality": 93
+  },
+  "proof_tone_image": {
+    "max_pixels": 490,
+    "jpeg_quality": 93
+  },
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Potrace 1.16",
+      "FontTools",
+      "Pillow"
+    ],
+    "notes": "Native grayscale, measured rigid alignment and transparent engraving masks."
+  }
+}
