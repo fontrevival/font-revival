@@ -1,5 +1,11 @@
 # Changes
 
+## 1.012
+
+- Restore bruce-1828-p245-cut-314 from ATF 1896 p. 763, No. 2590.
+- Restore bruce-1828-p253-cut-411 from ATF 1896 p. 763, No. 2593.
+- Restore bruce-1828-p253-cut-415 from ATF 1896 p. 763, No. 3186.
+
 ## 1.011
 
 - Restore “Interlaced L and G monogram in a beaded circle” from ATF Collective 1896, p. 807, No. 208B.

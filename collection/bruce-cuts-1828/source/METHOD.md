@@ -35,3 +35,5 @@ The ATF impressions retain the earlier cast proportions and advance widths. The 
 Zodiac-man panel No. 1101 uses the 1892 MacKellar impression of No. 2596. Its engraved fur, lettering and folds are clearer than the 1896 facsimile. Run source/prepare_zodiac_1892.py to register the four corners from the retained native image. The source record keeps the earlier recipe, and the new source retains the original dimensions and advance.
 
 The matched original impressions preserve the cast proportions and advance widths. The revision record identifies the 1878 or 1896 printing used for each trace, the later catalogue witnesses, traced frame measurements and the replaced recipes.
+
+Numbered original impressions are registered alongside the 1896 catalogue witnesses and the previous trace recipes.

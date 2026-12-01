@@ -4,7 +4,7 @@ Pictorial cuts, framed scenes, animals, tools, heraldry and pointing hands from 
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**499 icon(s) · Version 1.011 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**499 icon(s) · Version 1.012 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/BruceCuts1828-Regular.otf) · [TTF](fonts/BruceCuts1828-Regular.ttf) · [WOFF2](web/BruceCuts1828-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -194,6 +194,7 @@ The fonts and editable font source data are available under your choice of the [
 - [ATF Collective Specimen Book, printed p. 802, part 34 PDF page 4](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-34-emblems-publicdomain.pdf#page=4) — Original United States plate published in 1895/6, public domain. CircuitousRoot scan from the Garland facsimile. The original historical page is retained. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
 - [ATF Collective Specimen Book, printed p. 807, part 34 PDF page 9](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-34-emblems-publicdomain.pdf#page=9) — Original United States plate published in 1895/6, public domain. CircuitousRoot scan from the Garland facsimile. The original historical page is retained. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
 - [MacKellar, Smiths & Jordan, Eleventh Book of Specimens, 1878, printed p. 938](https://archive.org/details/eleventhbookofsp00mack/page/n861/mode/1up) — Original United States printing published in 1878, public domain. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
+- [ATF Collective Specimen Book, printed p. 763, part 31 PDF page 36](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-31-cuts-and-logotypes-publicdomain.pdf#page=36) — Original United States plate published in 1895/6, public domain. CircuitousRoot scan from the Garland facsimile. The original historical page is retained. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and
