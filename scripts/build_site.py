@@ -25,6 +25,7 @@ SITE_BASE = 'https://font-revival.com/'
 DOWNLOAD_BASE = 'https://raw.githubusercontent.com/fontrevival/font-revival/main/'
 CSS_URL = re.compile(r'url\(\s*[\'"]?([^\s\)\'"]+)[\'"]?\s*\)')
 DETAIL_SVG = re.compile(r'(<svg\b[^>]*\bdata-icon-format="(multitone|monochrome)"[^>]*>)(.*?)(</svg>)', re.S)
+EXTERNAL_SVG_MINIMUM = 512 * 1024
 PACKED_SVG_SCRIPT = re.compile(r'<script\b[^>]*\bdata-packed-svg[^>]*>.*?</script>', re.S)
 DETAIL_STYLE = re.compile(rb'<style>(.*?)</style>', re.S)
 PACKING_VERSION = hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
@@ -51,6 +52,17 @@ def pack_detail_artwork(content, helper_url, minimum=8_192):
         if not download or not viewbox:
             return match.group()
         x, y, width, height = viewbox.group(1).split()
+        if len(art_bytes) >= EXTERNAL_SVG_MINIMUM:
+            # The font gallery and downloadable SVG use the same paths. Keep the
+            # preview's presentation attributes and load only the dense geometry.
+            paths = re.findall(r'<path\b[^>]*\sd="[^"]+"[^>]*/>', artwork)
+            if paths and ''.join(artwork.splitlines()) == ''.join(paths):
+                placeholders = ''.join(re.sub(r'\sd="[^"]+"', '', path) for path in paths)
+                url = download.group(1)
+                image = (f'<image data-source-svg="{url}" href="{url}" x="{x}" y="{y}" '
+                         f'width="{width}" height="{height}"/>')
+                packed = True
+                return opening + image + placeholders + closing
         # Replace markup characters with symbols outside the Base85 alphabet.
         # This protects the payload from closing tags and SVG entity parsing.
         # Reserve the more expensive compression pass for dense artwork.
@@ -269,6 +281,10 @@ def assemble(root, output, download_base=DOWNLOAD_BASE, cache=None, git_source=F
                 raise ValueError(f'Missing editor distribution file: {name}')
             pending.append(file)
     tracked = committed_files(root) if git_source else None
+    artwork_base = download_base
+    if git_source and download_base == DOWNLOAD_BASE:
+        revision = subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=root, text=True).strip()
+        artwork_base = download_base.removesuffix('main/') + revision + '/'
     written = set()
     reused = 0
     while pending:
@@ -290,7 +306,7 @@ def assemble(root, output, download_base=DOWNLOAD_BASE, cache=None, git_source=F
         for file, key in missing:
             relative = file.relative_to(root)
             dependencies = []
-            references = stage_file(root, output, file, dependencies, download_base, cache, tracked)
+            references = stage_file(root, output, file, dependencies, download_base, cache, tracked, artwork_base)
             if cache:
                 save_staged(root, output, file, cache, key, references, dependencies)
             pending.extend(dependencies)
@@ -310,7 +326,7 @@ def assemble(root, output, download_base=DOWNLOAD_BASE, cache=None, git_source=F
     return total, len(written)
 
 
-def stage_file(root, output, file, pending, download_base, cache, tracked):
+def stage_file(root, output, file, pending, download_base, cache, tracked, artwork_base=None):
     relative = file.relative_to(root)
     destination = output / relative
     destination.parent.mkdir(parents=True, exist_ok=True)
@@ -340,6 +356,10 @@ def stage_file(root, output, file, pending, download_base, cache, tracked):
                 fragment = urlsplit(url).fragment
                 if fragment:
                     remote += '#' + fragment
+                if f'data-source-svg="{url}"' in content:
+                    preview_url = (artwork_base or download_base) + quote(target.relative_to(root).as_posix())
+                    content = content.replace(f'data-source-svg="{url}" href="{url}"',
+                                              f'data-source-svg="{preview_url}" href="{preview_url}"')
                 if url in comparisons:
                     content = content.replace('src="' + url + '"', 'src="' + remote + '"')
                 if url in downloads or target.suffix.lower() in ('.pdf', '.zip'):

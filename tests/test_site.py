@@ -272,6 +272,21 @@ class PublicSiteTests(unittest.TestCase):
         self.assertEqual(packed.count('src="../site/unpack-art.js"'), 1)
         self.assertEqual(packed, site.pack_detail_artwork(original, '../site/unpack-art.js'))
 
+    def test_dense_previews_use_their_downloadable_geometry_and_keep_layer_styles(self):
+        artwork = ('<path class="fr-primary" transform="scale(1,-1)" d="M0 0H5Z"/>\n'
+                   '<path class="fr-secondary" fill-opacity=".55" d="M2 3H6Z"/>')
+        url = '../collection/test/svg/multitone/cut.svg'
+        page = (f'<body><svg data-icon-format="multitone" viewBox="0 -900 800 1000">{artwork}</svg>'
+                f'<a download href="{url}">SVG</a></body>')
+        with mock.patch.object(site, 'EXTERNAL_SVG_MINIMUM', 1):
+            published = site.pack_detail_artwork(page, '../site/unpack-art.js', minimum=0)
+        self.assertIn(f'data-source-svg="{url}" href="{url}"', published)
+        self.assertIn('x="0" y="-900" width="800" height="1000"', published)
+        self.assertIn('<path class="fr-primary" transform="scale(1,-1)"/>', published)
+        self.assertIn('<path class="fr-secondary" fill-opacity=".55"/>', published)
+        self.assertNotIn('M0 0H5Z', published)
+        self.assertEqual(published.count('src="../site/unpack-art.js"'), 1)
+
     def test_small_or_unlinked_artwork_stays_inline(self):
         original = '<body><svg data-icon-format="monochrome" viewBox="0 0 10 10"><path d="M0 0H10V10Z"/></svg></body>'
         self.assertEqual(site.pack_detail_artwork(original, 'loader.js'), original)

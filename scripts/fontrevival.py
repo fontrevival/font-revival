@@ -14,6 +14,7 @@ import re
 import shutil
 import sys
 import tempfile
+import unicodedata
 import zipfile
 import zlib
 import xml.etree.ElementTree as ET
@@ -560,6 +561,16 @@ def register_pdf_font(name, file):
     pdfmetrics.registerFont(PDFont(name, stream))
 
 
+def specimen_pdf_text(text, profile):
+    """Place a simple unpointed RTL sample in visual order for ReportLab."""
+    if profile.get("specimen_direction") != "rtl":
+        return text
+    if any(unicodedata.bidirectional(ch) not in {"R", "WS", "CS", "ON"}
+           or unicodedata.mirrored(ch) for ch in text):
+        raise ValueError("RTL specimen samples require unpointed RTL text and simple punctuation.")
+    return text[::-1]
+
+
 def specimen(path, m):
     folder = path / "specimens"
     folder.mkdir(exist_ok=True)
@@ -570,7 +581,8 @@ def specimen(path, m):
         return (''.join(ch for ch in text if ord(ch) in codepoints).strip()
                 if "character_set" in m else text)
     title = m["name"]
-    neutral_title = proof_profile(path).get("specimen_title") == "neutral"
+    profile = proof_profile(path)
+    neutral_title = profile.get("specimen_title") == "neutral"
     if (not neutral_title and "character_set" in m and m.get("character_style") == "capitals-only"
             and not any(ord(ch) in codepoints for ch in "abcdefghijklmnopqrstuvwxyz")):
         title = title.upper()
@@ -587,13 +599,16 @@ def specimen(path, m):
         fit_pdf(c, title, "Helvetica", 54, 42, 431, 758)
     else:
         fit_pdf(c, supported(title), pdfname, 82, 42, 431, 758)
-    fit_pdf(c, m["sample_text"], pdfname, 43, 42, 339, 758)
-    for line, y in [("ABCDEFGHIJKLMNOPQRSTUVWXYZ", 253), ("abcdefghijklmnopqrstuvwxyz", 200),
-                    ("0123456789  & ! ? @ $ % ( )", 147)]:
-        if "character_set" in m and y == 147:
-            line = "0123456789 " + ''.join(chr(cp) for cp in codepoints
-                                        if not chr(cp).isalnum() and not chr(cp).isspace())
-        fit_pdf(c, supported(line), pdfname, 34, 42, y, 758)
+    fit_pdf(c, specimen_pdf_text(m["sample_text"], profile), pdfname, 43, 42, 339, 758)
+    rows = profile.get("specimen_rows")
+    if rows is None:
+        figures = "0123456789  & ! ? @ $ % ( )"
+        if "character_set" in m:
+            figures = "0123456789 " + ''.join(chr(cp) for cp in codepoints
+                                           if not chr(cp).isalnum() and not chr(cp).isspace())
+        rows = ("ABCDEFGHIJKLMNOPQRSTUVWXYZ", "abcdefghijklmnopqrstuvwxyz", figures)
+    for line, y in zip(rows, (253, 200, 147)):
+        fit_pdf(c, specimen_pdf_text(supported(line), profile), pdfname, 34, 42, y, 758)
     c.setStrokeColor(HexColor(ACCENT)); c.line(42, 96, 800, 96)
     c.setFont("Helvetica", 10)
     c.drawString(42, 68, "Regular  /  MIT or SIL OFL 1.1  /  Desktop + web")
@@ -618,17 +633,22 @@ def specimen(path, m):
     draw = ImageDraw.Draw(image)
     label = ImageFont.load_default(size=21)
     draw.text((70, 42), f'FONT REVIVAL   /   {m["year"]}   /   MIT or SIL OFL 1.1', font=label, fill=ACCENT)
-    for text, y, size in [(title, 260, 155), (m["sample_text"], 422, 92),
-                           ("ABCDEFGHIJKLMNOPQRSTUVWXYZ", 561, 64),
-                           ("abcdefghijklmnopqrstuvwxyz 0123456789", 681, 64)]:
+    preview_rows = profile.get("specimen_rows", ("ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+                                                "abcdefghijklmnopqrstuvwxyz 0123456789"))
+    preview_samples = [(title, 260, 155), (m["sample_text"], 422, 92)]
+    preview_samples.extend((line, y, 64) for line, y in zip(preview_rows, (561, 681)))
+    for text, y, size in preview_samples:
         if y == 260 and neutral_title:
-            font = ImageFont.load_default(size=91)
+            size = 91
+            font = ImageFont.load_default(size=size)
         else:
             text = supported(text)
             font = ImageFont.truetype(str(ttf), size)
-            width = draw.textlength(text, font=font)
-            if width > 1460:
-                font = ImageFont.truetype(str(ttf), int(size * 1460 / width))
+        width = draw.textlength(text, font=font)
+        if width > 1460:
+            size = max(1, int(size * 1460 / width))
+            font = (ImageFont.load_default(size=size) if y == 260 and neutral_title
+                    else ImageFont.truetype(str(ttf), size))
         draw.text((70, y), text, font=font, fill=INK, anchor="ls")
     draw.line((70, 754, 1530, 754), fill=ACCENT, width=2)
     draw.text((70, 779), "PRESERVE THE CHARACTER. KEEP THE TYPES.", font=label, fill=ACCENT)
@@ -692,12 +712,13 @@ def source_review(path, m):
         c.showPage()
     c.setFont("Helvetica", 14)
     c.drawString(36, 555, m["name"] + " / Words and spacing")
+    profile = proof_profile(path)
     lines = recipe.get("review_words", [m["sample_text"], "AVATAR WAVY TYPE", "BANK QUARTZ 0123456789",
                                        "Mixed case maps to capitals." if capitals_only else "Quick jigs, waltzes & rhythms."])
     for size, y, line in zip((64, 36, 24, 16), (430, 320, 225, 145), lines):
         c.setFont("Helvetica", 9)
         c.drawString(36, y+65, f"{size} pt maximum")
-        fit_pdf(c, line, fontname, size, 36, y, 770)
+        fit_pdf(c, specimen_pdf_text(line, profile), fontname, size, 36, y, 770)
     c.save()
 
 
@@ -1652,7 +1673,12 @@ def site_favicon_outputs():
 
 
 def catalog_outputs():
-    """Render the catalog without writes or a temporary copy of the collection."""
+    """Render a catalog into memory for callers that need a complete mapping."""
+    return dict(iter_catalog_outputs())
+
+
+def iter_catalog_outputs():
+    """Render the catalog one output at a time without modifying the collection."""
     entries, icon_collections = [], []
     cards, styles = [], []
     for path in families():
@@ -1662,7 +1688,7 @@ def catalog_outputs():
             if m.get("kind") == "icons":
                 if m.get('web_bundle_max_bytes'):
                     m = m | {'web_bundle_parts': json.loads((path / 'downloads/bundles.json').read_text())['parts']}
-                icon_collections.append((m, gallery_icon_records(path, m, font)))
+                icon_collections.append((m, m["icons"]))
                 continue
         entries.append(m)
         e = {key: html.escape(str(value), quote=True) for key, value in m.items() if isinstance(value, (str, int))}
@@ -1672,7 +1698,9 @@ def catalog_outputs():
                          for folder, ext in [("fonts", "otf"), ("fonts", "ttf"), ("web", "woff2")])
         heading = e["name"]
         heading_face = f"'{m['id']}',serif"
-        title_style = proof_profile(path).get("gallery_title")
+        profile = proof_profile(path)
+        title_style = profile.get("gallery_title")
+        sample_direction = ' dir="auto"' if profile.get("specimen_direction") == "rtl" else ""
         if title_style == "neutral":
             heading_face = "Arial,Helvetica,sans-serif"
         elif title_style == "capitals":
@@ -1681,7 +1709,7 @@ def catalog_outputs():
   <div class="card-meta"><span>{e["year"]} / {e["foundry"]}</span><span>{len(entries):02d}</span></div>
   <h2 style="font-family:{heading_face}">{heading}</h2>
   <p class="description">{e["description"]}</p>
-  <div class="type-sample" style="font-family:'{m["id"]}',serif" data-default="{e["sample_text"]}">{e["sample_text"]}</div>
+  <div class="type-sample"{sample_direction} style="font-family:'{m["id"]}',serif" data-default="{e["sample_text"]}">{e["sample_text"]}</div>
   <p class="coverage">{m["characters"]} characters{ ' · Capitals only' if m.get('character_style') == 'capitals-only' else ''} · Regular · v{e["version"]}</p>
   <div class="downloads">{links}<a href="{base}/specimens/specimen.pdf">Specimen PDF ↗</a><a href="https://github.com/fontrevival/font-revival/tree/main/{base}">Sources ↗</a></div>
 </article>''')
@@ -1691,9 +1719,10 @@ def catalog_outputs():
         template = template.replace(token, replacement)
     brand_styles = [style for style in styles if any(f'font-family:"{family}"' in style
                    for family in ("quaint-gothic-1894", "erebus-1894", "hades-1894", "remington-1888"))]
-    return ({"catalog.json": catalog, "index.html": template}
-            | site_ornament_outputs(icon_collections) | site_preview_outputs(icon_collections) | site_favicon_outputs()
-            | icon_catalog_outputs(icon_collections, brand_styles))
+    yield "catalog.json", catalog
+    yield "index.html", template
+    yield from site_favicon_outputs().items()
+    yield from iter_icon_catalog_outputs(icon_collections, brand_styles, load_artwork=True)
 
 
 def icon_specimen_sections(m, record, taxonomy):
@@ -1839,15 +1868,25 @@ def icon_detail(m, r, sections):
 
 
 def icon_catalog_outputs(collections, brand_styles=()):
+    return dict(iter_icon_catalog_outputs(collections, brand_styles))
+
+
+def iter_icon_catalog_outputs(collections, brand_styles=(), *, load_artwork=False):
     taxonomy = json.loads((ROOT / 'site/icon-taxonomy.json').read_text())
     layouts = json.loads((ROOT / 'site/icon-layout.json').read_text())['icons']
-    outputs = icon_browse_fonts(collections)
+    yield from icon_browse_fonts(collections).items()
     tiles, icons, seen = [], [], set()
     sections_used = {}
     detail_template = (ROOT / 'site/icon.template.html').read_text()
     detail_template = detail_template.replace('@@SITE_HEADER@@', site_header('icons', '../'))
     shared_css = (ROOT / 'site/shared.css').read_text()
     for m, records in collections:
+        if load_artwork:
+            path = ROOT / 'collection' / m['id']
+            with TTFont(path / 'fonts' / (m['postscript_name'] + '.otf')) as font:
+                records = gallery_icon_records(path, m, font)
+            yield from site_ornament_outputs([(m, records)]).items()
+            yield from site_preview_outputs([(m, records)]).items()
         base = f'collection/{m["id"]}'
         for r in records:
             if r['id'] in seen:
@@ -1879,7 +1918,7 @@ def icon_catalog_outputs(collections, brand_styles=()):
                                        '@@SITE_CSS@@': shared_css.replace('url("collection/', 'url("../collection/'),
                                        '@@BRAND_FONTS@@': '\n'.join(brand_styles).replace('url("collection/', 'url("../collection/')}.items():
                 detail = detail.replace(token, replacement)
-            outputs[detail_path] = detail
+            yield detail_path, detail
     def options(group, items):
         labels = []
         for key, label in items:
@@ -1899,11 +1938,11 @@ def icon_catalog_outputs(collections, brand_styles=()):
                                '@@SITE_CSS@@': shared_css, '@@SITE_HEADER@@': site_header('icons'), '@@BRAND_FONTS@@': '\n'.join(brand_styles),
                                '@@HERO_ICON@@': hero, '@@ICON_COUNT@@': f'{len(icons):,}'}.items():
         template = template.replace(token, replacement)
-    return outputs | {'icons.html': template,
-                      'icons.json': json.dumps({'schema_version': 1, 'collections': [m for m, _ in collections],
+    yield 'icons.html', template
+    yield 'icons.json', json.dumps({'schema_version': 1, 'collections': [m for m, _ in collections],
                                                 'types': taxonomy['types'],
                                                 'sections': [{k: s[k] for k in ('id', 'label')} for s in sections_used.values()],
-                                                'icons': icons}, indent=2, ensure_ascii=False) + '\n'}
+                                                'icons': icons}, indent=2, ensure_ascii=False) + '\n'
 
 
 def output_bytes(content):
@@ -1911,17 +1950,24 @@ def output_bytes(content):
 
 
 def build_catalog():
-    outputs = catalog_outputs()
-    # Only these dedicated directories contain disposable generated site assets.
-    # The obsolete local path chunks are superseded by individual detail pages.
+    # Delay replacing published files until rendering every collection succeeds.
+    with tempfile.TemporaryDirectory(dir=ROOT) as directory:
+        stage = Path(directory)
+        names = set()
+        for filename, content in iter_catalog_outputs():
+            output = stage / filename
+            output.parent.mkdir(parents=True, exist_ok=True)
+            output.write_bytes(output_bytes(content))
+            names.add(filename)
+        for filename in sorted(names):
+            output = ROOT / filename
+            output.parent.mkdir(parents=True, exist_ok=True)
+            (stage / filename).replace(output)
     for folder, pattern in (('site/icon-art', '*.js'), ('site/icon-fonts', '*.woff2'), ('icons', '*.html')):
         for old in (ROOT / folder).glob(pattern):
-            if old.relative_to(ROOT).as_posix() not in outputs:
+            if old.relative_to(ROOT).as_posix() not in names:
                 old.unlink()
-    for filename, content in outputs.items():
-        output = ROOT / filename
-        output.parent.mkdir(parents=True, exist_ok=True)
-        output.write_bytes(output_bytes(content))
+
 
 SIZE_METRICS = ("y_min", "y_max", "ink_width", "ink_height", "advance_width")
 
@@ -2201,7 +2247,7 @@ def check(slug=None, reuse_artwork=False, *, check_catalog=True):
     # Check all cards even when checking one family. Rendering in memory avoids
     # copying large historical scans and temporarily mutating the global ROOT.
     if check_catalog:
-        for file, content in catalog_outputs().items():
+        for file, content in iter_catalog_outputs():
             if (ROOT / file).read_bytes() != output_bytes(content):
                 raise ValueError(f"{file} is stale. Run build.")
     print("Rebuild matches every selected output." +

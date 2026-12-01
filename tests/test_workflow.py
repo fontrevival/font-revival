@@ -41,6 +41,15 @@ class WorkflowTests(unittest.TestCase):
         revival.ROOT = REPO
         self.temp.cleanup()
 
+    def test_unpointed_hebrew_pdf_uses_visual_order(self):
+        words = "כתב עברי."
+        self.assertEqual(revival.specimen_pdf_text(words, {"specimen_direction": "rtl"}),
+                         ".ירבע בתכ")
+        self.assertEqual(revival.specimen_pdf_text(words, {}), words)
+        for mixed in ("עברית 12", "עברית (כתב)", "שָׁלוֹם"):
+            with self.subTest(text=mixed), self.assertRaises(ValueError):
+                revival.specimen_pdf_text(mixed, {"specimen_direction": "rtl"})
+
     def test_ids_cannot_escape_collection(self):
         for value in ("../outside", "/tmp/font", "font/name", "Mixed Case"):
             with self.subTest(value=value), self.assertRaises(ValueError):

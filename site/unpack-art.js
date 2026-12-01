@@ -1,6 +1,4 @@
-// Published pages retain exact SVG paths in gzip payloads to keep the complete
-// historical gallery within the hosting allowance. No network request is needed
-// for decompression; the SVG download remains a fallback for older browsers.
+// Restore the original path geometry so the colour control applies to every preview.
 function decodeSvgBase85(input) {
   // Python's Base85 alphabet with replacements for HTML markup characters.
   const alphabet = '0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz!#$%.()*+-;[=]?@^_`{|}~';
@@ -23,8 +21,27 @@ function decodeSvgBase85(input) {
   return output;
 }
 
-window.revivalArtworkReady = Promise.all(
-  [...document.querySelectorAll('svg[data-icon-format] script[data-packed-svg]')].map(async payload => {
+async function loadSourceArtwork(image) {
+  const svg = image.parentElement;
+  try {
+    const response = await fetch(image.dataset.sourceSvg);
+    if (!response.ok) return;
+    const source = new DOMParser().parseFromString(await response.text(), 'image/svg+xml').documentElement;
+    if (source.namespaceURI !== svg.namespaceURI || source.localName !== 'svg' ||
+        source.getAttribute('viewBox') !== svg.getAttribute('viewBox')) return;
+    const paths = [...source.children].filter(node => node.localName === 'path');
+    const placeholders = [...svg.children].filter(node => node.localName === 'path');
+    if (paths.length !== placeholders.length || paths.some(path => !path.getAttribute('d'))) return;
+    paths.forEach((path, i) => placeholders[i].setAttribute('d', path.getAttribute('d')));
+    image.remove();
+  } catch {
+    // The image continues to display the published SVG when fetching is unavailable.
+  }
+}
+
+window.revivalArtworkReady = Promise.all([
+  ...[...document.querySelectorAll('svg[data-icon-format] image[data-source-svg]')].map(loadSourceArtwork),
+  ...[...document.querySelectorAll('svg[data-icon-format] script[data-packed-svg]')].map(async payload => {
     const fallback = payload.parentElement.querySelector('image[data-fallback-href]');
     if (!('DecompressionStream' in window)) {
       fallback.setAttribute('href', fallback.dataset.fallbackHref);
@@ -37,4 +54,4 @@ window.revivalArtworkReady = Promise.all(
     const artwork = await new Response(stream).text();
     payload.parentElement.innerHTML = artwork;
   })
-);
+]);
