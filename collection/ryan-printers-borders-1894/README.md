@@ -4,7 +4,7 @@ Central, Stellar, Ipsen, Nonpareil, Pica, Penstroke and other independently reco
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**161 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**161 icon(s) · Version 1.002 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/RyanPrintersBorders1894-Regular.otf) · [TTF](fonts/RyanPrintersBorders1894-Regular.ttf) · [WOFF2](web/RyanPrintersBorders1894-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -114,6 +114,8 @@ The fonts and editable font source data are available under your choice of the [
 - [John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 370, archive leaf 276](https://archive.org/details/lateststandardfa00ryan/page/n276/mode/1up) — 1894 United States foundry publication in the public domain. Library of Congress copy digitized by Internet Archive. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
 - [John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 371, archive leaf 277](https://archive.org/details/lateststandardfa00ryan/page/n277/mode/1up) — 1894 United States foundry publication in the public domain. Library of Congress copy digitized by Internet Archive. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
 - [Boston Type Foundry Specimen Book (1889), Half-Nonpareil Borders. Printed p. 290, PDF p. 298, archive leaf 298.](https://archive.org/details/specimenbookfrom00unse/page/n298/mode/1up) — 1889 United States publication. The historical page is public domain by age. Native scan from the Library of Congress copy in the Internet Archive. [Rights basis](https://archive.org/details/specimenbookfrom00unse).
+- [American Type Founders, Specimens of Type. Part 28, PDF p. 3, printed folio 610](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-28-ornaments-and-borders-publicdomain.pdf#page=3) — Historical American Type Founders publication in the US public domain. Native leaf from CircuitousRoot’s public-domain scan of the Garland facsimile. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
+- [American Type Founders, Specimens of Type. Part 28, PDF p. 4, printed folio 611](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-28-ornaments-and-borders-publicdomain.pdf#page=4) — Historical American Type Founders publication in the US public domain. Native leaf from CircuitousRoot’s public-domain scan of the Garland facsimile. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and
