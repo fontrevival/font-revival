@@ -1,5 +1,17 @@
 # Changes
 
+## 1.011
+
+- Restore “Eye over crossed axes and links” from MacKellar, Smiths & Jordan 1878, printed p. 933, No. 3656.
+- Restore “Small Knights of Pythias emblem” from MacKellar, Smiths & Jordan 1878, printed p. 933, No. 3420.
+- Restore “Knights of Pythias emblem” from MacKellar, Smiths & Jordan 1878, printed p. 933, No. 3662.
+
+## 1.010
+
+- Restore nine moon engravings using the original MacKellar foundry specimen of 1892 and the corresponding 1896 almanac plate.
+
+- Restore detail in 9 cuts from the ATF Collective Specimen's illustrated plates. Keep their assigned characters and original catalogue citations.
+
 ## 1.009
 
 - Use clearer John Ryan Foundry impressions for 24 matching cuts. The source inventory links both catalogue impressions.

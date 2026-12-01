@@ -2129,44 +2129,47 @@
       "frame_threshold": 185
     },
     "": {
-      "file": "reference/ryan-1894-leaf-294.jp2",
       "box": [
-        1038,
-        2759,
-        1380,
-        2991
+        1073,
+        2563,
+        1398,
+        2782
       ],
-      "threshold": 144,
-      "frame_threshold": 193,
-      "blur": 0.24,
-      "component_min_area": 3,
-      "fill_holes": 0,
-      "alphamax": 0.8,
-      "tolerance": 0.34,
-      "height": 1500,
-      "y_min": 0,
+      "rotation": 0,
+      "erase": [
+        [
+          0,
+          0,
+          324,
+          7
+        ]
+      ],
+      "height": 1217.4754831054852,
+      "y_min": 291.3291806194233,
+      "center_vertical": false,
       "bearings": [
-        0,
+        63.95677821041075,
         0
       ],
-      "advance_width": 1928,
-      "post_trace_transform": [
-        0.8083333692694438,
-        0,
-        0,
-        0.8070305626368458,
-        58.00261794859692,
-        295.1151482110922
-      ],
-      "notes": "Ryan No. 6476. The source fit retains the earlier icon frame and advance.",
+      "blur": 0.24,
+      "threshold": 167,
+      "component_min_area": 4,
+      "fill_holes": 0,
+      "alphamax": 0.88,
+      "tolerance": 0.27,
+      "frame_threshold": 201,
       "multitone": {
         "thresholds": {
-          "primary": 59,
-          "secondary": 126,
-          "tertiary": 193
+          "primary": 88,
+          "secondary": 148,
+          "tertiary": 201
         },
         "separation": "native-mask-bands"
-      }
+      },
+      "file": "reference/msj-1878-leaf-0855.jp2",
+      "advance_width": 1928,
+      "ink_width": 1807.3670200846973,
+      "center": false
     },
     "": {
       "file": "reference/boston-274.jp2",
@@ -2201,68 +2204,76 @@
       "frame_threshold": 185
     },
     "": {
-      "file": "reference/boston-274.jp2",
       "box": [
-        1101,
-        1654,
-        1241,
-        1838
+        1378,
+        3279,
+        1823,
+        3858
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "rotation": 0,
+      "erase": [],
+      "height": 1803.1717903488054,
+      "y_min": -1.5656464692374024,
+      "center_vertical": false,
       "bearings": [
-        64,
-        64
+        64.78541913714191,
+        0
       ],
-      "threshold": 185,
-      "blur": 0.3,
-      "component_min_area": 2,
+      "blur": 0.24,
+      "threshold": 173,
+      "component_min_area": 4,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": " Crop edges measured against native ink to retain complete extremities. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform.",
+      "alphamax": 0.88,
+      "tolerance": 0.27,
+      "frame_threshold": 201,
       "multitone": {
         "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 185
+          "primary": 89,
+          "secondary": 150,
+          "tertiary": 201
         },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
+        "separation": "native-mask-bands"
       },
-      "frame_threshold": 185
+      "file": "reference/msj-1878-leaf-0855.jp2",
+      "advance_width": 1497,
+      "ink_width": 1371.0994848690866,
+      "center": false
     },
     "": {
-      "file": "reference/boston-274.jp2",
       "box": [
-        1268,
-        1623,
-        1456,
-        1874
+        1458,
+        1981,
+        1658,
+        2239
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "rotation": 0,
+      "erase": [],
+      "height": 1788.851045228441,
+      "y_min": 6.446845658439196,
+      "center_vertical": false,
       "bearings": [
-        64,
-        64
+        63.43989634887257,
+        0
       ],
-      "threshold": 165,
-      "blur": 0.3,
-      "component_min_area": 2,
+      "blur": 0.24,
+      "threshold": 166,
+      "component_min_area": 4,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": " Crop edges measured against native ink to retain complete extremities. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform. Monochrome threshold 165 retains engraved white hatching, compared at 165/175/185.",
+      "alphamax": 0.88,
+      "tolerance": 0.27,
+      "frame_threshold": 198,
       "multitone": {
         "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 185
+          "primary": 92,
+          "secondary": 145,
+          "tertiary": 198
         },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
+        "separation": "native-mask-bands"
       },
-      "frame_threshold": 185
+      "file": "reference/msj-1878-leaf-0855.jp2",
+      "advance_width": 1470,
+      "ink_width": 1343.611754843927,
+      "center": false
     },
     "": {
       "file": "reference/boston-274.jp2",
@@ -3258,36 +3269,40 @@
       "frame_threshold": 185
     },
     "": {
-      "file": "reference/boston-274.jp2",
       "box": [
-        336,
-        3440,
-        464,
-        3560
+        2650,
+        6049,
+        3023,
+        6326
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "rotation": 0,
+      "erase": [],
+      "height": 1722.5930518818654,
+      "y_min": 37.92973953120631,
+      "center_vertical": false,
       "bearings": [
-        64,
-        64
+        60.52756043310552,
+        0
       ],
-      "threshold": 185,
-      "blur": 0.3,
-      "component_min_area": 2,
+      "blur": 0.24,
+      "threshold": 132,
+      "component_min_area": 4,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": " Crop edges measured against native ink to retain complete extremities. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform.",
+      "alphamax": 0.88,
+      "tolerance": 0.27,
+      "frame_threshold": 178,
       "multitone": {
         "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 185
+          "primary": 72,
+          "secondary": 128,
+          "tertiary": 178
         },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
+        "separation": "native-mask-bands"
       },
-      "frame_threshold": 185
+      "file": "reference/atf-collective-1896-part31-page001.jpg",
+      "advance_width": 1928,
+      "ink_width": 1808.037891834633,
+      "center": false
     },
     "": {
       "file": "reference/boston-274.jp2",
@@ -4339,44 +4354,40 @@
       "frame_threshold": 185
     },
     "": {
-      "file": "reference/ryan-1894-leaf-291.jp2",
       "box": [
-        1210,
-        3293,
-        1449,
-        3412
+        4284,
+        1607,
+        4727,
+        1866
       ],
-      "threshold": 147,
-      "frame_threshold": 201,
-      "blur": 0.24,
-      "component_min_area": 3,
-      "fill_holes": 0,
-      "alphamax": 0.8,
-      "tolerance": 0.34,
-      "height": 1500,
-      "y_min": 0,
+      "rotation": 0,
+      "erase": [],
+      "height": 906.989471432551,
+      "y_min": 444.8766686411304,
+      "center_vertical": false,
       "bearings": [
-        0,
+        56.90499233444597,
         0
       ],
-      "advance_width": 1928,
-      "post_trace_transform": [
-        0.5909225880025846,
-        0,
-        0,
-        0.6021108224817003,
-        56.36780330009383,
-        447.2370240800936
-      ],
-      "notes": "Ryan No. 6256. The source fit retains the earlier icon frame and advance.",
+      "blur": 0.24,
+      "threshold": 130,
+      "component_min_area": 4,
+      "fill_holes": 0,
+      "alphamax": 0.88,
+      "tolerance": 0.27,
+      "frame_threshold": 197,
       "multitone": {
         "thresholds": {
-          "primary": 82,
-          "secondary": 150,
-          "tertiary": 201
+          "primary": 72,
+          "secondary": 128,
+          "tertiary": 197
         },
         "separation": "native-mask-bands"
-      }
+      },
+      "file": "reference/atf-collective-1896-part31-page001.jpg",
+      "advance_width": 1928,
+      "ink_width": 1811.1237487857506,
+      "center": false
     },
     "": {
       "file": "reference/boston-274.jp2",
@@ -5981,44 +5992,40 @@
       "frame_threshold": 185
     },
     "": {
-      "file": "reference/ryan-1894-leaf-291.jp2",
       "box": [
-        1102,
-        2068,
-        1274,
-        2133
+        1292,
+        4179,
+        1653,
+        4461
       ],
-      "threshold": 147,
-      "frame_threshold": 204,
-      "blur": 0.24,
-      "component_min_area": 3,
-      "fill_holes": 0,
-      "alphamax": 0.8,
-      "tolerance": 0.34,
-      "height": 1500,
-      "y_min": 0,
+      "rotation": 0,
+      "erase": [],
+      "height": 734.9831978714159,
+      "y_min": 536.3432690137556,
+      "center_vertical": false,
       "bearings": [
-        0,
+        59.45192627710454,
         0
       ],
-      "advance_width": 1928,
-      "post_trace_transform": [
-        0.4300939317371172,
-        0,
-        0,
-        0.5100785910239698,
-        40.33116506457877,
-        521.9157472743143
-      ],
-      "notes": "Ryan No. 6200. The source fit retains the earlier icon frame and advance.",
+      "blur": 0.24,
+      "threshold": 132,
+      "component_min_area": 4,
+      "fill_holes": 0,
+      "alphamax": 0.88,
+      "tolerance": 0.27,
+      "frame_threshold": 197,
       "multitone": {
         "thresholds": {
-          "primary": 115,
-          "secondary": 171,
-          "tertiary": 204
+          "primary": 72,
+          "secondary": 128,
+          "tertiary": 197
         },
         "separation": "native-mask-bands"
-      }
+      },
+      "file": "reference/atf-collective-1896-part31-page001.jpg",
+      "advance_width": 1928,
+      "ink_width": 1805.5037842492532,
+      "center": false
     },
     "": {
       "file": "reference/crops/bruce-1828-p251-cut-392-upgrade.png",
@@ -6783,44 +6790,40 @@
       "frame_threshold": 185
     },
     "": {
-      "file": "reference/ryan-1894-leaf-291.jp2",
       "box": [
-        1935,
-        786,
-        2199,
-        852
+        992,
+        1265,
+        1472,
+        1468
       ],
-      "threshold": 155,
-      "frame_threshold": 201,
-      "blur": 0.24,
-      "component_min_area": 3,
-      "fill_holes": 0,
-      "alphamax": 0.8,
-      "tolerance": 0.34,
-      "height": 1500,
-      "y_min": 0,
+      "rotation": 0,
+      "erase": [],
+      "height": 444.2882493867692,
+      "y_min": 677.5409206768784,
+      "center_vertical": false,
       "bearings": [
-        0,
+        58.956044075251576,
         0
       ],
-      "advance_width": 1928,
-      "post_trace_transform": [
-        0.2820557044515395,
-        0,
-        0,
-        0.30022416347750625,
-        57.71526869234114,
-        677.1407950480205
-      ],
-      "notes": "Ryan No. 6132. The source fit retains the earlier icon frame and advance.",
+      "blur": 0.24,
+      "threshold": 118,
+      "component_min_area": 4,
+      "fill_holes": 0,
+      "alphamax": 0.88,
+      "tolerance": 0.27,
+      "frame_threshold": 197,
       "multitone": {
         "thresholds": {
-          "primary": 131,
-          "secondary": 170,
-          "tertiary": 201
+          "primary": 72,
+          "secondary": 128,
+          "tertiary": 197
         },
         "separation": "native-mask-bands"
-      }
+      },
+      "file": "reference/atf-collective-1896-part31-page002.jpg",
+      "advance_width": 1928,
+      "ink_width": 1809.3106705889843,
+      "center": false
     },
     "": {
       "file": "reference/boston-275.jp2",
@@ -7176,36 +7179,48 @@
       "frame_threshold": 185
     },
     "": {
-      "file": "reference/boston-275.jp2",
       "box": [
-        1747,
-        3469,
-        1979,
-        3636
+        1381,
+        3574,
+        1766,
+        3858
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "rotation": 0,
+      "erase": [],
+      "height": 1286.831946400147,
+      "y_min": 255.4465502320416,
+      "center_vertical": false,
       "bearings": [
-        64,
-        64
+        59.25713474669175,
+        0
       ],
-      "threshold": 185,
-      "blur": 0.3,
-      "component_min_area": 2,
+      "blur": 0.24,
+      "threshold": 143,
+      "component_min_area": 4,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Reviewed native crop; preserve all engraving; exclude catalogue labels and prices. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform.",
+      "alphamax": 0.88,
+      "tolerance": 0.27,
+      "frame_threshold": 171,
       "multitone": {
         "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 185
+          "primary": 72,
+          "secondary": 128,
+          "tertiary": 171
         },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
+        "separation": "native-mask-bands"
       },
-      "frame_threshold": 185
+      "file": "reference/msj-1878-leaf-0787.jp2",
+      "advance_width": 1928,
+      "ink_width": 1804.742865253308,
+      "center": false,
+      "post_trace_transform": [
+        -1,
+        0.0,
+        0,
+        1.000022199630427,
+        1927.8997735407993,
+        -0.005794103541461482
+      ]
     },
     "": {
       "file": "reference/boston-275.jp2",
@@ -7472,44 +7487,40 @@
       "frame_threshold": 185
     },
     "": {
-      "file": "reference/ryan-1894-leaf-291.jp2",
       "box": [
-        534,
-        3081,
-        840,
-        3209
+        2714,
+        1972,
+        3277,
+        2203
       ],
-      "threshold": 144,
-      "frame_threshold": 201,
-      "blur": 0.24,
-      "component_min_area": 3,
-      "fill_holes": 0,
-      "alphamax": 0.8,
-      "tolerance": 0.34,
-      "height": 1500,
-      "y_min": 0,
+      "rotation": 0,
+      "erase": [],
+      "height": 673.6764304164041,
+      "y_min": 561.161165772333,
+      "center_vertical": false,
       "bearings": [
-        0,
+        58.185044253124076,
         0
       ],
-      "advance_width": 1928,
-      "post_trace_transform": [
-        0.4980184551616517,
-        0,
-        0,
-        0.5083347041248825,
-        61.177870850605615,
-        474.1604839516648
-      ],
-      "notes": "Ryan No. 6245. The source fit retains the earlier icon frame and advance.",
+      "blur": 0.24,
+      "threshold": 141,
+      "component_min_area": 4,
+      "fill_holes": 0,
+      "alphamax": 0.88,
+      "tolerance": 0.27,
+      "frame_threshold": 197,
       "multitone": {
         "thresholds": {
-          "primary": 75,
-          "secondary": 154,
-          "tertiary": 201
+          "primary": 72,
+          "secondary": 128,
+          "tertiary": 197
         },
         "separation": "native-mask-bands"
-      }
+      },
+      "file": "reference/atf-collective-1896-part31-page001.jpg",
+      "advance_width": 1928,
+      "ink_width": 1814.4395397363703,
+      "center": false
     },
     "": {
       "file": "reference/boston-276.jp2",
@@ -7992,36 +8003,40 @@
       "frame_threshold": 185
     },
     "": {
-      "file": "reference/boston-276.jp2",
       "box": [
-        1334,
-        1903,
-        1414,
-        1976
+        4284,
+        5366,
+        4519,
+        5555
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "rotation": 0,
+      "erase": [],
+      "height": 1655.389468599335,
+      "y_min": 70.77933047278378,
+      "center_vertical": false,
       "bearings": [
-        64,
-        64
+        43.93295967103478,
+        0
       ],
-      "threshold": 185,
-      "blur": 0.3,
-      "component_min_area": 2,
+      "blur": 0.24,
+      "threshold": 112,
+      "component_min_area": 4,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Lower label excluded after native crop review. Crop edges measured against native ink to retain complete extremities. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform.",
+      "alphamax": 0.88,
+      "tolerance": 0.27,
+      "frame_threshold": 172,
       "multitone": {
         "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 185
+          "primary": 72,
+          "secondary": 128,
+          "tertiary": 172
         },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
+        "separation": "native-mask-bands"
       },
-      "frame_threshold": 185
+      "file": "reference/atf-collective-1896-part31-page001.jpg",
+      "advance_width": 1928,
+      "ink_width": 1835.717853517664,
+      "center": false
     },
     "": {
       "file": "reference/boston-276.jp2",
@@ -8424,36 +8439,40 @@
       "frame_threshold": 185
     },
     "": {
-      "file": "reference/boston-276.jp2",
       "box": [
-        515,
-        2508,
-        794,
-        2626
+        711,
+        4585,
+        1186,
+        4876
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "rotation": 0,
+      "erase": [],
+      "height": 773.1697375529453,
+      "y_min": 524.5485302831439,
+      "center_vertical": false,
       "bearings": [
-        64,
-        64
+        59.793754471404604,
+        0
       ],
-      "threshold": 185,
-      "blur": 0.3,
-      "component_min_area": 2,
+      "blur": 0.24,
+      "threshold": 125,
+      "component_min_area": 4,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Reviewed native crop; preserve all engraving; exclude catalogue labels and prices. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform.",
+      "alphamax": 0.88,
+      "tolerance": 0.27,
+      "frame_threshold": 197,
       "multitone": {
         "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 185
+          "primary": 72,
+          "secondary": 128,
+          "tertiary": 197
         },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
+        "separation": "native-mask-bands"
       },
-      "frame_threshold": 185
+      "file": "reference/atf-collective-1896-part31-page002.jpg",
+      "advance_width": 1928,
+      "ink_width": 1808.2493050903167,
+      "center": false
     },
     "": {
       "file": "reference/boston-276.jp2",
@@ -11836,264 +11855,268 @@
       }
     },
     "": {
-      "file": "reference/boston-271.jp2",
+      "file": "reference/msj-1892-p473.jp2",
       "box": [
-        1405,
-        1806,
-        1504,
-        1905
+        777,
+        3499,
+        890,
+        3613
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
-      ],
-      "threshold": 175,
-      "frame_threshold": 195,
-      "blur": 0.3,
-      "component_min_area": 2,
+      "threshold": 85,
+      "frame_threshold": 111,
+      "blur": 0.21,
+      "component_min_area": 3,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Native crop visually reviewed. Catalogue labels excluded; extremities measured with four-pixel clearance.",
+      "alphamax": 0.85,
+      "tolerance": 0.19,
+      "advance_width": 1922,
       "multitone": {
         "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 195
+          "primary": 53,
+          "secondary": 88,
+          "tertiary": 111
         },
-        "notes": "Three disjoint vector regions follow observed ink strengths; no new strokes."
-      }
+        "notes": "Three ink levels registered within the earlier foundry engraving."
+      },
+      "notes": "1892 native engraved impression with engraved eye, cheek and crescent detail.",
+      "height": 1800.060518484701,
+      "ink_width": 1812.2818013618528,
+      "y_min": 12.918219176759429,
+      "bearings": [
+        54.54992782813013,
+        0
+      ]
     },
     "": {
-      "file": "reference/boston-271.jp2",
+      "file": "reference/msj-1892-p473.jp2",
       "box": [
-        1549,
-        1804,
-        1640,
-        1908
+        906,
+        3499,
+        1007,
+        3612
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
-      ],
-      "threshold": 175,
-      "frame_threshold": 195,
-      "blur": 0.3,
-      "component_min_area": 2,
+      "threshold": 96,
+      "frame_threshold": 122,
+      "blur": 0.21,
+      "component_min_area": 3,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Native crop visually reviewed. Catalogue labels excluded; extremities measured with four-pixel clearance.",
+      "alphamax": 0.85,
+      "tolerance": 0.19,
+      "advance_width": 1735,
       "multitone": {
         "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 195
+          "primary": 64,
+          "secondary": 99,
+          "tertiary": 122
         },
-        "notes": "Three disjoint vector regions follow observed ink strengths; no new strokes."
-      }
+        "notes": "Three ink levels registered within the earlier foundry engraving."
+      },
+      "notes": "1892 native engraved impression with engraved eye, cheek and crescent detail.",
+      "height": 1801.8821907506244,
+      "ink_width": 1584.140318949553,
+      "y_min": 2.2042911919033,
+      "bearings": [
+        79.45538971240735,
+        0
+      ]
     },
     "": {
-      "file": "reference/boston-271.jp2",
+      "file": "reference/msj-1892-p473.jp2",
       "box": [
-        1668,
-        1806,
-        1770,
-        1908
+        1018,
+        3498,
+        1136,
+        3614
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
-      ],
-      "threshold": 225,
-      "frame_threshold": 225,
-      "blur": 0.3,
-      "component_min_area": 2,
+      "threshold": 122,
+      "frame_threshold": 148,
+      "blur": 0.21,
+      "component_min_area": 3,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Native crop visually reviewed. Catalogue labels excluded; extremities measured with four-pixel clearance. Retain faint face and script details after local paper correction.",
+      "alphamax": 0.85,
+      "tolerance": 0.19,
+      "advance_width": 1928,
       "multitone": {
         "thresholds": {
-          "primary": 155,
-          "secondary": 200,
-          "tertiary": 225
+          "primary": 90,
+          "secondary": 125,
+          "tertiary": 148
         },
-        "notes": "Three disjoint vector regions follow observed ink strengths; no new strokes."
+        "notes": "Three ink levels registered within the earlier foundry engraving."
       },
-      "paper_normalization_radius": 12
+      "notes": "1892 native engraved impression with engraved eye, cheek and crescent detail.",
+      "height": 1800.2758096508007,
+      "ink_width": 1813.6724399435752,
+      "y_min": 7.729984795769505,
+      "bearings": [
+        59.7783130623577,
+        0
+      ]
     },
     "": {
-      "file": "reference/boston-271.jp2",
+      "file": "reference/msj-1892-p473.jp2",
       "box": [
-        1809,
-        1806,
-        1911,
-        1908
+        1146,
+        3499,
+        1252,
+        3614
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
-      ],
-      "threshold": 225,
-      "frame_threshold": 225,
-      "blur": 0.3,
-      "component_min_area": 2,
+      "threshold": 113,
+      "frame_threshold": 139,
+      "blur": 0.21,
+      "component_min_area": 3,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Native crop visually reviewed. Catalogue labels excluded; extremities measured with four-pixel clearance. Retain faint face and script details after local paper correction.",
+      "alphamax": 0.85,
+      "tolerance": 0.19,
+      "advance_width": 1780,
       "multitone": {
         "thresholds": {
-          "primary": 155,
-          "secondary": 200,
-          "tertiary": 225
+          "primary": 81,
+          "secondary": 116,
+          "tertiary": 139
         },
-        "notes": "Three disjoint vector regions follow observed ink strengths; no new strokes."
+        "notes": "Three ink levels registered within the earlier foundry engraving."
       },
-      "paper_normalization_radius": 12
+      "notes": "1892 native engraved impression with engraved eye, cheek and crescent detail.",
+      "height": 1828.0924101575563,
+      "ink_width": 1673.3006917337598,
+      "y_min": -11.669530790685522,
+      "bearings": [
+        54.353724351116234,
+        0
+      ]
     },
     "": {
-      "file": "reference/boston-271.jp2",
+      "file": "reference/msj-1892-p473.jp2",
       "box": [
-        1962,
-        1795,
-        2081,
-        1911
+        1430,
+        3317,
+        1574,
+        3461
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
-      ],
-      "threshold": 175,
-      "frame_threshold": 195,
-      "blur": 0.3,
-      "component_min_area": 2,
+      "threshold": 83,
+      "frame_threshold": 109,
+      "blur": 0.21,
+      "component_min_area": 3,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Native crop visually reviewed. Catalogue labels excluded; extremities measured with four-pixel clearance.",
+      "alphamax": 0.85,
+      "tolerance": 0.19,
+      "advance_width": 1922,
       "multitone": {
         "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 195
+          "primary": 51,
+          "secondary": 86,
+          "tertiary": 109
         },
-        "notes": "Three disjoint vector regions follow observed ink strengths; no new strokes."
-      }
+        "notes": "Three ink levels registered within the earlier foundry engraving."
+      },
+      "notes": "1892 native engraved impression with engraved eye, cheek and crescent detail.",
+      "height": 1774.551163860276,
+      "ink_width": 1793.921823816501,
+      "y_min": 16.1910356737019,
+      "bearings": [
+        61.215869110154564,
+        0
+      ]
     },
     "": {
-      "file": "reference/boston-271.jp2",
+      "file": "reference/msj-1892-p473.jp2",
       "box": [
-        2106,
-        1795,
-        2225,
-        1914
+        1688,
+        3317,
+        1826,
+        3461
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
-      ],
-      "threshold": 175,
-      "frame_threshold": 195,
-      "blur": 0.3,
-      "component_min_area": 2,
+      "threshold": 103,
+      "frame_threshold": 129,
+      "blur": 0.21,
+      "component_min_area": 3,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Native crop visually reviewed. Catalogue labels excluded; extremities measured with four-pixel clearance.",
+      "alphamax": 0.85,
+      "tolerance": 0.19,
+      "advance_width": 1841,
       "multitone": {
         "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 195
+          "primary": 71,
+          "secondary": 106,
+          "tertiary": 129
         },
-        "notes": "Three disjoint vector regions follow observed ink strengths; no new strokes."
-      }
+        "notes": "Three ink levels registered within the earlier foundry engraving."
+      },
+      "notes": "1892 native engraved impression with engraved eye, cheek and crescent detail.",
+      "height": 1810.4590661240447,
+      "ink_width": 1683.7827914329873,
+      "y_min": -0.7733103380698525,
+      "bearings": [
+        77.98660959282218,
+        0
+      ]
     },
     "": {
-      "file": "reference/boston-271.jp2",
+      "file": "reference/msj-1892-p473.jp2",
       "box": [
-        2259,
-        1795,
-        2383,
-        1914
+        1950,
+        3318,
+        2096,
+        3461
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
-      ],
-      "threshold": 225,
-      "frame_threshold": 225,
-      "blur": 0.3,
-      "component_min_area": 2,
+      "threshold": 130,
+      "frame_threshold": 156,
+      "blur": 0.21,
+      "component_min_area": 3,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Native crop visually reviewed. Catalogue labels excluded; extremities measured with four-pixel clearance. Retain faint face and script details after local paper correction.",
+      "alphamax": 0.85,
+      "tolerance": 0.19,
+      "advance_width": 1928,
       "multitone": {
         "thresholds": {
-          "primary": 155,
-          "secondary": 200,
-          "tertiary": 225
+          "primary": 98,
+          "secondary": 133,
+          "tertiary": 156
         },
-        "notes": "Three disjoint vector regions follow observed ink strengths; no new strokes."
+        "notes": "Three ink levels registered within the earlier foundry engraving."
       },
-      "paper_normalization_radius": 12
+      "notes": "1892 native engraved impression with engraved eye, cheek and crescent detail.",
+      "height": 1780.847922200312,
+      "ink_width": 1808.2028595153126,
+      "y_min": 9.513085821897262,
+      "bearings": [
+        61.37267856891348,
+        0
+      ]
     },
     "": {
-      "file": "reference/boston-271.jp2",
+      "file": "reference/msj-1892-p473.jp2",
       "box": [
-        2414,
-        1795,
-        2544,
-        1920
+        2208,
+        3318,
+        2346,
+        3462
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
-      ],
-      "threshold": 225,
-      "frame_threshold": 225,
-      "blur": 0.3,
-      "component_min_area": 2,
+      "threshold": 121,
+      "frame_threshold": 147,
+      "blur": 0.21,
+      "component_min_area": 3,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Native crop visually reviewed. Catalogue labels excluded; extremities measured with four-pixel clearance. Retain faint face and script details after local paper correction.",
+      "alphamax": 0.85,
+      "tolerance": 0.19,
+      "advance_width": 1843,
       "multitone": {
         "thresholds": {
-          "primary": 155,
-          "secondary": 200,
-          "tertiary": 225
+          "primary": 89,
+          "secondary": 124,
+          "tertiary": 147
         },
-        "notes": "Three disjoint vector regions follow observed ink strengths; no new strokes."
+        "notes": "Three ink levels registered within the earlier foundry engraving."
       },
-      "paper_normalization_radius": 12
+      "notes": "1892 native engraved impression with engraved eye, cheek and crescent detail.",
+      "height": 1815.2041512120625,
+      "ink_width": 1736.331780342982,
+      "y_min": -5.466798055732362,
+      "bearings": [
+        48.334092245038335,
+        0
+      ]
     },
     "": {
       "file": "reference/boston-271.jp2",
@@ -12128,36 +12151,37 @@
       }
     },
     "": {
-      "file": "reference/boston-271.jp2",
+      "file": "reference/msj-1892-p473.jp2",
       "box": [
-        1821,
-        2021,
-        1951,
-        2157
+        1686,
+        3715,
+        1831,
+        3877
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
-      ],
-      "threshold": 175,
-      "frame_threshold": 195,
-      "blur": 0.3,
-      "component_min_area": 2,
+      "threshold": 116,
+      "frame_threshold": 142,
+      "blur": 0.21,
+      "component_min_area": 3,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Native crop visually reviewed. Catalogue labels excluded; extremities measured with four-pixel clearance.",
+      "alphamax": 0.85,
+      "tolerance": 0.19,
+      "advance_width": 1747,
       "multitone": {
         "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 195
+          "primary": 84,
+          "secondary": 119,
+          "tertiary": 142
         },
-        "notes": "Three disjoint vector regions follow observed ink strengths; no new strokes."
-      }
+        "notes": "Three ink levels registered within the earlier foundry engraving."
+      },
+      "notes": "1892 native engraved impression with engraved eye, cheek and crescent detail.",
+      "height": 1795.0844815226799,
+      "ink_width": 1631.3209222671308,
+      "y_min": 10.661600026638496,
+      "bearings": [
+        57.02516146979832,
+        0
+      ]
     },
     "": {
       "file": "reference/boston-271.jp2",
@@ -13798,37 +13822,40 @@
       "paper_normalization_radius": 12
     },
     "": {
-      "file": "reference/boston-272.jp2",
       "box": [
-        2256,
-        715,
-        2672,
-        984
+        1546,
+        3496,
+        2253,
+        3916
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "rotation": 0,
+      "erase": [],
+      "height": 1124.1768858282871,
+      "y_min": 334.62603262436437,
+      "center_vertical": false,
       "bearings": [
-        64,
-        64
+        63.66404287484214,
+        0
       ],
-      "threshold": 210,
-      "frame_threshold": 225,
-      "blur": 0.3,
-      "component_min_area": 2,
+      "blur": 0.24,
+      "threshold": 129,
+      "component_min_area": 4,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Native crop visually reviewed. Catalogue labels excluded; extremities measured with four-pixel clearance.",
+      "alphamax": 0.88,
+      "tolerance": 0.27,
+      "frame_threshold": 197,
       "multitone": {
         "thresholds": {
-          "primary": 155,
-          "secondary": 200,
-          "tertiary": 225
+          "primary": 72,
+          "secondary": 128,
+          "tertiary": 197
         },
-        "notes": "Three disjoint vector regions follow observed ink strengths; no new strokes."
+        "separation": "native-mask-bands"
       },
-      "paper_normalization_radius": 12
+      "file": "reference/atf-collective-1896-part31-page004.jpg",
+      "advance_width": 1928,
+      "ink_width": 1801.5854013088097,
+      "center": false
     },
     "": {
       "file": "reference/boston-272.jp2",

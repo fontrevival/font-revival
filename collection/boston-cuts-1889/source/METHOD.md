@@ -220,3 +220,9 @@ They preserve the established codepoints and advances. The inventory records
 each earlier Boston impression and describes its sharper Lindsay witness.
 
 The separate 1892 plate preserves the round head and its short, straight-sided stem. The 1889 mark is smaller and its stem blends into the edge of the round head. The earlier advance and vertical placement are kept.
+
+The ATF impressions retain the earlier cast proportions and advance widths. The revision record preserves both native sources, traced frame measurements and the replaced recipes.
+
+Nine lunar faces and profiles use MacKellar’s 1892 native plate, which retains inner crescent contours, forehead lines, iris detail and cheek hatching absent in several later printings. The complete 1896 lunar series and the numbers and recipes previously credited to Boston are registered in mackellar-lunar-witnesses.json. Original Boston IDs and advances remain in use.
+
+The matched original impressions preserve the cast proportions and advance widths. The revision record identifies the 1878 or 1896 printing used for each trace, the later catalogue witnesses, traced frame measurements and the replaced recipes.
