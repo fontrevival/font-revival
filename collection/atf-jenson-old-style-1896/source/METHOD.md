@@ -1,0 +1,3 @@
+# Jenson Old Style source preparation
+
+Use the original ATF Collective regular Jenson type plates. Each source pointer records the printed page and raw image hash. The larger Pacific p332 K and A belong to the same named 36-point range. Desk Book p126 offers the 12-point cut as Poster Jenson, with a standalone Q in INADEQUACY. Six uppercase comparisons with Collective regular 12-point p404 retain the same letter proportions and serif positions with visibly lighter inking. The native typeframe sizes remain a single scalable family. Fine paper specks are removed and small Z, z and 9 receive light ink-spread compensation. Original letter spacing and orthography vary across the historic printed settings.
