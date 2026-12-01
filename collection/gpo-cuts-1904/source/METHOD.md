@@ -576,3 +576,5 @@ are retained in celtic-card-frame-review.json and its review proof.
 Selected matching Bruce1828 impressions improve engraving detail. The exact native crop rectangles, previous and selected witnesses, thresholds and reasons are retained in bruce1828-quality-revisions.json. The glyph overrides preserve each stable ID, codepoint and advance, including all tone regions where applicable. Previous sources remain in reference/. No absent content is reconstructed.
 
 The compact font outlines for Capitol Nos. 29, 31 and 32 are bound to the current aligned masters. Nos. 29 and 32 use the documented coverage-screen method to preserve faint borders and apparent shading; this screening is a modern font-format interpretation. No. 31 uses ordinary binary reduction. `capitol-font-format-review.json` and `specimens/capitol-format-review.pdf` record the comparisons at 48, 96, 192 and 384 pixels. Full-detail master and SVG drawings, identifiers and advances are preserved.
+
+The ATF impressions retain the earlier cast proportions and advance widths. The revision record preserves both native sources, traced frame measurements and the replaced recipes.

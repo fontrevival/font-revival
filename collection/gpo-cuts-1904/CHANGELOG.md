@@ -1,5 +1,9 @@
 # Changes
 
+## 1.003
+
+- Restore detail in 6 cuts from the ATF Collective Specimen's illustrated plates. Keep their assigned characters and original catalogue citations.
+
 ## 1.002
 
 - Use clearer John Ryan Foundry impressions for 1 matching cut. The source inventory links both catalogue impressions.
