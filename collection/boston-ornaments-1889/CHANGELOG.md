@@ -1,5 +1,14 @@
 # Changes
 
+## 1.008
+
+- Restore stronger solid outlines for nine Floriated Border pieces from ATF folio 672.
+- Keep the Boston specimen’s three-tone layers and all existing stock encodings.
+
+## 1.007
+
+- Use the clearer ATF Collective impressions of the ringed dot and circular star.
+
 ## 1.006
 
 - Restore the open center and connecting hairlines of Fancy Dash No. 73 from Ryan's 1894 Fancy Dash No. 126, retaining U+E259, its placement and advance.
