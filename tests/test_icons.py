@@ -224,6 +224,17 @@ class IconWorkflowTests(unittest.TestCase):
         revival.build_family(self.family)
         revival.validate_family(self.family)
 
+    def test_full_font_gallery_uses_downloadable_svg_geometry(self):
+        metadata = revival.metadata(self.family)
+        icon = metadata['icons'][0]
+        svg = self.family / 'svg' / (icon['id'] + '.svg')
+        svg.write_text(svg.read_text().replace(' d="', ' d="M0 0Z', 1))
+        with revival.load_source(self.family, metadata) as font:
+            records = revival.gallery_icon_records(self.family, metadata, font)
+            font_records = revival.icon_records(metadata, font)
+        self.assertEqual(records[0]['path'], 'M0 0Z' + font_records[0]['path'])
+        self.assertEqual(records[0]['advance_width'], font_records[0]['advance_width'])
+
     def test_encoded_delivery_preserves_full_tonal_gallery_artwork(self):
         m = revival.metadata(self.family) | {'font_export_glyphs': 'encoded'}
         master = revival.load_source(self.family, m)

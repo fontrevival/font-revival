@@ -819,11 +819,12 @@ def icon_records(m, font):
 
 
 def gallery_icon_records(path, m, font):
-    """Read full-detail generated vectors when delivery fonts omit tone layers."""
-    if m.get('font_export_glyphs') != 'encoded':
-        return icon_records(m, font)
+    """Display the paths from the downloadable SVGs in their registered font frames."""
     records = []
+    mapping = font.getBestCmap()
     for icon in m['icons']:
+        if mapping.get(int(icon['codepoint'], 16)) != icon['glyph']:
+            raise ValueError(f'{icon["id"]}: icon mapping differs from its font.')
         root = ET.parse(path / 'svg' / (icon['id'] + '.svg')).getroot()
         drawing = root.find('{http://www.w3.org/2000/svg}path').attrib['d']
         advance = font['hmtx'][icon['glyph']][0]
