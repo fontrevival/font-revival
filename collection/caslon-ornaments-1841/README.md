@@ -4,7 +4,7 @@ Ornamental rules, reusable floral components, border repeats, corners, emblems a
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**706 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**706 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/CaslonOrnaments1841-Regular.otf) · [TTF](fonts/CaslonOrnaments1841-Regular.ttf) · [WOFF2](web/CaslonOrnaments1841-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -165,6 +165,7 @@ The fonts and editable font source data are available under your choice of the [
 - [Specimen of printing types, H. Caslon (1841), unpaginated PDF page 248, archive leaf 247](https://archive.org/details/bub_gb_LVsJAAAAQAAJ/page/n247/mode/1up) — 1841 British publication, public domain by age. The Internet Archive record marks the historical work with Public Domain Mark 1.0. [Rights basis](https://archive.org/details/bub_gb_LVsJAAAAQAAJ).
 - [Specimen of printing types, H. Caslon (1841), unpaginated PDF page 273, archive leaf 272](https://archive.org/details/bub_gb_LVsJAAAAQAAJ/page/n272/mode/1up) — 1841 British publication, public domain by age. The Internet Archive record marks the historical work with Public Domain Mark 1.0. [Rights basis](https://archive.org/details/bub_gb_LVsJAAAAQAAJ).
 - [Specimen of printing types, H. Caslon (1841), unpaginated PDF page 313, archive leaf 312](https://archive.org/details/bub_gb_LVsJAAAAQAAJ/page/n312/mode/1up) — 1841 British publication, public domain by age. The Internet Archive record marks the historical work with Public Domain Mark 1.0. [Rights basis](https://archive.org/details/bub_gb_LVsJAAAAQAAJ).
+- [ATF Collective Specimen Book, printed p. 713, part 31 PDF page 2](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-31-cuts-and-logotypes-publicdomain.pdf#page=2) — Original United States plate published in 1895/6, public domain. CircuitousRoot scan from the Garland facsimile. The original historical page is retained. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and
@@ -186,5 +187,5 @@ The sprites span numbered SVG files in `web/`. Each icon’s manifest entry and 
 
 Download every part and extract them into the same folder.
 
-- [ZIP part 1](downloads/caslon-ornaments-1841-web.zip) — 88.6 MB
+- [ZIP part 1](downloads/caslon-ornaments-1841-web.zip) — 88.8 MB
 - [ZIP part 2](downloads/caslon-ornaments-1841-web-2.zip) — 3.0 MB

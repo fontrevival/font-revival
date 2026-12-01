@@ -1,3 +1,10 @@
+# Changes
+
+## 1.001
+
+- Restore caslon-1841-p328-masonic-r2c2-emblem from ATF 1896 p. 713, No. 260.
+- Restore caslon-1841-p328-masonic-r1c4-emblem from ATF 1896 p. 713, No. 262.
+
 # Changelog
 
 ## 1.000
