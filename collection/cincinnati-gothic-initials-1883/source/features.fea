@@ -1,0 +1,8 @@
+feature ss01 {
+    featureNames { name "Ornamented initials"; };
+    sub [A B C D E F G H I J K L M N O P Q R S T U V W X Y Z] by [A.ornament B.ornament C.ornament D.ornament E.ornament F.ornament G.ornament H.ornament I.ornament J.ornament K.ornament L.ornament M.ornament N.ornament O.ornament P.ornament Q.ornament R.ornament S.ornament T.ornament U.ornament V.ornament W.ornament X.ornament Y.ornament Z.ornament];
+} ss01;
+feature ss02 {
+    featureNames { name "Second-ink blocks"; };
+    sub [A B C D E F G H I J K L M N O P Q R S T U V W X Y Z] by [A.tint B.tint C.tint D.tint E.tint F.tint G.tint H.tint I.tint J.tint K.tint L.tint M.tint N.tint O.tint P.tint Q.tint R.tint S.tint T.tint U.tint V.tint W.tint X.tint Y.tint Z.tint];
+} ss02;

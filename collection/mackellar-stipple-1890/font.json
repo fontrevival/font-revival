@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "mackellar-stipple-1890",
+  "name": "Stipple 1890",
+  "style": "Regular",
+  "version": "1.000",
+  "year": 1890,
+  "postscript_name": "Stipple1890-Regular",
+  "designer": "Herman Ihlenburg",
+  "foundry": "MacKellar, Smiths & Jordan, Philadelphia",
+  "description": "Heavy Gothic display capitals and figures in fine stippling with jagged upper and lower edges.",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "sample_text": "STIPPLE 1890",
+  "observed": "The complete capital alphabet and ten figures are directly visible on the original patent plate. The matching historical face is shown in the 1892 specimen on page 339 and the 1896 Collective on page 488.",
+  "reconstructed": "Directly measured native cell boundaries, common baseline registration and a digital word space. Lowercase input uses the observed capitals.",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789",
+  "character_style": "capitals-only",
+  "character_set_notes": "All 26 authentic capital letters and the ten observed figures. Lowercase input uses the capital designs.",
+  "sources": [
+    {
+      "title": "US Design Patent D19660, issued February 18, 1890 to Herman Ihlenburg, native drawing plate image",
+      "file": "reference/stipple-000.png",
+      "url": "https://patentimages.storage.googleapis.com/7f/f0/da/2dc03fb919908b/USD19660.pdf",
+      "sha256": "e7dda8d15ed34ecb81cf16375a366e9ac44c99de7ecd97e55ff72fab2b442ff9",
+      "rights": "United States design patent issued in the nineteenth century. Public domain by age and as a federal patent record.",
+      "rights_url": "https://patentimages.storage.googleapis.com/7f/f0/da/2dc03fb919908b/USD19660.pdf"
+    },
+    {
+      "title": "US Design Patent D19660, issued February 18, 1890 to Herman Ihlenburg, full patent",
+      "file": "reference/d19660-original.pdf",
+      "url": "https://patentimages.storage.googleapis.com/7f/f0/da/2dc03fb919908b/USD19660.pdf",
+      "sha256": "4af26e0f1f4a23c97738b1bd098e22a8e2aef4051055fe35525bdeddf6855af6",
+      "rights": "United States design patent issued in the nineteenth century. Public domain by age and as a federal patent record.",
+      "rights_url": "https://patentimages.storage.googleapis.com/7f/f0/da/2dc03fb919908b/USD19660.pdf"
+    }
+  ],
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Potrace 1.16",
+      "Pillow",
+      "fontTools"
+    ],
+    "notes": "Each authentic glyph is isolated from the native patent raster."
+  }
+}

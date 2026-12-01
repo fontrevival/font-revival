@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "french-clarendon-1894",
+  "name": "French Clarendon 1894",
+  "style": "Regular",
+  "version": "1.000",
+  "postscript_name": "FrenchClarendon1894-Regular",
+  "year": 1894,
+  "designer": "Uncredited in the consulted specimens",
+  "foundry": "John Ryan Foundry, specimen seller; also shown by American Type Founders, branch B4",
+  "description": "Reversed-contrast slab serif with thin uprights, heavy horizontal serifs and compact lining figures.",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "sample_text": "Picturesque Novels and Latest Poems",
+  "character_style": "mixed-case",
+  "observed": "Both full Latin cases and all ten figures come from the named original French Clarendon. Ryan’s 1894 pages establish the family. The 1896 ATF source supplies the original lowercase q in Picturesque, and the GPO 1904 source supplies j and x.",
+  "reconstructed": "New digital spacing and compatible optical-body registration.",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,’",
+  "character_set_notes": "Complete Latin capitals and lowercase, decimal figures, space and the directly observed punctuation listed below.",
+  "sources": [
+    {
+      "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), French Clarendon, printed p. 195, archive leaf 201",
+      "url": "https://archive.org/details/lateststandardfa00ryan/page/n201/mode/1up",
+      "file": "reference/ryan-1894-french-clarendon-p195.jp2",
+      "rights_url": "https://archive.org/metadata/lateststandardfa00ryan",
+      "rights": "Original United States publication in the public domain by age; native scan retained."
+    },
+    {
+      "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), French Clarendon, printed p. 196, archive leaf 202",
+      "url": "https://archive.org/details/lateststandardfa00ryan/page/n202/mode/1up",
+      "file": "reference/ryan-1894-french-clarendon-p196.jp2",
+      "rights_url": "https://archive.org/metadata/lateststandardfa00ryan",
+      "rights": "Original United States publication in the public domain by age; native scan retained."
+    },
+    {
+      "title": "American Type Founders Collective Specimen (1896), French Clarendon No. 40, printed p. 190, part 12 PDF leaf 4",
+      "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-12-publicdomain.pdf",
+      "file": "reference/atf-1896-french-clarendon-p190.jpg",
+      "rights_url": "https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/",
+      "rights": "Original United States publication in the public domain by age; native scan retained."
+    },
+    {
+      "title": "Government Printing Office Specimens of Job Room Type (1904), French Clarendon, printed p. 128, archive leaf 144",
+      "url": "https://archive.org/details/123459_1904/page/n144/mode/1up",
+      "file": "reference/gpo-1904-french-clarendon-p128.jp2",
+      "rights_url": "https://archive.org/metadata/123459_1904",
+      "rights": "Original United States publication in the public domain by age; native scan retained."
+    }
+  ],
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Potrace 1.16",
+      "Pillow 12.3.0",
+      "fontTools 4.64.0"
+    ],
+    "notes": "One scalable regular cut. Original named sizes and native photos accompany the per-glyph recipe."
+  }
+}

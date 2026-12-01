@@ -1,0 +1,3 @@
+# French Old Style No. 2 source preparation
+
+The native printed p. 113 contains a complete capital row and figure line beside repeated original writing. Each lowercase outline follows a witnessed word in that historically numbered Roman. The complete uppercase stock and all lowercase except x come from p. 113. The original 10-point x in extend on ATF New York 1897 p. 110 matches their weight. Central/Boston 1892 preserves the earlier 72-point witness. The recipe preserves separate word locations and the scale of each native crop. One scalable font brings together the representative and supplementary impressions.
