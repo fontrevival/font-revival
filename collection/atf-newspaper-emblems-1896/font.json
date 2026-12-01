@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "kind": "icons",
+  "id": "atf-newspaper-emblems-1896",
+  "name": "ATF Newspaper Emblems 1896",
+  "version": "1.000",
+  "style": "Regular",
+  "postscript_name": "ATFNewspaperEmblems1896-Regular",
+  "year": 1896,
+  "designer": "Historical engravers where identified",
+  "foundry": "American Type Founders Company",
+  "description": "Two independently engraved motifs from the historic Newspaper Cuts plate.",
+  "observed": "A circular face with looped rays and an arrangement of fraternal tools among sprays.",
+  "reconstructed": "Native ink is isolated with measured masks and traced with original proportions. Separate bands retain light engraving details.",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "sample_text": " ",
+  "sources": [
+    {
+      "title": "ATF Collective Specimen Book, printed p. 713, part 31 PDF page 2",
+      "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-31-cuts-and-logotypes-publicdomain.pdf#page=2",
+      "rights_url": "https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html",
+      "rights": "Original United States plate published in 1895/6, public domain. CircuitousRoot scan from the Garland facsimile. The original historical page is retained.",
+      "file": "reference/atf-collective-1896-part31-page002.jpg",
+      "printed_page": 713,
+      "pdf_part": 31,
+      "pdf_page": 2,
+      "sha256": "b95d99f7bb726f27b68167897a6bc6ddbb4acf94ddf6eaa33bc452c0f8367ec3",
+      "pixels": [
+        5096,
+        7019
+      ],
+      "provider_pdf_sha256": "526f5e9f898a22247e59f4c4a1ed3916c61b69a1e0a3dcf92f7e6aab6cf505c5"
+    }
+  ],
+  "icons": [
+    {
+      "id": "atf-1896-p713-newspaper-238",
+      "name": "Sun face with short loop-shaped rays",
+      "specimen_number": "238",
+      "printed_page": 713,
+      "pdf_page": 2,
+      "source_index": 0,
+      "source_label": "ATF Collective Specimen, part 31, printed p. 713, Newspaper Cuts No. 238",
+      "tags": [
+        "newspaper cuts",
+        "sun",
+        "emblem"
+      ],
+      "codepoint": "E000",
+      "glyph": "uniE000",
+      "recommended_min_px": 112,
+      "multitone_layers": [
+        {
+          "glyph": "uniE000.primary",
+          "role": "primary",
+          "opacity": 1
+        },
+        {
+          "glyph": "uniE000.secondary",
+          "role": "secondary",
+          "opacity": 0.55
+        },
+        {
+          "glyph": "uniE000.tertiary",
+          "role": "tertiary",
+          "opacity": 0.25
+        }
+      ]
+    },
+    {
+      "id": "atf-1896-p713-newspaper-406",
+      "name": "Fraternal tools with a triangular frame and foliage",
+      "specimen_number": "406",
+      "printed_page": 713,
+      "pdf_page": 2,
+      "source_index": 0,
+      "source_label": "ATF Collective Specimen, part 31, printed p. 713, Newspaper Cuts No. 406",
+      "tags": [
+        "newspaper cuts",
+        "compasses",
+        "foliage",
+        "fraternal emblem"
+      ],
+      "codepoint": "E001",
+      "glyph": "uniE001",
+      "recommended_min_px": 136,
+      "multitone_layers": [
+        {
+          "glyph": "uniE001.primary",
+          "role": "primary",
+          "opacity": 1
+        },
+        {
+          "glyph": "uniE001.secondary",
+          "role": "secondary",
+          "opacity": 0.55
+        },
+        {
+          "glyph": "uniE001.tertiary",
+          "role": "tertiary",
+          "opacity": 0.25
+        }
+      ]
+    }
+  ],
+  "font_export_glyphs": "encoded",
+  "compact_svg_paths": true,
+  "proof_source_image": {
+    "max_pixels": 800,
+    "jpeg_quality": 93
+  },
+  "proof_tone_image": {
+    "max_pixels": 490,
+    "jpeg_quality": 93
+  },
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Potrace 1.16",
+      "FontTools",
+      "Pillow"
+    ],
+    "notes": "The native page JPEG was extracted intact from the supplied historical PDF."
+  }
+}
