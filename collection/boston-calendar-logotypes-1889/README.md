@@ -4,7 +4,7 @@ Boxed dates, weekday abbreviations and blank cells from the Boston Type Foundry�
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**116 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**116 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/BostonCalendarLogotypes1889-Regular.otf) · [TTF](fonts/BostonCalendarLogotypes1889-Regular.ttf) · [WOFF2](web/BostonCalendarLogotypes1889-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -100,13 +100,14 @@ The fonts and editable font source data are available under your choice of the [
 
 **Designer:** Boston Type Foundry
 
-**Observed:** Three complete date designs with seven weekday abbreviations for each. The 1897 ATF specimen supplies eight exact matching date impressions where the 1889 settings leave gaps. The source inventory records the fourth, smaller case with the same condensed numeral design.
+**Observed:** Three complete date designs with seven weekday abbreviations for each. The 1897 ATF specimen supplies matching dates where the 1889 settings leave gaps. The 1896 collective specimen provides clearer impressions of broad-case dates 20, 21, 22 and 24. The fourth case uses the same condensed numeral design.
 
 **Interpreted or new:** Rectangular rules were squared to a common measured width within each historical case. Native outlines and spacing define the numerals and weekday labels.
 
 - [Boston Type Foundry specimen (1889), printed p. 256, archive leaf 264](https://archive.org/details/specimenbookfrom00unse/page/n264/mode/1up) — 1889 United States publication, public domain by age. Original Library of Congress copy in the Internet Archive. [Rights basis](https://archive.org/metadata/specimenbookfrom00unse).
 - [ATF Handy Specimen Book (1897), printed p. 414, archive leaf 433](https://archive.org/details/cu31924014559730/page/n433/mode/1up) — 1897 United States publication, public domain by age. Original Cornell University Library copy in the Internet Archive. [Rights basis](https://archive.org/metadata/cu31924014559730).
 - [ATF Handy Specimen Book (1897), printed p. 415, archive leaf 434](https://archive.org/details/cu31924014559730/page/n434/mode/1up) — 1897 United States publication, public domain by age. Original Cornell University Library copy in the Internet Archive. [Rights basis](https://archive.org/metadata/cu31924014559730).
+- [American Type Founders Company, Specimens of Type (Philadelphia, 1896), Perpetual Calendar Logotypes, printed p. 595, historical part 27, PDF page 2.](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-27-logotype-calendars-publicdomain.pdf#page=2) — United States publication of 1896, public domain by age. Native page in the Garland facsimile digitized by CircuitousRoot. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

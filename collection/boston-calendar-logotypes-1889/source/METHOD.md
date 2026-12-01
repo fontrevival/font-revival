@@ -17,3 +17,5 @@ Run source/reproduce_calendar.py from the repository root with the
 family directory and Potrace 1.16. The source sheet locators and text
 boxes in tracing.json support a repeatable outline rebuild. The editable
 font master drives the normal build.
+
+The 1896 collective specimen on p. 595 prints all four historical cases. Four broad dates use its clearer impressions. The rules remain at the original digital body dimensions. The source register identifies each date in the four illustrated months, the impressions used and their native coordinates. Run source/prepare_perpetual_cells.py to recreate the four levelled witnesses before tracing.
