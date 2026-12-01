@@ -1,5 +1,10 @@
 # Changes
 
+## 1.003
+
+- Identify the Artistic floral divider as an eight-armed pinwheel.
+- Record the matched ATF Artistic No. 2, Aesthetic No. 2 and Moxon impressions.
+
 ## 1.002
 
 - Revive the detached Madisonian dash from the script settings on printed p. 81.
