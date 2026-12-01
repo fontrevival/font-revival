@@ -1,0 +1,9 @@
+languagesystem DFLT dflt;
+languagesystem latn dflt;
+feature ss01 {
+    featureNames { name "Alternate card indicators"; };
+    sub one by one.alternate;
+    sub J by J.alternate;
+    sub spade by spade.alternate;
+    sub club by club.alternate;
+} ss01;

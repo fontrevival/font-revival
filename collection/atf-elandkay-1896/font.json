@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "atf-elandkay-1896",
+  "name": "ATF Elandkay 1896",
+  "postscript_name": "ATFElandkay1896-Regular",
+  "version": "1.000",
+  "style": "Regular",
+  "year": 1896,
+  "designer": "Uncredited in the specimen",
+  "foundry": "Dickinson Type Foundry, Boston, shown by American Type Founders Company",
+  "description": "Dickinson’s unusual baseline-aligned capitals with gently flared terminals, a wavy H crossbar and open geometric forms.",
+  "observed": "Complete capitals and original ten figures, dollar and pound. Clear matching Pacific, New York and Desk Book impressions supplement the original numbered Collective layout.",
+  "reconstructed": "Digital letter spacing, space and generalized cap alignment.",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "sources": [
+    {
+      "title": "ATF Collective Specimen Book, Elandkay Series, printed p. 304",
+      "file": "reference/atf-1896-collective-p304.jpg",
+      "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-16-publicdomain.pdf#page=16",
+      "rights_url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-16-publicdomain.pdf#page=16",
+      "rights": "Original United States specimen from 1896–1898, public domain by age."
+    },
+    {
+      "title": "ATF Pacific Coast Blue Book, Elandkay, printed p. 357",
+      "file": "reference/atf-pacific-1896-leaf-361.jp2",
+      "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n361/mode/1up",
+      "rights_url": "https://archive.org/details/pacificcoastblue00amerrich",
+      "rights": "Original United States specimen from 1896–1898, public domain by age."
+    },
+    {
+      "title": "ATF Specimens of Printing Types (New York), Elandkay, printed p. 262",
+      "file": "reference/atf-new-york-1897-leaf-314.jp2",
+      "url": "https://archive.org/details/specimensofprint00amerrich/page/n314/mode/1up",
+      "rights_url": "https://archive.org/details/specimensofprint00amerrich",
+      "rights": "Original United States specimen from 1896–1898, public domain by age."
+    },
+    {
+      "title": "ATF Desk Book of Specimens of Type, New York Public Library copy (1898), Elandkay Series, printed p. 386",
+      "file": "reference/atf-desk-nypl-1898-leaf-399.jp2",
+      "url": "https://archive.org/details/ATF1898DeskBook/page/n399/mode/1up",
+      "rights_url": "https://archive.org/details/ATF1898DeskBook",
+      "rights": "Original United States specimen from 1896–1898, public domain by age."
+    }
+  ],
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789$£",
+  "character_style": "capitals-only",
+  "character_set_notes": "Original complete uppercase design, lining figures and witnessed currency marks.",
+  "sample_text": "HOMEWARD BOUND",
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Potrace 1.16",
+      "FontTools",
+      "Pillow"
+    ],
+    "notes": "Uses matched numbered stock from four contemporary specimen books. Exact primary and supplemental glyph crops are registered."
+  }
+}

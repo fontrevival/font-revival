@@ -1,0 +1,12 @@
+languagesystem DFLT dflt;
+languagesystem hebr dflt;
+feature ss01 {
+  sub uni05D0 by uniFB21;
+  sub uni05D4 by uniFB23;
+  sub uni05DC by uniFB25;
+  sub uni05DD by uniFB26;
+  sub uni05EA by uniFB28;
+} ss01;
+feature dlig {
+  sub uni05D0 uni05DC by uniFB4F;
+} dlig;

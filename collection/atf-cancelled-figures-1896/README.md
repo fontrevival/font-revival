@@ -1,0 +1,45 @@
+# ATF Cancelled Figures 1896
+
+Sloping tabular numerals with a narrow cancellation stroke drawn through each figure.
+
+![ATF Cancelled Figures 1896 specimen](specimens/preview.png)
+
+**1896 · Regular · Version 1.000 · 12 characters · MIT or SIL OFL 1.1**
+
+[OTF](fonts/ATFCancelledFigures1896-Regular.otf) · [TTF](fonts/ATFCancelledFigures1896-Regular.ttf) · [WOFF2](web/ATFCancelledFigures1896-Regular.woff2) · [PDF specimen](specimens/specimen.pdf) · [Changes](CHANGELOG.md)
+
+## Use
+
+Install either desktop format. For websites, copy `web/`, include `font.css`,
+and use `font-family: "ATF Cancelled Figures 1896"`. Designed for display sizes.
+
+## Design
+
+**Designer:** Uncredited in the specimen
+
+**Foundry:** American Type Founders Company, branch designation B4
+
+**Observed:** All ten original printed figures with cancellation strokes. The consecutive 11-point row supplies the outlines.
+
+**Reconstructed:** Digital spacing, equal advance cells and alternate assignments.
+
+## Sources
+
+1. [American Type Founders Collective Specimen (1896), Cancelled Figures, printed p. 582](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-24-mail-list-super-sub-fractions-publicdomain.pdf) — Original American Type Founders specimen published in the United States in 1896, public domain by age. [Rights basis](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-24-mail-list-super-sub-fractions-publicdomain.pdf).
+
+Source images are in `reference/`; the source record is [font.json](font.json).
+Historical reference material retains the rights status recorded there.
+Copyright (c) 2026 Harold Lehmann. The fonts and editable font source data are available under your choice of the [MIT License](LICENSE) or [SIL Open Font License 1.1](OFL.txt) (`MIT OR OFL-1.1`), with no Reserved Font Names. See [font licensing](FONT-LICENSES.txt) for the scope and notices. Other original project files, including standalone artwork, code and documentation, use MIT.
+
+## Build or improve
+
+From the repository root:
+
+```sh
+python scripts/fontrevival.py build atf-cancelled-figures-1896
+python scripts/fontrevival.py check atf-cancelled-figures-1896
+```
+
+Edit `source/font.ttx` or export an individual glyph with
+`python scripts/fontrevival.py glyph atf-cancelled-figures-1896 j`.
+Follow the shared [revival workflow](../../docs/WORKFLOW.md) for additions and revisions.
