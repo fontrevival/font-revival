@@ -3,7 +3,7 @@
   "kind": "icons",
   "id": "atf-commercial-logotypes-1896",
   "name": "ATF Commercial Logotypes 1896",
-  "version": "1.000",
+  "version": "1.001",
   "style": "Regular",
   "postscript_name": "ATFCommercialLogotypes1896-Regular",
   "year": 1896,
@@ -14,7 +14,7 @@
   "reconstructed": "Native ink is isolated with measured masks and traced with original proportions. Separate bands retain light engraving details.",
   "license": "MIT OR OFL-1.1",
   "copyright": "Copyright (c) 2026 Harold Lehmann",
-  "sample_text": "                        ",
+  "sample_text": "                          ",
   "sources": [
     {
       "title": "ATF Collective Specimen Book, printed p. 732, part 31 PDF page 5",
@@ -898,6 +898,74 @@
         },
         {
           "glyph": "uniE01B.tertiary",
+          "role": "tertiary",
+          "opacity": 0.25
+        }
+      ]
+    },
+    {
+      "id": "atf-1896-p732-commercial-logotype-502",
+      "name": "189 date prefix with an upright terminal on the 8",
+      "specimen_number": "502",
+      "printed_page": 732,
+      "pdf_page": 5,
+      "source_index": 0,
+      "source_label": "ATF Collective Specimen, part 31, printed p. 732, Commercial Logotypes No. 502",
+      "tags": [
+        "commercial logotypes",
+        "engraved script",
+        "date prefix"
+      ],
+      "codepoint": "E01C",
+      "glyph": "uniE01C",
+      "recommended_min_px": 99,
+      "multitone_layers": [
+        {
+          "glyph": "uniE01C.primary",
+          "role": "primary",
+          "opacity": 1
+        },
+        {
+          "glyph": "uniE01C.secondary",
+          "role": "secondary",
+          "opacity": 0.55
+        },
+        {
+          "glyph": "uniE01C.tertiary",
+          "role": "tertiary",
+          "opacity": 0.25
+        }
+      ]
+    },
+    {
+      "id": "atf-1896-p732-commercial-logotype-573",
+      "name": "or bearer",
+      "specimen_number": "573",
+      "printed_page": 732,
+      "pdf_page": 5,
+      "source_index": 0,
+      "source_label": "ATF Collective Specimen, part 31, printed p. 732, Commercial Logotypes No. 573",
+      "tags": [
+        "commercial logotypes",
+        "ledger phrase",
+        "engraved script"
+      ],
+      "codepoint": "E01D",
+      "glyph": "uniE01D",
+      "recommended_min_px": 100,
+      "multitone_layers": [
+        {
+          "glyph": "uniE01D.primary",
+          "role": "primary",
+          "opacity": 1
+        },
+        {
+          "glyph": "uniE01D.secondary",
+          "role": "secondary",
+          "opacity": 0.55
+        },
+        {
+          "glyph": "uniE01D.tertiary",
           "role": "tertiary",
           "opacity": 0.25
         }
