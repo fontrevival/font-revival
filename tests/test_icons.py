@@ -133,6 +133,34 @@ class IconWorkflowTests(unittest.TestCase):
         self.assertEqual(expected, revival.icon_records(m, master))
         self.assertEqual(0, len(master['CFF '].cff.topDictIndex[0].GlobalSubrs))
 
+    def test_oversize_cff_is_split_automatically_on_delivery(self):
+        from fontTools.pens.recordingPen import RecordingPen
+        family = REPO / 'collection/nero-1888'
+        m = revival.metadata(family)
+        with revival.load_source(family, m) as master:
+            self.assertIs(master, revival.font_delivery_master(master, m))
+            top = master['CFF '].cff.topDictIndex[0]
+            glyph = master.getBestCmap()[ord('A')]
+            large = top.CharStrings[glyph]
+            program = [0, 0, 'rmoveto'] + [123, 123, 'rlineto', -123, -123, 'rlineto'] * 7000 + ['endchar']
+            large.setProgram(program)
+            self.assertTrue(revival.oversized_cff_program(master))
+            self.assertIs(large.program, program)
+            self.assertIsNone(large.bytecode)
+            delivery = revival.font_delivery_master(master, m)
+            self.assertEqual(0, len(top.GlobalSubrs))
+            self.assertGreater(len(delivery['CFF '].cff.topDictIndex[0].GlobalSubrs), 1)
+            stream = io.BytesIO()
+            delivery.save(stream)
+            stream.seek(0)
+            with TTFont(stream, recalcTimestamp=False) as reopened:
+                self.assertFalse(revival.oversized_cff_program(reopened))
+                self.assertEqual(master['hmtx'].metrics, reopened['hmtx'].metrics)
+                original, exported = RecordingPen(), RecordingPen()
+                master.getGlyphSet()[glyph].draw(original)
+                reopened.getGlyphSet()[glyph].draw(exported)
+                self.assertEqual(original.value, exported.value)
+
     def test_release_files_exclude_python_runtime_caches(self):
         cache = self.family / 'source/__pycache__/prepare.cpython-312.pyc'
         cache.parent.mkdir(exist_ok=True)

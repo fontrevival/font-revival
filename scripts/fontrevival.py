@@ -50,6 +50,7 @@ PAPER, INK, ACCENT = "#f4f0e7", "#24251f", "#a5422c"
 # downloadable fonts compatible with those renderers, not just the file format.
 MAX_RENDERER_POINTS = 32767
 MAX_TRUETYPE_POINTS = MAX_RENDERER_POINTS - 4  # Metrics use four phantom points.
+MAX_CFF_PROGRAM_BYTES = 65535
 SLUG = re.compile(r"[a-z][a-z0-9]*(?:-[a-z0-9]+)*\Z")
 
 
@@ -428,10 +429,25 @@ def cff_point_count(svg):
     return pen.points
 
 
+def oversized_cff_program(font):
+    """Check serialized CFF1 glyphs and subroutines without modifying the master."""
+    from itertools import chain
+    top = font['CFF '].cff.topDictIndex[0]
+    programs = chain((top.CharStrings[name] for name in font.getGlyphOrder()),
+                     top.GlobalSubrs, getattr(top.Private, 'Subrs', ()))
+    for program in programs:
+        if program.bytecode is None:
+            program = copy.copy(program)
+            program.compile()
+        if len(program.bytecode) > MAX_CFF_PROGRAM_BYTES:
+            return True
+    return False
+
+
 def split_cff_charstrings(font, max_bytes):
     """Losslessly split long, unhinted CFF programs into shallow subroutines."""
     from fontTools.misc.psCharStrings import T2CharString, calcSubrBias
-    if not 32 <= max_bytes <= 65535:
+    if not 32 <= max_bytes <= MAX_CFF_PROGRAM_BYTES:
         raise ValueError('CFF charstring chunk size must be between 32 and 65535 bytes.')
     top = font['CFF '].cff.topDictIndex[0]
     subrs = top.GlobalSubrs
@@ -494,7 +510,11 @@ def font_delivery_master(font, m, approximations=None, decompositions=None):
     """Prepare downloadable outlines while preserving the full artwork master."""
     encoded = m.get('font_export_glyphs') == 'encoded'
     if not encoded and not m.get('otf_uses_truetype_approximations') and not m.get('cff_charstring_chunk_bytes') and not decompositions:
-        return font
+        if not oversized_cff_program(font):
+            return font
+        exported = copy.deepcopy(font)
+        split_cff_charstrings(exported, 60000)
+        return exported
     from fontTools import subset
     exported = copy.deepcopy(font)
     # XML-loaded CFF masters acquire this list only when first compiled.
@@ -530,6 +550,8 @@ def font_delivery_master(font, m, approximations=None, decompositions=None):
         add_parts(exported, decompositions)
     if m.get('cff_charstring_chunk_bytes'):
         split_cff_charstrings(exported, m['cff_charstring_chunk_bytes'])
+    elif oversized_cff_program(exported):
+        split_cff_charstrings(exported, 60000)
     return exported
 
 
@@ -2153,14 +2175,8 @@ def validate_family(path):
                 raise ValueError(f"{file}: copyright holder metadata mismatch.")
             if "CFF " in font:
                 top = font["CFF "].cff.topDictIndex[0]
-                if m.get('cff_charstring_chunk_bytes'):
-                    programs = [top.CharStrings[n] for n in font.getGlyphOrder()]
-                    programs.extend(top.GlobalSubrs)
-                    programs.extend(getattr(top.Private, 'Subrs', []))
-                    for program in programs:
-                        program.compile()
-                        if len(program.bytecode) > 65535:
-                            raise ValueError(f'{file}: CFF drawing program exceeds 65,535 bytes.')
+                if oversized_cff_program(font):
+                    raise ValueError(f'{file}: CFF drawing program exceeds 65,535 bytes.')
                 if top.Notice != expected_notice or top.Copyright != COPYRIGHT_NOTICE:
                     raise ValueError(f"{file}: CFF copyright metadata mismatch.")
             if (font['name'].getDebugName(13) != font_license_text()
