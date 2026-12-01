@@ -1,3 +1,9 @@
+# Changes
+
+## 1.001
+
+- Restore detail in 2 cuts from the ATF Collective Specimen's Ecclesiastical Cuts plate. Keep their assigned characters and original catalogue citations.
+
 # Changelog
 
 ## 1.000
