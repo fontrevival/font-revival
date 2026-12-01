@@ -226,3 +226,5 @@ The ATF impressions retain the earlier cast proportions and advance widths. The 
 Nine lunar faces and profiles use MacKellar’s 1892 native plate, which retains inner crescent contours, forehead lines, iris detail and cheek hatching absent in several later printings. The complete 1896 lunar series and the numbers and recipes previously credited to Boston are registered in mackellar-lunar-witnesses.json. Original Boston IDs and advances remain in use.
 
 The matched original impressions preserve the cast proportions and advance widths. The revision record identifies the 1878 or 1896 printing used for each trace, the later catalogue witnesses, traced frame measurements and the replaced recipes.
+
+Numbered original impressions are registered alongside the 1896 catalogue witnesses and the previous trace recipes.

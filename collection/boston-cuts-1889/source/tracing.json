@@ -1689,36 +1689,40 @@
       "frame_threshold": 185
     },
     "": {
-      "file": "reference/boston-274.jp2",
       "box": [
-        1148,
-        695,
-        1464,
-        925
+        1977,
+        1812,
+        2317,
+        2062
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "rotation": 0,
+      "erase": [],
+      "height": 1288.7577016485204,
+      "y_min": 254.13225136045963,
+      "center_vertical": false,
       "bearings": [
-        64,
-        64
+        63.74560147348531,
+        0
       ],
-      "threshold": 185,
-      "blur": 0.3,
-      "component_min_area": 2,
+      "blur": 0.24,
+      "threshold": 182,
+      "component_min_area": 4,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": " Crop edges measured against native ink to retain complete extremities. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform.",
+      "alphamax": 0.88,
+      "tolerance": 0.27,
+      "frame_threshold": 193,
       "multitone": {
         "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 185
+          "primary": 104,
+          "secondary": 145,
+          "tertiary": 193
         },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
+        "separation": "native-mask-bands"
       },
-      "frame_threshold": 185
+      "file": "reference/msj-1878-leaf-0639.jp2",
+      "advance_width": 1928,
+      "ink_width": 1806.6213032704622,
+      "center": false
     },
     "": {
       "file": "reference/ryan-1894-leaf-292.jp2",
@@ -6922,36 +6926,40 @@
       "frame_threshold": 185
     },
     "": {
-      "file": "reference/boston-275.jp2",
       "box": [
-        2078,
-        2773,
-        2296,
-        2875
+        1641,
+        1801,
+        2251,
+        2068
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "rotation": 0,
+      "erase": [],
+      "height": 810.5013251558656,
+      "y_min": 495.8152867977969,
+      "center_vertical": false,
       "bearings": [
-        64,
-        64
+        62.68189690433163,
+        0
       ],
-      "threshold": 185,
-      "blur": 0.3,
-      "component_min_area": 2,
+      "blur": 0.24,
+      "threshold": 168,
+      "component_min_area": 4,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Reviewed native crop; preserve all engraving; exclude catalogue labels and prices. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform.",
+      "alphamax": 0.88,
+      "tolerance": 0.27,
+      "frame_threshold": 196,
       "multitone": {
         "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 185
+          "primary": 84,
+          "secondary": 142,
+          "tertiary": 196
         },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
+        "separation": "native-mask-bands"
       },
-      "frame_threshold": 185
+      "file": "reference/msj-1878-leaf-0861.jp2",
+      "advance_width": 1928,
+      "ink_width": 1802.6731257628144,
+      "center": false
     },
     "": {
       "file": "reference/boston-275.jp2",

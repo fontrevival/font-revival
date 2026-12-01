@@ -1,5 +1,10 @@
 # Changes
 
+## 1.012
+
+- Restore boston-1889-p275-2574 from MacKellar, Smiths & Jordan, Eleventh Book of Specimens, 1878, printed p. 938, No. 2678.
+- Restore boston-1889-p274-2668 from MacKellar, Smiths & Jordan 1878, printed p. 735, No. 2462.
+
 ## 1.011
 
 - Restore “Eye over crossed axes and links” from MacKellar, Smiths & Jordan 1878, printed p. 933, No. 3656.
