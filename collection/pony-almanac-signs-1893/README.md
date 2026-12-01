@@ -1,10 +1,10 @@
 # Pony Pictorial Almanac Signs 1893
 
-Pictorial astronomical and zodiac casting marks from the Pony Almanac stock.
+Pictorial zodiac signs, moon faces and miscellaneous jobbing symbols from the Pony specimen, with earlier MacKellar impressions of the full twelve-figure zodiac.
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**17 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**19 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/PonyAlmanacSigns1893-Regular.otf) · [TTF](fonts/PonyAlmanacSigns1893-Regular.ttf) · [WOFF2](web/PonyAlmanacSigns1893-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -100,11 +100,13 @@ The fonts and editable font source data are available under your choice of the [
 
 **Designer:** Unidentified in the historical specimen
 
-**Observed:** The original numbered designs and their source crop locations are recorded in the inventory.
+**Observed:** The original Pony plate shows twelve zodiac figures and repeats four of the larger moon faces. The 1892 and 1896 cases give an independent clear impression of each figure, including Virgo and Scorpio. The first two animals change printed positions between the Pony and MacKellar lists.
 
 **Interpreted or new:** The historical impressions supply the outlines and proportions. Digital tracing sets margins and smooths sampling edges.
 
 - [Pony Specimen Book and Price List (1893–1894), printed p. 359, numbered ornament stock](https://books.google.com.au/books?id=WQdQAAAAYAAJ&focus=viewport&pg=PA359) — Nineteenth-century United States publication in the public domain. New York Public Library copy digitized by Google Books. [Rights basis](https://catalog.hathitrust.org/Record/008609009).
+- [The MacKellar, Smiths & Jordan Co., Specimens of Printing Types, Philadelphia, 1892, Astronomical and Planetary Signs, printed p. 473, archive leaf 385.](https://archive.org/details/specimensofprint00mackrich/page/n385/mode/1up) — United States publication of 1892, public domain by age. Original University of California library copy. [Rights basis](https://archive.org/metadata/specimensofprint00mackrich).
+- [American Type Founders Company, Philadelphia, Specimens of Type (1896), Almanac Signs, printed p. 593, historical part 26, PDF page 4.](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-26-symbols-publicdomain.pdf#page=4) — United States publication of 1896, public domain by age. Historical page in the Garland facsimile digitized by CircuitousRoot. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

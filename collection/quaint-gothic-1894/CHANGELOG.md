@@ -1,5 +1,9 @@
 # Changes
 
+## 1.004
+
+- Record the explicitly credited Central Type Foundry specimen on ATF Collective page 451.
+
 ## 1.003
 
 - Offer fonts and editable font data under the choice MIT or SIL OFL 1.1,

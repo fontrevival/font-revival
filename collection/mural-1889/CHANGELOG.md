@@ -1,5 +1,9 @@
 # Changes
 
+## 1.003
+
+- Restore X, Y and 0 from original Mural impressions in the 1896 ATF specimen.
+
 ## 1.002
 
 - Offer fonts and editable font data under the choice MIT or SIL OFL 1.1,

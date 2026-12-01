@@ -4,7 +4,7 @@ Chessmen, draughts pieces and eight dominoes used for printing game diagrams.
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**69 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**69 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/RyanBoardGames1894-Regular.otf) · [TTF](fonts/RyanBoardGames1894-Regular.ttf) · [WOFF2](web/RyanBoardGames1894-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -105,6 +105,8 @@ The fonts and editable font source data are available under your choice of the [
 **Interpreted or new:** The outlines come from the printed individual pieces. Digital margins preserve their proportions. Measured rotations align the ruled dominoes.
 
 - [John Ryan Foundry, Latest and Standard Faces in Type, Printers’ Tools and Machinery (September 1894), printed p. 379, archive leaf 285](https://archive.org/details/lateststandardfa00ryan/page/n285/mode/1up) — United States publication of 1894, in the public domain by age. Library of Congress copy digitized for Internet Archive. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
+- [American Type Founders Company, Philadelphia, Specimens of Type (1896), Chessmen and Checkers, printed p. 590, historical part 26, PDF page 1.](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-26-symbols-publicdomain.pdf#page=1) — United States publication of 1896, public domain by age. Historical page in the Garland facsimile digitized by CircuitousRoot. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
+- [The MacKellar, Smiths & Jordan Co., Eleventh Book of Specimens, Philadelphia, 1878, Chessmen and Checkers, printed p. 714, archive leaf 617.](https://archive.org/details/eleventhbookofsp00mack/page/n617/mode/1up) — United States publication of 1878, public domain by age. Original Library of Congress copy digitized by Internet Archive. [Rights basis](https://archive.org/metadata/eleventhbookofsp00mack).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

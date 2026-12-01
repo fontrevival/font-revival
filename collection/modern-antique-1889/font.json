@@ -3,17 +3,17 @@
   "id": "modern-antique-1889",
   "name": "Modern Antique 1889",
   "style": "Regular",
-  "version": "1.003",
+  "version": "1.004",
   "postscript_name": "ModernAntique1889-Regular",
   "year": 1889,
   "designer": "Unidentified in the consulted historical specimen",
-  "foundry": "Boston and Central Type Foundries",
+  "foundry": "Cincinnati Type Foundry (originator), Boston and Central Type Foundries (specimen sellers)",
   "description": "Condensed display letters with sharp wedge serifs, narrow bowls and a compact historical lowercase.",
   "license": "MIT OR OFL-1.1",
   "copyright": "Copyright (c) 2026 Harold Lehmann",
   "sample_text": "Fine Steamboat",
-  "observed": "Directly traced characters: 124568ABCDEFGHIKLMNOPRSTUVWXYabcdeghiklmnorstuvwxy. Printed page 141, PDF page 147. Larger impressions anchor the master; smaller optical sizes supply additional characters. Crops are retained for separately labelled small-source reconstructions as well. Additional directly traced impressions supply 79 and Lindsay 1890 supplies 03p. Exact editions, pages, crops, scale anchors and cleanup are recorded in source/tracing.json and reference/specimen-restoration-sources.json.",
-  "reconstructed": "Inferred companion letters and figures: JZfjqz. Punctuation and remaining symbols are new project drawings. Both historical cases are retained. Spacing and harmonisation of optical sizes are modern choices. The 1889 suffix dates the source, not a claim of first release. Characters redrawn in place of coarse smaller-size traces: Q; see companions.json for the construction of each.",
+  "observed": "Directly traced characters: 124568ABCDEFGHIKLMNOPRSTUVWXYabcdeghiklmnorstuvwxy. Printed page 141, PDF page 147. Larger impressions anchor the master; smaller optical sizes supply additional characters. Crops are retained for separately labelled small-source reconstructions as well. Additional directly traced impressions supply 79 and Lindsay 1890 supplies 03p. Exact editions, pages, crops, scale anchors and cleanup are recorded in source/tracing.json and reference/specimen-restoration-sources.json. Native Cincinnati impressions in the ATF Collective specimen supply original J and f. The matching Pacific p. 402 and Desk Book p. 245 give clearer Z and Q; both are also present in the Collective. The 48-point setting matches the Boston specimen and branches 1 and 11 in the later Desk Book.",
+  "reconstructed": "Inferred companion letters and figures: jqz. Punctuation and remaining symbols are new project drawings. Both historical cases are retained. Spacing and harmonisation of optical sizes are modern choices. The 1889 suffix dates the source, not a claim of first release.",
   "sources": [
     {
       "title": "Specimen book from the Boston type foundry (1889), Modern Antique; printed p. 141, one-based PDF page 147, Internet Archive leaf 147",
@@ -43,6 +43,33 @@
       "rights_url": "https://archive.org/metadata/specimenofprinti00lind",
       "rights": "1890 US publication, public domain by age. Native Library of Congress JP2 and the institutional rights record are retained.",
       "sha256": "34f0433f49b0bf8715572db3a68eb3228badeda53bb79e9f60ab316bd193daac"
+    },
+    {
+      "title": "American Type Founders Collective Specimen Book, Modern Antique Series, printed p. 468",
+      "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-smallpart-331-modern-antique-cincinnati-type-foundry-publicdomain.pdf#page=1",
+      "file": "reference/atf-collective-1896-p468.jpg",
+      "printed_page": 468,
+      "pdf_page": 52,
+      "rights": "United States publication from 1896, public domain by age. Unchanged native image from the Garland facsimile.",
+      "rights_url": "https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html"
+    },
+    {
+      "title": "American Type Founders Collective Specimen Book, Modern Antique Series, printed p. 469",
+      "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-smallpart-331-modern-antique-cincinnati-type-foundry-publicdomain.pdf#page=2",
+      "file": "reference/atf-collective-1896-p469.jpg",
+      "printed_page": 469,
+      "pdf_page": 53,
+      "rights": "United States publication from 1896, public domain by age. Unchanged native image from the Garland facsimile.",
+      "rights_url": "https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html"
+    },
+    {
+      "title": "ATF Pacific Coast Blue Book, Modern Antique, printed p. 402, archive leaf 406",
+      "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n406/mode/1up",
+      "file": "reference/atf-pacific-1896-leaf-406.jp2",
+      "printed_page": 402,
+      "archive_leaf": 406,
+      "rights": "United States publication from 1896, public domain by age. Original native JP2.",
+      "rights_url": "https://archive.org/metadata/pacificcoastblue00amerrich"
     }
   ],
   "revival": {

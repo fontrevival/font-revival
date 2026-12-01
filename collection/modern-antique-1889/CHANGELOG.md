@@ -1,5 +1,9 @@
 # Changes
 
+## 1.004
+
+- Restore original J, Q, Z and f and identify Cincinnati as the historical originator.
+
 ## 1.003
 
 - Restore `0`, `3` and `p` from Lindsay’s Modern Antique impressions.

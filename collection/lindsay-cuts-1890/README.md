@@ -4,7 +4,7 @@ Numbered newspaper cuts from the Lindsay Type Foundry’s 1890 specimen.
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**66 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**66 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/LindsayCuts1890-Regular.otf) · [TTF](fonts/LindsayCuts1890-Regular.ttf) · [WOFF2](web/LindsayCuts1890-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -105,6 +105,8 @@ The fonts and editable font source data are available under your choice of the [
 **Interpreted or new:** The surviving engraved linework supplies the solid and tonal drawings. The native crop excludes adjacent paper marks where recorded.
 
 - [Lindsay Type Foundry specimen (1890), Newspaper Cuts, unnumbered PDF p. 207](https://archive.org/details/specimenofprinti00lind/page/n207/mode/1up) — 1890 United States publication, public domain by age. Original Library of Congress copy in the Internet Archive. [Rights basis](https://archive.org/metadata/specimenofprinti00lind).
+- [ATF Collective Specimen Book, printed p. 712, part 31 PDF page 1](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-31-cuts-and-logotypes-publicdomain.pdf#page=1) — Original United States plate published in 1895/6, public domain. CircuitousRoot scan from the Garland facsimile. The original historical page is retained. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
+- [ATF Collective Specimen Book, printed p. 713, part 31 PDF page 2](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-31-cuts-and-logotypes-publicdomain.pdf#page=2) — Original United States plate published in 1895/6, public domain. CircuitousRoot scan from the Garland facsimile. The original historical page is retained. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

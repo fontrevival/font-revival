@@ -15,10 +15,8 @@ are excluded; punctuation comes from explicit MIT project drawings.
 Lowercase input aliases the capitals; the consulted page supplies capitals only.
 
 `companions.json` separates inferred letters and figures from observed crops.
-Each companion records its construction. X and Y are reconstructed from the tiny
-six-point impressions; their stroke contrast follows the larger N and I, avoiding
-the disproportionately heavy result of scaling those coarse scan pixels. The
-six-point zero is similarly rebuilt from the larger O at the figure width. Explicit font-unit paths are sufficient
+Each companion records its construction. X, Y and zero follow the original Mural
+impressions in the 1896 ATF Collective Specimen. Explicit font-unit paths are sufficient
 to repeat preparation without working notebooks. Spacing is new digital work.
 The year in the name dates the specimen rather than a claimed first issue.
 
@@ -36,7 +34,7 @@ Inspect source comparisons, the full inventory and words at several sizes.
 
 ## Additional specimen impressions
 
-`1247J` follow the additional historical impressions listed in `font.json`.
+`01247JXY` follow the additional historical impressions listed in `font.json`.
 Their native crops, row transcriptions, cap-body scale anchors, baseline positions
 and cleanup are recorded in `tracing.json`. Each crop uses a uniform scale;
 small optical-size differences remain visible. These forms replace companion
@@ -48,3 +46,11 @@ Digital advances are retained except where the source-proportioned outline
 needs additional sidebearings, as recorded per glyph. Compare the retained
 source crops with `../specimens/source-review.pdf` and the revision with
 `../specimens/specimen-restoration-review.pdf`.
+
+## ATF Collective Specimen, printed p. 372
+
+The 1896 specimen explicitly identifies the design as Mural Series from Boston Type Foundry. Each new crop is registered to the cap-height or figure-height anchor beside it and scaled uniformly.
+
+- X follows the 42-point EXPELLED impression. Its digital advance remains 579 units.
+- Y follows the 24-point GROCERY impression. Its advance increases from 546 to 600 units to preserve the wider original proportions and clear sidebearings.
+- 0 follows the 8-point figure row impression. Its digital advance remains 492 units.

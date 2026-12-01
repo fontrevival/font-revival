@@ -4,7 +4,7 @@ Condensed display letters with sharp wedge serifs, narrow bowls and a compact hi
 
 ![Modern Antique 1889 specimen](specimens/preview.png)
 
-**1889 · Regular · Version 1.003 · 104 characters · MIT or SIL OFL 1.1**
+**1889 · Regular · Version 1.004 · 104 characters · MIT or SIL OFL 1.1**
 
 [OTF](fonts/ModernAntique1889-Regular.otf) · [TTF](fonts/ModernAntique1889-Regular.ttf) · [WOFF2](web/ModernAntique1889-Regular.woff2) · [PDF specimen](specimens/specimen.pdf) · [Changes](CHANGELOG.md)
 
@@ -17,11 +17,11 @@ and use `font-family: "Modern Antique 1889"`. Designed for display sizes.
 
 **Designer:** Unidentified in the consulted historical specimen
 
-**Foundry:** Boston and Central Type Foundries
+**Foundry:** Cincinnati Type Foundry (originator), Boston and Central Type Foundries (specimen sellers)
 
-**Observed:** Directly traced characters: 124568ABCDEFGHIKLMNOPRSTUVWXYabcdeghiklmnorstuvwxy. Printed page 141, PDF page 147. Larger impressions anchor the master; smaller optical sizes supply additional characters. Crops are retained for separately labelled small-source reconstructions as well. Additional directly traced impressions supply 79 and Lindsay 1890 supplies 03p. Exact editions, pages, crops, scale anchors and cleanup are recorded in source/tracing.json and reference/specimen-restoration-sources.json.
+**Observed:** Directly traced characters: 124568ABCDEFGHIKLMNOPRSTUVWXYabcdeghiklmnorstuvwxy. Printed page 141, PDF page 147. Larger impressions anchor the master; smaller optical sizes supply additional characters. Crops are retained for separately labelled small-source reconstructions as well. Additional directly traced impressions supply 79 and Lindsay 1890 supplies 03p. Exact editions, pages, crops, scale anchors and cleanup are recorded in source/tracing.json and reference/specimen-restoration-sources.json. Native Cincinnati impressions in the ATF Collective specimen supply original J and f. The matching Pacific p. 402 and Desk Book p. 245 give clearer Z and Q; both are also present in the Collective. The 48-point setting matches the Boston specimen and branches 1 and 11 in the later Desk Book.
 
-**Reconstructed:** Inferred companion letters and figures: JZfjqz. Punctuation and remaining symbols are new project drawings. Both historical cases are retained. Spacing and harmonisation of optical sizes are modern choices. The 1889 suffix dates the source, not a claim of first release. Characters redrawn in place of coarse smaller-size traces: Q; see companions.json for the construction of each.
+**Reconstructed:** Inferred companion letters and figures: jqz. Punctuation and remaining symbols are new project drawings. Both historical cases are retained. Spacing and harmonisation of optical sizes are modern choices. The 1889 suffix dates the source, not a claim of first release.
 
 ## Sources
 
@@ -29,6 +29,9 @@ and use `font-family: "Modern Antique 1889"`. Designed for display sizes.
 2. [ATF 1898, leaf 262](https://archive.org/details/deskbookofprinti00amer/page/n262/mode/1up) — 1898 US publication, public domain by age. Historical scan and institutional metadata retained; no modern digital font used. Native JP2 page. [Rights basis](https://archive.org/metadata/deskbookofprinti00amer).
 3. [ATF 1898, leaf 263](https://archive.org/details/deskbookofprinti00amer/page/n263/mode/1up) — 1898 US publication, public domain by age. Historical scan and institutional metadata retained; no modern digital font used. Native JP2 page. [Rights basis](https://archive.org/metadata/deskbookofprinti00amer).
 4. [Specimen of printing types made by the Lindsay Type Foundry (1890), Modern Antique, unnumbered archive leaf 155](https://archive.org/details/specimenofprinti00lind/page/n155/mode/1up) — 1890 US publication, public domain by age. Native Library of Congress JP2 and the institutional rights record are retained. [Rights basis](https://archive.org/metadata/specimenofprinti00lind).
+5. [American Type Founders Collective Specimen Book, Modern Antique Series, printed p. 468](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-smallpart-331-modern-antique-cincinnati-type-foundry-publicdomain.pdf#page=1) — United States publication from 1896, public domain by age. Unchanged native image from the Garland facsimile. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
+6. [American Type Founders Collective Specimen Book, Modern Antique Series, printed p. 469](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-smallpart-331-modern-antique-cincinnati-type-foundry-publicdomain.pdf#page=2) — United States publication from 1896, public domain by age. Unchanged native image from the Garland facsimile. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
+7. [ATF Pacific Coast Blue Book, Modern Antique, printed p. 402, archive leaf 406](https://archive.org/details/pacificcoastblue00amerrich/page/n406/mode/1up) — United States publication from 1896, public domain by age. Original native JP2. [Rights basis](https://archive.org/metadata/pacificcoastblue00amerrich).
 
 Source images are in `reference/`; the source record is [font.json](font.json).
 Historical reference material retains the rights status recorded there.

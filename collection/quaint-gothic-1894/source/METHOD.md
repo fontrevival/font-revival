@@ -3,8 +3,8 @@
 The principal drawing source is the page headed **QUAINT GOTHIC**, printed p. 148 of
 the John Ryan Foundry's September 1894 catalogue. The year in the revival name
 dates this source; it is not a claim about the design's first appearance.
-The catalogue does not identify the designer or original maker. Ryan is credited
-as specimen seller, without inventing an attribution. Modern search results using
+The Ryan catalogue is the original revival witness. The ATF Collective specimen
+identifies Central Type Foundry of St. Louis as the originator on printed p. 451. Modern search results using
 "Quaint Gothic" often refer to the different face named "Quaint" on Ryan p. 74;
 those results were not used as drawing or attribution evidence.
 
@@ -77,3 +77,7 @@ Digital advances are retained except where the source-proportioned outline
 needs additional sidebearings, as recorded per glyph. Compare the retained
 source crops with `../specimens/source-review.pdf` and the revision with
 `../specimens/specimen-restoration-review.pdf`.
+
+## ATF Collective source
+
+Printed page 451 supplies later native provenance for Central Quaint Gothic. The contemporary Dickinson Quaint Series occupies printed pages 514–515. Distinct capital construction, terminal details and foundry marks identify the two stocks. Q and Z retain their v1.003 companion drawings while exact Central impressions remain unsourced.

@@ -1143,26 +1143,28 @@
       "notes": "Observed impression; transcribed row 15, sort 23. Pixel measurements retained in source/rows.json."
     },
     "Q": {
-      "file": "reference/pdf-147.jp2",
+      "file": "reference/atf1898-leaf-263.jp2",
       "box": [
-        429,
-        3171,
-        457,
-        3210
+        1161,
+        2624,
+        1210,
+        2695
       ],
-      "rotation": 0,
-      "height": 845,
-      "y_min": -138,
-      "bearings": [
-        35,
-        35
-      ],
-      "blur": 0.45,
-      "threshold": 150,
-      "fill_holes": 12,
-      "component_min_area": 4,
-      "tolerance": 0.25,
-      "notes": "Observed impression; transcribed row 16, sort 10. Pixel measurements retained in source/rows.json."
+      "threshold": 107,
+      "blur": 0.38,
+      "alphamax": 1.24,
+      "tolerance": 0.48,
+      "keep_components": 1,
+      "center": true,
+      "source_registration": {
+        "native_body_px": 49,
+        "native_baseline": 2679,
+        "body_height": 700
+      },
+      "notes": "Original Cincinnati Modern Antique, printed p. 245, 10-point QUITE, adjacent cap U registration. The fitting preserves the source bowl and the small opening formed by its curved tail.",
+      "height": 800.0,
+      "y_min": -114.29,
+      "advance_width": 627
     },
     "p": {
       "file": "reference/lindsay-1890-leaf-155.jp2",
@@ -1255,6 +1257,79 @@
       "height": 700,
       "y_min": 0,
       "notes": "Observed 18-point 9; ATF 1898, leaf 263. Row: Produce9DistributingAgents. Uniform scale from 87-pixel ordinary cap body; original digital advance retained."
+    },
+    "f": {
+      "file": "reference/atf-collective-1896-p468.jpg",
+      "box": [
+        1646,
+        5669,
+        1829,
+        5998
+      ],
+      "threshold": 126,
+      "blur": 0.27,
+      "alphamax": 0.87,
+      "tolerance": 0.33,
+      "keep_components": 1,
+      "center": true,
+      "source_registration": {
+        "native_body_px": 303,
+        "native_baseline": 5988,
+        "body_height": 700
+      },
+      "notes": "Original Cincinnati Modern Antique, printed p. 468, 48-point Professional, cap P registration.",
+      "height": 702.31,
+      "y_min": 2.31,
+      "advance_width": 460
+    },
+    "J": {
+      "file": "reference/atf-collective-1896-p469.jpg",
+      "box": [
+        2479,
+        2601,
+        2632,
+        2842
+      ],
+      "threshold": 126,
+      "blur": 0.27,
+      "alphamax": 0.87,
+      "tolerance": 0.33,
+      "keep_components": 1,
+      "center": true,
+      "source_registration": {
+        "native_body_px": 219,
+        "native_baseline": 2831,
+        "body_height": 700
+      },
+      "notes": "Original Cincinnati Modern Antique, printed p. 469, 36-point JUVENILES, cap U registration.",
+      "height": 700.0,
+      "y_min": 0.0,
+      "advance_width": 521
+    },
+    "Z": {
+      "file": "reference/atf-pacific-1896-leaf-406.jp2",
+      "box": [
+        2535,
+        1307,
+        2625,
+        1369
+      ],
+      "threshold": 112,
+      "blur": 0.27,
+      "alphamax": 0.87,
+      "tolerance": 0.33,
+      "keep_components": 1,
+      "center": true,
+      "source_registration": {
+        "native_body_px": 75,
+        "native_baseline": 2469,
+        "body_height": 700
+      },
+      "notes": "Original Cincinnati Modern Antique, printed p. 402, 12-point Zinfandel, cap R registration with local Z baseline.",
+      "rotation": 90,
+      "height": 709.33,
+      "y_min": 0.0,
+      "advance_width": 537
     }
   }
 }

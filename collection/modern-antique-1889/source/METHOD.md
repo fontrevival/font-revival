@@ -62,3 +62,18 @@ source crops with `../specimens/source-review.pdf` and the revision with
 ## Lindsay observations
 
 `0`, `3` and `p` follow matching impressions from Lindsay archive leaf 155. Each crop uses a single scale measured from its nearby lining figures or capitals. The measured width of `3` requires a wider advance. The other two advances are retained. The archive leaf also prints `J` in a small text body and uses joined `ff` and `fl` ligatures. The existing `J` and `f` drawings remain pending a clearer or independent impression.
+
+## Cincinnati source, ATF Collective Specimen pp. 468–469
+
+The 1896 display pages name Cincinnati Type Foundry as the original
+manufacturer. The 48-point E, N and T from p. 468 align with the same nominal
+size in the Boston specimen of 1889 and the ATF Desk Book of 1898, p. 244.
+The Desk Book lists the stock under branches 1 and 11.
+
+Original J, Q, Z and f replace the earlier companion drawings. Collective
+pp. 468–469 furnish J and f. Desk Book p. 245 gives the more open letter Q,
+and Pacific p. 402 gives a finer, larger Z which retains both sharp serifs.
+The four impressions use their adjacent letters as scale and baseline
+anchors. Outlines retain the source proportions. Advance
+widths allow 35 units at each side. The remaining inferred letters are j,
+q and z.

@@ -4,7 +4,7 @@ Engraved check headings, certificate panels and commercial logotypes from the Po
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**44 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**44 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/PonyStationeryCuts1893-Regular.otf) · [TTF](fonts/PonyStationeryCuts1893-Regular.ttf) · [WOFF2](web/PonyStationeryCuts1893-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -108,6 +108,7 @@ The fonts and editable font source data are available under your choice of the [
 - [Pony Specimen Book and Price List, printed p. 391](https://books.google.com.au/books?id=WQdQAAAAYAAJ&pg=PA391) — United States publication, 1893–1894, public domain. NYPL Robinson-Pforzheimer copy 33433006348530, digitized by Google. [Rights basis](https://catalog.hathitrust.org/Record/008609009).
 - [Pony Specimen Book and Price List, printed p. 392](https://books.google.com.au/books?id=WQdQAAAAYAAJ&pg=PA392) — United States publication, 1893–1894, public domain. NYPL Robinson-Pforzheimer copy 33433006348530, digitized by Google. [Rights basis](https://catalog.hathitrust.org/Record/008609009).
 - [Pony Specimen Book and Price List, printed p. 389](https://books.google.com.au/books?id=WQdQAAAAYAAJ&pg=PA389) — United States publication, 1893–1894, public domain. NYPL Robinson-Pforzheimer copy 33433006348530, digitized by Google. [Rights basis](https://catalog.hathitrust.org/Record/008609009).
+- [ATF Collective Specimen Book, printed p. 735, part 31 PDF page 8](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-31-cuts-and-logotypes-publicdomain.pdf#page=8) — Original United States plate published in 1895/6, public domain. CircuitousRoot scan from the Garland facsimile. The original historical page is retained. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

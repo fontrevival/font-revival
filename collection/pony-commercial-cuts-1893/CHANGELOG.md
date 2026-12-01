@@ -1,5 +1,17 @@
 # Changes
 
+## 1.004
+
+- Restore pony-1893-p395-cut-b71 from MacKellar, Smiths & Jordan, Eleventh Book of Specimens, 1878, printed p. 905, No. 3452.
+
+## 1.003
+
+- Restore “Woven hive with bees” from MacKellar, Smiths & Jordan 1878, printed p. 737, No. 3293.
+
+## 1.002
+
+- Restore detail in 1 cuts from the ATF Collective Specimen's Newspaper Cuts plate. Keep their assigned characters and original catalogue citations.
+
 ## 1.001
 
 - Use clearer John Ryan Foundry impressions for 1 matching cut. The source inventory links both catalogue impressions.

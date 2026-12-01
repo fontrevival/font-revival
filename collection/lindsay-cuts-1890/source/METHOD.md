@@ -16,3 +16,5 @@ The local thresholds preserve open outlines and separate engraved details.
 Three shade bands preserve variations in tone where the impression supports
 them. The solid balls, prescription sign and small pointing hand use solid
 outlines. The native region and the threshold choices remain editable.
+
+The ATF impressions retain the earlier cast proportions and advance widths. The revision record preserves both native sources, traced frame measurements and the replaced recipes.
