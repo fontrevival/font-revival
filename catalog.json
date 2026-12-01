@@ -255,6 +255,1198 @@
     },
     {
       "schema_version": 1,
+      "id": "atf-barth-old-style-1896",
+      "name": "ATF Barth Old Style 1896",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "ATFBarthOldStyle1896-Regular",
+      "year": 1896,
+      "designer": "Uncredited in the specimen",
+      "foundry": "American Type Founders Company, branch designation B11–13 in the original",
+      "description": "The Barth old-style book face with a long-tailed Q, wedge serifs and old-style figures.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "sample_text": "Inventors seek exact knowledge",
+      "sources": [
+        {
+          "title": "American Type Founders Collective Specimen (1896), Barth Series, Old Style No. 74, printed p. 96",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-08-publicdomain.pdf",
+          "file": "reference/atf-1896-collective-p96.jpg",
+          "rights": "Original American Type Founders specimen published in the United States in 1896, public domain by age.",
+          "rights_url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-08-publicdomain.pdf"
+        },
+        {
+          "title": "American Type Founders Collective Specimen (1896), Synopsis of Roman Faces, 12 Point Old Style No. 74, printed p. 37",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-04-synopsis-of-roman-faces-publicdomain.pdf",
+          "file": "reference/atf-1896-collective-p37.jpg",
+          "rights": "Original American Type Founders specimen published in the United States in 1896, public domain by age.",
+          "rights_url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-04-synopsis-of-roman-faces-publicdomain.pdf"
+        }
+      ],
+      "observed": "Both complete Latin cases, ten figures and the original punctuation sorts .,: from printed p. 96. The matched 12-point Old Style No. 74 in the Synopsis on p. 37 supplies the lower x in Mexico.",
+      "reconstructed": "Digital space, sidebearings and baseline registration.",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,:",
+      "character_set_notes": "Two complete Latin alphabets, the ten observed figures and the separately witnessed signs shown in the source review.",
+      "character_style": "mixed-case",
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "Pillow 12.3.0",
+          "fontTools 4.64.0"
+        ],
+        "notes": "Word-level cut coordinates and original stock-row alignment are retained."
+      },
+      "characters": 66,
+      "glyphs": 67
+    },
+    {
+      "schema_version": 1,
+      "kind": "typeface",
+      "id": "atf-cabalistic-1896",
+      "name": "ATF Cabalistic 1896",
+      "postscript_name": "ATFCabalistic1896-Regular",
+      "version": "1.000",
+      "style": "Regular",
+      "year": 1896,
+      "designer": "Uncredited in the specimen",
+      "foundry": "MacKellar, Smiths & Jordan Foundry, shown by American Type Founders Company",
+      "description": "Cabalistic capitals use half-uncial shapes, strong contrast and low extending hooks.",
+      "observed": "Complete historical capitals and ten figures. Cleaner original X, Z and the figure row come from the New York specimen.",
+      "reconstructed": "Proportional spacing, space and overall baseline alignment.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "sources": [
+        {
+          "title": "ATF Collective Specimen Book (1896), Cabalistic Series, printed p. 395, part 18 PDF p. 16",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-18-publicdomain.pdf#page=16",
+          "rights_url": "https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html",
+          "rights": "Original 1896 United States specimen, public domain by age. Native image from the Garland facsimile.",
+          "printed_page": 395,
+          "pdf_part": 18,
+          "pdf_page": 16,
+          "file": "reference/atf-collective-1896-p395.jpg",
+          "sha256": "a940b1a39e071c5512d11dece6133fd4aaecd4d89a3c7df9c0e62a71472d17f5",
+          "pixels": [
+            5080,
+            7007
+          ]
+        },
+        {
+          "title": "ATF Specimens of Printing Types, New York (1897), Cabalistic, printed p. 316, archive leaf 384",
+          "url": "https://archive.org/details/specimensofprint00amerrich/page/n384/mode/1up",
+          "rights_url": "https://archive.org/metadata/specimensofprint00amerrich",
+          "rights": "Original 1897 United States specimen, public domain by age. Original native JP2 scan.",
+          "printed_page": 316,
+          "archive_leaf": 384,
+          "reading_quarter_turn": 90,
+          "file": "reference/atf-new-york-1897-leaf-384.jp2",
+          "sha256": "a0762725e6a8734067761b68d46c5137c885872a4993a49fe96d52efc1dd4f6a",
+          "pixels": [
+            5010,
+            3336
+          ]
+        }
+      ],
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890",
+      "character_style": "capitals-only",
+      "character_set_notes": "The font was sold as capitals. A–Z and all ten original digits are encoded.",
+      "sample_text": "BRIGHT GOLDEN DREAM",
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "FontTools",
+          "Pillow"
+        ],
+        "notes": "All selected capital and figure outlines come from directly printed impressions."
+      },
+      "characters": 37,
+      "glyphs": 38
+    },
+    {
+      "schema_version": 1,
+      "id": "atf-cancelled-figures-1896",
+      "name": "ATF Cancelled Figures 1896",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "ATFCancelledFigures1896-Regular",
+      "year": 1896,
+      "designer": "Uncredited in the specimen",
+      "foundry": "American Type Founders Company, branch designation B4",
+      "description": "Sloping tabular numerals with a narrow cancellation stroke drawn through each figure.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "sample_text": "1234567890 1896",
+      "observed": "All ten original printed figures with cancellation strokes. The consecutive 11-point row supplies the outlines.",
+      "reconstructed": "Digital spacing, equal advance cells and alternate assignments.",
+      "character_set": " 1234567890 ",
+      "character_set_notes": "The historical stock consists of ten cancelled decimal figures, encoded with normal and figure spaces.",
+      "sources": [
+        {
+          "title": "American Type Founders Collective Specimen (1896), Cancelled Figures, printed p. 582",
+          "file": "reference/atf-1896-collective-p582.jpg",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-24-mail-list-super-sub-fractions-publicdomain.pdf",
+          "rights": "Original American Type Founders specimen published in the United States in 1896, public domain by age.",
+          "rights_url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-24-mail-list-super-sub-fractions-publicdomain.pdf"
+        }
+      ],
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "Pillow 12.3.0",
+          "fontTools 4.64.0"
+        ],
+        "notes": "All printed native outlines are registered by their exact stock names."
+      },
+      "characters": 12,
+      "glyphs": 13
+    },
+    {
+      "schema_version": 1,
+      "id": "atf-card-indicators-1896",
+      "name": "ATF Card Indicators 1896",
+      "style": "Regular",
+      "version": "1.000",
+      "year": 1896,
+      "postscript_name": "ATFCardIndicators1896-Regular",
+      "designer": "Individual punchcutter uncredited",
+      "foundry": "American Type Founders Company, Philadelphia collective specimen",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "license": "MIT OR OFL-1.1",
+      "sample_text": "A♠ K♥ Q♦ J♣ 10",
+      "character_set": " 0123456789AJQK♠♣♦♥",
+      "character_set_notes": "Complete rank initials, four suit signs and ten figures in both settings on the 1896 plate. The hooked one, rounded J and short-footed spade and club occur in stylistic set 1.",
+      "description": "Condensed sans-serif rank letters, lining figures and suit signs cut for marking playing cards.",
+      "observed": "The same 18 sorts appear in both printed settings. The larger impression supplies the main signs. The smaller one prints distinctive terminals on the numeral one, J, spade and club.",
+      "reconstructed": "Digital bearings and the space separate the original sorts. The suit centres and figure baseline follow the heights of the printed rows.",
+      "sources": [
+        {
+          "title": "American Type Founders Company, Specimens of Type, Philadelphia (1896), Card Indicators, printed p. 590, historical part 26, PDF page 1.",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-26-symbols-publicdomain.pdf#page=1",
+          "file": "reference/atf-1896-p590.jpg",
+          "sha256": "06aa0dedd339dcd31d78054be4e8ac50b10c01e7a26d38eeb1d49cf89ca95ba5",
+          "rights": "United States publication of 1896, public domain by age. Historical plate from the Garland facsimile digitized by CircuitousRoot.",
+          "rights_url": "https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html"
+        }
+      ],
+      "characters": 19,
+      "glyphs": 24
+    },
+    {
+      "schema_version": 1,
+      "id": "atf-caslon-old-style-1896",
+      "name": "ATF Caslon Old Style 1896",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "ATFCaslonOldStyle1896-Regular",
+      "year": 1896,
+      "designer": "Uncredited in the specimen",
+      "foundry": "MacKellar, Smiths & Jordan Foundry, Philadelphia, shown by American Type Founders Company",
+      "description": "The ATF Caslon book series, with a curled Q, compact lowercase and original old-style figures.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "sample_text": "Inventors seek exact knowledge",
+      "sources": [
+        {
+          "title": "American Type Founders Collective Specimen (1896), Caslon Series, Old Style No. 71, printed p. 82",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-08-publicdomain.pdf",
+          "file": "reference/atf-1896-collective-p82.jpg",
+          "rights": "Original American Type Founders specimen published in the United States in 1896, public domain by age.",
+          "rights_url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-08-publicdomain.pdf"
+        },
+        {
+          "title": "American Type Founders Collective Specimen (1896), Synopsis of Roman Faces, 10 Point Old Style No. 71, printed p. 34",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-04-synopsis-of-roman-faces-publicdomain.pdf",
+          "file": "reference/atf-1896-collective-p34.jpg",
+          "rights": "Original American Type Founders specimen published in the United States in 1896, public domain by age.",
+          "rights_url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-04-synopsis-of-roman-faces-publicdomain.pdf"
+        }
+      ],
+      "observed": "Both complete Latin cases, ten figures and the original punctuation sorts .,- from printed p. 82. The 8-point specimen on p. 82 supplies q in quarrel and the 12-point row gives the clean Q. The matched 10-point Synopsis setting on p. 34 supplies x in Mexico.",
+      "reconstructed": "Digital space, sidebearings and baseline registration.",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,-",
+      "character_set_notes": "Two complete Latin alphabets, the ten observed figures and the separately witnessed signs shown in the source review.",
+      "character_style": "mixed-case",
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "Pillow 12.3.0",
+          "fontTools 4.64.0"
+        ],
+        "notes": "Word-level cut coordinates and original stock-row alignment are retained."
+      },
+      "characters": 66,
+      "glyphs": 67
+    },
+    {
+      "schema_version": 1,
+      "id": "atf-elandkay-1896",
+      "name": "ATF Elandkay 1896",
+      "postscript_name": "ATFElandkay1896-Regular",
+      "version": "1.000",
+      "style": "Regular",
+      "year": 1896,
+      "designer": "Uncredited in the specimen",
+      "foundry": "Dickinson Type Foundry, Boston, shown by American Type Founders Company",
+      "description": "Dickinson’s unusual baseline-aligned capitals with gently flared terminals, a wavy H crossbar and open geometric forms.",
+      "observed": "Complete capitals and original ten figures, dollar and pound. Clear matching Pacific, New York and Desk Book impressions supplement the original numbered Collective layout.",
+      "reconstructed": "Digital letter spacing, space and generalized cap alignment.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "sources": [
+        {
+          "title": "ATF Collective Specimen Book, Elandkay Series, printed p. 304",
+          "file": "reference/atf-1896-collective-p304.jpg",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-16-publicdomain.pdf#page=16",
+          "rights_url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-16-publicdomain.pdf#page=16",
+          "rights": "Original United States specimen from 1896–1898, public domain by age."
+        },
+        {
+          "title": "ATF Pacific Coast Blue Book, Elandkay, printed p. 357",
+          "file": "reference/atf-pacific-1896-leaf-361.jp2",
+          "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n361/mode/1up",
+          "rights_url": "https://archive.org/details/pacificcoastblue00amerrich",
+          "rights": "Original United States specimen from 1896–1898, public domain by age."
+        },
+        {
+          "title": "ATF Specimens of Printing Types (New York), Elandkay, printed p. 262",
+          "file": "reference/atf-new-york-1897-leaf-314.jp2",
+          "url": "https://archive.org/details/specimensofprint00amerrich/page/n314/mode/1up",
+          "rights_url": "https://archive.org/details/specimensofprint00amerrich",
+          "rights": "Original United States specimen from 1896–1898, public domain by age."
+        },
+        {
+          "title": "ATF Desk Book of Specimens of Type, New York Public Library copy (1898), Elandkay Series, printed p. 386",
+          "file": "reference/atf-desk-nypl-1898-leaf-399.jp2",
+          "url": "https://archive.org/details/ATF1898DeskBook/page/n399/mode/1up",
+          "rights_url": "https://archive.org/details/ATF1898DeskBook",
+          "rights": "Original United States specimen from 1896–1898, public domain by age."
+        }
+      ],
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789$£",
+      "character_style": "capitals-only",
+      "character_set_notes": "Original complete uppercase design, lining figures and witnessed currency marks.",
+      "sample_text": "HOMEWARD BOUND",
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "FontTools",
+          "Pillow"
+        ],
+        "notes": "Uses matched numbered stock from four contemporary specimen books. Exact primary and supplemental glyph crops are registered."
+      },
+      "characters": 39,
+      "glyphs": 40
+    },
+    {
+      "schema_version": 1,
+      "id": "atf-em-fractions-1896",
+      "name": "ATF Em Fractions 1896",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "ATFEmFractions1896-Regular",
+      "year": 1896,
+      "designer": "Uncredited in the specimen",
+      "foundry": "American Type Founders Company, branch designation B4",
+      "description": "Nine diagonal fractions, each cast at one em and set with an unusually long rising slash.",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "license": "MIT OR OFL-1.1",
+      "sample_text": "¼ ½ ¾ ⅛ ⅜ ⅝ ⅞ ⅓ ⅔",
+      "observed": "The nine complete 10-point Em Fractions printed on p. 583, including the independent ⅓ and ⅔ casts.",
+      "reconstructed": "Digital metrics preserve the one-em set. Every visible component follows its individual native outline.",
+      "character_set": " ¼½¾⅛⅜⅝⅞⅓⅔",
+      "character_set_notes": "The full nine-fraction Em stock and ordinary space. The separately headed one-and-a-half-em sixteenths form a related historical stock.",
+      "sources": [
+        {
+          "title": "American Type Founders Collective Specimen (1896), Special Fractions, Em Fractions, printed p. 583",
+          "file": "reference/atf-1896-collective-p583.jpg",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-24-mail-list-super-sub-fractions-publicdomain.pdf",
+          "rights": "Original American Type Founders specimen published in the United States in 1896, public domain by age.",
+          "rights_url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-24-mail-list-super-sub-fractions-publicdomain.pdf"
+        }
+      ],
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "Pillow 12.3.0",
+          "fontTools 4.64.0"
+        ],
+        "notes": "Exact page witnesses and separate rule measurements are retained."
+      },
+      "characters": 10,
+      "glyphs": 11
+    },
+    {
+      "schema_version": 1,
+      "id": "atf-franklin-old-style-1896",
+      "name": "ATF Franklin Old Style 1896",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "ATFFranklinOldStyle1896-Regular",
+      "year": 1896,
+      "designer": "Uncredited in the specimen",
+      "foundry": "Dickinson Type Foundry, Boston, shown by American Type Founders Company",
+      "description": "Dickinson’s Franklin Series old-style Roman with rounded counters, a tucked Q tail and old-style figures.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "sample_text": "Inventors seek exact knowledge",
+      "sources": [
+        {
+          "title": "American Type Founders Collective Specimen (1896), Franklin Series, Old Style No. 79, printed p. 106",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-08-publicdomain.pdf",
+          "file": "reference/atf-1896-collective-p106.jpg",
+          "rights": "Original American Type Founders specimen published in the United States in 1896, public domain by age.",
+          "rights_url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-08-publicdomain.pdf"
+        },
+        {
+          "title": "American Type Founders Collective Specimen (1896), Franklin Series, Old Style No. 79, supplementary capitals, printed p. 105",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-08-publicdomain.pdf",
+          "file": "reference/atf-1896-collective-p105.jpg",
+          "rights": "Original American Type Founders specimen published in the United States in 1896, public domain by age.",
+          "rights_url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-08-publicdomain.pdf"
+        },
+        {
+          "title": "American Type Founders Collective Specimen (1896), Synopsis of Roman Faces, 14 Point Old Style No. 79, printed p. 37",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-04-synopsis-of-roman-faces-publicdomain.pdf",
+          "file": "reference/atf-1896-collective-p37.jpg",
+          "rights": "Original American Type Founders specimen published in the United States in 1896, public domain by age.",
+          "rights_url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-04-synopsis-of-roman-faces-publicdomain.pdf"
+        }
+      ],
+      "observed": "Both complete Latin cases, ten figures and the original punctuation sorts .,;-’ from printed p. 106. The 11-point stock on p. 105 supplies the clearer M, N and W. The same numbered face in the synopsis on p. 37 supplies x in Mexico.",
+      "reconstructed": "Digital space, sidebearings and baseline registration.",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,;-’",
+      "character_set_notes": "Two complete Latin alphabets, the ten observed figures and the separately witnessed signs shown in the source review.",
+      "character_style": "mixed-case",
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "Pillow 12.3.0",
+          "fontTools 4.64.0"
+        ],
+        "notes": "Word-level cut coordinates and original stock-row alignment are retained."
+      },
+      "characters": 68,
+      "glyphs": 69
+    },
+    {
+      "schema_version": 1,
+      "id": "atf-french-elzevir-no1-1896",
+      "name": "ATF French Elzevir No. 1 1896",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "ATFFrenchElzevirNo11896-Regular",
+      "year": 1896,
+      "designer": "Uncredited in the specimen",
+      "foundry": "Dickinson Type Foundry, Boston, shown by American Type Founders Company",
+      "description": "Dickinson’s compact French Elzevir book face with angled serifs, open counters and old-style figures.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "sample_text": "Inventors seek exact knowledge",
+      "sources": [
+        {
+          "title": "American Type Founders Collective Specimen (1896), French Elzevir No. 1, printed p. 116",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-09-publicdomain.pdf",
+          "file": "reference/atf-1896-collective-p116.jpg",
+          "rights": "Original American Type Founders specimen published in the United States in 1896, public domain by age.",
+          "rights_url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-09-publicdomain.pdf"
+        },
+        {
+          "title": "Specimens of Printing Types, American Type Founders Company (New York, 1897), 10-point French Elzevir No. 1, printed p. 96b",
+          "file": "reference/atf-new-york-1897-leaf-136.jp2",
+          "url": "https://archive.org/details/specimensofprint00amerrich/page/n136/mode/1up",
+          "rights": "Original United States publication of 1897, public domain by age. Unmodified raw archive photograph.",
+          "rights_url": "https://archive.org/metadata/specimensofprint00amerrich"
+        }
+      ],
+      "observed": "Both complete Latin cases, ten figures and the original punctuation sorts ., from printed p. 116. The matching 10-point stock on ATF New York 1897 p. 96b supplies q in quickly and x in exalted. The caps come from 1896 p. 116 at 10 point and the clearer original figures from the 14-point showing on the same leaf.",
+      "reconstructed": "Digital space, sidebearings and baseline registration.",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,",
+      "character_set_notes": "Two complete Latin alphabets, the ten observed figures and the separately witnessed signs shown in the source review.",
+      "character_style": "mixed-case",
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "Pillow 12.3.0",
+          "fontTools 4.64.0"
+        ],
+        "notes": "Word-level cut coordinates and original stock-row alignment are retained."
+      },
+      "characters": 65,
+      "glyphs": 66
+    },
+    {
+      "schema_version": 1,
+      "kind": "typeface",
+      "id": "atf-german-no412-1896",
+      "name": "ATF German Plain No. 412",
+      "postscript_name": "ATFGermanPlainNo412-Regular",
+      "year": 1896,
+      "version": "1.000",
+      "style": "Regular",
+      "designer": "Uncredited in the consulted specimens",
+      "foundry": "American Type Founders Company, Branch 4",
+      "description": "The historical German Plain Face No. 412 with open swashed capitals and directly witnessed Fraktur text.",
+      "observed": "The 12-point Collective specimen supplies the historical capital, lowercase and numeral charts and original prose. Handy prints the same numbered face with lowercase j and corroborates capital I.",
+      "reconstructed": "Digitally spaced at one scalable size. The historical I and J share one outline. The conventional hyphen key enters the directly witnessed double hyphen.",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz1234567890äöüßſ!.,;—⸗-",
+      "sample_text": "Natur! Wir sind von ihr umgeben.",
+      "character_set_notes": "The full historical alphabet and ten figures, original long s and round s, three lower umlauts, ß and six directly witnessed punctuation sorts.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "sources": [
+        {
+          "title": "ATF Collective Specimen Book 1896, German Plain Faces No. 412, printed p. 563",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-23-blackletter-text-german-publicdomain.pdf#page=22",
+          "rights_url": "https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html",
+          "pdf_part": 23,
+          "pdf_page": 22,
+          "printed_page": 563,
+          "file": "reference/atf-collective-1896-p563.jpg",
+          "sha256": "e99314523b7d9df49ee9bed0b2a10410c4678388bfb7d5d727bba12d32f8383a",
+          "pixels": [
+            5080,
+            7007
+          ],
+          "rights": "Historical United States specimen in the public domain by age. Original source image retained."
+        },
+        {
+          "title": "ATF Handy Book 1897, German Plain Faces No. 412, printed p. 348, archive leaf 367",
+          "url": "https://archive.org/details/cu31924014559730/page/n367/mode/1up",
+          "rights_url": "https://archive.org/metadata/cu31924014559730",
+          "archive_leaf": 367,
+          "printed_page": 348,
+          "file": "reference/atf-handy-1897-leaf-367.jp2",
+          "sha256": "5bf6d220c6e0e44d0772e4ca696699bfaa57ab0ccfe0f67324ff7c209d3b658d",
+          "pixels": [
+            1478,
+            2325
+          ],
+          "rights": "Historical United States specimen in the public domain by age. Original source image retained."
+        }
+      ],
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "FontTools",
+          "Pillow"
+        ],
+        "notes": "Original case chart combined with two contemporary same-number prose witnesses."
+      },
+      "characters": 75,
+      "glyphs": 74
+    },
+    {
+      "schema_version": 1,
+      "id": "atf-hebrew-no1-1896",
+      "name": "ATF Hebrew No. 1 1896",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "ATFHebrewNo11896-Regular",
+      "year": 1896,
+      "designer": "Uncredited in the specimen",
+      "foundry": "American Type Founders Company",
+      "description": "Square Hebrew book type with a complete base alphabet, descending finals and historical justification sorts.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "sample_text": "דברי קהלת בן־דוד",
+      "character_set": " אבגדהוזחטיכךלמםנןסעפףצץקרשתﬡﬣﬥﬦﬨﭏ־׃",
+      "sources": [
+        {
+          "title": "American Type Founders Collective Specimen (1896), Hebrew No. 1, printed p. 25",
+          "file": "reference/atf-1896-collective-hebrew-no1-p25.jpg",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-03-furniture-rule-music-greek-hebrew-publicdomain.pdf",
+          "rights_url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-03-furniture-rule-music-greek-hebrew-publicdomain.pdf",
+          "rights": "Original 1896 United States publication, public domain by age. Exact embedded JPEG from the Garland copy."
+        }
+      ],
+      "observed": "Complete plain Hebrew alphabet and final letters, five wide justification letters and the Alef-Lamed ligature from the 10-point stock rows. Maqaf and sof pasuq follow the original 12-point prose.",
+      "reconstructed": "Digital sidebearings, word space and OpenType substitutions.",
+      "character_set_notes": "Includes the entire plain job font. Stylistic Set 1 enables the five original wide letters. Discretionary Ligatures enables Alef-Lamed. The historical specimen sold vowel accents separately.",
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "Pillow 12.3.0",
+          "fontTools 4.64.0"
+        ],
+        "notes": "The 10-point stock chart supplies the base and special letters. The 12-point classical excerpt supplies two printed marks."
+      },
+      "characters": 36,
+      "glyphs": 37
+    },
+    {
+      "schema_version": 1,
+      "id": "atf-hebrew-no2-1896",
+      "name": "ATF Hebrew No. 2 1896",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "ATFHebrewNo21896-Regular",
+      "year": 1896,
+      "designer": "Uncredited in the specimen",
+      "foundry": "American Type Founders Company",
+      "description": "Square Hebrew type designed for unpointed newspaper text, with wedge-shaped stroke ends and long final letters.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "sample_text": "פיר בוכדרוקער",
+      "observed": "Twenty-two plain Hebrew letters and all five final letters from the 24-point alphabet row. Comma, period and Hebrew maqaf are taken from the accompanying prose.",
+      "reconstructed": "Digital sidebearings and a standard word space.",
+      "sources": [
+        {
+          "title": "American Type Founders Collective Specimen (1896), Hebrew No. 2, printed p. 24",
+          "file": "reference/atf-1896-collective-hebrew-no2-p24.jpg",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-03-furniture-rule-music-greek-hebrew-publicdomain.pdf",
+          "rights": "Original American Type Founders specimen published in the United States in 1896, public domain by age.",
+          "rights_url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-03-furniture-rule-music-greek-hebrew-publicdomain.pdf"
+        }
+      ],
+      "character_set": " אבגדהוזחטיכךלמםנןסעפףצץקרשת,.־",
+      "character_set_notes": "The complete plain Hebrew alphabet and its five finals, with space and three observed punctuation marks. The general Hebrew ordering chart also includes pointed and accented letters.",
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "Pillow 12.3.0",
+          "fontTools 4.64.0"
+        ],
+        "notes": "One scalable revival from the large native alphabet, with matching period and maqaf witnesses from smaller showings."
+      },
+      "characters": 31,
+      "glyphs": 32
+    },
+    {
+      "schema_version": 1,
+      "kind": "typeface",
+      "id": "atf-jenson-old-style-1896",
+      "name": "ATF Jenson Old Style 1896",
+      "postscript_name": "ATFJensonOldStyle1896-Regular",
+      "year": 1896,
+      "version": "1.000",
+      "style": "Regular",
+      "designer": "Uncredited in the consulted specimen",
+      "foundry": "American Type Founders Company",
+      "description": "The nineteenth-century ATF Jenson Old Style, with an angled e crossbar and deep letterform cuts.",
+      "observed": "Regular Roman capitals, lowercase, figures and selected punctuation from complete printed witnesses in three contemporary ATF specimen books.",
+      "reconstructed": "Digital letter spacing, combined optical-scale baseline and rectangular space.",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,-’",
+      "sample_text": "The invention of printing",
+      "character_set_notes": "Both original letter cases and ten figures are fully witnessed. Four punctuation signs occur within the printed prose.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "sources": [
+        {
+          "title": "ATF Collective Specimen Book (1896), Jenson Old Style, printed p. 401",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-19-publicdomain.pdf#page=1",
+          "rights_url": "https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html",
+          "pdf_part": 19,
+          "pdf_page": 1,
+          "file": "reference/atf-collective-1896-p401.jpg",
+          "sha256": "d833a5351725065642b0632e002724cc9695f3859360b3da5302ff9554dfb51e",
+          "pixels": [
+            5080,
+            7007
+          ],
+          "printed_page": 401,
+          "rights": "Original United States specimen, public domain by age. Native historical image retained."
+        },
+        {
+          "title": "ATF Collective Specimen Book (1896), Jenson Old Style, printed p. 405",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-19-publicdomain.pdf#page=5",
+          "rights_url": "https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html",
+          "pdf_part": 19,
+          "pdf_page": 5,
+          "file": "reference/atf-collective-1896-p405.jpg",
+          "sha256": "c9559390d460afd60200d83b7419a731918e08809227b7b686c6d474069f8e1f",
+          "pixels": [
+            5080,
+            7007
+          ],
+          "printed_page": 405,
+          "rights": "Original United States specimen, public domain by age. Native historical image retained."
+        },
+        {
+          "title": "ATF Collective Specimen Book (1896), Jenson Old Style, printed p. 408",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-19-publicdomain.pdf#page=8",
+          "rights_url": "https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html",
+          "pdf_part": 19,
+          "pdf_page": 8,
+          "file": "reference/atf-collective-1896-p408.jpg",
+          "sha256": "8135a43654f59bff398651a30f519fb7dbf96d6b4e9cfda47c5e18d946e10b02",
+          "pixels": [
+            5080,
+            7007
+          ],
+          "printed_page": 408,
+          "rights": "Original United States specimen, public domain by age. Native historical image retained."
+        },
+        {
+          "title": "ATF Collective Specimen Book (1896), Jenson Old Style, printed p. 409",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-19-publicdomain.pdf#page=9",
+          "rights_url": "https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html",
+          "pdf_part": 19,
+          "pdf_page": 9,
+          "file": "reference/atf-collective-1896-p409.jpg",
+          "sha256": "31cdd37d916dbf7a3a28a084f4e5738fc8f27fd547b2d00f4e15912c3fd00089",
+          "pixels": [
+            5080,
+            7007
+          ],
+          "printed_page": 409,
+          "rights": "Original United States specimen, public domain by age. Native historical image retained."
+        },
+        {
+          "title": "ATF Collective Specimen Book (1896), Jenson Old Style, printed p. 410",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-19-publicdomain.pdf#page=10",
+          "rights_url": "https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html",
+          "pdf_part": 19,
+          "pdf_page": 10,
+          "file": "reference/atf-collective-1896-p410.jpg",
+          "sha256": "b2f7cfad14205b5fa5789c74a16c29d8fa7208d9dc4ce31db15cbe89d516a32d",
+          "pixels": [
+            5080,
+            7007
+          ],
+          "printed_page": 410,
+          "rights": "Original United States specimen, public domain by age. Native historical image retained."
+        },
+        {
+          "title": "ATF Collective Specimen Book (1896), Jenson Old Style, printed p. 411",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-19-publicdomain.pdf#page=11",
+          "rights_url": "https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html",
+          "pdf_part": 19,
+          "pdf_page": 11,
+          "file": "reference/atf-collective-1896-p411.jpg",
+          "sha256": "492512633f1ce60ac0a56748ff8f00dc9e0d5282db8503916eeb2de0e1c3b5e2",
+          "pixels": [
+            5080,
+            7007
+          ],
+          "printed_page": 411,
+          "rights": "Original United States specimen, public domain by age. Native historical image retained."
+        },
+        {
+          "title": "ATF Collective Specimen Book (1896), Jenson Old Style, printed p. 412",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-19-publicdomain.pdf#page=12",
+          "rights_url": "https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html",
+          "pdf_part": 19,
+          "pdf_page": 12,
+          "file": "reference/atf-collective-1896-p412.jpg",
+          "sha256": "403e6e17f3b856fa244518a48e515eb2f6c65351b018f6f38b2c0a86f0ef18eb",
+          "pixels": [
+            5080,
+            7007
+          ],
+          "printed_page": 412,
+          "rights": "Original United States specimen, public domain by age. Native historical image retained."
+        },
+        {
+          "title": "ATF Desk Book of Specimens of Type (1898), Poster Jenson Old Style, printed p. 126, archive leaf 148",
+          "url": "https://archive.org/details/deskbookofprinti00amer/page/n148/mode/1up",
+          "rights_url": "https://archive.org/metadata/deskbookofprinti00amer",
+          "archive_leaf": 148,
+          "file": "reference/atf-desk-1898-leaf-148.jp2",
+          "sha256": "5f7323923684cc89294a5dd310cb6ef6b09ea03b7ec2b62c38a59da9e34abb15",
+          "pixels": [
+            1995,
+            3660
+          ],
+          "printed_page": 126,
+          "rights": "Original United States specimen, public domain by age. Native historical image retained."
+        },
+        {
+          "title": "ATF Pacific Coast Blue Book, Jenson Old Style, printed p. 332, archive leaf 336",
+          "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n336/mode/1up",
+          "rights_url": "https://archive.org/metadata/pacificcoastblue00amerrich",
+          "archive_leaf": 336,
+          "file": "reference/atf-pacific-1896-leaf-336.jp2",
+          "sha256": "b61d1db76573c5fcaf3950bb795f352c4f8bd2c8998fd20a6af6bdb158a83ea7",
+          "pixels": [
+            5010,
+            3336
+          ],
+          "printed_page": 332,
+          "rights": "Original United States specimen, public domain by age. Native historical image retained."
+        }
+      ],
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "FontTools",
+          "Pillow"
+        ],
+        "notes": "Direct photographs of each original outline. Thirteen historically sold bodies contribute to the witness hierarchy."
+      },
+      "characters": 67,
+      "glyphs": 68
+    },
+    {
+      "schema_version": 1,
+      "id": "atf-mackellar-old-style-1896",
+      "name": "ATF MacKellar Old Style 1896",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "ATFMacKellarOldStyle1896-Regular",
+      "year": 1896,
+      "designer": "Uncredited in the specimen",
+      "foundry": "MacKellar, Smiths & Jordan Foundry, Philadelphia, shown by American Type Founders Company",
+      "description": "The MacKellar Series old-style book face with wide serifed capitals and a horizontal Q tail.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "sample_text": "Inventors seek exact knowledge",
+      "sources": [
+        {
+          "title": "American Type Founders Collective Specimen (1896), The MacKellar Series, Old Style No. 70, printed p. 81",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-08-publicdomain.pdf",
+          "file": "reference/atf-1896-collective-p81.jpg",
+          "rights": "Original American Type Founders specimen published in the United States in 1896, public domain by age.",
+          "rights_url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-08-publicdomain.pdf"
+        },
+        {
+          "title": "American Type Founders Collective Specimen (1896), Synopsis of Roman Faces, 12 Point Old Style No. 70, printed p. 37",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-04-synopsis-of-roman-faces-publicdomain.pdf",
+          "file": "reference/atf-1896-collective-p37.jpg",
+          "rights": "Original American Type Founders specimen published in the United States in 1896, public domain by age.",
+          "rights_url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-04-synopsis-of-roman-faces-publicdomain.pdf"
+        }
+      ],
+      "observed": "Both complete Latin cases, ten figures and the original punctuation sorts .,: from printed p. 81. The 6-point line on p. 81 supplies q in question. The matched 12-point Synopsis setting on p. 37 supplies x in Mexico.",
+      "reconstructed": "Digital space, sidebearings and baseline registration.",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,:",
+      "character_set_notes": "Two complete Latin alphabets, the ten observed figures and the separately witnessed signs shown in the source review.",
+      "character_style": "mixed-case",
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "Pillow 12.3.0",
+          "fontTools 4.64.0"
+        ],
+        "notes": "Word-level cut coordinates and original stock-row alignment are retained."
+      },
+      "characters": 66,
+      "glyphs": 67
+    },
+    {
+      "schema_version": 1,
+      "id": "atf-mail-list-figures-1896",
+      "kind": "typeface",
+      "name": "ATF Mail List Figures 1896",
+      "postscript_name": "ATFMailListFigures1896-Regular",
+      "year": 1896,
+      "version": "1.000",
+      "style": "Regular",
+      "designer": "Uncredited in the specimen",
+      "foundry": "American Type Founders Company, Branches 3 and 4",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "description": "Ten sharply condensed numerals cast four to an em for mailing-list dates.",
+      "observed": "Original complete individual numeral row beside Mail List Logotypes No. 41 on p. 581. Dated examples above and below corroborate the same four-to-em stock.",
+      "reconstructed": "One-quarter-em spacing follows the label and native figure pitch. Each numeral retains its own witnessed silhouette.",
+      "sources": [
+        {
+          "title": "American Type Founders Collective Specimen (1896), Mail List Logotypes, four-to-em figures, p. 581",
+          "file": "reference/atf-collective-1896-p581.jpg",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-24-mail-list-super-sub-fractions-publicdomain.pdf#page=1",
+          "rights_url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-24-mail-list-super-sub-fractions-publicdomain.pdf",
+          "rights": "Historical United States publication in the public domain by age. Original page JPEG retained.",
+          "printed_page": 581,
+          "pdf_part": 24,
+          "pdf_page": 1,
+          "sha256": "ed1973a052d805692e57f8ae6d1901c161d6e32ac40540dabd6cfb01ca7e3c1a",
+          "pixels": [
+            5080,
+            7007
+          ]
+        }
+      ],
+      "sample_text": "1234567890",
+      "character_set": " 1234567890 ",
+      "character_set_notes": "All ten original four-to-em figures, ordinary space and matching figure space.",
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "Pillow",
+          "FontTools"
+        ],
+        "notes": "Each source numeral is fully original. No letters are included in this technical stock."
+      },
+      "characters": 12,
+      "glyphs": 13
+    },
+    {
+      "schema_version": 1,
+      "id": "atf-old-style-no73-1896",
+      "name": "ATF Old Style No. 73 1896",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "ATFOldStyleNo731896-Regular",
+      "year": 1896,
+      "designer": "Uncredited in the specimen",
+      "foundry": "American Type Founders Company, branch designation B12–19 in the specimen",
+      "description": "A broad old-style Roman with wedge serifs, compact numbers and a short sweeping Q tail.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "sample_text": "Inventors seek exact knowledge",
+      "sources": [
+        {
+          "title": "American Type Founders Collective Specimen (1896), Old Style No. 73, printed p. 95",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-08-publicdomain.pdf",
+          "file": "reference/atf-1896-collective-p95.jpg",
+          "rights": "Original American Type Founders specimen published in the United States in 1896, public domain by age.",
+          "rights_url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-08-publicdomain.pdf"
+        }
+      ],
+      "observed": "Both complete Latin cases, ten figures and the original punctuation sorts .,- from printed p. 95. The 5½-point lower-left prose supplies x in exact. The sharper 6-point lining cut supplies all ten figures.",
+      "reconstructed": "Digital space, sidebearings and baseline registration.",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,-",
+      "character_set_notes": "Two complete Latin alphabets, the ten observed figures and the separately witnessed signs shown in the source review.",
+      "character_style": "mixed-case",
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "Pillow 12.3.0",
+          "fontTools 4.64.0"
+        ],
+        "notes": "Word-level cut coordinates and original stock-row alignment are retained."
+      },
+      "characters": 66,
+      "glyphs": 67
+    },
+    {
+      "schema_version": 1,
+      "id": "atf-overgrown-1896",
+      "name": "ATF Overgrown 1896",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "ATFOvergrown1896-Regular",
+      "year": 1896,
+      "designer": "Uncredited in the specimen",
+      "foundry": "American Type Founders Company, branch designation B1–18 in the specimen",
+      "description": "An old-style Roman with a tall lowercase, long J, strongly bracketed serifs and a curled Q tail.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "sample_text": "Inventors seek exact knowledge",
+      "sources": [
+        {
+          "title": "American Type Founders Collective Specimen (1896), Overgrown Series, Old Style No. 80, printed p. 109",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-08-publicdomain.pdf",
+          "file": "reference/atf-1896-collective-p109.jpg",
+          "rights": "Original American Type Founders specimen published in the United States in 1896, public domain by age.",
+          "rights_url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-08-publicdomain.pdf"
+        }
+      ],
+      "observed": "Both complete Latin cases, ten figures and the original punctuation sorts .,:;- from printed p. 109. Eight-point impressions strengthen the M and W hairlines. Both full stock rows identify Old Style No. 80.",
+      "reconstructed": "Digital space, sidebearings and baseline registration.",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,:;-",
+      "character_set_notes": "Two complete Latin alphabets, the ten observed figures and the separately witnessed signs shown in the source review.",
+      "character_style": "mixed-case",
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "Pillow 12.3.0",
+          "fontTools 4.64.0"
+        ],
+        "notes": "Word-level cut coordinates and original stock-row alignment are retained."
+      },
+      "characters": 68,
+      "glyphs": 69
+    },
+    {
+      "schema_version": 1,
+      "id": "atf-piece-fractions-1896",
+      "name": "ATF Piece Fractions 1896",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "ATFPieceFractions1896-Regular",
+      "year": 1896,
+      "designer": "Uncredited in the specimen",
+      "foundry": "American Type Founders Company, branch designation B4",
+      "description": "Stacked composing numerals with separate original numerator and barred-denominator forms.",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "license": "MIT OR OFL-1.1",
+      "sample_text": "1234567890",
+      "observed": "Ten numerators and the paired barred denominator stock from the native 12-point Piece Fractions row.",
+      "reconstructed": "A standard half-em interval and clean ruled bars follow the specimen. The corresponding intact numerals provide the boundaries where figures and rules touch.",
+      "character_set": " 1234567890 ",
+      "character_set_notes": "All ten figures, a space and figure space. Select stylistic set 1 or the denominators feature on the denominator line.",
+      "sources": [
+        {
+          "title": "American Type Founders Collective Specimen (1896), Piece Fractions, printed p. 583",
+          "file": "reference/atf-1896-collective-p583.jpg",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-24-mail-list-super-sub-fractions-publicdomain.pdf",
+          "rights": "Original American Type Founders specimen published in the United States in 1896, public domain by age.",
+          "rights_url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-24-mail-list-super-sub-fractions-publicdomain.pdf"
+        }
+      ],
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "Pillow 12.3.0",
+          "fontTools 4.64.0"
+        ],
+        "notes": "Exact page witnesses and separate rule measurements are retained."
+      },
+      "characters": 12,
+      "glyphs": 23
+    },
+    {
+      "schema_version": 1,
+      "id": "atf-porson-greek-1896",
+      "name": "ATF Porson Greek 1896",
+      "style": "Regular",
+      "postscript_name": "ATFPorsonGreek1896-Regular",
+      "version": "1.000",
+      "year": 1896,
+      "foundry": "American Type Founders Company",
+      "designer": "Porson style, uncredited in this specimen",
+      "description": "Porson Greek with upright capitals, flowing sloped lowercase, and the polytonic accents used to set classical Greek.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "sample_text": "Ἀρταξέρξης καὶ Κῦρος",
+      "observed": "The complete plain Greek alphabet with final sigma, digamma, punctuation, and the vowel and accent forms printed on p. 23.",
+      "reconstructed": "Polytonic combinations use outline components traced from the original accent stock. Digital spacing, application of those components and Unicode mappings are new.",
+      "character_set": " ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρσςτυφχψω',.;`¨¯´·˘̀́̄̆̈̓̔͂ͅͺ;΄΅Ά·ΈΉΊΌΎΏΐΪΫάέήίΰϊϋόύώϝἀἁἂἃἄἅἆἇἈἉἊἋἌἍἎἏἐἑἒἓἔἕἘἙἚἛἜἝἠἡἢἣἤἥἦἧἨἩἪἫἬἭἮἯἰἱἲἳἴἵἶἷἸἹἺἻἼἽἾἿὀὁὂὃὄὅὈὉὊὋὌὍὐὑὒὓὔὕὖὗὙὛὝὟὠὡὢὣὤὥὦὧὨὩὪὫὬὭὮὯὰάὲέὴήὶίὸόὺύὼώᾀᾁᾂᾃᾄᾅᾆᾇᾈᾉᾊᾋᾌᾍᾎᾏᾐᾑᾒᾓᾔᾕᾖᾗᾘᾙᾚᾛᾜᾝᾞᾟᾠᾡᾢᾣᾤᾥᾦᾧᾨᾩᾪᾫᾬᾭᾮᾯᾰᾱᾲᾳᾴᾶᾷᾸᾹᾺΆᾼ᾽ι᾿῀῁ῂῃῄῆῇῈΈῊΉῌ῍῎῏ῐῑῒΐῖῗῘῙῚΊ῝῞῟ῠῡῢΰῤῥῦῧῨῩῪΎῬ῭΅`ῲῳῴῶῷῸΌῺΏῼ´῾’",
+      "character_set_notes": "The complete standard Greek alphabet in both cases, Greek digamma in lowercase, period Greek punctuation and direct and combined polytonic characters. The source notes identify each digital combination.",
+      "sources": [
+        {
+          "title": "American Type Founders Collective Specimen (1896), Porson Greek, printed p. 23",
+          "file": "reference/atf-1896-collective-porson-greek-p23.jpg",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-03-furniture-rule-music-greek-hebrew-publicdomain.pdf",
+          "rights": "Original American Type Founders specimen published in the United States in 1896, public domain by age.",
+          "rights_url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-03-furniture-rule-music-greek-hebrew-publicdomain.pdf"
+        }
+      ],
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "Pillow 12.3.0",
+          "fontTools 4.64.0"
+        ],
+        "notes": "The native printed alphabet and standalone foundry accent stock define the revival."
+      },
+      "characters": 329,
+      "glyphs": 304
+    },
+    {
+      "schema_version": 1,
+      "id": "atf-ronaldson-old-style-1896",
+      "kind": "typeface",
+      "name": "ATF Ronaldson Old Style 1896",
+      "postscript_name": "ATFRonaldsonOldStyle1896-Regular",
+      "year": 1896,
+      "version": "1.000",
+      "style": "Regular",
+      "designer": "Uncredited in the consulted specimens",
+      "foundry": "MacKellar, Smiths & Jordan Foundry, shown by American Type Founders Company",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "description": "The historical named Ronaldson No. 72 book Roman with angled wedge serifs, curved Q and old-style figures.",
+      "observed": "Original p. 86 names the Ronaldson Series. The cleaner same-stock 12-point showing on the 1897 p. 100 supplies the standard alphabet and figures. Collective p. 37 and p. 86 supply original j, x and z.",
+      "reconstructed": "The original body sizes use a single digital scale and spacing. Lowercase supplements are fitted to directly measured x-height.",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,;’-",
+      "sample_text": "American Printing Types",
+      "character_set_notes": "The full historical Roman uppercase, lowercase and figures with five directly witnessed punctuation signs.",
+      "sources": [
+        {
+          "title": "Specimens of Modern Printing Types (1897), Ronaldson Old Style No. 72, p. 100, archive leaf 144",
+          "file": "reference/atf-new-york-1897-leaf-144.jp2",
+          "url": "https://archive.org/details/specimensofprint00amerrich/page/n144/mode/1up",
+          "rights_url": "https://archive.org/details/specimensofprint00amerrich/page/n144/mode/1up",
+          "sha256": "26db238429ad6a65258e774c50738e89e1a12672e322cd6d0c33658d6bdf43f7",
+          "rights": "Historical United States publication in the public domain by age. Native image retained.",
+          "pixels": [
+            5010,
+            3336
+          ],
+          "role": "12-point chart and original prose"
+        },
+        {
+          "title": "ATF Collective Specimen (1896), Ronaldson Old Style No. 72, p. 86",
+          "file": "reference/atf-collective-p86.jpg",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-08-publicdomain.pdf#page=15",
+          "rights_url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-08-publicdomain.pdf#page=15",
+          "sha256": "5ff7b313f298ae3a513be6525e4cc6bd63037eb77f8a5ac7ec640f9ddc12472b",
+          "rights": "Historical United States publication in the public domain by age. Native image retained.",
+          "pixels": [
+            5080,
+            7007
+          ],
+          "role": "9-point j in subject"
+        },
+        {
+          "title": "ATF Collective Specimen (1896), Roman synopsis, 12-point Old Style No. 72, p. 37",
+          "file": "reference/atf-collective-p37.jpg",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-04-publicdomain.pdf#page=10",
+          "rights_url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-04-publicdomain.pdf#page=10",
+          "sha256": "edbbc207649a247ddfb59317294fa88fb2dbe63d8316aa70a7bb3b0e88575ee6",
+          "rights": "Historical United States publication in the public domain by age. Native image retained.",
+          "pixels": [
+            5080,
+            7007
+          ],
+          "role": "12-point x and z in Mexico and Mendoza"
+        }
+      ],
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "Pillow",
+          "FontTools"
+        ],
+        "notes": "The 12-point figure chart and the original asymmetric overshoots are retained."
+      },
+      "characters": 68,
+      "glyphs": 69
+    },
+    {
+      "schema_version": 1,
+      "id": "atf-special-figures-1896",
+      "name": "ATF Special Figures 1896",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "ATFSpecialFigures1896-Regular",
+      "year": 1896,
+      "designer": "Uncredited in the specimen",
+      "foundry": "American Type Founders Company, branch designation B4",
+      "description": "En-set newspaper numerals with three original book and commercial figure styles available through OpenType.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "sample_text": "1234567890 $1896",
+      "observed": "The complete En Newspaper Figures and the independently labelled Five-Eighth, Three-Quarter and Five-Seventh stock. Each fractional-width series contains all ten figures and its own dollar sign.",
+      "reconstructed": "Digital spacing, equal advance cells and alternate assignments.",
+      "character_set": " 1234567890$ ",
+      "character_set_notes": "Decimal figures, dollar and spaces. Use stylistic sets 1, 2 and 3 to select the three separately printed width series.",
+      "sources": [
+        {
+          "title": "American Type Founders Collective Specimen (1896), Special Figures, printed p. 582",
+          "file": "reference/atf-1896-collective-p582.jpg",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-24-mail-list-super-sub-fractions-publicdomain.pdf",
+          "rights": "Original American Type Founders specimen published in the United States in 1896, public domain by age.",
+          "rights_url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-24-mail-list-super-sub-fractions-publicdomain.pdf"
+        }
+      ],
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "Pillow 12.3.0",
+          "fontTools 4.64.0"
+        ],
+        "notes": "All printed native outlines are registered by their exact stock names."
+      },
+      "characters": 13,
+      "glyphs": 50
+    },
+    {
+      "schema_version": 1,
+      "id": "atf-white-face-figures-no1-1896",
+      "name": "ATF White-Face Figures No. 1 1896",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "ATFWhiteFaceFiguresNo11896-Regular",
+      "year": 1896,
+      "designer": "Uncredited in the specimen",
+      "foundry": "American Type Founders Company, branch designation B12",
+      "description": "Tabular cut-out numerals and punctuation for white afternoon hours on black timetable strips.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "sample_text": "9.45 6.00 8.19",
+      "character_set": " 1234567890.",
+      "character_set_notes": "This numeral stock supplies all ten reverse figures and the original white period. Word space separates blocks of times.",
+      "observed": "All ten white figures and the stop from the 8-point White-Face Figures No. 1 timetable on p. 582.",
+      "reconstructed": "Digit and period cell dimensions follow the printed row pitch and widths. The rectangles have clean, aligned edges with white negative outlines taken from the source.",
+      "sources": [
+        {
+          "title": "American Type Founders Collective Specimen (1896), White-Face Figures, 8 Point No. 1, printed p. 582",
+          "file": "reference/atf-1896-collective-p582.jpg",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-24-mail-list-super-sub-fractions-publicdomain.pdf",
+          "rights": "Original American Type Founders specimen published in the United States in 1896, public domain by age.",
+          "rights_url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-24-mail-list-super-sub-fractions-publicdomain.pdf"
+        }
+      ],
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "Pillow 12.3.0",
+          "fontTools 4.64.0"
+        ],
+        "notes": "The original white outlines are treated as cutouts in the native measured timetable cell."
+      },
+      "characters": 12,
+      "glyphs": 13
+    },
+    {
+      "schema_version": 1,
+      "id": "atf-wilson-roman-1896",
+      "name": "ATF Wilson Roman 1896",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "ATFWilsonRoman1896-Regular",
+      "year": 1896,
+      "designer": "Uncredited in the specimen",
+      "foundry": "Boston Type Foundry, Boston, shown by American Type Founders Company",
+      "description": "Boston's Wilson book Roman with broad hairline serifs, strongly contrasted capital strokes and lining figures.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "sample_text": "Inventors seek exact knowledge",
+      "sources": [
+        {
+          "title": "American Type Founders Collective Specimen (1896), Wilson Series, Roman No. 60, printed p. 68",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-08-publicdomain.pdf",
+          "file": "reference/atf-1896-collective-p68.jpg",
+          "rights": "Original American Type Founders specimen published in the United States in 1896, public domain by age.",
+          "rights_url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-08-publicdomain.pdf"
+        },
+        {
+          "title": "American Type Founders Collective Specimen (1896), Synopsis of Roman Faces, 10 Point Roman No. 60, printed p. 34",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-04-synopsis-of-roman-faces-publicdomain.pdf",
+          "file": "reference/atf-1896-collective-p34.jpg",
+          "rights": "Original American Type Founders specimen published in the United States in 1896, public domain by age.",
+          "rights_url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-04-synopsis-of-roman-faces-publicdomain.pdf"
+        },
+        {
+          "title": "American Type Founders Collective Specimen (1896), Wilson Series, Roman No. 60, 18-point original figure stock, printed p. 69",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-08-publicdomain.pdf",
+          "file": "reference/atf-1896-collective-p69.jpg",
+          "rights": "Original American Type Founders specimen published in the United States in 1896, public domain by age.",
+          "rights_url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-08-publicdomain.pdf"
+        }
+      ],
+      "observed": "Both complete Latin cases, ten figures and the original punctuation sorts .,- from printed p. 68. The matched 10-point Roman No. 60 in the Synopsis on p. 34 supplies the lower x in Mexico. The 18-point figure row on p. 69 supplies the clearest original lining figures.",
+      "reconstructed": "Digital space, sidebearings and baseline registration.",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,-",
+      "character_set_notes": "Two complete Latin alphabets, the ten observed figures and the separately witnessed signs shown in the source review.",
+      "character_style": "mixed-case",
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "Pillow 12.3.0",
+          "fontTools 4.64.0"
+        ],
+        "notes": "Word-level cut coordinates and original stock-row alignment are retained."
+      },
+      "characters": 66,
+      "glyphs": 67
+    },
+    {
+      "schema_version": 1,
       "id": "atlanta-1889",
       "name": "Atlanta 1889",
       "style": "Regular",
@@ -1284,6 +2476,65 @@
       },
       "characters": 67,
       "glyphs": 67
+    },
+    {
+      "schema_version": 1,
+      "id": "cincinnati-gothic-initials-1883",
+      "name": "Cincinnati Gothic Initials 1883",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "CincinnatiGothicInitials1883-Regular",
+      "year": 1883,
+      "designer": "George F. Giesecke of Leipzig, Saxony",
+      "foundry": "Cincinnati Type Foundry",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "description": "Gothic capitals with hooked terminals, accompanied by an ornamented alphabet and the foundry’s separately printed second-ink blocks.",
+      "sample_text": "GOTHIC",
+      "observed": "Giesecke’s March 20, 1883 patent prints all 26 ornamented capitals. The Cincinnati specimen of 1888 and the 1896 collective specimen identify corresponding plain, ornamented and two-colour stock. ATF p. 705 supplies both printing blocks for each capital. Its p. 706 prints a complete plain alphabet and larger ornamented examples.",
+      "reconstructed": "The four historical body sizes share a digital cap line. The matched plain and second-ink letters share their advance and physical scale. Digital bearings, baseline and the relative placement of the two printed passes follow the measured chart.",
+      "sources": [
+        {
+          "title": "American Type Founders Company, 1896 Philadelphia collective specimen, printed p. 705, historical part 30, PDF page 1",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-30-initials-publicdomain.pdf#page=1",
+          "file": "reference/atf-1896-p705.jpg",
+          "rights": "United States printing or patent publication before 1900, public domain by age. Original page image retained.",
+          "rights_url": "https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html"
+        },
+        {
+          "title": "American Type Founders Company, 1896 Philadelphia collective specimen, printed p. 706, historical part 30, PDF page 2",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-30-initials-publicdomain.pdf#page=2",
+          "file": "reference/atf-1896-p706.jpg",
+          "rights": "United States printing or patent publication before 1900, public domain by age. Original page image retained.",
+          "rights_url": "https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html"
+        },
+        {
+          "title": "Cincinnati Type Foundry, Seventeenth Book of Specimens (1888), printed p. 106, New York Public Library copy",
+          "url": "https://hdl.handle.net/2027/nyp.33433006348324?urlappend=%3Bseq=144",
+          "file": "reference/cincinnati-1888-p106.png",
+          "rights": "United States printing or patent publication before 1900, public domain by age. Original page image retained.",
+          "rights_url": "https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/cincinnati/index.html"
+        },
+        {
+          "title": "Cincinnati Type Foundry, Seventeenth Book of Specimens (1888), printed p. 107, New York Public Library copy",
+          "url": "https://hdl.handle.net/2027/nyp.33433006348324?urlappend=%3Bseq=145",
+          "file": "reference/cincinnati-1888-p107.png",
+          "rights": "United States printing or patent publication before 1900, public domain by age. Original page image retained.",
+          "rights_url": "https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/cincinnati/index.html"
+        },
+        {
+          "title": "George F. Giesecke, U.S. design patent 13,795, Gothic Initials, issued March 20, 1883, drawing sheet",
+          "url": "https://patents.google.com/patent/USD13795S/en",
+          "file": "reference/giesecke-1883-plate.png",
+          "rights": "United States printing or patent publication before 1900, public domain by age. Original page image retained.",
+          "rights_url": "https://patentimages.storage.googleapis.com/a0/78/96/aed93460f2cb54/USD13795.pdf"
+        }
+      ],
+      "character_style": "capitals-only",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "character_set_notes": "A–Z and space. Stylistic set 1 selects the ornamented form. Stylistic set 2 selects the corresponding second-ink block for a second pass at the same text position.",
+      "characters": 27,
+      "glyphs": 80
     },
     {
       "schema_version": 1,
@@ -2692,6 +3943,121 @@
     },
     {
       "schema_version": 1,
+      "id": "french-clarendon-1894",
+      "name": "French Clarendon 1894",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "FrenchClarendon1894-Regular",
+      "year": 1894,
+      "designer": "Uncredited in the consulted specimens",
+      "foundry": "John Ryan Foundry, specimen seller; also shown by American Type Founders, branch B4",
+      "description": "Reversed-contrast slab serif with thin uprights, heavy horizontal serifs and compact lining figures.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "sample_text": "Picturesque Novels and Latest Poems",
+      "character_style": "mixed-case",
+      "observed": "Both full Latin cases and all ten figures come from the named original French Clarendon. Ryan’s 1894 pages establish the family. The 1896 ATF source supplies the original lowercase q in Picturesque, and the GPO 1904 source supplies j and x.",
+      "reconstructed": "New digital spacing and compatible optical-body registration.",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,’",
+      "character_set_notes": "Complete Latin capitals and lowercase, decimal figures, space and the directly observed punctuation listed below.",
+      "sources": [
+        {
+          "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), French Clarendon, printed p. 195, archive leaf 201",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n201/mode/1up",
+          "file": "reference/ryan-1894-french-clarendon-p195.jp2",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan",
+          "rights": "Original United States publication in the public domain by age; native scan retained."
+        },
+        {
+          "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), French Clarendon, printed p. 196, archive leaf 202",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n202/mode/1up",
+          "file": "reference/ryan-1894-french-clarendon-p196.jp2",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan",
+          "rights": "Original United States publication in the public domain by age; native scan retained."
+        },
+        {
+          "title": "American Type Founders Collective Specimen (1896), French Clarendon No. 40, printed p. 190, part 12 PDF leaf 4",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-12-publicdomain.pdf",
+          "file": "reference/atf-1896-french-clarendon-p190.jpg",
+          "rights_url": "https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/",
+          "rights": "Original United States publication in the public domain by age; native scan retained."
+        },
+        {
+          "title": "Government Printing Office Specimens of Job Room Type (1904), French Clarendon, printed p. 128, archive leaf 144",
+          "url": "https://archive.org/details/123459_1904/page/n144/mode/1up",
+          "file": "reference/gpo-1904-french-clarendon-p128.jp2",
+          "rights_url": "https://archive.org/metadata/123459_1904",
+          "rights": "Original United States publication in the public domain by age; native scan retained."
+        }
+      ],
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "Pillow 12.3.0",
+          "fontTools 4.64.0"
+        ],
+        "notes": "One scalable regular cut. Original named sizes and native photos accompany the per-glyph recipe."
+      },
+      "characters": 66,
+      "glyphs": 67
+    },
+    {
+      "schema_version": 1,
+      "id": "french-old-style-no2-1892",
+      "name": "French Old Style No. 2 1892",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "FrenchOldStyleNo21892-Regular",
+      "year": 1892,
+      "designer": "Uncredited in the specimen",
+      "foundry": "Central Type Foundry, St. Louis, also shown by American Type Founders Company",
+      "description": "Central’s French Old Style No. 2 with wedge serifs, tall rounded bowls and lightly proportioned old-style figures.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "sample_text": "Inventors seek exact knowledge",
+      "sources": [
+        {
+          "title": "American Type Founders Collective Specimen (1896), French Old Style No. 2, printed p. 113",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-09-publicdomain.pdf",
+          "file": "reference/atf-1896-collective-p113.jpg",
+          "rights": "Original American Type Founders specimen published in the United States in 1896, public domain by age.",
+          "rights_url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-09-publicdomain.pdf"
+        },
+        {
+          "title": "Popular Designs for Artistic Printers (1892), 72-point French Old Style No. 2, unnumbered native archive leaf 54",
+          "file": "reference/central-boston-1892-leaf-54.jp2",
+          "url": "https://archive.org/details/CentralBoston1892Specimen/page/n54/mode/1up",
+          "rights": "Original United States publication of 1892, public domain by age. Local original JP2 from the University of Michigan copy.",
+          "rights_url": "https://archive.org/metadata/CentralBoston1892Specimen"
+        },
+        {
+          "title": "Specimens of Printing Types, American Type Founders Company (New York, 1897), 10-point French Old Style No. 2, printed p. 110",
+          "file": "reference/atf-new-york-1897-leaf-154.jp2",
+          "url": "https://archive.org/details/specimensofprint00amerrich/page/n154/mode/1up",
+          "rights": "Original United States publication of 1897, public domain by age. Unmodified raw archive photograph.",
+          "rights_url": "https://archive.org/metadata/specimensofprint00amerrich"
+        }
+      ],
+      "observed": "Both complete Latin cases, ten figures and the original punctuation sorts .,- from printed p. 113. The complete uppercase stock and all lowercase except x come from p. 113. The original 10-point x in extend on ATF New York 1897 p. 110 matches their weight. Central/Boston 1892 preserves the earlier 72-point witness.",
+      "reconstructed": "Digital space, sidebearings and baseline registration.",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,-",
+      "character_set_notes": "Two complete Latin alphabets, the ten observed figures and the separately witnessed signs shown in the source review.",
+      "character_style": "mixed-case",
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "Pillow 12.3.0",
+          "fontTools 4.64.0"
+        ],
+        "notes": "Word-level cut coordinates and original stock-row alignment are retained."
+      },
+      "characters": 66,
+      "glyphs": 67
+    },
+    {
+      "schema_version": 1,
       "id": "geometric-antique-1883",
       "name": "Geometric Antique 1883",
       "style": "Regular",
@@ -3876,6 +5242,203 @@
     },
     {
       "schema_version": 1,
+      "id": "mackellar-index-initials-1892",
+      "name": "MacKellar Index Initials 1892",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "MacKellarIndexInitials1892-Regular",
+      "year": 1892,
+      "designer": "Uncredited in the two specimen settings",
+      "foundry": "The MacKellar, Smiths & Jordan Co., Philadelphia",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "description": "Engraved pointing hands cross the stems of high-contrast ornamental initials. The hands preserve their original stippled shadow and individually fitted fingers.",
+      "sample_text": "INDEX",
+      "observed": "All 26 original electrotyped initials appear in the 1892 and 1896 specimens. The MacKellar plate marks the design as registered No. 166,601 and patent pending. The 1896 plate calls it patented.",
+      "reconstructed": "The digital sidebearings, word space and common baseline are editorial settings for initials originally sold as separate electrotypes.",
+      "sources": [
+        {
+          "title": "Specimens of Printing Types, The MacKellar, Smiths & Jordan Co. (Philadelphia, 1892), printed p. 482, archive leaf 390.",
+          "file": "reference/msj-1892-p482.jp2",
+          "url": "https://archive.org/details/specimensofprint00mackrich/page/n390/mode/1up",
+          "rights": "United States publication of 1892, public domain by age. Original digitized page from the University of California Libraries copy.",
+          "rights_url": "https://archive.org/metadata/specimensofprint00mackrich"
+        },
+        {
+          "title": "American Type Founders Company, Specimens of Type (Philadelphia, 1896), Index Initials, printed p. 707, historical part 30, PDF page 3.",
+          "file": "reference/atf-1896-p707.jpg",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-30-initials-publicdomain.pdf#page=3",
+          "rights": "United States publication of 1896, public domain by age. Historical page reproduced in the Garland facsimile and digitized by CircuitousRoot.",
+          "rights_url": "https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html"
+        }
+      ],
+      "character_style": "capitals-only",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "character_set_notes": "The complete capital alphabet A–Z is represented by source impressions. Space provides a digital separator.",
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "Pillow",
+          "fontTools"
+        ],
+        "notes": "The 1892 foundry plate preserves the fine lines more clearly. Each 1896 counterpart is located in the source record."
+      },
+      "characters": 27,
+      "glyphs": 28
+    },
+    {
+      "schema_version": 1,
+      "id": "mackellar-index-initials-second-series-1891",
+      "name": "MacKellar Index Initials Second Series 1891",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "MacKellarIndexInitialsSecondSeries1891-Regular",
+      "year": 1891,
+      "designer": "Uncredited in the two specimen settings",
+      "foundry": "The MacKellar, Smiths & Jordan Co., Philadelphia",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "description": "Fine outline hands point across the strokes of high-contrast ornamental capitals. The hand, wrist and letter were engraved together for each initial.",
+      "sample_text": "INDEX",
+      "observed": "All 26 original electrotyped initials appear in the 1892 and 1896 specimens. The foundry dated the patent November 3, 1891 on its 1892 specimen. The second series has a separately engraved outline hand and separately drawn capitals.",
+      "reconstructed": "The digital sidebearings, word space and common baseline are editorial settings for initials originally sold as separate electrotypes.",
+      "sources": [
+        {
+          "title": "Specimens of Printing Types, The MacKellar, Smiths & Jordan Co. (Philadelphia, 1892), printed p. 483, archive leaf 391.",
+          "file": "reference/msj-1892-p483.jp2",
+          "url": "https://archive.org/details/specimensofprint00mackrich/page/n391/mode/1up",
+          "rights": "United States publication of 1892, public domain by age. Original digitized page from the University of California Libraries copy.",
+          "rights_url": "https://archive.org/metadata/specimensofprint00mackrich"
+        },
+        {
+          "title": "American Type Founders Company, Specimens of Type (Philadelphia, 1896), Index Initials, printed p. 707, historical part 30, PDF page 3.",
+          "file": "reference/atf-1896-p707.jpg",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-30-initials-publicdomain.pdf#page=3",
+          "rights": "United States publication of 1896, public domain by age. Historical page reproduced in the Garland facsimile and digitized by CircuitousRoot.",
+          "rights_url": "https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html"
+        }
+      ],
+      "character_style": "capitals-only",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "character_set_notes": "The complete capital alphabet A–Z is represented by source impressions. Space provides a digital separator.",
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "Pillow",
+          "fontTools"
+        ],
+        "notes": "The 1892 foundry plate preserves the fine lines more clearly. Each 1896 counterpart is located in the source record."
+      },
+      "characters": 27,
+      "glyphs": 28
+    },
+    {
+      "schema_version": 1,
+      "id": "mackellar-mortised-no-2-1884",
+      "name": "MacKellar Mortised No. 2 1884",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "MacKellarMortisedNo21884-Regular",
+      "year": 1884,
+      "designer": "Herman Ihlenburg",
+      "foundry": "The MacKellar, Smiths & Jordan Co., Philadelphia",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "description": "Mortised capitals with curled hairlines, beaded terminals and an open right side for inserting a line of smaller type.",
+      "sample_text": "WINTER ROSES",
+      "observed": "The 1884 patent shows all 26 inclined and upright mortised initials. The 1892 and 1896 specimens print the engraved face at 48 points and demonstrate its mortise with inset types and separately numbered extensions.",
+      "reconstructed": "The word space and sidebearings are editorial. A common cap height relates the three sources while retaining the engraved curves, overshoots and Q tail.",
+      "character_style": "capitals-only",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "character_set_notes": "The complete alphabet of capitals advertised for the initial-letter series.",
+      "sources": [
+        {
+          "title": "Herman Ihlenburg, Design for Printing-Type, United States design patent 15,557, November 18, 1884, drawing on sheet 1 and specification on sheet 2.",
+          "file": "reference/USD15557.pdf",
+          "url": "https://patentimages.storage.googleapis.com/9f/af/07/604bd94ab4dcc6/USD15557.pdf",
+          "rights_url": "https://patents.google.com/patent/USD15557S/en",
+          "rights": "United States design patent issued in 1884, public domain. The accompanying native drawing was extracted directly from the patent PDF."
+        },
+        {
+          "title": "The MacKellar, Smiths & Jordan Co., Specimens of Printing Types, Philadelphia, 1892, printed p. 481, archive leaf 389.",
+          "file": "reference/msj-1892-p481.jp2",
+          "url": "https://archive.org/details/specimensofprint00mackrich/page/n389/mode/1up",
+          "rights_url": "https://archive.org/metadata/specimensofprint00mackrich",
+          "rights": "United States publication of 1892, public domain by age. Digitized University of California Libraries copy."
+        },
+        {
+          "title": "American Type Founders Company, Specimens of Type, Philadelphia, 1896, printed p. 708, historical part 30, PDF page 4.",
+          "file": "reference/atf-1896-p708.jpg",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-30-initials-publicdomain.pdf#page=4",
+          "rights_url": "https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html",
+          "rights": "United States publication of 1896, public domain by age. Historical plate in the Garland facsimile digitized by CircuitousRoot."
+        }
+      ],
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "Pillow",
+          "fontTools"
+        ],
+        "notes": "All outlines follow source impressions. The reference and tracing records identify every chosen letter and its measurements."
+      },
+      "characters": 27,
+      "glyphs": 28
+    },
+    {
+      "schema_version": 1,
+      "id": "mackellar-stipple-1890",
+      "name": "Stipple 1890",
+      "style": "Regular",
+      "version": "1.000",
+      "year": 1890,
+      "postscript_name": "Stipple1890-Regular",
+      "designer": "Herman Ihlenburg",
+      "foundry": "MacKellar, Smiths & Jordan, Philadelphia",
+      "description": "Heavy Gothic display capitals and figures in fine stippling with jagged upper and lower edges.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "sample_text": "STIPPLE 1890",
+      "observed": "The complete capital alphabet and ten figures are directly visible on the original patent plate. The matching historical face is shown in the 1892 specimen on page 339 and the 1896 Collective on page 488.",
+      "reconstructed": "Directly measured native cell boundaries, common baseline registration and a digital word space. Lowercase input uses the observed capitals.",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789",
+      "character_style": "capitals-only",
+      "character_set_notes": "All 26 authentic capital letters and the ten observed figures. Lowercase input uses the capital designs.",
+      "sources": [
+        {
+          "title": "US Design Patent D19660, issued February 18, 1890 to Herman Ihlenburg, native drawing plate image",
+          "file": "reference/stipple-000.png",
+          "url": "https://patentimages.storage.googleapis.com/7f/f0/da/2dc03fb919908b/USD19660.pdf",
+          "sha256": "e7dda8d15ed34ecb81cf16375a366e9ac44c99de7ecd97e55ff72fab2b442ff9",
+          "rights": "United States design patent issued in the nineteenth century. Public domain by age and as a federal patent record.",
+          "rights_url": "https://patentimages.storage.googleapis.com/7f/f0/da/2dc03fb919908b/USD19660.pdf"
+        },
+        {
+          "title": "US Design Patent D19660, issued February 18, 1890 to Herman Ihlenburg, full patent",
+          "file": "reference/d19660-original.pdf",
+          "url": "https://patentimages.storage.googleapis.com/7f/f0/da/2dc03fb919908b/USD19660.pdf",
+          "sha256": "4af26e0f1f4a23c97738b1bd098e22a8e2aef4051055fe35525bdeddf6855af6",
+          "rights": "United States design patent issued in the nineteenth century. Public domain by age and as a federal patent record.",
+          "rights_url": "https://patentimages.storage.googleapis.com/7f/f0/da/2dc03fb919908b/USD19660.pdf"
+        }
+      ],
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "Pillow",
+          "fontTools"
+        ],
+        "notes": "Each authentic glyph is isolated from the native patent raster."
+      },
+      "characters": 63,
+      "glyphs": 38
+    },
+    {
+      "schema_version": 1,
       "id": "marine-1894",
       "name": "Marine 1894",
       "style": "Regular",
@@ -3926,17 +5489,17 @@
       "id": "modern-antique-1889",
       "name": "Modern Antique 1889",
       "style": "Regular",
-      "version": "1.003",
+      "version": "1.004",
       "postscript_name": "ModernAntique1889-Regular",
       "year": 1889,
       "designer": "Unidentified in the consulted historical specimen",
-      "foundry": "Boston and Central Type Foundries",
+      "foundry": "Cincinnati Type Foundry (originator), Boston and Central Type Foundries (specimen sellers)",
       "description": "Condensed display letters with sharp wedge serifs, narrow bowls and a compact historical lowercase.",
       "license": "MIT OR OFL-1.1",
       "copyright": "Copyright (c) 2026 Harold Lehmann",
       "sample_text": "Fine Steamboat",
-      "observed": "Directly traced characters: 124568ABCDEFGHIKLMNOPRSTUVWXYabcdeghiklmnorstuvwxy. Printed page 141, PDF page 147. Larger impressions anchor the master; smaller optical sizes supply additional characters. Crops are retained for separately labelled small-source reconstructions as well. Additional directly traced impressions supply 79 and Lindsay 1890 supplies 03p. Exact editions, pages, crops, scale anchors and cleanup are recorded in source/tracing.json and reference/specimen-restoration-sources.json.",
-      "reconstructed": "Inferred companion letters and figures: JZfjqz. Punctuation and remaining symbols are new project drawings. Both historical cases are retained. Spacing and harmonisation of optical sizes are modern choices. The 1889 suffix dates the source, not a claim of first release. Characters redrawn in place of coarse smaller-size traces: Q; see companions.json for the construction of each.",
+      "observed": "Directly traced characters: 124568ABCDEFGHIKLMNOPRSTUVWXYabcdeghiklmnorstuvwxy. Printed page 141, PDF page 147. Larger impressions anchor the master; smaller optical sizes supply additional characters. Crops are retained for separately labelled small-source reconstructions as well. Additional directly traced impressions supply 79 and Lindsay 1890 supplies 03p. Exact editions, pages, crops, scale anchors and cleanup are recorded in source/tracing.json and reference/specimen-restoration-sources.json. Native Cincinnati impressions in the ATF Collective specimen supply original J and f. The matching Pacific p. 402 and Desk Book p. 245 give clearer Z and Q; both are also present in the Collective. The 48-point setting matches the Boston specimen and branches 1 and 11 in the later Desk Book.",
+      "reconstructed": "Inferred companion letters and figures: jqz. Punctuation and remaining symbols are new project drawings. Both historical cases are retained. Spacing and harmonisation of optical sizes are modern choices. The 1889 suffix dates the source, not a claim of first release.",
       "sources": [
         {
           "title": "Specimen book from the Boston type foundry (1889), Modern Antique; printed p. 141, one-based PDF page 147, Internet Archive leaf 147",
@@ -3966,6 +5529,33 @@
           "rights_url": "https://archive.org/metadata/specimenofprinti00lind",
           "rights": "1890 US publication, public domain by age. Native Library of Congress JP2 and the institutional rights record are retained.",
           "sha256": "34f0433f49b0bf8715572db3a68eb3228badeda53bb79e9f60ab316bd193daac"
+        },
+        {
+          "title": "American Type Founders Collective Specimen Book, Modern Antique Series, printed p. 468",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-smallpart-331-modern-antique-cincinnati-type-foundry-publicdomain.pdf#page=1",
+          "file": "reference/atf-collective-1896-p468.jpg",
+          "printed_page": 468,
+          "pdf_page": 52,
+          "rights": "United States publication from 1896, public domain by age. Unchanged native image from the Garland facsimile.",
+          "rights_url": "https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html"
+        },
+        {
+          "title": "American Type Founders Collective Specimen Book, Modern Antique Series, printed p. 469",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-smallpart-331-modern-antique-cincinnati-type-foundry-publicdomain.pdf#page=2",
+          "file": "reference/atf-collective-1896-p469.jpg",
+          "printed_page": 469,
+          "pdf_page": 53,
+          "rights": "United States publication from 1896, public domain by age. Unchanged native image from the Garland facsimile.",
+          "rights_url": "https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html"
+        },
+        {
+          "title": "ATF Pacific Coast Blue Book, Modern Antique, printed p. 402, archive leaf 406",
+          "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n406/mode/1up",
+          "file": "reference/atf-pacific-1896-leaf-406.jp2",
+          "printed_page": 402,
+          "archive_leaf": 406,
+          "rights": "United States publication from 1896, public domain by age. Original native JP2.",
+          "rights_url": "https://archive.org/metadata/pacificcoastblue00amerrich"
         }
       ],
       "revival": {
@@ -4106,7 +5696,7 @@
       "id": "mural-1889",
       "name": "Mural 1889",
       "style": "Regular",
-      "version": "1.002",
+      "version": "1.003",
       "postscript_name": "Mural1889-Regular",
       "year": 1889,
       "designer": "Unidentified in the consulted historical specimen",
@@ -4115,8 +5705,8 @@
       "license": "MIT OR OFL-1.1",
       "copyright": "Copyright (c) 2026 Harold Lehmann",
       "sample_text": "EMBOSSED PHOTOGRAPHS",
-      "observed": "Directly sampled characters: 35689ABCDEFGHIKLMNOPQRSTUVW. Printed page 190, PDF page 196. Larger impressions anchor the master; smaller sizes supply additional characters. Small 0/X/Y impressions inform the separately documented reconstructions. Additional directly traced impressions supply 1247J. Exact editions, pages, crops, scale anchors and cleanup are recorded in source/tracing.json and reference/specimen-restoration-sources.json.",
-      "reconstructed": "Inferred companion letters and figures: Z. Zero is rebuilt from the larger O at the observed figure width. X and Y are redrawn from tiny impressions with stroke contrast matched to larger letters. Punctuation and remaining symbols are new project drawings. Lowercase input aliases the capitals. Spacing and harmonisation of optical sizes are modern choices. The 1889 suffix dates the source, not a claim of first release.",
+      "observed": "Directly sampled characters: 35689ABCDEFGHIKLMNOPQRSTUVW. Printed page 190, PDF page 196. Larger impressions anchor the master; smaller sizes supply additional characters. Original impressions of X, Y and 0 come from the 1896 ATF Collective specimen, printed p. 372. Additional directly traced impressions supply 1247J. Exact editions, pages, crops, scale anchors and cleanup are recorded in source/tracing.json and reference/specimen-restoration-sources.json.",
+      "reconstructed": "Z is an inferred companion letter. Punctuation and remaining symbols are new project drawings. Lowercase input aliases the capitals. Spacing and harmonisation of optical sizes are modern choices. The 1889 suffix dates the source, not a claim of first release.",
       "sources": [
         {
           "title": "Specimen book from the Boston type foundry (1889), Mural; printed p. 190, one-based PDF page 196, Internet Archive leaf 196",
@@ -4138,6 +5728,13 @@
           "file": "reference/atf1898-leaf-345.jp2",
           "rights": "1898 US publication, public domain by age. Historical scan and institutional metadata retained; no modern digital font used. Native JP2 page.",
           "rights_url": "https://archive.org/metadata/deskbookofprinti00amer"
+        },
+        {
+          "title": "American Type Founders Collective Specimen (1896), Mural Series, printed p. 372",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-smallpart-254-the-mural-series-boston-type-foundry-publicdomain.pdf",
+          "file": "reference/atf-1896-collective-p372.jpg",
+          "rights": "United States publication from 1896, public domain by age. Native embedded JPEG from the digitized Garland reproduction.",
+          "rights_url": "https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/"
         }
       ],
       "revival": {
@@ -4291,15 +5888,15 @@
       "id": "quaint-gothic-1894",
       "name": "Quaint Gothic 1894",
       "style": "Regular",
-      "version": "1.003",
+      "version": "1.004",
       "postscript_name": "QuaintGothic1894-Regular",
       "year": 1894,
       "designer": "Unidentified in the consulted historical specimen",
-      "foundry": "John Ryan Foundry (specimen seller)",
+      "foundry": "Central Type Foundry, St. Louis (originator); John Ryan Foundry (specimen seller)",
       "description": "Contrasting sans-serif capitals with narrow hairlines and long descending strokes, revived from Ryan’s 1894 specimen.",
       "license": "MIT OR OFL-1.1",
       "sample_text": "HISTORY OF AUSTRALIA",
-      "observed": "Capitals A–P and R–Y; figures 1, 2, 4, 5, 6, 9 and dollar sign on page 148. The 24–48-point impressions anchor the master; smaller impressions supply B, J, K, M, P and X. Additional directly traced impressions supply 0378. Exact editions, pages, crops, scale anchors and cleanup are recorded in source/tracing.json and reference/specimen-restoration-sources.json.",
+      "observed": "Capitals A–P and R–Y; figures 1, 2, 4, 5, 6, 9 and dollar sign on page 148. The 24–48-point impressions anchor the master; smaller impressions supply B, J, K, M, P and X. Additional directly traced impressions supply 0378. Exact editions, pages, crops, scale anchors and cleanup are recorded in source/tracing.json and reference/specimen-restoration-sources.json. The 1896 ATF Collective exact-name witness confirms the Central origin and the recurring straight-sided A, E, H, R and T forms.",
       "reconstructed": "Q and Z; punctuation and remaining symbols. All figures are observed. Lowercase input aliases capitals, as this historical specimen shows a capitals-only face. Spacing, kerning and harmonisation between optical sizes are new. The 1894 suffix dates the source, not a claimed first release.",
       "sources": [
         {
@@ -4322,6 +5919,13 @@
           "file": "reference/central1892-leaf-89.jp2",
           "rights": "1892 US publication, public domain by age. Historical scan and institutional metadata retained; no modern digital font used. Native JP2 page.",
           "rights_url": "https://archive.org/metadata/CentralBoston1892Specimen"
+        },
+        {
+          "title": "American Type Founders Collective Specimen (1896), Central Quaint Gothic Series, printed p. 451",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-smallpart-314-quaint-gothic-series-central-type-foundry-publicdomain.pdf",
+          "file": "reference/atf-1896-collective-p451.jpg",
+          "rights_url": "https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/",
+          "rights": "Original 1896 United States specimen, public domain by age. Native embedded JPEG from the Garland facsimile."
         }
       ],
       "revival": {
