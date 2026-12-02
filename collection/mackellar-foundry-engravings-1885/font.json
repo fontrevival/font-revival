@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "kind": "icons",
+  "id": "mackellar-foundry-engravings-1885",
+  "name": "MacKellar Foundry Engravings 1885",
+  "style": "Regular",
+  "version": "1.000",
+  "year": 1885,
+  "postscript_name": "MacKellarFoundryEngravings1885-Regular",
+  "foundry": "MacKellar, Smiths & Jordan",
+  "designer": "Historical engraving artists uncredited",
+  "description": "Two engravings from the opening of the Philadelphia foundry’s revised Eleventh Book of Specimens.",
+  "observed": "The title page identifies the emblem as the first vignette of the foundry. The frontispiece shows the Johnson Type Foundry building, tradespeople and horse-drawn vehicles.",
+  "reconstructed": "The outlines follow the two printed engravings. The frontispiece has been turned upright and its linework traced separately from the pale surrounding frame.",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "license": "MIT OR OFL-1.1",
+  "sample_text": " ",
+  "font_export_glyphs": "encoded",
+  "compact_svg_paths": true,
+  "sources": [
+    {
+      "title": "Eleventh Book of Specimens, revised 1885. Emblem beneath the title, archive n12",
+      "file": "reference/mackellar-eleventh-book-1885-n0012.jp2",
+      "url": "https://archive.org/details/cu31924032183760/page/n12/mode/1up",
+      "rights_url": "https://archive.org/details/cu31924032183760",
+      "rights": "United States book published in 1885. Original printing in the public domain.",
+      "sha256": "ec90a17664d817b37f9d6ae87eea6459e60d88dec5a06f473b2becc325a8f22a",
+      "archive_leaf": 12,
+      "pixels": [
+        2780,
+        3802
+      ]
+    },
+    {
+      "title": "Eleventh Book of Specimens, revised 1885. Frontispiece, archive n9",
+      "file": "reference/mackellar-eleventh-book-1885-n0009.jp2",
+      "url": "https://archive.org/details/cu31924032183760/page/n9/mode/1up",
+      "rights_url": "https://archive.org/details/cu31924032183760",
+      "rights": "United States book published in 1885. Original printing in the public domain.",
+      "sha256": "46985fadd53b336ab2d58c4f2e06f3ec561fd440859e4e238eadd1748573dbd2",
+      "archive_leaf": 9,
+      "pixels": [
+        2769,
+        3802
+      ]
+    },
+    {
+      "title": "Eleventh Book of Specimens, revised 1885. Front binding, archive n0",
+      "file": "reference/mackellar-eleventh-book-1885-n0000.jp2",
+      "url": "https://archive.org/details/cu31924032183760/page/n0/mode/1up",
+      "rights_url": "https://archive.org/details/cu31924032183760",
+      "rights": "United States book published in 1885. Original printing in the public domain.",
+      "sha256": "f25c10092909438b2b046009605250bf95b963fdeafe4018d4594c625c0ef927",
+      "archive_leaf": 0,
+      "pixels": [
+        2780,
+        3802
+      ]
+    }
+  ],
+  "icons": [
+    {
+      "id": "mackellar-1885-first-foundry-vignette",
+      "name": "First vignette of the foundry",
+      "glyph": "uniE000",
+      "codepoint": "E000",
+      "source_index": 0,
+      "source_location": "Emblem beneath the title, Cornell specimen, archive n12",
+      "source_label": "Eleventh Book of Specimens, 1885, emblem beneath the title",
+      "printed_page": null,
+      "pdf_page": null,
+      "specimen_number": "Emblem beneath the title",
+      "recommended_min_px": 100,
+      "tags": [
+        "foundry",
+        "vignette",
+        "figure",
+        "printing",
+        "globe",
+        "lyre"
+      ]
+    },
+    {
+      "id": "mackellar-1885-sansom-street-foundry",
+      "name": "Johnson Type Foundry on Sansom Street, Philadelphia",
+      "glyph": "uniE001",
+      "codepoint": "E001",
+      "source_index": 1,
+      "source_location": "Frontispiece, Cornell specimen, archive n9",
+      "source_label": "Eleventh Book of Specimens, 1885, frontispiece",
+      "printed_page": null,
+      "pdf_page": null,
+      "specimen_number": "Frontispiece",
+      "recommended_min_px": 180,
+      "tags": [
+        "foundry",
+        "building",
+        "philadelphia",
+        "street",
+        "carriage",
+        "engraving"
+      ],
+      "multitone_layers": [
+        {
+          "glyph": "uniE001.primary",
+          "role": "primary",
+          "opacity": 1
+        },
+        {
+          "glyph": "uniE001.secondary",
+          "role": "secondary",
+          "opacity": 0.55
+        },
+        {
+          "glyph": "uniE001.tertiary",
+          "role": "tertiary",
+          "opacity": 0.25
+        }
+      ]
+    }
+  ],
+  "otf_uses_truetype_approximations": true
+}

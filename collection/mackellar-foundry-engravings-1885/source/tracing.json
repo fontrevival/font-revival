@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "font_metrics": {
+    "units_per_em": 1000,
+    "ascent": 940,
+    "descent": -60,
+    "win_ascent": 940,
+    "win_descent": 60,
+    "line_gap": 0,
+    "cap_height": 820,
+    "x_height": 480
+  },
+  "glyphs": {
+    "": {
+      "file": "reference/mackellar-eleventh-book-1885-n0012.jp2",
+      "box": [
+        1015,
+        2298,
+        1745,
+        2855
+      ],
+      "rotation": 0,
+      "threshold": 134,
+      "blur": 0.23,
+      "component_min_area": 3,
+      "fill_holes": 0,
+      "alphamax": 0.88,
+      "tolerance": 0.2,
+      "max_ink_dimension": 1210,
+      "height": 810,
+      "y_min": 55,
+      "bearings": [
+        45,
+        45
+      ]
+    },
+    "": {
+      "file": "reference/mackellar-eleventh-book-1885-n0009.jp2",
+      "box": [
+        528,
+        604,
+        2237,
+        3098
+      ],
+      "rotation": 270,
+      "threshold": 134,
+      "blur": 0.23,
+      "component_min_area": 4,
+      "fill_holes": 0,
+      "alphamax": 0.88,
+      "tolerance": 0.2,
+      "max_ink_dimension": 1210,
+      "height": 810,
+      "y_min": 55,
+      "bearings": [
+        45,
+        45
+      ],
+      "monochrome_adaptive_threshold": {
+        "radius": 5,
+        "offset": 8,
+        "minimum": 81,
+        "maximum": 205
+      },
+      "frame_threshold": 211,
+      "multitone": {
+        "thresholds": {
+          "primary": 81,
+          "secondary": 151,
+          "tertiary": 211
+        },
+        "separation": "native-mask-bands"
+      }
+    }
+  }
+}
