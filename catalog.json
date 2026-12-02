@@ -1165,6 +1165,48 @@
     },
     {
       "schema_version": 1,
+      "id": "atf-pacific-superior-and-inferior-sorts-1896",
+      "name": "ATF Pacific Superior and Inferior Sorts 1896",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "ATFPacificSuperiorAndInferiorSorts1896-Regular",
+      "year": 1896,
+      "designer": "Uncredited in the specimen",
+      "foundry": "American Type Founders Company, San Francisco",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "license": "MIT OR OFL-1.1",
+      "description": "The complete original lowercase and figure stock for superior and inferior composition.",
+      "sample_text": "abcdefghijklmnopqrstuvwxyz 1234567890",
+      "observed": "The Pacific 10-point specimen prints a–z and decimal figures. The Philadelphia 10-point plate corroborates the complete lowercase and prints both placements.",
+      "reconstructed": "Proportional spacing, baseline alignment and OpenType selection of raised and lowered placement.",
+      "character_set": " abcdefghijklmnopqrstuvwxyz1234567890",
+      "character_set_notes": "Lowercase a–z, decimal figures and space. The sups and subs OpenType features select the upper and lower placements.",
+      "sources": [
+        {
+          "title": "Pacific Coast Blue Book, Superior and Inferior Letters and Figures, printed p. 548",
+          "file": "reference/pacific-coast-blue-book-1896-n552.jp2",
+          "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n552/mode/1up",
+          "printed_page": 548,
+          "archive_leaf": 552,
+          "sha256": "0d70bdd210d28036ece66677aa0353e602baa1e65facb8813c4bbf93c487b841",
+          "rights_url": "https://archive.org/details/pacificcoastblue00amerrich",
+          "rights": "United States specimen published in 1896. Public domain by age."
+        },
+        {
+          "title": "American Type Founders Collective Specimen, Superior and Inferior Letters, printed p. 583",
+          "file": "reference/atf-1896-collective-p583.jpg",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-24-mail-list-super-sub-fractions-publicdomain.pdf",
+          "rights": "Original American Type Founders specimen published in the United States in 1896, public domain by age.",
+          "rights_url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-24-mail-list-super-sub-fractions-publicdomain.pdf",
+          "sha256": "b4bc1ee7622b4143b7b05a78560c21a191f5a14bdef5026440a72b36395bf73d",
+          "printed_page": 583
+        }
+      ],
+      "characters": 37,
+      "glyphs": 110
+    },
+    {
+      "schema_version": 1,
       "id": "atf-piece-fractions-1896",
       "name": "ATF Piece Fractions 1896",
       "style": "Regular",
@@ -1248,14 +1290,14 @@
       "name": "ATF Ronaldson Old Style 1896",
       "postscript_name": "ATFRonaldsonOldStyle1896-Regular",
       "year": 1896,
-      "version": "1.000",
+      "version": "1.001",
       "style": "Regular",
       "designer": "Uncredited in the consulted specimens",
       "foundry": "MacKellar, Smiths & Jordan Foundry, shown by American Type Founders Company",
       "license": "MIT OR OFL-1.1",
       "copyright": "Copyright (c) 2026 Harold Lehmann",
       "description": "The historical named Ronaldson No. 72 book Roman with angled wedge serifs, curved Q and old-style figures.",
-      "observed": "Original p. 86 names the Ronaldson Series. The cleaner same-stock 12-point showing on the 1897 p. 100 supplies the standard alphabet and figures. Collective p. 37 and p. 86 supply original j, x and z.",
+      "observed": "The 1897 New York p. 100 supplies the original 12-point standing capitals and regular body. Collective pp. 37 and 86 provide directly witnessed j, x and z. The Pacific Coast Blue Book p. 191 prints the stronger matching ten-figure 18-point Ronaldson row.",
       "reconstructed": "The original body sizes use a single digital scale and spacing. Lowercase supplements are fitted to directly measured x-height.",
       "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,;’-",
       "sample_text": "American Printing Types",
@@ -1299,6 +1341,17 @@
             7007
           ],
           "role": "12-point x and z in Mexico and Mendoza"
+        },
+        {
+          "title": "Pacific Coast Blue Book (1896), Ronaldson, p. 191, archive leaf 195",
+          "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n195/mode/1up",
+          "rights_url": "https://archive.org/metadata/pacificcoastblue00amerrich",
+          "rights": "Historical United States publication in the public domain by age. Unchanged Internet Archive JP2 download.",
+          "file": "reference/atf-pacific-1896-leaf-195.jp2",
+          "sha256": "03b118063b228646a89348d3d32b2eab0428884bd0537d1c7e947950e8f59889",
+          "printed_page": 191,
+          "archive_leaf": 195,
+          "role": "More clearly printed independent ten-figure stock from the 18-point Ronaldson setting."
         }
       ],
       "revival": {
@@ -1308,7 +1361,7 @@
           "Pillow",
           "FontTools"
         ],
-        "notes": "The 12-point figure chart and the original asymmetric overshoots are retained."
+        "notes": "The original 12-point figure spacing and unaligned figure heights are retained. Larger Pacific impressions preserve the ten digit outlines."
       },
       "characters": 68,
       "glyphs": 69
@@ -2055,6 +2108,94 @@
     },
     {
       "schema_version": 1,
+      "id": "bradley-1896",
+      "name": "Bradley 1896",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "Bradley1896-Regular",
+      "year": 1896,
+      "designer": "Herman Ihlenburg",
+      "foundry": "American Type Founders Company",
+      "description": "An American blackletter with dense vertical strokes, split angular counters and distinctive pointed capitals.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "sample_text": "Designs taken from Venetian",
+      "observed": "Both complete letter cases and ten figures witnessed in commercial settings and original patent D27,548. Additional original sorts: &,.",
+      "reconstructed": "Digital word space, sidebearings and normalization across named specimen bodies.",
+      "character_set": " &,0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
+      "character_set_notes": "Both letter cases, the ten decimal figures, and additional original marks.",
+      "sources": [
+        {
+          "file": "reference/D027548.pdf",
+          "title": "Herman Ihlenburg, U.S. Design Patent D27,548, August 17, 1897",
+          "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D027548",
+          "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D027548",
+          "rights": "Public-domain historical United States design patent.",
+          "sha256": "7ae13c271e02ef82e637bc99ccd19cea9fb74dbaf0e688f142e4976d69bd1e1a"
+        },
+        {
+          "file": "reference/D027548-000.png",
+          "title": "Herman Ihlenburg, U.S. Design Patent D27,548, August 17, 1897",
+          "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D027548",
+          "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D027548",
+          "rights": "Public-domain historical United States design patent.",
+          "sha256": "c9a7621d6c714f2628323849432e03d5a8958fe487d6e59a887962d1497b37c8"
+        },
+        {
+          "file": "reference/atf-pacific-1896-p508-leaf512.jp2",
+          "title": "Pacific Coast Blue Book (1896), Bradley, printed p. 508",
+          "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n512/mode/1up",
+          "rights_url": "https://archive.org/details/pacificcoastblue00amerrich/page/n512/mode/1up",
+          "rights": "Original U.S. printing specimen in the public domain by age.",
+          "sha256": "9da4b968625d2fe420373883db2f100f374ddb79dc0083c160ba55f423811698",
+          "printed_page": 508,
+          "archive_leaf": 512
+        },
+        {
+          "file": "reference/atf-pacific-1896-p509-leaf513.jp2",
+          "title": "Pacific Coast Blue Book (1896), Bradley, printed p. 509",
+          "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n513/mode/1up",
+          "rights_url": "https://archive.org/details/pacificcoastblue00amerrich/page/n513/mode/1up",
+          "rights": "Original U.S. printing specimen in the public domain by age.",
+          "sha256": "5062af7ee3ccac9044a5afb26c018aa2a21c0646c38982250efdfc492a687c02",
+          "printed_page": 509,
+          "archive_leaf": 513
+        },
+        {
+          "file": "reference/atf-desk-nypl-1898-p428-leaf443.jp2",
+          "title": "Desk Book (1898), New York Public Library copy, Bradley, printed p. 428",
+          "url": "https://archive.org/details/ATF1898DeskBook/page/n443/mode/1up",
+          "rights_url": "https://archive.org/details/ATF1898DeskBook/page/n443/mode/1up",
+          "rights": "Original U.S. printing specimen in the public domain by age.",
+          "sha256": "75c25a76a17c9c55b213da7ad0e1802c27f503723e21007bcb06819f811e3ebd",
+          "printed_page": 428,
+          "archive_leaf": 443
+        },
+        {
+          "file": "reference/atf-handy-byu-1897-p522-leaf524.jp2",
+          "title": "Handy Specimen Book (1897), Brigham Young University copy, Bradley, printed p. 522",
+          "url": "https://archive.org/details/specimensoftypeb00amer/page/n524/mode/1up",
+          "rights_url": "https://archive.org/details/specimensoftypeb00amer/page/n524/mode/1up",
+          "rights": "Original U.S. printing specimen in the public domain by age.",
+          "sha256": "757a843d32926523654ef9806d10fd86664c0287896b1f703cabb728e7cfd548",
+          "printed_page": 522,
+          "archive_leaf": 524
+        }
+      ],
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "Pillow",
+          "FontTools"
+        ],
+        "notes": "Named foundry showings corroborate the coordinate-registered original patent letterforms."
+      },
+      "characters": 65,
+      "glyphs": 66
+    },
+    {
+      "schema_version": 1,
       "id": "brevet-1887",
       "kind": "typeface",
       "name": "Brevet 1887",
@@ -2627,6 +2768,126 @@
       },
       "characters": 13,
       "glyphs": 26
+    },
+    {
+      "schema_version": 1,
+      "id": "columbus-no2-1892",
+      "name": "Columbus No. 2 1892",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "ColumbusNo21892-Regular",
+      "year": 1892,
+      "designer": "Herman Ihlenburg",
+      "foundry": "MacKellar, Smiths & Jordan Company, later American Type Founders Company",
+      "description": "A display Roman with curled C and O, broad capitals and historical irregular lining figures.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "sample_text": "Cash ONE Risk",
+      "observed": "All twenty-six original capitals and ten figures appear in patent D22,021. All twenty-six lowercase letters appear across the cited commercial showings. Additional original sorts: ,-..",
+      "reconstructed": "Digital word space, sidebearings and normalization across named specimen bodies.",
+      "character_set": " ,-.0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
+      "character_set_notes": "Both letter cases, the ten decimal figures, and additional original marks.",
+      "sources": [
+        {
+          "file": "reference/D022021.pdf",
+          "title": "Herman Ihlenburg, U.S. Design Patent D22,021, November 29, 1892",
+          "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D022021",
+          "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D022021",
+          "rights": "Public-domain historical United States design patent.",
+          "sha256": "83282610ccd98b3cf1d7d8ed742554be5a4bfa274ceda1fc7f448654c1b61eba"
+        },
+        {
+          "file": "reference/D022021-000.png",
+          "title": "Herman Ihlenburg, U.S. Design Patent D22,021, November 29, 1892",
+          "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D022021",
+          "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D022021",
+          "rights": "Public-domain historical United States design patent.",
+          "sha256": "10f06d083dc6163e5f8978c8669622412e43314a1a46a7ccd390804138f5608c"
+        },
+        {
+          "file": "reference/atf-pacific-1896-p452-leaf456.jp2",
+          "title": "Pacific Coast Blue Book (1896), Columbus No. 2, printed p. 452",
+          "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n456/mode/1up",
+          "rights_url": "https://archive.org/details/pacificcoastblue00amerrich/page/n456/mode/1up",
+          "rights": "Original U.S. printing specimen in the public domain by age.",
+          "sha256": "e34fbb919fbb620177165ba1acdac38e40eaee0f405b0ff19248c30434f65c5a",
+          "printed_page": 452,
+          "archive_leaf": 456
+        },
+        {
+          "file": "reference/atf-pacific-1896-p453-leaf457.jp2",
+          "title": "Pacific Coast Blue Book (1896), Columbus No. 2, printed p. 453",
+          "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n457/mode/1up",
+          "rights_url": "https://archive.org/details/pacificcoastblue00amerrich/page/n457/mode/1up",
+          "rights": "Original U.S. printing specimen in the public domain by age.",
+          "sha256": "d4ed0f972f3fed35c1fdfe4548ee78ebf28197d18521d995215dede0571a9e19",
+          "printed_page": 453,
+          "archive_leaf": 457
+        },
+        {
+          "file": "reference/atf-desk-nypl-1898-p308-leaf321.jp2",
+          "title": "Desk Book (1898), New York Public Library copy, Columbus No. 2, printed p. 308",
+          "url": "https://archive.org/details/ATF1898DeskBook/page/n321/mode/1up",
+          "rights_url": "https://archive.org/details/ATF1898DeskBook/page/n321/mode/1up",
+          "rights": "Original U.S. printing specimen in the public domain by age.",
+          "sha256": "3cca740364f65ef6811526a2ccd6b80f922def2de6ba6ca474047d7ec8f8215f",
+          "printed_page": 308,
+          "archive_leaf": 321
+        },
+        {
+          "file": "reference/atf-desk-nypl-1898-p309-leaf322.jp2",
+          "title": "Desk Book (1898), New York Public Library copy, Columbus No. 2, printed p. 309",
+          "url": "https://archive.org/details/ATF1898DeskBook/page/n322/mode/1up",
+          "rights_url": "https://archive.org/details/ATF1898DeskBook/page/n322/mode/1up",
+          "rights": "Original U.S. printing specimen in the public domain by age.",
+          "sha256": "28497399a0cf9a5f709dd57ba3ab7e527b86051576fe38c0cff59069e02a9c95",
+          "printed_page": 309,
+          "archive_leaf": 322
+        },
+        {
+          "file": "reference/collective-1896-p378-part18.jpg",
+          "title": "ATF Collective Specimen (1896), Columbus No. 2, printed p. 378",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-18-publicdomain.pdf#page=1",
+          "rights_url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-18-publicdomain.pdf#page=1",
+          "rights": "Original U.S. printing specimen in the public domain by age.",
+          "sha256": "6e7c3ab9fbfe5ebd0f0a0c696eec0371cf54526f30f462c10b8e490cb3b8f42b",
+          "printed_page": 378,
+          "part": 18,
+          "pdf_page": 1
+        },
+        {
+          "file": "reference/collective-1896-p522-part22.jpg",
+          "title": "ATF Collective Specimen (1896), Columbus No. 2, printed p. 522",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-22-publicdomain.pdf#page=11",
+          "rights_url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-22-publicdomain.pdf#page=11",
+          "rights": "Original U.S. printing specimen in the public domain by age.",
+          "sha256": "1d5501bcd32e2631ead6f0bf04c074401ca22b49e405e60c20534398e9c432e5",
+          "printed_page": 522,
+          "part": 22,
+          "pdf_page": 11
+        },
+        {
+          "file": "reference/atf-new-york-1897-p325-leaf393.jp2",
+          "title": "Specimens of Modern Printing Types (1897), New York, Columbus No. 2, printed p. 325",
+          "url": "https://archive.org/details/specimensofprint00amerrich/page/n393/mode/1up",
+          "rights_url": "https://archive.org/details/specimensofprint00amerrich/page/n393/mode/1up",
+          "rights": "Original U.S. printing specimen in the public domain by age.",
+          "sha256": "ee486989d9e5cd2eeb7fb574a36e99d05abdf9453ab00573d3006c9cda7a3400",
+          "printed_page": 325,
+          "archive_leaf": 393
+        }
+      ],
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "Pillow",
+          "FontTools"
+        ],
+        "notes": "Named foundry showings corroborate the coordinate-registered original patent letterforms."
+      },
+      "characters": 66,
+      "glyphs": 67
     },
     {
       "schema_version": 1,
@@ -3346,7 +3607,7 @@
       "id": "doric-1889",
       "name": "Doric 1889",
       "style": "Regular",
-      "version": "1.002",
+      "version": "1.003",
       "postscript_name": "Doric1889-Regular",
       "year": 1889,
       "designer": "Unidentified in the consulted historical specimen",
@@ -3355,8 +3616,8 @@
       "license": "MIT OR OFL-1.1",
       "copyright": "Copyright (c) 2026 Harold Lehmann",
       "sample_text": "Comical Tenors",
-      "observed": "Directly traced characters: 0123456789ABCDEFGHILMNOQRSTUVYacdehiklmnoqrstuv. Printed page 138, PDF page 144. Larger impressions anchor the master; smaller optical sizes supply additional characters. Crops are retained for separately labelled small-source reconstructions as well. Additional directly traced impressions supply JKbfgj. Exact editions, pages, crops, scale anchors and cleanup are recorded in source/tracing.json and reference/specimen-restoration-sources.json.",
-      "reconstructed": "Inferred companion letters and figures: XZpwxyz. Punctuation and remaining symbols are new project drawings. Both historical cases are retained. Spacing and harmonisation of optical sizes are modern choices. The 1889 suffix dates the source, not a claim of first release. Characters redrawn in place of coarse smaller-size traces: PW; see companions.json for the construction of each.",
+      "observed": "Directly traced characters: 0123456789ABCDEFGHILMNOQRSTUVYacdehiklmnoqrstuv. Printed page 138, PDF page 144. Larger impressions anchor the master; smaller optical sizes supply additional characters. Crops are retained for separately labelled small-source reconstructions as well. Additional directly traced impressions supply JKbfgj. Exact editions, pages, crops, scale anchors and cleanup are recorded in source/tracing.json and reference/specimen-restoration-sources.json. The Pacific p. 410–411 showings supply original ¾, ⅞ and lowercase y.",
+      "reconstructed": "Inferred companion letters and figures: XZpwxz. Punctuation and remaining symbols are new project drawings. Both historical cases are retained. Spacing and harmonisation of optical sizes are modern choices. The 1889 suffix dates the source, not a claim of first release. Characters redrawn in place of coarse smaller-size traces: PW; see companions.json for the construction of each.",
       "sources": [
         {
           "title": "Specimen book from the Boston type foundry (1889), Doric; printed p. 138, one-based PDF page 144, Internet Archive leaf 144",
@@ -3385,6 +3646,26 @@
           "file": "reference/atf1898-leaf-227.jp2",
           "rights": "1898 US publication, public domain by age. Historical scan and institutional metadata retained; no modern digital font used. Native JP2 page.",
           "rights_url": "https://archive.org/metadata/deskbookofprinti00amer"
+        },
+        {
+          "title": "ATF Pacific Coast Blue Book (1896), Doric, p. 410, archive leaf 414",
+          "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n414/mode/1up",
+          "rights_url": "https://archive.org/metadata/pacificcoastblue00amerrich",
+          "rights": "Original United States publication in the public domain by age. University of California Libraries copy, digitized by Internet Archive.",
+          "printed_page": 410,
+          "archive_leaf": 414,
+          "file": "reference/atf-pacific-1896-doric-p410-leaf414.jp2",
+          "sha256": "b03a1904ee3fdff5e8e9f7160580613305b73e3a58a95e8bbbd0550e635334b1"
+        },
+        {
+          "title": "ATF Pacific Coast Blue Book (1896), Doric, p. 411, archive leaf 415",
+          "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n415/mode/1up",
+          "rights_url": "https://archive.org/metadata/pacificcoastblue00amerrich",
+          "rights": "Original United States publication in the public domain by age. University of California Libraries copy, digitized by Internet Archive.",
+          "printed_page": 411,
+          "archive_leaf": 415,
+          "file": "reference/atf-pacific-1896-doric-p411-leaf415.jp2",
+          "sha256": "a77107c98e222a77723929ba04f13cc7b8932b6c2102923772fd418dcba96a94"
         }
       ],
       "revival": {
@@ -3396,8 +3677,8 @@
         ],
         "notes": "Reviewed transcriptions and exact native crops are retained in source/rows.json, selections.json and tracing.json. New companions are recorded separately with construction notes. Ordinary cap bodies and baseline slope are measured independently for each row. Optical-size differences are retained and reconstructions are explicitly labelled."
       },
-      "characters": 104,
-      "glyphs": 104
+      "characters": 106,
+      "glyphs": 106
     },
     {
       "schema_version": 1,
@@ -3855,6 +4136,74 @@
       },
       "characters": 69,
       "glyphs": 70
+    },
+    {
+      "schema_version": 1,
+      "id": "ferdinand-1892",
+      "name": "Ferdinand 1892",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "Ferdinand1892-Regular",
+      "year": 1892,
+      "designer": "Herman Ihlenburg",
+      "foundry": "MacKellar, Smiths & Jordan Company, later American Type Founders Company",
+      "description": "An ornamental display face with hooked lowercase endings, pointed figures and long swashes on selected capitals.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "sample_text": "Grand Comedy",
+      "observed": "Both complete letter cases and ten figures witnessed in commercial settings and original patent D22,019.",
+      "reconstructed": "Digital word space, sidebearings and normalization across named specimen bodies.",
+      "character_set": " 0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
+      "character_set_notes": "Both letter cases, the ten decimal figures.",
+      "sources": [
+        {
+          "file": "reference/D022019.pdf",
+          "title": "Herman Ihlenburg, U.S. Design Patent D22,019, November 29, 1892",
+          "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D022019",
+          "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D022019",
+          "rights": "Public-domain historical United States design patent.",
+          "sha256": "e0c2cd0db89a708f751572f19729cc13b524f5a8a23f4e83d5534b012b75cf30"
+        },
+        {
+          "file": "reference/D022019-000.png",
+          "title": "Herman Ihlenburg, U.S. Design Patent D22,019, November 29, 1892",
+          "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D022019",
+          "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D022019",
+          "rights": "Public-domain historical United States design patent.",
+          "sha256": "4a7abc59d6472d2be19b0473926bd76b5d0e4b33dc1ef9edf171b332f553361b"
+        },
+        {
+          "file": "reference/atf-pacific-1896-p495-leaf499.jp2",
+          "title": "Pacific Coast Blue Book (1896), Ferdinand, printed p. 495",
+          "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n499/mode/1up",
+          "rights_url": "https://archive.org/details/pacificcoastblue00amerrich/page/n499/mode/1up",
+          "rights": "Original U.S. printing specimen in the public domain by age.",
+          "sha256": "4989e9cdc2a41a029f1fbfed5492f6ff33258299466e5c4e966921dee1a01e7e",
+          "printed_page": 495,
+          "archive_leaf": 499
+        },
+        {
+          "file": "reference/atf-desk-nypl-1898-p346-leaf359.jp2",
+          "title": "Desk Book (1898), New York Public Library copy, Ferdinand, printed p. 346",
+          "url": "https://archive.org/details/ATF1898DeskBook/page/n359/mode/1up",
+          "rights_url": "https://archive.org/details/ATF1898DeskBook/page/n359/mode/1up",
+          "rights": "Original U.S. printing specimen in the public domain by age.",
+          "sha256": "eb46de61e8fa01b14b6ce5f45794b0e74e6649267feffb9c44fbaade46927a67",
+          "printed_page": 346,
+          "archive_leaf": 359
+        }
+      ],
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "Pillow",
+          "FontTools"
+        ],
+        "notes": "Named foundry showings corroborate the coordinate-registered original patent letterforms."
+      },
+      "characters": 63,
+      "glyphs": 64
     },
     {
       "schema_version": 1,
@@ -4474,6 +4823,74 @@
     },
     {
       "schema_version": 1,
+      "id": "isabella-1892",
+      "name": "Isabella 1892",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "Isabella1892-Regular",
+      "year": 1892,
+      "designer": "Herman Ihlenburg",
+      "foundry": "MacKellar, Smiths & Jordan Company, later American Type Founders Company",
+      "description": "An ornamental book and display face with rounded quill-pen strokes, hooked ascenders and curling capitals.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "sample_text": "Display of Paris Styles",
+      "observed": "Both complete letter cases and ten figures witnessed in commercial settings and original patent D22,020. Additional original sorts: &,-.’.",
+      "reconstructed": "Digital word space, sidebearings and normalization across named specimen bodies.",
+      "character_set": " &,-.0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz’",
+      "character_set_notes": "Both letter cases, the ten decimal figures, and additional original marks.",
+      "sources": [
+        {
+          "file": "reference/D022020.pdf",
+          "title": "Herman Ihlenburg, U.S. Design Patent D22,020, November 29, 1892",
+          "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D022020",
+          "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D022020",
+          "rights": "Public-domain historical United States design patent.",
+          "sha256": "a01d5b1ef2aef5acf8279e47594a578462cfdf9ce69d13634eb569c311fc9838"
+        },
+        {
+          "file": "reference/D022020-000.png",
+          "title": "Herman Ihlenburg, U.S. Design Patent D22,020, November 29, 1892",
+          "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D022020",
+          "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D022020",
+          "rights": "Public-domain historical United States design patent.",
+          "sha256": "dbe66319f5e8f980a74f56bcc8829cd45de54b1d5e559ff078bad1324318fd9a"
+        },
+        {
+          "file": "reference/atf-pacific-1896-p353-leaf357.jp2",
+          "title": "Pacific Coast Blue Book (1896), Isabella, printed p. 353",
+          "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n357/mode/1up",
+          "rights_url": "https://archive.org/details/pacificcoastblue00amerrich/page/n357/mode/1up",
+          "rights": "Original U.S. printing specimen in the public domain by age.",
+          "sha256": "b6c9b578ce7a8f6eb4c4d9ba132fb5545745198832f5b227c09c05d8ee459432",
+          "printed_page": 353,
+          "archive_leaf": 357
+        },
+        {
+          "file": "reference/atf-desk-nypl-1898-p499-leaf516.jp2",
+          "title": "Desk Book (1898), New York Public Library copy, Isabella, printed p. 499",
+          "url": "https://archive.org/details/ATF1898DeskBook/page/n516/mode/1up",
+          "rights_url": "https://archive.org/details/ATF1898DeskBook/page/n516/mode/1up",
+          "rights": "Original U.S. printing specimen in the public domain by age.",
+          "sha256": "b69b802f3c8d6d7b48321bf237e63377933dd3e155f90195b43034a7930065e4",
+          "printed_page": 499,
+          "archive_leaf": 516
+        }
+      ],
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "Pillow",
+          "FontTools"
+        ],
+        "notes": "Named foundry showings corroborate the coordinate-registered original patent letterforms."
+      },
+      "characters": 68,
+      "glyphs": 69
+    },
+    {
+      "schema_version": 1,
       "id": "jagged-1888",
       "name": "Jagged 1888",
       "style": "Regular",
@@ -4609,6 +5026,76 @@
     },
     {
       "schema_version": 1,
+      "id": "knobby-1884",
+      "name": "Knobby 1884",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "Knobby1884-Regular",
+      "year": 1884,
+      "designer": "Charles H. Beeler, Jr.",
+      "foundry": "MacKellar, Smiths & Jordan Company, later American Type Founders Company",
+      "description": "A compact ornamental display face with knotted pen strokes, narrow counters and rounded figure tips.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "sample_text": "Confounded Tracks",
+      "observed": "Both complete letter cases and ten figures witnessed in commercial settings and original patent D14,564. Additional original sorts: ’.",
+      "reconstructed": "Digital word space, sidebearings and normalization across named specimen bodies.",
+      "character_set": " 0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz’",
+      "character_set_notes": "Both letter cases, the ten decimal figures, and additional original marks.",
+      "sources": [
+        {
+          "file": "reference/D014564.pdf",
+          "title": "Charles H. Beeler, Jr., U.S. Design Patent D14,564, January 29, 1884",
+          "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D014564",
+          "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D014564",
+          "rights": "Public-domain historical United States design patent.",
+          "sha256": "ee77e705632ce560c0b03ac4ac8e2d221bf6d0b66ef9946b6df8dbd18b9ead77"
+        },
+        {
+          "file": "reference/D014564-000.png",
+          "title": "Charles H. Beeler, Jr., U.S. Design Patent D14,564, January 29, 1884",
+          "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D014564",
+          "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D014564",
+          "rights": "Public-domain historical United States design patent.",
+          "sha256": "faadd66eb1a4c00712e1235be0c71a07d6075786caae771477dc8134275096cb"
+        },
+        {
+          "file": "reference/collective-1896-p393-part18.jpg",
+          "title": "ATF Collective Specimen (1896), Knobby, printed p. 393",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-18-publicdomain.pdf#page=14",
+          "rights_url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-18-publicdomain.pdf#page=14",
+          "rights": "Original U.S. printing specimen in the public domain by age.",
+          "sha256": "95df3dc30af533a436235462f6dad43ea8b27931c8b64b8cd81d4eb427fa5147",
+          "printed_page": 393,
+          "part": 18,
+          "pdf_page": 14
+        },
+        {
+          "file": "reference/msj-1885-folio-375a-leaf457.jp2",
+          "title": "MacKellar, Smiths & Jordan Eleventh Book (1885), Knobby, folio 375a",
+          "url": "https://archive.org/details/cu31924032183760/page/n457/mode/1up",
+          "rights_url": "https://archive.org/details/cu31924032183760/page/n457/mode/1up",
+          "rights": "Original U.S. printing specimen in the public domain by age.",
+          "sha256": "ebba641f895d050726d6e724cbaf3c4e7a872a22c180f4bdbfe92d73708108c4",
+          "printed_page": 375,
+          "printed_folio": "375a",
+          "archive_leaf": 457
+        }
+      ],
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "Pillow",
+          "FontTools"
+        ],
+        "notes": "Named foundry showings corroborate the coordinate-registered original patent letterforms."
+      },
+      "characters": 64,
+      "glyphs": 65
+    },
+    {
+      "schema_version": 1,
       "id": "lafayette-1889",
       "name": "Lafayette 1889",
       "style": "Regular",
@@ -4670,7 +5157,7 @@
       "id": "latin-antique-1889",
       "name": "Latin Antique 1889",
       "style": "Regular",
-      "version": "1.002",
+      "version": "1.003",
       "postscript_name": "LatinAntique1889-Regular",
       "year": 1889,
       "designer": "Unidentified in the consulted historical specimen",
@@ -4679,8 +5166,8 @@
       "license": "MIT OR OFL-1.1",
       "copyright": "Copyright (c) 2026 Harold Lehmann",
       "sample_text": "Model Productions",
-      "observed": "Directly traced characters: 012345679ABCDEFGHIJKLMNOPQRSTUXacdefgiklmnorstuvwy. Printed page 139, PDF page 145. Larger impressions anchor the master; smaller optical sizes supply additional characters. Crops are retained for separately labelled small-source reconstructions as well. Additional directly traced impressions supply 8VWYZbhjpqxz. Exact editions, pages, crops, scale anchors and cleanup are recorded in source/tracing.json and reference/specimen-restoration-sources.json.",
-      "reconstructed": "All letters and figures are observed. Punctuation and remaining symbols are new project drawings. Both historical cases are retained. Spacing and harmonisation of optical sizes are modern choices. The 1889 suffix dates the source, not a claim of first release.",
+      "observed": "Directly traced characters: 012345679ABCDEFGHIJKLMNOPQRSTUXacdefgiklmnorstuvwy. Printed page 139, PDF page 145. Larger impressions anchor the master; smaller optical sizes supply additional characters. Crops are retained for separately labelled small-source reconstructions as well. Additional directly traced impressions supply 8VWYZbhjpqxz. Exact editions, pages, crops, scale anchors and cleanup are recorded in source/tracing.json and reference/specimen-restoration-sources.json. Pacific p. 405 directly supplies the dollar sign, comma and pound sterling sign.",
+      "reconstructed": "Other punctuation and symbols are new project drawings. Both historical cases are retained. Spacing and harmonisation of optical sizes are modern choices. The 1889 suffix dates the source.",
       "sources": [
         {
           "title": "Specimen book from the Boston type foundry (1889), Latin Antique; printed p. 139, one-based PDF page 145, Internet Archive leaf 145",
@@ -4709,6 +5196,16 @@
           "file": "reference/atf1898-leaf-260.jp2",
           "rights": "1898 US publication, public domain by age. Historical scan and institutional metadata retained; no modern digital font used. Native JP2 page.",
           "rights_url": "https://archive.org/metadata/deskbookofprinti00amer"
+        },
+        {
+          "title": "ATF Pacific Coast Blue Book (1896), Latin Antique, p. 405, archive leaf 409",
+          "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n409/mode/1up",
+          "rights_url": "https://archive.org/metadata/pacificcoastblue00amerrich",
+          "rights": "Original United States specimen, public domain by age. University of California Libraries copy, digitized by Internet Archive.",
+          "file": "reference/atf-pacific-coast-1896-p405-leaf409.jp2",
+          "printed_page": 405,
+          "archive_leaf": 409,
+          "sha256": "b55a6d5a24b152126a6ec69d9182801680b4c3efbb7c44f978c4e9a7eb9ec0e0"
         }
       ],
       "revival": {
@@ -4720,8 +5217,8 @@
         ],
         "notes": "Reviewed transcriptions and exact native crops are retained in source/rows.json, selections.json and tracing.json. New companions are recorded separately with construction notes. Ordinary cap bodies and baseline slope are measured independently for each row. Optical-size differences are retained and reconstructions are explicitly labelled."
       },
-      "characters": 104,
-      "glyphs": 104
+      "characters": 105,
+      "glyphs": 105
     },
     {
       "schema_version": 1,
@@ -5572,6 +6069,221 @@
     },
     {
       "schema_version": 1,
+      "id": "modoc-1884",
+      "name": "Modoc 1884",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "Modoc1884-Regular",
+      "year": 1884,
+      "designer": "John Graham",
+      "foundry": "Marder, Luse & Co., Chicago Type Foundry",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "license": "MIT OR OFL-1.1",
+      "sample_text": "South Home Coming 48",
+      "description": "A light ornamental face with long hooked terminals, alternating round and angular shapes, and decorated uppercase strokes.",
+      "observed": "Complete uppercase and lowercase alphabets, lining and descending figures, witnessed punctuation and AE/OE ligatures. Most sorts come from the original Marder showing and the matching Ryan and ATF Pacific specimens. US design patent D15,237 supplies rare letters and symbols.",
+      "reconstructed": "Digital word space, outline scaling and proportional spacing. The source recipes retain historical terminal shapes and descenders.",
+      "character_set": " &,-.0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyzÆŒ",
+      "character_set_notes": "Both complete letter cases, all ten original figures, and observed punctuation and ligatures.",
+      "sources": [
+        {
+          "file": "reference/us-d015237.pdf",
+          "title": "John Graham, US design patent D15,237, August 12, 1884",
+          "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D015237",
+          "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D015237",
+          "rights": "Nineteenth-century U.S. design patent. Public domain as a federal record and by age.",
+          "sha256": "94223ef2617756a6616b0d8180cff0c9ed2399698340966e437b6e5a29b0cea4"
+        },
+        {
+          "file": "reference/us-d015237-impression.png",
+          "title": "D15,237 original native printing plate",
+          "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D015237",
+          "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D015237",
+          "rights": "Nineteenth-century U.S. design patent. Public domain as a federal record and by age.",
+          "sha256": "1a23c7ce85e60f523d8c60bb5e251916915a71e9bc359504b5d3e80862e5092d"
+        },
+        {
+          "file": "reference/pacific-1896-p499-leaf503.jp2",
+          "title": "ATF Pacific Coast Blue Book (1896), Modoc, p. 499, archive leaf 503",
+          "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n503/mode/1up",
+          "rights_url": "https://archive.org/details/pacificcoastblue00amerrich/page/n503/mode/1up",
+          "rights": "Nineteenth-century U.S. specimen in the public domain. University of California Libraries. Internet Archive digitization.",
+          "sha256": "da7dc78a3871c6b91d08aa692d99ee416ade028026e420322cbed690d613eb4f",
+          "printed_page": 499
+        },
+        {
+          "file": "reference/ryan-1894-p112-leaf118.jp2",
+          "title": "John Ryan Foundry (1894), Modoc, p. 112, archive leaf 118",
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n118/mode/1up",
+          "rights_url": "https://archive.org/details/lateststandardfa00ryan/page/n118/mode/1up",
+          "rights": "Nineteenth-century U.S. specimen in the public domain. Internet Archive digitization.",
+          "sha256": "f180a97b8bd340f990bf207ea3a5158fbdd0c468ff07e9081364d7fbda293067",
+          "printed_page": 112
+        },
+        {
+          "file": "reference/marder-luse-1889-p62.png",
+          "title": "Marder, Luse & Co., Abridged Specimen (1889), Modoc, p. 62, PDF p. 68",
+          "url": "https://www.galleyrack.com/images/artifice/letters/press/noncomptype/typography/marder-luse/marder-luse-1889-hathi-nyp-33433000824080-png.pdf#page=68",
+          "rights_url": "https://www.galleyrack.com/images/artifice/letters/press/noncomptype/typography/marder-luse/marder-luse-1889-hathi-nyp-33433000824080-png.pdf#page=68",
+          "rights": "Nineteenth-century U.S. specimen in the public domain. New York Public Library copy. Lossless extraction of a native Hathi image.",
+          "sha256": "de30b080e1a7414915dcf3aa4a964e88e9872dc378271d9f047ff65018b40ca7",
+          "printed_page": 62
+        },
+        {
+          "file": "reference/marder-luse-1890-p363.png",
+          "title": "Marder, Luse & Co., Price List and Printers’ Purchasing Guide (1890), Modoc, p. 363, PDF p. 371",
+          "url": "https://www.galleyrack.com/images/artifice/letters/press/noncomptype/typography/marder-luse/marder-luse-1890-hathi-mich-39015033790497-png.pdf#page=371",
+          "rights_url": "https://www.galleyrack.com/images/artifice/letters/press/noncomptype/typography/marder-luse/marder-luse-1890-hathi-mich-39015033790497-png.pdf#page=371",
+          "rights": "Nineteenth-century U.S. specimen in the public domain. University of Michigan copy. Lossless extraction of a native Hathi image.",
+          "sha256": "48dd1a7a716d7af845b87d3604e934020342411e3ab3909bb568b33297837506",
+          "printed_page": 363
+        }
+      ],
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "Pillow",
+          "FontTools"
+        ],
+        "notes": "Named source impressions verify the patent’s trade design. Stronger original type impressions supply all ordinary sorts where traceable."
+      },
+      "characters": 69,
+      "glyphs": 70
+    },
+    {
+      "schema_version": 1,
+      "id": "monarch-numerator-figures-1896",
+      "name": "Monarch Numerator Figures 1896",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "MonarchNumeratorFigures1896-Regular",
+      "year": 1896,
+      "designer": "Uncredited in the specimen",
+      "foundry": "American Type Founders Company",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "license": "MIT OR OFL-1.1",
+      "description": "Four original numeral styles for Monarch mechanical numbering wheels.",
+      "sample_text": "0123456789 1896",
+      "observed": "All forty decimal figures from the separately named Styles B, C, E and G on the original Monarch Numerator plate.",
+      "reconstructed": "Digital spaces, optical baseline alignment and measured uniform advances within each wheel style.",
+      "character_set": " 0123456789 ",
+      "character_set_notes": "Ten decimal figures and two spaces. Style E is the default. Stylistic sets 1, 2 and 3 select Styles B, C and G.",
+      "sources": [
+        {
+          "title": "American Type Founders Pacific Coast Blue Book (1896), Monarch Numerator, p. 82",
+          "file": "reference/pacific-1896-p82-leaf086.jp2",
+          "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n86/mode/1up",
+          "printed_page": 82,
+          "archive_leaf": 86,
+          "rights_url": "https://archive.org/metadata/pacificcoastblue00amerrich",
+          "rights": "United States publication from 1896 in the public domain. University of California Libraries copy digitized by Internet Archive.",
+          "sha256": "9e581c5c81783732cdc6214cdf34a4b0a8ad17fddea644f906a3b762cf31d991"
+        }
+      ],
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "Pillow",
+          "FontTools"
+        ],
+        "notes": "Each numbered wheel style uses its own measured figure cell."
+      },
+      "characters": 12,
+      "glyphs": 46
+    },
+    {
+      "schema_version": 1,
+      "id": "monkish-1884",
+      "name": "Monkish 1884",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "Monkish1884-Regular",
+      "year": 1884,
+      "designer": "William W. Jackson",
+      "foundry": "MacKellar, Smiths & Jordan Company, later American Type Founders Company",
+      "description": "A narrow heavy display face with chiseled shoulders, distinctive serifs and steep figures.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "sample_text": "AURIFEROUS QUARTZ",
+      "observed": "Both complete letter cases and ten figures witnessed in commercial settings and original patent D14,578.",
+      "reconstructed": "Digital word space, sidebearings and normalization across named specimen bodies.",
+      "character_set": " 0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
+      "character_set_notes": "Both letter cases, the ten decimal figures.",
+      "sources": [
+        {
+          "file": "reference/D014578.pdf",
+          "title": "William W. Jackson, U.S. Design Patent D14,578, January 29, 1884",
+          "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D014578",
+          "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D014578",
+          "rights": "Public-domain historical United States design patent.",
+          "sha256": "60107c1c948a8745e60f16a299f24b82b3d47e09740fe1d8b6d0a8d5e7b91176"
+        },
+        {
+          "file": "reference/D014578-000.png",
+          "title": "William W. Jackson, U.S. Design Patent D14,578, January 29, 1884",
+          "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D014578",
+          "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D014578",
+          "rights": "Public-domain historical United States design patent.",
+          "sha256": "20ffcd500e29be397939b9b38d723b8b12b21e7b0e8ed480bce9b3e4984a769e"
+        },
+        {
+          "file": "reference/collective-1896-p437-part20.jpg",
+          "title": "ATF Collective Specimen (1896), Monkish, printed p. 437",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-20-publicdomain.pdf#page=21",
+          "rights_url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-20-publicdomain.pdf#page=21",
+          "rights": "Original U.S. printing specimen in the public domain by age.",
+          "sha256": "137d8d99faf94e60829754f6e69307ef2ebff531eae8f3c711eea3b56d4fab88",
+          "printed_page": 437,
+          "part": 20,
+          "pdf_page": 21
+        },
+        {
+          "file": "reference/msj-1885-folio-376b-leaf465.jp2",
+          "title": "MacKellar, Smiths & Jordan Eleventh Book (1885), Monkish, folio 376b",
+          "url": "https://archive.org/details/cu31924032183760/page/n465/mode/1up",
+          "rights_url": "https://archive.org/details/cu31924032183760/page/n465/mode/1up",
+          "rights": "Original U.S. printing specimen in the public domain by age.",
+          "sha256": "e2132516f74c3420b88e762c84bec6f01a9104b0a2deb390a553b439b8412875",
+          "printed_page": 376,
+          "printed_folio": "376b",
+          "archive_leaf": 465
+        },
+        {
+          "file": "reference/atf-new-york-1897-p311-leaf379.jp2",
+          "title": "Specimens of Modern Printing Types (1897), New York, Monkish, printed p. 311",
+          "url": "https://archive.org/details/specimensofprint00amerrich/page/n379/mode/1up",
+          "rights_url": "https://archive.org/details/specimensofprint00amerrich/page/n379/mode/1up",
+          "rights": "Original U.S. printing specimen in the public domain by age.",
+          "sha256": "5916b18c7ad9d61ef32a34313aed6e94564c23b5128723529a13d85f1eb91405",
+          "printed_page": 311,
+          "archive_leaf": 379
+        },
+        {
+          "file": "reference/D014578-k-stem-restoration.png",
+          "title": "D14,578 K stem dropout, registered source preparation",
+          "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D014578",
+          "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D014578",
+          "rights": "Public-domain historical United States design patent.",
+          "sha256": "c88078e29d745bbb0eb9b393eac4147451e676c8b7e80bea505ebfd50769b3d5",
+          "derived_from": "reference/D014578-000.png"
+        }
+      ],
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "Pillow",
+          "FontTools"
+        ],
+        "notes": "Named foundry showings corroborate the coordinate-registered original patent letterforms."
+      },
+      "characters": 63,
+      "glyphs": 64
+    },
+    {
+      "schema_version": 1,
       "id": "mortised-1884",
       "name": "Mortised 1884",
       "style": "Regular",
@@ -5945,6 +6657,122 @@
     },
     {
       "schema_version": 1,
+      "id": "quentell-1895",
+      "name": "Quentell 1895",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "Quentell1895-Regular",
+      "year": 1895,
+      "designer": "William P. Quentell",
+      "foundry": "American Type Founders, Central Type Foundry branch",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "license": "MIT OR OFL-1.1",
+      "description": "A high-contrast upright display face with side-weighted rounds, almost serifless terminals and short forks.",
+      "sample_text": "BIG Run 1234",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789¼½¾⅓⅔⅛⅜⅝⅞’'",
+      "sources": [
+        {
+          "file": "reference/us-d024683.pdf",
+          "title": "William P. Quentell, US design patent D24,683, September 17, 1895",
+          "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D024683",
+          "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D024683",
+          "rights": "Nineteenth-century US design patent. Public domain by age and as a federal patent record.",
+          "sha256": "a593d7e72c93f52d6d37718c78c88a12aa0b5deff30cf768bf80129fc986ed3a"
+        },
+        {
+          "file": "reference/us-d024683-impression.png",
+          "title": "D24,683, original native letter witness",
+          "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D024683",
+          "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D024683",
+          "rights": "Nineteenth-century US design patent. Public domain by age and as a federal patent record.",
+          "sha256": "b5659458a470a782489f030c594f539ecfe54c9ce6c29bbd6e8f201dacd98379"
+        },
+        {
+          "file": "reference/us-d024683-deskewed.png",
+          "title": "D24,683, registered impression plate",
+          "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D024683",
+          "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D024683",
+          "rights": "Nineteenth-century US design patent. Public domain by age and as a federal patent record.",
+          "sha256": "79d1e20722348f11efa046c3689998b936d11331c427a5b85e6829129ab89f78"
+        },
+        {
+          "file": "reference/p469-473.jp2",
+          "title": "ATF Pacific Coast Blue Book (1896), Quentell, p. 469, archive leaf 473",
+          "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n473/mode/1up",
+          "rights_url": "https://archive.org/details/pacificcoastblue00amerrich/page/n473/mode/1up",
+          "rights": "Nineteenth-century United States publication in the public domain. Original Internet Archive scan retained.",
+          "sha256": "95858e51f9a371b1ed0f3f19da59ee421ee31e6217975fea6b92074b7420cd05",
+          "printed_page": 469,
+          "archive_leaf": 473
+        },
+        {
+          "file": "reference/p470-474.jp2",
+          "title": "ATF Pacific Coast Blue Book (1896), Quentell, p. 470, archive leaf 474",
+          "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n474/mode/1up",
+          "rights_url": "https://archive.org/details/pacificcoastblue00amerrich/page/n474/mode/1up",
+          "rights": "Nineteenth-century United States publication in the public domain. Original Internet Archive scan retained.",
+          "sha256": "034c0405d9109848e5cb9fb93fbd4f05b2d7c6b93f699216588bc06cfc23af2f",
+          "printed_page": 470,
+          "archive_leaf": 474
+        },
+        {
+          "file": "reference/p471-475.jp2",
+          "title": "ATF Pacific Coast Blue Book (1896), Quentell, p. 471, archive leaf 475",
+          "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n475/mode/1up",
+          "rights_url": "https://archive.org/details/pacificcoastblue00amerrich/page/n475/mode/1up",
+          "rights": "Nineteenth-century United States publication in the public domain. Original Internet Archive scan retained.",
+          "sha256": "2a83a82a42d1cc89b2e0d73e12d56eeb2008400c4e2191fd786cee3d23ead62d",
+          "printed_page": 471,
+          "archive_leaf": 475
+        },
+        {
+          "file": "reference/n306-374.jp2",
+          "title": "ATF Specimens of Modern Printing Types (1897), Quentell, p. 306, archive leaf 374",
+          "url": "https://archive.org/details/specimensofprint00amerrich/page/n374/mode/1up",
+          "rights_url": "https://archive.org/details/specimensofprint00amerrich/page/n374/mode/1up",
+          "rights": "Nineteenth-century United States publication in the public domain. Original Internet Archive scan retained.",
+          "sha256": "791ec198807e2c25502c0b0558eb0699cbbd6e06c93cb9606b9e322670b2b3d7",
+          "printed_page": 306,
+          "archive_leaf": 374
+        },
+        {
+          "file": "reference/n307-375.jp2",
+          "title": "ATF Specimens of Modern Printing Types (1897), Quentell, p. 307, archive leaf 375",
+          "url": "https://archive.org/details/specimensofprint00amerrich/page/n375/mode/1up",
+          "rights_url": "https://archive.org/details/specimensofprint00amerrich/page/n375/mode/1up",
+          "rights": "Nineteenth-century United States publication in the public domain. Original Internet Archive scan retained.",
+          "sha256": "d5cfb612e06a79659b04df7063550af6328038d836776f00ec9dda9171b0f0f9",
+          "printed_page": 307,
+          "archive_leaf": 375
+        },
+        {
+          "file": "reference/desk-1898-p568-leaf587.jp2",
+          "title": "ATF Desk Book (1898), Quentell Fractions, p. 568, leaf 587",
+          "url": "https://archive.org/details/ATF1898DeskBook/page/n587/mode/1up",
+          "rights_url": "https://archive.org/details/ATF1898DeskBook/page/n587/mode/1up",
+          "rights": "Nineteenth-century US publication in the public domain. New York Public Library copy.",
+          "sha256": "21f1ccfe54b94f2de956f8f12f5b1f4849061cfdbe5205311814f5e346d67116",
+          "printed_page": 568,
+          "archive_leaf": 587
+        }
+      ],
+      "observed": "Complete uppercase and lowercase alphabets, full figures, nine original fractions and a printed apostrophe from exact Quentell trade impressions and design patent D24,683.",
+      "reconstructed": "A digital word space, proportional letter spacing and tabular figures. Straight apostrophe addresses the native raised mark.",
+      "character_set_notes": "Both 26-letter cases, all ten figures, the stock fractions and apostrophe.",
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "Pillow",
+          "FontTools"
+        ],
+        "notes": "Larger commercial impressions anchor outlines and scale. Patent use is restricted to the rare letters missing from those settings."
+      },
+      "characters": 74,
+      "glyphs": 74
+    },
+    {
+      "schema_version": 1,
       "id": "remington-1888",
       "name": "Remington 1888",
       "style": "Regular",
@@ -5989,6 +6817,78 @@
       "copyright": "Copyright (c) 2026 Harold Lehmann",
       "characters": 104,
       "glyphs": 104
+    },
+    {
+      "schema_version": 1,
+      "id": "rubens-1884",
+      "name": "Rubens 1884",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "Rubens1884-Regular",
+      "year": 1884,
+      "designer": "John K. Rogers",
+      "foundry": "Boston Type Foundry",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "license": "MIT OR OFL-1.1",
+      "description": "A sharply condensed display face with near-vertical terminals, angled apertures and long pointed serif strokes.",
+      "sample_text": "PRATE Miners 378",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789&$.,-’'!?",
+      "sources": [
+        {
+          "file": "reference/us-d014964.pdf",
+          "title": "John K. Rogers, US design patent D14,964, April 15, 1884",
+          "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D014964",
+          "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D014964",
+          "rights": "Nineteenth-century United States design patent. Public domain as a federal record and by age.",
+          "sha256": "e389e4fd61224b7031828541ca16fe32f8f2ee654e57b802a2c5bb324011d78a"
+        },
+        {
+          "file": "reference/us-d014964-impression.png",
+          "title": "D14,964, native monochrome impression plate",
+          "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D014964",
+          "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D014964",
+          "rights": "Nineteenth-century United States design patent. Public domain as a federal record and by age.",
+          "sha256": "2e3f6e567e62bf17300a8d1f99d97f145eb337825f4a5ced3bf8defc081c50ff"
+        },
+        {
+          "file": "reference/us-d014964-deskewed.png",
+          "title": "D14,964, registered impression plate",
+          "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D014964",
+          "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D014964",
+          "rights": "Nineteenth-century United States design patent. Public domain as a federal record and by age.",
+          "sha256": "865d7af4d4fe269acfea84ae3cca7046ed1195cd5bc72a5c9d37f84a37fd4688"
+        },
+        {
+          "file": "reference/pacific-1896-p464-leaf468.jp2",
+          "title": "ATF Pacific Coast Blue Book (1896), Rubens, p. 464, archive leaf 468",
+          "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n468/mode/1up",
+          "rights_url": "https://archive.org/details/pacificcoastblue00amerrich/page/n468/mode/1up",
+          "rights": "Nineteenth-century United States publication in the public domain. University of California Libraries copy, digitized by Internet Archive.",
+          "sha256": "fdba46ef91c42d3ccf2f23028f52085184e2049c63ac5def40ea6df771ae9771"
+        },
+        {
+          "file": "reference/pacific-1896-p465-leaf469.jp2",
+          "title": "ATF Pacific Coast Blue Book (1896), Rubens, p. 465, archive leaf 469",
+          "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n469/mode/1up",
+          "rights_url": "https://archive.org/details/pacificcoastblue00amerrich/page/n469/mode/1up",
+          "rights": "Nineteenth-century United States publication in the public domain. University of California Libraries copy, digitized by Internet Archive.",
+          "sha256": "5eb91cc55de46c35657a880f5e69eba0babaf34118a6f25c665dc5365836974f"
+        }
+      ],
+      "observed": "Complete uppercase and lowercase alphabets, ten figures, dollar sign, ampersand and selected punctuation from US design patent D14,964, matched to the original Rubens showings on Pacific pp. 464–465.",
+      "reconstructed": "Digital spacing and modern mappings. A straight apostrophe also addresses the observed raised comma.",
+      "character_set_notes": "Both complete letter cases, all ten figures, and observed source marks.",
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "Pillow",
+          "FontTools"
+        ],
+        "notes": "Original paper skew removed uniformly. The source recipe preserves the shape and registration of each narrow letter."
+      },
+      "characters": 72,
+      "glyphs": 72
     },
     {
       "schema_version": 1,
