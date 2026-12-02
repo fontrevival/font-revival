@@ -1,3 +1,0 @@
-# French Elzevir No. 1 source preparation
-
-The native printed p. 116 contains a complete capital row and figure line beside repeated original writing. Each lowercase outline follows a witnessed word in that historically numbered Roman. The matching 10-point stock on ATF New York 1897 p. 96b supplies q in quickly and x in exalted. The caps come from 1896 p. 116 at 10 point and the clearer original figures from the 14-point showing on the same leaf. The recipe preserves separate word locations and the scale of each native crop. One scalable font brings together the representative and supplementary impressions.

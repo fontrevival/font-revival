@@ -1,3 +1,0 @@
-# Elandkay Series source preparation
-
-The ATF Collective shows original Elandkay Nos. 21–29 and says all sizes align at the bottom. The revival selects a coherent mixed-body representative from four contemporary catalogs, prioritizing the lighter optical forms. The original wide and narrower letter impressions remain in the page images. The K and Q use sharper impressions from the 1898 Desk Book. The Q is shown in two sources with the same hooked, weighty lower stroke. Three pixels of compensated ink spread clean the 1898 witness. All artwork is traceable directly to an unmodified archival image at the listed pixel coordinates.
