@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "mackellar-initials-series-43-1885",
+  "name": "MacKellar Forty-Third Series Initials 1885",
+  "postscript_name": "MacKellarInitialsSeries431885-Regular",
+  "version": "1.000",
+  "style": "Regular",
+  "year": 1885,
+  "designer": "Historical engraver uncredited",
+  "foundry": "MacKellar, Smiths & Jordan, Philadelphia",
+  "description": "MacKellar’s complete Forty-Third Series white-lined initials with integral horizontal mortise extensions.",
+  "observed": "The 1885 plate supplies nineteen independently printed capitals plus J, M, S and T in original compositions. The isolated original C, D and H from 1892 agree with registration 24024 and the 1885 examples.",
+  "reconstructed": "Digital spacing and baseline alignment. Recorded masking removes the smaller companion type from four original compositions and preserves the extensions cast with the initials.",
+  "character_style": "capitals-only",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+  "character_set_notes": "Complete original capital initials A–Z.",
+  "sample_text": "A B C D E F",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "sources": [
+    {
+      "title": "MacKellar, Smiths & Jordan, Ornamental Initial Letters, 1885, printed p. 748",
+      "file": "reference/mackellar-1885-initials-p748-n835.jp2",
+      "year": 1885,
+      "printed_page": 748,
+      "archive_leaf": 835,
+      "sha256": "6fdb2eb0d4ac07b76805b6b554acf7ace1978b482c3c09c3ab0b7253da88da72",
+      "native_dimensions": [
+        2780,
+        3802
+      ],
+      "url": "https://archive.org/details/cu31924032183760/page/n835/mode/1up",
+      "rights_url": "https://archive.org/metadata/cu31924032183760",
+      "rights": "Original United States foundry specimen of 1885 or 1892, public domain by age. Native JP2."
+    },
+    {
+      "title": "MacKellar, Smiths & Jordan, Ornamental Initial Letters, 1892, printed p. 481",
+      "file": "reference/mackellar-1892-initials-p481-n389.jp2",
+      "year": 1892,
+      "printed_page": 481,
+      "archive_leaf": 389,
+      "sha256": "1d726fc5c25c7da7c0849979e91d2cf808fddc43dbf4ef7830e9dad39702b5e5",
+      "native_dimensions": [
+        2658,
+        4322
+      ],
+      "url": "https://archive.org/details/specimensofprint00mackrich/page/n389/mode/1up",
+      "rights_url": "https://archive.org/metadata/specimensofprint00mackrich",
+      "rights": "Original United States foundry specimen of 1885 or 1892, public domain by age. Native JP2."
+    }
+  ],
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Pillow",
+      "Potrace 1.16",
+      "fontTools"
+    ],
+    "notes": "Each engraving is traced from an identified native original."
+  }
+}
