@@ -66,3 +66,7 @@ documented. Direct readings of the Boston labels also correct nine stock
 numbers while preserving established IDs, codepoints and advances.
 
 The Ryan revisions preserve encoded IDs and advance widths. Exact original scan rectangles and native ink band thresholds are recorded in ryan-1894-revisions.json.
+
+Four Boston ornamental dashes recur under different numbers in three MacKellar editions. The 1892 plate supplies the finished ink contours. The registration file keeps all three crop rectangles and the original Boston citation for each design. The preparation script rotates and levels each photographed impression, normalizes the paper around its ink, and removes one isolated paper speck outside the tips of No. 12. The advance widths and assigned characters follow the Boston family.
+
+The 1878 and 1885 MacKellar p. 593 Corner plates corroborate the same stock. The selected 1885 impressions preserve the open hairlines, counters, engraved leaf strokes, and the complete starting curl where they are stronger. Each replacement remains within the original approved Boston frame and uses its assigned character and advance.

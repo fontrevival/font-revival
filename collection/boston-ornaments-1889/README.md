@@ -4,7 +4,7 @@ Word ornaments, floral details, border components and corners from the Boston Ty
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**715 icon(s) · Version 1.009 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**715 icon(s) · Version 1.010 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/BostonOrnaments1889-Regular.otf) · [TTF](fonts/BostonOrnaments1889-Regular.ttf) · [WOFF2](web/BostonOrnaments1889-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -126,6 +126,11 @@ The fonts and editable font source data are available under your choice of the [
 - [American Type Founders, Central Floriated Border, 1896, printed folio 672](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-29-ornaments-and-borders-publicdomain.pdf#page=1) — Historical American Type Founders specimen in the U.S. public domain. Native CircuitousRoot scan of the Garland facsimile. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
 - [Pacific Coast Blue Book, 1896, p. 549](https://archive.org/details/pacificcoastblue00amerrich/page/n553/mode/1up) — Original United States printing published in 1896, public domain. [Rights basis](https://archive.org/details/pacificcoastblue00amerrich).
 - [Pacific Coast Blue Book, 1896, p. 145](https://archive.org/details/pacificcoastblue00amerrich/page/n149/mode/1up) — Original United States printing published in 1896, public domain. [Rights basis](https://archive.org/details/pacificcoastblue00amerrich).
+- [MacKellar, Smiths & Jordan, 1892, Brass Braces and Ornamental Dashes, p. 21](https://archive.org/details/specimensofprint00mackrich/page/n23/mode/1up) — Original United States printing, public domain by age. [Rights basis](https://archive.org/details/specimensofprint00mackrich).
+- [MacKellar, Smiths & Jordan, 1885, Brass Braces and Ornamental Dashes, p. 34](https://archive.org/details/cu31924032183760/page/n39/mode/1up) — Original United States printing, public domain by age. [Rights basis](https://archive.org/details/cu31924032183760).
+- [MacKellar, Smiths & Jordan, 1878, Brass Braces and Ornamental Dashes, p. 34](https://archive.org/details/eleventhbookofsp00mack/page/n33/mode/1up) — Original United States printing, public domain by age. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
+- [MacKellar, Smiths & Jordan, Eleventh Book of Specimens, 1885, p. 593. Corners.](https://archive.org/details/cu31924032183760/page/n661/mode/1up) — Original United States printing published in 1885, public domain. [Rights basis](https://archive.org/details/cu31924032183760).
+- [MacKellar, Smiths & Jordan, Eleventh Book of Specimens, 1878, p. 593. Corners.](https://archive.org/details/eleventhbookofsp00mack/page/n531/mode/1up) — Original United States printing published in 1878, public domain. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

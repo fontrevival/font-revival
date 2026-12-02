@@ -1,5 +1,10 @@
 # Changes
 
+## 1.010
+
+- Restore four ornamental dashes from their sharper MacKellar impressions. The 1892 printing preserves fine arms, leaves and diamond points.
+- Restore six corners from the clearer original 1885 MacKellar impressions and record exact 1878 comparisons.
+
 ## 1.009
 
 - Restore engraved detail in 2 designs from the Pacific Coast Blue Book. Their original catalogue citations and assigned characters remain available.
