@@ -1,5 +1,9 @@
 # Changes
 
+## 1.003
+
+- Add observed Doric ¾ and ⅞ and replace the inferred lowercase y with native material.
+
 ## 1.002
 
 - Offer fonts and editable font data under the choice MIT or SIL OFL 1.1,

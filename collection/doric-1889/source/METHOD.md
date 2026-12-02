@@ -62,3 +62,5 @@ Digital advances are retained except where the source-proportioned outline
 needs additional sidebearings, as recorded per glyph. Compare the retained
 source crops with `../specimens/source-review.pdf` and the revision with
 `../specimens/specimen-restoration-review.pdf`.
+
+Pacific p. 410 supplies the 42-point three-quarters sort, and p. 411 the 10-point seven-eighths sort and 20-point lowercase y. The type on each line supplies the scale anchor. The lowercase y outline uses the established advance.

@@ -1,0 +1,3 @@
+# Monkish 1884 source and method
+
+Patent D14,578 records the original drawing and complete repertoire. The patent K has a narrow dropout through its straight left stem, repaired within the witnessed outline. Exact preparation is in repairs.json. The drawing matches the named specimens in characteristic capitals, lowercase contours and figures. The larger attributable commercial impressions supply legible edges wherever available. Use tracing.json with the archived source and Potrace 1.16 to reproduce the selected native outlines. Measurements use the original line baselines, with optical proportions and historical descenders preserved.

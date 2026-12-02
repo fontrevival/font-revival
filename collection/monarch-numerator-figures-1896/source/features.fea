@@ -1,0 +1,44 @@
+languagesystem DFLT dflt;
+languagesystem latn dflt;
+feature ss01 {
+    featureNames { name "Monarch Style B"; };
+    sub one by one.styleb;
+    sub two by two.styleb;
+    sub three by three.styleb;
+    sub four by four.styleb;
+    sub five by five.styleb;
+    sub six by six.styleb;
+    sub seven by seven.styleb;
+    sub eight by eight.styleb;
+    sub nine by nine.styleb;
+    sub zero by zero.styleb;
+    sub uni2007 by uni2007.styleb;
+} ss01;
+feature ss02 {
+    featureNames { name "Monarch Style C"; };
+    sub one by one.stylec;
+    sub two by two.stylec;
+    sub three by three.stylec;
+    sub four by four.stylec;
+    sub five by five.stylec;
+    sub six by six.stylec;
+    sub seven by seven.stylec;
+    sub eight by eight.stylec;
+    sub nine by nine.stylec;
+    sub zero by zero.stylec;
+    sub uni2007 by uni2007.stylec;
+} ss02;
+feature ss03 {
+    featureNames { name "Monarch Style G"; };
+    sub one by one.styleg;
+    sub two by two.styleg;
+    sub three by three.styleg;
+    sub four by four.styleg;
+    sub five by five.styleg;
+    sub six by six.styleg;
+    sub seven by seven.styleg;
+    sub eight by eight.styleg;
+    sub nine by nine.styleg;
+    sub zero by zero.styleg;
+    sub uni2007 by uni2007.styleg;
+} ss03;

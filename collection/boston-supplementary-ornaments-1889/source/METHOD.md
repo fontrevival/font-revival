@@ -11,3 +11,5 @@ The two cards on p. 293 print the same small cottage, rocky tree and grass in di
 The straightening manifest records rigid rotations measured along the straight segments of five dividers. The fit excludes thickened centres and terminals, and preserves the relative positions of all strokes and dots. Fine engraved regions use three threshold bands to retain their lighter lines in supported vector and raster formats.
 
 The editable CFF in source/font.ttx is the canonical master. Use scripts/trace_specimen.py with Potrace 1.16 to reproduce the source traces. The standard collection build produces the font formats, SVGs, PNGs, sprites and historical comparison PDFs.
+
+Pacific Coast Blue Book pp. 567, 572 and 619 supply the same letterpress stocks at a clearer scale. The stronger native impressions preserve continuous curves, open centres and inner hairlines. The Astral Border registers the recovered rays to the established graphic frame.

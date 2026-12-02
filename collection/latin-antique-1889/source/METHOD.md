@@ -53,3 +53,5 @@ Digital advances are retained except where the source-proportioned outline
 needs additional sidebearings, as recorded per glyph. Compare the retained
 source crops with `../specimens/source-review.pdf` and the revision with
 `../specimens/specimen-restoration-review.pdf`.
+
+Pacific Coast Blue Book p. 405 supplies original 10-point dollar, pound sterling and comma impressions. The first complete currency line and following Marie text give the design scale from 0 and E. The established dollar and comma advances are preserved.

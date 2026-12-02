@@ -1,5 +1,9 @@
 # Changes
 
+## 1.002
+
+- Restore engraved detail in 3 designs from the Pacific Coast Blue Book. Their original catalogue citations and assigned characters remain available.
+
 ## 1.001
 
 - Retrace 4 established engravings from the clearer 1894 Ryan impressions.

@@ -1,5 +1,9 @@
 # Changes
 
+## 1.003
+
+- Use the original Latin Antique dollar and comma and add the witnessed pound sterling sign.
+
 ## 1.002
 
 - Offer fonts and editable font data under the choice MIT or SIL OFL 1.1,

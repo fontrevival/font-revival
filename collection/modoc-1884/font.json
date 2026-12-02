@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "id": "modoc-1884",
+  "name": "Modoc 1884",
+  "style": "Regular",
+  "version": "1.000",
+  "postscript_name": "Modoc1884-Regular",
+  "year": 1884,
+  "designer": "John Graham",
+  "foundry": "Marder, Luse & Co., Chicago Type Foundry",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "license": "MIT OR OFL-1.1",
+  "sample_text": "South Home Coming 48",
+  "description": "A light ornamental face with long hooked terminals, alternating round and angular shapes, and decorated uppercase strokes.",
+  "observed": "Complete uppercase and lowercase alphabets, lining and descending figures, witnessed punctuation and AE/OE ligatures. Most sorts come from the original Marder showing and the matching Ryan and ATF Pacific specimens. US design patent D15,237 supplies rare letters and symbols.",
+  "reconstructed": "Digital word space, outline scaling and proportional spacing. The source recipes retain historical terminal shapes and descenders.",
+  "character_set": " &,-.0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyzÆŒ",
+  "character_set_notes": "Both complete letter cases, all ten original figures, and observed punctuation and ligatures.",
+  "sources": [
+    {
+      "file": "reference/us-d015237.pdf",
+      "title": "John Graham, US design patent D15,237, August 12, 1884",
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D015237",
+      "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D015237",
+      "rights": "Nineteenth-century U.S. design patent. Public domain as a federal record and by age.",
+      "sha256": "94223ef2617756a6616b0d8180cff0c9ed2399698340966e437b6e5a29b0cea4"
+    },
+    {
+      "file": "reference/us-d015237-impression.png",
+      "title": "D15,237 original native printing plate",
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D015237",
+      "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D015237",
+      "rights": "Nineteenth-century U.S. design patent. Public domain as a federal record and by age.",
+      "sha256": "1a23c7ce85e60f523d8c60bb5e251916915a71e9bc359504b5d3e80862e5092d"
+    },
+    {
+      "file": "reference/pacific-1896-p499-leaf503.jp2",
+      "title": "ATF Pacific Coast Blue Book (1896), Modoc, p. 499, archive leaf 503",
+      "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n503/mode/1up",
+      "rights_url": "https://archive.org/details/pacificcoastblue00amerrich/page/n503/mode/1up",
+      "rights": "Nineteenth-century U.S. specimen in the public domain. University of California Libraries. Internet Archive digitization.",
+      "sha256": "da7dc78a3871c6b91d08aa692d99ee416ade028026e420322cbed690d613eb4f",
+      "printed_page": 499
+    },
+    {
+      "file": "reference/ryan-1894-p112-leaf118.jp2",
+      "title": "John Ryan Foundry (1894), Modoc, p. 112, archive leaf 118",
+      "url": "https://archive.org/details/lateststandardfa00ryan/page/n118/mode/1up",
+      "rights_url": "https://archive.org/details/lateststandardfa00ryan/page/n118/mode/1up",
+      "rights": "Nineteenth-century U.S. specimen in the public domain. Internet Archive digitization.",
+      "sha256": "f180a97b8bd340f990bf207ea3a5158fbdd0c468ff07e9081364d7fbda293067",
+      "printed_page": 112
+    },
+    {
+      "file": "reference/marder-luse-1889-p62.png",
+      "title": "Marder, Luse & Co., Abridged Specimen (1889), Modoc, p. 62, PDF p. 68",
+      "url": "https://www.galleyrack.com/images/artifice/letters/press/noncomptype/typography/marder-luse/marder-luse-1889-hathi-nyp-33433000824080-png.pdf#page=68",
+      "rights_url": "https://www.galleyrack.com/images/artifice/letters/press/noncomptype/typography/marder-luse/marder-luse-1889-hathi-nyp-33433000824080-png.pdf#page=68",
+      "rights": "Nineteenth-century U.S. specimen in the public domain. New York Public Library copy. Lossless extraction of a native Hathi image.",
+      "sha256": "de30b080e1a7414915dcf3aa4a964e88e9872dc378271d9f047ff65018b40ca7",
+      "printed_page": 62
+    },
+    {
+      "file": "reference/marder-luse-1890-p363.png",
+      "title": "Marder, Luse & Co., Price List and Printers’ Purchasing Guide (1890), Modoc, p. 363, PDF p. 371",
+      "url": "https://www.galleyrack.com/images/artifice/letters/press/noncomptype/typography/marder-luse/marder-luse-1890-hathi-mich-39015033790497-png.pdf#page=371",
+      "rights_url": "https://www.galleyrack.com/images/artifice/letters/press/noncomptype/typography/marder-luse/marder-luse-1890-hathi-mich-39015033790497-png.pdf#page=371",
+      "rights": "Nineteenth-century U.S. specimen in the public domain. University of Michigan copy. Lossless extraction of a native Hathi image.",
+      "sha256": "48dd1a7a716d7af845b87d3604e934020342411e3ab3909bb568b33297837506",
+      "printed_page": 363
+    }
+  ],
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Potrace 1.16",
+      "Pillow",
+      "FontTools"
+    ],
+    "notes": "Named source impressions verify the patent’s trade design. Stronger original type impressions supply all ordinary sorts where traceable."
+  }
+}

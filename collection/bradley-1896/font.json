@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "bradley-1896",
+  "name": "Bradley 1896",
+  "style": "Regular",
+  "version": "1.000",
+  "postscript_name": "Bradley1896-Regular",
+  "year": 1896,
+  "designer": "Herman Ihlenburg",
+  "foundry": "American Type Founders Company",
+  "description": "An American blackletter with dense vertical strokes, split angular counters and distinctive pointed capitals.",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "sample_text": "Designs taken from Venetian",
+  "observed": "Both complete letter cases and ten figures witnessed in commercial settings and original patent D27,548. Additional original sorts: &,.",
+  "reconstructed": "Digital word space, sidebearings and normalization across named specimen bodies.",
+  "character_set": " &,0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
+  "character_set_notes": "Both letter cases, the ten decimal figures, and additional original marks.",
+  "sources": [
+    {
+      "file": "reference/D027548.pdf",
+      "title": "Herman Ihlenburg, U.S. Design Patent D27,548, August 17, 1897",
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D027548",
+      "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D027548",
+      "rights": "Public-domain historical United States design patent.",
+      "sha256": "7ae13c271e02ef82e637bc99ccd19cea9fb74dbaf0e688f142e4976d69bd1e1a"
+    },
+    {
+      "file": "reference/D027548-000.png",
+      "title": "Herman Ihlenburg, U.S. Design Patent D27,548, August 17, 1897",
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D027548",
+      "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D027548",
+      "rights": "Public-domain historical United States design patent.",
+      "sha256": "c9a7621d6c714f2628323849432e03d5a8958fe487d6e59a887962d1497b37c8"
+    },
+    {
+      "file": "reference/atf-pacific-1896-p508-leaf512.jp2",
+      "title": "Pacific Coast Blue Book (1896), Bradley, printed p. 508",
+      "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n512/mode/1up",
+      "rights_url": "https://archive.org/details/pacificcoastblue00amerrich/page/n512/mode/1up",
+      "rights": "Original U.S. printing specimen in the public domain by age.",
+      "sha256": "9da4b968625d2fe420373883db2f100f374ddb79dc0083c160ba55f423811698",
+      "printed_page": 508,
+      "archive_leaf": 512
+    },
+    {
+      "file": "reference/atf-pacific-1896-p509-leaf513.jp2",
+      "title": "Pacific Coast Blue Book (1896), Bradley, printed p. 509",
+      "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n513/mode/1up",
+      "rights_url": "https://archive.org/details/pacificcoastblue00amerrich/page/n513/mode/1up",
+      "rights": "Original U.S. printing specimen in the public domain by age.",
+      "sha256": "5062af7ee3ccac9044a5afb26c018aa2a21c0646c38982250efdfc492a687c02",
+      "printed_page": 509,
+      "archive_leaf": 513
+    },
+    {
+      "file": "reference/atf-desk-nypl-1898-p428-leaf443.jp2",
+      "title": "Desk Book (1898), New York Public Library copy, Bradley, printed p. 428",
+      "url": "https://archive.org/details/ATF1898DeskBook/page/n443/mode/1up",
+      "rights_url": "https://archive.org/details/ATF1898DeskBook/page/n443/mode/1up",
+      "rights": "Original U.S. printing specimen in the public domain by age.",
+      "sha256": "75c25a76a17c9c55b213da7ad0e1802c27f503723e21007bcb06819f811e3ebd",
+      "printed_page": 428,
+      "archive_leaf": 443
+    },
+    {
+      "file": "reference/atf-handy-byu-1897-p522-leaf524.jp2",
+      "title": "Handy Specimen Book (1897), Brigham Young University copy, Bradley, printed p. 522",
+      "url": "https://archive.org/details/specimensoftypeb00amer/page/n524/mode/1up",
+      "rights_url": "https://archive.org/details/specimensoftypeb00amer/page/n524/mode/1up",
+      "rights": "Original U.S. printing specimen in the public domain by age.",
+      "sha256": "757a843d32926523654ef9806d10fd86664c0287896b1f703cabb728e7cfd548",
+      "printed_page": 522,
+      "archive_leaf": 524
+    }
+  ],
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Potrace 1.16",
+      "Pillow",
+      "FontTools"
+    ],
+    "notes": "Named foundry showings corroborate the coordinate-registered original patent letterforms."
+  }
+}

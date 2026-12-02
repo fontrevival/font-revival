@@ -107,13 +107,14 @@
     <GlyphID id="101" name="x"/>
     <GlyphID id="102" name="z"/>
     <GlyphID id="103" name="dollar"/>
+    <GlyphID id="104" name="sterling"/>
   </GlyphOrder>
 
   <head>
     <!-- Most of this table will be recalculated by the compiler -->
     <tableVersion value="1.0"/>
-    <fontRevision value="1.0"/>
-    <checkSumAdjustment value="0xee81923a"/>
+    <fontRevision value="1.003"/>
+    <checkSumAdjustment value="0x6f40969f"/>
     <magicNumber value="0x5f0f3cf5"/>
     <flags value="00000000 00000011"/>
     <unitsPerEm value="1000"/>
@@ -147,12 +148,12 @@
     <reserved2 value="0"/>
     <reserved3 value="0"/>
     <metricDataFormat value="0"/>
-    <numberOfHMetrics value="104"/>
+    <numberOfHMetrics value="105"/>
   </hhea>
 
   <maxp>
     <tableVersion value="0x5000"/>
-    <numGlyphs value="104"/>
+    <numGlyphs value="105"/>
   </maxp>
 
   <OS_2>
@@ -219,13 +220,13 @@
       Regular
     </namerecord>
     <namerecord nameID="3" platformID="3" platEncID="1" langID="0x409">
-      LatinAntique1889-Regular;1.000
+      LatinAntique1889-Regular;1.003
     </namerecord>
     <namerecord nameID="4" platformID="3" platEncID="1" langID="0x409">
       Latin Antique 1889 Regular
     </namerecord>
     <namerecord nameID="5" platformID="3" platEncID="1" langID="0x409">
-      Version 1.000
+      Version 1.003
     </namerecord>
     <namerecord nameID="6" platformID="3" platEncID="1" langID="0x409">
       LatinAntique1889-Regular
@@ -243,7 +244,7 @@
       https://github.com/haroldus-/font-revival
     </namerecord>
     <namerecord nameID="13" platformID="3" platEncID="1" langID="0x409">
-Font Revival font licensing
+      Font Revival font licensing
 
 Copyright (c) 2026 Harold Lehmann
 SPDX-License-Identifier: MIT OR OFL-1.1
@@ -395,7 +396,7 @@ FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
     </namerecord>
     <namerecord nameID="14" platformID="3" platEncID="1" langID="0x409">
-https://font-revival.com/FONT-LICENSES.txt
+      https://font-revival.com/FONT-LICENSES.txt
     </namerecord>
     <namerecord nameID="16" platformID="3" platEncID="1" langID="0x409">
       Latin Antique 1889
@@ -504,6 +505,7 @@ https://font-revival.com/FONT-LICENSES.txt
       <map code="0x7d" name="braceright"/><!-- RIGHT CURLY BRACKET -->
       <map code="0x7e" name="asciitilde"/><!-- TILDE -->
       <map code="0xa0" name="space"/><!-- NO-BREAK SPACE -->
+      <map code="0xa3" name="sterling"/><!-- POUND SIGN -->
       <map code="0x2013" name="endash"/><!-- EN DASH -->
       <map code="0x2014" name="emdash"/><!-- EM DASH -->
       <map code="0x2018" name="quoteleft"/><!-- LEFT SINGLE QUOTATION MARK -->
@@ -610,6 +612,7 @@ https://font-revival.com/FONT-LICENSES.txt
       <map code="0x7d" name="braceright"/><!-- RIGHT CURLY BRACKET -->
       <map code="0x7e" name="asciitilde"/><!-- TILDE -->
       <map code="0xa0" name="space"/><!-- NO-BREAK SPACE -->
+      <map code="0xa3" name="sterling"/><!-- POUND SIGN -->
       <map code="0x2013" name="endash"/><!-- EN DASH -->
       <map code="0x2014" name="emdash"/><!-- EM DASH -->
       <map code="0x2018" name="quoteleft"/><!-- LEFT SINGLE QUOTATION MARK -->
@@ -637,7 +640,7 @@ https://font-revival.com/FONT-LICENSES.txt
     <major value="1"/>
     <minor value="0"/>
     <CFFFont name="LatinAntique1889-Regular">
-      <version value="1.000"/>
+      <version value="1.003"/>
       <Notice value="Copyright (c) 2026 Harold Lehmann. Historical design: Unidentified in the consulted historical specimen."/>
       <Copyright value="Copyright (c) 2026 Harold Lehmann"/>
       <FullName value="Latin Antique 1889 Regular"/>
@@ -1886,6 +1889,27 @@ https://font-revival.com/FONT-LICENSES.txt
         <CharString name="space">
           300 endchar
         </CharString>
+        <CharString name="sterling">
+          922 453 713 rmoveto
+          -100 -50 -63 -100 -114 vvcurveto
+          -29 -3 -23 -4 -1 vhcurveto
+          -5 -42 -3 -2 -46 hvcurveto
+          -82 -3 -21 -10 -29 vvcurveto
+          -31 20 -6 90 -2 vhcurveto
+          110 -1 21 -11 11 -69 7 -46 rcurveline
+          -32 hlineto
+          -17 -40 4 7 -31 hvcurveto
+          -70 12 -65 -15 -33 -39 rrcurveto
+          -32 -37 1 -28 35 -43 51 -59 138 0 84 59 30 22 43 5 16 -16 27 -23 115 -33 71 -2 131 -4 81 63 30 128 15 63 -5 18 -38 14 rrcurveto
+          -35 14 -22 -16 -39 vvcurveto
+          -37 -25 -35 -42 -22 vhcurveto
+          -28 -14 -26 -2 -89 5 -161 10 4 -4 39 103 rrcurveto
+          24 64 222 0 11 29 18 52 -19 8 -134 1 rlinecurve
+          -65 0 -59 6 -8 6 -21 18 -17 74 7 48 10 62 44 37 71 9 104 13 53 -47 10 -115 5 -68 5 -4 53 24 87 39 12 38 -52 72 -92 126 -150 42 -132 -63 rrcurveto
+          -209 -603 rmoveto
+          37 -11 -22 -22 -55 -8 -55 -7 -49 25 30 21 18 12 59 1 37 -11 rrcurveto
+          endchar
+        </CharString>
         <CharString name="t">
           368 120 656 rmoveto
           -2 -2 -2 -29 -58 vvcurveto
@@ -2163,6 +2187,7 @@ https://font-revival.com/FONT-LICENSES.txt
     <mtx name="six" width="630" lsb="35"/>
     <mtx name="slash" width="400" lsb="35"/>
     <mtx name="space" width="300" lsb="0"/>
+    <mtx name="sterling" width="922" lsb="35"/>
     <mtx name="t" width="368" lsb="35"/>
     <mtx name="three" width="654" lsb="35"/>
     <mtx name="two" width="604" lsb="35"/>

@@ -1011,42 +1011,39 @@
     },
     "": {
       "box": [
-        1472,
-        3354,
-        1547,
-        3408
+        797,
+        1515,
+        880,
+        1599
       ],
-      "paper_normalization_radius": 0,
-      "threshold": 124,
-      "blur": 0.35,
-      "fill_holes": 0,
-      "component_min_area": 2,
-      "tolerance": 0.15,
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "rotation": 180,
+      "erase": [],
+      "height": 922.9379056090214,
+      "y_min": 417.9871136545515,
+      "center_vertical": false,
       "bearings": [
-        64,
-        64
+        70.823041582486,
+        0
       ],
+      "blur": 0.125,
+      "threshold": 79,
+      "component_min_area": 2,
+      "fill_holes": 0,
+      "alphamax": 0.8,
+      "tolerance": 0.15,
+      "frame_threshold": 108,
       "multitone": {
-        "separation": "native-mask-bands",
         "thresholds": {
-          "primary": 149,
-          "secondary": 167,
-          "tertiary": 196
-        }
+          "primary": 55,
+          "secondary": 79,
+          "tertiary": 108
+        },
+        "separation": "native-mask-bands"
       },
-      "frame_threshold": 196,
-      "monochrome_adaptive_threshold": {
-        "radius": 4,
-        "offset": 5,
-        "minimum": 105,
-        "maximum": 232
-      },
-      "file": "reference/boston-288.jp2",
-      "notes": "Native crop with measured margins and reviewed ink threshold."
+      "file": "reference/pacific-coast-blue-book-1896-n576.jp2",
+      "advance_width": 1928,
+      "ink_width": 1793.91141423712,
+      "center": false
     },
     "": {
       "box": [
@@ -3094,42 +3091,54 @@
     },
     "": {
       "box": [
-        1526,
-        1127,
-        1657,
-        1260
+        764,
+        998,
+        1007,
+        1235
       ],
-      "paper_normalization_radius": 0,
-      "threshold": 124,
-      "blur": 0.35,
-      "fill_holes": 0,
-      "component_min_area": 2,
-      "tolerance": 0.15,
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "rotation": 0,
+      "erase": [
+        [
+          234,
+          8,
+          243,
+          17
+        ]
+      ],
+      "height": 1768.1913289774295,
+      "y_min": 7.8891160893774686,
+      "center_vertical": false,
       "bearings": [
-        64,
-        64
+        70.2269189350015,
+        0
       ],
+      "blur": 0.125,
+      "threshold": 132,
+      "component_min_area": 2,
+      "fill_holes": 0,
+      "alphamax": 0.8,
+      "tolerance": 0.15,
+      "frame_threshold": 166,
       "multitone": {
-        "separation": "native-mask-bands",
         "thresholds": {
-          "primary": 168,
-          "secondary": 196,
-          "tertiary": 216
-        }
+          "primary": 95,
+          "secondary": 132,
+          "tertiary": 166
+        },
+        "separation": "native-mask-bands"
       },
-      "frame_threshold": 216,
-      "monochrome_adaptive_threshold": {
-        "radius": 4,
-        "offset": 5,
-        "minimum": 105,
-        "maximum": 232
-      },
-      "file": "reference/boston-293.jp2",
-      "notes": "Native crop with measured margins and reviewed ink threshold."
+      "file": "reference/pacific-coast-blue-book-1896-n623.jp2",
+      "advance_width": 1928,
+      "ink_width": 1796.4502937751156,
+      "center": false,
+      "post_trace_transform": [
+        1.000161176601566,
+        0,
+        0,
+        1.0004372919482356,
+        -0.10505953361331422,
+        -0.7779423759112838
+      ]
     },
     "": {
       "box": [
@@ -3478,51 +3487,57 @@
     },
     "": {
       "box": [
-        1524,
-        1680,
-        1662,
-        1821
+        761,
+        3357,
+        992,
+        3588
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 209,
-      "blur": 0.25,
-      "fill_holes": 0,
-      "component_min_area": 2,
-      "tolerance": 0.15,
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "rotation": 0,
+      "erase": [],
+      "height": 1799.7769640613315,
+      "y_min": 0.08336713457735545,
+      "center_vertical": false,
       "bearings": [
-        64,
-        64
+        64.0,
+        0
       ],
-      "file": "reference/boston-293.jp2",
-      "notes": "Native crop with measured margins and reviewed ink threshold."
+      "blur": 0.125,
+      "threshold": 138,
+      "component_min_area": 2,
+      "fill_holes": 0,
+      "alphamax": 0.8,
+      "tolerance": 0.15,
+      "file": "reference/pacific-coast-blue-book-1896-n623.jp2",
+      "advance_width": 1922,
+      "ink_width": 1794.0,
+      "center": false
     },
     "": {
       "box": [
-        2049,
-        1680,
-        2184,
-        1818
+        764,
+        3015,
+        992,
+        3240
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 214,
-      "blur": 0.25,
-      "fill_holes": 0,
-      "component_min_area": 2,
-      "tolerance": 0.15,
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "rotation": 0,
+      "erase": [],
+      "height": 1800.120114158397,
+      "y_min": 0.10884968240135284,
+      "center_vertical": false,
       "bearings": [
-        64,
-        64
+        63.82119346358314,
+        0
       ],
-      "file": "reference/boston-293.jp2",
-      "notes": "Native crop with measured margins and reviewed ink threshold."
+      "blur": 0.125,
+      "threshold": 145,
+      "component_min_area": 2,
+      "fill_holes": 0,
+      "alphamax": 0.8,
+      "tolerance": 0.15,
+      "file": "reference/pacific-coast-blue-book-1896-n623.jp2",
+      "advance_width": 1863,
+      "ink_width": 1734.9077121807436,
+      "center": false
     },
     "": {
       "box": [
@@ -6022,27 +6037,49 @@
     },
     "": {
       "box": [
-        2036,
-        3298,
-        2535,
-        3559
+        744,
+        2406,
+        1579,
+        2829
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 210,
-      "blur": 0.25,
-      "fill_holes": 0,
-      "component_min_area": 3,
-      "tolerance": 0.15,
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "rotation": 0,
+      "erase": [
+        [
+          0,
+          0,
+          835,
+          3
+        ],
+        [
+          526,
+          7,
+          536,
+          19
+        ],
+        [
+          112,
+          396,
+          123,
+          408
+        ]
+      ],
+      "height": 850.0,
+      "y_min": 475.0,
+      "center_vertical": false,
       "bearings": [
-        64,
-        64
+        64.01603985074566,
+        0
       ],
-      "file": "reference/boston-295.jp2",
-      "notes": "Native crop with measured margins and reviewed ink threshold."
+      "blur": 0.125,
+      "threshold": 157,
+      "component_min_area": 2,
+      "fill_holes": 0,
+      "alphamax": 0.8,
+      "tolerance": 0.15,
+      "file": "reference/pacific-coast-blue-book-1896-n571.jp2",
+      "advance_width": 1928,
+      "ink_width": 1799.9839601492542,
+      "center": false
     },
     "": {
       "box": [

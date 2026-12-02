@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "id": "isabella-1892",
+  "name": "Isabella 1892",
+  "style": "Regular",
+  "version": "1.000",
+  "postscript_name": "Isabella1892-Regular",
+  "year": 1892,
+  "designer": "Herman Ihlenburg",
+  "foundry": "MacKellar, Smiths & Jordan Company, later American Type Founders Company",
+  "description": "An ornamental book and display face with rounded quill-pen strokes, hooked ascenders and curling capitals.",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "sample_text": "Display of Paris Styles",
+  "observed": "Both complete letter cases and ten figures witnessed in commercial settings and original patent D22,020. Additional original sorts: &,-.’.",
+  "reconstructed": "Digital word space, sidebearings and normalization across named specimen bodies.",
+  "character_set": " &,-.0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz’",
+  "character_set_notes": "Both letter cases, the ten decimal figures, and additional original marks.",
+  "sources": [
+    {
+      "file": "reference/D022020.pdf",
+      "title": "Herman Ihlenburg, U.S. Design Patent D22,020, November 29, 1892",
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D022020",
+      "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D022020",
+      "rights": "Public-domain historical United States design patent.",
+      "sha256": "a01d5b1ef2aef5acf8279e47594a578462cfdf9ce69d13634eb569c311fc9838"
+    },
+    {
+      "file": "reference/D022020-000.png",
+      "title": "Herman Ihlenburg, U.S. Design Patent D22,020, November 29, 1892",
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D022020",
+      "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D022020",
+      "rights": "Public-domain historical United States design patent.",
+      "sha256": "dbe66319f5e8f980a74f56bcc8829cd45de54b1d5e559ff078bad1324318fd9a"
+    },
+    {
+      "file": "reference/atf-pacific-1896-p353-leaf357.jp2",
+      "title": "Pacific Coast Blue Book (1896), Isabella, printed p. 353",
+      "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n357/mode/1up",
+      "rights_url": "https://archive.org/details/pacificcoastblue00amerrich/page/n357/mode/1up",
+      "rights": "Original U.S. printing specimen in the public domain by age.",
+      "sha256": "b6c9b578ce7a8f6eb4c4d9ba132fb5545745198832f5b227c09c05d8ee459432",
+      "printed_page": 353,
+      "archive_leaf": 357
+    },
+    {
+      "file": "reference/atf-desk-nypl-1898-p499-leaf516.jp2",
+      "title": "Desk Book (1898), New York Public Library copy, Isabella, printed p. 499",
+      "url": "https://archive.org/details/ATF1898DeskBook/page/n516/mode/1up",
+      "rights_url": "https://archive.org/details/ATF1898DeskBook/page/n516/mode/1up",
+      "rights": "Original U.S. printing specimen in the public domain by age.",
+      "sha256": "b69b802f3c8d6d7b48321bf237e63377933dd3e155f90195b43034a7930065e4",
+      "printed_page": 499,
+      "archive_leaf": 516
+    }
+  ],
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Potrace 1.16",
+      "Pillow",
+      "FontTools"
+    ],
+    "notes": "Named foundry showings corroborate the coordinate-registered original patent letterforms."
+  }
+}

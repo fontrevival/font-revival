@@ -4,7 +4,7 @@ Border sorts, a weather signal, ornamental corners and a blind-stamped ivy corne
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**30 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**30 icon(s) · Version 1.002 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/LindsayOrnaments1890-Regular.otf) · [TTF](fonts/LindsayOrnaments1890-Regular.ttf) · [WOFF2](web/LindsayOrnaments1890-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -109,6 +109,7 @@ The fonts and editable font source data are available under your choice of the [
 - [Lindsay Type Foundry specimen (1890), Rustic corners, ornamental dashes and ornamental corners, unnumbered PDF p. 205](https://archive.org/details/specimenofprinti00lind/page/n205/mode/1up) — 1890 United States publication, public domain by age. Original native Library of Congress scan in the Internet Archive. [Rights basis](https://archive.org/metadata/specimenofprinti00lind).
 - [Lindsay 1890, front cloth cover, archive leaf 1, PDF p. 1](https://archive.org/details/specimenofprinti00lind/page/n1/mode/1up) — 1890 United States publication in the public domain by age. [Rights basis](https://archive.org/metadata/specimenofprinti00lind).
 - [Lindsay 1890, rear cloth cover, archive leaf 212, PDF p. 212](https://archive.org/details/specimenofprinti00lind/page/n212/mode/1up) — 1890 United States publication in the public domain by age. [Rights basis](https://archive.org/metadata/specimenofprinti00lind).
+- [Pacific Coast Blue Book, 1896, p. 146](https://archive.org/details/pacificcoastblue00amerrich/page/n150/mode/1up) — Original United States printing published in 1896, public domain. [Rights basis](https://archive.org/details/pacificcoastblue00amerrich).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

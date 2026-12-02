@@ -3,7 +3,7 @@
   "id": "latin-antique-1889",
   "name": "Latin Antique 1889",
   "style": "Regular",
-  "version": "1.002",
+  "version": "1.003",
   "postscript_name": "LatinAntique1889-Regular",
   "year": 1889,
   "designer": "Unidentified in the consulted historical specimen",
@@ -12,8 +12,8 @@
   "license": "MIT OR OFL-1.1",
   "copyright": "Copyright (c) 2026 Harold Lehmann",
   "sample_text": "Model Productions",
-  "observed": "Directly traced characters: 012345679ABCDEFGHIJKLMNOPQRSTUXacdefgiklmnorstuvwy. Printed page 139, PDF page 145. Larger impressions anchor the master; smaller optical sizes supply additional characters. Crops are retained for separately labelled small-source reconstructions as well. Additional directly traced impressions supply 8VWYZbhjpqxz. Exact editions, pages, crops, scale anchors and cleanup are recorded in source/tracing.json and reference/specimen-restoration-sources.json.",
-  "reconstructed": "All letters and figures are observed. Punctuation and remaining symbols are new project drawings. Both historical cases are retained. Spacing and harmonisation of optical sizes are modern choices. The 1889 suffix dates the source, not a claim of first release.",
+  "observed": "Directly traced characters: 012345679ABCDEFGHIJKLMNOPQRSTUXacdefgiklmnorstuvwy. Printed page 139, PDF page 145. Larger impressions anchor the master; smaller optical sizes supply additional characters. Crops are retained for separately labelled small-source reconstructions as well. Additional directly traced impressions supply 8VWYZbhjpqxz. Exact editions, pages, crops, scale anchors and cleanup are recorded in source/tracing.json and reference/specimen-restoration-sources.json. Pacific p. 405 directly supplies the dollar sign, comma and pound sterling sign.",
+  "reconstructed": "Other punctuation and symbols are new project drawings. Both historical cases are retained. Spacing and harmonisation of optical sizes are modern choices. The 1889 suffix dates the source.",
   "sources": [
     {
       "title": "Specimen book from the Boston type foundry (1889), Latin Antique; printed p. 139, one-based PDF page 145, Internet Archive leaf 145",
@@ -42,6 +42,16 @@
       "file": "reference/atf1898-leaf-260.jp2",
       "rights": "1898 US publication, public domain by age. Historical scan and institutional metadata retained; no modern digital font used. Native JP2 page.",
       "rights_url": "https://archive.org/metadata/deskbookofprinti00amer"
+    },
+    {
+      "title": "ATF Pacific Coast Blue Book (1896), Latin Antique, p. 405, archive leaf 409",
+      "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n409/mode/1up",
+      "rights_url": "https://archive.org/metadata/pacificcoastblue00amerrich",
+      "rights": "Original United States specimen, public domain by age. University of California Libraries copy, digitized by Internet Archive.",
+      "file": "reference/atf-pacific-coast-1896-p405-leaf409.jp2",
+      "printed_page": 405,
+      "archive_leaf": 409,
+      "sha256": "b55a6d5a24b152126a6ec69d9182801680b4c3efbb7c44f978c4e9a7eb9ec0e0"
     }
   ],
   "revival": {

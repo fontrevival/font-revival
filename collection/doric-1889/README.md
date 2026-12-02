@@ -4,7 +4,7 @@ Heavy display letters with bracketed slab serifs, rounded bowls and a substantia
 
 ![Doric 1889 specimen](specimens/preview.png)
 
-**1889 · Regular · Version 1.002 · 104 characters · MIT or SIL OFL 1.1**
+**1889 · Regular · Version 1.003 · 106 characters · MIT or SIL OFL 1.1**
 
 [OTF](fonts/Doric1889-Regular.otf) · [TTF](fonts/Doric1889-Regular.ttf) · [WOFF2](web/Doric1889-Regular.woff2) · [PDF specimen](specimens/specimen.pdf) · [Changes](CHANGELOG.md)
 
@@ -19,9 +19,9 @@ and use `font-family: "Doric 1889"`. Designed for display sizes.
 
 **Foundry:** Boston and Central Type Foundries
 
-**Observed:** Directly traced characters: 0123456789ABCDEFGHILMNOQRSTUVYacdehiklmnoqrstuv. Printed page 138, PDF page 144. Larger impressions anchor the master; smaller optical sizes supply additional characters. Crops are retained for separately labelled small-source reconstructions as well. Additional directly traced impressions supply JKbfgj. Exact editions, pages, crops, scale anchors and cleanup are recorded in source/tracing.json and reference/specimen-restoration-sources.json.
+**Observed:** Directly traced characters: 0123456789ABCDEFGHILMNOQRSTUVYacdehiklmnoqrstuv. Printed page 138, PDF page 144. Larger impressions anchor the master; smaller optical sizes supply additional characters. Crops are retained for separately labelled small-source reconstructions as well. Additional directly traced impressions supply JKbfgj. Exact editions, pages, crops, scale anchors and cleanup are recorded in source/tracing.json and reference/specimen-restoration-sources.json. The Pacific p. 410–411 showings supply original ¾, ⅞ and lowercase y.
 
-**Reconstructed:** Inferred companion letters and figures: XZpwxyz. Punctuation and remaining symbols are new project drawings. Both historical cases are retained. Spacing and harmonisation of optical sizes are modern choices. The 1889 suffix dates the source, not a claim of first release. Characters redrawn in place of coarse smaller-size traces: PW; see companions.json for the construction of each.
+**Reconstructed:** Inferred companion letters and figures: XZpwxz. Punctuation and remaining symbols are new project drawings. Both historical cases are retained. Spacing and harmonisation of optical sizes are modern choices. The 1889 suffix dates the source, not a claim of first release. Characters redrawn in place of coarse smaller-size traces: PW; see companions.json for the construction of each.
 
 ## Sources
 
@@ -29,6 +29,8 @@ and use `font-family: "Doric 1889"`. Designed for display sizes.
 2. [GPO Job Division 1897, printed p. 75, leaf 157](https://archive.org/details/specimensofjobdi00unit/page/n157/mode/1up) — 1897 US publication, public domain by age. Historical scan and institutional metadata retained; no modern digital font used. Native JP2 page. [Rights basis](https://archive.org/metadata/specimensofjobdi00unit).
 3. [ATF 1898, leaf 226](https://archive.org/details/deskbookofprinti00amer/page/n226/mode/1up) — 1898 US publication, public domain by age. Historical scan and institutional metadata retained; no modern digital font used. Native JP2 page. [Rights basis](https://archive.org/metadata/deskbookofprinti00amer).
 4. [ATF 1898, leaf 227](https://archive.org/details/deskbookofprinti00amer/page/n227/mode/1up) — 1898 US publication, public domain by age. Historical scan and institutional metadata retained; no modern digital font used. Native JP2 page. [Rights basis](https://archive.org/metadata/deskbookofprinti00amer).
+5. [ATF Pacific Coast Blue Book (1896), Doric, p. 410, archive leaf 414](https://archive.org/details/pacificcoastblue00amerrich/page/n414/mode/1up) — Original United States publication in the public domain by age. University of California Libraries copy, digitized by Internet Archive. [Rights basis](https://archive.org/metadata/pacificcoastblue00amerrich).
+6. [ATF Pacific Coast Blue Book (1896), Doric, p. 411, archive leaf 415](https://archive.org/details/pacificcoastblue00amerrich/page/n415/mode/1up) — Original United States publication in the public domain by age. University of California Libraries copy, digitized by Internet Archive. [Rights basis](https://archive.org/metadata/pacificcoastblue00amerrich).
 
 Source images are in `reference/`; the source record is [font.json](font.json).
 Historical reference material retains the rights status recorded there.

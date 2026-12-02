@@ -4,7 +4,7 @@ Ornamental border components, Foster ornaments, typographic charms and decorated
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**230 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**230 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/BostonSupplementaryOrnaments1889-Regular.otf) · [TTF](fonts/BostonSupplementaryOrnaments1889-Regular.ttf) · [WOFF2](web/BostonSupplementaryOrnaments1889-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -113,6 +113,9 @@ The fonts and editable font source data are available under your choice of the [
 - [Boston Type Foundry Specimen Book (1889), Astral Border, Amhaggar Ornaments and Star Ornaments No. 2. Printed p. 293, PDF p. 301, archive leaf 301.](https://archive.org/details/specimenbookfrom00unse/page/n301/mode/1up) — 1889 United States publication. The historical page is public domain by age. Native scan from the Library of Congress copy in the Internet Archive. [Rights basis](https://archive.org/details/specimenbookfrom00unse).
 - [Boston Type Foundry Specimen Book (1889), Borders and Ornaments. Printed p. 294, PDF p. 302, archive leaf 302.](https://archive.org/details/specimenbookfrom00unse/page/n302/mode/1up) — 1889 United States publication. The historical page is public domain by age. Native scan from the Library of Congress copy in the Internet Archive. [Rights basis](https://archive.org/details/specimenbookfrom00unse).
 - [Boston Type Foundry Specimen Book (1889), Necessary Card Ornaments and Useful Typographic Charms. Printed p. 295, PDF p. 303, archive leaf 303.](https://archive.org/details/specimenbookfrom00unse/page/n303/mode/1up) — 1889 United States publication. The historical page is public domain by age. Native scan from the Library of Congress copy in the Internet Archive. [Rights basis](https://archive.org/details/specimenbookfrom00unse).
+- [Pacific Coast Blue Book, 1896, p. 619. Astral, Amhaggar and Star Ornaments No. 2.](https://archive.org/details/pacificcoastblue00amerrich/page/n623/mode/1up) — Original United States printing published in 1896, public domain. [Rights basis](https://archive.org/details/pacificcoastblue00amerrich).
+- [Pacific Coast Blue Book, 1896, p. 567. Borders and Ornaments title.](https://archive.org/details/pacificcoastblue00amerrich/page/n571/mode/1up) — Original United States printing published in 1896, public domain. [Rights basis](https://archive.org/details/pacificcoastblue00amerrich).
+- [Pacific Coast Blue Book, 1896, p. 572. Numbered Borders No. 213.](https://archive.org/details/pacificcoastblue00amerrich/page/n576/mode/1up) — Original United States printing published in 1896, public domain. [Rights basis](https://archive.org/details/pacificcoastblue00amerrich).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "id": "monarch-numerator-figures-1896",
+  "name": "Monarch Numerator Figures 1896",
+  "style": "Regular",
+  "version": "1.000",
+  "postscript_name": "MonarchNumeratorFigures1896-Regular",
+  "year": 1896,
+  "designer": "Uncredited in the specimen",
+  "foundry": "American Type Founders Company",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "license": "MIT OR OFL-1.1",
+  "description": "Four original numeral styles for Monarch mechanical numbering wheels.",
+  "sample_text": "0123456789 1896",
+  "observed": "All forty decimal figures from the separately named Styles B, C, E and G on the original Monarch Numerator plate.",
+  "reconstructed": "Digital spaces, optical baseline alignment and measured uniform advances within each wheel style.",
+  "character_set": " 0123456789 ",
+  "character_set_notes": "Ten decimal figures and two spaces. Style E is the default. Stylistic sets 1, 2 and 3 select Styles B, C and G.",
+  "sources": [
+    {
+      "title": "American Type Founders Pacific Coast Blue Book (1896), Monarch Numerator, p. 82",
+      "file": "reference/pacific-1896-p82-leaf086.jp2",
+      "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n86/mode/1up",
+      "printed_page": 82,
+      "archive_leaf": 86,
+      "rights_url": "https://archive.org/metadata/pacificcoastblue00amerrich",
+      "rights": "United States publication from 1896 in the public domain. University of California Libraries copy digitized by Internet Archive.",
+      "sha256": "9e581c5c81783732cdc6214cdf34a4b0a8ad17fddea644f906a3b762cf31d991"
+    }
+  ],
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Potrace 1.16",
+      "Pillow",
+      "FontTools"
+    ],
+    "notes": "Each numbered wheel style uses its own measured figure cell."
+  }
+}

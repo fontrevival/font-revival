@@ -3,7 +3,7 @@
   "id": "doric-1889",
   "name": "Doric 1889",
   "style": "Regular",
-  "version": "1.002",
+  "version": "1.003",
   "postscript_name": "Doric1889-Regular",
   "year": 1889,
   "designer": "Unidentified in the consulted historical specimen",
@@ -12,8 +12,8 @@
   "license": "MIT OR OFL-1.1",
   "copyright": "Copyright (c) 2026 Harold Lehmann",
   "sample_text": "Comical Tenors",
-  "observed": "Directly traced characters: 0123456789ABCDEFGHILMNOQRSTUVYacdehiklmnoqrstuv. Printed page 138, PDF page 144. Larger impressions anchor the master; smaller optical sizes supply additional characters. Crops are retained for separately labelled small-source reconstructions as well. Additional directly traced impressions supply JKbfgj. Exact editions, pages, crops, scale anchors and cleanup are recorded in source/tracing.json and reference/specimen-restoration-sources.json.",
-  "reconstructed": "Inferred companion letters and figures: XZpwxyz. Punctuation and remaining symbols are new project drawings. Both historical cases are retained. Spacing and harmonisation of optical sizes are modern choices. The 1889 suffix dates the source, not a claim of first release. Characters redrawn in place of coarse smaller-size traces: PW; see companions.json for the construction of each.",
+  "observed": "Directly traced characters: 0123456789ABCDEFGHILMNOQRSTUVYacdehiklmnoqrstuv. Printed page 138, PDF page 144. Larger impressions anchor the master; smaller optical sizes supply additional characters. Crops are retained for separately labelled small-source reconstructions as well. Additional directly traced impressions supply JKbfgj. Exact editions, pages, crops, scale anchors and cleanup are recorded in source/tracing.json and reference/specimen-restoration-sources.json. The Pacific p. 410–411 showings supply original ¾, ⅞ and lowercase y.",
+  "reconstructed": "Inferred companion letters and figures: XZpwxz. Punctuation and remaining symbols are new project drawings. Both historical cases are retained. Spacing and harmonisation of optical sizes are modern choices. The 1889 suffix dates the source, not a claim of first release. Characters redrawn in place of coarse smaller-size traces: PW; see companions.json for the construction of each.",
   "sources": [
     {
       "title": "Specimen book from the Boston type foundry (1889), Doric; printed p. 138, one-based PDF page 144, Internet Archive leaf 144",
@@ -42,6 +42,26 @@
       "file": "reference/atf1898-leaf-227.jp2",
       "rights": "1898 US publication, public domain by age. Historical scan and institutional metadata retained; no modern digital font used. Native JP2 page.",
       "rights_url": "https://archive.org/metadata/deskbookofprinti00amer"
+    },
+    {
+      "title": "ATF Pacific Coast Blue Book (1896), Doric, p. 410, archive leaf 414",
+      "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n414/mode/1up",
+      "rights_url": "https://archive.org/metadata/pacificcoastblue00amerrich",
+      "rights": "Original United States publication in the public domain by age. University of California Libraries copy, digitized by Internet Archive.",
+      "printed_page": 410,
+      "archive_leaf": 414,
+      "file": "reference/atf-pacific-1896-doric-p410-leaf414.jp2",
+      "sha256": "b03a1904ee3fdff5e8e9f7160580613305b73e3a58a95e8bbbd0550e635334b1"
+    },
+    {
+      "title": "ATF Pacific Coast Blue Book (1896), Doric, p. 411, archive leaf 415",
+      "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n415/mode/1up",
+      "rights_url": "https://archive.org/metadata/pacificcoastblue00amerrich",
+      "rights": "Original United States publication in the public domain by age. University of California Libraries copy, digitized by Internet Archive.",
+      "printed_page": 411,
+      "archive_leaf": 415,
+      "file": "reference/atf-pacific-1896-doric-p411-leaf415.jp2",
+      "sha256": "a77107c98e222a77723929ba04f13cc7b8932b6c2102923772fd418dcba96a94"
     }
   ],
   "revival": {

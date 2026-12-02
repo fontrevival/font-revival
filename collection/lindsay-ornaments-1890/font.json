@@ -4,7 +4,7 @@
   "kind": "icons",
   "name": "Lindsay Ornaments 1890",
   "style": "Regular",
-  "version": "1.001",
+  "version": "1.002",
   "postscript_name": "LindsayOrnaments1890-Regular",
   "designer": "Lindsay Type Foundry",
   "foundry": "Lindsay Type Foundry",
@@ -50,6 +50,21 @@
       "url": "https://archive.org/details/specimenofprinti00lind/page/n212/mode/1up",
       "rights": "1890 United States publication in the public domain by age.",
       "rights_url": "https://archive.org/metadata/specimenofprinti00lind"
+    },
+    {
+      "title": "Pacific Coast Blue Book, 1896, p. 146",
+      "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n150/mode/1up",
+      "rights_url": "https://archive.org/details/pacificcoastblue00amerrich",
+      "rights": "Original United States printing published in 1896, public domain.",
+      "file": "reference/pacific-coast-blue-book-1896-n150.jp2",
+      "sha256": "13e793fb84e7e4bb91a50bf504553cf7bd575153e24292811cb9c696c1c6bdb2",
+      "archive_leaf": 150,
+      "printed_page": 146,
+      "pixels": [
+        2320,
+        4004
+      ],
+      "archive_member": "pacificcoastblue00amerrich_jp2/pacificcoastblue00amerrich_0150.jp2"
     }
   ],
   "icons": [
@@ -532,11 +547,11 @@
     {
       "id": "lindsay-1890-leaf205-corner-16-left",
       "name": "Four-petal cross with two fleur-de-lis tips",
-      "source_label": "PDF p. 205 · corner 16 left",
+      "source_label": "Pacific Coast Blue Book, 1896, p. 146, Four-petal cross with two fleur-de-lis tips",
       "specimen_number": "corner 16 left",
       "printed_page": null,
-      "pdf_page": 205,
-      "source_index": 2,
+      "pdf_page": null,
+      "source_index": 5,
       "codepoint": "E01C",
       "glyph": "uniE01C",
       "recommended_min_px": 64,
@@ -544,7 +559,13 @@
         "corner",
         "ornament",
         "border"
-      ]
+      ],
+      "source_location": "Pacific Coast Blue Book, printed p. 146, archive leaf n150",
+      "catalogue_location": {
+        "printed_page": null,
+        "pdf_page": 205,
+        "source_index": 2
+      }
     },
     {
       "id": "lindsay-1890-cover-ivy-corner",

@@ -4,7 +4,7 @@
   "kind": "icons",
   "name": "Boston Supplementary Ornaments 1889",
   "style": "Regular",
-  "version": "1.000",
+  "version": "1.001",
   "postscript_name": "BostonSupplementaryOrnaments1889-Regular",
   "year": 1889,
   "designer": "Individual engravers unidentified in the specimen",
@@ -87,6 +87,48 @@
       "url": "https://archive.org/details/specimenbookfrom00unse/page/n303/mode/1up",
       "rights": "1889 United States publication. The historical page is public domain by age. Native scan from the Library of Congress copy in the Internet Archive.",
       "rights_url": "https://archive.org/details/specimenbookfrom00unse"
+    },
+    {
+      "title": "Pacific Coast Blue Book, 1896, p. 619. Astral, Amhaggar and Star Ornaments No. 2.",
+      "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n623/mode/1up",
+      "file": "reference/pacific-coast-blue-book-1896-n623.jp2",
+      "rights_url": "https://archive.org/details/pacificcoastblue00amerrich",
+      "rights": "Original United States printing published in 1896, public domain.",
+      "printed_page": 619,
+      "archive_leaf": 623,
+      "sha256": "3bdb8db03cfca8e32ff563c95ca7fc515adbdcdb507a030889c4022245f87cb1",
+      "pixels": [
+        2320,
+        4004
+      ]
+    },
+    {
+      "title": "Pacific Coast Blue Book, 1896, p. 567. Borders and Ornaments title.",
+      "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n571/mode/1up",
+      "file": "reference/pacific-coast-blue-book-1896-n571.jp2",
+      "rights_url": "https://archive.org/details/pacificcoastblue00amerrich",
+      "rights": "Original United States printing published in 1896, public domain.",
+      "printed_page": 567,
+      "archive_leaf": 571,
+      "sha256": "993bc431b3ae7f0c819b86fca8c161a402666122eafd8ab66c09129a7d801255",
+      "pixels": [
+        2320,
+        4004
+      ]
+    },
+    {
+      "title": "Pacific Coast Blue Book, 1896, p. 572. Numbered Borders No. 213.",
+      "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n576/mode/1up",
+      "file": "reference/pacific-coast-blue-book-1896-n576.jp2",
+      "rights_url": "https://archive.org/details/pacificcoastblue00amerrich",
+      "rights": "Original United States printing published in 1896, public domain.",
+      "printed_page": 572,
+      "archive_leaf": 576,
+      "sha256": "311a80b9b5c8508242312db29f0f54ed1456b1d431fef77f480dab19f71cfc9a",
+      "pixels": [
+        2320,
+        4004
+      ]
     }
   ],
   "icons": [
@@ -907,10 +949,10 @@
       "id": "boston-1889-p288-nonp-213-repeat",
       "name": "Hatched floral trefoil border · repeat",
       "specimen_number": "Nonpareil Border No. 213, repeat",
-      "source_label": "Cincinnati Type Foundry · Nonpareil Border No. 213, repeat",
-      "printed_page": 288,
-      "pdf_page": 296,
-      "source_index": 1,
+      "source_label": "Pacific Coast Blue Book, 1896, p. 572. Numbered Borders No. 213.",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_index": 11,
       "tags": [
         "ornament",
         "border",
@@ -938,7 +980,14 @@
           "role": "tertiary",
           "opacity": 0.25
         }
-      ]
+      ],
+      "catalogue_location": {
+        "source_index": 1,
+        "printed_page": 288,
+        "pdf_page": 296,
+        "source_label": "Cincinnati Type Foundry · Nonpareil Border No. 213, repeat"
+      },
+      "source_location": "Pacific Coast Blue Book, printed p. 572, Internet Archive leaf n576"
     },
     {
       "id": "boston-1889-p288-nonp-214-corner",
@@ -2542,10 +2591,10 @@
       "id": "boston-1889-p293-astral-1",
       "name": "Astral border cluster of small starbursts",
       "specimen_number": "24 Point Astral Border, impression 1",
-      "source_label": "Union Type Foundry · 24 Point Astral Border, impression 1",
-      "printed_page": 293,
-      "pdf_page": 301,
-      "source_index": 6,
+      "source_label": "Pacific Coast Blue Book, 1896, p. 619. Astral, Amhaggar and Star Ornaments No. 2.",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_index": 9,
       "tags": [
         "ornament",
         "star",
@@ -2573,7 +2622,14 @@
           "role": "tertiary",
           "opacity": 0.25
         }
-      ]
+      ],
+      "catalogue_location": {
+        "source_index": 6,
+        "printed_page": 293,
+        "pdf_page": 301,
+        "source_label": "Union Type Foundry · 24 Point Astral Border, impression 1"
+      },
+      "source_location": "Pacific Coast Blue Book, printed p. 619, Internet Archive leaf n623"
     },
     {
       "id": "boston-1889-p293-card-broad-tree",
@@ -2881,10 +2937,10 @@
       "id": "boston-1889-p293-star-ornaments-2-1",
       "name": "Cluster of four fine starbursts",
       "specimen_number": "Star Ornaments No. 2, impression 1",
-      "source_label": "Union Type Foundry · Star Ornaments No. 2, impression 1",
-      "printed_page": 293,
-      "pdf_page": 301,
-      "source_index": 6,
+      "source_label": "Pacific Coast Blue Book, 1896, p. 619. Astral, Amhaggar and Star Ornaments No. 2.",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_index": 9,
       "tags": [
         "ornament",
         "star",
@@ -2895,16 +2951,23 @@
       ],
       "codepoint": "E07B",
       "glyph": "uniE07B",
-      "recommended_min_px": 64
+      "recommended_min_px": 64,
+      "catalogue_location": {
+        "source_index": 6,
+        "printed_page": 293,
+        "pdf_page": 301,
+        "source_label": "Union Type Foundry · Star Ornaments No. 2, impression 1"
+      },
+      "source_location": "Pacific Coast Blue Book, printed p. 619, Internet Archive leaf n623"
     },
     {
       "id": "boston-1889-p293-star-ornaments-2-4",
       "name": "Single radial starburst",
       "specimen_number": "Star Ornaments No. 2, impression 4",
-      "source_label": "Union Type Foundry · Star Ornaments No. 2, impression 4",
-      "printed_page": 293,
-      "pdf_page": 301,
-      "source_index": 6,
+      "source_label": "Pacific Coast Blue Book, 1896, p. 619. Astral, Amhaggar and Star Ornaments No. 2.",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_index": 9,
       "tags": [
         "ornament",
         "star",
@@ -2915,7 +2978,14 @@
       ],
       "codepoint": "E07C",
       "glyph": "uniE07C",
-      "recommended_min_px": 64
+      "recommended_min_px": 64,
+      "catalogue_location": {
+        "source_index": 6,
+        "printed_page": 293,
+        "pdf_page": 301,
+        "source_label": "Union Type Foundry · Star Ornaments No. 2, impression 4"
+      },
+      "source_location": "Pacific Coast Blue Book, printed p. 619, Internet Archive leaf n623"
     },
     {
       "id": "boston-1889-p294-arabesque-tile",
@@ -4807,10 +4877,10 @@
       "id": "boston-1889-p295-charm-7-8",
       "name": "Large hanging scroll fan, repeat",
       "specimen_number": "Useful Typographic Charms, row 7, position 8",
-      "source_label": "Cincinnati Type Foundry · Useful Typographic Charms, row 7, position 8",
-      "printed_page": 295,
-      "pdf_page": 303,
-      "source_index": 8,
+      "source_label": "Pacific Coast Blue Book, 1896, p. 567. Borders and Ornaments title.",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_index": 10,
       "tags": [
         "ornament",
         "fan",
@@ -4819,7 +4889,14 @@
       ],
       "codepoint": "E0DE",
       "glyph": "uniE0DE",
-      "recommended_min_px": 64
+      "recommended_min_px": 64,
+      "catalogue_location": {
+        "source_index": 8,
+        "printed_page": 295,
+        "pdf_page": 303,
+        "source_label": "Cincinnati Type Foundry · Useful Typographic Charms, row 7, position 8"
+      },
+      "source_location": "Pacific Coast Blue Book, printed p. 567, Internet Archive leaf n571"
     },
     {
       "id": "boston-1889-p295-charm-8-1",
