@@ -1745,42 +1745,40 @@
       }
     },
     "": {
-      "file": "reference/crops/caslon-1841-p355-cut-25.png",
       "box": [
         0,
         0,
-        650,
-        446
+        513,
+        360
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "rotation": 0,
+      "erase": [],
+      "height": 1205.0822483295808,
+      "y_min": 296.9832520907185,
+      "center_vertical": false,
       "bearings": [
-        64,
-        64
+        63.2569824146043,
+        0
       ],
-      "threshold": 150,
-      "blur": 0.2,
-      "component_min_area": 2,
+      "blur": 0.24,
+      "threshold": 175,
+      "component_min_area": 4,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Observed historical ornament; uniform scaling, recorded cleanup and measured straightening; any quadrilateral rectification is recorded with the source crop. Recorded monochrome-only thresholds preserve faint engraving; frame and tonal layers use native pixels.",
-      "frame_threshold": 210,
+      "alphamax": 0.88,
+      "tolerance": 0.27,
+      "frame_threshold": 198,
       "multitone": {
         "thresholds": {
-          "primary": 85,
-          "secondary": 150,
-          "tertiary": 210
+          "primary": 97,
+          "secondary": 151,
+          "tertiary": 198
         },
         "separation": "native-mask-bands"
       },
-      "monochrome_adaptive_threshold": {
-        "radius": 6,
-        "offset": 3,
-        "minimum": 75,
-        "maximum": 215
-      }
+      "file": "reference/newspaper-923-2435.png",
+      "advance_width": 1928,
+      "ink_width": 1803.6259992674177,
+      "center": false
     },
     "": {
       "file": "reference/crops/caslon-1841-p355-cut-26.png",

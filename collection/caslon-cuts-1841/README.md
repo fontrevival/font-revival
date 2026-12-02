@@ -4,7 +4,7 @@ Pictorial engravings, heraldic cuts, chess pieces, framed labels, pointing hands
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**201 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**201 icon(s) · Version 1.002 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/CaslonCuts1841-Regular.otf) · [TTF](fonts/CaslonCuts1841-Regular.ttf) · [WOFF2](web/CaslonCuts1841-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -146,6 +146,8 @@ The fonts and editable font source data are available under your choice of the [
 - [ATF Collective Specimen Book, printed p. 787, part 32 PDF page 19](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-32-cuts-publicdomain.pdf#page=19) — Original United States plate published in 1895/6, public domain. CircuitousRoot scan from the Garland facsimile. The original historical page is retained. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
 - [MacKellar, Smiths & Jordan, Eleventh Book of Specimens, 1878, printed p. 943](https://archive.org/details/eleventhbookofsp00mack/page/n865/mode/1up) — Original United States printing published in 1878, public domain. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
 - [MacKellar, Smiths & Jordan, Eleventh Book of Specimens, 1878, printed p. 942](https://archive.org/details/eleventhbookofsp00mack/page/n863/mode/1up) — Original United States printing published in 1878, public domain. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
+- [Eleventh Book of Specimens, MacKellar, Smiths & Jordan (1878), engraved cuts, p. 923](https://archive.org/details/eleventhbookofsp00mack/page/n847/mode/1up) — Original United States publication of 1878, public domain by age. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
+- [Eleventh Book of Specimens, MacKellar, Smiths & Jordan (1885), engraved cuts, p. 923](https://archive.org/details/cu31924032183760/page/n1033/mode/1up) — Original United States publication of 1885, public domain by age. [Rights basis](https://archive.org/details/cu31924032183760).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and
@@ -172,4 +174,4 @@ The densest engravings use default OpenType `ccmp` shaping to assemble registere
 Download every part and extract them into the same folder.
 
 - [ZIP part 1](downloads/caslon-cuts-1841-web.zip) — 85.7 MB
-- [ZIP part 2](downloads/caslon-cuts-1841-web-2.zip) — 62.0 MB
+- [ZIP part 2](downloads/caslon-cuts-1841-web-2.zip) — 61.9 MB
