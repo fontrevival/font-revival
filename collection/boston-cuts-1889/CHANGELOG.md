@@ -1,5 +1,9 @@
 # Changes
 
+## 1.013
+
+- Restore engraved detail in 2 designs from the Pacific Coast Blue Book. Their original catalogue citations and assigned characters remain available.
+
 ## 1.012
 
 - Restore boston-1889-p275-2574 from MacKellar, Smiths & Jordan, Eleventh Book of Specimens, 1878, printed p. 938, No. 2678.
