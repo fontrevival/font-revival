@@ -1,0 +1,3 @@
+# Hiawatha 1888
+
+William F. Capitain’s signed United States Design Patent D18,508 was published August 7, 1888. Marder, Luse & Co. prints the matching date and named Hiawatha design in its March 1889 Chicago specimen. The patent contains both complete cases with figures and the punctuation included here. Its first original raster is retained alongside a copy rotated 0.60 degrees clockwise, with bicubic resampling and white margins. The small rotation compensates for a shared baseline rise across the photographed rows. Tracing JSON records the individual crops from that aligned sheet. Use source/prepare.py to reproduce the source OTF.

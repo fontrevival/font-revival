@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "hiawatha-1888",
+  "name": "Hiawatha 1888",
+  "style": "Regular",
+  "version": "1.000",
+  "postscript_name": "Hiawatha1888-Regular",
+  "year": 1888,
+  "designer": "William F. Capitain",
+  "foundry": "Marder, Luse & Co., Chicago",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "character_style": "mixed-case",
+  "sample_text": "Thus the Youthful Hiawatha",
+  "description": "A mixed-case display face by William F. Capitain, with uncial curves and angular decorated capitals.",
+  "observed": "Both full letter cases, all ten figures, ampersand, dollar sign and the shown punctuation are directly traced from Capitain’s signed 1888 design patent. The named March 1889 Hiawatha specimen confirms the type identity.",
+  "reconstructed": "Digital alignment and spacing. The straight apostrophe key maps to the original curved apostrophe.",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789&$.,;:’-!?'",
+  "character_set_notes": "Complete A–Z, a–z, 0–9 and ten directly observed symbols and punctuation marks.",
+  "sources": [
+    {
+      "title": "William F. Capitain, United States Design Patent D18,508, August 7, 1888",
+      "file": "reference/us-design-patent-D18508.pdf",
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D018508",
+      "selected_plate": "reference/us-design-patent-D18508-native-sheet-1.png",
+      "sha256": "b68cf5904d725a8da3bd521cf4f8029597a0c1425f57bb1ca85c3e62cc97d3f4",
+      "aligned_trace_sheet": "reference/us-design-patent-D18508-aligned-sheet-1.png",
+      "aligned_trace_sheet_rotation_degrees": -0.6,
+      "rights_url": "https://patents.google.com/patent/USD18508S/en",
+      "rights": "Original United States patent publication in the public domain by age."
+    },
+    {
+      "title": "Marder, Luse & Co. (1889), Hiawatha, printed p. 54",
+      "file": "reference/marder-luse-1889-p54-hiawatha.png",
+      "printed_page": 54,
+      "pdf_page": 60,
+      "sha256": "9f5e549e47051dc004201ed3a90e43f13d0e863e3ce2d398399245784190f82f",
+      "url": "https://babel.hathitrust.org/cgi/pt?id=nyp.33433000824080&seq=60",
+      "rights": "March 1889 original held at the New York Public Library. Public domain by age.",
+      "rights_url": "https://babel.hathitrust.org/cgi/pt?id=nyp.33433000824080"
+    }
+  ],
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Pillow",
+      "Potrace 1.16",
+      "fontTools"
+    ],
+    "notes": "A single type master based on the signed patent alphabet and the named Marder, Luse & Co. specimen."
+  }
+}

@@ -18,3 +18,5 @@ them. The solid balls, prescription sign and small pointing hand use solid
 outlines. The native region and the threshold choices remain editable.
 
 The ATF impressions retain the earlier cast proportions and advance widths. The revision record preserves both native sources, traced frame measurements and the replaced recipes.
+
+The newspaper-impressions register records paired Philadelphia impressions, native rectangles and registration matrices. The two photographed leaves preserve different densities of ink. Each source crop keeps the separate engraved strokes within the existing advance.

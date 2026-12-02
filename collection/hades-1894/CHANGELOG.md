@@ -1,5 +1,10 @@
 # Changes
 
+## 1.004
+
+- Document eighteen historical Hades forms from the 1895/96 American Type Founders specimen.
+- Add a native impression comparison for the registered Erebus and Hades pair.
+
 ## 1.003
 
 - Offer fonts and editable font data under the choice MIT or SIL OFL 1.1,

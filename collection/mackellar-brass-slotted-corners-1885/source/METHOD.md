@@ -1,0 +1,3 @@
+# Brass slotted corners
+
+The 1885 plates show the independent impressions with stock numbers. The earlier 1878 edition prints the identical catalogue numbers and shapes. The preparation recipe clears the adjacent printed captions while retaining the castings. Where prepared art includes attached plain rules, the crop retains their visible turns and trims the long straight continuations. The two printings of No. 598 retain complementary terminal beads. Its preparation recipe aligns the visible arms at the actual bead distances from the centre. The edition preserves the actual cuts at one scalable size.

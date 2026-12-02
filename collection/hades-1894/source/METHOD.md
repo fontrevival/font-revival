@@ -11,6 +11,14 @@ are retained in `../reference/`. The historical US publications date from
 contain the historical pages reproduced in a 1981 facsimile; the modern introduction
 is excluded. No modern digital typeface was used as source material.
 
+## Native Hades letters
+
+The [native source record](../reference/hades-p511-letter-observations.json) gives the exact
+rectangles and recorded neighboring-ink exclusions for the eighteen printed forms. The
+[historical comparison](../specimens/historical-letter-comparison.pdf) shows each impression
+beside the registered shadow and an independent trace. The registered revival supplies the
+common metrics and outline geometry for overprinting with Erebus.
+
 ## Preparation
 
 Use Python 3.12, `requirements-tracing.txt` and Potrace 1.16 as described in

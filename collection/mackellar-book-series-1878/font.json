@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "mackellar-book-series-1878",
+  "name": "MacKellar Book Series 1878",
+  "style": "Regular",
+  "postscript_name": "MacKellarBookSeries1878-Regular",
+  "version": "1.000",
+  "year": 1878,
+  "designer": "Unidentified in the original specimen",
+  "foundry": "MacKellar, Smiths & Jordan, Philadelphia",
+  "description": "The foundry’s Sixth Uniform Series Roman, with bracketed serifs, a small curled Q tail and original lining figures.",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "sample_text": "The earth is frozen hard and white.",
+  "observed": "Both complete letter cases, ten figures and a separate complete small-cap alphabet appear in the original Book Series. The 1878 colour photography restores thin strokes missing from the 1885 scan. The specimens document Pica No. 11 and Small Pica No. 10 together.",
+  "reconstructed": "Digital advance spacing, scan-level alignment and scaling across two historically named bodies. The straight-key apostrophe maps to the original curved sort.",
+  "character_style": "mixed-case",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789æ.,-;:?!’—'",
+  "character_set_notes": "Original A–Z, a–z, all ten figures, æ and witnessed punctuation. OpenType features access the separately cast small capitals.",
+  "sources": [
+    {
+      "title": "MacKellar, Smiths & Jordan, Eleventh Book, Book Series, printed p. 121, 1878 Library of Congress copy",
+      "file": "reference/mackellar-1878-p121-n153.jp2",
+      "url": "https://archive.org/details/eleventhbookofsp00mack/page/n153/mode/1up",
+      "rights_url": "https://archive.org/metadata/eleventhbookofsp00mack",
+      "archive_leaf": 153,
+      "printed_page": 121,
+      "sha256": "89dee94a709b79f50ea8f9eb606294b1828e9369d410579f39d448c2ef5220b0",
+      "native_dimensions": [
+        3088,
+        4232
+      ],
+      "rights": "Original United States foundry specimen, public domain by age. Native Internet Archive JP2."
+    },
+    {
+      "title": "MacKellar, Smiths & Jordan, Eleventh Book, Book Series, printed p. 121, 1885 Cornell University Library copy",
+      "file": "reference/mackellar-1885-p121-n195.jp2",
+      "url": "https://archive.org/details/cu31924032183760/page/n195/mode/1up",
+      "rights_url": "https://archive.org/metadata/cu31924032183760",
+      "archive_leaf": 195,
+      "printed_page": 121,
+      "sha256": "6d1752ed1dc27b49fe8adce60c89a87e9edcb8747ec897bf29034be5cbbb635c",
+      "native_dimensions": [
+        2780,
+        3802
+      ],
+      "rights": "Original United States foundry specimen, public domain by age. Native Internet Archive JP2."
+    }
+  ],
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Pillow",
+      "Potrace 1.16",
+      "fontTools"
+    ],
+    "notes": "A complete letter pair and figure repertory traced from an exact originally printed Sixth Uniform Series setting."
+  }
+}
