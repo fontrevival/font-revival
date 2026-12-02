@@ -3,7 +3,7 @@
   "kind": "icons",
   "id": "atf-printing-machinery-1896",
   "name": "ATF Printing Machinery 1896",
-  "version": "1.000",
+  "version": "1.001",
   "style": "Regular",
   "postscript_name": "ATFPrintingMachinery1896-Regular",
   "year": 1896,
@@ -79,6 +79,36 @@
         7019
       ],
       "provider_pdf_sha256": "db6a2c206bd7e6b3d60b10bfa65a7c89d24654b9055797d2aea0f08967dd32c7"
+    },
+    {
+      "title": "Pacific Coast Blue Book, 1896, p. 129",
+      "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n133/mode/1up",
+      "rights_url": "https://archive.org/details/pacificcoastblue00amerrich",
+      "rights": "Original United States printing published in 1896, public domain.",
+      "file": "reference/pacific-coast-blue-book-1896-n133.jp2",
+      "sha256": "e53a0efc50f7b18a426a5cff5221d0192752eab42094aa43c1678f98ed7c8d1f",
+      "archive_leaf": 133,
+      "printed_page": 129,
+      "pixels": [
+        2320,
+        4004
+      ],
+      "archive_member": "pacificcoastblue00amerrich_jp2/pacificcoastblue00amerrich_0133.jp2"
+    },
+    {
+      "title": "Pacific Coast Blue Book, 1896, p. 106",
+      "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n110/mode/1up",
+      "rights_url": "https://archive.org/details/pacificcoastblue00amerrich",
+      "rights": "Original United States printing published in 1896, public domain.",
+      "file": "reference/pacific-coast-blue-book-1896-n110.jp2",
+      "sha256": "d75ae0f1e6580f54f069897cdd39b9248fe9d58db4fd556cc9ba4c8f2c46d102",
+      "archive_leaf": 110,
+      "printed_page": 106,
+      "pixels": [
+        2320,
+        4004
+      ],
+      "archive_member": "pacificcoastblue00amerrich_jp2/pacificcoastblue00amerrich_0110.jp2"
     }
   ],
   "icons": [
@@ -87,9 +117,9 @@
       "name": "Thorne Type-Setting and Distributing Machine",
       "specimen_number": "Unnumbered",
       "printed_page": null,
-      "pdf_page": 4,
-      "source_index": 0,
-      "source_label": "ATF Collective Specimen, part 35, PDF page 4, Thorne Type-Setting and Distributing Machine illustration, Thorne Type-Setting and Distributing Machine",
+      "pdf_page": null,
+      "source_index": 4,
+      "source_label": "Pacific Coast Blue Book, 1896, p. 129, Thorne Type-Setting and Distributing Machine",
       "tags": [
         "printing equipment",
         "letterpress",
@@ -114,7 +144,13 @@
           "role": "tertiary",
           "opacity": 0.25
         }
-      ]
+      ],
+      "source_location": "Pacific Coast Blue Book, printed p. 129, archive leaf n133",
+      "catalogue_location": {
+        "printed_page": null,
+        "pdf_page": 4,
+        "source_index": 0
+      }
     },
     {
       "id": "atf-1896-part35-08-gally-universal-printing-press",
@@ -223,9 +259,9 @@
       "name": "Cottrell Four-Roller Two-Revolution Press",
       "specimen_number": "Unnumbered",
       "printed_page": null,
-      "pdf_page": 9,
-      "source_index": 2,
-      "source_label": "ATF Collective Specimen, part 35, PDF page 9, C. B. Cottrell & Sons Co., two press illustrations, Cottrell Four-Roller Two-Revolution Press",
+      "pdf_page": null,
+      "source_index": 5,
+      "source_label": "Pacific Coast Blue Book, 1896, p. 106, Cottrell Four-Roller Two-Revolution Press",
       "tags": [
         "printing equipment",
         "letterpress",
@@ -250,7 +286,13 @@
           "role": "tertiary",
           "opacity": 0.25
         }
-      ]
+      ],
+      "source_location": "Pacific Coast Blue Book, printed p. 106, archive leaf n110",
+      "catalogue_location": {
+        "printed_page": null,
+        "pdf_page": 9,
+        "source_index": 2
+      }
     }
   ],
   "font_export_glyphs": "encoded",

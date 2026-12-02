@@ -77,8 +77,8 @@
   <head>
     <!-- Most of this table will be recalculated by the compiler -->
     <tableVersion value="1.0"/>
-    <fontRevision value="1.0"/>
-    <checkSumAdjustment value="0x9e3884b8"/>
+    <fontRevision value="1.001"/>
+    <checkSumAdjustment value="0x204b135f"/>
     <magicNumber value="0x5f0f3cf5"/>
     <flags value="00000000 00000011"/>
     <unitsPerEm value="1000"/>
@@ -184,13 +184,13 @@
       Regular
     </namerecord>
     <namerecord nameID="3" platformID="3" platEncID="1" langID="0x409">
-      ATFRonaldsonOldStyle1896-Regular;1.000
+      ATFRonaldsonOldStyle1896-Regular;1.001
     </namerecord>
     <namerecord nameID="4" platformID="3" platEncID="1" langID="0x409">
       ATF Ronaldson Old Style 1896 Regular
     </namerecord>
     <namerecord nameID="5" platformID="3" platEncID="1" langID="0x409">
-      Version 1.000
+      Version 1.001
     </namerecord>
     <namerecord nameID="6" platformID="3" platEncID="1" langID="0x409">
       ATFRonaldsonOldStyle1896-Regular
@@ -530,7 +530,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <major value="1"/>
     <minor value="0"/>
     <CFFFont name="ATFRonaldsonOldStyle1896-Regular">
-      <version value="1.000"/>
+      <version value="1.001"/>
       <Notice value="Copyright (c) 2026 Harold Lehmann. Historical design: Uncredited in the consulted specimens."/>
       <Copyright value="Copyright (c) 2026 Harold Lehmann"/>
       <FullName value="ATF Ronaldson Old Style 1896 Regular"/>
@@ -1061,19 +1061,31 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
           endchar
         </CharString>
         <CharString name="eight">
-          492 185 644 rmoveto
-          -53 -24 -21 -23 -24 -62 rrcurveto
-          -23 -53 21 -49 11 -28 27 -34 23 -15 rlinecurve
-          41 -26 -76 -73 rlineto
-          -83 -77 -11 -35 41 -71 68 -114 233 -6 72 110 rrcurveto
-          14 23 12 40 31 vvcurveto
-          52 -36 91 -21 -6 -20 12 15 -20 vhcurveto
-          -34 28 60 61 rlineto
-          103 103 -26 91 -144 36 -78 20 -2 0 -48 -23 rrcurveto
-          151 -56 rmoveto
-          52 -51 -17 -110 -67 -35 -37 -21 -93 53 -19 52 -41 105 142 87 80 -80 rrcurveto
-          -45 -310 rmoveto
-          90 -46 29 -106 -59 -64 -44 -46 -51 -8 -62 29 -89 42 -12 112 77 69 53 47 9 2 59 -31 rrcurveto
+          492 179 654 rmoveto
+          -39 -11 -11 -8 -29 -31 rrcurveto
+          -25 -27 0 -97 18 -27 10 -16 23 -23 20 -14 rlinecurve
+          19 -13 15 -14 -4 vvcurveto
+          -4 -18 -14 -22 -14 vhcurveto
+          -73 -46 -40 -66 9 -60 rrcurveto
+          -35 6 12 -36 6 hhcurveto
+          3 2 -4 -5 -15 56 -49 38 -19 hvcurveto
+          36 -17 rlineto
+          60 hlineto
+          71 32 13 46 47 hvcurveto
+          75 74 -7 112 -86 90 -16 17 -25 20 -15 8 rrcurveto
+          -14 8 -12 8 1 vvcurveto
+          2 13 7 16 8 vhcurveto
+          33 17 43 48 6 28 11 53 -35 66 -57 30 -39 21 -72 6 -45 -14 rrcurveto
+          114 -27 rmoveto
+          32 -12 16 -14 13 -26 13 -26 0 -63 -13 -24 rrcurveto
+          -23 -11 -47 -41 -14 hhcurveto
+          -13 -76 48 29 -31 hvcurveto
+          -29 25 -15 38 7 33 11 51 89 30 68 -25 rrcurveto
+          3 -323 rmoveto
+          37 -27 56 -61 9 -22 25 -64 -27 -73 -59 -27 -31 -15 -68 -7 -34 8 rrcurveto
+          -76 19 -38 53 88 vvcurveto
+          67 35 59 64 40 vhcurveto
+          23 15 33 -19 17 -12 24 -15 10 -7 rlinecurve
           endchar
         </CharString>
         <CharString name="f">
@@ -1093,29 +1105,36 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
           endchar
         </CharString>
         <CharString name="five">
-          450 374 479 rmoveto
-          -7 -12 -51 -5 -49 hhcurveto
-          -49 -46 -6 -9 -10 hvcurveto
-          -7 -8 -8 -65 -3 -71 rrcurveto
-          -3 -129 69 -12 rlineto
-          83 -14 54 -51 12 -76 11 -72 -26 -65 -55 -32 -70 -40 -41 8 -54 63 -28 34 -26 17 -11 -7 rrcurveto
-          -36 -60 92 -96 97 hhcurveto
-          99 40 22 78 46 hvcurveto
-          93 160 -74 156 -185 38 -46 10 -8 29 26 68 16 40 rcurveline
-          81 hlineto
-          60 30 7 20 17 hvcurveto
-          50 59 -1 22 -53 -30 rrcurveto
+          450 365 474 rmoveto
+          -16 -16 -105 -2 rlineto
+          -57 -1 -49 -2 -1 -2 -4 -4 -11 -282 4 -5 rrcurveto
+          -3 1 12 -2 14 hhcurveto
+          32 76 -17 -12 23 hvcurveto
+          21 -11 34 -40 9 -23 22 -58 -14 -76 -40 -38 -29 -26 -24 -12 -50 -12 rrcurveto
+          -56 -13 -28 21 -11 61 rrcurveto
+          33 -5 -14 16 -23 hhcurveto
+          -27 -17 -22 -32 3 hvcurveto
+          7 -45 50 -42 59 -6 121 -13 121 86 20 113 10 57 -31 89 -41 29 -10 8 -11 9 -2 2 -8 11 -73 22 -45 5 -27 3 -24 4 -2 1 -1 1 1 37 2 42 rrcurveto
+          5 77 200 0 7 17 rlineto
+          4 9 9 20 8 16 21 47 -9 14 -31 -33 rrcurveto
           endchar
         </CharString>
         <CharString name="four">
-          494 257 430 rmoveto
-          -31 -44 -63 -93 -46 -68 -46 -67 -37 -67 1 -12 5 -17 31 -8 92 -6 rrcurveto
-          123 -8 0 -185 34 -4 34 -5 5 97 4 97 51 5 62 6 -3 33 -65 10 rlinecurve
-          -45 8 0 401 -26 4 -17 4 -28 -27 -35 -54 rlinecurve
-          34 -185 rmoveto
-          -5 -143 -95 -5 rlineto
-          -73 -3 -24 3 16 vvcurveto
-          26 168 248 18 9 5 -60 -82 -3 vhcurveto
+          494 289 466 rmoveto
+          -16 -23 -35 -48 -27 -37 -28 -36 -32 -42 -12 -15 -11 -15 -29 -38 -23 -31 -33 -43 -10 -17 2 -15 rrcurveto
+          2 -18 24 -1 rlineto
+          13 -1 54 -1 53 -1 63 -1 35 -2 2 -6 3 -4 2 -52 1 -60 rrcurveto
+          -109 vlineto
+          31 -2 32 -2 5 17 2 9 1 53 -2 55 rlinecurve
+          -2 101 41 -2 rlineto
+          43 -2 21 9 22 vvcurveto
+          14 -13 4 -46 -1 vhcurveto
+          -42 -2 -2 128 rlineto
+          -1 70 -1 86 34 vvcurveto
+          63 vlineto
+          -18 2 -18 2 -29 -42 rlineto
+          -192 vmoveto
+          -2 -73 -3 -64 -3 -5 -6 -9 -178 -2 -15 8 -6 5 6 12 23 31 17 23 25 34 12 18 13 19 19 25 10 14 10 13 20 28 15 20 44 59 1 -3 -2 -153 rrcurveto
           endchar
         </CharString>
         <CharString name="g">
@@ -1250,12 +1269,25 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
           endchar
         </CharString>
         <CharString name="nine">
-          505 227 443 rmoveto
-          -111 -18 -70 -76 -10 -109 -14 -151 114 -105 143 32 41 8 36 4 3 -4 4 -4 -9 -26 -14 -30 -31 -66 -79 -61 -95 -33 -99 -34 24 -35 100 30 rrcurveto
-          172 52 138 182 176 vvcurveto
-          168 -111 124 -132 -24 vhcurveto
-          124 -81 rmoveto
-          42 -41 13 -163 -35 -53 -50 -75 -145 14 -44 86 -27 50 6 111 33 60 33 63 116 6 58 -58 rrcurveto
+          505 181 441 rmoveto
+          -79 -24 -67 -88 -81 vvcurveto
+          -120 86 -102 111 -13 vhcurveto
+          36 -4 43 17 23 10 23 11 5 5 rlinecurve
+          11 14 8 -3 -17 vvcurveto
+          -29 -51 -85 -38 -33 vhcurveto
+          -44 -39 -81 -39 -35 1 rrcurveto
+          -25 1 4 -26 rlineto
+          6 -34 9 -11 21 2 14 1 3 4 -1 11 -2 11 9 7 46 23 167 83 88 127 -1 163 rrcurveto
+          67 vlineto
+          -23 51 rlineto
+          -27 64 -52 53 -50 17 -34 11 -73 3 -30 -9 rrcurveto
+          101 -21 rmoveto
+          40 -11 36 -34 15 -39 27 -71 7 -122 -20 -36 -3 -7 -22 -19 -24 -16 -43 -29 rcurveline
+          -39 hlineto
+          -60 -32 19 55 -29 hvcurveto
+          -24 43 -2 65 rlineto
+          -3 78 9 45 26 35 27 34 15 7 67 10 rrcurveto
+          4 14 -2 -5 14 hvcurveto
           endchar
         </CharString>
         <CharString name="o">
@@ -1270,13 +1302,17 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
           endchar
         </CharString>
         <CharString name="one">
-          370 43 507 rmoveto
-          -8 13 -8 15 56 11 -33 -156 vhcurveto
-          -152 vlineto
-          -51 -30 -52 -30 47 -10 27 -4 67 0 57 4 rlinecurve
-          102 8 -47 13 rlineto
-          -66 19 -5 13 162 vvcurveto
-          151 19 45 65 14 12 8 8 10 -58 6 -84 -84 -58 -6 -10 vhcurveto
+          370 175 520 rmoveto
+          -115 -2 -19 -3 -14 vvcurveto
+          -11 15 -6 26 49 11 -34 -152 1 vhcurveto
+          1 -101 -2 -22 -10 -20 rrcurveto
+          -27 -14 -23 -13 -32 hhcurveto
+          -28 -9 -18 -14 19 hvcurveto
+          10 -6 13 -2 23 4 29 3 73 3 114 2 25 1 5 2 -2 10 -2 8 -10 5 -27 3 -68 8 -7 18 -3 164 -2 134 5 27 37 14 rrcurveto
+          6 12 21 4 13 hhcurveto
+          15 10 4 6 3 hvcurveto
+          7 17 -9 6 -27 -1 rrcurveto
+          -1 -14 -57 -2 -57 hhcurveto
           endchar
         </CharString>
         <CharString name="p">
@@ -1352,26 +1388,36 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
           endchar
         </CharString>
         <CharString name="seven">
-          444 71 443 rmoveto
-          -8 -20 -11 -40 -6 -29 rrcurveto
-          -11 -54 37 35 rlineto
-          28 31 25 6 85 hhcurveto
-          55 51 -6 -9 5 hvcurveto
-          9 -16 -68 -143 -125 -227 -83 -150 -10 -42 47 -6 44 -6 11 19 64 188 30 91 58 140 38 81 rrcurveto
-          39 82 31 69 5 vvcurveto
-          4 -62 3 -76 -77 -66 8 8 -5 vhcurveto
-          -15 26 -24 -9 -13 -36 rrcurveto
+          444 71 395 rmoveto
+          -22 -45 -16 -39 2 -4 7 -10 12 6 10 18 6 10 17 16 16 7 29 15 rcurveline
+          107 hlineto
+          59 48 -2 -3 -2 -12 -23 -16 -27 hvcurveto
+          -16 -26 -16 -29 -3 -9 -4 -9 -10 -19 -9 -15 rrcurveto
+          -23 -40 -51 -97 -5 vvcurveto
+          -4 -3 -6 -36 -83 vhcurveto
+          -39 -89 -20 -58 -1 -27 rrcurveto
+          -1 -27 96 0 11 77 rlineto
+          6 43 14 68 11 40 11 41 12 42 2 11 13 49 93 202 35 49 12 18 8 18 -1 4 -1 5 -40 2 -88 -1 rrcurveto
+          -126 -1 -22 20 -23 21 -38 -82 rlineto
           endchar
         </CharString>
         <CharString name="six">
-          510 333 672 rmoveto
-          -136 -49 -109 -123 -42 -151 -51 -185 129 -190 155 29 156 29 79 141 -59 141 -35 83 -71 37 -107 -8 -96 -8 -7 5 34 67 35 63 52 42 90 31 rrcurveto
-          43 15 38 22 11 vvcurveto
-          25 -24 0 -74 -27 vhcurveto
-          16 -322 rmoveto
-          -110 100 -69 -197 -140 hhcurveto
-          -77 -33 47 121 -6 hvcurveto
-          -6 108 32 33 47 46 108 -1 44 -47 rlinecurve
+          510 380 689 rmoveto
+          -117 -27 -97 -63 -65 -92 rrcurveto
+          -31 -44 -6 -15 -19 -75 -28 -111 30 -133 67 -66 rrcurveto
+          -52 52 26 -11 72 hhcurveto
+          71 23 9 45 46 hvcurveto
+          67 67 23 128 -38 84 -13 27 -49 62 -16 10 -72 41 -91 0 -60 -41 -34 -23 -8 9 16 39 28 65 76 85 41 13 10 3 11 5 3 3 rrcurveto
+          8 12 61 20 16 hhcurveto
+          18 13 12 13 -5 hvcurveto
+          -3 10 -5 0 -25 -5 rrcurveto
+          -81 -254 rmoveto
+          26 -8 32 -34 20 -40 18 -38 8 -120 -12 -58 rrcurveto
+          -74 -15 -45 -46 -56 hhcurveto
+          -71 -46 33 66 -23 hvcurveto
+          -16 47 -15 96 -1 56 rrcurveto
+          44 vlineto
+          26 28 47 54 54 16 69 -22 rlinecurve
           endchar
         </CharString>
         <CharString name="space">
@@ -1388,29 +1434,37 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
           endchar
         </CharString>
         <CharString name="three">
-          439 175 485 rmoveto
-          -51 -25 -36 -46 10 -28 3 -9 20 8 23 17 rrcurveto
-          66 52 85 -14 -63 vvcurveto
-          -48 -24 -44 -56 -60 vhcurveto
-          -47 -50 48 -10 rlineto
-          99 -22 49 -111 -46 -90 -51 -97 -102 -3 -44 92 -30 61 -47 8 -8 -55 -9 -60 54 -43 92 -8 rrcurveto
-          85 -6 49 41 rlineto
-          105 88 24 135 -77 76 -23 23 -29 23 -12 5 -19 6 5 14 35 52 100 143 -89 123 -152 -75 rrcurveto
+          439 211 500 rmoveto
+          -13 -6 -22 -11 -14 -10 rrcurveto
+          -28 -20 -54 -57 -11 vvcurveto
+          -13 14 7 22 23 vhcurveto
+          73 76 109 -21 20 -92 10 -44 -42 -57 -78 -50 -23 -14 -3 -5 6 -8 rrcurveto
+          -5 4 11 -4 10 hhcurveto
+          22 58 -37 -29 23 hvcurveto
+          31 -39 6 -77 -24 -49 rrcurveto
+          -45 -22 -50 -29 -55 hhcurveto
+          -47 -21 19 48 -6 hvcurveto
+          -3 20 -6 19 -6 6 rrcurveto
+          -34 30 -44 -20 -45 vvcurveto
+          -31 34 -43 40 -17 vhcurveto
+          14 -7 16 -9 4 -6 rrcurveto
+          5 -7 7 -1 7 4 5 3 21 4 21 2 37 4 62 25 22 20 18 16 38 60 9 28 28 78 -37 99 -71 43 -16 9 -14 8 -1 2 -1 1 13 17 18 21 rrcurveto
+          39 47 13 30 50 vvcurveto
+          32 -3 10 -14 19 vhcurveto
+          -32 43 -54 14 -52 -18 rrcurveto
           endchar
         </CharString>
         <CharString name="two">
-          411 162 524 rmoveto
-          -45 -22 -92 -109 15 -17 5 -3 27 17 28 26 59 58 61 19 45 -25 78 -41 -64 -121 -168 -128 rrcurveto
-          -83 -110 7 -17 140 hhcurveto
-          83 40 -7 -17 18 hvcurveto
-          -12 12 14 -11 6 hhcurveto
-          13 42 101 31 hvcurveto
-          25 vlineto
-          -34 -23 rlineto
-          -38 -27 -147 -7 25 vvcurveto
-          7 19 19 22 16 vhcurveto
-          123 84 55 64 59 vvcurveto
-          102 -111 61 -103 -44 vhcurveto
+          411 160 519 rmoveto
+          -60 -30 -78 -95 19 -20 rrcurveto
+          5 -6 21 11 9 vvcurveto
+          21 37 37 38 16 vhcurveto
+          63 25 47 -15 24 -51 rrcurveto
+          10 -25 -12 -41 rlineto
+          -10 -34 -14 -20 -49 -52 -33 -36 -45 -42 -21 -15 -48 -35 -23 -23 5 -9 rrcurveto
+          2 -3 50 -3 58 0 116 2 27 -7 13 -33 4 -9 6 -7 3 2 12 4 57 178 -9 9 -5 6 -6 -4 -11 -15 -7 -12 -15 -14 -11 -5 -23 -13 -102 -10 -21 8 rrcurveto
+          -16 7 53 49 rlineto
+          109 100 43 75 -16 62 -20 77 -84 28 -83 -42 rrcurveto
           endchar
         </CharString>
         <CharString name="u">
@@ -1504,12 +1558,10 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
           endchar
         </CharString>
         <CharString name="zero">
-          554 164 405 rmoveto
-          -50 -22 -62 -85 -13 -59 -39 -215 260 -157 166 140 121 102 3 153 -116 110 -33 30 -28 9 -78 3 -54 4 -58 -5 -19 -8 rrcurveto
-          220 -56 rmoveto
-          56 -52 18 -53 -13 -88 -6 -52 -17 -36 -32 -31 rrcurveto
-          -45 -44 -80 6 -66 6 -24 11 -28 36 rlinecurve
-          -37 46 4 108 6 107 43 37 61 52 102 0 58 -53 rlinecurve
+          554 206 405 rmoveto
+          -153 -45 -64 -161 82 -132 106 -167 270 22 59 181 61 186 -170 171 -191 -55 rrcurveto
+          120 -24 rmoveto
+          37 -9 42 -37 18 -41 18 -38 3 -113 -14 -54 -21 -73 -44 -30 -85 0 -64 -1 -46 19 -21 35 -34 57 -6 137 28 69 30 73 67 28 92 -22 rrcurveto
           endchar
         </CharString>
       </CharStrings>
