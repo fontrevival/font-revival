@@ -56,6 +56,7 @@
     <GlyphID id="50" name="uniE033"/>
     <GlyphID id="51" name="uniE034"/>
     <GlyphID id="52" name="space"/>
+    <GlyphID id="53" name="uniE035"/>
   </GlyphOrder>
 
   <head>
@@ -101,7 +102,7 @@
 
   <maxp>
     <tableVersion value="0x5000"/>
-    <numGlyphs value="53"/>
+    <numGlyphs value="54"/>
   </maxp>
 
   <OS_2>
@@ -409,6 +410,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       <map code="0xe032" name="uniE032"/><!-- ???? -->
       <map code="0xe033" name="uniE033"/><!-- ???? -->
       <map code="0xe034" name="uniE034"/><!-- ???? -->
+      <map code="0xe035" name="uniE035"/><!-- ???? -->
     </cmap_format_4>
     <cmap_format_4 platformID="3" platEncID="1" language="0">
       <map code="0x20" name="space"/><!-- SPACE -->
@@ -463,6 +465,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       <map code="0xe032" name="uniE032"/><!-- ???? -->
       <map code="0xe033" name="uniE033"/><!-- ???? -->
       <map code="0xe034" name="uniE034"/><!-- ???? -->
+      <map code="0xe035" name="uniE035"/><!-- ???? -->
     </cmap_format_4>
   </cmap>
 
@@ -6839,6 +6842,9 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
           12 -40 13 -10 39 -7 42 -7 27 11 21 34 12 17 1 41 -11 21 -16 31 -47 18 -36 -10 rrcurveto
           endchar
         </CharString>
+        <CharString name="uniE035">
+          740 endchar
+        </CharString>
       </CharStrings>
     </CFFFont>
 
@@ -6901,6 +6907,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <mtx name="uniE032" width="1532" lsb="64"/>
     <mtx name="uniE033" width="1668" lsb="64"/>
     <mtx name="uniE034" width="1668" lsb="64"/>
+    <mtx name="uniE035" width="740" lsb="0"/>
   </hmtx>
 
 </ttFont>

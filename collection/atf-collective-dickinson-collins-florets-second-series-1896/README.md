@@ -4,7 +4,7 @@ Collins Florets Second Series from the 1896 ATF Collective specimen.
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**51 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**52 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/ATFCollectiveDickinsonCollinsFloretsSecondSeries1896-Regular.otf) · [TTF](fonts/ATFCollectiveDickinsonCollinsFloretsSecondSeries1896-Regular.ttf) · [WOFF2](web/ATFCollectiveDickinsonCollinsFloretsSecondSeries1896-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -105,6 +105,8 @@ The fonts and editable font source data are available under your choice of the [
 **Interpreted or new:** The stock ledger links repeat sizes and handed impressions to the clearest bounded original witnesses.
 
 - [American Type Founders, Specimens of Type. Part 29, PDF p. 21, printed folio 700](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-29-ornaments-and-borders-publicdomain.pdf#page=21) — Historical American Type Founders publication in the US public domain. Native leaf from CircuitousRoot’s public-domain scan of the Garland facsimile. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
+- [Pacific Coast Blue Book, 1896, p. 600. Collins Florets.](https://archive.org/details/pacificcoastblue00amerrich/page/n604/mode/1up) — Original United States printing published in 1896, public domain. [Rights basis](https://archive.org/details/pacificcoastblue00amerrich).
+- [Pacific Coast Blue Book, 1896, p. 601. Collins Florets.](https://archive.org/details/pacificcoastblue00amerrich/page/n605/mode/1up) — Original United States printing published in 1896, public domain. [Rights basis](https://archive.org/details/pacificcoastblue00amerrich).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

@@ -4,7 +4,7 @@ Individually engraved foliate strips, curling flowers and ornamental initials fr
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**33 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**34 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/ATFJensonPageEmbellishments1896-Regular.otf) · [TTF](fonts/ATFJensonPageEmbellishments1896-Regular.ttf) · [WOFF2](web/ATFJensonPageEmbellishments1896-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -100,7 +100,7 @@ The fonts and editable font source data are available under your choice of the [
 
 **Designer:** Historical engravers where identified
 
-**Observed:** Separately numbered original detached artwork. Alternate and repeated impressions are indexed with their original page and stock numbers.
+**Observed:** Original detached artwork from the Jenson Old Style specimens. Individually numbered plates, the unnumbered trefoil and alternate impressions retain their original page and stock locators.
 
 **Interpreted or new:** Native ink is isolated with measured masks and traced with original proportions. Separate bands retain light engraving details.
 
@@ -112,6 +112,9 @@ The fonts and editable font source data are available under your choice of the [
 - [ATF Collective Specimen Book, printed p. 416d, part 19 PDF page 20](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-19-jenson-publicdomain.pdf#page=20) — Original United States plate published in 1895/6, public domain. CircuitousRoot scan from the Garland facsimile. The original historical page is retained. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
 - [ATF Collective Specimen Book, printed p. 416e, part 19 PDF page 21](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-19-jenson-publicdomain.pdf#page=21) — Original United States plate published in 1895/6, public domain. CircuitousRoot scan from the Garland facsimile. The original historical page is retained. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
 - [ATF Collective Specimen Book, printed p. 416f, part 19 PDF page 22](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-19-jenson-publicdomain.pdf#page=22) — Original United States plate published in 1895/6, public domain. CircuitousRoot scan from the Garland facsimile. The original historical page is retained. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
+- [ATF Pacific Coast Blue Book (1896), Jenson Old Style, printed p. 334](https://archive.org/details/pacificcoastblue00amerrich/page/n338/mode/1up) — Original United States specimen, public domain by age. University of California Libraries copy, digitized by Internet Archive. Unchanged raw JP2 retained. [Rights basis](https://archive.org/metadata/pacificcoastblue00amerrich).
+- [ATF Handy Specimen Book (1897), Jenson Old Style, printed p. 515](https://archive.org/details/specimensoftypeb00amer/page/n517/mode/1up) — Original United States specimen, public domain by age. Brigham Young University copy, digitized by Internet Archive. Unchanged original JP2 retained. [Rights basis](https://archive.org/metadata/specimensoftypeb00amer).
+- [ATF Collective Specimen Book (1896), Jenson Old Style, printed p. 406](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-19-jenson-publicdomain.pdf#page=6) — Original United States specimen, public domain by age. Native Garland facsimile image retained. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

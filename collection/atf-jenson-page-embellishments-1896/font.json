@@ -3,14 +3,14 @@
   "kind": "icons",
   "id": "atf-jenson-page-embellishments-1896",
   "name": "ATF Jenson Page Embellishments 1896",
-  "version": "1.000",
+  "version": "1.001",
   "style": "Regular",
   "postscript_name": "ATFJensonPageEmbellishments1896-Regular",
   "year": 1896,
   "designer": "Historical engravers where identified",
   "foundry": "American Type Founders Company",
   "description": "Individually engraved foliate strips, curling flowers and ornamental initials from the Jenson Old Style plates.",
-  "observed": "Separately numbered original detached artwork. Alternate and repeated impressions are indexed with their original page and stock numbers.",
+  "observed": "Original detached artwork from the Jenson Old Style specimens. Individually numbered plates, the unnumbered trefoil and alternate impressions retain their original page and stock locators.",
   "reconstructed": "Native ink is isolated with measured masks and traced with original proportions. Separate bands retain light engraving details.",
   "license": "MIT OR OFL-1.1",
   "copyright": "Copyright (c) 2026 Harold Lehmann",
@@ -143,6 +143,47 @@
         7007
       ],
       "provider_pdf_sha256": "de0d8480d06111ddecd86ed97dc9db3e47b6926a7efde7092c3d604e8efbcd45"
+    },
+    {
+      "title": "ATF Pacific Coast Blue Book (1896), Jenson Old Style, printed p. 334",
+      "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n338/mode/1up",
+      "rights_url": "https://archive.org/metadata/pacificcoastblue00amerrich",
+      "rights": "Original United States specimen, public domain by age. University of California Libraries copy, digitized by Internet Archive. Unchanged raw JP2 retained.",
+      "file": "reference/pacific-coast-blue-book-p334-leaf338.jp2",
+      "printed_page": 334,
+      "archive_leaf": 338,
+      "sha256": "365c770c284bfb60cee992b7760e0926f00543868a91236e7fabba2b7cd205ac",
+      "pixels": [
+        5010,
+        3336
+      ],
+      "archive_member": "pacificcoastblue00amerrich_raw_jp2/pacificcoastblue00amerrich_raw_0338.jp2"
+    },
+    {
+      "title": "ATF Handy Specimen Book (1897), Jenson Old Style, printed p. 515",
+      "url": "https://archive.org/details/specimensoftypeb00amer/page/n517/mode/1up",
+      "rights_url": "https://archive.org/metadata/specimensoftypeb00amer",
+      "rights": "Original United States specimen, public domain by age. Brigham Young University copy, digitized by Internet Archive. Unchanged original JP2 retained.",
+      "file": "reference/atf-handy-1897-p515-leaf517.jp2",
+      "printed_page": 515,
+      "archive_leaf": 517,
+      "sha256": "fd3fe20c58af7e9365dd31c6fc853fba118f8a91d6967a39dedb64ea6e80e08d",
+      "pixels": [
+        2673,
+        4396
+      ],
+      "archive_member": "specimensoftypeb00amer_jp2/specimensoftypeb00amer_0517.jp2"
+    },
+    {
+      "title": "ATF Collective Specimen Book (1896), Jenson Old Style, printed p. 406",
+      "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-19-jenson-publicdomain.pdf#page=6",
+      "rights_url": "https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html",
+      "rights": "Original United States specimen, public domain by age. Native Garland facsimile image retained.",
+      "file": "reference/atf-collective-1896-part19-page006.jpg",
+      "printed_page": 406,
+      "pdf_part": 19,
+      "pdf_page": 6,
+      "sha256": "8d2069e6ab4177d3276cf4cbee8d450afe8c34ee069e44af37957b684a71e82e"
     }
   ],
   "icons": [
@@ -1322,6 +1363,42 @@
         }
       ],
       "source_location": "Printed p. 416f, part 19 PDF page 22"
+    },
+    {
+      "id": "atf-1896-jenson-trefoil-stop",
+      "name": "Jenson trefoil with looped stem",
+      "specimen_number": "Unnumbered",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_index": 9,
+      "source_location": "Handy printed p. 515, archive leaf 517, after perforated types",
+      "source_label": "ATF Handy Specimen Book (1897), Jenson Old Style, p. 515, with matching 1896 Pacific and Collective impressions",
+      "tags": [
+        "typography",
+        "printing ornament",
+        "jenson",
+        "foliage"
+      ],
+      "codepoint": "E021",
+      "glyph": "uniE021",
+      "recommended_min_px": 24,
+      "multitone_layers": [
+        {
+          "glyph": "uniE021.primary",
+          "role": "primary",
+          "opacity": 1
+        },
+        {
+          "glyph": "uniE021.secondary",
+          "role": "secondary",
+          "opacity": 0.55
+        },
+        {
+          "glyph": "uniE021.tertiary",
+          "role": "tertiary",
+          "opacity": 0.25
+        }
+      ]
     }
   ],
   "font_export_glyphs": "encoded",
