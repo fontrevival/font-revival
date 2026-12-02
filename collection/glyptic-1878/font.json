@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "id": "glyptic-1878",
+  "name": "Glyptic 1878",
+  "postscript_name": "Glyptic1878-Regular",
+  "version": "1.001",
+  "style": "Regular",
+  "year": 1878,
+  "designer": "Herman Ihlenburg",
+  "foundry": "MacKellar, Smiths & Jordan, Philadelphia",
+  "description": "Herman Ihlenburg’s high-contrast ornamental capitals with characteristic curled counters and split terminals.",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "sample_text": "CERAMIC RESEARCHES",
+  "observed": "Signed US Design Patent 10,517 prints the complete capitals and figures with the ornamental ampersand. Early commercial impressions restore the hairlines of 7 and 8. Three original MacKellar editions document the commercial type, including the same original called simply Glyptic. The 1878 named Great Primer showing supplies the original comma. Two Glyptic lines in the same book’s preface independently corroborate the letterforms and comma.",
+  "reconstructed": "Digital sidebearings and slight baseline normalization of the original patent printing.",
+  "character_style": "capitals-only",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789&,",
+  "character_set_notes": "Original A–Z and 0–9, the ornamental ampersand and the original comma.",
+  "sources": [
+    {
+      "title": "Herman Ihlenburg, US Design Patent 10,517, March 12, 1878, signed grant",
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D010517",
+      "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D010517",
+      "file": "reference/us-design-patent-D10517.pdf",
+      "sha256": "fe22c4dfd0642bcd1a069b1a6b876f1ef065ff2dca51f7ec8b03033abe7a1837",
+      "rights": "Original United States specimen or signed grant published in 1878–1892, public domain by age."
+    },
+    {
+      "title": "Native sheet from US Design Patent 10,517",
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D010517",
+      "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D010517",
+      "file": "reference/us-design-patent-D10517-sheet-1.png",
+      "sha256": "abdc7336269f464f814fc95e698b9beeeba26a862a0cefac6aeb4d5466d4c97e",
+      "rights": "Original United States specimen or signed grant published in 1878–1892, public domain by age.",
+      "extraction": "Original first embedded native sheet extracted with pdfimages -png.",
+      "native_dimensions": [
+        2560,
+        3300
+      ]
+    },
+    {
+      "title": "Eleventh Book of Specimens (1878), Glyptic and Monastic Shaded, p. 374",
+      "url": "https://archive.org/details/eleventhbookofsp00mack/page/n377/mode/1up",
+      "rights_url": "https://archive.org/details/eleventhbookofsp00mack/page/n377/mode/1up",
+      "file": "reference/mackellar-1878-p374-n377.jp2",
+      "sha256": "83f46f50cc221257930b4087302cf9a647f26437a6fcaae00cc5bf9134daaa1a",
+      "rights": "Original United States specimen or signed grant published in 1878–1892, public domain by age.",
+      "printed_page": 374,
+      "archive_leaf": 377,
+      "native_dimensions": [
+        3025,
+        4201
+      ]
+    },
+    {
+      "title": "Eleventh Book of Specimens (1885), Glyptic, p. 374",
+      "url": "https://archive.org/details/cu31924032183760/page/n453/mode/1up",
+      "rights_url": "https://archive.org/details/cu31924032183760/page/n453/mode/1up",
+      "file": "reference/mackellar-1885-p374-n453.jp2",
+      "sha256": "89b88a5eb4592f30510d2e98f38fdb77e049112fbbd46eb7906117a5fa751e12",
+      "rights": "Original United States specimen or signed grant published in 1878–1892, public domain by age.",
+      "printed_page": 374,
+      "archive_leaf": 453,
+      "native_dimensions": [
+        2780,
+        3802
+      ]
+    },
+    {
+      "title": "Specimens of Printing Types (1892), Glyptic, p. 262",
+      "url": "https://archive.org/details/specimensofprint00mackrich/page/n230/mode/1up",
+      "rights_url": "https://archive.org/details/specimensofprint00mackrich/page/n230/mode/1up",
+      "file": "reference/mackellar-1892-p262-n230.jp2",
+      "sha256": "be385e8ebbf441e19fa740f378c5c47fec2e5912f096d2c8d5caf9c92dc864c7",
+      "rights": "Original United States specimen or signed grant published in 1878–1892, public domain by age.",
+      "printed_page": 262,
+      "archive_leaf": 230,
+      "native_dimensions": [
+        2658,
+        4322
+      ]
+    },
+    {
+      "title": "Eleventh Book of Specimens (1878), foundry preface and signature, archive leaf 13",
+      "file": "reference/mackellar-1878-n013-preface.jp2",
+      "url": "https://archive.org/details/eleventhbookofsp00mack/page/n13/mode/1up",
+      "rights_url": "https://archive.org/details/eleventhbookofsp00mack/page/n13/mode/1up",
+      "sha256": "de86e82a4d4efd7210ae15eff2d54275fcfbc5565087014e697686337d18755e",
+      "archive_leaf": 13,
+      "native_dimensions": [
+        3158,
+        4247
+      ],
+      "rights": "Original 1878 US foundry publication in the public domain by age. Unchanged University of California Libraries native scan."
+    }
+  ],
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Pillow",
+      "Potrace 1.16",
+      "fontTools"
+    ],
+    "notes": "One scalable version of the original Glyptic. Glyptic No. 2 and Glyptic Shaded are independent historical designs."
+  }
+}

@@ -70,13 +70,16 @@
     <GlyphID id="64" name="comma"/>
     <GlyphID id="65" name="quoteright"/>
     <GlyphID id="66" name="space"/>
+    <GlyphID id="67" name="exclam"/>
+    <GlyphID id="68" name="question"/>
+    <GlyphID id="69" name="hyphen"/>
   </GlyphOrder>
 
   <head>
     <!-- Most of this table will be recalculated by the compiler -->
     <tableVersion value="1.0"/>
-    <fontRevision value="1.0"/>
-    <checkSumAdjustment value="0x1ac13000"/>
+    <fontRevision value="1.001"/>
+    <checkSumAdjustment value="0xa6b010d0"/>
     <magicNumber value="0x5f0f3cf5"/>
     <flags value="00000000 00000011"/>
     <unitsPerEm value="1000"/>
@@ -110,12 +113,12 @@
     <reserved2 value="0"/>
     <reserved3 value="0"/>
     <metricDataFormat value="0"/>
-    <numberOfHMetrics value="67"/>
+    <numberOfHMetrics value="70"/>
   </hhea>
 
   <maxp>
     <tableVersion value="0x5000"/>
-    <numGlyphs value="67"/>
+    <numGlyphs value="70"/>
   </maxp>
 
   <OS_2>
@@ -182,13 +185,13 @@
       Regular
     </namerecord>
     <namerecord nameID="3" platformID="3" platEncID="1" langID="0x409">
-      FrenchClarendon1894-Regular;1.000
+      FrenchClarendon1894-Regular;1.001
     </namerecord>
     <namerecord nameID="4" platformID="3" platEncID="1" langID="0x409">
       French Clarendon 1894 Regular
     </namerecord>
     <namerecord nameID="5" platformID="3" platEncID="1" langID="0x409">
-      Version 1.000
+      Version 1.001
     </namerecord>
     <namerecord nameID="6" platformID="3" platEncID="1" langID="0x409">
       FrenchClarendon1894-Regular
@@ -372,7 +375,9 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <tableVersion version="0"/>
     <cmap_format_4 platformID="0" platEncID="3" language="0">
       <map code="0x20" name="space"/><!-- SPACE -->
+      <map code="0x21" name="exclam"/><!-- EXCLAMATION MARK -->
       <map code="0x2c" name="comma"/><!-- COMMA -->
+      <map code="0x2d" name="hyphen"/><!-- HYPHEN-MINUS -->
       <map code="0x2e" name="period"/><!-- FULL STOP -->
       <map code="0x30" name="zero"/><!-- DIGIT ZERO -->
       <map code="0x31" name="one"/><!-- DIGIT ONE -->
@@ -384,6 +389,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       <map code="0x37" name="seven"/><!-- DIGIT SEVEN -->
       <map code="0x38" name="eight"/><!-- DIGIT EIGHT -->
       <map code="0x39" name="nine"/><!-- DIGIT NINE -->
+      <map code="0x3f" name="question"/><!-- QUESTION MARK -->
       <map code="0x41" name="A"/><!-- LATIN CAPITAL LETTER A -->
       <map code="0x42" name="B"/><!-- LATIN CAPITAL LETTER B -->
       <map code="0x43" name="C"/><!-- LATIN CAPITAL LETTER C -->
@@ -440,7 +446,9 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     </cmap_format_4>
     <cmap_format_4 platformID="3" platEncID="1" language="0">
       <map code="0x20" name="space"/><!-- SPACE -->
+      <map code="0x21" name="exclam"/><!-- EXCLAMATION MARK -->
       <map code="0x2c" name="comma"/><!-- COMMA -->
+      <map code="0x2d" name="hyphen"/><!-- HYPHEN-MINUS -->
       <map code="0x2e" name="period"/><!-- FULL STOP -->
       <map code="0x30" name="zero"/><!-- DIGIT ZERO -->
       <map code="0x31" name="one"/><!-- DIGIT ONE -->
@@ -452,6 +460,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       <map code="0x37" name="seven"/><!-- DIGIT SEVEN -->
       <map code="0x38" name="eight"/><!-- DIGIT EIGHT -->
       <map code="0x39" name="nine"/><!-- DIGIT NINE -->
+      <map code="0x3f" name="question"/><!-- QUESTION MARK -->
       <map code="0x41" name="A"/><!-- LATIN CAPITAL LETTER A -->
       <map code="0x42" name="B"/><!-- LATIN CAPITAL LETTER B -->
       <map code="0x43" name="C"/><!-- LATIN CAPITAL LETTER C -->
@@ -524,7 +533,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <major value="1"/>
     <minor value="0"/>
     <CFFFont name="FrenchClarendon1894-Regular">
-      <version value="1.000"/>
+      <version value="1.001"/>
       <Notice value="Copyright (c) 2026 Harold Lehmann. Historical design: Uncredited in the consulted specimens."/>
       <Copyright value="Copyright (c) 2026 Harold Lehmann"/>
       <FullName value="French Clarendon 1894 Regular"/>
@@ -1367,6 +1376,25 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
           21 -5 23 -12 8 -10 rrcurveto
           endchar
         </CharString>
+        <CharString name="exclam">
+          225 39 705 rmoveto
+          -10 -10 3 -125 10 -29 25 -67 8 -62 13 -197 rrcurveto
+          3 -50 15 -2 15 -1 rlineto
+          29 vlineto
+          109 26 154 32 78 vhcurveto
+          13 30 -1 53 rlineto
+          -1 28 0 34 12 vvcurveto
+          -1 22 rlineto
+          -72 hlineto
+          -50 -24 -2 -4 -4 hvcurveto
+          43 -579 rmoveto
+          -23 -2 0 -119 46 1 rlineto
+          62 1 -5 -5 69 vvcurveto
+          60 vlineto
+          -29 -1 rlineto
+          -16 -22 -2 -2 -13 hvcurveto
+          endchar
+        </CharString>
         <CharString name="f">
           367 156 658 rmoveto
           -23 -25 -12 -26 -6 -41 rrcurveto
@@ -1470,6 +1498,13 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
           -2 -1 59 73 -1 hvcurveto
           -2 131 -56 1 rlineto
           -31 -30 -1 -1 -6 hvcurveto
+          endchar
+        </CharString>
+        <CharString name="hyphen">
+          324 41 268 rmoveto
+          -6 -11 -3 -33 2 -28 rrcurveto
+          2 -52 248 0 5 35 3 18 0 33 -2 21 rlinecurve
+          -3 37 -235 0 -11 -20 rlineto
           endchar
         </CharString>
         <CharString name="i">
@@ -1678,6 +1713,21 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
           -2 65 21 29 22 30 rlineto
           32 hlineto
           24 12 -4 -13 13 hvcurveto
+          endchar
+        </CharString>
+        <CharString name="question">
+          318 64 629 rmoveto
+          -44 -69 3 -49 47 -39 rrcurveto
+          33 -26 5 3 46 vvcurveto
+          31 16 23 23 54 -5 -43 -78 -62 vhcurveto
+          -90 -116 36 -160 108 28 65 18 51 88 -36 36 -15 16 -16 0 -10 -18 rrcurveto
+          -16 -10 -18 -13 -16 hhcurveto
+          -41 15 65 44 55 hvcurveto
+          62 54 30 116 -33 54 -41 65 -129 2 -37 -62 rrcurveto
+          57 -547 rmoveto
+          -10 -31 5 -36 13 -13 rrcurveto
+          44 -44 64 41 73 vvcurveto
+          82 -90 8 -26 -80 vhcurveto
           endchar
         </CharString>
         <CharString name="quoteright">
@@ -1990,11 +2040,13 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <mtx name="d" width="429" lsb="28"/>
     <mtx name="e" width="341" lsb="28"/>
     <mtx name="eight" width="398" lsb="28"/>
+    <mtx name="exclam" width="225" lsb="33"/>
     <mtx name="f" width="367" lsb="28"/>
     <mtx name="five" width="387" lsb="28"/>
     <mtx name="four" width="512" lsb="28"/>
     <mtx name="g" width="443" lsb="28"/>
     <mtx name="h" width="481" lsb="28"/>
+    <mtx name="hyphen" width="324" lsb="33"/>
     <mtx name="i" width="335" lsb="28"/>
     <mtx name="j" width="301" lsb="28"/>
     <mtx name="k" width="490" lsb="28"/>
@@ -2007,6 +2059,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <mtx name="p" width="424" lsb="28"/>
     <mtx name="period" width="187" lsb="41"/>
     <mtx name="q" width="431" lsb="28"/>
+    <mtx name="question" width="318" lsb="33"/>
     <mtx name="quoteright" width="187" lsb="41"/>
     <mtx name="r" width="388" lsb="28"/>
     <mtx name="s" width="350" lsb="28"/>

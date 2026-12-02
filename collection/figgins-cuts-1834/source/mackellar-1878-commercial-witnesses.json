@@ -1,0 +1,127 @@
+{
+  "family": "figgins-cuts-1834",
+  "base_directory": "collection/figgins-cuts-1834",
+  "base_manifest_sha256": "d4efa3c449131852ba9d7472ff39f7be908b5ac50a53a7898f993511b0f85fa8",
+  "acceptable_frame_fit": true,
+  "relative_fit": 0.9594074167850388,
+  "sources": [
+    {
+      "file": "reference/mackellar-1878-p836-n749.jp2",
+      "native_file": "workspace/revival-ledger/chronological/mackellar-1885/rear-cuts-n837-1062/native/1878/n0749.jp2",
+      "sha256": "d00c69f7b735f252b4c6dc6a01f5aca3202227e62b79859cabb1994057fd8b46",
+      "title": "MacKellar, Smiths & Jordan, 1878, printed p. 836",
+      "pixels": [
+        3274,
+        4286
+      ],
+      "printed_page": 836,
+      "archive_leaf": 749,
+      "url": "https://archive.org/details/eleventhbookofsp00mack/page/n749/mode/1up",
+      "rights_url": "https://archive.org/details/eleventhbookofsp00mack",
+      "rights": "Original United States printing published in 1878, public domain."
+    },
+    {
+      "file": "reference/mackellar-1885-p836-n935.jp2",
+      "native_file": "workspace/revival-ledger/chronological/mackellar-1885/rear-cuts-n837-1062/native/1885/n0935.jp2",
+      "sha256": "cf67f11ebfcb66e9d40c9c79fb11c607c5880961f274721d8319abea6b317033",
+      "title": "MacKellar, Smiths & Jordan, 1885, printed p. 836",
+      "pixels": [
+        2840,
+        3802
+      ],
+      "printed_page": 836,
+      "archive_leaf": 935,
+      "url": "https://archive.org/details/cu31924032183760/page/n935/mode/1up",
+      "rights_url": "https://archive.org/details/cu31924032183760",
+      "rights": "Original United States printing published in 1885, public domain."
+    }
+  ],
+  "positions": [
+    {
+      "printed_page": 836,
+      "position": "2543",
+      "id": "figgins-1834-p271-cut-38",
+      "earlier_source_box": [
+        1767,
+        951,
+        3144,
+        1319
+      ],
+      "earlier_source": "workspace/revival-ledger/chronological/mackellar-1885/rear-cuts-n837-1062/native/1878/n0749.jp2",
+      "earlier_source_sha256": "d00c69f7b735f252b4c6dc6a01f5aca3202227e62b79859cabb1994057fd8b46",
+      "earlier_native_crop": "quality-p836-2543-raw.png",
+      "earlier_native_crop_sha256": "b269aa18302e9ef77c3854618afb35f53d72877fba51a08901731fdfdeb3b8e8",
+      "proof": "proofs/p836-2543-stronger-impression-evaluation.jpg",
+      "proof_sha256": "a04783d295f0d3dfa3f9e2010a532a455b7f8ebd0c6a4ec5753f7a226b1a90ac",
+      "comparison_geometry": "Normalized all display sizes while preserving each impression aspect.",
+      "number": 2543,
+      "archive_leaf": 749,
+      "source_year": 1878,
+      "glyph": "uniE025",
+      "codepoint": "E025",
+      "recipe": {
+        "box": [
+          1753,
+          951,
+          3141,
+          1319
+        ],
+        "rotation": 0,
+        "erase": [
+          [
+            0,
+            0,
+            429,
+            37
+          ],
+          [
+            574,
+            0,
+            843,
+            17
+          ]
+        ],
+        "height": 498.74415041135506,
+        "y_min": 650.739870411274,
+        "center_vertical": false,
+        "bearings": [
+          64.0,
+          0
+        ],
+        "blur": 0.24,
+        "threshold": 171,
+        "component_min_area": 4,
+        "fill_holes": 0,
+        "alphamax": 0.88,
+        "tolerance": 0.27,
+        "file": "reference/mackellar-1878-p836-n749.jp2",
+        "advance_width": 1928,
+        "ink_width": 1799.7443331620636,
+        "center": false
+      },
+      "tonal_layers": [],
+      "unchanged_advance": 1928,
+      "previous_bounds": [
+        64,
+        650.739870411274,
+        1863.7443331620636,
+        1149.484020822629
+      ],
+      "source_file": "workspace/revival-ledger/chronological/mackellar-1885/rear-cuts-n837-1062/native/1878/n0749.jp2",
+      "source_sha256": "d00c69f7b735f252b4c6dc6a01f5aca3202227e62b79859cabb1994057fd8b46",
+      "source_crop": "workspace/revival-ledger/chronological/mackellar-1885/rear-cuts-n837-1062/last-stable-ids/figgins-cuts-1834/original-numbered-impression.png",
+      "source_crop_sha256": "7077fdcd0bcb6dfc1471fd1ae92c118a833e5768d1bb1ea1c1145d41356e3a35",
+      "current_source": "workspace/revival-ledger/chronological/mackellar-1885/rear-cuts-n837-1062/p836-crops/2543.png",
+      "current_source_box": [
+        1548,
+        912,
+        2707,
+        1229
+      ],
+      "selected_source_quality": "The original resolves the lion's face, loose curling mane and the fine ground hatching around the unicorn.",
+      "outline_points": 23222,
+      "corrected_source": "workspace/revival-ledger/chronological/mackellar-1885/rear-cuts-n837-1062/last-stable-ids/figgins-cuts-1834/isolated-source.png",
+      "corrected_source_sha256": "121fb1e3d2bd9caa9c669fb936355ca530e65f82bee13bbd7a259c7bedf61576"
+    }
+  ]
+}

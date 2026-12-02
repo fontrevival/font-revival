@@ -4,7 +4,7 @@ Pictorial cuts, engraved emblems, decorative frames, labels and pointing hands f
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**143 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**143 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/FigginsCuts1834-Regular.otf) · [TTF](fonts/FigginsCuts1834-Regular.ttf) · [WOFF2](web/FigginsCuts1834-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -129,6 +129,8 @@ The fonts and editable font source data are available under your choice of the [
 - [Specimen of printing types, V. Figgins (1834), unpaginated PDF page 297, archive leaf 297](https://archive.org/details/b2874231x/page/n297/mode/1up) — 1834 British publication, public domain by age. The Wellcome Library archive record marks the historical work with the Public Domain Mark 1.0. [Rights basis](https://archive.org/details/b2874231x).
 - [Specimen of printing types, V. Figgins (1834), unpaginated PDF page 299, archive leaf 299](https://archive.org/details/b2874231x/page/n299/mode/1up) — 1834 British publication, public domain by age. The Wellcome Library archive record marks the historical work with the Public Domain Mark 1.0. [Rights basis](https://archive.org/details/b2874231x).
 - [Specimen of printing types, V. Figgins (1834), unpaginated PDF page 31, archive leaf 31](https://archive.org/details/b2874231x/page/n31/mode/1up) — 1834 British publication, public domain by age. The Wellcome Library archive record marks the historical work with the Public Domain Mark 1.0. [Rights basis](https://archive.org/details/b2874231x).
+- [MacKellar, Smiths & Jordan, 1878, printed p. 836](https://archive.org/details/eleventhbookofsp00mack/page/n749/mode/1up) — Original United States printing published in 1878, public domain. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
+- [MacKellar, Smiths & Jordan, 1885, printed p. 836](https://archive.org/details/cu31924032183760/page/n935/mode/1up) — Original United States printing published in 1885, public domain. [Rights basis](https://archive.org/details/cu31924032183760).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

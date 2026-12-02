@@ -9,3 +9,5 @@ Rectangular frames are corrected only from their observed corners. Recorded loca
 ## Font delivery
 
 The densest engravings retain their complete fitted curves through default OpenType `ccmp` shaping. `font-parts.json` fingerprints each canonical outline and lists its registered pieces in `font-parts/`. Each piece fits CFF and TrueType renderer limits; only the last advances. Stable character codes and original spacing are retained. The actual released fonts are compared with the canonical outlines, including fine hatching and inscriptions. Applications without shaping use the binary compatibility drawings in `truetype-glyphs/`; these lose fine detail and should be replaced by the SVG for large artwork. Other recorded font approximations retain the prior display-size review. SVG and tonal artwork preserve the full canonical paths. See the [icon workflow](../../../docs/ICONS.md) for preparation and format checks.
+
+The selected original impressions preserve fine engraving in Nos. 2543. The paired 1878 and 1885 charts corroborate the complete casts.

@@ -3,19 +3,19 @@
   "id": "french-clarendon-1894",
   "name": "French Clarendon 1894",
   "style": "Regular",
-  "version": "1.000",
+  "version": "1.001",
   "postscript_name": "FrenchClarendon1894-Regular",
   "year": 1894,
   "designer": "Uncredited in the consulted specimens",
-  "foundry": "John Ryan Foundry, specimen seller; also shown by American Type Founders, branch B4",
+  "foundry": "John Ryan Foundry and Marder, Luse & Co., specimen sellers. Also shown by American Type Founders, branch B4.",
   "description": "Reversed-contrast slab serif with thin uprights, heavy horizontal serifs and compact lining figures.",
   "license": "MIT OR OFL-1.1",
   "copyright": "Copyright (c) 2026 Harold Lehmann",
   "sample_text": "Picturesque Novels and Latest Poems",
   "character_style": "mixed-case",
-  "observed": "Both full Latin cases and all ten figures come from the named original French Clarendon. Ryan’s 1894 pages establish the family. The 1896 ATF source supplies the original lowercase q in Picturesque, and the GPO 1904 source supplies j and x.",
+  "observed": "Both full Latin cases and all ten figures come from the named original French Clarendon. Ryan’s 1894 pages establish the family. The 1896 ATF source supplies the original lowercase q in Picturesque, and the GPO 1904 source supplies j and x. The 1889 Marder, Luse & Co. original supplies a witnessed exclamation mark, question mark and hyphen.",
   "reconstructed": "New digital spacing and compatible optical-body registration.",
-  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,’",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,’!?-",
   "character_set_notes": "Complete Latin capitals and lowercase, decimal figures, space and the directly observed punctuation listed below.",
   "sources": [
     {
@@ -45,6 +45,20 @@
       "file": "reference/gpo-1904-french-clarendon-p128.jp2",
       "rights_url": "https://archive.org/metadata/123459_1904",
       "rights": "Original United States publication in the public domain by age; native scan retained."
+    },
+    {
+      "title": "Marder, Luse & Co. (1889), French Clarendon, printed p. 34",
+      "printed_page": 34,
+      "pdf_page": 40,
+      "native_dimensions": [
+        2484,
+        3407
+      ],
+      "sha256": "1c99d2cd61e01461a3134f74df8b5f79727156a468d7b50e5190c2c3594eae59",
+      "file": "reference/marder-luse-1889-french-clarendon-p34.png",
+      "url": "https://babel.hathitrust.org/cgi/pt?id=nyp.33433000824080&seq=40",
+      "rights_url": "https://babel.hathitrust.org/cgi/pt?id=nyp.33433000824080",
+      "rights": "Historical Chicago specimen published March 1889. Public domain by age. New York Public Library copy."
     }
   ],
   "revival": {
