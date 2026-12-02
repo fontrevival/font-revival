@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "boston-memorial-1881",
+  "name": "Boston Memorial 1881",
+  "style": "Regular",
+  "version": "1.000",
+  "postscript_name": "BostonMemorial1881-Regular",
+  "year": 1881,
+  "designer": "John K. Rogers",
+  "foundry": "Boston Type Foundry",
+  "description": "Ornamental blackletter with rounded wedge terminals and fine diagonal strokes across the counters.",
+  "observed": "The 1881 U.S. design patent drawing shows complete capitals, lowercase and figures, plus seven punctuation and currency sorts and the ampersand. The Boston Type Foundry names the matching face Memorial on p. 201 of its 1889 specimen.",
+  "reconstructed": "Contours are directly traced from the official patent drawing. Spacing and vertical registration use consistent digital metrics.",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "sample_text": "Forward to the Exhibition 43",
+  "character_style": "alphabetic",
+  "character_set": " ,.-’!?1234567890$ABCDEFGHIJKLMNOPQRSUTVWXYZ&abcdefghijklmnopqrstuvwxyz",
+  "character_set_notes": "A–Z, a–z, 0–9, ampersand, dollar, comma, period, hyphen, right apostrophe, exclamation and question marks.",
+  "sources": [
+    {
+      "title": "John K. Rogers, U.S. Design Patent No. 12,121, January 11, 1881, drawing sheet",
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D012121",
+      "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D012121",
+      "file": "reference/D012121-000.png",
+      "sha256": "aea2bb82d4a1587e0321e88c6cf33c79955e3f0d0d63062e64ec3e07ecb8b4f4",
+      "source_pdf_sha256": "4ee5ebd238ffd0647190f8691393ad04316e6b083668dd674a0c3af4e89dd754",
+      "native_dimensions": [
+        2560,
+        3300
+      ],
+      "rights": "Public-domain 1881 U.S. design patent. Bilevel drawing image extracted from the USPTO PDF without resizing."
+    },
+    {
+      "title": "Boston Type Foundry, Specimen Book (1889), Memorial, printed p. 201",
+      "url": "https://archive.org/details/specimenbookfrom00unse/page/n207/mode/1up",
+      "rights_url": "https://archive.org/metadata/specimenbookfrom00unse",
+      "file": "reference/boston-1889-n207.jp2",
+      "sha256": "29503fe8433728733626f1348c25735e73311c05cf155f7ede0690547b9d1c22",
+      "archive_leaf": 207,
+      "printed_folio": 201,
+      "rights": "Original 1889 US foundry specimen, public domain by age. Library of Congress native JP2 scan."
+    }
+  ],
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Pillow",
+      "Potrace 1.16",
+      "fontTools"
+    ],
+    "notes": "Native design drawing traced at 2560 by 3300 pixels. Every mapped non-space glyph has a source crop."
+  }
+}

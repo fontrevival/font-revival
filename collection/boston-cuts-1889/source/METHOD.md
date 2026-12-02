@@ -228,3 +228,5 @@ Nine lunar faces and profiles use MacKellar’s 1892 native plate, which retains
 The matched original impressions preserve the cast proportions and advance widths. The revision record identifies the 1878 or 1896 printing used for each trace, the later catalogue witnesses, traced frame measurements and the replaced recipes.
 
 Numbered original impressions are registered alongside the 1896 catalogue witnesses and the previous trace recipes.
+
+The newspaper-impressions register records paired Philadelphia impressions, native rectangles and registration matrices. The two photographed leaves preserve different densities of ink. Each source crop keeps the separate engraved strokes within the existing advance.

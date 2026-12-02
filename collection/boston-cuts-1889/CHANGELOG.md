@@ -1,5 +1,9 @@
 # Changes
 
+## 1.014
+
+- Refine 51 engravings using the 1878 and 1885 Philadelphia impressions.
+
 ## 1.013
 
 - Restore engraved detail in 2 designs from the Pacific Coast Blue Book. Their original catalogue citations and assigned characters remain available.

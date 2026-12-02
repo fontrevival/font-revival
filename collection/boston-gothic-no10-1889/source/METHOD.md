@@ -36,3 +36,5 @@ PYTHONPATH=scripts python collection/boston-gothic-no10-1889/source/derive.py --
 
 The collection build uses the editable `font.ttx` master for desktop, web and
 proof outputs.
+
+The Cincinnati Type Foundry shows the same Gothic No. 10 in 1882. The Great Primer line MODERN DESIGN and Double Small Pica line USEFUL GOTHIC supply plain M, F and H. Native crop recipes preserve those three sorts alongside the existing stylistic set 1 alternates.

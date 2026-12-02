@@ -3,11 +3,11 @@
   "id": "boston-gothic-no10-1889",
   "name": "Boston Gothic No. 10 1889",
   "style": "Regular",
-  "version": "1.000",
+  "version": "1.001",
   "postscript_name": "BostonGothicNo101889-Regular",
   "year": 1889,
   "designer": "Unidentified in the consulted specimens",
-  "foundry": "Central Type Foundry and Boston Type Foundry",
+  "foundry": "Cincinnati Type Foundry (earliest documented caster), Central Type Foundry and Boston Type Foundry (specimen sellers)",
   "description": "Light geometric capitals with curled swashes and plain alternates, revived from the Boston and American Type Founders specimens.",
   "license": "MIT OR OFL-1.1",
   "copyright": "Copyright (c) 2026 Harold Lehmann",
@@ -15,7 +15,7 @@
   "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789!,'-.’",
   "character_set_notes": "Includes the directly documented capital alphabet, ten figures, and observed punctuation. Lowercase keystrokes select the same capitals. The ASCII apostrophe and the right quotation mark share the single apostrophe from the ATF specimen.",
   "sample_text": "Reception and Dancing",
-  "observed": "The complete capital alphabet, ten figures, exclamation mark, comma, period, hyphen, apostrophe and ten historic plain alternates are traced from original impressions. The ATF witness supplies J, X and Z. Plain alternate capitals are available through stylistic set 1.",
+  "observed": "The complete capital alphabet, ten figures, exclamation mark, comma, period, hyphen, apostrophe and thirteen historic plain alternates are traced from original impressions. The ATF witness supplies J, X and Z. Plain alternate capitals are available through stylistic set 1. The original Cincinnati Type Foundry specimen of 1882 supplies the plain F, H and M and also shows the matching swashed letters.",
   "reconstructed": "Spacing, kerning, the space width, and cross-size alignment are editorial. Measured strokes were squared and optical-body weight harmonized with the display samples. Source spots and slight page lean were removed. Lowercase and ASCII apostrophe are input aliases. No letter or digit is invented.",
   "sources": [
     {
@@ -31,6 +31,19 @@
       "rights_url": "https://archive.org/metadata/pacificcoastblue00amerrich",
       "rights": "1896 United States publication in the public domain. University of California Libraries copy, Internet Archive digitization.",
       "file": "reference/atf-pacific-1896-raw-leaf308.jp2"
+    },
+    {
+      "title": "Cincinnati Type Foundry, Fifteenth Book of Specimens (1882), p. 30b, Gothic No. 10",
+      "url": "https://archive.org/details/fifteenthbookofs00cincrich/page/n184/mode/1up",
+      "rights_url": "https://archive.org/metadata/fifteenthbookofs00cincrich",
+      "rights": "Original United States printing of 1882, public domain by age. Unchanged Bancroft Library JP2 from Internet Archive.",
+      "file": "reference/cincinnati-1882-n184.jp2",
+      "sha256": "0b03d89e3aafc744641872ef1604cdc1fd2f8e75ec43faa7bcaf983216a7f1f6",
+      "archive_leaf": 184,
+      "native_dimensions": [
+        2372,
+        3990
+      ]
     }
   ],
   "revival": {

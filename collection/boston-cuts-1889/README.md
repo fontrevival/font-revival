@@ -4,7 +4,7 @@ Historical ornaments, pictorial cuts, decorated initials and symbols from the Bo
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**478 icon(s) · Version 1.013 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**478 icon(s) · Version 1.014 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/BostonCuts1889-Regular.otf) · [TTF](fonts/BostonCuts1889-Regular.ttf) · [WOFF2](web/BostonCuts1889-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -135,6 +135,13 @@ The fonts and editable font source data are available under your choice of the [
 - [MacKellar, Smiths & Jordan, Eleventh Book of Specimens, 1878, printed p. 938](https://archive.org/details/eleventhbookofsp00mack/page/n861/mode/1up) — Original United States printing published in 1878, public domain. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
 - [MacKellar, Smiths & Jordan, Eleventh Book of Specimens, 1878, printed p. 735](https://archive.org/details/eleventhbookofsp00mack/page/n639/mode/1up) — Original United States printing published in 1878, public domain. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
 - [Pacific Coast Blue Book, 1896, p. 550](https://archive.org/details/pacificcoastblue00amerrich/page/n554/mode/1up) — Original United States printing published in 1896, public domain. [Rights basis](https://archive.org/details/pacificcoastblue00amerrich).
+- [Eleventh Book of Specimens, MacKellar, Smiths & Jordan (1878), engraved cuts, p. 765](https://archive.org/details/eleventhbookofsp00mack/page/n665/mode/1up) — Original United States publication of 1878, public domain by age. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
+- [Eleventh Book of Specimens, MacKellar, Smiths & Jordan (1885), engraved cuts, p. 765](https://archive.org/details/cu31924032183760/page/n849/mode/1up) — Original United States publication of 1885, public domain by age. [Rights basis](https://archive.org/details/cu31924032183760).
+- [Eleventh Book of Specimens, MacKellar, Smiths & Jordan (1878), engraved cuts, p. 766](https://archive.org/details/eleventhbookofsp00mack/page/n667/mode/1up) — Original United States publication of 1878, public domain by age. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
+- [Eleventh Book of Specimens, MacKellar, Smiths & Jordan (1885), engraved cuts, p. 766](https://archive.org/details/cu31924032183760/page/n851/mode/1up) — Original United States publication of 1885, public domain by age. [Rights basis](https://archive.org/details/cu31924032183760).
+- [Eleventh Book of Specimens, MacKellar, Smiths & Jordan (1885), engraved cuts, p. 873](https://archive.org/details/cu31924032183760/page/n973/mode/1up) — Original United States publication of 1885, public domain by age. [Rights basis](https://archive.org/details/cu31924032183760).
+- [Eleventh Book of Specimens, MacKellar, Smiths & Jordan (1878), engraved cuts, p. 924](https://archive.org/details/eleventhbookofsp00mack/page/n849/mode/1up) — Original United States publication of 1878, public domain by age. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
+- [Eleventh Book of Specimens, MacKellar, Smiths & Jordan (1885), engraved cuts, p. 924](https://archive.org/details/cu31924032183760/page/n1035/mode/1up) — Original United States publication of 1885, public domain by age. [Rights basis](https://archive.org/details/cu31924032183760).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and
