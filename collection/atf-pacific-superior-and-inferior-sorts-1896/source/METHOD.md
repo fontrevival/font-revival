@@ -1,5 +1,0 @@
-# ATF Pacific Superior and Inferior Sorts 1896
-
-Pacific p. 548 supplies every original lowercase and decimal sort as separately spaced metal stock. The larger Philadelphia p. 583 scan supplies 18 of the clearer 10-point lowercase outlines and shows both placements. The larger impression of s supplies the same letter at its measured body ratio. Seven letters and all ten figures trace the Pacific plate. The 12-point and 11-point alphabets on that plate omit respectively x–z and y–z. The eight body sizes document the historic stock.
-
-A shared physical scale uses the median native height of the neighbouring 10-point Cancelled Figures. The letter x-height is matched to the separately spaced Pacific impression. The measured letter and numeral proportions are retained. The default placement rests on the baseline. The sups and subs features shift the same original contours to upper and lower register. Digital bearings and optical baseline alignment accommodate independent electronic composition.
