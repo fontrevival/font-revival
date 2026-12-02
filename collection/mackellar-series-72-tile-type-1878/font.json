@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": "mackellar-series-72-tile-type-1878",
+  "name": "MacKellar Series 72 Tile Type 1878",
+  "style": "Regular",
+  "postscript_name": "MacKellarSeries72TileType1878-Regular",
+  "year": 1878,
+  "version": "1.000",
+  "designer": "Uncredited on the original chart",
+  "foundry": "MacKellar, Smiths & Jordan",
+  "description": "White capitals, figures and marks in black scalloped tiles from Combination Border Series 72.",
+  "observed": "The complete numbered chart on p. 647 shows the same capital alphabet, figures, accent letters and punctuation in both 1878 and 1885. The blank tile is No. 68.",
+  "reconstructed": "Digital spacing aligns the composing tiles. The blank tile supplies the patterned exterior, with its horizontal and vertical sides aligned. The individual apertures retain the selected original impression.",
+  "character_style": "capitals-only",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZ&.-ÄÖÜ1234567890$",
+  "character_set_notes": "A–Z, 0–9, Ä Ö Ü, ampersand, period, hyphen, dollar and space. U+E000 selects the visible blank tile.",
+  "sample_text": "WINTER AMUSEMENTS",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "sources": [
+    {
+      "title": "MacKellar, Smiths & Jordan, Eleventh Book of Specimens (1878), Series 72, p. 647",
+      "file": "reference/msj1878-leaf-0599.jp2",
+      "archive_leaf": 599,
+      "year": 1878,
+      "printed_folio": 647,
+      "url": "https://archive.org/details/eleventhbookofsp00mack/page/n599/mode/1up",
+      "rights_url": "https://archive.org/metadata/eleventhbookofsp00mack",
+      "rights": "Public-domain nineteenth-century foundry specimen; unchanged Internet Archive JP2.",
+      "sha256": "f5f136660466bd15462b2b2f61529fd1df00ef035e21f004bb51715c7bc9bc0f",
+      "native_dimensions": [
+        3150,
+        4271
+      ]
+    },
+    {
+      "title": "MacKellar, Smiths & Jordan, Eleventh Book of Specimens (1885), Series 72, p. 647",
+      "file": "reference/leaf-0749.jp2",
+      "archive_leaf": 749,
+      "year": 1885,
+      "printed_folio": 647,
+      "url": "https://archive.org/details/cu31924032183760/page/n749/mode/1up",
+      "rights_url": "https://archive.org/metadata/cu31924032183760",
+      "rights": "Public-domain nineteenth-century foundry specimen; unchanged Internet Archive JP2.",
+      "sha256": "1356e8bb6c300fb93d245ec6270cdc7fc73189e309d96d52d495d73912602698",
+      "native_dimensions": [
+        2780,
+        3802
+      ]
+    }
+  ],
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Pillow",
+      "SciPy",
+      "Potrace 1.16",
+      "fontTools"
+    ],
+    "notes": "Historically matched tile bodies were sized as one composing font."
+  }
+}
