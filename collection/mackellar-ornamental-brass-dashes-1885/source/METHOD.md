@@ -1,0 +1,3 @@
+# Ornamental brass dashes
+
+Each numbered piece was located in the 1878 and 1885 editions. Thirty-two numbers are also individually registered in the 1892 book. The complete outline determines the chosen impression, including terminals, narrow connections, shading, and open counters. The registered crops retain separate internal details and are squared to the measured terminal inclination. The inventory records shorter gauges, previously released equivalents and improved impressions under their existing identifiers. Run `python source/prepare_dashes.py` in the family directory to regenerate the selected working images.

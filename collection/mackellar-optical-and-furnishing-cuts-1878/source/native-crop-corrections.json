@@ -1,0 +1,175 @@
+{
+  "positions": [
+    {
+      "id": "mackellar-1878-p868-specialty-2340",
+      "specimen_number": "2340",
+      "previous": {
+        "file": "reference/mackellar-1878-p868-n779.jp2",
+        "box": [
+          1068,
+          1656,
+          1848,
+          2586
+        ],
+        "rotation": 0,
+        "threshold": 193,
+        "component_min_area": 4,
+        "erase": [],
+        "fill_holes": 0,
+        "blur": 0.08,
+        "alphamax": 0.87,
+        "tolerance": 0.18,
+        "height": 1395,
+        "max_ink_dimension": 1710,
+        "y_min": 151,
+        "bearings": [
+          65,
+          65
+        ],
+        "paper_normalization_radius": 9,
+        "frame_threshold": 223,
+        "multitone": {
+          "separation": "native-mask-bands",
+          "thresholds": {
+            "primary": 160,
+            "secondary": 193,
+            "tertiary": 223
+          }
+        }
+      },
+      "corrected": {
+        "file": "reference/mackellar-1878-p868-n779.jp2",
+        "box": [
+          1068,
+          1656,
+          1848,
+          2586
+        ],
+        "rotation": 0,
+        "threshold": 193,
+        "component_min_area": 4,
+        "erase": [
+          [
+            0,
+            696,
+            48,
+            912
+          ]
+        ],
+        "fill_holes": 0,
+        "blur": 0.08,
+        "alphamax": 0.87,
+        "tolerance": 0.18,
+        "height": 1395,
+        "max_ink_dimension": 1710,
+        "y_min": 151,
+        "bearings": [
+          65,
+          65
+        ],
+        "paper_normalization_radius": 9,
+        "frame_threshold": 223,
+        "multitone": {
+          "separation": "native-mask-bands",
+          "thresholds": {
+            "primary": 160,
+            "secondary": 193,
+            "tertiary": 223
+          }
+        }
+      },
+      "reproduced_overlays": {
+        "uniE006": "52fc261f70f86671d2a42e32e56057de670f491a81116b6591ddbe25e4064028",
+        "uniE006.primary": "5c56bda44d486163162653451edc086bfa44a2026297c33db7c5b9857019b592",
+        "uniE006.secondary": "78de08c1860047220c7907f3c25c8c0d206884a60ddfa58766c24d69e14367e1",
+        "uniE006.tertiary": "b99fb8f990dd589f397e52c79ab48b13daa0c7e87769b782b34e39cd330a7291"
+      }
+    },
+    {
+      "id": "mackellar-1878-p868-specialty-2249",
+      "specimen_number": "2249",
+      "previous": {
+        "file": "reference/mackellar-1878-p868-n779.jp2",
+        "box": [
+          1056,
+          2658,
+          1974,
+          3120
+        ],
+        "rotation": 0,
+        "threshold": 193,
+        "component_min_area": 4,
+        "erase": [],
+        "fill_holes": 0,
+        "blur": 0.08,
+        "alphamax": 0.87,
+        "tolerance": 0.18,
+        "height": 1395,
+        "max_ink_dimension": 1710,
+        "y_min": 151,
+        "bearings": [
+          65,
+          65
+        ],
+        "paper_normalization_radius": 9,
+        "frame_threshold": 223,
+        "multitone": {
+          "separation": "native-mask-bands",
+          "thresholds": {
+            "primary": 160,
+            "secondary": 193,
+            "tertiary": 223
+          }
+        }
+      },
+      "corrected": {
+        "file": "reference/mackellar-1878-p868-n779.jp2",
+        "box": [
+          1056,
+          2658,
+          1974,
+          3120
+        ],
+        "rotation": 0,
+        "threshold": 193,
+        "component_min_area": 4,
+        "erase": [
+          [
+            894,
+            0,
+            918,
+            30
+          ]
+        ],
+        "fill_holes": 0,
+        "blur": 0.08,
+        "alphamax": 0.87,
+        "tolerance": 0.18,
+        "height": 1395,
+        "max_ink_dimension": 1710,
+        "y_min": 151,
+        "bearings": [
+          65,
+          65
+        ],
+        "paper_normalization_radius": 9,
+        "frame_threshold": 223,
+        "multitone": {
+          "separation": "native-mask-bands",
+          "thresholds": {
+            "primary": 160,
+            "secondary": 193,
+            "tertiary": 223
+          }
+        }
+      },
+      "reproduced_overlays": {
+        "uniE009": "c1db3dc53acc3e7ec2b5cc7ddb2bdb35991dd6c8fb0fe2934467ff8a198b67ae",
+        "uniE009.primary": "913d780104ce7c6d6c5e8e8a98aa1ed40aecea9b9a03dc195dc62688c75b3224",
+        "uniE009.secondary": "ce1d7b4cd9d85ee2f2e82bd96715346483c325c8e57314c62270a1ef1fc7e183",
+        "uniE009.tertiary": "5f75f19837cd3803060e185afe276181bdb11bd55b8f46374371f8ab22ca15ef"
+      }
+    }
+  ],
+  "reason": "Native pair comparison identified neighboring ink outside the figure’s own engraving. Only these glyphs were retraced."
+}
