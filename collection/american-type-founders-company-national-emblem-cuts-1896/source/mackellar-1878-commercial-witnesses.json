@@ -1,0 +1,128 @@
+{
+  "family": "american-type-founders-company-national-emblem-cuts-1896",
+  "base_directory": "collection/american-type-founders-company-national-emblem-cuts-1896",
+  "base_manifest_sha256": "229cc7fb1bf724a59876286a702b0f281c548f8fe63be6dfc83609640a87f475",
+  "sources": [
+    {
+      "file": "reference/mackellar-1878-p865-n777.jp2",
+      "native_file": "workspace/revival-ledger/chronological/mackellar-1885/rear-cuts-n837-1062/native/1878/n0777.jp2",
+      "title": "MacKellar, Smiths & Jordan, 1878, printed p. 865, nineteenth-century trade cuts",
+      "pixels": [
+        3150,
+        4271
+      ],
+      "printed_page": 865,
+      "archive_leaf": 777,
+      "sha256": "030344edcfd873f7df925783f899b3b25e67ed80fc7e7ee98078414d9d5be07e",
+      "url": "https://archive.org/details/eleventhbookofsp00mack/page/n777/mode/1up",
+      "rights_url": "https://archive.org/details/eleventhbookofsp00mack",
+      "rights": "Original United States printing published in 1878, public domain."
+    },
+    {
+      "file": "reference/mackellar-1885-p865-n963.jp2",
+      "native_file": "workspace/revival-ledger/chronological/mackellar-1885/rear-cuts-n837-1062/native/1885/n0963.jp2",
+      "title": "MacKellar, Smiths & Jordan, 1885, printed p. 865, nineteenth-century trade cuts",
+      "pixels": [
+        2780,
+        3802
+      ],
+      "printed_page": 865,
+      "archive_leaf": 963,
+      "sha256": "663f4754fd0aaf66f346714f76e1a6252fec97086e88875d80b8f3621594a1b6",
+      "url": "https://archive.org/details/cu31924032183760/page/n963/mode/1up",
+      "rights_url": "https://archive.org/details/cu31924032183760",
+      "rights": "Original United States printing published in 1885, public domain."
+    }
+  ],
+  "positions": [
+    {
+      "id": "american-type-founders-company-1896-p772-general-cut-2277-half",
+      "number": 2277,
+      "printed_page": 865,
+      "archive_leaf": 777,
+      "source_year": 1878,
+      "glyph": "uniE016",
+      "codepoint": "E016",
+      "recipe": {
+        "file": "reference/mackellar-1878-p865-n777.jp2",
+        "box": [
+          876,
+          3030,
+          2418,
+          3960
+        ],
+        "rotation": 0,
+        "threshold": 194,
+        "component_min_area": 4,
+        "fill_holes": 0,
+        "blur": 0.08,
+        "alphamax": 0.85,
+        "tolerance": 0.16,
+        "height": 761,
+        "ink_width": 1279,
+        "y_min": 57,
+        "bearings": [
+          40,
+          41
+        ],
+        "advance_width": 1360,
+        "paper_normalization_radius": 9,
+        "erase": [
+          [
+            1392,
+            0,
+            1542,
+            306
+          ],
+          [
+            552,
+            0,
+            888,
+            18
+          ]
+        ],
+        "frame_threshold": 225,
+        "multitone": {
+          "separation": "native-mask-bands",
+          "thresholds": {
+            "primary": 160,
+            "secondary": 194,
+            "tertiary": 225
+          }
+        }
+      },
+      "tonal_layers": [
+        {
+          "glyph": "uniE016.primary",
+          "role": "primary",
+          "opacity": 1
+        },
+        {
+          "glyph": "uniE016.secondary",
+          "role": "secondary",
+          "opacity": 0.55
+        },
+        {
+          "glyph": "uniE016.tertiary",
+          "role": "tertiary",
+          "opacity": 0.25
+        }
+      ],
+      "unchanged_advance": 1360,
+      "source_crop": "workspace/revival-ledger/chronological/mackellar-1885/engraved-stock/rear-specialty-p853-p880/fixed-source-revisions/american-type-founders-company-national-emblem-cuts-1896/p865-2277-native-original.png",
+      "source_crop_sha256": "b277dcca3fabbfa32ab8d4281e8e2e2a679d05da44cc7de5880f56c930419078",
+      "source_file": "workspace/revival-ledger/chronological/mackellar-1885/rear-cuts-n837-1062/native/1878/n0777.jp2",
+      "source_sha256": "030344edcfd873f7df925783f899b3b25e67ed80fc7e7ee98078414d9d5be07e",
+      "current_source": "workspace/revival-ledger/chronological/mackellar-1885/rear-cuts-n837-1062/p865-crops/2277-half.png",
+      "current_source_box": [
+        782,
+        2640,
+        2116,
+        3455
+      ],
+      "alternate_witness": "reference/mackellar-1885-p865-n963.jp2",
+      "installed_art": "collection/american-type-founders-company-national-emblem-cuts-1896/png/multitone/american-type-founders-company-1896-p772-general-cut-2277-half.png",
+      "selected_source_quality": "The large cast renders the face, cloth, rail wheels, vessels and flags in complete tonal lines."
+    }
+  ]
+}
