@@ -1,5 +1,9 @@
 # Changes
 
+## 1.004
+
+- Restore fine ruling and open engraved outlines from the matching Pacific Coast Blue Book Unique Borders. Preserve the earlier catalogue citations and fixed character advances.
+
 ## 1.003
 
 - Restore detail in 6 cuts from the ATF Collective Specimen's illustrated plates. Keep their assigned characters and original catalogue citations.

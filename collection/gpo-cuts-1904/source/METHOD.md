@@ -578,3 +578,5 @@ Selected matching Bruce1828 impressions improve engraving detail. The exact nati
 The compact font outlines for Capitol Nos. 29, 31 and 32 are bound to the current aligned masters. Nos. 29 and 32 use the documented coverage-screen method to preserve faint borders and apparent shading; this screening is a modern font-format interpretation. No. 31 uses ordinary binary reduction. `capitol-font-format-review.json` and `specimens/capitol-format-review.pdf` record the comparisons at 48, 96, 192 and 384 pixels. Full-detail master and SVG drawings, identifiers and advances are preserved.
 
 The ATF impressions retain the earlier cast proportions and advance widths. The revision record preserves both native sources, traced frame measurements and the replaced recipes.
+
+The Pacific Coast Blue Book supplies stronger original impressions of the exact castings. The source records retain both native witnesses, positions, measured outlines and chosen threshold.

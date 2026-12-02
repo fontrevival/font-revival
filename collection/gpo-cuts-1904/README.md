@@ -4,7 +4,7 @@ Historical pictorial cuts, seals, ornamental wordmarks, borders, binding ornamen
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**597 icon(s) · Version 1.003 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**597 icon(s) · Version 1.004 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/GPOCuts1904-Regular.otf) · [TTF](fonts/GPOCuts1904-Regular.ttf) · [WOFF2](web/GPOCuts1904-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -176,6 +176,7 @@ The fonts and editable font source data are available under your choice of the [
 - [ATF Collective Specimen Book, printed p. 734, part 31 PDF page 7](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-31-cuts-and-logotypes-publicdomain.pdf#page=7) — Original United States plate published in 1895/6, public domain. CircuitousRoot scan from the Garland facsimile. The original historical page is retained. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
 - [ATF Collective Specimen Book, printed p. 735, part 31 PDF page 8](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-31-cuts-and-logotypes-publicdomain.pdf#page=8) — Original United States plate published in 1895/6, public domain. CircuitousRoot scan from the Garland facsimile. The original historical page is retained. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
 - [MacKellar, Smiths & Jordan Specimens of Printing Types, 1892, printed p. 490](https://archive.org/details/specimensofprint00mackrich/page/n396/mode/1up) — Original United States printing published in 1892, public domain. [Rights basis](https://archive.org/details/specimensofprint00mackrich).
+- [Pacific Coast Blue Book, 1896, p. 620. Unique Borders.](https://archive.org/details/pacificcoastblue00amerrich/page/n624/mode/1up) — Original United States printing published in 1896, public domain. [Rights basis](https://archive.org/details/pacificcoastblue00amerrich).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and
@@ -201,6 +202,6 @@ SVG and the editable CFF master retain the full outlines. The OTF, TTF and webfo
 
 Download every part and extract them into the same folder.
 
-- [ZIP part 1](downloads/gpo-cuts-1904-web.zip) — 88.9 MB
+- [ZIP part 1](downloads/gpo-cuts-1904-web.zip) — 89.0 MB
 - [ZIP part 2](downloads/gpo-cuts-1904-web-2.zip) — 86.1 MB
 - [ZIP part 3](downloads/gpo-cuts-1904-web-3.zip) — 9.8 MB
