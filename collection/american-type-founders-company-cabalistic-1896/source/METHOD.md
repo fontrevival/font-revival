@@ -1,0 +1,5 @@
+# Cabalistic Series source preparation
+
+The 1896 Collective prints its seven capital-only sizes at 36, 24, 18, 12, 10, 8 and 6 point. The revival selects a single scale, using large impressions wherever possible. The 1897 New York plate gives a sharper 24-point X, 8-point Z and the complete 8-point figure row with its open 4. The standard-width Q now follows William W. Jackson’s signed 1879 patent, confirmed against the crisp 1885 MacKellar showing in ANTIQUATED. The lowest curves in H, R and S come directly from the original, including S’s integral lozenge-like spur. Individual trace windows, source hashes and cap-height registrations are recorded.
+
+The design patent number is 11,162, granted April 15, 1879 to William W. Jackson, assignor to MacKellar, Smiths & Jordan. The 1885 p. 375 catalogue includes the original complete capitals and figures and the patent-date banner. The native patent outline preserves the thin counter stroke and angled projecting tail. The scale and bottom register follow P in the same patent setting. The original digital advance widths and every other outline are retained.

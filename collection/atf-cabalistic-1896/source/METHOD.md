@@ -1,3 +1,0 @@
-# Cabalistic Series source preparation
-
-The 1896 Collective prints its seven capital-only sizes at 36, 24, 18, 12, 10, 8 and 6 point. The revival selects a single scale, using large impressions wherever possible. The 1897 New York plate gives a sharper 24-point X, 8-point Z and the complete 8-point figure row with its open 4. The six-point Q from ANTIQUATED receives two original pixels of ink-spread compensation to restore its counter and tail. The lowest curves in H, R and S come directly from the original, including S’s integral lozenge-like spur. Individual trace windows, source hashes and cap-height registrations are recorded.
