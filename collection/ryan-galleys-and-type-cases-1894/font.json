@@ -4,7 +4,7 @@
   "kind": "icons",
   "name": "Ryan Galleys and Type Cases 1894",
   "style": "Regular",
-  "version": "1.000",
+  "version": "1.002",
   "postscript_name": "RyanGalleysAndTypeCases1894-Regular",
   "year": 1894,
   "designer": "Historical engraver or manufacturer where identified",
@@ -174,6 +174,49 @@
         2398,
         3976
       ]
+    },
+    {
+      "title": "Pacific Coast Blue Book, 1896, p. 58",
+      "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n62/mode/1up",
+      "rights_url": "https://archive.org/details/pacificcoastblue00amerrich",
+      "rights": "Original United States printing published in 1896, public domain.",
+      "file": "reference/pacific-coast-blue-book-1896-n062.jp2",
+      "sha256": "5e0836920946a47923d4e7eb7087bc3c9337c24747aece27ecd70c3c56fe6acb",
+      "archive_leaf": 62,
+      "printed_page": 58,
+      "pixels": [
+        2320,
+        4004
+      ]
+    },
+    {
+      "title": "Pacific Coast Blue Book, 1896, p. 89",
+      "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n93/mode/1up",
+      "rights_url": "https://archive.org/details/pacificcoastblue00amerrich",
+      "rights": "Original United States printing published in 1896, public domain.",
+      "file": "reference/pacific-coast-blue-book-1896-n093.jp2",
+      "sha256": "34506bd2de6d5cbdb41f6ebadbcc4fc5b24a8d17a2d3751729a0277d79f14371",
+      "archive_leaf": 93,
+      "printed_page": 89,
+      "pixels": [
+        2320,
+        4004
+      ],
+      "archive_member": "pacificcoastblue00amerrich_jp2/pacificcoastblue00amerrich_0093.jp2"
+    },
+    {
+      "file": "reference/pacific-coast-blue-book-1896-n31.jp2",
+      "title": "Pacific Coast Blue Book, 1896, p. 27. Jumbo Job Case compartment plan.",
+      "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n31/mode/1up",
+      "rights_url": "https://archive.org/details/pacificcoastblue00amerrich",
+      "rights": "Original United States printing published in 1896, public domain.",
+      "printed_page": 27,
+      "archive_leaf": 31,
+      "sha256": "e0963542e05921d8bcc4f63749c6bb4eb689862ee4952dde1b95a0ce10e01963",
+      "pixels": [
+        2320,
+        4004
+      ]
     }
   ],
   "icons": [
@@ -321,11 +364,11 @@
       "id": "ryan-1894-p403-dearing-lead-distributing-galley",
       "name": "Dearing Lead Distributing Galley",
       "specimen_number": "p. 403",
-      "source_label": "Dearing Lead Distributing Galley",
-      "source_index": 1,
+      "source_label": "Pacific Coast Blue Book, 1896, p. 58, Lead-distributing galley with an engraved scale",
+      "source_index": 10,
       "printed_page": null,
       "pdf_page": null,
-      "source_location": "Printed p. 403, Internet Archive leaf 309",
+      "source_location": "Pacific Coast Blue Book, printed p. 58, archive leaf n62",
       "tags": [
         "printing",
         "printing-equipment",
@@ -350,7 +393,13 @@
           "role": "tertiary",
           "opacity": 0.25
         }
-      ]
+      ],
+      "catalogue_location": {
+        "printed_page": null,
+        "pdf_page": null,
+        "source_index": 1,
+        "source_location": "Printed p. 403, Internet Archive leaf 309"
+      }
     },
     {
       "id": "ryan-1894-p403-foot-lock-up-for-galleys",
@@ -1091,11 +1140,11 @@
       "id": "ryan-1894-p408-elm-city-cutting-punch",
       "name": "Elm City Cutting Punch",
       "specimen_number": "p. 408",
-      "source_label": "Elm City Cutting Punch",
-      "source_index": 5,
+      "source_label": "Pacific Coast Blue Book, 1896, p. 89, Elm City Cutting Punch",
+      "source_index": 11,
       "printed_page": null,
       "pdf_page": null,
-      "source_location": "Printed p. 408, Internet Archive leaf 314",
+      "source_location": "Pacific Coast Blue Book, printed p. 89, archive leaf n93",
       "tags": [
         "printing",
         "printing-equipment",
@@ -1120,7 +1169,13 @@
           "role": "tertiary",
           "opacity": 0.25
         }
-      ]
+      ],
+      "catalogue_location": {
+        "printed_page": null,
+        "pdf_page": null,
+        "source_index": 5,
+        "source_location": "Printed p. 408, Internet Archive leaf 314"
+      }
     },
     {
       "id": "ryan-1894-p409-job-printers-handy-work-bench",
@@ -1196,11 +1251,11 @@
       "id": "ryan-1894-p410-jumbo-job-case",
       "name": "Jumbo Job Case",
       "specimen_number": "p. 410",
-      "source_label": "Jumbo Job Case",
-      "source_index": 7,
+      "source_label": "Jumbo Job Case, Pacific Coast Blue Book, printed p. 27",
+      "source_index": 12,
       "printed_page": null,
       "pdf_page": null,
-      "source_location": "Printed p. 410, Internet Archive leaf 316",
+      "source_location": "Pacific Coast Blue Book, p. 27, IA archive leaf n31",
       "tags": [
         "printing",
         "printing-equipment",
@@ -1225,7 +1280,14 @@
           "role": "tertiary",
           "opacity": 0.25
         }
-      ]
+      ],
+      "catalogue_location": {
+        "source_label": "Jumbo Job Case",
+        "source_index": 7,
+        "printed_page": null,
+        "pdf_page": null,
+        "source_location": "Printed p. 410, Internet Archive leaf 316"
+      }
     },
     {
       "id": "ryan-1894-p410-figure-case",

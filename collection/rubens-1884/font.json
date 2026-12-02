@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "rubens-1884",
+  "name": "Rubens 1884",
+  "style": "Regular",
+  "version": "1.000",
+  "postscript_name": "Rubens1884-Regular",
+  "year": 1884,
+  "designer": "John K. Rogers",
+  "foundry": "Boston Type Foundry",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "license": "MIT OR OFL-1.1",
+  "description": "A sharply condensed display face with near-vertical terminals, angled apertures and long pointed serif strokes.",
+  "sample_text": "PRATE Miners 378",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789&$.,-’'!?",
+  "sources": [
+    {
+      "file": "reference/us-d014964.pdf",
+      "title": "John K. Rogers, US design patent D14,964, April 15, 1884",
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D014964",
+      "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D014964",
+      "rights": "Nineteenth-century United States design patent. Public domain as a federal record and by age.",
+      "sha256": "e389e4fd61224b7031828541ca16fe32f8f2ee654e57b802a2c5bb324011d78a"
+    },
+    {
+      "file": "reference/us-d014964-impression.png",
+      "title": "D14,964, native monochrome impression plate",
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D014964",
+      "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D014964",
+      "rights": "Nineteenth-century United States design patent. Public domain as a federal record and by age.",
+      "sha256": "2e3f6e567e62bf17300a8d1f99d97f145eb337825f4a5ced3bf8defc081c50ff"
+    },
+    {
+      "file": "reference/us-d014964-deskewed.png",
+      "title": "D14,964, registered impression plate",
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D014964",
+      "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D014964",
+      "rights": "Nineteenth-century United States design patent. Public domain as a federal record and by age.",
+      "sha256": "865d7af4d4fe269acfea84ae3cca7046ed1195cd5bc72a5c9d37f84a37fd4688"
+    },
+    {
+      "file": "reference/pacific-1896-p464-leaf468.jp2",
+      "title": "ATF Pacific Coast Blue Book (1896), Rubens, p. 464, archive leaf 468",
+      "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n468/mode/1up",
+      "rights_url": "https://archive.org/details/pacificcoastblue00amerrich/page/n468/mode/1up",
+      "rights": "Nineteenth-century United States publication in the public domain. University of California Libraries copy, digitized by Internet Archive.",
+      "sha256": "fdba46ef91c42d3ccf2f23028f52085184e2049c63ac5def40ea6df771ae9771"
+    },
+    {
+      "file": "reference/pacific-1896-p465-leaf469.jp2",
+      "title": "ATF Pacific Coast Blue Book (1896), Rubens, p. 465, archive leaf 469",
+      "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n469/mode/1up",
+      "rights_url": "https://archive.org/details/pacificcoastblue00amerrich/page/n469/mode/1up",
+      "rights": "Nineteenth-century United States publication in the public domain. University of California Libraries copy, digitized by Internet Archive.",
+      "sha256": "5eb91cc55de46c35657a880f5e69eba0babaf34118a6f25c665dc5365836974f"
+    }
+  ],
+  "observed": "Complete uppercase and lowercase alphabets, ten figures, dollar sign, ampersand and selected punctuation from US design patent D14,964, matched to the original Rubens showings on Pacific pp. 464–465.",
+  "reconstructed": "Digital spacing and modern mappings. A straight apostrophe also addresses the observed raised comma.",
+  "character_set_notes": "Both complete letter cases, all ten figures, and observed source marks.",
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Potrace 1.16",
+      "Pillow",
+      "FontTools"
+    ],
+    "notes": "Original paper skew removed uniformly. The source recipe preserves the shape and registration of each narrow letter."
+  }
+}

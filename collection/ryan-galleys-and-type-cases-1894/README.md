@@ -4,7 +4,7 @@ Galleys, bronzing equipment, quoins, brushes, plate blocks and cases for printer
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**44 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**44 icon(s) · Version 1.002 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/RyanGalleysAndTypeCases1894-Regular.otf) · [TTF](fonts/RyanGalleysAndTypeCases1894-Regular.ttf) · [WOFF2](web/RyanGalleysAndTypeCases1894-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -114,6 +114,9 @@ The fonts and editable font source data are available under your choice of the [
 - [Latest and Standard Faces in Type, printed p. 410](https://archive.org/details/lateststandardfa00ryan/page/n316/mode/1up) — United States edition, 1894, public domain. Library of Congress copy and scan. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
 - [Latest and Standard Faces in Type, printed p. 411](https://archive.org/details/lateststandardfa00ryan/page/n317/mode/1up) — United States edition, 1894, public domain. Library of Congress copy and scan. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
 - [Latest and Standard Faces in Type, printed p. 412](https://archive.org/details/lateststandardfa00ryan/page/n318/mode/1up) — United States edition, 1894, public domain. Library of Congress copy and scan. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
+- [Pacific Coast Blue Book, 1896, p. 58](https://archive.org/details/pacificcoastblue00amerrich/page/n62/mode/1up) — Original United States printing published in 1896, public domain. [Rights basis](https://archive.org/details/pacificcoastblue00amerrich).
+- [Pacific Coast Blue Book, 1896, p. 89](https://archive.org/details/pacificcoastblue00amerrich/page/n93/mode/1up) — Original United States printing published in 1896, public domain. [Rights basis](https://archive.org/details/pacificcoastblue00amerrich).
+- [Pacific Coast Blue Book, 1896, p. 27. Jumbo Job Case compartment plan.](https://archive.org/details/pacificcoastblue00amerrich/page/n31/mode/1up) — Original United States printing published in 1896, public domain. [Rights basis](https://archive.org/details/pacificcoastblue00amerrich).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

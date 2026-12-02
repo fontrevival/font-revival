@@ -4,7 +4,7 @@ Illustrated tools, composing furniture and type cabinets from the Pony equipment
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**33 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**33 icon(s) · Version 1.002 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/PonyTypeCabinetsAndTools1893-Regular.otf) · [TTF](fonts/PonyTypeCabinetsAndTools1893-Regular.ttf) · [WOFF2](web/PonyTypeCabinetsAndTools1893-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -122,6 +122,8 @@ The fonts and editable font source data are available under your choice of the [
 - [Latest and Standard Faces in Type, printed p. 389](https://archive.org/details/lateststandardfa00ryan/page/n295/mode/1up) — United States edition, 1894, public domain. Library of Congress copy and scan. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
 - [Latest and Standard Faces in Type, printed p. 415](https://archive.org/details/lateststandardfa00ryan/page/n321/mode/1up) — United States edition, 1894, public domain. Library of Congress copy and scan. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
 - [Latest and Standard Faces in Type, printed p. 416](https://archive.org/details/lateststandardfa00ryan/page/n322/mode/1up) — United States edition, 1894, public domain. Library of Congress copy and scan. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
+- [Pacific Coast Blue Book, ATF, 1896, p. 8](https://archive.org/details/pacificcoastblue00amerrich/page/n12/mode/1up) — Original United States printing published in 1896, public domain. [Rights basis](https://archive.org/details/pacificcoastblue00amerrich).
+- [Pacific Coast Blue Book, p. 16, Labor-Saving Brass Leaders](https://archive.org/details/pacificcoastblue00amerrich/page/n20/mode/1up) — Original United States catalogue published in 1896, public domain. [Rights basis](https://archive.org/details/pacificcoastblue00amerrich).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

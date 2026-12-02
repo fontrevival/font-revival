@@ -5,3 +5,7 @@ Complete reader captures preserve exact folios, printed article labels and surro
 Matching earlier stock remains linked to one established drawing. Individual tool profiles and separately pictured cabinet models retain their distinct geometry. The monochrome fonts use one solid mask. Three-tone SVGs and transparent PNGs use locally measured gray bands.
 
 The Ryan revisions preserve encoded IDs and advance widths. Exact original scan rectangles and native ink band thresholds are recorded in ryan-1894-revisions.json.
+
+The Pacific bellows shows the same plate after a half-turn. Native crop coordinates isolate the tool from the price lines.
+
+The three pictured lengths form one stock illustration. Page 16 supplies the outline and three ink-density layers. The same drawing appears again on page 154.
