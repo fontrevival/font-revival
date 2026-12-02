@@ -541,25 +541,41 @@ class IconWorkflowTests(unittest.TestCase):
         santa = next(i for i in cuts['icons'] if i['id'] == 'boston-1889-4202')
         self.assertIn('holiday-cuts', [s['id'] for s in revival.icon_navigation(cuts, santa, taxonomy)[1]])
 
-    def test_categories_cover_both_collections_by_subject(self):
+    def test_categories_group_designs_by_subject_across_foundries(self):
+        from icon_foundries import group_icon_plates
+
         taxonomy = json.loads((REPO / 'site/icon-taxonomy.json').read_text())
         categories = taxonomy['categories']
         self.assertEqual(len({c['id'] for c in categories}), len(categories))
+        self.assertEqual(len({c['label'].casefold() for c in categories}), len(categories))
         membership = {c['id']: set() for c in categories}
         icon_categories, ids = {}, set()
-        for family in taxonomy['collections']:
-            m = json.loads((REPO / 'collection' / family / 'font.json').read_text())
+        plates = []
+        for path in (REPO / 'collection').glob('*/font.json'):
+            metadata = json.loads(path.read_text())
+            if metadata.get('kind') == 'icons':
+                plates.append(metadata)
+        foundries, owners = group_icon_plates(plates, REPO)
+        for m in plates:
             for icon in m['icons']:
                 ids.add(icon['id'])
                 matched = revival.icon_navigation(m, icon, taxonomy)[1]
                 self.assertTrue(matched, icon['id'])
                 icon_categories[icon['id']] = {c['id'] for c in matched}
                 for category in matched:
-                    membership[category['id']].add(family.split('-')[0])
+                    membership[category['id']].add(owners[m['id']])
         section_ids = {s['id'] for s in taxonomy['sections']}
+        section_labels = {s['label'].casefold() for s in taxonomy['sections']}
+        # Source headings retain the foundry or book title. These prefixes identify
+        # the historical headings that should only appear in the plate browser.
+        issuer_prefixes = {g['id'].replace('-', ' ') for g in foundries} | {'pony', 'msj', 'marder', 'atf'}
+        issuer_names = {g['name'].casefold().split(',')[0] for g in foundries}
         for category in categories:
             self.assertTrue(membership[category['id']], category['id'])
-            self.assertNotRegex(category['label'], r'Boston|Baltimore')
+            label = category['label'].casefold()
+            self.assertFalse(any(label == name or label.startswith(name + ' ') for name in issuer_names), label)
+            if label in section_labels:
+                self.assertFalse(any(label.startswith(prefix + ' ') for prefix in issuer_prefixes), label)
             for rule in category['selectors']:
                 self.assertLessEqual(set(rule.get('icons', [])), ids)
                 self.assertLessEqual(set(rule.get('sections', [])), section_ids)
@@ -567,6 +583,12 @@ class IconWorkflowTests(unittest.TestCase):
                     'musical-instruments', 'maps-and-diagrams', 'borders-and-frames',
                     'art-initials', 'farming-and-harvest', 'books-and-printing']:
             self.assertLessEqual({'boston', 'baltimore'}, membership[key], key)
+        labels = {c['id']: c['label'] for c in categories}
+        brownie = icon_categories['pony-1893-p353-brownie-01']
+        self.assertLessEqual({'Brownies', 'Wild animals'}, {labels[key] for key in brownie})
+        self.assertEqual(owners['pony-brownies-1893'], 'barnhart')
+        boar = icon_categories['american-type-founders-company-1896-p763-general-cut-3676']
+        self.assertIn('wild-animals', boar)
         self.assertIn('gpo', membership['ships-steamers-and-yachts'])
         self.assertIn('farming-and-harvest', icon_categories['baltimore-1832-p141-125'])
         self.assertIn('dogs', icon_categories['baltimore-1832-p209-357-04'])
