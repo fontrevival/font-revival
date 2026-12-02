@@ -580,3 +580,5 @@ The compact font outlines for Capitol Nos. 29, 31 and 32 are bound to the curren
 The ATF impressions retain the earlier cast proportions and advance widths. The revision record preserves both native sources, traced frame measurements and the replaced recipes.
 
 The Pacific Coast Blue Book supplies stronger original impressions of the exact castings. The source records retain both native witnesses, positions, measured outlines and chosen threshold.
+
+The newspaper-impressions register records paired Philadelphia impressions, native rectangles and registration matrices. The two photographed leaves preserve different densities of ink. Each source crop keeps the separate engraved strokes within the existing advance.

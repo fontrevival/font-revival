@@ -1,5 +1,9 @@
 # Changes
 
+## 1.005
+
+- Refine a schooner engraving using the 1878 and 1885 Philadelphia impressions.
+
 ## 1.004
 
 - Restore fine ruling and open engraved outlines from the matching Pacific Coast Blue Book Unique Borders. Preserve the earlier catalogue citations and fixed character advances.

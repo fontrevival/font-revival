@@ -677,39 +677,40 @@
       }
     },
     "": {
-      "file": "reference/leaf-193.png",
       "box": [
-        1296,
-        3321,
-        1756,
-        3662
+        0,
+        0,
+        441,
+        336
       ],
       "rotation": 0,
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "erase": [],
+      "height": 1344.5865908623473,
+      "y_min": 227.43844212946888,
+      "center_vertical": false,
       "bearings": [
-        64,
-        64
+        47.87535370343956,
+        0
       ],
-      "paper_normalization_radius": 0,
-      "threshold": 155,
-      "frame_threshold": 190,
-      "blur": 0.3,
-      "component_min_area": 3,
+      "blur": 0.24,
+      "threshold": 175,
+      "component_min_area": 4,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Complete native impression, excluding separate catalogue caption. Quarter turn restores the reading orientation where needed. Uniform scaling retains historical proportions; no inferred engraving, hole filling or local paper correction.",
+      "alphamax": 0.88,
+      "tolerance": 0.27,
+      "frame_threshold": 198,
       "multitone": {
         "thresholds": {
-          "primary": 110,
-          "secondary": 155,
-          "tertiary": 190
+          "primary": 97,
+          "secondary": 151,
+          "tertiary": 198
         },
-        "separation": "native-mask-bands",
-        "notes": "Disjoint native-pixel bands interpret ink strength before curve fitting."
-      }
+        "separation": "native-mask-bands"
+      },
+      "file": "reference/mackellar-stock-886-3466.png",
+      "advance_width": 1928,
+      "ink_width": 1814.0670146824975,
+      "center": false
     },
     "": {
       "file": "reference/leaf-193.png",
