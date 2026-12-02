@@ -37,3 +37,7 @@ Zodiac-man panel No. 1101 uses the 1892 MacKellar impression of No. 2596. Its en
 The matched original impressions preserve the cast proportions and advance widths. The revision record identifies the 1878 or 1896 printing used for each trace, the later catalogue witnesses, traced frame measurements and the replaced recipes.
 
 Numbered original impressions are registered alongside the 1896 catalogue witnesses and the previous trace recipes.
+
+The selected original impressions preserve fine engraving in Nos. 2593, 3186, 2590. The paired 1878 and 1885 charts corroborate the complete casts.
+
+The selected original impressions preserve fine engraving in Nos. 2564. The paired 1878 and 1885 charts corroborate the complete casts.

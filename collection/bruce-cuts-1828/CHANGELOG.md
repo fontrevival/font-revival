@@ -1,5 +1,13 @@
 # Changes
 
+## 1.014
+
+- Restore the original engraving in MacKellar Nos. 2564.
+
+## 1.013
+
+- Restore the original engraving in MacKellar Nos. 2593, 3186, 2590.
+
 ## 1.012
 
 - Restore bruce-1828-p245-cut-314 from ATF 1896 p. 763, No. 2590.
