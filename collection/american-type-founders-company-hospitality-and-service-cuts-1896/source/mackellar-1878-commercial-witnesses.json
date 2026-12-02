@@ -1,0 +1,115 @@
+{
+  "family": "american-type-founders-company-hospitality-and-service-cuts-1896",
+  "base_directory": "collection/american-type-founders-company-hospitality-and-service-cuts-1896",
+  "base_manifest_sha256": "34341234b679d273b895e5617b0ee179d2fd8e4d339883e9b8dce664909535fd",
+  "sources": [
+    {
+      "file": "reference/mackellar-1878-p870-n781.jp2",
+      "native_file": "workspace/revival-ledger/chronological/mackellar-1885/rear-cuts-n837-1062/native/1878/n0781.jp2",
+      "title": "MacKellar, Smiths & Jordan, 1878, printed p. 870, nineteenth-century trade cuts",
+      "pixels": [
+        3150,
+        4271
+      ],
+      "printed_page": 870,
+      "archive_leaf": 781,
+      "sha256": "ccfeaa0c2d946d91f37fd870f85fb031746945bea64afaf1f0ec6d3eb40dbfd7",
+      "url": "https://archive.org/details/eleventhbookofsp00mack/page/n781/mode/1up",
+      "rights_url": "https://archive.org/details/eleventhbookofsp00mack",
+      "rights": "Original United States printing published in 1878, public domain."
+    },
+    {
+      "file": "reference/mackellar-1885-p870-n967.jp2",
+      "native_file": "workspace/revival-ledger/chronological/mackellar-1885/rear-cuts-n837-1062/native/1885/n0967.jp2",
+      "title": "MacKellar, Smiths & Jordan, 1885, printed p. 870, nineteenth-century trade cuts",
+      "pixels": [
+        2780,
+        3802
+      ],
+      "printed_page": 870,
+      "archive_leaf": 967,
+      "sha256": "27a52e804ae3d340360119fc79d335640d0711457c6a00b34dc9a9e138d8c015",
+      "url": "https://archive.org/details/cu31924032183760/page/n967/mode/1up",
+      "rights_url": "https://archive.org/details/cu31924032183760",
+      "rights": "Original United States printing published in 1885, public domain."
+    }
+  ],
+  "positions": [
+    {
+      "id": "american-type-founders-company-1896-p764-general-cut-2989",
+      "number": 2989,
+      "printed_page": 870,
+      "archive_leaf": 781,
+      "source_year": 1878,
+      "glyph": "uniE015",
+      "codepoint": "E015",
+      "recipe": {
+        "file": "reference/mackellar-1878-p870-n781.jp2",
+        "box": [
+          1038,
+          1734,
+          1164,
+          2094
+        ],
+        "rotation": 0,
+        "threshold": 190,
+        "component_min_area": 4,
+        "fill_holes": 0,
+        "blur": 0.08,
+        "alphamax": 0.85,
+        "tolerance": 0.16,
+        "height": 823,
+        "ink_width": 353,
+        "y_min": 26,
+        "bearings": [
+          49,
+          40
+        ],
+        "advance_width": 442,
+        "paper_normalization_radius": 9,
+        "erase": [],
+        "frame_threshold": 224,
+        "multitone": {
+          "separation": "native-mask-bands",
+          "thresholds": {
+            "primary": 153,
+            "secondary": 190,
+            "tertiary": 224
+          }
+        }
+      },
+      "tonal_layers": [
+        {
+          "glyph": "uniE015.primary",
+          "role": "primary",
+          "opacity": 1
+        },
+        {
+          "glyph": "uniE015.secondary",
+          "role": "secondary",
+          "opacity": 0.55
+        },
+        {
+          "glyph": "uniE015.tertiary",
+          "role": "tertiary",
+          "opacity": 0.25
+        }
+      ],
+      "unchanged_advance": 442,
+      "source_crop": "workspace/revival-ledger/chronological/mackellar-1885/engraved-stock/rear-specialty-p853-p880/fixed-source-revisions/american-type-founders-company-hospitality-and-service-cuts-1896/p870-2989-native-original.png",
+      "source_crop_sha256": "b067dc30864d90007a18d423be15d96d0422c7ce5e81cb08cb465e1590ecb22e",
+      "source_file": "workspace/revival-ledger/chronological/mackellar-1885/rear-cuts-n837-1062/native/1878/n0781.jp2",
+      "source_sha256": "ccfeaa0c2d946d91f37fd870f85fb031746945bea64afaf1f0ec6d3eb40dbfd7",
+      "current_source": "workspace/revival-ledger/chronological/mackellar-1885/rear-cuts-n837-1062/p870-crops/2989.png",
+      "current_source_box": [
+        977,
+        1543,
+        1082,
+        1846
+      ],
+      "alternate_witness": "reference/mackellar-1885-p870-n967.jp2",
+      "installed_art": "collection/american-type-founders-company-hospitality-and-service-cuts-1896/png/multitone/american-type-founders-company-1896-p764-general-cut-2989.png",
+      "selected_source_quality": "The dark uniform’s long coat, sleeve and button placement remain separately legible."
+    }
+  ]
+}

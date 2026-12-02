@@ -1,3 +1,0 @@
-# German Plain Face No. 412
-
-The 12-point anchor is the ATF Collective p. 563 chart and Nature prose. Closely set n, o, x and y retain the source ink edges at a lower threshold that separates contact on the paper. Same-number Handy p. 348 supplies a directly isolated lowercase j in jene and a matching first capital in In den. The Collective Jedes begins with the same shape. Encode the historical shared I/J without drawing a second letter. Original shapes and rules are retained for long s, round s, lowercase umlauts, ß, normal punctuation and the double hyphen. Source case and numeral lines have independent alignment anchors. Separate optical bodies remain one digital family for this named stock.
