@@ -24,7 +24,7 @@ The individual SVG displays all three tones at their default strengths, with a
 transparent background. Change `height` to resize it; the proportions are retained.
 
 ```html
-<img src="collection/mackellar-mortised-no-2-extensions-1884/svg/atf-1896-p708-extension-1.svg"
+<img src="collection/mackellar-mortised-no-2-extensions-1884/svg/american-type-founders-company-1896-p708-extension-1.svg"
      alt="Straight mortise extension rule" height="96">
 ```
 
@@ -54,7 +54,7 @@ and two strengths of red. Each colour and opacity can be changed independently.
   }
 </style>
 <svg class="revival-cut" role="img" aria-label="Straight mortise extension rule">
-  <use href="collection/mackellar-mortised-no-2-extensions-1884/web/icons.svg#atf-1896-p708-extension-1"></use>
+  <use href="collection/mackellar-mortised-no-2-extensions-1884/web/icons.svg#american-type-founders-company-1896-p708-extension-1"></use>
 </svg>
 ```
 
@@ -76,7 +76,7 @@ the solid artwork; use the SVG examples above for three-tone artwork.
 
 ```html
 <link rel="stylesheet" href="collection/mackellar-mortised-no-2-extensions-1884/web/icons.css">
-<span class="fr-icon fr-atf-1896-p708-extension-1" aria-hidden="true"
+<span class="fr-icon fr-american-type-founders-company-1896-p708-extension-1" aria-hidden="true"
       style="font-size:96px;color:#a5422c"></span>
 <span>Straight mortise extension rule</span>
 ```
