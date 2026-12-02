@@ -9,3 +9,7 @@ The ATF impressions retain the earlier cast proportions and advance widths. The 
 The matched original impressions preserve the cast proportions and advance widths. The revision record identifies the 1878 or 1896 printing used for each trace, the later catalogue witnesses, traced frame measurements and the replaced recipes.
 
 Numbered original impressions are registered alongside the 1896 catalogue witnesses and the previous trace recipes.
+
+The newspaper-impressions register records paired Philadelphia impressions, native rectangles and registration matrices. The two photographed leaves preserve different densities of ink. Each source crop keeps the separate engraved strokes within the existing advance.
+
+Original MacKellar impressions of No. 3353 on p. 874 supply finer engraving. The comparison inventory records the paired 1878 and 1885 witnesses and the selected traces.

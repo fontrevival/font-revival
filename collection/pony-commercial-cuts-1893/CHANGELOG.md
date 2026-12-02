@@ -1,5 +1,13 @@
 # Changes
 
+## 1.006
+
+- Restore the engraved detail from the original MacKellar impressions of No. 3353 on p. 874.
+
+## 1.005
+
+- Refine 2 newspaper engravings using the 1878 and 1885 Philadelphia impressions.
+
 ## 1.004
 
 - Restore pony-1893-p395-cut-b71 from MacKellar, Smiths & Jordan, Eleventh Book of Specimens, 1878, printed p. 905, No. 3452.

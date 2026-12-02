@@ -1,0 +1,3 @@
+# Marder Body Logotypes 1889
+
+Printed p. 16 gives a diagram of the assembled case and separately enumerates its seventy-five new sorts. The revival traces the actual numbered impressions. It retains the low and high double quotation marks, Mr. and Mrs., independent letter combinations and complete word sorts. The font’s private use assignments follow original stock numbering. The original body row positions determine scale and baseline. Slightly spread ink on the black impression is compensated by one native pixel. Each box and source page is retained. The ordinary letters and spacing furniture in the diagram do not belong to its numbered logotype set.

@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "id": "roundhead-1883",
+  "name": "Roundhead 1883",
+  "style": "Regular",
+  "postscript_name": "Roundhead1883-Regular",
+  "version": "1.000",
+  "year": 1883,
+  "designer": "William W. Jackson",
+  "foundry": "MacKellar, Smiths & Jordan, Philadelphia",
+  "description": "William W. Jackson’s condensed display face with rounded crowns, descending capitals and ranging figures.",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "sample_text": "Homogeneous Noblemen & Pyrotechnical Displays",
+  "observed": "The 1885 commercial plate supplies the type as sold and the best large impressions. The 1883 signed design patent preserves the complete Latin alphabets. Ranging figures, comma, hyphen and the decorative word and are original MacKellar sorts.",
+  "reconstructed": "Digital scales, baseline alignment and advance spacing. The original separately cast illustrated word and is accessible on the ampersand key.",
+  "character_style": "mixed-case",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789,-&",
+  "character_set_notes": "A–Z, a–z, all ten figures, comma, hyphen and the original illustrated word and at U+0026.",
+  "sources": [
+    {
+      "title": "MacKellar, Smiths & Jordan, Eleventh Book of Specimens, 1885, p. 312, Cornell copy",
+      "file": "reference/mackellar-1885-p312-n387.jp2",
+      "url": "https://archive.org/details/cu31924032183760/page/n387/mode/1up",
+      "rights_url": "https://archive.org/metadata/cu31924032183760",
+      "sha256": "0449cc1890eef30231e8a36145ca2c5b05d3b1cad7602c7ba3f5a8d8ffdff10d",
+      "rights": "Original United States material published in 1883 or 1885, public domain by age.",
+      "printed_page": 312,
+      "archive_leaf": 387,
+      "native_dimensions": [
+        2780,
+        3802
+      ]
+    },
+    {
+      "title": "William W. Jackson, US Design Patent 14,255, sheet 1, September 4, 1883",
+      "file": "reference/us-design-patent-D14255-sheet-1.png",
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D014255",
+      "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D014255",
+      "sha256": "519c5f87d87eeca2996f3b47a7d62ba4d6ba3542fefa05ea62b338c61808f64f",
+      "rights": "Original United States material published in 1883 or 1885, public domain by age.",
+      "native_dimensions": [
+        2320,
+        3408
+      ],
+      "extraction": "First unmodified embedded native sheet extracted with pdfimages -png."
+    },
+    {
+      "title": "US Design Patent 14,255, signed grant and letter-press description, complete PDF",
+      "file": "reference/us-design-patent-D14255.pdf",
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D014255",
+      "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D014255",
+      "sha256": "47504655958f8988bc3b248e72ced939c7b87e1fbf5636f4e4493486160a6366",
+      "rights": "Original United States material published in 1883 or 1885, public domain by age."
+    }
+  ],
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Pillow",
+      "Potrace 1.16",
+      "fontTools"
+    ],
+    "notes": "One scalable family from the original commercial cuts and exact engraved patent witnesses."
+  }
+}

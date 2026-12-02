@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "marder-roman-no-17-1889",
+  "name": "Marder Roman No. 17 1889",
+  "version": "1.000",
+  "postscript_name": "MarderRomanNo171889-Regular",
+  "style": "Regular",
+  "year": 1889,
+  "designer": "Uncredited in the original foundry catalogue",
+  "foundry": "Marder, Luse & Co., Chicago",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "description": "A compact book Roman sold in several original bodies by the Chicago Type Foundry.",
+  "observed": "The Bourgeois specimen on p. 17 prints the full capital and figure lines. The lowercase and punctuation are taken from its upright prose and verse. The clearer zero is from the adjacent Long Primer Roman No. 17.",
+  "reconstructed": "Digital alignment, spacing and separation of four ink contacts in the original capital chart.",
+  "character_style": "mixed-case",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789,.;:!—-’'",
+  "sample_text": "Book of nature! Pictured volume!",
+  "character_set_notes": "A–Z, a–z, ten lining figures and witnessed punctuation. The catalogue names this cut Roman No. 17.",
+  "sources": [
+    {
+      "title": "Marder, Luse & Co. (1889), Bourgeois Roman No. 17, printed p. 17",
+      "printed_page": 17,
+      "pdf_page": 23,
+      "file": "reference/marder-roman-no17-p17-pdf23-bourgeois.png",
+      "sha256": "bf194079e4965a1c2a1f1e744e18cb4f605be0012ba6b213d46119723ae38734",
+      "native_dimensions": [
+        4968,
+        6814
+      ],
+      "url": "https://babel.hathitrust.org/cgi/pt?id=nyp.33433000824080&seq=23",
+      "rights_url": "https://babel.hathitrust.org/cgi/pt?id=nyp.33433000824080",
+      "rights": "Original Chicago catalogue published March 1889. Public domain by age. New York Public Library copy.",
+      "extraction": "Unmodified embedded raster extracted with pdfimages."
+    },
+    {
+      "title": "Marder, Luse & Co. (1889), Long Primer Roman No. 17, printed p. 18",
+      "printed_page": 18,
+      "pdf_page": 24,
+      "file": "reference/marder-roman-no17-p18-pdf24-long-primer.png",
+      "sha256": "5909bc8f8d108a2b4fb348d6fb75712ef99e07a3f884238cef90c4e24830e7e7",
+      "native_dimensions": [
+        4968,
+        6814
+      ],
+      "url": "https://babel.hathitrust.org/cgi/pt?id=nyp.33433000824080&seq=24",
+      "rights_url": "https://babel.hathitrust.org/cgi/pt?id=nyp.33433000824080",
+      "rights": "Original Chicago catalogue published March 1889. Public domain by age. New York Public Library copy.",
+      "extraction": "Unmodified embedded raster extracted with pdfimages."
+    }
+  ],
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Pillow",
+      "Potrace 1.16",
+      "fontTools"
+    ],
+    "notes": "The original Bourgeois body is the selected representative of the named Roman No. 17."
+  }
+}

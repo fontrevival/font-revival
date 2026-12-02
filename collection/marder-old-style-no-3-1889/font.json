@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "marder-old-style-no-3-1889",
+  "name": "Marder Old Style No. 3 1889",
+  "version": "1.000",
+  "postscript_name": "MarderOldStyleNo31889-Regular",
+  "style": "Regular",
+  "year": 1889,
+  "designer": "Uncredited in the original foundry catalogue",
+  "foundry": "Marder, Luse & Co., Chicago",
+  "description": "Marder, Luse & Co.’s book old style with brisk bracketed serifs, long Q and ranging figures.",
+  "observed": "The original Pica records a complete separate capital and figure line and all but one lowercase letter in the prose. Long Primer Old Style No. 3 supplies original lowercase j in objects.",
+  "reconstructed": "Digital alignment, proportional spacing and adjustment between the two original matching optical bodies. A straight apostrophe key maps to the curved printed glyph.",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "character_style": "mixed-case",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789,.;’'",
+  "sample_text": "Pick and click. Go the types in the stick.",
+  "character_set_notes": "A–Z, a–z, 0–9, period, comma, semicolon and apostrophe. The figures retain their original ranging heights.",
+  "sources": [
+    {
+      "title": "Marder, Luse & Co. (1889), Pica Old Style No. 3, printed p. 26",
+      "printed_page": 26,
+      "pdf_page": 32,
+      "file": "reference/marder-old-style-p26-pdf32-pica.png",
+      "sha256": "1a5abe20977c81d38380d98cd145296d84a8e4322d1a556211eabda2231dd36c",
+      "native_dimensions": [
+        4968,
+        6814
+      ],
+      "url": "https://babel.hathitrust.org/cgi/pt?id=nyp.33433000824080&seq=32",
+      "rights_url": "https://babel.hathitrust.org/cgi/pt?id=nyp.33433000824080",
+      "rights": "Original United States catalogue published March 1889, public domain by age. New York Public Library copy.",
+      "extraction": "Unmodified embedded native raster extracted with pdfimages."
+    },
+    {
+      "title": "Marder, Luse & Co. (1889), Long Primer Old Style No. 3, printed p. 24",
+      "printed_page": 24,
+      "pdf_page": 30,
+      "file": "reference/marder-old-style-p24-pdf30-long-primer.png",
+      "sha256": "db2836aa7a3b3003201b363f3a55080f146de1b9367a1647c7399cb2c3a5e50e",
+      "native_dimensions": [
+        4968,
+        6814
+      ],
+      "url": "https://babel.hathitrust.org/cgi/pt?id=nyp.33433000824080&seq=30",
+      "rights_url": "https://babel.hathitrust.org/cgi/pt?id=nyp.33433000824080",
+      "rights": "Original United States catalogue published March 1889, public domain by age. New York Public Library copy.",
+      "extraction": "Unmodified embedded native raster extracted with pdfimages."
+    }
+  ],
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Pillow",
+      "Potrace 1.16",
+      "fontTools"
+    ],
+    "notes": "A single Old Style No. 3 revival compiled from coherent foundry specimens."
+  }
+}
