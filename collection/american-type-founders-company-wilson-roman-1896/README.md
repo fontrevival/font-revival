@@ -1,17 +1,17 @@
-# ATF Wilson Roman 1896
+# American Type Founders Company Wilson Roman 1896
 
 Boston's Wilson book Roman with broad hairline serifs, strongly contrasted capital strokes and lining figures.
 
-![ATF Wilson Roman 1896 specimen](specimens/preview.png)
+![American Type Founders Company Wilson Roman 1896 specimen](specimens/preview.png)
 
 **1896 · Regular · Version 1.000 · 66 characters · MIT or SIL OFL 1.1**
 
-[OTF](fonts/ATFWilsonRoman1896-Regular.otf) · [TTF](fonts/ATFWilsonRoman1896-Regular.ttf) · [WOFF2](web/ATFWilsonRoman1896-Regular.woff2) · [PDF specimen](specimens/specimen.pdf) · [Changes](CHANGELOG.md)
+[OTF](fonts/AmericanTypeFoundersCompanyWilsonRoman1896-Regular.otf) · [TTF](fonts/AmericanTypeFoundersCompanyWilsonRoman1896-Regular.ttf) · [WOFF2](web/AmericanTypeFoundersCompanyWilsonRoman1896-Regular.woff2) · [PDF specimen](specimens/specimen.pdf) · [Changes](CHANGELOG.md)
 
 ## Use
 
 Install either desktop format. For websites, copy `web/`, include `font.css`,
-and use `font-family: "ATF Wilson Roman 1896"`. Designed for display sizes.
+and use `font-family: "American Type Founders Company Wilson Roman 1896"`. Designed for display sizes.
 
 ## Design
 
@@ -38,10 +38,10 @@ Copyright (c) 2026 Harold Lehmann. The fonts and editable font source data are a
 From the repository root:
 
 ```sh
-python scripts/fontrevival.py build atf-wilson-roman-1896
-python scripts/fontrevival.py check atf-wilson-roman-1896
+python scripts/fontrevival.py build american-type-founders-company-wilson-roman-1896
+python scripts/fontrevival.py check american-type-founders-company-wilson-roman-1896
 ```
 
 Edit `source/font.ttx` or export an individual glyph with
-`python scripts/fontrevival.py glyph atf-wilson-roman-1896 j`.
+`python scripts/fontrevival.py glyph american-type-founders-company-wilson-roman-1896 j`.
 Follow the shared [revival workflow](../../docs/WORKFLOW.md) for additions and revisions.
