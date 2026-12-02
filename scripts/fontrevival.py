@@ -100,7 +100,7 @@ def families(slug=None):
     return paths
 
 
-def metadata(path):
+def metadata(path, *, source_exists=Path.is_file):
     m = json.loads((path / "font.json").read_text())
     for key in ("id", "name", "style", "version", "description", "designer", "foundry", "sample_text"):
         if not isinstance(m.get(key), str) or not m[key].strip() or "TODO" in m[key]:
@@ -132,7 +132,7 @@ def metadata(path):
                 raise ValueError("Source links must use HTTPS.")
         if source.get("file"):
             ref = path / source["file"]
-            if not ref.resolve().is_relative_to((path / "reference").resolve()) or not ref.is_file():
+            if not ref.resolve().is_relative_to((path / "reference").resolve()) or not source_exists(ref):
                 raise ValueError(f"Missing reference or invalid reference path: {ref}")
     for key in ("observed", "reconstructed"):
         if not m.get(key) or "TODO" in m[key]:
@@ -142,7 +142,7 @@ def metadata(path):
     if m.get("kind", "typeface") not in ("typeface", "icons"):
         raise ValueError("font.json kind must be typeface or icons.")
     if m.get("kind") == "icons":
-        validate_icon_metadata(path, m)
+        validate_icon_metadata(path, m, source_exists=source_exists)
     if "character_set" in m:
         characters = m["character_set"]
         if (m.get("kind") == "icons" or not isinstance(characters, str)
@@ -165,7 +165,7 @@ def validate_text_coverage(m, cmap):
         raise ValueError("missing printable Basic Latin characters.")
 
 
-def validate_icon_metadata(path, m):
+def validate_icon_metadata(path, m, *, source_exists=Path.is_file):
     icons = m.get("icons")
     if not isinstance(icons, list) or not icons:
         raise ValueError("Icon collections need a nonempty icons list.")
@@ -240,14 +240,18 @@ def validate_icon_metadata(path, m):
             if not isinstance(entry.get("multitone"), dict):
                 raise ValueError("Three-tone layers need a documented tonal recipe.")
         ref = path / entry["file"]
-        if not ref.resolve().is_relative_to((path / "reference").resolve()) or not ref.is_file():
+        if not ref.resolve().is_relative_to((path / "reference").resolve()) or not source_exists(ref):
             raise ValueError("Icon crop must use a local reference file.")
-        with Image.open(ref) as im:
-            box = entry.get("box", [])
-            if (len(box) != 4 or any(type(v) is not int for v in box)
-                    or not 0 <= box[0] < box[2] <= im.width
-                    or not 0 <= box[1] < box[3] <= im.height):
-                raise ValueError("Icon crop lies outside its reference image.")
+        box = entry.get("box", [])
+        if (not isinstance(box, list) or len(box) != 4 or any(type(v) is not int for v in box)
+                or not 0 <= box[0] < box[2] or not 0 <= box[1] < box[3]):
+            raise ValueError("Icon crop lies outside its reference image.")
+        # Sparse catalogue checks use the committed file list. Package checks
+        # have the scan itself and verify the crop against its native dimensions.
+        if ref.is_file():
+            with Image.open(ref) as im:
+                if box[2] > im.width or box[3] > im.height:
+                    raise ValueError("Icon crop lies outside its reference image.")
 
 
 def normalize(font, m):
@@ -1481,7 +1485,8 @@ def verify_reusable_icon_artwork(path, m):
     if m.get('kind') != 'icons' or m.get('font_export_glyphs') != 'encoded':
         raise ValueError('Artwork reuse requires an encoded-only icon family.')
     catalog = json.loads((ROOT / 'icons.json').read_text())
-    previous = next((entry for entry in catalog['collections'] if entry['id'] == m['id']), {})
+    plates = catalog.get('plates', catalog['collections'])
+    previous = next((entry for entry in plates if entry['id'] == m['id']), {})
     baseline = {key: value for key, value in previous.items()
                 if key not in ('version', 'characters', 'glyphs', 'web_bundle_parts')}
     if baseline != {key: value for key, value in m.items() if key != 'version'}:
@@ -1700,12 +1705,18 @@ def catalog_outputs():
     return dict(iter_catalog_outputs())
 
 
-def iter_catalog_outputs():
+def text_source_coverage(metadata):
+    rows = ''.join(f'<dt>{label}</dt><dd>{html.escape(metadata[key])}</dd>' for key, label in
+                   (('observed', 'Observed in specimens'), ('reconstructed', 'Reconstructed forms')))
+    return f'<details class="type-source-coverage"><summary>Historical source coverage</summary><dl>{rows}</dl></details>'
+
+
+def iter_catalog_outputs(*, source_exists=Path.is_file):
     """Render the catalog one output at a time without modifying the collection."""
     entries, icon_collections = [], []
     cards, styles = [], []
     for path in families():
-        m = metadata(path)
+        m = metadata(path, source_exists=source_exists)
         with TTFont(path / "fonts" / f'{m["postscript_name"]}.otf') as font:
             m = m | {"characters": len(font.getBestCmap()), "glyphs": len(font.getGlyphOrder())}
             if m.get("kind") == "icons":
@@ -1734,6 +1745,7 @@ def iter_catalog_outputs():
   <p class="description">{e["description"]}</p>
   <div class="type-sample"{sample_direction} style="font-family:'{m["id"]}',serif" data-default="{e["sample_text"]}">{e["sample_text"]}</div>
   <p class="coverage">{m["characters"]} characters{ ' · Capitals only' if m.get('character_style') == 'capitals-only' else ''} · Regular · v{e["version"]}</p>
+  {text_source_coverage(m)}
   <div class="downloads">{links}<a href="{base}/specimens/specimen.pdf">Specimen PDF ↗</a><a href="https://github.com/fontrevival/font-revival/tree/main/{base}">Sources ↗</a></div>
 </article>''')
     catalog = json.dumps({"schema_version": 1, "families": entries}, indent=2, ensure_ascii=False) + "\n"
@@ -1770,10 +1782,11 @@ def icon_specimen_sections(m, record, taxonomy):
 
 def icon_navigation(m, record, taxonomy):
     """Match subjects across collections without changing source records or IDs."""
-    kind = taxonomy['collections'].get(m['id'], {}).get('type', 'cuts')
+    tags = set(record['tags'])
+    default_kind = 'initials' if 'ornamental initial' in tags else 'type-sorts' if 'historic type sort' in tags else 'cuts'
+    kind = taxonomy['collections'].get(m['id'], {}).get('type', default_kind)
     sections = icon_specimen_sections(m, record, taxonomy)
     section_ids = {s['id'] for s in sections}
-    tags = set(record['tags'])
     def matches(rule):
         return (('types' not in rule or kind in rule['types'])
                 and ('sections' not in rule or section_ids.intersection(rule['sections']))
@@ -1823,7 +1836,43 @@ def icon_font_span(m, record):
             f'&#x{record["codepoint"]};</span>')
 
 
-def icon_detail(m, r, sections):
+def foundry_filter_url(foundry, plate=None, prefix=''):
+    query = f'collection={foundry}'
+    if plate:
+        query += f'&amp;plate={plate}'
+    return f'{prefix}icons.html?{query}#collection'
+
+
+def foundry_download_links(foundry):
+    downloads = foundry['downloads']
+    parts = downloads['parts']
+    archives = []
+    for number, part in enumerate(parts, 1):
+        label = 'Foundry collection ZIP' if len(parts) == 1 else f'Foundry ZIP {number} of {len(parts)}'
+        archives.append(f'<a href="{part["url"]}">{label}</a>')
+    archives.append(f'<a href="{downloads["manifest"]}">Archive manifest</a>')
+    return ' '.join(archives)
+
+
+def foundry_directory(collections, plate_labels):
+    cards = []
+    for foundry in collections:
+        key = foundry['id']
+        members = foundry['plates']
+        count = foundry['icon_count']
+        noun = 'icon' if count == 1 else 'icons'
+        plates = ''.join(f'<li><a href="{foundry_filter_url(key, member)}">'
+                          f'{html.escape(plate_labels[member])}</a></li>' for member in members)
+        cards.append(f'''<article class="foundry-card" id="foundry-{key}">
+  <h3>{html.escape(foundry['name'])}</h3>
+  <p>{html.escape(foundry['description'])}</p>
+  <div class="foundry-links"><a href="{foundry_filter_url(key)}">Browse {count:,} {noun}</a>{foundry_download_links(foundry)}</div>
+  <details><summary>{len(members)} {'plate' if len(members) == 1 else 'plates'}</summary><ul>{plates}</ul></details>
+</article>''')
+    return '\n'.join(cards)
+
+
+def icon_detail(m, r, sections, foundry=None):
     base = f'../collection/{m["id"]}'
     title = html.escape(r['name'], quote=True)
     examples = icon_html_examples(r, f'collection/{m["id"]}')
@@ -1837,13 +1886,16 @@ def icon_detail(m, r, sections):
     image_title = 'Three-tone image' if r['tones'] else 'Monochrome image'
     image_description = ('This displays all three tones with a transparent background.' if r['tones'] else 'This displays the monochrome artwork with a transparent background.')
     delivery_note = (f'  <p>{html.escape(m["font_delivery_note"])}</p>\n' if m.get('font_delivery_note') else '')
-    source_page = (f'  <p>{html.escape(r["source_location"])}.</p>\n' if r['pdf_page'] is None else
-                   f'  <p>Specimen PDF page {r["pdf_page"]} (unnumbered leaf).</p>\n'
-                   if r['printed_page'] is None else '')
-    if r.get('source_label'):
-        source = m['sources'][r['source_index']]
-        source_page += (f'  <p class="source-citation"><a href="{html.escape(source["url"], quote=True)}">'
-                        f'{html.escape(r["source_label"])}</a></p>\n')
+    source = m['sources'][r['source_index']]
+    source_label = r.get('source_label', source['title'])
+    source_page = ''
+    if r['pdf_page'] is None:
+        if r['source_location'].rstrip('.') != source_label.rstrip('.'):
+            source_page = f'  <p>{html.escape(r["source_location"])}.</p>\n'
+    elif r['printed_page'] is None:
+        source_page = f'  <p>Specimen PDF page {r["pdf_page"]} (unnumbered leaf).</p>\n'
+    source_page += (f'  <p class="source-citation"><a href="{html.escape(source["url"], quote=True)}">'
+                    f'{html.escape(source_label)}</a></p>\n')
     if earlier := r.get('catalogue_location'):
         witness = m['sources'][earlier['source_index']]
         source_page += (f'  <p class="source-citation">Earlier catalogue impression · '
@@ -1857,8 +1909,16 @@ def icon_detail(m, r, sections):
         bundle_instruction = ('Download every part: ' + bundle_links + '. Extract all parts into the same folder, then place the '
                               '<code>collection</code> folder beside your HTML file. Together the parts include all SVGs, PNGs, '
                               'fonts, CSS, instructions and license notices. Keep the subfolders together for these examples.')
+    collection_links = ''
+    foundry_downloads = ''
+    if foundry:
+        browse = foundry_filter_url(foundry['id'], prefix='../')
+        plate = foundry_filter_url(foundry['id'], m['id'], '../')
+        collection_links = (f'<a href="{browse}">{html.escape(foundry["name"])}</a>'
+                            f'<a href="{plate}">{html.escape(m["name"])}</a>')
+        foundry_downloads = f'  <div class="foundry-links foundry-downloads">{foundry_download_links(foundry)}</div>\n'
     return f'''<article class="icon-card" id="{r['id']}">
-  <p class="card-meta"><a href="../icons.html?collection={m['id']}#collection">{html.escape(m['name'])}</a><span>No. {html.escape(r['specimen_number'])}</span></p>
+  <p class="card-meta icon-location">{collection_links}<span>No. {html.escape(r['specimen_number'])}</span></p>
   <h1>{title}</h1>
   <ul class="tags" aria-label="Themes and search terms">{tags}</ul>
   <div class="section-links">{section_links}</div>
@@ -1872,7 +1932,7 @@ def icon_detail(m, r, sections):
     <figure><div class="art" role="img" aria-label="{title}">{icon_font_span(m, r)}</div><figcaption>Monochrome icon font</figcaption></figure>
   </div>
 {delivery_note}  <div class="downloads">{bundle_links}{tone_links}<a download href="{base}/svg/{r['id']}.svg">Monochrome SVG</a><a download href="{base}/web/{r.get("_sprite_file", "icons.svg")}">Monochrome sprite</a>{links}<a href="{base}/specimens/specimen.pdf">Comparison PDF</a><a href="{base}/font.json">Source record</a></div>
-  <details><summary>Use this icon in HTML</summary>
+{foundry_downloads}  <details><summary>Use this icon in HTML</summary>
     <p>{bundle_instruction}</p>
     <h3>{image_title}</h3>
     <p>{image_description} Set the height; the width follows the original proportions.</p>
@@ -1895,8 +1955,13 @@ def icon_catalog_outputs(collections, brand_styles=()):
 
 
 def iter_icon_catalog_outputs(collections, brand_styles=(), *, load_artwork=False):
+    from icon_foundries import README_START, group_icon_plates, readme_foundry_index
+
     taxonomy = json.loads((ROOT / 'site/icon-taxonomy.json').read_text())
     layouts = json.loads((ROOT / 'site/icon-layout.json').read_text())['icons']
+    foundries, owner_by_plate = group_icon_plates((m | {'icons': records} for m, records in collections), ROOT)
+    foundry_by_id = {f['id']: f for f in foundries}
+    plate_labels = {m['id']: m['name'] for m, _ in collections}
     yield from icon_browse_fonts(collections).items()
     tiles, icons, seen = [], [], set()
     sections_used = {}
@@ -1904,6 +1969,8 @@ def iter_icon_catalog_outputs(collections, brand_styles=(), *, load_artwork=Fals
     detail_template = detail_template.replace('@@SITE_HEADER@@', site_header('icons', '../'))
     shared_css = (ROOT / 'site/shared.css').read_text()
     for m, records in collections:
+        owner = owner_by_plate[m['id']]
+        foundry = foundry_by_id[owner]
         if load_artwork:
             path = ROOT / 'collection' / m['id']
             with TTFont(path / 'fonts' / (m['postscript_name'] + '.otf')) as font:
@@ -1925,19 +1992,19 @@ def iter_icon_catalog_outputs(collections, brand_styles=(), *, load_artwork=Fals
                                        'png': f'{base}/png/multitone/{r["id"]}.png',
                                        'sprite': f'{base}/web/{r.get("_tone_sprite_file", "icons-multitone.svg")}#{r["id"]}'}
             detail_path = f'icons/{r["id"]}.html'
-            icons.append(public | {'collection': m['id'], 'type': category, 'sections': [s['id'] for s in sections],
+            icons.append(public | {'collection': owner, 'plate': m['id'], 'type': category, 'sections': [s['id'] for s in sections],
                                   'page': detail_path, 'svg': f'{base}/svg/{r["id"]}.svg',
                                   'sprite': f'{base}/web/{r.get("_sprite_file", "icons.svg")}#{r["id"]}', 'css_class': f'fr-icon fr-{r["id"]}',
                                   'source': m['sources'][r['source_index']]})
             title = html.escape(r['name'], quote=True)
-            search = html.escape(' '.join([r['name'], *r['tags'], m['name'], taxonomy['types'][category],
+            search = html.escape(' '.join([r['name'], *r['tags'], m['name'], m['foundry'], foundry['name'], taxonomy['types'][category],
                                           *[s['label'] for s in sections],
                                           *[s['historical_heading'] for s in icon_specimen_sections(m, r, taxonomy)]]), quote=True)
             section_ids = ' '.join(s['id'] for s in sections)
-            tiles.append(f'<a class="icon-tile" href="{detail_path}" aria-label="{title}" data-id="{r["id"]}" data-search="{search}" data-collection="{m["id"]}" data-type="{category}" data-section="{section_ids}"{ " hidden" if len(icons) > 96 else ""}>{icon_font_span(m, r)}<span class="tile-name" aria-hidden="true">{title}</span></a>')
+            tiles.append(f'<a class="icon-tile" href="{detail_path}" aria-label="{title}" data-id="{r["id"]}" data-search="{search}" data-collection="{owner}" data-plate="{m["id"]}" data-type="{category}" data-section="{section_ids}"{ " hidden" if len(icons) > 96 else ""}>{icon_font_span(m, r)}<span class="tile-name" aria-hidden="true">{title}</span></a>')
             detail = detail_template
             for token, replacement in {'@@TITLE@@': title, '@@DESCRIPTION@@': f'{title}: three-tone and monochrome SVGs, icon fonts and HTML examples.',
-                                       '@@ICON_DETAIL@@': icon_detail(m, r, sections),
+                                       '@@ICON_DETAIL@@': icon_detail(m, r, sections, foundry),
                                        '@@SITE_CSS@@': shared_css.replace('url("collection/', 'url("../collection/'),
                                        '@@BRAND_FONTS@@': '\n'.join(brand_styles).replace('url("collection/', 'url("../collection/')}.items():
                 detail = detail.replace(token, replacement)
@@ -1946,26 +2013,35 @@ def iter_icon_catalog_outputs(collections, brand_styles=(), *, load_artwork=Fals
         labels = []
         for key, label in items:
             count = sum(key in i['sections'] if group == 'section' else i[group] == key for i in icons)
-            labels.append(f'<label class="filter-option"><input type="checkbox" name="{group}" value="{key}"><span>{html.escape(label)}</span><small aria-hidden="true">{count:,}</small></label>')
+            owner = f' data-owner="{owner_by_plate[key]}"' if group == 'plate' else ''
+            labels.append(f'<label class="filter-option"{owner}><input type="checkbox" name="{group}" value="{key}"><span>{html.escape(label)}</span><small aria-hidden="true">{count:,}</small></label>')
         return '\n'.join(labels)
     type_options = options('type', [(k, v) for k, v in taxonomy['types'].items() if any(i['type'] == k for i in icons)])
-    collection_options = options('collection', [(m['id'], m['name']) for m, _ in collections])
+    collection_options = options('collection', [(f['id'], f['name']) for f in foundries])
+    plate_options = options('plate', sorted(plate_labels.items(), key=lambda plate: plate[1].casefold()))
     section_options = options('section', [(s['id'], s['label']) for s in sorted(sections_used.values(), key=lambda s: s['label'].lower())])
     filters = f'''<fieldset><legend>Type</legend><div class="filter-options">{type_options}</div></fieldset>
-<details open><summary>Collection</summary><fieldset><legend class="sr-only">Collection</legend><div class="filter-options">{collection_options}</div></fieldset></details>
-<details><summary>Categories</summary><label class="sr-only" for="section-search">Find a category</label><input class="section-search" id="section-search" type="search" placeholder="Find a category" autocomplete="off"><fieldset><legend class="sr-only">Categories</legend><div class="filter-options section-options">{section_options}</div></fieldset></details>'''
+<details open data-label="Foundries"><summary>Foundries</summary><fieldset><legend class="sr-only">Foundries</legend><div class="filter-options">{collection_options}</div></fieldset></details>
+<details id="plate-filters" data-label="Specimen plates" hidden><summary>Specimen plates</summary><fieldset><legend class="sr-only">Specimen plates</legend><div class="filter-options section-options">{plate_options}</div></fieldset></details>
+<details data-label="Categories"><summary>Categories</summary><label class="sr-only" for="section-search">Find a category</label><input class="section-search" id="section-search" type="search" placeholder="Find a category" autocomplete="off"><fieldset><legend class="sr-only">Categories</legend><div class="filter-options section-options">{section_options}</div></fieldset></details>'''
     first = next(((m, r) for m, records in collections for r in records), None)
     hero = f'<span class="hero-face">{icon_font_span(*first)}</span>' if first else ''
     template = (ROOT / 'site/icons.template.html').read_text()
     for token, replacement in {'@@ICON_TILES@@': '\n'.join(tiles), '@@ICON_FILTERS@@': filters,
                                '@@SITE_CSS@@': shared_css, '@@SITE_HEADER@@': site_header('icons'), '@@BRAND_FONTS@@': '\n'.join(brand_styles),
-                               '@@HERO_ICON@@': hero, '@@ICON_COUNT@@': f'{len(icons):,}'}.items():
+                               '@@HERO_ICON@@': hero, '@@ICON_COUNT@@': f'{len(icons):,}',
+                               '@@FOUNDRY_COUNT@@': str(len(foundries)), '@@FOUNDRY_CARDS@@': foundry_directory(foundries, plate_labels)}.items():
         template = template.replace(token, replacement)
     yield 'icons.html', template
-    yield 'icons.json', json.dumps({'schema_version': 1, 'collections': [m for m, _ in collections],
+    yield 'icons.json', json.dumps({'schema_version': 2, 'collections': foundries, 'plates': [m for m, _ in collections],
                                                 'types': taxonomy['types'],
                                                 'sections': [{k: s[k] for k in ('id', 'label')} for s in sections_used.values()],
                                                 'icons': icons}, indent=2, ensure_ascii=False) + '\n'
+    readme_path = ROOT / 'README.md'
+    if readme_path.is_file():
+        readme = readme_path.read_text()
+        if README_START in readme:
+            yield 'README.md', readme_foundry_index(readme, foundries)
 
 
 def output_bytes(content):

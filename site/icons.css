@@ -1,4 +1,16 @@
 :root{--icon-size:80px;--icon-color:var(--ink)}
+.foundry-directory{border-top:1px solid var(--ink);margin-bottom:30px;padding:16px 0 0}
+.foundry-directory>summary{font-size:13px;letter-spacing:1.5px;text-transform:uppercase}
+.foundry-directory>summary>span{color:var(--muted);font-variant-numeric:tabular-nums}
+.foundry-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:18px}
+.foundry-card{border:1px solid var(--rule);padding:14px 16px;min-width:0}
+.foundry-card h3{margin:0;font:normal 20px/1.2 Georgia,serif}
+.foundry-card p{margin:8px 0;color:var(--muted);font-size:13px}
+.foundry-card details{font-size:12px;margin-top:12px}
+.foundry-card ul{margin:6px 0 0;padding-left:26px;max-height:16em;overflow:auto}
+.foundry-links{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px}
+.foundry-downloads{margin:0 0 22px}
+.icon-location{justify-content:initial;flex-wrap:wrap;gap:5px 18px}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .hero-showcase{min-width:0}.hero-art{position:relative;height:clamp(240px,26vw,300px)}.hero-art .hero-face{display:flex;align-items:center;justify-content:flex-start;font-size:clamp(240px,26vw,300px);line-height:1}.hero-art .grid-icon{max-width:100%}
 .search{flex:1;min-width:0}input[type=search]{width:100%;border:0;border-bottom:1px solid var(--rule);border-radius:0;background:transparent;font:16px Arial;color:var(--ink);padding:10px 0}input[type=color]{width:48px;height:32px;border:1px solid var(--rule);padding:2px;background:transparent}summary:focus-visible{outline:3px solid var(--red);outline-offset:5px}

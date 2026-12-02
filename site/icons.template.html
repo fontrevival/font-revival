@@ -43,10 +43,14 @@
           <div class="hero-art" aria-hidden="true">@@HERO_ICON@@</div>
           <div class="hero-animation-control"><button class="hero-animation-toggle" type="button" hidden>Pause animation</button></div>
         </div>
-        <p class="intro">Intaglio from another century, ready for this one. Revived ornaments and cuts in three-tone and monochrome formats.<br><a href="#collection">Explore the collection ↓</a></p>
+        <p class="intro">Historical ornaments, cuts and decorative type revived as SVGs and icon fonts.<br><a href="#foundries" class="find-foundries">Browse foundries and downloads ↓</a><br><a href="#collection">Browse all icons ↓</a></p>
       </section>
+      <details class="foundry-directory" id="foundries">
+        <summary>Foundry collections <span>@@FOUNDRY_COUNT@@</span></summary>
+        <div class="foundry-grid">@@FOUNDRY_CARDS@@</div>
+      </details>
       <section id="collection" aria-labelledby="collection-title">
-        <div class="collection-bar"><h2 id="collection-title">The collection / @@ICON_COUNT@@ icons</h2><span>Artwork: MIT · Fonts: MIT or SIL OFL 1.1</span></div>
+        <div class="collection-bar"><h2 id="collection-title">All icons / @@ICON_COUNT@@</h2><span>Artwork under MIT · Fonts under MIT or SIL OFL 1.1</span></div>
         <div class="tester controls">
           <div class="search"><label class="field-label" for="icon-search"><img class="field-manicule" src="site/field-manicule.svg" width="30" height="11" alt="">FIND A THEME OR SUBJECT</label><input type="search" id="icon-search" placeholder="Try flowers, horses or Christmas" autocomplete="off"></div>
           <div class="size-control"><label for="icon-size">ICON SIZE / <output id="size-output" for="icon-size">80</output> PX</label><input id="icon-size" type="range" min="48" max="144" value="80"></div>

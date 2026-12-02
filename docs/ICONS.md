@@ -94,10 +94,20 @@ scans preserve the evidence for design identity and source-quality decisions.
 `build` produces individual transparent SVGs, an SVG symbol sprite, OTF and TTF
 desktop fonts, WOFF and WOFF2 webfonts, named CSS classes, JSON manifests, PNG/PDF
 proofs, a family README, license notices and checksums. The root `icons.html` is a generated,
-monochrome font grid with search and collection, type and category filters.
+monochrome font grid with find-by-subject search and foundry, specimen plate,
+type and category filters.
 Each tile links to `icons/<icon-id>.html`, with three-tone and monochrome previews,
 size and colour controls, downloads, HTML examples and source comparison.
-`icons.json` is its generated catalogue, including detail-page paths and filters.
+The foundry directory links to the consolidated release archives, with numbered
+parts for large collections. Unzip all of a foundry's parts into the same folder
+to get its delivery plates, each with its own artwork, fonts and license notices.
+
+In the generated `icons.json`, `collections` records foundry groups and their
+downloads. `plates` records their member delivery sets. Each item in `icons`
+links to its foundry through `collection` and its delivery set through `plate`.
+Its codepoint remains local to that plate, and its source citation and artwork
+paths identify the original record. `site/icon-foundries.json` maps documented
+historical names and joint imprints to their public group IDs.
 The font gallery uses `catalog.json` for typeface cards.
 
 Icons with two or three recorded tone regions also produce SVGs in `svg/multitone/`,

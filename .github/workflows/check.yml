@@ -11,12 +11,22 @@ concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 jobs:
-  check:
+  plan:
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+      packages: ${{ steps.plan.outputs.packages }}
+      tests: ${{ steps.plan.outputs.tests }}
+      gallery: ${{ steps.plan.outputs.gallery }}
     runs-on: ubuntu-24.04
     env:
       PYTHONUNBUFFERED: '1'
     steps:
       - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /scripts/ci_collection.py
+            /collection/*/font.json
       - name: Plan validation since the last successful check
         id: plan
         env:
@@ -32,24 +42,84 @@ jobs:
             fi
           fi
           python3 scripts/ci_collection.py plan --base "$base" --output "$RUNNER_TEMP/collection-plan.json"
+  gallery:
+    needs: plan
+    if: needs.plan.outputs.tests == 'true'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/*/
+            /scripts/
+            /site/
+            /tests/
+            /docs/
+            /collection/*/font.json
+            /collection/*/CHANGELOG.md
+            /collection/*/source/proof.json
+            /collection/*/downloads/bundles.json
+            /collection/*/fonts/
+            /collection/*/svg/
+            /collection/baltimore-symbols-1832/
+            /collection/boston-cuts-1889/
+            /collection/erebus-1894/
+            /collection/hades-1894/
+            /collection/johnson-1892/
+            /collection/marine-1894/
+            /collection/nero-1888/
+            /collection/remington-1888/
+            /collection/trinal-1888/
       - uses: actions/setup-python@v5
-        if: steps.plan.outputs.tests == 'true'
         with:
           python-version: '3.12'
           cache: pip
       - run: sudo apt-get update && sudo apt-get install -y libcairo2
-        if: steps.plan.outputs.tests == 'true'
       - run: python -m pip install -r requirements.txt
-        if: steps.plan.outputs.tests == 'true'
       - run: python -m unittest discover -s tests
-        if: steps.plan.outputs.tests == 'true'
-      - name: Validate affected families and build their release packages
-        if: steps.plan.outputs.validate == 'true'
-        run: python scripts/ci_collection.py run "$RUNNER_TEMP/collection-plan.json"
-      - uses: actions/upload-artifact@v4
-        if: steps.plan.outputs.packages == 'true'
+      - name: Load tracing metadata for gallery generation
+        if: needs.plan.outputs.gallery == 'true'
+        run: git sparse-checkout add --no-cone '/collection/*/source/tracing.json'
+      - name: Verify every generated gallery file
+        if: needs.plan.outputs.gallery == 'true'
+        run: python scripts/ci_collection.py gallery
+  packages:
+    needs: plan
+    if: needs.plan.outputs.packages == 'true'
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
         with:
-          name: font-revival-packages
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /LICENSE
+            /OFL.txt
+            /FONT-LICENSES.txt
+            /requirements.txt
+            /scripts/
+            /site/
+            /tests/test_tracing.py
+            ${{ matrix.paths }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: sudo apt-get update && sudo apt-get install -y libcairo2
+      - run: python -m pip install -r requirements.txt
+      - name: Verify registered crop boxes against the native plate images
+        run: python -m unittest discover -s tests -p test_tracing.py -k test_committed_crop_boxes_are_inside_the_references
+      - name: Validate and package each assigned family
+        env:
+          FAMILIES: ${{ toJSON(matrix.families) }}
+          PYTHONUNBUFFERED: '1'
+        run: python scripts/ci_collection.py shard --families "$FAMILIES"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: font-revival-packages-${{ matrix.number }}
           path: dist/
-          # Release ZIPs are already compressed.
           compression-level: 0

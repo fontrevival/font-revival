@@ -5,9 +5,14 @@ const filters=[...document.querySelectorAll('.filters input[type=checkbox]')];
 const more=document.getElementById('show-more');
 const reset=document.getElementById('reset-filters');
 const size=document.getElementById('icon-size');
-const groups=['collection','type','section'];
+const groups=['collection','plate','type','section'];
 const countLabel=n=>`${n.toLocaleString('en')} ${n===1?'icon':'icons'}`;
-const entries=tiles.map(tile=>({tile,search:tile.dataset.search.toLowerCase(),collection:[tile.dataset.collection],type:[tile.dataset.type],section:tile.dataset.section.split(' ')}));
+const entries=tiles.map(tile=>({tile,search:tile.dataset.search.toLowerCase(),collection:[tile.dataset.collection],plate:[tile.dataset.plate],type:[tile.dataset.type],section:tile.dataset.section.split(' ')}));
+const platePanel=document.getElementById('plate-filters');
+const plateLabels=[...platePanel.querySelectorAll('[data-owner]')];
+const directory=document.getElementById('foundries');
+document.querySelector('.find-foundries').addEventListener('click',()=>{directory.open=true;});
+if(location.hash==='#foundries')directory.open=true;
 let limit=96,matches=entries;
 const params=new URLSearchParams(location.search);
 search.value=params.get('q')||'';
@@ -39,14 +44,22 @@ function showResults(){
 function filterResults(persist=true){
   const words=search.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
   const selected=Object.fromEntries(groups.map(group=>[group,filters.filter(input=>input.name===group&&input.checked).map(input=>input.value)]));
+  platePanel.hidden=!selected.collection.length&&!selected.plate.length;
+  for(const label of plateLabels){
+    label.hidden=selected.collection.length?!selected.collection.includes(label.dataset.owner):!label.querySelector('input').checked;
+  }
   const textMatches=entries.filter(entry=>words.every(word=>entry.search.includes(word)));
   const inGroup=(entry,group)=>!selected[group].length||selected[group].some(value=>entry[group].includes(value));
   matches=textMatches.filter(entry=>groups.every(group=>inGroup(entry,group)));
   // Counts reflect the other groups; choices within a group are alternatives.
   for(const group of groups){
     const candidates=textMatches.filter(entry=>groups.every(other=>other===group||inGroup(entry,other)));
+    const counts=new Map();
+    for(const entry of candidates){
+      for(const value of entry[group])counts.set(value,(counts.get(value)||0)+1);
+    }
     for(const input of filters.filter(input=>input.name===group)){
-      const count=candidates.filter(entry=>entry[group].includes(input.value)).length;
+      const count=counts.get(input.value)||0;
       input.closest('label').querySelector('small').textContent=count.toLocaleString('en');
     }
   }
@@ -54,13 +67,20 @@ function filterResults(persist=true){
   for(const panel of document.querySelectorAll('.filters details')){
     const inputs=[...panel.querySelectorAll('input[type=checkbox]')];
     const count=inputs.filter(input=>input.checked).length;
-    const name=inputs[0]?.name==='collection'?'Collection':'Categories';
+    const name=panel.dataset.label;
     panel.querySelector('summary').textContent=name+(count?` · ${count} selected`:'');
   }
   showResults();if(persist)saveState();
 }
 search.addEventListener('input',()=>{limit=96;filterResults();});
-for(const input of filters)input.addEventListener('change',()=>{limit=96;filterResults();});
+for(const input of filters)input.addEventListener('change',()=>{
+  if(input.name==='collection'&&!input.checked){
+    for(const label of plateLabels){
+      if(label.dataset.owner===input.value)label.querySelector('input').checked=false;
+    }
+  }
+  limit=96;filterResults();
+});
 reset.addEventListener('click',()=>{search.value='';for(const input of filters)input.checked=false;limit=96;filterResults();});
 more.addEventListener('click',()=>{const next=matches[limit]?.tile;limit+=96;showResults();saveState();next?.focus({preventScroll:true});});
 size.addEventListener('input',()=>{setSize();saveState();});
