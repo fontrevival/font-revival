@@ -4,7 +4,7 @@ Historical cuts from A specimen of printing types and ornaments from the Baltimo
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**381 icon(s) · Version 1.007 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**381 icon(s) · Version 1.008 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/BaltimoreCuts1832-Regular.otf) · [TTF](fonts/BaltimoreCuts1832-Regular.ttf) · [WOFF2](web/BaltimoreCuts1832-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -165,6 +165,8 @@ The fonts and editable font source data are available under your choice of the [
 - [Specimen of printing types and ornaments, J. Howe & Co. (1830), unpaginated PDF page 182, archive leaf 182](https://archive.org/details/specimenofprinti00jhow/page/n182/mode/1up) — 1830 US publication, public domain by age. Library of Congress scan; the retained archive record states that the Library is unaware of copyright restrictions. [Rights basis](https://archive.org/details/specimenofprinti00jhow).
 - [Specimen of printing types and ornaments, J. Howe & Co. (1830), unpaginated PDF page 210, archive leaf 210](https://archive.org/details/specimenofprinti00jhow/page/n210/mode/1up) — 1830 US publication, public domain by age. Library of Congress scan; the retained archive record states that the Library is unaware of copyright restrictions. [Rights basis](https://archive.org/details/specimenofprinti00jhow).
 - [John Ryan Foundry, Latest and Standard Faces in Type (1894), Newspaper Cuts, printed p. 387, archive leaf 293](https://archive.org/details/lateststandardfa00ryan/page/n293/mode/1up) — United States publication of 1894, public domain by age. Library of Congress copy digitized for Internet Archive. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
+- [Eleventh Book of Specimens, MacKellar, Smiths & Jordan (1878), engraved cuts, p. 887](https://archive.org/details/eleventhbookofsp00mack/page/n799/mode/1up) — Original United States publication of 1878, public domain by age. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
+- [Eleventh Book of Specimens, MacKellar, Smiths & Jordan (1885), engraved cuts, p. 887](https://archive.org/details/cu31924032183760/page/n985/mode/1up) — Original United States publication of 1885, public domain by age. [Rights basis](https://archive.org/details/cu31924032183760).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and
@@ -194,6 +196,6 @@ Download every part and extract them into the same folder.
 
 - [ZIP part 1](downloads/baltimore-cuts-1832-web.zip) — 89.5 MB
 - [ZIP part 2](downloads/baltimore-cuts-1832-web-2.zip) — 89.4 MB
-- [ZIP part 3](downloads/baltimore-cuts-1832-web-3.zip) — 79.9 MB
-- [ZIP part 4](downloads/baltimore-cuts-1832-web-4.zip) — 80.8 MB
-- [ZIP part 5](downloads/baltimore-cuts-1832-web-5.zip) — 23.1 MB
+- [ZIP part 3](downloads/baltimore-cuts-1832-web-3.zip) — 89.4 MB
+- [ZIP part 4](downloads/baltimore-cuts-1832-web-4.zip) — 82.4 MB
+- [ZIP part 5](downloads/baltimore-cuts-1832-web-5.zip) — 11.5 MB

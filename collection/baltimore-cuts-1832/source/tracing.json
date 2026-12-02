@@ -4148,37 +4148,40 @@
       "straightening_note": "+0.382 degrees; bottom edge; see straightening.json."
     },
     "": {
-      "file": "reference/pdf-137.png",
       "box": [
-        1350,
-        1563,
-        2669,
-        2394
+        0,
+        0,
+        789,
+        499
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "rotation": 0,
+      "erase": [],
+      "height": 1048.2742007826114,
+      "y_min": 358.80950386579804,
+      "center_vertical": false,
       "bearings": [
-        64,
-        64
+        84.89016170416656,
+        0
       ],
-      "paper_normalization_radius": 0,
-      "threshold": 170,
-      "frame_threshold": 200,
-      "blur": 0.3,
-      "component_min_area": 3,
+      "blur": 0.24,
+      "threshold": 175,
+      "component_min_area": 4,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Observed historical impression. Direct grayscale thresholds preserve broad solid ink; no local paper normalization. Uniform scaling preserves proportions. Catalogue captions excluded; three tones interpret scanned ink strength.",
+      "alphamax": 0.88,
+      "tolerance": 0.27,
+      "frame_threshold": 198,
       "multitone": {
         "thresholds": {
-          "primary": 135,
-          "secondary": 170,
-          "tertiary": 200
+          "primary": 97,
+          "secondary": 151,
+          "tertiary": 198
         },
-        "round_inputs": false
-      }
+        "separation": "native-mask-bands"
+      },
+      "file": "reference/mackellar-stock-887-2656.png",
+      "advance_width": 1928,
+      "ink_width": 1720.2705107598756,
+      "center": false
     },
     "": {
       "file": "reference/pdf-137.png",

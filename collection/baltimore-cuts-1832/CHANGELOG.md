@@ -1,5 +1,9 @@
 # Changes
 
+## 1.008
+
+- Refine 1 engravings using the 1878 and 1885 Philadelphia impressions.
+
 ## 1.007
 
 - Use clearer John Ryan Foundry impressions for 1 matching cut. The source inventory links both catalogue impressions.
