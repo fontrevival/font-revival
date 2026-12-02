@@ -81,7 +81,7 @@ jobs:
       - run: python -m unittest discover -s tests
       - name: Load tracing metadata for gallery generation
         if: needs.plan.outputs.gallery == 'true'
-        run: git sparse-checkout add --no-cone '/collection/*/source/tracing.json'
+        run: git sparse-checkout add '/collection/*/source/tracing.json'
       - name: Verify every generated gallery file
         if: needs.plan.outputs.gallery == 'true'
         run: python scripts/ci_collection.py gallery
