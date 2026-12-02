@@ -1053,48 +1053,52 @@
       "notes": "Observed impression; transcribed row 13, sort 12. Pixel measurements retained in source/rows.json."
     },
     "P": {
-      "file": "reference/pdf-144.jp2",
+      "file": "reference/mackellar-1885-doric-p214-n301.jp2",
       "box": [
-        897,
-        3285,
-        960,
-        3343
+        709,
+        2938,
+        848,
+        3084
       ],
-      "rotation": 0,
-      "height": 700,
-      "y_min": 0,
+      "threshold": 138,
+      "blur": 0.25,
+      "fill_holes": 0,
+      "keep_components": 1,
+      "alphamax": 0.91,
+      "tolerance": 0.27,
+      "height": 716,
+      "y_min": -17,
+      "ink_width": 722,
+      "advance_width": 775,
       "bearings": [
-        35,
-        35
+        26,
+        27
       ],
-      "blur": 0.45,
-      "threshold": 150,
-      "fill_holes": 12,
-      "component_min_area": 4,
-      "tolerance": 0.25,
-      "notes": "Observed impression; transcribed row 15, sort 10. Pixel measurements retained in source/rows.json."
+      "notes": "Original MacKellar Doric P in PROMPTNESS, 1885 p. 214, aligned to M on the same line."
     },
     "W": {
-      "file": "reference/pdf-144.jp2",
+      "file": "reference/mackellar-1885-doric-p214-n301.jp2",
       "box": [
-        2220,
-        3294,
-        2300,
-        3343
+        531,
+        1098,
+        622,
+        1157
       ],
-      "rotation": 0,
-      "height": 700,
-      "y_min": 0,
+      "threshold": 138,
+      "blur": 0.25,
+      "fill_holes": 0,
+      "keep_components": 1,
+      "alphamax": 0.91,
+      "tolerance": 0.27,
+      "height": 709,
+      "y_min": 12,
+      "ink_width": 1156,
+      "advance_width": 1188,
       "bearings": [
-        35,
-        35
+        16,
+        16
       ],
-      "blur": 0.45,
-      "threshold": 150,
-      "fill_holes": 12,
-      "component_min_area": 4,
-      "tolerance": 0.25,
-      "notes": "Observed impression; transcribed row 17, sort 6. Pixel measurements retained in source/rows.json."
+      "notes": "Original MacKellar Doric W in Wynde, 1885 p. 214, aligned to C on the same line."
     },
     "b": {
       "file": "reference/gpo1897-leaf-157.jp2",
@@ -1316,6 +1320,54 @@
         35
       ],
       "notes": "Original Doric y in Pacific p. 411, aligned to contemporaneous e."
+    },
+    "p": {
+      "file": "reference/mackellar-1885-doric-p214-n301.jp2",
+      "box": [
+        2297,
+        1619,
+        2359,
+        1701
+      ],
+      "threshold": 138,
+      "blur": 0.25,
+      "fill_holes": 0,
+      "keep_components": 1,
+      "alphamax": 0.91,
+      "tolerance": 0.27,
+      "height": 703,
+      "y_min": -235,
+      "ink_width": 583,
+      "advance_width": 692,
+      "bearings": [
+        54,
+        55
+      ],
+      "notes": "Original MacKellar Doric p in Stopped, second p, 1885 p. 214, aligned to e on the same line."
+    },
+    "w": {
+      "file": "reference/mackellar-1885-doric-p214-n301.jp2",
+      "box": [
+        995,
+        2638,
+        1138,
+        2728
+      ],
+      "threshold": 138,
+      "blur": 0.25,
+      "fill_holes": 0,
+      "keep_components": 1,
+      "alphamax": 0.91,
+      "tolerance": 0.27,
+      "height": 480,
+      "y_min": -3,
+      "ink_width": 858,
+      "advance_width": 890,
+      "bearings": [
+        18,
+        14
+      ],
+      "notes": "Original MacKellar Doric w in Screechowl, 1885 p. 214, aligned to o on the same line."
     }
   }
 }

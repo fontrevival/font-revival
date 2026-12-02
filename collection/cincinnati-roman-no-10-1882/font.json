@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "cincinnati-roman-no-10-1882",
+  "name": "Cincinnati Roman No. 10 1882",
+  "style": "Regular",
+  "version": "1.000",
+  "postscript_name": "CincinnatiRomanNo101882-Regular",
+  "year": 1882,
+  "designer": "Uncredited in the original foundry catalogue",
+  "foundry": "Cincinnati Type Foundry",
+  "description": "A compact Cincinnati book Roman with documented small capitals and lining numerals.",
+  "observed": "The Long Primer No. 10 specimen on p. 2 supplies the complete explicit lowercase row. Its exact size on p. 12 prints every capital, small capital and figure. The original Roman text supplies punctuation.",
+  "reconstructed": "Digital baseline fitting, spacing and separation of contacts between neighboring impressions.",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "sample_text": "Cincinnati Foundry",
+  "character_style": "mixed-case",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789,?",
+  "character_set_notes": "A–Z, a–z, ten lining figures and original comma and question mark. Small capitals use original dedicated sorts.",
+  "sources": [
+    {
+      "title": "Cincinnati Type Foundry, Fifteenth Book of Specimens (1882), p. 2, Long Primer No. 10",
+      "file": "reference/cincinnati-1882-n032.jp2",
+      "sha256": "debb504c17ade8b77f9ab509f0ac35a1c07cf09f6585463f1968711cad4b2ece",
+      "archive_leaf": 32,
+      "printed_page": 2,
+      "native_dimensions": [
+        2372,
+        3990
+      ],
+      "url": "https://archive.org/details/fifteenthbookofs00cincrich/page/n32/mode/1up",
+      "rights_url": "https://archive.org/metadata/fifteenthbookofs00cincrich",
+      "rights": "Original United States printing of 1882, public domain by age. Native Bancroft Library JP2 in Internet Archive."
+    },
+    {
+      "title": "Cincinnati Type Foundry, Fifteenth Book of Specimens (1882), p. 12, Long Primer No. 10",
+      "file": "reference/cincinnati-1882-n042.jp2",
+      "sha256": "ae302572a7036befa025298121e2e90dcb23ce492643a32e01e5fa78aa96ec7f",
+      "archive_leaf": 42,
+      "printed_page": 12,
+      "native_dimensions": [
+        2372,
+        3990
+      ],
+      "url": "https://archive.org/details/fifteenthbookofs00cincrich/page/n42/mode/1up",
+      "rights_url": "https://archive.org/metadata/fifteenthbookofs00cincrich",
+      "rights": "Original United States printing of 1882, public domain by age. Native Bancroft Library JP2 in Internet Archive."
+    }
+  ],
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Pillow",
+      "Potrace 1.16",
+      "fontTools"
+    ],
+    "notes": "Both preserved source settings identify the same original cutting."
+  }
+}

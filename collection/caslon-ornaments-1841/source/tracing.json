@@ -1920,37 +1920,40 @@
       }
     },
     "": {
-      "file": "reference/crops/caslon-1841-p290-national-flower.png",
       "box": [
         0,
         0,
-        466,
-        552
+        362,
+        439
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "rotation": 0,
+      "erase": [],
+      "height": 1783.8252234587253,
+      "y_min": 11.311263475148188,
+      "center_vertical": false,
       "bearings": [
-        64,
-        64
+        68.41528243802615,
+        0
       ],
-      "threshold": 145,
-      "blur": 0.2,
-      "component_min_area": 2,
+      "blur": 0.24,
+      "threshold": 175,
+      "component_min_area": 4,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Observed historical ornament; uniform scaling, recorded cleanup and measured straightening; any quadrilateral rectification is recorded with the source crop.",
-      "frame_threshold": 210,
+      "alphamax": 0.88,
+      "tolerance": 0.27,
+      "frame_threshold": 198,
       "multitone": {
         "thresholds": {
-          "primary": 85,
-          "secondary": 150,
-          "tertiary": 210
+          "primary": 97,
+          "secondary": 151,
+          "tertiary": 198
         },
-        "separation": "native-mask-bands",
-        "notes": "Retain faint engraved detail in separate observed-ink bands. No sharpening, invented hatch lines or adaptive hollowing."
-      }
+        "separation": "native-mask-bands"
+      },
+      "file": "reference/mackellar-stock-903-1710.png",
+      "advance_width": 1627,
+      "ink_width": 1451.417573969492,
+      "center": false
     },
     "": {
       "file": "reference/crops/caslon-1841-p302-five-line-pica-1-repeat.png",

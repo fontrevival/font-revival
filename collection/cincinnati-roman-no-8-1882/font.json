@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "cincinnati-roman-no-8-1882",
+  "name": "Cincinnati Roman No. 8 1882",
+  "style": "Regular",
+  "version": "1.000",
+  "postscript_name": "CincinnatiRomanNo81882-Regular",
+  "year": 1882,
+  "designer": "Uncredited in the original foundry catalogue",
+  "foundry": "Cincinnati Type Foundry",
+  "description": "A named Cincinnati book Roman with original small capitals and lining figures.",
+  "observed": "Pica No. 8 supplies the lowercase alphabet on printed p. 2. The complete uppercase, small-cap and figure rows are printed at exactly the same body on p. 14. The Roman text on those two pages supplies the observed punctuation.",
+  "reconstructed": "Digital spacing and alignment across the original proof lines. Narrow contacts between abutting letters were separated at the original impressions.",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "sample_text": "Cincinnati Roman",
+  "character_style": "mixed-case",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,?!",
+  "character_set_notes": "A–Z, a–z, ten lining figures and four observed punctuation marks. OpenType features use the independently printed small capitals.",
+  "sources": [
+    {
+      "title": "Cincinnati Type Foundry, Fifteenth Book of Specimens (1882), printed p. 2, Pica No. 8",
+      "file": "reference/cincinnati-1882-n032.jp2",
+      "sha256": "debb504c17ade8b77f9ab509f0ac35a1c07cf09f6585463f1968711cad4b2ece",
+      "archive_leaf": 32,
+      "printed_page": 2,
+      "native_dimensions": [
+        2372,
+        3990
+      ],
+      "url": "https://archive.org/details/fifteenthbookofs00cincrich/page/n32/mode/1up",
+      "rights_url": "https://archive.org/metadata/fifteenthbookofs00cincrich",
+      "rights": "Original 1882 Cincinnati publication, public domain by age. Bancroft Library copy and unaltered Internet Archive JP2."
+    },
+    {
+      "title": "Cincinnati Type Foundry, Fifteenth Book of Specimens (1882), printed p. 14, Pica No. 8",
+      "file": "reference/cincinnati-1882-n044.jp2",
+      "sha256": "b836466a944a3d0315d55b32dcdef8314f6ffd88f10cfe8dd07d539f52406d94",
+      "archive_leaf": 44,
+      "printed_page": 14,
+      "native_dimensions": [
+        2372,
+        3990
+      ],
+      "url": "https://archive.org/details/fifteenthbookofs00cincrich/page/n44/mode/1up",
+      "rights_url": "https://archive.org/metadata/fifteenthbookofs00cincrich",
+      "rights": "Original 1882 Cincinnati publication, public domain by age. Bancroft Library copy and unaltered Internet Archive JP2."
+    }
+  ],
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Pillow",
+      "Potrace 1.16",
+      "fontTools"
+    ],
+    "notes": "The Pica source retains one specific optical form of the historical No. 8 cutting."
+  }
+}

@@ -3,17 +3,17 @@
   "id": "epitaph-1889",
   "name": "Epitaph 1889",
   "style": "Regular",
-  "version": "1.002",
+  "version": "1.004",
   "postscript_name": "Epitaph1889-Regular",
   "year": 1889,
-  "designer": "Unidentified in the consulted historical specimen",
-  "foundry": "Boston and Central Type Foundries",
+  "designer": "John K. Rogers",
+  "foundry": "Boston and Central Type Foundries. Earlier casting shown by Cincinnati Type Foundry.",
   "description": "Angular display capitals with rising crossbars, bowed M stems and sharply cut terminals.",
   "license": "MIT OR OFL-1.1",
   "copyright": "Copyright (c) 2026 Harold Lehmann",
   "sample_text": "MODERN CASKETS",
-  "observed": "Directly sampled characters: 2345789ABCDEFGHIKLMNOPRSTUVWYZ. The source is printed page 172, PDF page 178. Larger sizes anchor the master and smaller impressions supply missing sorts. Additional directly traced impressions supply 016JX. Exact editions, pages, crops, scale anchors and cleanup are recorded in source/tracing.json and reference/specimen-restoration-sources.json.",
-  "reconstructed": "Inferred companion letters and figures: Q. Punctuation and remaining symbols are new project drawings. Lowercase input aliases capitals. Spacing and harmonisation of optical sizes are modern choices. The 1889 suffix dates the source, not a claim of first release.",
+  "observed": "Directly sampled characters: 2345789ABCDEFGHIKLMNOPRSTUVWYZ. The source is printed page 172, PDF page 178. Larger sizes anchor the master and smaller impressions supply missing sorts. Additional directly traced impressions supply 016JX. Exact editions, pages, crops, scale anchors and cleanup are recorded in source/tracing.json and reference/specimen-restoration-sources.json. The original Cincinnati Type Foundry 1882 plate supplies the square period after MECHANIC. The 1881 design patent supplies Q, comma, hyphen, apostrophe, exclamation point, question mark, dollar and ampersand.",
+  "reconstructed": "The original specimens directly supply all letters and figures. Additional keyboard punctuation uses documented project drawings. Lowercase input aliases capitals. Spacing and harmonisation of original sizes are modern choices. The 1889 suffix dates the Boston specimen.",
   "sources": [
     {
       "title": "Specimen book from the Boston type foundry (1889), Epitaph; printed p. 172, one-based PDF page 178, Internet Archive leaf 178",
@@ -35,6 +35,33 @@
       "file": "reference/atf1897-handy-leaf-226.jp2",
       "rights": "1897 US publication, public domain by age. Historical scan and institutional metadata retained; no modern digital font used. Native JP2 page.",
       "rights_url": "https://archive.org/metadata/cu31924014559730"
+    },
+    {
+      "title": "Cincinnati Type Foundry, Fifteenth Book of Specimens (1882), Epitaph, p. 47",
+      "url": "https://archive.org/details/fifteenthbookofs00cincrich/page/n77/mode/1up",
+      "file": "reference/cincinnati-1882-n077.jp2",
+      "archive_leaf": 77,
+      "printed_folio": 47,
+      "sha256": "a44cd85a2b6a324765efe25febaacbf1ce3bf070ae6a51f956bd968cb9e8d896",
+      "native_dimensions": [
+        2372,
+        3990
+      ],
+      "rights_url": "https://archive.org/metadata/fifteenthbookofs00cincrich",
+      "rights": "Original foundry specimen published in 1882, public domain by age. Unchanged Bancroft Library scan."
+    },
+    {
+      "title": "John K. Rogers, U.S. Design Patent No. 12,120, January 11, 1881, drawing sheet",
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D012120",
+      "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D012120",
+      "file": "reference/D012120-000.png",
+      "sha256": "1e913429b52d22861f97319866ee156b37601ace991e176a0c83e1c404448f05",
+      "source_pdf_sha256": "5b2b3726568b9622f0cb2d2de16ab21b28bed80f82c8cfc4a16365f54bad3e56",
+      "native_dimensions": [
+        2560,
+        3300
+      ],
+      "rights": "Public-domain 1881 U.S. design patent. Bilevel drawing image extracted from the USPTO PDF without resizing."
     }
   ],
   "revival": {

@@ -7,3 +7,5 @@ Native JP2 leaves preserve the original context. `crops.json` records native rec
 `inventory.json` distinguishes source settings from design identities. Repeated body sizes and compositions refer to their canonical components, including explicit gaps where hidden foldouts or weak impressions prevent extraction. Unresolved identities are preserved without speculative duplicate claims. Standalone decorated letters are illustration assets rather than partial text fonts.
 
 Numbered original impressions are registered alongside the 1896 catalogue witnesses and the previous trace recipes.
+
+The newspaper-impressions register records paired Philadelphia impressions, native rectangles and registration matrices. The two photographed leaves preserve different densities of ink. Each source crop keeps the separate engraved strokes within the existing advance.

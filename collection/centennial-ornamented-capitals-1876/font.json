@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "centennial-ornamented-capitals-1876",
+  "name": "Centennial Ornamented Capitals 1876",
+  "style": "Regular",
+  "version": "1.000",
+  "postscript_name": "CentennialOrnamentedCapitals1876-Regular",
+  "year": 1876,
+  "designer": "Ornament engraver unidentified in the specimen",
+  "foundry": "MacKellar, Smiths & Jordan, Philadelphia",
+  "description": "Sloping script capitals within individually engraved panels of hatchwork, curled leaves and scrolls.",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "sample_text": "A B C",
+  "character_style": "capitals-only",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+  "character_set_notes": "All twenty-six ornamented capitals in the separately printed display alphabet.",
+  "observed": "The complete ornamented A–Z is printed in the English Centennial Script form on p. 64 of both editions. The foundry’s illustrated announcement is dated 1876.",
+  "reconstructed": "Digital spacing, row alignment and photograph background normalization.",
+  "sources": [
+    {
+      "title": "MacKellar, Smiths & Jordan, Eleventh Book, Centennial Script, printed p. 64 (Library of Congress, original 1878 edition)",
+      "file": "reference/mackellar-1878-p64-n71.jp2",
+      "url": "https://archive.org/details/eleventhbookofsp00mack/page/n71/mode/1up",
+      "rights_url": "https://archive.org/metadata/eleventhbookofsp00mack",
+      "rights": "Original United States printing specimen, public domain by age. Original native Internet Archive JP2 member.",
+      "printed_page": 64,
+      "archive_leaf": 71,
+      "sha256": "f147b5d7c5beff7505f1bae3718458c5ecf5c511d6529d3e524a6210c37fcbda",
+      "native_dimensions": [
+        3088,
+        4232
+      ]
+    },
+    {
+      "title": "MacKellar, Smiths & Jordan, Eleventh Book, Centennial Script, printed p. 64 (Cornell University Library, 1885 revised edition)",
+      "file": "reference/mackellar-1885-p64-n105.jp2",
+      "url": "https://archive.org/details/cu31924032183760/page/n105/mode/1up",
+      "rights_url": "https://archive.org/metadata/cu31924032183760",
+      "rights": "Original United States printing specimen, public domain by age. Original native Internet Archive JP2 member.",
+      "printed_page": 64,
+      "archive_leaf": 105,
+      "sha256": "b38c3b636ae01843623721ea8a6adab3d2b98fddcf6db2b4c2727c324f0ba4e6",
+      "native_dimensions": [
+        2780,
+        3802
+      ]
+    },
+    {
+      "title": "American Type Founders Collective Specimen, Centennial Script Series, printed p. 237",
+      "file": "reference/atf-collective-1896-p237.jpg",
+      "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-13-script-publicdomain.pdf#page=27",
+      "rights_url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-13-script-publicdomain.pdf",
+      "rights": "Original United States type specimen, public domain by age. CircuitousRoot photograph of the Garland facsimile.",
+      "printed_page": 237,
+      "pdf_part": 13,
+      "pdf_page": 27,
+      "sha256": "8131cf326b728de2cb6d3b38acce23820c4d45b7e93d92242a3e6fe3958792b2",
+      "native_dimensions": [
+        5080,
+        7007
+      ]
+    }
+  ],
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Potrace 1.16",
+      "Pillow",
+      "NumPy",
+      "SciPy",
+      "fontTools"
+    ],
+    "notes": "The first edition preserves the full exact alphabet. Higher-resolution later impressions supply sixteen repeatedly witnessed original decorative capitals."
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "critic-1885",
+  "name": "Critic 1885",
+  "version": "1.000",
+  "style": "Regular",
+  "postscript_name": "Critic1885-Regular",
+  "year": 1885,
+  "designer": "William F. Capitain",
+  "foundry": "Marder, Luse & Co., Chicago",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "description": "Fine-lined decorative capitals with offset serifs, curling bowls and tall alternate strokes.",
+  "observed": "Complete upright capitals and ten figures, assembled from named Marder, Luse & Co. specimens and Capitain’s original 1885 Critic patent. The 1890 specimen supplies K and ampersand. The patent supplies J, X, Æ and Œ.",
+  "reconstructed": "Digital alignment and spacing between matching optical bodies. Lowercase keys map to the historical capitals.",
+  "character_style": "capitals-only",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789&ÆŒ·abcdefghijklmnopqrstuvwxyzæœ",
+  "sample_text": "WHEATEAR DAILY REPORTER",
+  "character_set_notes": "Capitals only, with keys for both cases, ten figures, Æ and Œ, ampersand and centered stop.",
+  "sources": [
+    {
+      "title": "William F. Capitain, United States Design Patent D16,122, June 2, 1885",
+      "file": "reference/us-design-patent-D16122.pdf",
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D016122",
+      "rights_url": "https://patents.google.com/patent/USD16122S/en",
+      "rights": "United States design patent in the public domain by age.",
+      "selected_plate": "reference/us-design-patent-D16122-native-sheet-1.png",
+      "sha256": "a0fde255c29e3e5e4b22e263ac332525834983b4b0a377f1001fbfbee70e4d63"
+    },
+    {
+      "title": "Marder, Luse & Co. (1889), Critic, printed p. 47",
+      "printed_page": 47,
+      "pdf_page": 53,
+      "url": "https://babel.hathitrust.org/cgi/pt?id=nyp.33433000824080&seq=53",
+      "rights_url": "https://babel.hathitrust.org/cgi/pt?id=nyp.33433000824080",
+      "rights": "Public-domain United States specimen. Original embedded scan image retained.",
+      "file": "reference/marder-luse-1889-p47-critic.png",
+      "sha256": "6d7a81bbd71e5e86ef7a91beb91ea9f0a8c87551c856ceb626c6770e3256e161",
+      "native_dimensions": [
+        4968,
+        6814
+      ]
+    },
+    {
+      "title": "Marder, Luse & Co. (1890), Critic, printed p. 357",
+      "printed_page": 357,
+      "pdf_page": 365,
+      "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015033790497&seq=365",
+      "rights_url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015033790497",
+      "rights": "Public-domain United States specimen. Original embedded scan image retained.",
+      "file": "reference/marder-luse-1890-p357-critic.png",
+      "sha256": "3d9b8b7459c2c23a990d253982cc74b5d20a5a13a68b9f0eb27da38e1bc53841",
+      "native_dimensions": [
+        2464,
+        4084
+      ]
+    }
+  ],
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Pillow",
+      "Potrace 1.16",
+      "fontTools"
+    ],
+    "notes": "One representative Critic master based on matching historical print."
+  }
+}

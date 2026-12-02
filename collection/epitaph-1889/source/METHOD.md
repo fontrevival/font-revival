@@ -44,3 +44,7 @@ Digital advances are retained except where the source-proportioned outline
 needs additional sidebearings, as recorded per glyph. Compare the retained
 source crops with `../specimens/source-review.pdf` and the revision with
 `../specimens/specimen-restoration-review.pdf`.
+
+The Cincinnati 1882 Double Pica MECHANIC. specimen supplies the square period. Its original impression is retained alongside the previous letter sources.
+
+John K. Rogers’s original 1881 design patent supplies the remaining inferred Q and seven historical marks. The Cincinnati square period and the other sourced letter and figure paths are preserved. Existing advances are retained.

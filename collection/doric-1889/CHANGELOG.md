@@ -1,5 +1,9 @@
 # Changes
 
+## 1.004
+
+- Trace the original Doric P, W, p and w from the 1885 MacKellar specimen.
+
 ## 1.003
 
 - Add observed Doric ¾ and ⅞ and replace the inferred lowercase y with native material.

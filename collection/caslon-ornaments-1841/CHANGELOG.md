@@ -1,5 +1,9 @@
 # Changes
 
+## 1.002
+
+- Refine 1 engravings using the 1878 and 1885 Philadelphia impressions.
+
 ## 1.001
 
 - Restore caslon-1841-p328-masonic-r2c2-emblem from ATF 1896 p. 713, No. 260.

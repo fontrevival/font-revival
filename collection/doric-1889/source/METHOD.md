@@ -64,3 +64,5 @@ source crops with `../specimens/source-review.pdf` and the revision with
 `../specimens/specimen-restoration-review.pdf`.
 
 Pacific p. 410 supplies the 42-point three-quarters sort, and p. 411 the 10-point seven-eighths sort and 20-point lowercase y. The type on each line supplies the scale anchor. The lowercase y outline uses the established advance.
+
+MacKellar p. 214 supplies original P, W, p and w. Measurements use the original type on each line to recover proportional sizes and register the baselines. Existing glyph advances and all other outlines are retained.

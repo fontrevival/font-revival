@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "cincinnati-initials-series-38-39-1882",
+  "name": "Cincinnati Initials Series 38 & 39 1882",
+  "style": "Regular",
+  "version": "1.000",
+  "postscript_name": "CincinnatiInitialsSeries38391882-Regular",
+  "year": 1882,
+  "designer": "Uncredited in the original foundry catalogue",
+  "foundry": "Cincinnati Type Foundry",
+  "description": "Curled Celtic-style capitals issued by the Cincinnati foundry in matching initial series.",
+  "observed": "Original printed p. 30b shows matching initials in two sizes. Series 38 shows twenty-four different capital letters and two forms of T. The larger Series 39 setting supplies I and J and the clearest impressions of their shared letters.",
+  "reconstructed": "Digital baseline, sidebearings and scale harmonise the cast sizes. The two original forms of T are kept separately.",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "sample_text": "ORNAMENTAL INITIALS",
+  "character_style": "capitals-only",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+  "character_set_notes": "A–Z and space. Stylistic set 1 selects the round historic alternate T.",
+  "sources": [
+    {
+      "title": "Cincinnati Type Foundry, Fifteenth Book of Specimens (1882), p. 30b, Initials Series 38 and 39",
+      "file": "reference/cincinnati-1882-n184.jp2",
+      "sha256": "0b03d89e3aafc744641872ef1604cdc1fd2f8e75ec43faa7bcaf983216a7f1f6",
+      "archive_leaf": 184,
+      "native_dimensions": [
+        2372,
+        3990
+      ],
+      "url": "https://archive.org/details/fifteenthbookofs00cincrich/page/n184/mode/1up",
+      "rights_url": "https://archive.org/metadata/fifteenthbookofs00cincrich",
+      "rights": "Original 1882 Cincinnati publication, public domain by age. Bancroft Library copy in the Internet Archive."
+    }
+  ],
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Pillow",
+      "Potrace 1.16",
+      "fontTools"
+    ],
+    "notes": "The two series share seventeen matching letterforms. The Series 39 showing supplies the two additional capital letters."
+  }
+}

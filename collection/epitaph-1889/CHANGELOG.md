@@ -1,5 +1,13 @@
 # Changes
 
+## 1.004
+
+- Restore Q and seven historical marks and credit original designer John K. Rogers.
+
+## 1.003
+
+- Trace the historical square period from the earlier Cincinnati casting.
+
 ## 1.002
 
 - Offer fonts and editable font data under the choice MIT or SIL OFL 1.1,

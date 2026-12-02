@@ -3,7 +3,7 @@
   "id": "doric-1889",
   "name": "Doric 1889",
   "style": "Regular",
-  "version": "1.003",
+  "version": "1.004",
   "postscript_name": "Doric1889-Regular",
   "year": 1889,
   "designer": "Unidentified in the consulted historical specimen",
@@ -12,8 +12,8 @@
   "license": "MIT OR OFL-1.1",
   "copyright": "Copyright (c) 2026 Harold Lehmann",
   "sample_text": "Comical Tenors",
-  "observed": "Directly traced characters: 0123456789ABCDEFGHILMNOQRSTUVYacdehiklmnoqrstuv. Printed page 138, PDF page 144. Larger impressions anchor the master; smaller optical sizes supply additional characters. Crops are retained for separately labelled small-source reconstructions as well. Additional directly traced impressions supply JKbfgj. Exact editions, pages, crops, scale anchors and cleanup are recorded in source/tracing.json and reference/specimen-restoration-sources.json. The Pacific p. 410–411 showings supply original ¾, ⅞ and lowercase y.",
-  "reconstructed": "Inferred companion letters and figures: XZpwxz. Punctuation and remaining symbols are new project drawings. Both historical cases are retained. Spacing and harmonisation of optical sizes are modern choices. The 1889 suffix dates the source, not a claim of first release. Characters redrawn in place of coarse smaller-size traces: PW; see companions.json for the construction of each.",
+  "observed": "Directly traced characters: 0123456789ABCDEFGHILMNOQRSTUVYacdehiklmnoqrstuv. Printed page 138, PDF page 144. Larger impressions anchor the master; smaller optical sizes supply additional characters. Crops are retained for separately labelled small-source reconstructions as well. Additional directly traced impressions supply JKbfgj. Exact editions, pages, crops, scale anchors and cleanup are recorded in source/tracing.json and reference/specimen-restoration-sources.json. The Pacific p. 410–411 showings supply original ¾, ⅞ and lowercase y. MacKellar, Smiths & Jordan’s 1885 Doric specimen supplies native impressions of P, W, p and w.",
+  "reconstructed": "Inferred companion letters and figures: XZxz. Punctuation and remaining symbols are new project drawings. Both historical cases are retained. Spacing and harmonisation of optical sizes are modern choices. The 1889 suffix dates the source, not a claim of first release.",
   "sources": [
     {
       "title": "Specimen book from the Boston type foundry (1889), Doric; printed p. 138, one-based PDF page 144, Internet Archive leaf 144",
@@ -62,6 +62,20 @@
       "archive_leaf": 415,
       "file": "reference/atf-pacific-1896-doric-p411-leaf415.jp2",
       "sha256": "a77107c98e222a77723929ba04f13cc7b8932b6c2102923772fd418dcba96a94"
+    },
+    {
+      "title": "MacKellar, Smiths & Jordan, Eleventh Book of Specimens, revised 1885, Dorics, printed p. 214",
+      "file": "reference/mackellar-1885-doric-p214-n301.jp2",
+      "url": "https://archive.org/details/cu31924032183760/page/n301/mode/1up",
+      "rights_url": "https://archive.org/metadata/cu31924032183760",
+      "rights": "Original 1885 United States foundry specimen, public domain by age. Cornell University Library native Internet Archive scan.",
+      "printed_page": 214,
+      "archive_leaf": 301,
+      "native_dimensions": [
+        2780,
+        3802
+      ],
+      "sha256": "e1e8f5840b7926fdc12ec911616c079c6bb2453dc9bf20dc624605e59bd7f1b6"
     }
   ],
   "revival": {

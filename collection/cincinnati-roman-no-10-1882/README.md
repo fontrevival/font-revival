@@ -1,0 +1,46 @@
+# Cincinnati Roman No. 10 1882
+
+A compact Cincinnati book Roman with documented small capitals and lining numerals.
+
+![Cincinnati Roman No. 10 1882 specimen](specimens/preview.png)
+
+**1882 · Regular · Version 1.000 · 65 characters · MIT or SIL OFL 1.1**
+
+[OTF](fonts/CincinnatiRomanNo101882-Regular.otf) · [TTF](fonts/CincinnatiRomanNo101882-Regular.ttf) · [WOFF2](web/CincinnatiRomanNo101882-Regular.woff2) · [PDF specimen](specimens/specimen.pdf) · [Changes](CHANGELOG.md)
+
+## Use
+
+Install either desktop format. For websites, copy `web/`, include `font.css`,
+and use `font-family: "Cincinnati Roman No. 10 1882"`. Designed for display sizes.
+
+## Design
+
+**Designer:** Uncredited in the original foundry catalogue
+
+**Foundry:** Cincinnati Type Foundry
+
+**Observed:** The Long Primer No. 10 specimen on p. 2 supplies the complete explicit lowercase row. Its exact size on p. 12 prints every capital, small capital and figure. The original Roman text supplies punctuation.
+
+**Reconstructed:** Digital baseline fitting, spacing and separation of contacts between neighboring impressions.
+
+## Sources
+
+1. [Cincinnati Type Foundry, Fifteenth Book of Specimens (1882), p. 2, Long Primer No. 10](https://archive.org/details/fifteenthbookofs00cincrich/page/n32/mode/1up) — Original United States printing of 1882, public domain by age. Native Bancroft Library JP2 in Internet Archive. [Rights basis](https://archive.org/metadata/fifteenthbookofs00cincrich).
+2. [Cincinnati Type Foundry, Fifteenth Book of Specimens (1882), p. 12, Long Primer No. 10](https://archive.org/details/fifteenthbookofs00cincrich/page/n42/mode/1up) — Original United States printing of 1882, public domain by age. Native Bancroft Library JP2 in Internet Archive. [Rights basis](https://archive.org/metadata/fifteenthbookofs00cincrich).
+
+Source images are in `reference/`; the source record is [font.json](font.json).
+Historical reference material retains the rights status recorded there.
+Copyright (c) 2026 Harold Lehmann. The fonts and editable font source data are available under your choice of the [MIT License](LICENSE) or [SIL Open Font License 1.1](OFL.txt) (`MIT OR OFL-1.1`), with no Reserved Font Names. See [font licensing](FONT-LICENSES.txt) for the scope and notices. Other original project files, including standalone artwork, code and documentation, use MIT.
+
+## Build or improve
+
+From the repository root:
+
+```sh
+python scripts/fontrevival.py build cincinnati-roman-no-10-1882
+python scripts/fontrevival.py check cincinnati-roman-no-10-1882
+```
+
+Edit `source/font.ttx` or export an individual glyph with
+`python scripts/fontrevival.py glyph cincinnati-roman-no-10-1882 j`.
+Follow the shared [revival workflow](../../docs/WORKFLOW.md) for additions and revisions.
