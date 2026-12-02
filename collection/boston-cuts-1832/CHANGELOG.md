@@ -1,5 +1,9 @@
 # Changes
 
+## 1.005
+
+- Restore the original engraving in MacKellar Nos. 2572.
+
 ## 1.004
 
 - Use clearer John Ryan Foundry impressions for 1 matching cut. The source inventory links both catalogue impressions.

@@ -4,7 +4,7 @@ Pictorial cuts and ornaments from the Boston Type & Stereotype Foundry specimen 
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**391 icon(s) · Version 1.004 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**391 icon(s) · Version 1.005 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/BostonCuts1832-Regular.otf) · [TTF](fonts/BostonCuts1832-Regular.ttf) · [WOFF2](web/BostonCuts1832-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -205,6 +205,8 @@ The fonts and editable font source data are available under your choice of the [
 - [Specimen of printing types and ornaments, J. Howe & Co. (1830), unpaginated PDF page 170, archive leaf 170](https://archive.org/details/specimenofprinti00jhow/page/n170/mode/1up) — 1830 US publication, public domain by age. Library of Congress scan; the retained archive record states that the Library is unaware of copyright restrictions. [Rights basis](https://archive.org/details/specimenofprinti00jhow).
 - [Specimen of printing types and ornaments, J. Howe & Co. (1830), unpaginated PDF page 244, archive leaf 244](https://archive.org/details/specimenofprinti00jhow/page/n244/mode/1up) — 1830 US publication, public domain by age. Library of Congress scan; the retained archive record states that the Library is unaware of copyright restrictions. [Rights basis](https://archive.org/details/specimenofprinti00jhow).
 - [John Ryan Foundry, Latest and Standard Faces in Type (1894), Newspaper Cuts, printed p. 387, archive leaf 293](https://archive.org/details/lateststandardfa00ryan/page/n293/mode/1up) — United States publication of 1894, public domain by age. Library of Congress copy digitized for Internet Archive. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
+- [MacKellar, Smiths & Jordan, 1878, printed p. 911](https://archive.org/details/eleventhbookofsp00mack/page/n825/mode/1up) — Original United States printing published in 1878, public domain. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
+- [MacKellar, Smiths & Jordan, 1885, printed p. 911](https://archive.org/details/cu31924032183760/page/n1011/mode/1up) — Original United States printing published in 1885, public domain. [Rights basis](https://archive.org/details/cu31924032183760).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

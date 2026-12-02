@@ -131,3 +131,5 @@ impressions, monochrome and tonal interpretations, and actual font sizes.
 ## Longhorn bull source
 
 The stable icon `boston-1832-p333-470` uses the matching No.288 impression in Bruce’s 1828 specimen, unnumbered PDF page 243. It preserves a clearer eye, muzzle and front-leg engraving. The Boston source remains retained and the exact replacement crop and thresholds are in `bruce1828-quality-revision.json`. Both the monochrome outline and three tone regions use the new observed pixels; no engraving was invented. The original advance and character assignment are preserved.
+
+The selected original impressions preserve fine engraving in Nos. 2572. The paired 1878 and 1885 charts corroborate the complete casts.

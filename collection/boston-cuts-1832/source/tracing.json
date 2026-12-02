@@ -1266,38 +1266,47 @@
       }
     },
     "": {
-      "file": "reference/pdf-235.png",
       "box": [
-        1592,
-        1784,
-        2203,
-        2252
+        287,
+        1695,
+        736,
+        2057
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "rotation": 0,
+      "erase": [
+        [
+          0,
+          0,
+          332,
+          17
+        ]
+      ],
+      "height": 1390.903930553557,
+      "y_min": 180.18161170038292,
+      "center_vertical": false,
       "bearings": [
-        64,
-        64
+        55.331142458698395,
+        0
       ],
-      "paper_normalization_radius": 0,
-      "threshold": 135,
-      "frame_threshold": 155,
-      "blur": 0.3,
-      "component_min_area": 3,
+      "blur": 0.24,
+      "threshold": 168,
+      "component_min_area": 4,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Observed historical impression, uniformly scaled. Catalogue labels excluded; documented erasures remove only separate type and neighbouring fragments. Three vector tones interpret observed scan strength.",
+      "alphamax": 0.88,
+      "tolerance": 0.27,
+      "frame_threshold": 220,
       "multitone": {
         "thresholds": {
-          "primary": 105,
-          "secondary": 135,
-          "tertiary": 155
+          "primary": 111,
+          "secondary": 168,
+          "tertiary": 220
         },
-        "separation": "native-mask-bands",
-        "round_inputs": false
-      }
+        "separation": "native-mask-bands"
+      },
+      "file": "reference/mackellar-1878-p911-n825.jp2",
+      "advance_width": 1928,
+      "ink_width": 1814.858918799315,
+      "center": false
     },
     "": {
       "file": "reference/pdf-235.png",

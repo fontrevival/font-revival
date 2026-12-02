@@ -1,0 +1,146 @@
+{
+  "family": "boston-cuts-1832",
+  "base_directory": "collection/boston-cuts-1832",
+  "base_manifest_sha256": "1cc9d8f7a067298f2ad688cd5e42baed471b11bc9fa7015f0b683ac3991609ed",
+  "acceptable_frame_fit": true,
+  "relative_fit": 1.069819641381367,
+  "sources": [
+    {
+      "file": "reference/mackellar-1878-p911-n825.jp2",
+      "native_file": "workspace/revival-ledger/chronological/mackellar-1885/rear-cuts-n837-1062/native/1878/n0825.jp2",
+      "sha256": "6403481733160eb8f8f8e9c92ea3b60c46a9c012321ba6f98df20e94c4d6549e",
+      "title": "MacKellar, Smiths & Jordan, 1878, printed p. 911",
+      "pixels": [
+        3150,
+        4271
+      ],
+      "printed_page": 911,
+      "archive_leaf": 825,
+      "url": "https://archive.org/details/eleventhbookofsp00mack/page/n825/mode/1up",
+      "rights_url": "https://archive.org/details/eleventhbookofsp00mack",
+      "rights": "Original United States printing published in 1878, public domain."
+    },
+    {
+      "file": "reference/mackellar-1885-p911-n1011.jp2",
+      "native_file": "workspace/revival-ledger/chronological/mackellar-1885/rear-cuts-n837-1062/native/1885/n1011.jp2",
+      "sha256": "de7201e035119e3d0db05964b7b4ea67a049e945202b517d9114018d452749fa",
+      "title": "MacKellar, Smiths & Jordan, 1885, printed p. 911",
+      "pixels": [
+        2780,
+        3802
+      ],
+      "printed_page": 911,
+      "archive_leaf": 1011,
+      "url": "https://archive.org/details/cu31924032183760/page/n1011/mode/1up",
+      "rights_url": "https://archive.org/details/cu31924032183760",
+      "rights": "Original United States printing published in 1885, public domain."
+    }
+  ],
+  "positions": [
+    {
+      "printed_page": 911,
+      "position": "2572",
+      "id": "boston-1832-p235-124",
+      "earlier_source_box": [
+        287,
+        1695,
+        736,
+        2057
+      ],
+      "earlier_source": "workspace/revival-ledger/chronological/mackellar-1885/rear-cuts-n837-1062/native/1878/n0825.jp2",
+      "earlier_source_sha256": "6403481733160eb8f8f8e9c92ea3b60c46a9c012321ba6f98df20e94c4d6549e",
+      "earlier_native_crop": "quality-p911-2572-raw.png",
+      "earlier_native_crop_sha256": "965d7e72774b7352f76726b8531b71aaff42efa81268070339da220cf6f5e1fd",
+      "proof": "proofs/p911-2572-stronger-impression-evaluation.jpg",
+      "proof_sha256": "9721ca3c0860c63e369dc8ac0f9a70c2500dd0fcf236b267f97975a488fdf48b",
+      "comparison_geometry": "Normalized all display sizes while preserving each impression aspect.",
+      "number": 2572,
+      "archive_leaf": 825,
+      "source_year": 1878,
+      "glyph": "uniE024",
+      "codepoint": "E024",
+      "recipe": {
+        "box": [
+          287,
+          1695,
+          736,
+          2057
+        ],
+        "rotation": 0,
+        "erase": [
+          [
+            0,
+            0,
+            332,
+            17
+          ]
+        ],
+        "height": 1390.903930553557,
+        "y_min": 180.18161170038292,
+        "center_vertical": false,
+        "bearings": [
+          55.331142458698395,
+          0
+        ],
+        "blur": 0.24,
+        "threshold": 168,
+        "component_min_area": 4,
+        "fill_holes": 0,
+        "alphamax": 0.88,
+        "tolerance": 0.27,
+        "frame_threshold": 220,
+        "multitone": {
+          "thresholds": {
+            "primary": 111,
+            "secondary": 168,
+            "tertiary": 220
+          },
+          "separation": "native-mask-bands"
+        },
+        "file": "reference/mackellar-1878-p911-n825.jp2",
+        "advance_width": 1928,
+        "ink_width": 1814.858918799315,
+        "center": false
+      },
+      "tonal_layers": [
+        {
+          "glyph": "uniE024.primary",
+          "role": "primary",
+          "opacity": 1
+        },
+        {
+          "glyph": "uniE024.secondary",
+          "role": "secondary",
+          "opacity": 0.55
+        },
+        {
+          "glyph": "uniE024.tertiary",
+          "role": "tertiary",
+          "opacity": 0.25
+        }
+      ],
+      "unchanged_advance": 1928,
+      "previous_bounds": [
+        64.34314575050762,
+        231,
+        1864.0,
+        1568.4681791881453
+      ],
+      "source_file": "workspace/revival-ledger/chronological/mackellar-1885/rear-cuts-n837-1062/native/1878/n0825.jp2",
+      "source_sha256": "6403481733160eb8f8f8e9c92ea3b60c46a9c012321ba6f98df20e94c4d6549e",
+      "source_crop": "workspace/revival-ledger/chronological/mackellar-1885/rear-cuts-n837-1062/last-stable-ids/boston-cuts-1832/original-numbered-impression.png",
+      "source_crop_sha256": "965d7e72774b7352f76726b8531b71aaff42efa81268070339da220cf6f5e1fd",
+      "current_source": "workspace/revival-ledger/chronological/mackellar-1885/rear-cuts-n837-1062/p911-crops/2572.png",
+      "current_source_box": [
+        271,
+        1545,
+        647,
+        1853
+      ],
+      "selected_source_quality": "The original links the fine contour of the rear leg to the hoof and clarifies the tail strands and thin ground line.",
+      "outline_points": 2671,
+      "corrected_source": "workspace/revival-ledger/chronological/mackellar-1885/rear-cuts-n837-1062/last-stable-ids/boston-cuts-1832/isolated-source.png",
+      "corrected_source_sha256": "420e893f328ff4331866d9c886148c214b6ec16578244635987d14a96c7fcf30"
+    }
+  ]
+}
