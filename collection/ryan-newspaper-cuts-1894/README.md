@@ -4,7 +4,7 @@ Individually numbered advertising, trade, pictorial and emblematic engravings.
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**260 icon(s) · Version 1.003 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**260 icon(s) · Version 1.005 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/RyanNewspaperCuts1894-Regular.otf) · [TTF](fonts/RyanNewspaperCuts1894-Regular.ttf) · [WOFF2](web/RyanNewspaperCuts1894-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -100,7 +100,7 @@ The fonts and editable font source data are available under your choice of the [
 
 **Designer:** Engravers unidentified in the historic specimen
 
-**Observed:** The published drawings follow the numbered original impressions. The inventory retains each source location and design decision.
+**Observed:** The published drawings follow the numbered original impressions. The inventory retains each source location and design decision. The 1885 MacKellar devotional plates provide a stronger ink edge for the cuts identified in the source register.
 
 **Interpreted or new:** Contours follow native impressions with digital edge fitting, three discrete engraving tones and margins.
 
@@ -113,6 +113,20 @@ The fonts and editable font source data are available under your choice of the [
 - [ATF Collective Specimen Book, printed p. 803, part 34 PDF page 5](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-34-emblems-publicdomain.pdf#page=5) — Original United States plate published in 1895/6, public domain. CircuitousRoot scan from the Garland facsimile. The original historical page is retained. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
 - [MacKellar, Smiths & Jordan, Eleventh Book of Specimens, 1878, printed p. 933](https://archive.org/details/eleventhbookofsp00mack/page/n855/mode/1up) — Original United States printing published in 1878, public domain. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
 - [ATF Collective Specimen Book, printed p. 712, part 31 PDF page 1](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-31-cuts-and-logotypes-publicdomain.pdf#page=1) — Original United States plate published in 1895/6, public domain. CircuitousRoot scan from the Garland facsimile. The original historical page is retained. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
+- [Eleventh Book of Specimens, MacKellar, Smiths & Jordan (1878), devotional cuts, p. 943](https://archive.org/details/eleventhbookofsp00mack/page/n865/mode/1up) — Original United States publication of 1878, public domain by age. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
+- [Eleventh Book of Specimens, MacKellar, Smiths & Jordan (1885), devotional cuts, p. 943](https://archive.org/details/cu31924032183760/page/n1051/mode/1up) — Original United States publication of 1885, public domain by age. [Rights basis](https://archive.org/details/cu31924032183760).
+- [Eleventh Book of Specimens, MacKellar, Smiths & Jordan (1878), engraved cuts, p. 765](https://archive.org/details/eleventhbookofsp00mack/page/n665/mode/1up) — Original United States publication of 1878, public domain by age. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
+- [Eleventh Book of Specimens, MacKellar, Smiths & Jordan (1885), engraved cuts, p. 765](https://archive.org/details/cu31924032183760/page/n849/mode/1up) — Original United States publication of 1885, public domain by age. [Rights basis](https://archive.org/details/cu31924032183760).
+- [Eleventh Book of Specimens, MacKellar, Smiths & Jordan (1878), engraved cuts, p. 766](https://archive.org/details/eleventhbookofsp00mack/page/n667/mode/1up) — Original United States publication of 1878, public domain by age. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
+- [Eleventh Book of Specimens, MacKellar, Smiths & Jordan (1885), engraved cuts, p. 766](https://archive.org/details/cu31924032183760/page/n851/mode/1up) — Original United States publication of 1885, public domain by age. [Rights basis](https://archive.org/details/cu31924032183760).
+- [Eleventh Book of Specimens, MacKellar, Smiths & Jordan (1878), engraved cuts, p. 871](https://archive.org/details/eleventhbookofsp00mack/page/n783/mode/1up) — Original United States publication of 1878, public domain by age. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
+- [Eleventh Book of Specimens, MacKellar, Smiths & Jordan (1885), engraved cuts, p. 871](https://archive.org/details/cu31924032183760/page/n969/mode/1up) — Original United States publication of 1885, public domain by age. [Rights basis](https://archive.org/details/cu31924032183760).
+- [Eleventh Book of Specimens, MacKellar, Smiths & Jordan (1878), engraved cuts, p. 872](https://archive.org/details/eleventhbookofsp00mack/page/n785/mode/1up) — Original United States publication of 1878, public domain by age. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
+- [Eleventh Book of Specimens, MacKellar, Smiths & Jordan (1885), engraved cuts, p. 872](https://archive.org/details/cu31924032183760/page/n971/mode/1up) — Original United States publication of 1885, public domain by age. [Rights basis](https://archive.org/details/cu31924032183760).
+- [Eleventh Book of Specimens, MacKellar, Smiths & Jordan (1878), engraved cuts, p. 874](https://archive.org/details/eleventhbookofsp00mack/page/n789/mode/1up) — Original United States publication of 1878, public domain by age. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
+- [Eleventh Book of Specimens, MacKellar, Smiths & Jordan (1885), engraved cuts, p. 874](https://archive.org/details/cu31924032183760/page/n975/mode/1up) — Original United States publication of 1885, public domain by age. [Rights basis](https://archive.org/details/cu31924032183760).
+- [Eleventh Book of Specimens, MacKellar, Smiths & Jordan (1878), engraved cuts, p. 923](https://archive.org/details/eleventhbookofsp00mack/page/n847/mode/1up) — Original United States publication of 1878, public domain by age. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
+- [Eleventh Book of Specimens, MacKellar, Smiths & Jordan (1885), engraved cuts, p. 923](https://archive.org/details/cu31924032183760/page/n1033/mode/1up) — Original United States publication of 1885, public domain by age. [Rights basis](https://archive.org/details/cu31924032183760).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

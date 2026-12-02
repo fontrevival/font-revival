@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "id": "title-black-1881",
+  "name": "Title Black 1881",
+  "postscript_name": "TitleBlack1881-Regular",
+  "year": 1881,
+  "version": "1.000",
+  "style": "Regular",
+  "designer": "William W. Jackson",
+  "foundry": "MacKellar, Smiths & Jordan, Philadelphia",
+  "description": "William W. Jackson’s wide, sharp blackletter with original high-contrast ornamental capitals.",
+  "character_style": "mixed-case",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-",
+  "sample_text": "Public Speakers",
+  "character_set_notes": "Original A–Z and a–z, original figures 0–9, and the hyphen in MacKellar’s original Time-Honored Customs.",
+  "observed": "US Design Patent 12,561 gives both full alphabets. The 1885 MacKellar specimen names the face Title Black and supplies the complete figures, hyphen and clearer commercial impressions of selected capitals.",
+  "reconstructed": "Digital spacing and consistent baseline registration between original impressions.",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "sources": [
+    {
+      "file": "reference/mackellar-1885-title-black-p519-n593.jp2",
+      "title": "MacKellar, Smiths & Jordan, Eleventh Book of Specimens (1885), Title Black, p. 519",
+      "url": "https://archive.org/details/cu31924032183760/page/n593/mode/1up",
+      "rights_url": "https://archive.org/details/cu31924032183760/page/n593/mode/1up",
+      "sha256": "64c3e51f9e7bdd0955ebf7b58394acfd1934749a2c3a52aad27c70de5523f05e",
+      "rights": "Original United States letterpress specimen or signed patent, public domain by age.",
+      "archive_leaf": 593,
+      "printed_page": 519,
+      "native_dimensions": [
+        2780,
+        3802
+      ]
+    },
+    {
+      "file": "reference/us-design-patent-D12561-sheet-1.png",
+      "title": "William W. Jackson, US Design Patent 12,561, original drawing",
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D012561",
+      "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D012561",
+      "sha256": "bce7f85f9a7be60035014993f489e0faaf7b6970d2667ecdf5067a2e6bf87583",
+      "rights": "Original United States letterpress specimen or signed patent, public domain by age.",
+      "extraction": "First unmodified native raster embedded in the official patent.",
+      "native_dimensions": [
+        2560,
+        3300
+      ]
+    },
+    {
+      "file": "reference/us-design-patent-D12561.pdf",
+      "title": "William W. Jackson, US Design Patent 12,561, November 1, 1881",
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D012561",
+      "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D012561",
+      "sha256": "965ee969d634df680f55c93d3f024f507eac1a2a6c4a9b695498b7f9b40d16f2",
+      "rights": "Original United States letterpress specimen or signed patent, public domain by age."
+    }
+  ],
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Pillow",
+      "Potrace 1.16",
+      "fontTools"
+    ],
+    "notes": "Two direct primary sources cover all encoded original characters."
+  }
+}

@@ -4,7 +4,7 @@ Job, cylinder and hand presses, ink distribution systems, furniture and stereoty
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**21 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**21 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/RyanPrintingPresses1894-Regular.otf) · [TTF](fonts/RyanPrintingPresses1894-Regular.ttf) · [WOFF2](web/RyanPrintingPresses1894-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -115,6 +115,7 @@ The fonts and editable font source data are available under your choice of the [
 - [Latest and Standard Faces in Type, printed p. 455](https://archive.org/details/lateststandardfa00ryan/page/n361/mode/1up) — United States edition, 1894, public domain. Library of Congress copy and scan. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
 - [Latest and Standard Faces in Type, printed p. 456](https://archive.org/details/lateststandardfa00ryan/page/n362/mode/1up) — United States edition, 1894, public domain. Library of Congress copy and scan. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
 - [Latest and Standard Faces in Type, printed p. 457](https://archive.org/details/lateststandardfa00ryan/page/n363/mode/1up) — United States edition, 1894, public domain. Library of Congress copy and scan. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
+- [Eleventh Book of Specimens, revised 1885, Labour-Saving Quotation Furniture, archive n23](https://archive.org/details/cu31924032183760/page/n23/mode/1up) — Historical United States printing published in 1885, public domain by age. [Rights basis](https://archive.org/details/cu31924032183760).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and
