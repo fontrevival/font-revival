@@ -1,5 +1,9 @@
 # Changes
 
+## 1.009
+
+- Restore engraved detail in 2 designs from the Pacific Coast Blue Book. Their original catalogue citations and assigned characters remain available.
+
 ## 1.008
 
 - Restore stronger solid outlines for nine Floriated Border pieces from ATF folio 672.

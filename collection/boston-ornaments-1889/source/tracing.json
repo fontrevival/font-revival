@@ -13353,37 +13353,47 @@
       }
     },
     "": {
-      "file": "reference/boston-269.jp2",
       "box": [
-        1609,
-        769,
-        1818,
-        970
+        120,
+        2612,
+        453,
+        2948
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "rotation": 0,
+      "erase": [
+        [
+          327,
+          52,
+          333,
+          117
+        ]
+      ],
+      "height": 1806.8708191098783,
+      "y_min": -2.1250149610396916,
+      "center_vertical": false,
       "bearings": [
-        64,
-        64
+        59.71019564401182,
+        0
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 230,
-      "frame_threshold": 230,
-      "blur": 0.3,
-      "component_min_area": 2,
+      "blur": 0.24,
+      "threshold": 153,
+      "component_min_area": 4,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Native scan crop measured against the page grid; catalogue label excluded. Observed orientation retained. Reviewed native contact sheets; recorded masks exclude nested neighbours and catalogue labels without changing ornamental linework. Retain pale hairlines in the monochrome edition at the reviewed lightest-ink threshold.",
+      "alphamax": 0.88,
+      "tolerance": 0.27,
+      "frame_threshold": 180,
       "multitone": {
         "thresholds": {
-          "primary": 180,
-          "secondary": 215,
-          "tertiary": 230
+          "primary": 88,
+          "secondary": 132,
+          "tertiary": 180
         },
-        "notes": "Three disjoint regions interpret scan ink strengths after local paper correction; the printed page does not establish separately coloured inks."
-      }
+        "separation": "native-mask-bands"
+      },
+      "file": "reference/pacific-coast-blue-book-1896-n149.jp2",
+      "advance_width": 1925,
+      "ink_width": 1799.8031929473766,
+      "center": false
     },
     "": {
       "file": "reference/boston-269.jp2",
@@ -20031,37 +20041,40 @@
       }
     },
     "": {
-      "file": "reference/boston-270.jp2",
       "box": [
-        1405,
-        2021,
-        1481,
-        2098
+        219,
+        2324,
+        345,
+        2449
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "rotation": 0,
+      "erase": [],
+      "height": 1735.4236267957374,
+      "y_min": 40.779774011975015,
+      "center_vertical": false,
       "bearings": [
-        64,
-        64
+        85.49892207905218,
+        0
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 180,
-      "frame_threshold": 230,
-      "blur": 0.3,
-      "component_min_area": 2,
+      "blur": 0.24,
+      "threshold": 148,
+      "component_min_area": 4,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Native scan crop measured against the page grid; catalogue label excluded. Observed orientation retained. Reviewed native contact sheets; recorded masks exclude nested neighbours and catalogue labels without changing ornamental linework. Keep the engraved white spaces open in dense small forms at monochrome threshold 180.",
+      "alphamax": 0.88,
+      "tolerance": 0.27,
+      "frame_threshold": 173,
       "multitone": {
         "thresholds": {
-          "primary": 180,
-          "secondary": 215,
-          "tertiary": 230
+          "primary": 89,
+          "secondary": 130,
+          "tertiary": 173
         },
-        "notes": "Three disjoint regions interpret scan ink strengths after local paper correction; the printed page does not establish separately coloured inks."
-      }
+        "separation": "native-mask-bands"
+      },
+      "file": "reference/pacific-coast-blue-book-1896-n553.jp2",
+      "advance_width": 1921,
+      "ink_width": 1723.5614529598076,
+      "center": false
     },
     "": {
       "file": "reference/boston-270.jp2",
