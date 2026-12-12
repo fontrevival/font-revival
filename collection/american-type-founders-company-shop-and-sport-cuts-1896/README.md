@@ -4,7 +4,7 @@ Shop trades, clocks, sports, oil-work engravings, and the Liberty Bell.
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**37 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**37 icon(s) · Version 1.004 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/AmericanTypeFoundersCompanyShopAndSportCuts1896-Regular.otf) · [TTF](fonts/AmericanTypeFoundersCompanyShopAndSportCuts1896-Regular.ttf) · [WOFF2](web/AmericanTypeFoundersCompanyShopAndSportCuts1896-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -25,7 +25,7 @@ transparent background. Change `height` to resize it; the proportions are retain
 
 ```html
 <img src="collection/american-type-founders-company-shop-and-sport-cuts-1896/svg/multitone/american-type-founders-company-1896-p758-general-cut-2467.svg"
-     alt="Winged child seated with a rounded vessel" height="96">
+     alt="Winged child seated with a heart" height="96">
 ```
 
 An `<img>` has its own colour context: page CSS cannot recolour its internal
@@ -53,7 +53,7 @@ and two strengths of red. Each colour and opacity can be changed independently.
     --fr-tertiary-opacity: 0.25;
   }
 </style>
-<svg class="revival-cut" role="img" aria-label="Winged child seated with a rounded vessel">
+<svg class="revival-cut" role="img" aria-label="Winged child seated with a heart">
   <use href="collection/american-type-founders-company-shop-and-sport-cuts-1896/web/icons-multitone.svg#american-type-founders-company-1896-p758-general-cut-2467"></use>
 </svg>
 ```
@@ -78,7 +78,7 @@ the solid artwork; use the SVG examples above for three-tone artwork.
 <link rel="stylesheet" href="collection/american-type-founders-company-shop-and-sport-cuts-1896/web/icons.css">
 <span class="fr-icon fr-american-type-founders-company-1896-p758-general-cut-2467" aria-hidden="true"
       style="font-size:96px;color:#a5422c"></span>
-<span>Winged child seated with a rounded vessel</span>
+<span>Winged child seated with a heart</span>
 ```
 
 The example hides a decorative icon from screen readers and supplies visible
@@ -106,6 +106,13 @@ The fonts and editable font source data are available under your choice of the [
 
 - [American Type Founders Company Collective Specimen Book, printed p. 758, part 31 PDF page 31](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-31-cuts-and-logotypes-publicdomain.pdf#page=31) — Original United States plate published in 1895/6, public domain. CircuitousRoot scan from the Garland facsimile. The original historical page is retained. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
 - [American Type Founders Company Collective Specimen Book, printed p. 759, part 31 PDF page 32](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-31-cuts-and-logotypes-publicdomain.pdf#page=32) — Original United States plate published in 1895/6, public domain. CircuitousRoot scan from the Garland facsimile. The original historical page is retained. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
+- [The Cincinnati Type Foundry Co.’s Specimen and Price-List, 1870. New York Public Library copy, HathiTrust PDF page 225](https://hdl.handle.net/2027/nyp.33433000823397?urlappend=%3Bseq=225) — United States edition published in Cincinnati in 1870. The original printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000823397).
+- [The Cincinnati Type Foundry Co.’s Specimen and Price-List, 1870. New York Public Library copy, HathiTrust PDF page 227](https://hdl.handle.net/2027/nyp.33433000823397?urlappend=%3Bseq=227) — United States edition published in Cincinnati in 1870. The original printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000823397).
+- [Seventeenth Book of Specimens from the Cincinnati Type Foundry, 1888. New York Public Library copy, printed p. 24, PDF page 248](https://hdl.handle.net/2027/nyp.33433006348324?urlappend=%3Bseq=248) — United States edition published in Cincinnati in 1888. The original printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433006348324).
+- [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n162](https://archive.org/details/fifteenthbookofs00cincrich/page/n162/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
+- [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n164](https://archive.org/details/fifteenthbookofs00cincrich/page/n164/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
+- [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n167](https://archive.org/details/fifteenthbookofs00cincrich/page/n167/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
+- [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n182](https://archive.org/details/fifteenthbookofs00cincrich/page/n182/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and
@@ -119,6 +126,6 @@ python scripts/fontrevival.py check american-type-founders-company-shop-and-spor
 python scripts/fontrevival.py glyph american-type-founders-company-shop-and-sport-cuts-1896 uniE000
 ```
 
-## Detailed engravings and font limits
+## Detailed icon fonts
 
-SVG and the editable CFF master retain the full outlines. The OTF, TTF and webfonts use reviewed approximations for outlines exceeding font renderer limits. Their measurements and master fingerprints are recorded in `source/truetype-glyphs/`; see `source/METHOD.md` for display-size review.
+The densest engravings use default OpenType `ccmp` shaping to assemble registered outline pieces. Each icon keeps one character code and its original advance width. This retains fine engraved detail while keeping each piece within renderer limits. Keep OpenType shaping enabled. Software that draws glyphs without shaping uses a simplified compatibility outline; use the SVG for full detail in those applications. The source manifest records each piece and the canonical drawing it belongs to.

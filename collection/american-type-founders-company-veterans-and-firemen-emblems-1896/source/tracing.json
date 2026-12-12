@@ -47,39 +47,59 @@
       "notes": "Individually numbered Grand Army of the Republic engraving. Native boundaries checked against the neighbouring stocks and prices."
     },
     "": {
+      "file": "reference/cincinnati-1882-n0153.jp2",
       "box": [
-        2576,
-        1039,
-        3037,
-        1963
+        995,
+        2084,
+        1555,
+        3045
       ],
+      "threshold": 168,
       "rotation": 0,
-      "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1350,
-      "bearings": [
-        40,
-        40
+      "erase": [
+        [
+          235,
+          897,
+          242,
+          904
+        ]
       ],
-      "blur": 0.24,
-      "threshold": 118,
-      "component_min_area": 3,
+      "blur": 0.26,
+      "component_min_area": 7,
+      "alphamax": 0.91,
+      "tolerance": 0.21,
       "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.31,
-      "frame_threshold": 194,
+      "advance_width": 488,
+      "height": 823.0,
+      "y_min": 26,
+      "bearings": [
+        41,
+        55.63932022500211
+      ],
+      "notes": "The raised wings and the horizontal stripes through the field of stars are clear. The engraving shows the standing figures and small lettering inside the open star.",
+      "frame_threshold": 185,
       "multitone": {
         "thresholds": {
-          "primary": 60,
-          "secondary": 170,
-          "tertiary": 194
+          "primary": 80,
+          "secondary": 141,
+          "tertiary": 185
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/atf-collective-1896-part34-page008.jpg",
-      "notes": "Individually numbered Grand Army of the Republic engraving. Native boundaries checked against the neighbouring stocks and prices."
+      "monochrome_adaptive_threshold": {
+        "minimum": 100,
+        "maximum": 184,
+        "radius": 3.65,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        0.8885585565022657,
+        0,
+        0,
+        0.8885585565022657,
+        3.6805406269048433,
+        48.7357856767469
+      ]
     },
     "": {
       "box": [

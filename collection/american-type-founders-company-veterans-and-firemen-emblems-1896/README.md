@@ -4,7 +4,7 @@ Veterans and Firemen Emblems from the Philadelphia collective specimen. Original
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**10 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**10 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/VeteransAndFiremenEmblems1896-Regular.otf) · [TTF](fonts/VeteransAndFiremenEmblems1896-Regular.ttf) · [WOFF2](web/VeteransAndFiremenEmblems1896-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -105,6 +105,7 @@ The fonts and editable font source data are available under your choice of the [
 **Interpreted or new:** Native ink is isolated with measured masks and traced with original proportions. Separate bands retain light engraving details.
 
 - [American Type Founders Company Collective Specimen Book, printed p. 806, part 34 PDF page 8](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-34-emblems-publicdomain.pdf#page=8) — Original United States plate published in 1895/6, public domain. CircuitousRoot scan from the Garland facsimile. The original historical page is retained. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
+- [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n153](https://archive.org/details/fifteenthbookofs00cincrich/page/n153/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and
