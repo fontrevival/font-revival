@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "palmer-rey-scotch-roman-no-17-1884",
+  "name": "Palmer and Rey Scotch Roman No. 17 1884",
+  "style": "Regular",
+  "postscript_name": "PalmerReyScotchRomanNo171884-Regular",
+  "year": 1884,
+  "version": "1.000",
+  "designer": "Uncredited in the specimens",
+  "foundry": "Palmer & Rey",
+  "description": "A Scotch Roman with fine serifs, a looped curl on the tail of Q and a separate set of small capitals.",
+  "observed": "The 1884 Scotch Romans sheet prints two sizes of No. 17. The Pica setting includes a paragraph beginning with The Republicans, two alphabets of capitals and a line of figures with currency signs. The corresponding Pica setting appears under Series 10 on page 39 of the 1887 book.",
+  "reconstructed": "Pica establishes the proportions of the case. Small Pica contributes j, q, x and the ampersand. The exclamation point, question mark and colon come from Long Primer No. 17. The supporting sizes share the principal baselines. Spacing and vertical metrics are editorial.",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "character_style": "mixed-case",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,;-!?:&$£",
+  "character_set_notes": "The two alphabets, ten figures, ampersand, two currency signs, seven punctuation marks and space have separate encodings. The smcp and c2sc features select the 26 printed small capitals.",
+  "sample_text": "Palmer & Rey",
+  "sources": [
+    {
+      "title": "Palmer & Rey, New Specimen Book, 1884, archive leaf n22",
+      "file": "reference/palmer-rey-1884-n0022.jp2",
+      "url": "https://archive.org/details/newspecimenbook00palmrich/page/n22/mode/1up",
+      "rights_url": "https://archive.org/details/newspecimenbook00palmrich",
+      "rights": "Printed in San Francisco in 1884. The original printing is in the public domain in the United States.",
+      "archive_leaf": 22,
+      "archive_member": "newspecimenbook00palmrich_raw_jp2/newspecimenbook00palmrich_raw_0022.jp2",
+      "sha256": "18903bc1bc3b8a24faa1f9038cccab80e5829b748818bad025fe327883f20cf5",
+      "pixels": [
+        5010,
+        3336
+      ],
+      "pdf_page": 22
+    },
+    {
+      "title": "Palmer & Rey, New Specimen Book, 1884, archive leaf n21",
+      "file": "reference/palmer-rey-1884-n0021.jp2",
+      "url": "https://archive.org/details/newspecimenbook00palmrich/page/n21/mode/1up",
+      "rights_url": "https://archive.org/details/newspecimenbook00palmrich",
+      "rights": "Printed in San Francisco in 1884. The original printing is in the public domain in the United States.",
+      "archive_leaf": 21,
+      "archive_member": "newspecimenbook00palmrich_raw_jp2/newspecimenbook00palmrich_raw_0021.jp2",
+      "sha256": "5ecc280ac8eb370acfed6da1fc41d9521da6b58b73dbe7d6cbba69261e0991e7",
+      "pixels": [
+        5010,
+        3336
+      ],
+      "pdf_page": 21
+    },
+    {
+      "title": "Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n49",
+      "file": "reference/palmer-rey-1887-n0049.jp2",
+      "url": "https://archive.org/details/thirdrevisedspec00palmrich/page/n49/mode/1up",
+      "rights_url": "https://archive.org/details/thirdrevisedspec00palmrich",
+      "rights": "Printed in San Francisco in 1887. The original printing is in the public domain in the United States.",
+      "archive_leaf": 49,
+      "archive_member": "thirdrevisedspec00palmrich_raw_jp2/thirdrevisedspec00palmrich_raw_0049.jp2",
+      "sha256": "fbfd2c6e8bb3136c2191ef6ba96ae8c9eba6269e9b429cad7a7d26bcfd43384c",
+      "pixels": [
+        5010,
+        3336
+      ],
+      "pdf_page": 49,
+      "printed_page": 39
+    }
+  ],
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Pillow",
+      "Potrace 1.16",
+      "FontTools"
+    ],
+    "notes": "The native crop records distinguish both editions by leaf, printed body name and sample word. The figures share one advance."
+  }
+}

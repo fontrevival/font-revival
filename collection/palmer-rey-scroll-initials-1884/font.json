@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": "palmer-rey-scroll-initials-1884",
+  "name": "Palmer and Rey Scroll Initials 1884",
+  "style": "Regular",
+  "version": "1.000",
+  "postscript_name": "PalmerReyScrollInitials1884-Regular",
+  "year": 1884,
+  "designer": "Uncredited in the specimen",
+  "foundry": "Palmer & Rey",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "description": "A serif capital at the centre of a tall pen flourish. The 1884 San Francisco specimen shows these initials in four overlapping series.",
+  "observed": "The line of Series 40 runs from A to P. Series 41 continues from Q to Z and repeats A, B and C. The larger Series 42 and 43 show D to N and O to V. The flourishes follow the same paths at the repeated letters, including the loop to the left of O and the diamond below U.",
+  "reconstructed": "The central serif letters share a digital baseline. Three scales relate the selected sizes, leaving the surrounding scrolls, fine stems and irregular widths intact. Spacing and line metrics are editorial.",
+  "sample_text": "SCROLL INITIALS",
+  "character_style": "capitals-only",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+  "character_set_notes": "A–Z and space. The four settings advertise sets of 26 initials. Every letter has a direct impression.",
+  "sources": [
+    {
+      "title": "Palmer & Rey, New Specimen Book, 1884, archive leaf n85",
+      "file": "reference/palmer-rey-1884-n0085.jp2",
+      "url": "https://archive.org/details/newspecimenbook00palmrich/page/n85/mode/1up",
+      "rights_url": "https://archive.org/details/newspecimenbook00palmrich",
+      "rights": "Printed in San Francisco in 1884. The original printing is in the public domain in the United States.",
+      "archive_leaf": 85,
+      "archive_member": "newspecimenbook00palmrich_raw_jp2/newspecimenbook00palmrich_raw_0085.jp2",
+      "sha256": "91e7bf2a402ef394dc622a3741345a5a60ece9dc90a13368490b9f803cf0c7c6",
+      "pixels": [
+        5010,
+        3336
+      ],
+      "pdf_page": 85
+    },
+    {
+      "title": "Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n231",
+      "file": "reference/palmer-rey-1887-n0231.jp2",
+      "url": "https://archive.org/details/thirdrevisedspec00palmrich/page/n231/mode/1up",
+      "rights_url": "https://archive.org/details/thirdrevisedspec00palmrich",
+      "rights": "Printed in San Francisco in 1887. The original printing is in the public domain in the United States.",
+      "archive_leaf": 231,
+      "archive_member": "thirdrevisedspec00palmrich_raw_jp2/thirdrevisedspec00palmrich_raw_0231.jp2",
+      "sha256": "ba727ebe36415813bbf84c5febdbfb7de0490d088d5f6ed176e7fe3d0ffe4178",
+      "pixels": [
+        5010,
+        3336
+      ],
+      "pdf_page": 231,
+      "printed_page": 221
+    }
+  ],
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Potrace 1.16",
+      "FontTools",
+      "Pillow"
+    ],
+    "notes": "Initials, Series 40–43. The 1884 leaf supplies every outline. The 1887 setting on printed page 221 confirms the order, overlapping letters and flourishes."
+  }
+}
