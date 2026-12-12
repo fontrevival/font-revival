@@ -1464,37 +1464,52 @@
       }
     },
     "": {
-      "file": "reference/boston-258.jp2",
+      "file": "reference/palmer-rey-1884-n0126.jp2",
       "box": [
-        1956,
-        1846,
-        2128,
-        2000
+        1669,
+        1127,
+        1820,
+        1308
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
-      ],
-      "paper_normalization_radius": 12,
-      "threshold": 215,
-      "frame_threshold": 230,
-      "blur": 0.3,
-      "component_min_area": 2,
+      "threshold": 175,
+      "rotation": 90,
+      "erase": [],
+      "blur": 0.35,
+      "component_min_area": 6,
+      "alphamax": 0.86,
+      "tolerance": 0.18,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Individual piece measured against the native scan; catalogue labels and ordinary sample text excluded. Clear edges preserve extremities without stretching.",
+      "advance_width": 1928,
+      "height": 1503.9789236526938,
+      "y_min": 149.34900034781222,
+      "bearings": [
+        76.595789453747,
+        70
+      ],
+      "notes": "The leftmost fold retains its fine curved upper edge. Fine hatching follows both shaded turns below.",
+      "frame_threshold": 164,
       "multitone": {
         "thresholds": {
-          "primary": 180,
-          "secondary": 215,
-          "tertiary": 230
+          "primary": 109,
+          "secondary": 139,
+          "tertiary": 164
         },
-        "notes": "Three disjoint regions interpret scan ink strengths after local paper correction; the printed page does not establish separately coloured inks."
-      }
+        "separation": "native-mask-bands"
+      },
+      "monochrome_adaptive_threshold": {
+        "radius": 3.3,
+        "minimum": 103,
+        "maximum": 175,
+        "offset": 1
+      },
+      "post_trace_transform": [
+        0.991702274013238,
+        0.010177737731424595,
+        -0.010177737731424595,
+        0.991702274013238,
+        12.45112759116546,
+        -10.476449185164029
+      ]
     },
     "": {
       "file": "reference/boston-258.jp2",
@@ -1563,37 +1578,52 @@
       }
     },
     "": {
-      "file": "reference/boston-258.jp2",
+      "file": "reference/palmer-rey-1884-n0126.jp2",
       "box": [
-        2420,
-        1846,
-        2588,
-        2002
+        1662,
+        1954,
+        1811,
+        2129
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
-      ],
-      "paper_normalization_radius": 12,
-      "threshold": 215,
-      "frame_threshold": 230,
-      "blur": 0.3,
-      "component_min_area": 2,
+      "threshold": 175,
+      "rotation": 90,
+      "erase": [],
+      "blur": 0.35,
+      "component_min_area": 6,
+      "alphamax": 0.86,
+      "tolerance": 0.18,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Individual piece measured against the native scan; catalogue labels and ordinary sample text excluded. Clear edges preserve extremities without stretching.",
+      "advance_width": 1928,
+      "height": 1522.8235817722182,
+      "y_min": 140.89777777777778,
+      "bearings": [
+        68,
+        69.55343650457917
+      ],
+      "notes": "Three fine strokes shade the middle fold. The curl at the far right has an open white return and two internal lines.",
+      "frame_threshold": 157,
       "multitone": {
         "thresholds": {
-          "primary": 180,
-          "secondary": 215,
-          "tertiary": 230
+          "primary": 102,
+          "secondary": 133,
+          "tertiary": 157
         },
-        "notes": "Three disjoint regions interpret scan ink strengths after local paper correction; the printed page does not establish separately coloured inks."
-      }
+        "separation": "native-mask-bands"
+      },
+      "monochrome_adaptive_threshold": {
+        "radius": 3.3,
+        "minimum": 103,
+        "maximum": 175,
+        "offset": 1
+      },
+      "post_trace_transform": [
+        0.9916092254628369,
+        0.010176782783788509,
+        -0.010176782783788509,
+        0.9916092254628369,
+        14.016430068057844,
+        -1.8209270254743615
+      ]
     },
     "": {
       "file": "reference/boston-258.jp2",
@@ -6644,7 +6674,7 @@
       "component_min_area": 2,
       "fill_holes": 0,
       "tolerance": 0.15,
-      "notes": "Individual piece measured against the native scan; catalogue labels and ordinary sample text excluded. Clear edges preserve extremities without stretching. Monochrome threshold 230 retains observed fine curls and hairlines, reviewed beside 180, 195 and 215 masks.",
+      "notes": "Combination Ornament L2 is a triple rule. The upper hairline has light ink at column 24 and the lower at columns 22 and 40. Small threshold windows retain the three faint passages. A detached three-pixel fleck above the lower stroke belongs to the paper.",
       "multitone": {
         "thresholds": {
           "primary": 180,
@@ -6652,7 +6682,80 @@
           "tertiary": 230
         },
         "notes": "Three disjoint regions interpret scan ink strengths after local paper correction; the printed page does not establish separately coloured inks."
-      }
+      },
+      "monochrome_threshold_regions": [
+        {
+          "points_fraction": [
+            [
+              0.1076923,
+              0.2830189
+            ],
+            [
+              0.1384615,
+              0.2830189
+            ],
+            [
+              0.1384615,
+              0.3207547
+            ],
+            [
+              0.1076923,
+              0.3207547
+            ]
+          ],
+          "threshold": 241
+        },
+        {
+          "points_fraction": [
+            [
+              0.1025641,
+              0.7169811
+            ],
+            [
+              0.1282051,
+              0.7169811
+            ],
+            [
+              0.1282051,
+              0.754717
+            ],
+            [
+              0.1025641,
+              0.754717
+            ]
+          ],
+          "threshold": 240
+        },
+        {
+          "points_fraction": [
+            [
+              0.1897436,
+              0.7169811
+            ],
+            [
+              0.225641,
+              0.7169811
+            ],
+            [
+              0.225641,
+              0.754717
+            ],
+            [
+              0.1897436,
+              0.754717
+            ]
+          ],
+          "threshold": 240
+        }
+      ],
+      "erase": [
+        [
+          32,
+          36,
+          34,
+          36
+        ]
+      ]
     },
     "": {
       "file": "reference/boston-262.jp2",
@@ -11384,37 +11487,75 @@
       }
     },
     "": {
-      "file": "reference/boston-259.jp2",
+      "file": "reference/palmer-rey-1884-n0132.jp2",
       "box": [
-        2459,
-        1368,
-        2541,
-        1450
+        3980,
+        745,
+        4046,
+        813
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
-      ],
-      "paper_normalization_radius": 12,
-      "threshold": 180,
-      "frame_threshold": 230,
-      "blur": 0.3,
+      "threshold": 158,
+      "rotation": 90,
+      "erase": [],
+      "blur": 0.2,
       "component_min_area": 2,
+      "alphamax": 0.86,
+      "tolerance": 0.18,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Individual piece measured against the native scan; catalogue labels and ordinary sample text excluded. Clear edges preserve extremities without stretching. Monochrome threshold 180 retains small open counters that fill at higher thresholds.",
+      "advance_width": 1928,
+      "height": 1720.6091659623776,
+      "y_min": 47.390834037622525,
+      "bearings": [
+        99.44121233692942,
+        67.6851480650239
+      ],
+      "notes": "The first flower on the Great Primer line has short strokes in each of the four broad petals. A small white opening separates the four arms at the centre.",
+      "frame_threshold": 158,
       "multitone": {
         "thresholds": {
-          "primary": 180,
-          "secondary": 215,
-          "tertiary": 230
+          "primary": 112,
+          "secondary": 135,
+          "tertiary": 158
         },
-        "notes": "Three disjoint regions interpret scan ink strengths after local paper correction; the printed page does not establish separately coloured inks."
-      }
+        "separation": "native-mask-bands"
+      },
+      "monochrome_adaptive_threshold": {
+        "radius": 3.0,
+        "minimum": 95,
+        "maximum": 158,
+        "offset": 2
+      },
+      "monochrome_threshold_regions": [
+        {
+          "threshold": 126,
+          "points_fraction": [
+            [
+              0.788,
+              0.589
+            ],
+            [
+              0.833,
+              0.589
+            ],
+            [
+              0.833,
+              0.618
+            ],
+            [
+              0.788,
+              0.618
+            ]
+          ]
+        }
+      ],
+      "post_trace_transform": [
+        1.0058299436499583,
+        0,
+        0,
+        1.0058299436499583,
+        -8.949201584000434,
+        -9.941472750425191
+      ]
     },
     "": {
       "file": "reference/boston-259.jp2",
@@ -11549,37 +11690,75 @@
       }
     },
     "": {
-      "file": "reference/boston-259.jp2",
+      "file": "reference/palmer-rey-1884-n0132.jp2",
       "box": [
-        2030,
-        1337,
-        2134,
-        1436
+        3929,
+        1714,
+        4026,
+        1814
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "threshold": 158,
+      "rotation": 90,
+      "erase": [],
+      "blur": 0.2,
+      "component_min_area": 3,
+      "alphamax": 0.86,
+      "tolerance": 0.18,
+      "fill_holes": 0,
+      "advance_width": 1928,
+      "height": 1707.4530046102402,
+      "y_min": 44,
       "bearings": [
-        64,
+        64.70180537553527,
         64
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 215,
-      "frame_threshold": 230,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Individual piece measured against the native scan; catalogue labels and ordinary sample text excluded. Clear edges preserve extremities without stretching.",
+      "notes": "An outlined cross encloses four short strokes. The hatching runs in different directions around it. A lighter return on the lower right completes the outline.",
+      "frame_threshold": 158,
       "multitone": {
         "thresholds": {
-          "primary": 180,
-          "secondary": 215,
-          "tertiary": 230
+          "primary": 106,
+          "secondary": 136,
+          "tertiary": 158
         },
-        "notes": "Three disjoint regions interpret scan ink strengths after local paper correction; the printed page does not establish separately coloured inks."
-      }
+        "separation": "native-mask-bands"
+      },
+      "monochrome_adaptive_threshold": {
+        "radius": 3.0,
+        "minimum": 95,
+        "maximum": 158,
+        "offset": 2
+      },
+      "monochrome_threshold_regions": [
+        {
+          "threshold": 156,
+          "points_fraction": [
+            [
+              0.37,
+              0.55
+            ],
+            [
+              0.41,
+              0.55
+            ],
+            [
+              0.41,
+              0.59
+            ],
+            [
+              0.37,
+              0.59
+            ]
+          ]
+        }
+      ],
+      "post_trace_transform": [
+        1.017964406389593,
+        0,
+        0,
+        1.017964406389593,
+        -0.9070349516237002,
+        -9.021013494058707
+      ]
     },
     "": {
       "file": "reference/boston-259.jp2",
@@ -14370,37 +14549,179 @@
       ]
     },
     "": {
-      "file": "reference/boston-269.jp2",
+      "file": "reference/cincinnati-1882-n0116.jp2",
       "box": [
-        1117,
-        1546,
-        1327,
-        1739
+        1766,
+        932,
+        2027,
+        1184
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
+      "threshold": 187,
+      "rotation": 0,
+      "erase": [
+        [
+          170,
+          151,
+          177,
+          157
+        ],
+        [
+          159,
+          93,
+          166,
+          97
+        ],
+        [
+          88,
+          166,
+          90,
+          171
+        ],
+        [
+          53,
+          105,
+          56,
+          108
+        ],
+        [
+          126,
+          183,
+          129,
+          186
+        ],
+        [
+          137,
+          119,
+          139,
+          121
+        ],
+        [
+          125,
+          216,
+          127,
+          217
+        ],
+        [
+          217,
+          22,
+          220,
+          22
+        ],
+        [
+          180,
+          153,
+          180,
+          156
+        ],
+        [
+          22,
+          69,
+          25,
+          69
+        ],
+        [
+          101,
+          234,
+          102,
+          235
+        ],
+        [
+          64,
+          197,
+          66,
+          197
+        ],
+        [
+          46,
+          105,
+          48,
+          105
+        ],
+        [
+          41,
+          53,
+          42,
+          54
+        ],
+        [
+          83,
+          148,
+          84,
+          148
+        ],
+        [
+          82,
+          200,
+          83,
+          200
+        ],
+        [
+          76,
+          131,
+          76,
+          132
+        ],
+        [
+          68,
+          116,
+          68,
+          117
+        ],
+        [
+          24,
+          26,
+          24,
+          27
+        ],
+        [
+          22,
+          72,
+          23,
+          72
+        ],
+        [
+          10,
+          14,
+          11,
+          14
+        ],
+        [
+          6,
+          20,
+          6,
+          21
+        ]
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 230,
-      "frame_threshold": 230,
-      "blur": 0.3,
+      "blur": 0.16,
       "component_min_area": 2,
+      "alphamax": 0.86,
+      "tolerance": 0.18,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Native scan crop measured against the page grid; catalogue label excluded. Observed orientation retained. Reviewed native contact sheets; recorded masks exclude nested neighbours and catalogue labels without changing ornamental linework. Retain pale hairlines in the monochrome edition at the reviewed lightest-ink threshold.",
+      "advance_width": 1922,
+      "height": 1800.3019978237562,
+      "y_min": -0.010791180736902106,
+      "bearings": [
+        63.94649475926974,
+        64.72276838727794
+      ],
+      "notes": "The upper horizontal loop is intact in 1882. Both Cincinnati settings confirm the open spiral and its descending tail.",
+      "frame_threshold": 191,
       "multitone": {
         "thresholds": {
-          "primary": 180,
-          "secondary": 215,
-          "tertiary": 230
+          "primary": 95,
+          "secondary": 151,
+          "tertiary": 191
         },
-        "notes": "Three disjoint regions interpret scan ink strengths after local paper correction; the printed page does not establish separately coloured inks."
-      }
+        "separation": "native-mask-bands"
+      },
+      "post_trace_transform": [
+        1.0067788910571018,
+        0,
+        0,
+        0.9990365100217289,
+        -0.430785910156942,
+        2.3369446178139697
+      ]
     },
     "": {
       "file": "reference/boston-269.jp2",
@@ -16975,85 +17296,225 @@
       ]
     },
     "": {
-      "file": "reference/boston-269.jp2",
+      "file": "reference/cincinnati-1882-n0116.jp2",
       "box": [
-        1874,
-        2940,
-        2028,
-        3087
+        966,
+        659,
+        1148,
+        830
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
-      ],
-      "paper_normalization_radius": 12,
-      "threshold": 230,
-      "frame_threshold": 230,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Native scan crop measured against the page grid; catalogue label excluded. Observed orientation retained. Reviewed native contact sheets; recorded masks exclude nested neighbours and catalogue labels without changing ornamental linework. Retain pale hairlines in the monochrome edition at the reviewed lightest-ink threshold.",
-      "multitone": {
-        "thresholds": {
-          "primary": 180,
-          "secondary": 215,
-          "tertiary": 230
-        },
-        "notes": "Three disjoint regions interpret scan ink strengths after local paper correction; the printed page does not establish separately coloured inks."
-      },
+      "threshold": 177,
+      "rotation": 0,
       "erase": [
         [
-          64,
-          124,
+          137,
+          65,
+          143,
+          68
+        ],
+        [
           154,
-          147
+          13,
+          157,
+          16
+        ],
+        [
+          67,
+          30,
+          69,
+          32
+        ],
+        [
+          10,
+          61,
+          12,
+          62
+        ],
+        [
+          179,
+          86,
+          180,
+          89
+        ],
+        [
+          166,
+          44,
+          168,
+          45
+        ],
+        [
+          147,
+          39,
+          150,
+          40
+        ],
+        [
+          20,
+          83,
+          20,
+          86
+        ],
+        [
+          140,
+          169,
+          141,
+          170
+        ],
+        [
+          109,
+          38,
+          110,
+          39
+        ],
+        [
+          62,
+          38,
+          63,
+          39
+        ],
+        [
+          50,
+          53,
+          51,
+          54
+        ],
+        [
+          161,
+          24,
+          162,
+          24
+        ],
+        [
+          127,
+          0,
+          128,
+          0
+        ],
+        [
+          104,
+          38,
+          104,
+          39
+        ],
+        [
+          80,
+          20,
+          80,
+          21
+        ],
+        [
+          60,
+          85,
+          60,
+          86
+        ],
+        [
+          41,
+          15,
+          42,
+          15
+        ],
+        [
+          14,
+          53,
+          14,
+          54
         ]
+      ],
+      "blur": 0.16,
+      "component_min_area": 2,
+      "alphamax": 0.86,
+      "tolerance": 0.18,
+      "fill_holes": 0,
+      "advance_width": 1927,
+      "height": 1800.0844013649048,
+      "y_min": -0.11622880321972873,
+      "bearings": [
+        64.22787077092332,
+        63.764780165421826
+      ],
+      "notes": "The Cincinnati impressions preserve the continuous paired lobes. A local threshold captures the light left edge of the upper loop.",
+      "frame_threshold": 203,
+      "multitone": {
+        "thresholds": {
+          "primary": 95,
+          "secondary": 151,
+          "tertiary": 203
+        },
+        "separation": "native-mask-bands"
+      },
+      "monochrome_threshold_regions": [
+        {
+          "points_fraction": [
+            [
+              0.104,
+              0.312
+            ],
+            [
+              0.174,
+              0.312
+            ],
+            [
+              0.174,
+              0.404
+            ],
+            [
+              0.104,
+              0.404
+            ]
+          ],
+          "threshold": 205
+        }
+      ],
+      "post_trace_transform": [
+        0.9829684314334237,
+        0,
+        0,
+        1.0088927526451066,
+        12.130543904951878,
+        -3.867584062793867
       ]
     },
     "": {
-      "file": "reference/boston-269.jp2",
+      "file": "reference/cincinnati-1882-n0116.jp2",
       "box": [
-        2028,
-        2940,
-        2182,
-        3087
+        1148,
+        659,
+        1332,
+        830
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "threshold": 174,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.16,
+      "component_min_area": 2,
+      "alphamax": 0.86,
+      "tolerance": 0.18,
+      "fill_holes": 0,
+      "advance_width": 1913,
+      "height": 1799.9589020100132,
+      "y_min": 0.04109798998675984,
       "bearings": [
         64,
-        64
+        64.17939882103974
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 230,
-      "frame_threshold": 230,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Native scan crop measured against the page grid; catalogue label excluded. Observed orientation retained. Reviewed native contact sheets; recorded masks exclude nested neighbours and catalogue labels without changing ornamental linework. Retain pale hairlines in the monochrome edition at the reviewed lightest-ink threshold.",
+      "notes": "The two lobes and the tapered descending curve meet without a gap in both Cincinnati impressions.",
+      "frame_threshold": 188,
       "multitone": {
         "thresholds": {
-          "primary": 180,
-          "secondary": 215,
-          "tertiary": 230
+          "primary": 95,
+          "secondary": 151,
+          "tertiary": 188
         },
-        "notes": "Three disjoint regions interpret scan ink strengths after local paper correction; the printed page does not establish separately coloured inks."
+        "separation": "native-mask-bands"
       },
-      "erase": [
-        [
-          0,
-          124,
-          90,
-          147
-        ]
+      "post_trace_transform": [
+        1.0102920571563703,
+        0,
+        0,
+        1.008094282267508,
+        -4.055031645822851,
+        -6.007467703618204
       ]
     },
     "": {

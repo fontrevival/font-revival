@@ -4,7 +4,7 @@ Word ornaments, floral details, border components and corners from the Boston Ty
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**715 icon(s) · Version 1.010 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**715 icon(s) · Version 1.012 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/BostonOrnaments1889-Regular.otf) · [TTF](fonts/BostonOrnaments1889-Regular.ttf) · [WOFF2](web/BostonOrnaments1889-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -131,6 +131,11 @@ The fonts and editable font source data are available under your choice of the [
 - [MacKellar, Smiths & Jordan, 1878, Brass Braces and Ornamental Dashes, p. 34](https://archive.org/details/eleventhbookofsp00mack/page/n33/mode/1up) — Original United States printing, public domain by age. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
 - [MacKellar, Smiths & Jordan, Eleventh Book of Specimens, 1885, p. 593. Corners.](https://archive.org/details/cu31924032183760/page/n661/mode/1up) — Original United States printing published in 1885, public domain. [Rights basis](https://archive.org/details/cu31924032183760).
 - [MacKellar, Smiths & Jordan, Eleventh Book of Specimens, 1878, p. 593. Corners.](https://archive.org/details/eleventhbookofsp00mack/page/n531/mode/1up) — Original United States printing published in 1878, public domain. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
+- [The Cincinnati Type Foundry Co.’s Specimen and Price-List, 1870. New York Public Library copy, HathiTrust PDF page 195](https://hdl.handle.net/2027/nyp.33433000823397?urlappend=%3Bseq=195) — United States edition published in Cincinnati in 1870. The original printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000823397).
+- [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n116](https://archive.org/details/fifteenthbookofs00cincrich/page/n116/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
+- [Palmer & Rey, New Specimen Book, 1884, archive leaf n126](https://archive.org/details/newspecimenbook00palmrich/page/n126/mode/1up) — Printed in San Francisco in 1884. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/newspecimenbook00palmrich).
+- [Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n155](https://archive.org/details/thirdrevisedspec00palmrich/page/n155/mode/1up) — Printed in San Francisco in 1887. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/thirdrevisedspec00palmrich).
+- [Palmer & Rey, New Specimen Book, 1884, archive leaf n132](https://archive.org/details/newspecimenbook00palmrich/page/n132/mode/1up) — Printed in San Francisco in 1884. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/newspecimenbook00palmrich).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

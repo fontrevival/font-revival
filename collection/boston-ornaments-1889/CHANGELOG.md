@@ -1,5 +1,14 @@
 # Changes
 
+## 1.012
+
+- Recover the outer folds and shaded returns of the two striped ribbon ends from the numbered Motto row. Recover petal hatching and the two centres of Series D, No. 5 from clearer impressions in Harper.
+
+## 1.011
+
+- Recover the hairline in Combination Ornament L2 and remove a speck of stray ink.
+- Restore the continuous curves of both No. 50 corners and the left spiral of No. 28 using sharper Cincinnati impressions.
+
 ## 1.010
 
 - Restore four ornamental dashes from their sharper MacKellar impressions. The 1892 printing preserves fine arms, leaves and diamond points.
@@ -11,12 +20,12 @@
 
 ## 1.008
 
-- Restore stronger solid outlines for nine Floriated Border pieces from ATF folio 672.
+- Restore stronger solid outlines for nine Floriated Border pieces from American Type Founders Company folio 672.
 - Keep the Boston specimen’s three-tone layers and all existing stock encodings.
 
 ## 1.007
 
-- Use the clearer ATF Collective impressions of the ringed dot and circular star.
+- Use the clearer American Type Founders Company Collective impressions of the ringed dot and circular star.
 
 ## 1.006
 

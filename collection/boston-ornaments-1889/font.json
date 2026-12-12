@@ -4,7 +4,7 @@
   "kind": "icons",
   "name": "Boston Ornaments 1889",
   "style": "Regular",
-  "version": "1.010",
+  "version": "1.012",
   "postscript_name": "BostonOrnaments1889-Regular",
   "year": 1889,
   "designer": "Individual designers and engravers unidentified",
@@ -266,6 +266,81 @@
       "url": "https://archive.org/details/eleventhbookofsp00mack/page/n531/mode/1up",
       "rights": "Original United States printing published in 1878, public domain.",
       "rights_url": "https://archive.org/details/eleventhbookofsp00mack"
+    },
+    {
+      "title": "The Cincinnati Type Foundry Co.’s Specimen and Price-List, 1870. New York Public Library copy, HathiTrust PDF page 195",
+      "file": "reference/cincinnati-1870-hathi-195.png",
+      "url": "https://hdl.handle.net/2027/nyp.33433000823397?urlappend=%3Bseq=195",
+      "rights_url": "https://hdl.handle.net/2027/nyp.33433000823397",
+      "rights": "United States edition published in Cincinnati in 1870. The original printing is in the public domain.",
+      "sha256": "a77dbe9f6c1a5b888b5af59908785f161accc4c2420d59b099bbabd6dddee44a",
+      "pixels": [
+        5850,
+        7650
+      ],
+      "pdf_page": 195
+    },
+    {
+      "title": "Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n116",
+      "file": "reference/cincinnati-1882-n0116.jp2",
+      "url": "https://archive.org/details/fifteenthbookofs00cincrich/page/n116/mode/1up",
+      "rights_url": "https://archive.org/details/fifteenthbookofs00cincrich",
+      "rights": "United States edition published in Cincinnati in 1882. The original printing is in the public domain.",
+      "archive_leaf": 116,
+      "archive_member": "fifteenthbookofs00cincrich_jp2/fifteenthbookofs00cincrich_0116.jp2",
+      "sha256": "76bd960e6363dd42614043c06ae79d34d7d681934f73ca178df082a873fca917",
+      "pixels": [
+        2372,
+        3990
+      ],
+      "pdf_page": null,
+      "printed_page": "83c"
+    },
+    {
+      "title": "Palmer & Rey, New Specimen Book, 1884, archive leaf n126",
+      "file": "reference/palmer-rey-1884-n0126.jp2",
+      "url": "https://archive.org/details/newspecimenbook00palmrich/page/n126/mode/1up",
+      "rights_url": "https://archive.org/details/newspecimenbook00palmrich",
+      "rights": "Printed in San Francisco in 1884. The original printing is in the public domain in the United States.",
+      "archive_leaf": 126,
+      "archive_member": "newspecimenbook00palmrich_raw_jp2/newspecimenbook00palmrich_raw_0126.jp2",
+      "sha256": "2efef8e36d08766d89fcb38f22f08a7cb68fdf484431517277a90dc55871af91",
+      "pixels": [
+        5010,
+        3336
+      ],
+      "pdf_page": 126
+    },
+    {
+      "title": "Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n155",
+      "file": "reference/palmer-rey-1887-n0155.jp2",
+      "url": "https://archive.org/details/thirdrevisedspec00palmrich/page/n155/mode/1up",
+      "rights_url": "https://archive.org/details/thirdrevisedspec00palmrich",
+      "rights": "Printed in San Francisco in 1887. The original printing is in the public domain in the United States.",
+      "archive_leaf": 155,
+      "archive_member": "thirdrevisedspec00palmrich_raw_jp2/thirdrevisedspec00palmrich_raw_0155.jp2",
+      "sha256": "4a13fe778500234a1b1677d08a741b2122d524a3eb180397b847d047cf674557",
+      "pixels": [
+        5010,
+        3336
+      ],
+      "pdf_page": 155,
+      "printed_page": 145
+    },
+    {
+      "title": "Palmer & Rey, New Specimen Book, 1884, archive leaf n132",
+      "file": "reference/palmer-rey-1884-n0132.jp2",
+      "url": "https://archive.org/details/newspecimenbook00palmrich/page/n132/mode/1up",
+      "rights_url": "https://archive.org/details/newspecimenbook00palmrich",
+      "rights": "Printed in San Francisco in 1884. The original printing is in the public domain in the United States.",
+      "archive_leaf": 132,
+      "archive_member": "newspecimenbook00palmrich_raw_jp2/newspecimenbook00palmrich_raw_0132.jp2",
+      "sha256": "cb32773552276f6e5d0843b377487db52f138b0d53d23c31d2f27562a6312f98",
+      "pixels": [
+        5010,
+        3336
+      ],
+      "pdf_page": 132
     }
   ],
   "icons": [
@@ -1827,20 +1902,21 @@
     },
     {
       "id": "boston-1889-p258-word-12-2",
-      "name": "Striped ribbon curl, left, 24 point",
+      "name": "Striped ribbon curl, left",
       "specimen_number": "word-12-2",
-      "printed_page": 258,
-      "pdf_page": 266,
+      "printed_page": null,
+      "pdf_page": 126,
       "tags": [
         "ribbon",
-        "shield",
+        "banner",
         "stripes",
-        "divider",
+        "hatching",
+        "curl",
         "terminal"
       ],
       "codepoint": "E02C",
       "glyph": "uniE02C",
-      "source_index": 0,
+      "source_index": 29,
       "recommended_min_px": 64,
       "multitone_layers": [
         {
@@ -1858,7 +1934,14 @@
           "role": "tertiary",
           "opacity": 0.25
         }
-      ]
+      ],
+      "catalogue_location": {
+        "source_index": 0,
+        "printed_page": 258,
+        "pdf_page": 266
+      },
+      "source_label": "Double Pica Motto, No. 1",
+      "source_location": "Palmer & Rey, 1884, archive leaf n126, PDF page 126, Double Pica Motto, No. 1"
     },
     {
       "id": "boston-1889-p258-word-12-3",
@@ -1932,20 +2015,21 @@
     },
     {
       "id": "boston-1889-p258-word-12-5",
-      "name": "Striped ribbon curl, right, 24 point",
+      "name": "Striped ribbon curl, right",
       "specimen_number": "word-12-5",
-      "printed_page": 258,
-      "pdf_page": 266,
+      "printed_page": null,
+      "pdf_page": 126,
       "tags": [
         "ribbon",
-        "shield",
+        "banner",
         "stripes",
-        "divider",
+        "hatching",
+        "curl",
         "terminal"
       ],
       "codepoint": "E02F",
       "glyph": "uniE02F",
-      "source_index": 0,
+      "source_index": 29,
       "recommended_min_px": 64,
       "multitone_layers": [
         {
@@ -1963,7 +2047,14 @@
           "role": "tertiary",
           "opacity": 0.25
         }
-      ]
+      ],
+      "catalogue_location": {
+        "source_index": 0,
+        "printed_page": 258,
+        "pdf_page": 266
+      },
+      "source_label": "Double Pica Motto, No. 11",
+      "source_location": "Palmer & Rey, 1884, archive leaf n126, PDF page 126, Double Pica Motto, No. 11"
     },
     {
       "id": "boston-1889-p258-word-12-6",
@@ -8762,8 +8853,8 @@
         "printed_page": 263,
         "pdf_page": 271
       },
-      "source_location": "ATF Collective 1896, printed folio 672, part 29 PDF page 1, Floriated Border No. 11",
-      "source_label": "ATF Collective folio 672 for the solid outline. Boston folio 263 for the tones."
+      "source_location": "American Type Founders Company Collective 1896, printed folio 672, part 29 PDF page 1, Floriated Border No. 11",
+      "source_label": "American Type Founders Company Collective folio 672 for the solid outline. Boston folio 263 for the tones."
     },
     {
       "id": "boston-1889-p263-floriated-12",
@@ -9057,8 +9148,8 @@
         "printed_page": 263,
         "pdf_page": 271
       },
-      "source_location": "ATF Collective 1896, printed folio 672, part 29 PDF page 1, Floriated Border No. 19",
-      "source_label": "ATF Collective folio 672 for the solid outline. Boston folio 263 for the tones."
+      "source_location": "American Type Founders Company Collective 1896, printed folio 672, part 29 PDF page 1, Floriated Border No. 19",
+      "source_label": "American Type Founders Company Collective folio 672 for the solid outline. Boston folio 263 for the tones."
     },
     {
       "id": "boston-1889-p263-floriated-20",
@@ -9100,8 +9191,8 @@
         "printed_page": 263,
         "pdf_page": 271
       },
-      "source_location": "ATF Collective 1896, printed folio 672, part 29 PDF page 1, Floriated Border No. 20",
-      "source_label": "ATF Collective folio 672 for the solid outline. Boston folio 263 for the tones."
+      "source_location": "American Type Founders Company Collective 1896, printed folio 672, part 29 PDF page 1, Floriated Border No. 20",
+      "source_label": "American Type Founders Company Collective folio 672 for the solid outline. Boston folio 263 for the tones."
     },
     {
       "id": "boston-1889-p263-floriated-21",
@@ -9143,8 +9234,8 @@
         "printed_page": 263,
         "pdf_page": 271
       },
-      "source_location": "ATF Collective 1896, printed folio 672, part 29 PDF page 1, Floriated Border No. 21",
-      "source_label": "ATF Collective folio 672 for the solid outline. Boston folio 263 for the tones."
+      "source_location": "American Type Founders Company Collective 1896, printed folio 672, part 29 PDF page 1, Floriated Border No. 21",
+      "source_label": "American Type Founders Company Collective folio 672 for the solid outline. Boston folio 263 for the tones."
     },
     {
       "id": "boston-1889-p263-floriated-22",
@@ -9186,8 +9277,8 @@
         "printed_page": 263,
         "pdf_page": 271
       },
-      "source_location": "ATF Collective 1896, printed folio 672, part 29 PDF page 1, Floriated Border No. 22",
-      "source_label": "ATF Collective folio 672 for the solid outline. Boston folio 263 for the tones."
+      "source_location": "American Type Founders Company Collective 1896, printed folio 672, part 29 PDF page 1, Floriated Border No. 22",
+      "source_label": "American Type Founders Company Collective folio 672 for the solid outline. Boston folio 263 for the tones."
     },
     {
       "id": "boston-1889-p263-floriated-23",
@@ -9229,8 +9320,8 @@
         "printed_page": 263,
         "pdf_page": 271
       },
-      "source_location": "ATF Collective 1896, printed folio 672, part 29 PDF page 1, Floriated Border No. 23",
-      "source_label": "ATF Collective folio 672 for the solid outline. Boston folio 263 for the tones."
+      "source_location": "American Type Founders Company Collective 1896, printed folio 672, part 29 PDF page 1, Floriated Border No. 23",
+      "source_label": "American Type Founders Company Collective folio 672 for the solid outline. Boston folio 263 for the tones."
     },
     {
       "id": "boston-1889-p263-floriated-24",
@@ -9272,8 +9363,8 @@
         "printed_page": 263,
         "pdf_page": 271
       },
-      "source_location": "ATF Collective 1896, printed folio 672, part 29 PDF page 1, Floriated Border No. 24",
-      "source_label": "ATF Collective folio 672 for the solid outline. Boston folio 263 for the tones."
+      "source_location": "American Type Founders Company Collective 1896, printed folio 672, part 29 PDF page 1, Floriated Border No. 24",
+      "source_label": "American Type Founders Company Collective folio 672 for the solid outline. Boston folio 263 for the tones."
     },
     {
       "id": "boston-1889-p263-floriated-25",
@@ -9315,8 +9406,8 @@
         "printed_page": 263,
         "pdf_page": 271
       },
-      "source_location": "ATF Collective 1896, printed folio 672, part 29 PDF page 1, Floriated Border No. 25",
-      "source_label": "ATF Collective folio 672 for the solid outline. Boston folio 263 for the tones."
+      "source_location": "American Type Founders Company Collective 1896, printed folio 672, part 29 PDF page 1, Floriated Border No. 25",
+      "source_label": "American Type Founders Company Collective folio 672 for the solid outline. Boston folio 263 for the tones."
     },
     {
       "id": "boston-1889-p263-floriated-26",
@@ -9358,8 +9449,8 @@
         "printed_page": 263,
         "pdf_page": 271
       },
-      "source_location": "ATF Collective 1896, printed folio 672, part 29 PDF page 1, Floriated Border No. 26",
-      "source_label": "ATF Collective folio 672 for the solid outline. Boston folio 263 for the tones."
+      "source_location": "American Type Founders Company Collective 1896, printed folio 672, part 29 PDF page 1, Floriated Border No. 26",
+      "source_label": "American Type Founders Company Collective folio 672 for the solid outline. Boston folio 263 for the tones."
     },
     {
       "id": "boston-1889-p263-floriated-27",
@@ -12407,21 +12498,20 @@
     },
     {
       "id": "boston-1889-p259-d18-5",
-      "name": "Four-petal flower, 18 point",
+      "name": "Flower with four hatched petals and a pierced centre",
       "specimen_number": "d18-5",
-      "printed_page": 259,
-      "pdf_page": 267,
+      "printed_page": null,
+      "pdf_page": 132,
       "tags": [
         "flower",
-        "starburst",
-        "dots",
-        "ring",
-        "geometric",
+        "rosette",
+        "hatching",
+        "cross",
         "divider"
       ],
       "codepoint": "E151",
       "glyph": "uniE151",
-      "source_index": 1,
+      "source_index": 31,
       "recommended_min_px": 32,
       "multitone_layers": [
         {
@@ -12439,7 +12529,14 @@
           "role": "tertiary",
           "opacity": 0.25
         }
-      ]
+      ],
+      "catalogue_location": {
+        "source_index": 1,
+        "printed_page": 259,
+        "pdf_page": 267
+      },
+      "source_label": "Great Primer Harper, before An adjourned",
+      "source_location": "Palmer & Rey, 1884, archive leaf n132, PDF page 132, Great Primer Harper, before An adjourned"
     },
     {
       "id": "boston-1889-p259-d24-1",
@@ -12587,21 +12684,20 @@
     },
     {
       "id": "boston-1889-p259-d24-5",
-      "name": "Four-petal flower, 24 point",
+      "name": "Flower with four hatched petals and a rounded cross",
       "specimen_number": "d24-5",
-      "printed_page": 259,
-      "pdf_page": 267,
+      "printed_page": null,
+      "pdf_page": 132,
       "tags": [
         "flower",
-        "starburst",
-        "dots",
-        "ring",
-        "geometric",
+        "rosette",
+        "hatching",
+        "cross",
         "divider"
       ],
       "codepoint": "E156",
       "glyph": "uniE156",
-      "source_index": 1,
+      "source_index": 31,
       "recommended_min_px": 32,
       "multitone_layers": [
         {
@@ -12619,7 +12715,14 @@
           "role": "tertiary",
           "opacity": 0.25
         }
-      ]
+      ],
+      "catalogue_location": {
+        "source_index": 1,
+        "printed_page": 259,
+        "pdf_page": 267
+      },
+      "source_label": "Double Pica Harper, before Each one",
+      "source_location": "Palmer & Rey, 1884, archive leaf n132, PDF page 132, Double Pica Harper, before Each one"
     },
     {
       "id": "boston-1889-p259-d36-1",
@@ -15578,8 +15681,8 @@
       "id": "boston-1889-p269-corner-28-left",
       "name": "Fine open spiral, left corner",
       "specimen_number": "corner-28-left",
-      "printed_page": 269,
-      "pdf_page": 277,
+      "printed_page": null,
+      "pdf_page": null,
       "tags": [
         "corner",
         "frame",
@@ -15590,7 +15693,7 @@
       ],
       "codepoint": "E1A8",
       "glyph": "uniE1A8",
-      "source_index": 6,
+      "source_index": 28,
       "recommended_min_px": 64,
       "multitone_layers": [
         {
@@ -15608,7 +15711,14 @@
           "role": "tertiary",
           "opacity": 0.25
         }
-      ]
+      ],
+      "catalogue_location": {
+        "source_index": 6,
+        "printed_page": 269,
+        "pdf_page": 277
+      },
+      "source_label": "Metal Corners, No. 29",
+      "source_location": "Cincinnati Type Foundry, 1882, printed p. 83c, archive leaf n116"
     },
     {
       "id": "boston-1889-p269-corner-28-right",
@@ -18205,21 +18315,21 @@
     },
     {
       "id": "boston-1889-p269-corner-50-left",
-      "name": "Small double leaf curve, left corner",
+      "name": "Paired lobes and a curving stem, left corner",
       "specimen_number": "corner-50-left",
-      "printed_page": 269,
-      "pdf_page": 277,
+      "printed_page": null,
+      "pdf_page": null,
       "tags": [
         "corner",
         "frame",
         "border",
-        "left",
-        "leaf",
-        "curve"
+        "curve",
+        "loop",
+        "left"
       ],
       "codepoint": "E1F0",
       "glyph": "uniE1F0",
-      "source_index": 6,
+      "source_index": 28,
       "recommended_min_px": 64,
       "multitone_layers": [
         {
@@ -18237,25 +18347,32 @@
           "role": "tertiary",
           "opacity": 0.25
         }
-      ]
+      ],
+      "catalogue_location": {
+        "source_index": 6,
+        "printed_page": 269,
+        "pdf_page": 277
+      },
+      "source_label": "Metal Corners, No. 16",
+      "source_location": "Cincinnati Type Foundry, 1882, printed p. 83c, archive leaf n116"
     },
     {
       "id": "boston-1889-p269-corner-50-right",
-      "name": "Small double leaf curve, right corner",
+      "name": "Paired lobes and a curving stem, right corner",
       "specimen_number": "corner-50-right",
-      "printed_page": 269,
-      "pdf_page": 277,
+      "printed_page": null,
+      "pdf_page": null,
       "tags": [
         "corner",
         "frame",
         "border",
-        "right",
-        "leaf",
-        "curve"
+        "curve",
+        "loop",
+        "right"
       ],
       "codepoint": "E1F1",
       "glyph": "uniE1F1",
-      "source_index": 6,
+      "source_index": 28,
       "recommended_min_px": 64,
       "multitone_layers": [
         {
@@ -18273,7 +18390,14 @@
           "role": "tertiary",
           "opacity": 0.25
         }
-      ]
+      ],
+      "catalogue_location": {
+        "source_index": 6,
+        "printed_page": 269,
+        "pdf_page": 277
+      },
+      "source_label": "Metal Corners, No. 16",
+      "source_location": "Cincinnati Type Foundry, 1882, printed p. 83c, archive leaf n116"
     },
     {
       "id": "boston-1889-p269-corner-86-left",
@@ -24870,8 +24994,8 @@
         "pdf_page": 275,
         "source_index": 11
       },
-      "source_location": "ATF Collective 1896, printed folio 609, Newspaper Border No. 73, part 28 PDF page 2",
-      "source_label": "ATF Collective 1896, printed folio 609, Newspaper Border No. 73"
+      "source_location": "American Type Founders Company Collective 1896, printed folio 609, Newspaper Border No. 73, part 28 PDF page 2",
+      "source_label": "American Type Founders Company Collective 1896, printed folio 609, Newspaper Border No. 73"
     },
     {
       "id": "boston-1889-p267-border-75-unit",
@@ -24912,8 +25036,8 @@
         "pdf_page": 275,
         "source_index": 11
       },
-      "source_location": "ATF Collective 1896, printed folio 609, Newspaper Border No. 75, part 28 PDF page 2",
-      "source_label": "ATF Collective 1896, printed folio 609, Newspaper Border No. 75"
+      "source_location": "American Type Founders Company Collective 1896, printed folio 609, Newspaper Border No. 75, part 28 PDF page 2",
+      "source_label": "American Type Founders Company Collective 1896, printed folio 609, Newspaper Border No. 75"
     },
     {
       "id": "boston-1889-p268-grimaldi-1",

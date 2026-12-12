@@ -70,3 +70,17 @@ The Ryan revisions preserve encoded IDs and advance widths. Exact original scan 
 Four Boston ornamental dashes recur under different numbers in three MacKellar editions. The 1892 plate supplies the finished ink contours. The registration file keeps all three crop rectangles and the original Boston citation for each design. The preparation script rotates and levels each photographed impression, normalizes the paper around its ink, and removes one isolated paper speck outside the tips of No. 12. The advance widths and assigned characters follow the Boston family.
 
 The 1878 and 1885 MacKellar p. 593 Corner plates corroborate the same stock. The selected 1885 impressions preserve the open hairlines, counters, engraved leaf strokes, and the complete starting curl where they are stronger. Each replacement remains within the original approved Boston frame and uses its assigned character and advance.
+
+## Cincinnati comparisons
+
+Restore the continuous curves of both No. 50 corners and the left spiral of No. 28 using sharper Cincinnati impressions. The 1870 HathiTrust PDF on page 195 identifies the same engraved elements. The 1882 catalogue shows them again at printed page 83c, archive leaf n116. The revised outlines retain the original advances and character assignments. The records in `cincinnati-impressions.json` preserve the earlier recipes, catalogue numbers, source locations, native crops and observations for each comparison.
+
+## Source details
+
+Combination Ornament L2 is a triple rule. The upper hairline has light ink at column 24 and the lower at columns 22 and 40. Small threshold windows retain the three faint passages. A detached three-pixel fleck above the lower stroke belongs to the paper.
+
+## Palmer & Rey comparisons
+
+Recover the outer folds and shaded returns of the two striped ribbon ends from the numbered Motto row. Recover petal hatching and the two centres of Series D, No. 5 from clearer impressions in Harper. Motto Nos. 1 and 11 on Palmer & Rey PDF page 126 show the lettering-free ribbon ends below BRIGHTEST DECEMBER MORNINGS. Compare both with printed page 145 of the 1887 edition. The first end has a continuous fine arc across each fold. The last has three dark lines on the middle fold and a curled outer point. A local threshold separates the hatch marks on the shaded backs. The bottom rule of the assembled ribbon gives the angle of the page. The Great Primer setting in Palmer & Rey on PDF page 132 shows two prints of the smaller flower. The one before An adjourned retains the pierced centre and the petal marks. Read its last upper hatch at a local threshold to retain the narrow gap to the rim. In the Double Pica setting the cross has rounded arms, each with a short inner stroke. Read the pale lower return against its immediate surroundings. Preserve the three ink densities as separate layers and fit each flower proportionally within the Boston outline.
+
+The comparison inventory in `palmer-rey-1884-comparisons.json` gives the previous recipe and the selected impression for each revised drawing. Earlier assignments and advances stay in place. Native coordinates precede the page turn. The tracing recipe includes any additional turn used to retain the catalogue orientation.
