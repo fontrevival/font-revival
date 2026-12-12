@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "id": "cincinnati-circle-plate-corners-1870",
+  "kind": "icons",
+  "name": "Cincinnati Circle Plate Corners 1870",
+  "style": "Regular",
+  "version": "1.000",
+  "year": 1870,
+  "postscript_name": "CincinnatiCirclePlateCorners1870-Regular",
+  "foundry": "Cincinnati Type Foundry",
+  "designer": "Historical engravers uncredited",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "description": "An interlaced corner and two square returns from the circle and oval plates.",
+  "observed": "The foundry sets circular and oval rules inside larger decorated frames. The corners appear at the edges of the two plates.",
+  "reconstructed": "Contours follow the printed ink. The tracing record identifies the crop and any cleaning or rotation for each design.",
+  "sources": [
+    {
+      "title": "The Cincinnati Type Foundry Co.’s Specimen and Price-List, 1870. New York Public Library copy, HathiTrust PDF page 207",
+      "file": "reference/cincinnati-1870-hathi-207.png",
+      "url": "https://hdl.handle.net/2027/nyp.33433000823397?urlappend=%3Bseq=207",
+      "rights_url": "https://hdl.handle.net/2027/nyp.33433000823397",
+      "rights": "United States edition published in Cincinnati in 1870. The original printing is in the public domain.",
+      "sha256": "7e0761cf1556b8c1c9029923c13affa7ba4daeb8d6bdc3f0d48458dd4d383d3d",
+      "pixels": [
+        5850,
+        7650
+      ],
+      "pdf_page": 207
+    },
+    {
+      "title": "The Cincinnati Type Foundry Co.’s Specimen and Price-List, 1870. New York Public Library copy, HathiTrust PDF page 209",
+      "file": "reference/cincinnati-1870-hathi-209.png",
+      "url": "https://hdl.handle.net/2027/nyp.33433000823397?urlappend=%3Bseq=209",
+      "rights_url": "https://hdl.handle.net/2027/nyp.33433000823397",
+      "rights": "United States edition published in Cincinnati in 1870. The original printing is in the public domain.",
+      "sha256": "2e02b2038c3822a408105553a3be1aec98f11d87763b51b9cc67042260ac8fdc",
+      "pixels": [
+        2925,
+        3825
+      ],
+      "pdf_page": 209
+    }
+  ],
+  "icons": [
+    {
+      "id": "cincinnati-1870-p207-circular-frames-upper-left",
+      "name": "Interlaced scroll corner with a pendant and two rippled tips",
+      "specimen_number": "Unnumbered",
+      "source_label": "Upper left scroll corner",
+      "tags": [
+        "ornament",
+        "corner",
+        "border",
+        "interlace",
+        "scroll"
+      ],
+      "codepoint": "E000",
+      "glyph": "uniE000",
+      "source_index": 0,
+      "printed_page": null,
+      "pdf_page": 207,
+      "recommended_min_px": 170
+    },
+    {
+      "id": "cincinnati-1870-p207-circular-frames-mitre",
+      "name": "Square corner with broad scallops and an inner line",
+      "specimen_number": "Unnumbered",
+      "source_label": "Join of the scalloped border",
+      "tags": [
+        "ornament",
+        "corner",
+        "border",
+        "scallop"
+      ],
+      "codepoint": "E001",
+      "glyph": "uniE001",
+      "source_index": 0,
+      "printed_page": null,
+      "pdf_page": 207,
+      "recommended_min_px": 116
+    },
+    {
+      "id": "cincinnati-1870-p209-circular-frames-mitre",
+      "name": "Square corner with shallow waves and an inner line",
+      "specimen_number": "Unnumbered",
+      "source_label": "Join of the waved border",
+      "tags": [
+        "ornament",
+        "corner",
+        "border",
+        "wave"
+      ],
+      "codepoint": "E002",
+      "glyph": "uniE002",
+      "source_index": 1,
+      "printed_page": null,
+      "pdf_page": 209,
+      "recommended_min_px": 116,
+      "multitone_layers": [
+        {
+          "glyph": "uniE002.primary",
+          "role": "primary",
+          "opacity": 1
+        },
+        {
+          "glyph": "uniE002.secondary",
+          "role": "secondary",
+          "opacity": 0.55
+        },
+        {
+          "glyph": "uniE002.tertiary",
+          "role": "tertiary",
+          "opacity": 0.25
+        }
+      ]
+    }
+  ],
+  "sample_text": "  ",
+  "font_export_glyphs": "encoded",
+  "cff_charstring_chunk_bytes": 48000,
+  "compact_svg_paths": true,
+  "sprite_max_bytes": 8000000,
+  "web_bundle_max_bytes": 95000000,
+  "proof_source_image": {
+    "max_pixels": 800,
+    "jpeg_quality": 91
+  },
+  "proof_tone_image": {
+    "max_pixels": 490,
+    "jpeg_quality": 91
+  },
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Potrace 1.16",
+      "FontTools",
+      "Pillow"
+    ],
+    "notes": "The inventory identifies original impressions and their native coordinates. PDF references count from the first scan of the HathiTrust copy."
+  }
+}

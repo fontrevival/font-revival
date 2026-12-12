@@ -1,0 +1,7 @@
+# Cincinnati Display Ornaments 1882
+
+The ornaments come from the Compact Edition of the Fifteenth Book of Specimens. The archive image numbers identify the original scan. The chart on page 84 contains Series A. No. 31 appears again below FOREST AVENUE. No. 75 on page 85 has two small groups of beads and a low detached arc. The central positions of the two tapered diamonds in No. 105 distinguish it from No. 104. The latter has an open oval with four dots.
+
+The later American Type Founders Company collective specimen of 1896 shows the same series on printed page 618. The left and right loops of No. 31, the central junction of No. 62 and the right loop of No. 75 lose definition there. Card Ornament No. 38 on page 86 also occurs in Boston’s 1889 book on page 295, fourth row at the left, and on page 619 of the 1896 collective specimen. The 1882 impression preserves the right branch of the star ornament and its fine terminal line.
+
+The contours record solid line work. Uneven paper calls for local thresholds and the exclusions remove adjacent type and small isolated marks. In No. 75 the line fades for three rows on the right return. The three-pixel join follows the adjoining ink from (563, 84) to (561, 92) in the native crop. The brace above two columns on page x has a measured inclination of −0.16 degrees. Its correction follows both long straight stretches, excluding the hook and cusp regions.

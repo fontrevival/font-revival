@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "feature": "ccmp",
+  "glyphs": {
+    "uniE00E": {
+      "master_sha256": "cabce28a7a841b31b306a4f406aadde4d2bf04b64e802c9922209523eddb50d9",
+      "advance_width": 1064,
+      "overlap_font_units": 4,
+      "parts": [
+        {
+          "glyph": "uniE00E.part01",
+          "file": "source/font-parts/uniE00E.part01.json"
+        },
+        {
+          "glyph": "uniE00E.part02",
+          "file": "source/font-parts/uniE00E.part02.json"
+        }
+      ],
+      "notes": "Default OpenType ccmp expands this icon into registered outline pieces. Only the final piece advances; the encoded character and total spacing remain unchanged. The base outline is a compatibility fallback for software without shaping."
+    }
+  }
+}

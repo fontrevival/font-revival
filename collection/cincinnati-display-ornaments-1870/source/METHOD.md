@@ -1,0 +1,9 @@
+# Cincinnati Display Ornaments 1870
+
+The page numbers count the HathiTrust scans of the 1870 Cincinnati specimen. The numbered impressions of Combination Borders on pages 189 and 191 establish the series and item numbers. The inventory links each of the six pieces to its earlier catalogue position. The rendering always uses the individual image named in its tracing record.
+
+Series 30 appears in settings on pages 85, 123, 143 and 149. The separate examples on page 189 lose the fine ends. The 1882 Cincinnati specimen, printed page 76, archive leaf n106, preserves the four units at the bottom of the page and in the frame above them. No. 1 comes from the upper left of that frame. Nos. 2, 3 and 4 come from the separate examples. Their quarter turns match the orientations in the 1870 list. A local threshold on the fine outer leaves preserves their light ink. The crossed stems of Series 33 No. 6 come from the upper border on page 141, and the bar between two hairlines of Series 35 No. 4 from the upper border on page 145. A linear fit to the three strokes gives a correction of −0.65 degrees.
+
+The ring in the Scripts divider on page 75 is intact. Its two short straight interruptions are joined between surviving ends. The corner from the lower left of page 157 retains all its rays. A five-pixel join follows the straight edge of the outer petal. The unequal slopes of the two rule directions are recorded in the inventory. A small shear squares the rules after the quarter turn. The chain on page 161 follows the measured slope of the horizontal run. The three links are cut through the centres of crossings.
+
+The post on page 157 belongs with Cincinnati Hanging Initials. The two finials flank the lines ARTIFICIAL FLOWERS and POINTED LACES. The isolated left Cyclographic end and the right scroll end are the cleaner impressions of the pairs. Neither is an alphabet.
