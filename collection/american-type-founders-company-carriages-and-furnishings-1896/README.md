@@ -4,7 +4,7 @@ Horse-drawn transport, chairs, musical instruments and related display engraving
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**39 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**39 icon(s) · Version 1.004 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/AmericanTypeFoundersCompanyCarriagesAndFurnishings1896-Regular.otf) · [TTF](fonts/AmericanTypeFoundersCompanyCarriagesAndFurnishings1896-Regular.ttf) · [WOFF2](web/AmericanTypeFoundersCompanyCarriagesAndFurnishings1896-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -112,6 +112,17 @@ The fonts and editable font source data are available under your choice of the [
 - [MacKellar, Smiths & Jordan, 1885, printed p. 868, nineteenth-century trade cuts](https://archive.org/details/cu31924032183760/page/n965/mode/1up) — Original United States printing published in 1885, public domain. [Rights basis](https://archive.org/details/cu31924032183760).
 - [MacKellar, Smiths & Jordan, 1878, printed p. 878, nineteenth-century trade cuts](https://archive.org/details/eleventhbookofsp00mack/page/n795/mode/1up) — Original United States printing published in 1878, public domain. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
 - [MacKellar, Smiths & Jordan, 1885, printed p. 878, nineteenth-century trade cuts](https://archive.org/details/cu31924032183760/page/n981/mode/1up) — Original United States printing published in 1885, public domain. [Rights basis](https://archive.org/details/cu31924032183760).
+- [The Cincinnati Type Foundry Co.’s Specimen and Price-List, 1870. New York Public Library copy, HathiTrust PDF page 223](https://hdl.handle.net/2027/nyp.33433000823397?urlappend=%3Bseq=223) — United States edition published in Cincinnati in 1870. The original printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000823397).
+- [The Cincinnati Type Foundry Co.’s Specimen and Price-List, 1870. New York Public Library copy, HathiTrust PDF page 225](https://hdl.handle.net/2027/nyp.33433000823397?urlappend=%3Bseq=225) — United States edition published in Cincinnati in 1870. The original printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000823397).
+- [The Cincinnati Type Foundry Co.’s Specimen and Price-List, 1870. New York Public Library copy, HathiTrust PDF page 227](https://hdl.handle.net/2027/nyp.33433000823397?urlappend=%3Bseq=227) — United States edition published in Cincinnati in 1870. The original printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000823397).
+- [Seventeenth Book of Specimens from the Cincinnati Type Foundry, 1888. New York Public Library copy, printed p. 34, PDF page 258](https://hdl.handle.net/2027/nyp.33433006348324?urlappend=%3Bseq=258) — United States edition published in Cincinnati in 1888. The original printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433006348324).
+- [Seventeenth Book of Specimens from the Cincinnati Type Foundry, 1888. New York Public Library copy, printed p. 66, PDF page 290](https://hdl.handle.net/2027/nyp.33433006348324?urlappend=%3Bseq=290) — United States edition published in Cincinnati in 1888. The original printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433006348324).
+- [Seventeenth Book of Specimens from the Cincinnati Type Foundry, 1888. New York Public Library copy, printed p. 69, PDF page 293](https://hdl.handle.net/2027/nyp.33433006348324?urlappend=%3Bseq=293) — United States edition published in Cincinnati in 1888. The original printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433006348324).
+- [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n163](https://archive.org/details/fifteenthbookofs00cincrich/page/n163/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
+- [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n172](https://archive.org/details/fifteenthbookofs00cincrich/page/n172/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
+- [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n173](https://archive.org/details/fifteenthbookofs00cincrich/page/n173/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
+- [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n162](https://archive.org/details/fifteenthbookofs00cincrich/page/n162/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
+- [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n171](https://archive.org/details/fifteenthbookofs00cincrich/page/n171/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and
@@ -125,6 +136,6 @@ python scripts/fontrevival.py check american-type-founders-company-carriages-and
 python scripts/fontrevival.py glyph american-type-founders-company-carriages-and-furnishings-1896 uniE000
 ```
 
-## Detailed engravings and font limits
+## Detailed icon fonts
 
-SVG and the editable CFF master retain the full outlines. The OTF, TTF and webfonts use reviewed approximations for outlines exceeding font renderer limits. Their measurements and master fingerprints are recorded in `source/truetype-glyphs/`; see `source/METHOD.md` for display-size review.
+The densest engravings use default OpenType `ccmp` shaping to assemble registered outline pieces. Each icon keeps one character code and its original advance width. This retains fine engraved detail while keeping each piece within renderer limits. Keep OpenType shaping enabled. Software that draws glyphs without shaping uses a simplified compatibility outline; use the SVG for full detail in those applications. The source manifest records each piece and the canonical drawing it belongs to.

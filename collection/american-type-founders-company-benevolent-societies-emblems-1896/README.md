@@ -4,7 +4,7 @@ Society and Saint George Emblems from the Philadelphia collective specimen. Orig
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**19 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**19 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/BenevolentSocietiesEmblems1896-Regular.otf) · [TTF](fonts/BenevolentSocietiesEmblems1896-Regular.ttf) · [WOFF2](web/BenevolentSocietiesEmblems1896-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 

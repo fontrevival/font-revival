@@ -4,7 +4,7 @@ Letterpress trade vignettes illustrating commercial equipment, goods and occupat
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**105 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**105 icon(s) · Version 1.003 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/AmericanTypeFoundersCompanyBusinessCuts1896-Regular.otf) · [TTF](fonts/AmericanTypeFoundersCompanyBusinessCuts1896-Regular.ttf) · [WOFF2](web/AmericanTypeFoundersCompanyBusinessCuts1896-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -112,6 +112,11 @@ The fonts and editable font source data are available under your choice of the [
 - [MacKellar, Smiths & Jordan, Business Cuts, 1878, printed p. 779](https://archive.org/details/eleventhbookofsp00mack/page/n673/mode/1up) — Original United States printing, published in 1878, public domain. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
 - [MacKellar, Smiths & Jordan, Business Cuts, 1878, printed p. 780](https://archive.org/details/eleventhbookofsp00mack/page/n675/mode/1up) — Original United States printing, published in 1878, public domain. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
 - [MacKellar, Smiths & Jordan, Business Cuts, 1878, printed p. 781](https://archive.org/details/eleventhbookofsp00mack/page/n677/mode/1up) — Original United States printing, published in 1878, public domain. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
+- [The Cincinnati Type Foundry Co.’s Specimen and Price-List, 1870. New York Public Library copy, HathiTrust PDF page 245](https://hdl.handle.net/2027/nyp.33433000823397?urlappend=%3Bseq=245) — United States edition published in Cincinnati in 1870. The original printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000823397).
+- [The Cincinnati Type Foundry Co.’s Specimen and Price-List, 1870. New York Public Library copy, HathiTrust PDF page 249](https://hdl.handle.net/2027/nyp.33433000823397?urlappend=%3Bseq=249) — United States edition published in Cincinnati in 1870. The original printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000823397).
+- [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n165](https://archive.org/details/fifteenthbookofs00cincrich/page/n165/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
+- [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n166](https://archive.org/details/fifteenthbookofs00cincrich/page/n166/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
+- [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n160](https://archive.org/details/fifteenthbookofs00cincrich/page/n160/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and
@@ -124,3 +129,7 @@ python scripts/fontrevival.py sizecheck american-type-founders-company-business-
 python scripts/fontrevival.py check american-type-founders-company-business-cuts-1896
 python scripts/fontrevival.py glyph american-type-founders-company-business-cuts-1896 uniE000
 ```
+
+## Detailed icon fonts
+
+The densest engravings use default OpenType `ccmp` shaping to assemble registered outline pieces. Each icon keeps one character code and its original advance width. This retains fine engraved detail while keeping each piece within renderer limits. Keep OpenType shaping enabled. Software that draws glyphs without shaping uses a simplified compatibility outline; use the SVG for full detail in those applications. The source manifest records each piece and the canonical drawing it belongs to.

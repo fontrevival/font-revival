@@ -89,39 +89,101 @@
       "notes": "Complete numbered engraving. Nearby prices and separately set descriptions are excluded. The dark and hatched faces alternate oppositely in No. 3788. Both engravings are separately numbered."
     },
     "": {
+      "file": "reference/cincinnati-1882-n0171.jp2",
       "box": [
-        2243,
-        1219,
-        3300,
-        2235
+        824,
+        1979,
+        1548,
+        2675
       ],
+      "threshold": 168,
       "rotation": 0,
-      "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1280,
+      "erase": [
+        [
+          160,
+          58,
+          257,
+          116
+        ],
+        [
+          474,
+          53,
+          589,
+          139
+        ],
+        [
+          64,
+          551,
+          75,
+          557
+        ],
+        [
+          96,
+          119,
+          106,
+          127
+        ],
+        [
+          147,
+          185,
+          155,
+          198
+        ],
+        [
+          101,
+          571,
+          109,
+          578
+        ],
+        [
+          123,
+          599,
+          130,
+          607
+        ],
+        [
+          125,
+          593,
+          133,
+          601
+        ]
+      ],
+      "blur": 0.26,
+      "component_min_area": 7,
+      "alphamax": 0.91,
+      "tolerance": 0.21,
+      "fill_holes": 0,
+      "advance_width": 938,
+      "height": 824.5,
+      "y_min": 25.5,
       "bearings": [
-        40,
+        41.11340054556247,
         40
       ],
-      "blur": 0.25,
-      "threshold": 130,
-      "component_min_area": 4,
-      "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.31,
-      "frame_threshold": 179,
+      "notes": "The central ridge gives a turn of 1.31 degrees. The shaded facets have a much lighter impression than in the first trace.",
+      "frame_threshold": 160,
       "multitone": {
         "thresholds": {
-          "primary": 76,
-          "secondary": 135,
-          "tertiary": 179
+          "primary": 61,
+          "secondary": 111,
+          "tertiary": 160
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/atf-collective-1896-part31-page034.jpg",
-      "notes": "Complete numbered engraving. Nearby prices and separately set descriptions are excluded. The dark and hatched faces alternate oppositely in No. 3669. Both engravings are separately numbered."
+      "monochrome_adaptive_threshold": {
+        "minimum": 78,
+        "maximum": 159,
+        "radius": 2.25,
+        "offset": 8
+      },
+      "post_trace_transform": [
+        1.0035400626434439,
+        0.02294875130181595,
+        -0.02294875130181595,
+        1.0035400626434439,
+        15.40323580114017,
+        -13.914748520701892
+      ]
     },
     "": {
       "box": [
@@ -194,39 +256,78 @@
       "notes": "Complete numbered engraving. Nearby prices and separately set descriptions are excluded. The clearer 1878 impression supplies the complete etched shading."
     },
     "": {
+      "file": "reference/cincinnati-1882-n0172.jp2",
       "box": [
-        1721,
-        1104,
-        2177,
-        1475
+        871,
+        649,
+        1439,
+        1112
       ],
+      "threshold": 215,
       "rotation": 0,
-      "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1375,
-      "bearings": [
-        40,
-        40
+      "erase": [
+        [
+          0,
+          432,
+          48,
+          462
+        ],
+        [
+          171,
+          73,
+          181,
+          80
+        ],
+        [
+          181,
+          76,
+          189,
+          86
+        ],
+        [
+          137,
+          178,
+          145,
+          187
+        ]
       ],
-      "blur": 0.2,
-      "threshold": 188,
-      "component_min_area": 3,
+      "blur": 0.26,
+      "component_min_area": 7,
+      "alphamax": 0.91,
+      "tolerance": 0.21,
       "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.31,
-      "frame_threshold": 198,
+      "advance_width": 1125,
+      "height": 823.339038524102,
+      "y_min": 25.25,
+      "bearings": [
+        39.24764439740122,
+        79
+      ],
+      "notes": "The braces and fringe of the hood, wheel hubs and seat remain distinct. The long edge below the wheels gives a turn of 2.6 degrees.",
+      "frame_threshold": 194,
       "multitone": {
         "thresholds": {
-          "primary": 84,
-          "secondary": 166,
-          "tertiary": 198
+          "primary": 72,
+          "secondary": 133,
+          "tertiary": 194
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/msj-1878-leaf-0807.jp2",
-      "notes": "Complete numbered engraving. Nearby prices and separately set descriptions are excluded. The clearer 1878 impression supplies the complete etched shading."
+      "monochrome_adaptive_threshold": {
+        "minimum": 78,
+        "maximum": 194,
+        "radius": 3.2,
+        "offset": 6
+      },
+      "paper_normalization_radius": 8,
+      "post_trace_transform": [
+        0.9799234337383776,
+        0.044498062606181506,
+        -0.044498062606181506,
+        0.9799234337383776,
+        3.2596563075451286,
+        -22.116706416729926
+      ]
     },
     "": {
       "box": [
@@ -376,81 +477,162 @@
       "notes": "Complete numbered engraving. Nearby prices and separately set descriptions are excluded. The crop recipe records measured exclusions. The clearer 1878 impression supplies the complete etched shading."
     },
     "": {
+      "file": "reference/cincinnati-1882-n0173.jp2",
       "box": [
-        148,
-        1911,
-        896,
-        2273
+        136,
+        603,
+        941,
+        1034
       ],
-      "rotation": 0,
-      "erase": [
-        [
-          354,
-          0,
-          374,
-          8
-        ]
-      ],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1375,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.2,
-      "threshold": 186,
-      "component_min_area": 3,
-      "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.31,
-      "frame_threshold": 202,
-      "multitone": {
-        "thresholds": {
-          "primary": 108,
-          "secondary": 170,
-          "tertiary": 202
-        },
-        "separation": "native-mask-bands"
-      },
-      "file": "reference/msj-1878-leaf-0807.jp2",
-      "notes": "Complete numbered engraving. Nearby prices and separately set descriptions are excluded. The clearer 1878 impression supplies the complete etched shading."
-    },
-    "": {
-      "box": [
-        2271,
-        1894,
-        3030,
-        2228
-      ],
+      "threshold": 215,
       "rotation": 0,
       "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1375,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.2,
-      "threshold": 161,
-      "component_min_area": 3,
+      "blur": 0.26,
+      "component_min_area": 7,
+      "alphamax": 0.91,
+      "tolerance": 0.21,
       "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.31,
+      "advance_width": 1455,
+      "height": 688.1547005383793,
+      "y_min": 97,
+      "bearings": [
+        40.6,
+        58.56225410111415
+      ],
+      "notes": "The word COAL, the driver’s whip, the worker carrying a bucket and the tail of the horse are clear in the lighter impression.",
       "frame_threshold": 194,
       "multitone": {
         "thresholds": {
-          "primary": 77,
-          "secondary": 161,
+          "primary": 72,
+          "secondary": 133,
           "tertiary": 194
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/msj-1878-leaf-0807.jp2",
-      "notes": "Complete numbered engraving. Nearby prices and separately set descriptions are excluded. The clearer 1878 impression supplies the complete etched shading."
+      "monochrome_adaptive_threshold": {
+        "minimum": 78,
+        "maximum": 194,
+        "radius": 3.2,
+        "offset": 6
+      },
+      "paper_normalization_radius": 8,
+      "post_trace_transform": [
+        0.9816715933703508,
+        0,
+        0,
+        0.9816715933703508,
+        18.021553352481874,
+        8.657609615643935
+      ]
+    },
+    "": {
+      "file": "reference/cincinnati-1888-hathi-290.png",
+      "box": [
+        325,
+        291,
+        913,
+        572
+      ],
+      "threshold": 148,
+      "rotation": 0,
+      "erase": [
+        [
+          204,
+          271,
+          215,
+          274
+        ],
+        [
+          95,
+          268,
+          105,
+          272
+        ],
+        [
+          158,
+          271,
+          166,
+          274
+        ],
+        [
+          120,
+          270,
+          127,
+          273
+        ],
+        [
+          168,
+          266,
+          175,
+          270
+        ],
+        [
+          106,
+          272,
+          113,
+          274
+        ],
+        [
+          486,
+          270,
+          490,
+          272
+        ],
+        [
+          152,
+          272,
+          155,
+          273
+        ],
+        [
+          89,
+          269,
+          93,
+          270
+        ],
+        [
+          244,
+          273,
+          247,
+          274
+        ]
+      ],
+      "blur": 0.2,
+      "component_min_area": 2,
+      "alphamax": 0.9,
+      "tolerance": 0.19,
+      "fill_holes": 0,
+      "advance_width": 1455,
+      "height": 648.75,
+      "y_min": 113.25,
+      "bearings": [
+        42.607695154586736,
+        56.808398292582524
+      ],
+      "notes": "The two near wheels have fine engraved spokes. The passenger, driver and reins are distinct.",
+      "frame_threshold": 196,
+      "multitone": {
+        "thresholds": {
+          "primary": 85,
+          "secondary": 112,
+          "tertiary": 196
+        },
+        "separation": "native-mask-bands"
+      },
+      "monochrome_adaptive_threshold": {
+        "minimum": 85,
+        "maximum": 196,
+        "radius": 3,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        0.973111613547101,
+        0,
+        0,
+        1.0011574074074074,
+        -0.1697869597666113,
+        0.11921296296293349
+      ]
     },
     "": {
       "box": [
@@ -536,109 +718,148 @@
       "notes": "Complete numbered engraving. Nearby prices and separately set descriptions are excluded. The same type of crate wagon and horse recur in No. 2817 in a distinct composition with a shopfront. The clearer 1878 impression supplies the complete etched shading."
     },
     "": {
+      "file": "reference/cincinnati-1888-hathi-293.png",
       "box": [
-        140,
-        1138,
-        913,
-        1382
+        168,
+        370,
+        823,
+        569
       ],
+      "threshold": 148,
       "rotation": 0,
       "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1375,
-      "bearings": [
-        40,
-        40
-      ],
       "blur": 0.2,
-      "threshold": 166,
-      "component_min_area": 3,
+      "component_min_area": 2,
+      "alphamax": 0.9,
+      "tolerance": 0.19,
       "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.31,
-      "frame_threshold": 201,
+      "advance_width": 1455,
+      "height": 395.74334022399466,
+      "y_min": 250.5,
+      "bearings": [
+        43,
+        48.48990542301044
+      ],
+      "notes": "All four visible wheels have independent spokes and rims. The closed coach and open carriage also occur separately in the series.",
+      "frame_threshold": 192,
       "multitone": {
         "thresholds": {
-          "primary": 92,
-          "secondary": 169,
-          "tertiary": 201
+          "primary": 105,
+          "secondary": 132,
+          "tertiary": 192
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/msj-1878-leaf-0807.jp2",
-      "notes": "Complete numbered engraving. Nearby prices and separately set descriptions are excluded. A single numbered composite contains two carriages. The separately numbered cuts Nos. 3001 and 3002 also show different shading and wheel geometry. The clearer 1878 impression supplies the complete etched shading."
+      "monochrome_adaptive_threshold": {
+        "minimum": 132,
+        "maximum": 192,
+        "radius": 3,
+        "offset": 5
+      },
+      "post_trace_transform": [
+        1.0137099823039695,
+        0,
+        0,
+        1.001698119528272,
+        -0.5193608609200737,
+        -0.8305110717859066
+      ]
     },
     "": {
+      "file": "reference/cincinnati-1882-n0173.jp2",
       "box": [
-        2488,
-        717,
-        2990,
-        961
+        154,
+        195,
+        641,
+        456
       ],
+      "threshold": 148,
       "rotation": 0,
       "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1375,
-      "bearings": [
-        40,
-        40
-      ],
       "blur": 0.2,
-      "threshold": 157,
-      "component_min_area": 3,
+      "component_min_area": 2,
+      "alphamax": 0.9,
+      "tolerance": 0.19,
       "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.31,
-      "frame_threshold": 189,
+      "advance_width": 1455,
+      "height": 679.3275728443276,
+      "y_min": 97.80646836786472,
+      "bearings": [
+        46.55555555555556,
+        85.7750616712724
+      ],
+      "notes": "Individual spokes reach the two rims, with shading below the seat and the body of the coach.",
+      "frame_threshold": 177,
       "multitone": {
         "thresholds": {
-          "primary": 71,
-          "secondary": 156,
-          "tertiary": 189
+          "primary": 77,
+          "secondary": 104,
+          "tertiary": 177
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/msj-1878-leaf-0807.jp2",
-      "notes": "Complete numbered engraving. Nearby prices and separately set descriptions are excluded. The crop recipe records measured exclusions. The clearer 1878 impression supplies the complete etched shading."
+      "monochrome_adaptive_threshold": {
+        "minimum": 93,
+        "maximum": 177,
+        "radius": 3,
+        "offset": 5
+      },
+      "post_trace_transform": [
+        1.0183465320682639,
+        0,
+        0,
+        1.0058524121330041,
+        -3.2516002662750907,
+        -1.7729204333027724
+      ]
     },
     "": {
+      "file": "reference/cincinnati-1882-n0172.jp2",
       "box": [
-        1960,
-        767,
-        2371,
-        944
+        1011,
+        1752,
+        1422,
+        1946
       ],
+      "threshold": 148,
       "rotation": 0,
       "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1375,
-      "bearings": [
-        40,
-        40
-      ],
       "blur": 0.2,
-      "threshold": 161,
-      "component_min_area": 3,
+      "component_min_area": 2,
+      "alphamax": 0.9,
+      "tolerance": 0.19,
       "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.31,
-      "frame_threshold": 194,
+      "advance_width": 1455,
+      "height": 582.1365593528915,
+      "y_min": 145.8234406471086,
+      "bearings": [
+        45.2,
+        45.26493526370564
+      ],
+      "notes": "The axles reach both wheels. The engraved hubs, paired rims and fine spokes can be followed around both wheels.",
+      "frame_threshold": 172,
       "multitone": {
         "thresholds": {
           "primary": 92,
-          "secondary": 161,
-          "tertiary": 194
+          "secondary": 121,
+          "tertiary": 172
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/msj-1878-leaf-0807.jp2",
-      "notes": "Complete numbered engraving. Nearby prices and separately set descriptions are excluded. The clearer 1878 impression supplies the complete etched shading."
+      "monochrome_adaptive_threshold": {
+        "minimum": 119,
+        "maximum": 172,
+        "radius": 3,
+        "offset": 5
+      },
+      "post_trace_transform": [
+        1.0085846956119215,
+        0,
+        0,
+        1.0085846956119215,
+        33.59827487689449,
+        -4.4556789990678
+      ]
     },
     "": {
       "box": [
@@ -823,46 +1044,52 @@
       "notes": "Complete numbered engraving. Nearby prices and separately set descriptions are excluded. The clearer 1878 impression supplies the complete etched shading."
     },
     "": {
-      "file": "reference/mackellar-1878-p868-n779.jp2",
+      "file": "reference/cincinnati-1882-n0163.jp2",
       "box": [
-        2166,
-        3468,
-        2478,
-        3882
+        1857,
+        2457,
+        2180,
+        2906
       ],
+      "threshold": 148,
       "rotation": 0,
-      "threshold": 188,
-      "component_min_area": 4,
+      "erase": [],
+      "blur": 0.2,
+      "component_min_area": 2,
+      "alphamax": 0.9,
+      "tolerance": 0.19,
       "fill_holes": 0,
-      "blur": 0.08,
-      "alphamax": 0.85,
-      "tolerance": 0.16,
-      "height": 824,
-      "ink_width": 598,
-      "y_min": 25,
+      "advance_width": 680,
+      "height": 820.1107943021021,
+      "y_min": 26.666666666666664,
       "bearings": [
-        41,
+        51.745166004060955,
         41
       ],
-      "advance_width": 680,
-      "paper_normalization_radius": 9,
-      "erase": [
-        [
-          264,
-          0,
-          312,
-          288
-        ]
-      ],
-      "frame_threshold": 221,
+      "notes": "The stripes of the seat, the carved back and the curved legs stand out against the shaded ground.",
+      "frame_threshold": 173,
       "multitone": {
-        "separation": "native-mask-bands",
         "thresholds": {
-          "primary": 157,
-          "secondary": 188,
-          "tertiary": 221
-        }
-      }
+          "primary": 93,
+          "secondary": 138,
+          "tertiary": 173
+        },
+        "separation": "native-mask-bands"
+      },
+      "monochrome_adaptive_threshold": {
+        "minimum": 111,
+        "maximum": 173,
+        "radius": 3,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        1.0000958642040763,
+        0,
+        0,
+        1.0039433529288677,
+        0.7402769296530209,
+        -2.191851671947177
+      ]
     },
     "": {
       "box": [
@@ -900,87 +1127,126 @@
       "notes": "Complete numbered engraving. Nearby prices and separately set descriptions are excluded."
     },
     "": {
-      "file": "reference/mackellar-1878-p868-n779.jp2",
+      "file": "reference/cincinnati-1882-n0163.jp2",
       "box": [
-        1068,
-        3216,
-        2166,
-        3864
+        883,
+        3025,
+        2205,
+        3760
       ],
+      "threshold": 215,
       "rotation": 0,
-      "threshold": 191,
-      "component_min_area": 4,
-      "fill_holes": 0,
-      "blur": 0.08,
-      "alphamax": 0.85,
-      "tolerance": 0.16,
-      "height": 693,
-      "ink_width": 1280,
-      "y_min": 91,
-      "bearings": [
-        40,
-        40
-      ],
-      "advance_width": 1360,
-      "paper_normalization_radius": 9,
       "erase": [
         [
           0,
           0,
-          96,
-          246
+          148,
+          277
         ],
         [
-          954,
-          0,
-          1098,
-          90
+          1310,
+          206,
+          1320,
+          215
+        ],
+        [
+          134,
+          2,
+          383,
+          222
+        ],
+        [
+          167,
+          216,
+          227,
+          254
         ]
       ],
-      "frame_threshold": 225,
-      "multitone": {
-        "separation": "native-mask-bands",
-        "thresholds": {
-          "primary": 157,
-          "secondary": 191,
-          "tertiary": 225
-        }
-      }
-    },
-    "": {
-      "box": [
-        4108,
-        822,
-        4556,
-        1404
-      ],
-      "rotation": 0,
-      "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1280,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.25,
-      "threshold": 130,
-      "component_min_area": 4,
+      "blur": 0.26,
+      "component_min_area": 11,
+      "alphamax": 0.91,
+      "tolerance": 0.21,
       "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.31,
-      "frame_threshold": 179,
+      "advance_width": 1360,
+      "height": 670.9271363322492,
+      "y_min": 91,
+      "bearings": [
+        40.58578643762691,
+        42.415110296549756
+      ],
+      "notes": "The woodwork, the arms of the chairs and the crossed lines of shadow remain clear. The long horizontal lines of the background give a turn of −1.37 degrees.",
+      "frame_threshold": 199,
       "multitone": {
         "thresholds": {
-          "primary": 76,
+          "primary": 64,
           "secondary": 135,
-          "tertiary": 179
+          "tertiary": 199
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/atf-collective-1896-part31-page035.jpg",
-      "notes": "Complete numbered engraving. Nearby prices and separately set descriptions are excluded."
+      "monochrome_adaptive_threshold": {
+        "minimum": 85,
+        "maximum": 196,
+        "radius": 3.35,
+        "offset": 6
+      },
+      "paper_normalization_radius": 8,
+      "post_trace_transform": [
+        1.014729072907475,
+        -0.02426782253516407,
+        0.02426782253516407,
+        1.014729072907475,
+        20.092177325385137,
+        3.549181322394247
+      ]
+    },
+    "": {
+      "file": "reference/cincinnati-1882-n0163.jp2",
+      "box": [
+        1033,
+        795,
+        1313,
+        1166
+      ],
+      "threshold": 148,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.2,
+      "component_min_area": 2,
+      "alphamax": 0.9,
+      "tolerance": 0.19,
+      "fill_holes": 0,
+      "advance_width": 682,
+      "height": 823.2725424859374,
+      "y_min": 25.727457514062632,
+      "bearings": [
+        40,
+        41
+      ],
+      "notes": "Seat, back, arm rests, legs and cast shadow retain the engraved texture.",
+      "frame_threshold": 181,
+      "multitone": {
+        "thresholds": {
+          "primary": 101,
+          "secondary": 153,
+          "tertiary": 181
+        },
+        "separation": "native-mask-bands"
+      },
+      "monochrome_adaptive_threshold": {
+        "minimum": 126,
+        "maximum": 181,
+        "radius": 3,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        0.9757701492653978,
+        0,
+        0,
+        0.9994552788918235,
+        -0.006576119881344766,
+        0.6777412023673719
+      ]
     },
     "": {
       "box": [
@@ -1053,39 +1319,52 @@
       "notes": "Complete numbered engraving. Nearby prices and separately set descriptions are excluded. The clearer 1878 impression supplies the complete etched shading."
     },
     "": {
+      "file": "reference/cincinnati-1882-n0163.jp2",
       "box": [
-        3360,
-        2184,
-        4644,
-        2886
+        112,
+        192,
+        975,
+        646
       ],
+      "threshold": 148,
       "rotation": 0,
       "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1280,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.25,
-      "threshold": 130,
-      "component_min_area": 4,
+      "blur": 0.2,
+      "component_min_area": 2,
+      "alphamax": 0.9,
+      "tolerance": 0.19,
       "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.39,
-      "frame_threshold": 179,
+      "advance_width": 1360,
+      "height": 686.3284271247462,
+      "y_min": 94.67157287525382,
+      "bearings": [
+        73.60769515458674,
+        40.39019351244178
+      ],
+      "notes": "Hatching distinguishes the lid, rail, mouldings and curved legs of the instrument.",
+      "frame_threshold": 167,
       "multitone": {
         "thresholds": {
-          "primary": 76,
-          "secondary": 135,
-          "tertiary": 179
+          "primary": 87,
+          "secondary": 118,
+          "tertiary": 167
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/atf-collective-1896-part31-page035.jpg",
-      "notes": "Complete numbered engraving. Nearby prices and separately set descriptions are excluded."
+      "monochrome_adaptive_threshold": {
+        "minimum": 91,
+        "maximum": 167,
+        "radius": 3,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        0.9444662638174968,
+        0,
+        0,
+        0.9444662638174968,
+        4.661657895909457,
+        24.506684808139198
+      ]
     },
     "": {
       "file": "reference/mackellar-1878-p868-n779.jp2",
@@ -1158,39 +1437,60 @@
       "notes": "Complete numbered engraving. Nearby prices and separately set descriptions are excluded. The 1878 source shows a solid hardwood panel, deeply filigreed rack and smooth scroll feet. The Boston No. 4135 and American Type Founders Company No. 3936 both use ribbed panels and different leg carvings. The clearer 1878 impression supplies the complete etched shading."
     },
     "": {
-      "file": "reference/mackellar-1885-p868-n965.jp2",
+      "file": "reference/cincinnati-1882-n0163.jp2",
       "box": [
-        696,
-        3076,
-        923,
-        3362
+        1019,
+        191,
+        1322,
+        591
       ],
+      "threshold": 215,
       "rotation": 0,
-      "threshold": 155,
-      "component_min_area": 4,
-      "fill_holes": 0,
-      "blur": 0.08,
-      "alphamax": 0.85,
-      "tolerance": 0.16,
-      "height": 822,
-      "ink_width": 575,
-      "y_min": 26,
-      "bearings": [
-        41,
-        40
+      "erase": [
+        [
+          232,
+          145,
+          248,
+          157
+        ]
       ],
+      "blur": 0.26,
+      "component_min_area": 7,
+      "alphamax": 0.91,
+      "tolerance": 0.21,
+      "fill_holes": 0,
       "advance_width": 656,
-      "paper_normalization_radius": 9,
-      "erase": [],
-      "frame_threshold": 207,
+      "height": 821.8832126167605,
+      "y_min": 25.75,
+      "bearings": [
+        40.912585702306146,
+        40.25
+      ],
+      "notes": "The individual diagonal lines across the woven seat and the radiating verticals on the back are distinct.",
+      "frame_threshold": 177,
       "multitone": {
-        "separation": "native-mask-bands",
         "thresholds": {
-          "primary": 108,
-          "secondary": 155,
-          "tertiary": 207
-        }
-      }
+          "primary": 57,
+          "secondary": 113,
+          "tertiary": 177
+        },
+        "separation": "native-mask-bands"
+      },
+      "monochrome_adaptive_threshold": {
+        "minimum": 73,
+        "maximum": 182,
+        "radius": 3.55,
+        "offset": 5
+      },
+      "paper_normalization_radius": 8,
+      "post_trace_transform": [
+        0.9943009207721066,
+        0,
+        0,
+        0.9943009207721066,
+        -0.9116054132149998,
+        1.4985220479388204
+      ]
     },
     "": {
       "box": [
@@ -1228,74 +1528,101 @@
       "notes": "Complete numbered engraving. Nearby prices and separately set descriptions are excluded."
     },
     "": {
+      "file": "reference/cincinnati-1888-hathi-258.png",
       "box": [
-        1738,
-        2217,
-        2086,
-        2428
+        926,
+        553,
+        1190,
+        726
       ],
+      "threshold": 148,
       "rotation": 0,
       "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1375,
-      "bearings": [
-        40,
-        40
-      ],
       "blur": 0.2,
-      "threshold": 183,
-      "component_min_area": 3,
+      "component_min_area": 2,
+      "alphamax": 0.9,
+      "tolerance": 0.19,
       "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.31,
-      "frame_threshold": 204,
+      "advance_width": 1406,
+      "height": 822.7226692513248,
+      "y_min": 26.134473605818176,
+      "bearings": [
+        42.94937525003729,
+        43.949813254232595
+      ],
+      "notes": "The printed harp strings and the outlines of the overlapping leaves are distinct.",
+      "frame_threshold": 192,
       "multitone": {
         "thresholds": {
-          "primary": 76,
-          "secondary": 170,
-          "tertiary": 204
+          "primary": 86,
+          "secondary": 113,
+          "tertiary": 192
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/msj-1878-leaf-0795.jp2",
-      "notes": "Complete numbered engraving. Nearby prices and separately set descriptions are excluded. The same harp and shamrocks appear in the Irish Societies plate under No. 1840, printed p. 807. The clearer 1878 impression supplies the complete etched shading."
+      "monochrome_adaptive_threshold": {
+        "minimum": 109,
+        "maximum": 192,
+        "radius": 3,
+        "offset": 5
+      },
+      "post_trace_transform": [
+        1.0209758602908128,
+        0,
+        0,
+        1.0050507734251906,
+        -2.9945384630492526,
+        -3.788414494239248
+      ]
     },
     "": {
-      "file": "reference/mackellar-1885-p878-n981.jp2",
+      "file": "reference/cincinnati-1882-n0163.jp2",
       "box": [
-        2131,
-        3069,
-        2642,
-        3347
+        97,
+        3410,
+        801,
+        3780
       ],
+      "threshold": 215,
       "rotation": 0,
-      "threshold": 160,
-      "component_min_area": 4,
+      "erase": [],
+      "blur": 0.26,
+      "component_min_area": 7,
+      "alphamax": 0.91,
+      "tolerance": 0.21,
       "fill_holes": 0,
-      "blur": 0.08,
-      "alphamax": 0.85,
-      "tolerance": 0.16,
-      "height": 696,
-      "ink_width": 1375,
+      "advance_width": 1455,
+      "height": 696.1111111111111,
       "y_min": 89,
       "bearings": [
-        40,
-        40
+        39.81329312541228,
+        39.97981084602088
       ],
-      "advance_width": 1455,
-      "paper_normalization_radius": 9,
-      "erase": [],
-      "frame_threshold": 211,
+      "notes": "The long edges of the case and the lyre below the keyboard retain their thin contours. The case gives a turn of 0.59 degrees.",
+      "frame_threshold": 199,
       "multitone": {
-        "separation": "native-mask-bands",
         "thresholds": {
-          "primary": 107,
-          "secondary": 160,
-          "tertiary": 211
-        }
-      }
+          "primary": 64,
+          "secondary": 135,
+          "tertiary": 199
+        },
+        "separation": "native-mask-bands"
+      },
+      "monochrome_adaptive_threshold": {
+        "minimum": 85,
+        "maximum": 196,
+        "radius": 3.35,
+        "offset": 6
+      },
+      "paper_normalization_radius": 8,
+      "post_trace_transform": [
+        1.0078910254862024,
+        0.010379067226375285,
+        -0.010379067226375285,
+        1.0078910254862024,
+        11.24772340685763,
+        -12.999961392671935
+      ]
     },
     "": {
       "box": [
@@ -1333,46 +1660,84 @@
       "notes": "Complete numbered engraving. Nearby prices and separately set descriptions are excluded."
     },
     "": {
+      "file": "reference/cincinnati-1882-n0162.jp2",
       "box": [
-        951,
-        5430,
-        2317,
-        6308
+        210,
+        634,
+        1128,
+        1233
       ],
+      "threshold": 215,
       "rotation": 0,
       "erase": [
         [
-          632,
-          148,
-          1214,
-          245
+          558,
+          0,
+          917,
+          197
+        ],
+        [
+          445,
+          139,
+          452,
+          146
+        ],
+        [
+          543,
+          585,
+          550,
+          592
+        ],
+        [
+          428,
+          109,
+          438,
+          117
+        ],
+        [
+          260,
+          2,
+          269,
+          9
         ]
       ],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1280,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.25,
-      "threshold": 130,
-      "component_min_area": 4,
+      "blur": 0.26,
+      "component_min_area": 7,
+      "alphamax": 0.91,
+      "tolerance": 0.21,
       "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.39,
-      "frame_threshold": 179,
+      "advance_width": 1360,
+      "height": 796.5,
+      "y_min": 39.5,
+      "bearings": [
+        52,
+        41.17157287525379
+      ],
+      "notes": "The vase, glass, cushions and the feet on the right of the round table are distinct. The tall back of the chest and the edges of the mirror give a turn of −1.36 degrees.",
+      "frame_threshold": 199,
       "multitone": {
         "thresholds": {
-          "primary": 76,
+          "primary": 64,
           "secondary": 135,
-          "tertiary": 179
+          "tertiary": 199
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/atf-collective-1896-part31-page035.jpg",
-      "notes": "Complete numbered engraving. Nearby prices and separately set descriptions are excluded. The crop recipe records measured exclusions."
+      "monochrome_adaptive_threshold": {
+        "minimum": 85,
+        "maximum": 196,
+        "radius": 3.35,
+        "offset": 6
+      },
+      "paper_normalization_radius": 8,
+      "post_trace_transform": [
+        0.9810930967519117,
+        -0.02329206915649614,
+        0.02329206915649614,
+        0.9810930967519117,
+        5.219069874156617,
+        11.602179042415173
+      ]
     },
     "": {
       "box": [

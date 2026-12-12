@@ -2637,40 +2637,52 @@
       "center": false
     },
     "": {
+      "file": "reference/cincinnati-1870-hathi-249.png",
       "box": [
-        0,
-        0,
-        568,
-        385
+        1256,
+        3211,
+        1677,
+        3564
       ],
+      "threshold": 148,
       "rotation": 0,
       "erase": [],
-      "height": 825.668257756167,
-      "y_min": 24.026580475230574,
-      "center_vertical": false,
-      "bearings": [
-        36.94707444750395,
-        0
-      ],
-      "blur": 0.24,
-      "threshold": 175,
-      "component_min_area": 4,
+      "blur": 0.2,
+      "component_min_area": 2,
+      "alphamax": 0.9,
+      "tolerance": 0.19,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 218,
+      "advance_width": 1246,
+      "height": 822.3923048454133,
+      "y_min": 26,
+      "bearings": [
+        43,
+        206.74516600406105
+      ],
+      "notes": "Individual wheel spokes and the edges of the boiler are distinct.",
+      "frame_threshold": 207,
       "multitone": {
         "thresholds": {
-          "primary": 108,
-          "secondary": 162,
-          "tertiary": 218
+          "primary": 118,
+          "secondary": 145,
+          "tertiary": 207
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/masks/atf-1896-p741-trade-5088-1878.png",
-      "advance_width": 1246,
-      "ink_width": 1011.981575830031,
-      "center": false
+      "monochrome_adaptive_threshold": {
+        "minimum": 118,
+        "maximum": 207,
+        "radius": 3,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        0.9756415853264134,
+        0,
+        0,
+        1.0012385388469496,
+        1.1721872086350231,
+        -1.0334405488675884
+      ]
     },
     "": {
       "box": [
@@ -3248,76 +3260,107 @@
       "center": false
     },
     "": {
+      "file": "reference/cincinnati-1870-hathi-249.png",
       "box": [
-        0,
-        0,
-        308,
-        435
+        2384,
+        2640,
+        2711,
+        3078
       ],
+      "threshold": 148,
       "rotation": 0,
       "erase": [],
-      "height": 845.1756144569084,
-      "y_min": 19.087206384718986,
-      "center_vertical": false,
-      "bearings": [
-        37.91064576305567,
-        0
-      ],
-      "blur": 0.24,
-      "threshold": 175,
-      "component_min_area": 4,
+      "blur": 0.2,
+      "component_min_area": 2,
+      "alphamax": 0.9,
+      "tolerance": 0.19,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 218,
+      "advance_width": 628,
+      "height": 824.375,
+      "y_min": 26,
+      "bearings": [
+        41.194938532959156,
+        41
+      ],
+      "notes": "The hand, raised glass, casks and shaded wall show separate engraved strokes.",
+      "frame_threshold": 207,
       "multitone": {
         "thresholds": {
-          "primary": 108,
-          "secondary": 162,
-          "tertiary": 218
+          "primary": 60,
+          "secondary": 87,
+          "tertiary": 207
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/masks/atf-1896-p742-trade-2750-1878.png",
-      "advance_width": 628,
-      "ink_width": 551.7746943415607,
-      "center": false
+      "monochrome_adaptive_threshold": {
+        "minimum": 60,
+        "maximum": 207,
+        "radius": 3,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        0.9729406869232702,
+        0,
+        0,
+        1.0004550970873787,
+        1.2897064721913694,
+        -0.011832524271881084
+      ]
     },
     "": {
+      "file": "reference/cincinnati-1882-n0166.jp2",
       "box": [
-        0,
-        0,
-        316,
-        447
+        1348,
+        655,
+        1681,
+        1197
       ],
+      "threshold": 148,
       "rotation": 0,
-      "erase": [],
-      "height": 826.9550574088407,
-      "y_min": 24.000899026094395,
-      "center_vertical": false,
-      "bearings": [
-        37.09918377960342,
-        0
+      "erase": [
+        [
+          0,
+          0,
+          332,
+          40
+        ]
       ],
-      "blur": 0.24,
-      "threshold": 175,
-      "component_min_area": 4,
+      "blur": 0.2,
+      "component_min_area": 2,
+      "alphamax": 0.9,
+      "tolerance": 0.19,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 218,
+      "advance_width": 639,
+      "height": 823,
+      "y_min": 26,
+      "bearings": [
+        41,
+        41.5770879340663
+      ],
+      "notes": "Hatching distinguishes the shop apron, the counter and the foot of the large mortar.",
+      "frame_threshold": 171,
       "multitone": {
         "thresholds": {
-          "primary": 108,
-          "secondary": 162,
-          "tertiary": 218
+          "primary": 86,
+          "secondary": 113,
+          "tertiary": 171
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/masks/atf-1896-p742-trade-2744-1878.png",
-      "advance_width": 639,
-      "ink_width": 562.4847153731365,
-      "center": false
+      "monochrome_adaptive_threshold": {
+        "minimum": 86,
+        "maximum": 171,
+        "radius": 3,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        1.0022616622856835,
+        0,
+        0,
+        1.0048915641795093,
+        -1.05437982225925,
+        -1.3889896815293241
+      ]
     },
     "": {
       "box": [
@@ -3464,40 +3507,52 @@
       "center": false
     },
     "": {
+      "file": "reference/cincinnati-1882-n0160.jp2",
       "box": [
-        0,
-        0,
-        334,
-        438
+        1244,
+        782,
+        1629,
+        1314
       ],
+      "threshold": 168,
       "rotation": 0,
       "erase": [],
-      "height": 826.2061879439283,
-      "y_min": 26.27490566380613,
-      "center_vertical": false,
-      "bearings": [
-        30.797690692383412,
-        0
-      ],
-      "blur": 0.24,
-      "threshold": 175,
-      "component_min_area": 4,
+      "blur": 0.26,
+      "component_min_area": 9,
+      "alphamax": 0.91,
+      "tolerance": 0.21,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 218,
+      "advance_width": 651,
+      "height": 824,
+      "y_min": 26,
+      "bearings": [
+        40.81312148920723,
+        41
+      ],
+      "notes": "The striped brim of the top hat, tools and the hat brush sit against an oval field of lines.",
+      "frame_threshold": 167,
       "multitone": {
         "thresholds": {
-          "primary": 108,
-          "secondary": 162,
-          "tertiary": 218
+          "primary": 55,
+          "secondary": 110,
+          "tertiary": 167
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/masks/atf-1896-p742-trade-2740-1878.png",
-      "advance_width": 651,
-      "ink_width": 578.3977735967396,
-      "center": false
+      "monochrome_adaptive_threshold": {
+        "minimum": 74,
+        "maximum": 169,
+        "radius": 3.1,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        0.9782304273344073,
+        0,
+        0,
+        0.9782304273344073,
+        0.7056739684965123,
+        8.797485196428568
+      ]
     },
     "": {
       "box": [
@@ -3536,75 +3591,119 @@
       "center": false
     },
     "": {
+      "file": "reference/cincinnati-1882-n0165.jp2",
       "box": [
-        0,
-        0,
-        342,
-        473
+        137,
+        1972,
+        527,
+        2584
       ],
+      "threshold": 148,
       "rotation": 0,
-      "erase": [],
-      "height": 828.4547157158073,
-      "y_min": 23.672932052751158,
-      "center_vertical": false,
-      "bearings": [
-        30.568433464294458,
-        0
+      "erase": [
+        [
+          0,
+          0,
+          389,
+          40
+        ],
+        [
+          0,
+          590,
+          389,
+          611
+        ],
+        [
+          381,
+          318,
+          382,
+          321
+        ]
       ],
-      "blur": 0.24,
-      "threshold": 175,
-      "component_min_area": 4,
+      "blur": 0.2,
+      "component_min_area": 2,
+      "alphamax": 0.9,
+      "tolerance": 0.19,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 218,
-      "multitone": {
-        "thresholds": {
-          "primary": 108,
-          "secondary": 162,
-          "tertiary": 218
-        },
-        "separation": "native-mask-bands"
-      },
-      "file": "reference/masks/atf-1896-p742-trade-2738-1878.png",
       "advance_width": 637,
-      "ink_width": 566.4864173933119,
-      "center": false
-    },
-    "": {
-      "box": [
-        956,
-        4438,
-        2091,
-        5061
-      ],
-      "rotation": 0,
-      "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1280,
+      "height": 825.25,
+      "y_min": 24.75,
       "bearings": [
-        40,
-        40
+        41.607695154586736,
+        41.625
       ],
-      "blur": 0.25,
-      "threshold": 130,
-      "component_min_area": 4,
-      "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.31,
-      "frame_threshold": 180,
+      "notes": "The quill, seals, bindings, loose sheets and hatching behind the books survive.",
+      "frame_threshold": 166,
       "multitone": {
         "thresholds": {
           "primary": 76,
-          "secondary": 135,
-          "tertiary": 180
+          "secondary": 103,
+          "tertiary": 166
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/atf-collective-1896-part31-page015.jpg",
-      "notes": "Complete numbered composition with the price and trade caption excluded. Two separately engraved casts with the same Druggist composition. The larger sort has differently drawn bottles, clothing, head profiles and mortar base."
+      "monochrome_adaptive_threshold": {
+        "minimum": 76,
+        "maximum": 166,
+        "radius": 3,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        0.9300538889258526,
+        0,
+        0,
+        0.9300538889258526,
+        2.930672754231864,
+        30.170968670340528
+      ]
+    },
+    "": {
+      "file": "reference/cincinnati-1870-hathi-249.png",
+      "box": [
+        170,
+        2219,
+        742,
+        2556
+      ],
+      "threshold": 148,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.2,
+      "component_min_area": 2,
+      "alphamax": 0.9,
+      "tolerance": 0.19,
+      "fill_holes": 0,
+      "advance_width": 1360,
+      "height": 750,
+      "y_min": 63,
+      "bearings": [
+        41,
+        41.25
+      ],
+      "notes": "The two small figures, vessels, mortar and shaded background have fine engraved outlines.",
+      "frame_threshold": 207,
+      "multitone": {
+        "thresholds": {
+          "primary": 104,
+          "secondary": 131,
+          "tertiary": 207
+        },
+        "separation": "native-mask-bands"
+      },
+      "monochrome_adaptive_threshold": {
+        "minimum": 104,
+        "maximum": 207,
+        "radius": 3,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        0.9639990005513577,
+        0,
+        0,
+        1.0012267875505536,
+        -0.4519570237083599,
+        -1.9986050661506738
+      ]
     },
     "": {
       "box": [
@@ -3679,109 +3778,148 @@
       "center": false
     },
     "": {
+      "file": "reference/cincinnati-1870-hathi-249.png",
       "box": [
-        3610,
-        4447,
-        4731,
-        5075
+        757,
+        2219,
+        1342,
+        2564
       ],
+      "threshold": 148,
       "rotation": 0,
       "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1280,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.25,
-      "threshold": 130,
-      "component_min_area": 4,
+      "blur": 0.2,
+      "component_min_area": 2,
+      "alphamax": 0.9,
+      "tolerance": 0.19,
       "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.31,
-      "frame_threshold": 180,
+      "advance_width": 1360,
+      "height": 738.0,
+      "y_min": 68.25,
+      "bearings": [
+        41.34314575050762,
+        39.82432142709422
+      ],
+      "notes": "The word SOAP, figures, ornamental stoppers and vessels retain their fine engraving.",
+      "frame_threshold": 207,
       "multitone": {
         "thresholds": {
-          "primary": 76,
-          "secondary": 135,
-          "tertiary": 180
+          "primary": 127,
+          "secondary": 154,
+          "tertiary": 207
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/atf-collective-1896-part31-page015.jpg",
-      "notes": "Complete numbered composition with the price and trade caption excluded. Two separately engraved casts with the same Perfumer composition. No. 3305 adds a round SOAP tablet and BAY RUM bottle, moves the hand positions and reworks the PALM SOAP border."
+      "monochrome_adaptive_threshold": {
+        "minimum": 127,
+        "maximum": 207,
+        "radius": 3,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        1.0030059080959985,
+        0,
+        0,
+        1.0020235063745806,
+        0.21990351857164114,
+        -0.8896219398460516
+      ]
     },
     "": {
+      "file": "reference/cincinnati-1870-hathi-245.png",
       "box": [
-        1080,
-        5347,
-        2622,
-        6234
+        1906,
+        2227,
+        2708,
+        2718
       ],
+      "threshold": 148,
       "rotation": 0,
       "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1280,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.25,
-      "threshold": 128,
-      "component_min_area": 4,
+      "blur": 0.2,
+      "component_min_area": 2,
+      "alphamax": 0.9,
+      "tolerance": 0.19,
       "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.39,
-      "frame_threshold": 180,
+      "advance_width": 1360,
+      "height": 777.4,
+      "y_min": 49,
+      "bearings": [
+        40.5,
+        40.71396511942271
+      ],
+      "notes": "The globe, mortar, pestle, stopper and two figures retain fine shading.",
+      "frame_threshold": 207,
       "multitone": {
         "thresholds": {
-          "primary": 76,
-          "secondary": 135,
-          "tertiary": 180
+          "primary": 112,
+          "secondary": 139,
+          "tertiary": 207
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/atf-collective-1896-part31-page015.jpg",
-      "notes": "Complete numbered composition with the price and trade caption excluded. Two separately engraved casts with the same Druggist composition. The larger sort has differently drawn bottles, clothing, head profiles and mortar base."
+      "monochrome_adaptive_threshold": {
+        "minimum": 112,
+        "maximum": 207,
+        "radius": 3,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        0.9858223813193303,
+        0,
+        0,
+        0.9992406188104633,
+        0.2556886753133085,
+        0.4812659690319947
+      ]
     },
     "": {
+      "file": "reference/cincinnati-1870-hathi-245.png",
       "box": [
-        3065,
-        5389,
-        4625,
-        6243
+        1039,
+        2227,
+        1846,
+        2718
       ],
+      "threshold": 148,
       "rotation": 0,
       "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1280,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.25,
-      "threshold": 128,
-      "component_min_area": 4,
+      "blur": 0.2,
+      "component_min_area": 2,
+      "alphamax": 0.9,
+      "tolerance": 0.19,
       "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.39,
-      "frame_threshold": 177,
+      "advance_width": 1360,
+      "height": 739.4302036648102,
+      "y_min": 67.47974082254787,
+      "bearings": [
+        40.25,
+        40.343145750507574
+      ],
+      "notes": "The word SOAP, round container, labels and engraved glassware remain distinct.",
+      "frame_threshold": 207,
       "multitone": {
         "thresholds": {
-          "primary": 76,
-          "secondary": 135,
-          "tertiary": 177
+          "primary": 120,
+          "secondary": 147,
+          "tertiary": 207
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/atf-collective-1896-part31-page015.jpg",
-      "notes": "Complete numbered composition with the price and trade caption excluded. Two separately engraved casts with the same Perfumer composition. No. 3305 adds a round SOAP tablet and BAY RUM bottle, moves the hand positions and reworks the PALM SOAP border."
+      "monochrome_adaptive_threshold": {
+        "minimum": 120,
+        "maximum": 207,
+        "radius": 3,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        1.0137930699282824,
+        0,
+        0,
+        1.0029189955779838,
+        -1.3155158670596165,
+        -1.4834025762999659
+      ]
     }
   }
 }

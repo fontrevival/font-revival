@@ -79,7 +79,13 @@
         "separation": "native-mask-bands"
       },
       "file": "reference/msj-1878-leaf-0861.jp2",
-      "notes": "Complete numbered engraving. Nearby prices and separately set descriptions are excluded. The clearer 1878 impression supplies the complete etched shading."
+      "notes": "No. 622 on printed page 132 of the Cincinnati Type Foundry specimen of 1882 repeats the pestle, shaded bowl and shadow. The 1878 MacKellar impression preserves the finer hatching across the bowl and foot. Retain its crop and its three tonal layers. Apply an adaptive threshold to the monochrome drawing.",
+      "monochrome_adaptive_threshold": {
+        "minimum": 113,
+        "maximum": 199,
+        "radius": 4.2,
+        "offset": 6
+      }
     },
     "": {
       "box": [
@@ -191,7 +197,13 @@
         "separation": "native-mask-bands"
       },
       "file": "reference/msj-1878-leaf-0861.jp2",
-      "notes": "Complete numbered engraving. Nearby prices and separately set descriptions are excluded. The crop recipe records measured exclusions. The clearer 1878 impression supplies the complete etched shading."
+      "notes": "No. 619 on printed page 132 of the Cincinnati Type Foundry specimen of 1882 repeats the pestle, shaded bowl and shadow. The 1878 MacKellar impression preserves the finer hatching across the bowl and foot. Retain its crop and its three tonal layers. Apply an adaptive threshold to the monochrome drawing.",
+      "monochrome_adaptive_threshold": {
+        "minimum": 83,
+        "maximum": 186,
+        "radius": 3.2,
+        "offset": 7
+      }
     },
     "": {
       "box": [
@@ -289,39 +301,59 @@
       "notes": "Complete numbered engraving. Nearby prices and separately set descriptions are excluded. The crop recipe records measured exclusions. The clearer 1878 impression supplies the complete etched shading."
     },
     "": {
+      "file": "reference/cincinnati-1882-n0168.jp2",
       "box": [
-        126,
-        2231,
-        733,
-        2801
+        1700,
+        206,
+        2325,
+        811
       ],
+      "threshold": 148,
       "rotation": 0,
-      "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1375,
-      "bearings": [
-        40,
-        40
+      "erase": [
+        [
+          208,
+          10,
+          210,
+          12
+        ]
       ],
       "blur": 0.2,
-      "threshold": 169,
-      "component_min_area": 3,
+      "component_min_area": 2,
+      "alphamax": 0.9,
+      "tolerance": 0.19,
       "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.31,
-      "frame_threshold": 203,
+      "advance_width": 933,
+      "height": 823.25,
+      "y_min": 25.75,
+      "bearings": [
+        41.1886116991581,
+        41
+      ],
+      "notes": "The outline of the willow, figures and panels of the monument are present.",
+      "frame_threshold": 145,
       "multitone": {
         "thresholds": {
-          "primary": 89,
-          "secondary": 170,
-          "tertiary": 203
+          "primary": 65,
+          "secondary": 95,
+          "tertiary": 145
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/msj-1878-leaf-0861.jp2",
-      "notes": "Complete numbered engraving. Nearby prices and separately set descriptions are excluded. The clearer 1878 impression supplies the complete etched shading."
+      "monochrome_adaptive_threshold": {
+        "minimum": 68,
+        "maximum": 145,
+        "radius": 3,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        0.9951010389483531,
+        0,
+        0,
+        1.0012230754258515,
+        -0.6056319366727507,
+        -0.7824114987850521
+      ]
     },
     "": {
       "box": [
@@ -394,151 +426,335 @@
       "notes": "Complete numbered engraving. Nearby prices and separately set descriptions are excluded. The clearer 1878 impression supplies the complete etched shading."
     },
     "": {
+      "file": "reference/cincinnati-1882-n0182.jp2",
       "box": [
-        128,
-        2863,
-        890,
-        3102
+        1450,
+        610,
+        2325,
+        871
       ],
-      "rotation": 0,
-      "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1375,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.2,
-      "threshold": 169,
-      "component_min_area": 3,
-      "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.31,
-      "frame_threshold": 204,
-      "multitone": {
-        "thresholds": {
-          "primary": 105,
-          "secondary": 170,
-          "tertiary": 204
-        },
-        "separation": "native-mask-bands"
-      },
-      "file": "reference/msj-1878-leaf-0861.jp2",
-      "notes": "Complete numbered engraving. Nearby prices and separately set descriptions are excluded. The clearer 1878 impression supplies the complete etched shading."
-    },
-    "": {
-      "box": [
-        2260,
-        2304,
-        3053,
-        2720
-      ],
-      "rotation": 0,
-      "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1375,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.2,
-      "threshold": 162,
-      "component_min_area": 3,
-      "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.31,
-      "frame_threshold": 195,
-      "multitone": {
-        "thresholds": {
-          "primary": 60,
-          "secondary": 163,
-          "tertiary": 195
-        },
-        "separation": "native-mask-bands"
-      },
-      "file": "reference/msj-1878-leaf-0861.jp2",
-      "notes": "Complete numbered engraving. Nearby prices and separately set descriptions are excluded. The clearer 1878 impression supplies the complete etched shading."
-    },
-    "": {
-      "box": [
-        1233,
-        2130,
-        1866,
-        2487
-      ],
+      "threshold": 215,
       "rotation": 0,
       "erase": [
         [
-          214,
-          334,
-          493,
-          356
+          70,
+          241,
+          78,
+          248
+        ],
+        [
+          77,
+          44,
+          84,
+          52
         ]
       ],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1375,
+      "blur": 0.26,
+      "component_min_area": 8,
+      "alphamax": 0.91,
+      "tolerance": 0.21,
+      "fill_holes": 0,
+      "advance_width": 1455,
+      "height": 391.54639781775006,
+      "y_min": 241,
       "bearings": [
         40,
-        40
+        42.04759310340614
       ],
-      "blur": 0.2,
-      "threshold": 169,
-      "component_min_area": 3,
-      "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.31,
-      "frame_threshold": 203,
+      "notes": "The side handles can be distinguished from the studs. Separate strands of ornament cross the lid.",
+      "frame_threshold": 194,
       "multitone": {
         "thresholds": {
-          "primary": 83,
-          "secondary": 170,
-          "tertiary": 203
+          "primary": 72,
+          "secondary": 133,
+          "tertiary": 194
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/msj-1878-leaf-0861.jp2",
-      "notes": "Complete numbered engraving. Nearby prices and separately set descriptions are excluded. The clearer 1878 impression supplies the complete etched shading."
+      "monochrome_adaptive_threshold": {
+        "minimum": 84,
+        "maximum": 183,
+        "radius": 3.2,
+        "offset": 6
+      },
+      "paper_normalization_radius": 8,
+      "post_trace_transform": [
+        0.9657650381282147,
+        0,
+        0,
+        0.9657650381282147,
+        -0.2790273196370663,
+        14.733877246845225
+      ]
     },
-    "": {
+    "": {
+      "file": "reference/cincinnati-1882-n0173.jp2",
       "box": [
-        950,
-        2959,
-        1270,
-        3361
+        1361,
+        1905,
+        2224,
+        2376
       ],
+      "threshold": 215,
+      "rotation": 0,
+      "erase": [
+        [
+          589,
+          0,
+          656,
+          36
+        ],
+        [
+          811,
+          155,
+          862,
+          215
+        ],
+        [
+          320,
+          0,
+          408,
+          34
+        ],
+        [
+          256,
+          69,
+          266,
+          78
+        ]
+      ],
+      "blur": 0.26,
+      "component_min_area": 7,
+      "alphamax": 0.91,
+      "tolerance": 0.21,
+      "fill_holes": 0,
+      "advance_width": 1455,
+      "height": 734.6875,
+      "y_min": 69.3125,
+      "bearings": [
+        41,
+        42.84898469281484
+      ],
+      "notes": "The six plumes, the oval glass, the harness and the coat of the driver are clear. The panels give a turn of 0.89 degrees. A pencil line around the price meets the hat. The separation follows its left edge.",
+      "frame_threshold": 194,
+      "multitone": {
+        "thresholds": {
+          "primary": 72,
+          "secondary": 133,
+          "tertiary": 194
+        },
+        "separation": "native-mask-bands"
+      },
+      "monochrome_adaptive_threshold": {
+        "minimum": 78,
+        "maximum": 194,
+        "radius": 3.2,
+        "offset": 6
+      },
+      "paper_normalization_radius": 8,
+      "post_trace_transform": [
+        1.005680936412503,
+        0.015622931649290848,
+        -0.015622931649290848,
+        1.005680936412503,
+        6.79179898940879,
+        -14.930406542373987
+      ]
+    },
+    "": {
+      "file": "reference/cincinnati-1882-n0142.jp2",
+      "box": [
+        1471,
+        656,
+        2264,
+        991
+      ],
+      "threshold": 148,
       "rotation": 0,
       "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1375,
-      "bearings": [
-        40,
-        40
-      ],
       "blur": 0.2,
-      "threshold": 169,
-      "component_min_area": 3,
+      "component_min_area": 2,
+      "alphamax": 0.9,
+      "tolerance": 0.19,
       "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.31,
-      "frame_threshold": 204,
+      "advance_width": 1455,
+      "height": 610.6706680289294,
+      "y_min": 131.09573880074092,
+      "bearings": [
+        49,
+        44.73987041127384
+      ],
+      "notes": "The smoke, horizontal strokes and outlines of the cloud are visible behind the lettering.",
+      "frame_threshold": 158,
       "multitone": {
         "thresholds": {
-          "primary": 82,
-          "secondary": 170,
-          "tertiary": 204
+          "primary": 78,
+          "secondary": 106,
+          "tertiary": 158
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/msj-1878-leaf-0861.jp2",
-      "notes": "Complete numbered engraving. Nearby prices and separately set descriptions are excluded. The clearer 1878 impression supplies the complete etched shading."
+      "monochrome_adaptive_threshold": {
+        "minimum": 79,
+        "maximum": 158,
+        "radius": 3,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        0.9208592116277532,
+        0,
+        0,
+        0.9208592116277532,
+        3.877898630240111,
+        34.66556287092163
+      ]
+    },
+    "": {
+      "file": "reference/cincinnati-1882-n0166.jp2",
+      "box": [
+        1921,
+        155,
+        2317,
+        631
+      ],
+      "threshold": 148,
+      "rotation": 0,
+      "erase": [
+        [
+          0,
+          0,
+          395,
+          20
+        ],
+        [
+          0,
+          304,
+          2,
+          305
+        ]
+      ],
+      "blur": 0.2,
+      "component_min_area": 2,
+      "alphamax": 0.9,
+      "tolerance": 0.19,
+      "fill_holes": 0,
+      "advance_width": 727,
+      "height": 824.5298221281347,
+      "y_min": 25,
+      "bearings": [
+        39,
+        42.952624903444416
+      ],
+      "notes": "The shading of the skull and outlines of the bones are separate. The long sides and upper rule indicate a 0.68 degree turn.",
+      "frame_threshold": 159,
+      "multitone": {
+        "thresholds": {
+          "primary": 60,
+          "secondary": 87,
+          "tertiary": 159
+        },
+        "separation": "native-mask-bands"
+      },
+      "monochrome_adaptive_threshold": {
+        "minimum": 60,
+        "maximum": 159,
+        "radius": 3,
+        "offset": 6
+      },
+      "monochrome_threshold_regions": [
+        {
+          "points_fraction": [
+            [
+              0.06,
+              0.088
+            ],
+            [
+              0.17,
+              0.088
+            ],
+            [
+              0.17,
+              0.98
+            ],
+            [
+              0.06,
+              0.98
+            ]
+          ],
+          "threshold": 156
+        },
+        {
+          "points_fraction": [
+            [
+              0.85,
+              0.085
+            ],
+            [
+              0.94,
+              0.085
+            ],
+            [
+              0.94,
+              0.98
+            ],
+            [
+              0.85,
+              0.98
+            ]
+          ],
+          "threshold": 156
+        },
+        {
+          "points_fraction": [
+            [
+              0.16,
+              0.087
+            ],
+            [
+              0.85,
+              0.087
+            ],
+            [
+              0.85,
+              0.18
+            ],
+            [
+              0.16,
+              0.18
+            ]
+          ],
+          "threshold": 156
+        },
+        {
+          "points_fraction": [
+            [
+              0.16,
+              0.887
+            ],
+            [
+              0.85,
+              0.887
+            ],
+            [
+              0.85,
+              0.99
+            ],
+            [
+              0.16,
+              0.99
+            ]
+          ],
+          "threshold": 156
+        }
+      ],
+      "post_trace_transform": [
+        0.9991325405704241,
+        0.011858500184780685,
+        -0.011890020592738538,
+        1.0017882782094187,
+        5.471410129977402,
+        -6.3070421854718015
+      ]
     },
     "": {
       "box": [
@@ -576,39 +792,52 @@
       "notes": "Complete numbered engraving. Nearby prices and separately set descriptions are excluded. The crop recipe records measured exclusions. The clearer 1878 impression supplies the complete etched shading."
     },
     "": {
+      "file": "reference/cincinnati-1888-hathi-273.png",
       "box": [
-        2274,
-        1928,
-        3059,
-        2262
+        267,
+        887,
+        924,
+        1139
       ],
+      "threshold": 148,
       "rotation": 0,
       "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1375,
-      "bearings": [
-        40,
-        40
-      ],
       "blur": 0.2,
-      "threshold": 161,
-      "component_min_area": 3,
+      "component_min_area": 2,
+      "alphamax": 0.9,
+      "tolerance": 0.19,
       "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.31,
-      "frame_threshold": 194,
+      "advance_width": 1455,
+      "height": 496.3022847498308,
+      "y_min": 191.4477152501692,
+      "bearings": [
+        42,
+        40.95948164509582
+      ],
+      "notes": "Hatching separates the standing figure, headstone, obelisk and background foliage.",
+      "frame_threshold": 196,
       "multitone": {
         "thresholds": {
-          "primary": 67,
-          "secondary": 162,
-          "tertiary": 194
+          "primary": 81,
+          "secondary": 108,
+          "tertiary": 196
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/msj-1878-leaf-0861.jp2",
-      "notes": "Complete numbered engraving. Nearby prices and separately set descriptions are excluded. The clearer 1878 impression supplies the complete etched shading."
+      "monochrome_adaptive_threshold": {
+        "minimum": 81,
+        "maximum": 196,
+        "radius": 3,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        1.0327036382271748,
+        0,
+        0,
+        1.0049894131042998,
+        -0.8992563695936724,
+        -1.0635901044766456
+      ]
     }
   }
 }

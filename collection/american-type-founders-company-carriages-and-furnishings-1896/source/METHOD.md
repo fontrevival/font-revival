@@ -5,3 +5,17 @@ The retained page JPEG is extracted intact from the provider's PDF. Each motif u
 Renderer-safe font outlines for the densest engravings are in truetype-glyphs. The complete original geometry remains in the monochrome SVG and tonal artwork.
 
 The selected original impressions preserve fine engraving in Nos. 3294, 2424, 3077, 2430, 2855, 3098. The paired 1878 and 1885 charts corroborate the complete casts.
+
+## Cincinnati comparisons
+
+Refine 8 engravings using clearer Cincinnati impressions from 1882 and 1888. The 1870 catalogue identifies Nos. 4348, 4365, 4384, 4385, 4425, 4432, 4439, 4454. The revised outlines retain the original advances and character assignments. The records in `cincinnati-impressions.json` preserve the earlier recipes, catalogue numbers, source locations, native crops and observations for each comparison.
+
+## Cincinnati impressions of 1882
+
+Recover the upholstery, cane seat, mirror and curved piano legs in four engravings of furniture. The Cincinnati Type Foundry groups No. 457 with the household cuts on printed page 128 of the 1882 specimen. The light diagonal lines on the seat of No. 447 and the rocking chair of No. 453 appear on the next page. The pedal support below the keyboard of No. 452 is shaped like a lyre. The revised outlines retain the original advances and character assignments. The records in `cincinnati-impressions.json` preserve the earlier recipes, catalogue numbers, source locations, native crops and observations for each comparison.
+
+For the more detailed engravings, the OpenType ccmp feature places sections of the full outline together. Only the final section advances. Applications without shaping can use the base outline at the same width.
+
+## Carriages and a faceted star
+
+Recover the canopy supports, the line of the whip and the lighter engraved facets on the large star. No. 854 has a short fringe under its canopy. No. 371 has the letters COAL on its tilted cart. Both appear on the carriage pages of the 1882 Cincinnati specimen. On the preceding page No. 1486 has the dark facet on the left of its upper point. No. 1410 shades the opposite half. The revised outlines retain the original advances and character assignments. The records in `cincinnati-impressions.json` preserve the earlier recipes, catalogue numbers, source locations, native crops and observations for each comparison.
