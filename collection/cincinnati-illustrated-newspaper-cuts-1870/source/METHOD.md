@@ -1,0 +1,7 @@
+# Cincinnati Illustrated Newspaper Cuts 1870
+
+The source sheet is PDF page 223 of the 1870 HathiTrust copy. The inventory gives the printed numbers and price letters. It distinguishes the same engravings in the Cincinnati books of 1882 and 1888 even when the foundry changed the catalogue numbers. For example, No. 4336 reappears as No. 314 in the animal cuts and No. 4331 as No. 325 among the horses.
+
+The hatching in the horse, the elephant and the dog with the key survives in the 1882 book. The later prints of the ledger, the spectacles, the two competitors in the horse race and the men at the billiard table separate fine detail obscured on the earlier sheet. The 1870 impression preserves the continuous track beneath the right-facing locomotive, the thin pen in the writing hand and the fine lines of the coffin lid. Three ranges of ink density come from the same impression as each solid design.
+
+The long railway rules and carriage roofs, sides of the wagon, temples of the spectacles and edges of the billiard table give the small departures from level recorded in the inventory. The angles of the piano and the coffin are part of their perspective. Weak ink in the back of the hound is resolved locally. Small gaps in the backs of the elephant and the cat follow the surviving impressions. The broken contour of the elephant recurs at the same point in three printings. Records for the carriage, closed coach and the two together identify the individual settings of these related designs.

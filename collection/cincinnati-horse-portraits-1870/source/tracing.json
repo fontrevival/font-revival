@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "font_metrics": {
+    "units_per_em": 2000,
+    "ascent": 1880,
+    "descent": -120,
+    "win_ascent": 1880,
+    "win_descent": 120,
+    "line_gap": 0,
+    "cap_height": 1640,
+    "x_height": 960
+  },
+  "glyphs": {
+    "": {
+      "file": "reference/cincinnati-1870-hathi-260.png",
+      "box": [
+        561,
+        290,
+        2084,
+        1315
+      ],
+      "rotation": 0,
+      "erase": [],
+      "threshold": 145,
+      "blur": 0.2,
+      "component_min_area": 5,
+      "fill_holes": 0,
+      "alphamax": 0.9,
+      "tolerance": 0.19,
+      "height": 1640,
+      "y_min": 80,
+      "center_vertical": true,
+      "max_ink_dimension": 2680,
+      "bearings": [
+        80,
+        80
+      ],
+      "monochrome_adaptive_threshold": {
+        "minimum": 94,
+        "maximum": 176,
+        "radius": 3,
+        "offset": 5
+      },
+      "frame_threshold": 176,
+      "multitone": {
+        "thresholds": {
+          "primary": 94,
+          "secondary": 121,
+          "tertiary": 176
+        },
+        "separation": "native-mask-bands"
+      },
+      "post_trace_transform": [
+        0.99912283,
+        0.041875654,
+        -0.041875654,
+        0.99912283,
+        38.789421938,
+        -51.787663152
+      ]
+    },
+    "": {
+      "file": "reference/cincinnati-1870-hathi-261.png",
+      "box": [
+        1479,
+        479,
+        2480,
+        1396
+      ],
+      "rotation": 0,
+      "erase": [
+        [
+          0,
+          885,
+          300,
+          916
+        ],
+        [
+          300,
+          908,
+          450,
+          916
+        ]
+      ],
+      "threshold": 145,
+      "blur": 0.2,
+      "component_min_area": 5,
+      "fill_holes": 0,
+      "alphamax": 0.9,
+      "tolerance": 0.19,
+      "height": 1640,
+      "y_min": 80,
+      "center_vertical": true,
+      "max_ink_dimension": 2680,
+      "bearings": [
+        80,
+        80
+      ],
+      "monochrome_adaptive_threshold": {
+        "minimum": 97,
+        "maximum": 174,
+        "radius": 3,
+        "offset": 5
+      },
+      "frame_threshold": 174,
+      "multitone": {
+        "thresholds": {
+          "primary": 94,
+          "secondary": 124,
+          "tertiary": 174
+        },
+        "separation": "native-mask-bands"
+      },
+      "post_trace_transform": [
+        0.998134798,
+        0.06104854,
+        -0.06104854,
+        0.998134798,
+        56.725397184,
+        -56.637209202
+      ]
+    }
+  }
+}

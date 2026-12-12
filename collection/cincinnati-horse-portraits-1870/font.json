@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "id": "cincinnati-horse-portraits-1870",
+  "kind": "icons",
+  "name": "Cincinnati Horse Portraits 1870",
+  "style": "Regular",
+  "version": "1.000",
+  "year": 1870,
+  "postscript_name": "CincinnatiHorsePortraits1870-Regular",
+  "foundry": "Cincinnati Type Foundry",
+  "designer": "Historical engravers uncredited",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "description": "Two engraved horse portraits from the large folding sheet of newspaper cuts.",
+  "observed": "The left vignette includes a house, distant tower and ruled sky. The white horse on the right is shown against bare paper.",
+  "reconstructed": "Contours follow the printed ink. The tracing record identifies the crop and any cleaning or rotation for each design.",
+  "sources": [
+    {
+      "title": "The Cincinnati Type Foundry Co.’s Specimen and Price-List, 1870. New York Public Library copy, HathiTrust PDF page 260",
+      "file": "reference/cincinnati-1870-hathi-260.png",
+      "url": "https://hdl.handle.net/2027/nyp.33433000823397?urlappend=%3Bseq=260",
+      "rights_url": "https://hdl.handle.net/2027/nyp.33433000823397",
+      "rights": "United States edition published in Cincinnati in 1870. The original printing is in the public domain.",
+      "sha256": "8e733ab2428a8f44f1c8a60707a94abd4d49cca4ad7f59b30cf5a877fcfbc309",
+      "pixels": [
+        2925,
+        3825
+      ],
+      "pdf_page": 260
+    },
+    {
+      "title": "The Cincinnati Type Foundry Co.’s Specimen and Price-List, 1870. New York Public Library copy, HathiTrust PDF page 261",
+      "file": "reference/cincinnati-1870-hathi-261.png",
+      "url": "https://hdl.handle.net/2027/nyp.33433000823397?urlappend=%3Bseq=261",
+      "rights_url": "https://hdl.handle.net/2027/nyp.33433000823397",
+      "rights": "United States edition published in Cincinnati in 1870. The original printing is in the public domain.",
+      "sha256": "917f3d91137cd9d14d7d2e08729db51a54af670a966a7da3d84495889160dc1c",
+      "pixels": [
+        2925,
+        3825
+      ],
+      "pdf_page": 261
+    }
+  ],
+  "icons": [
+    {
+      "id": "cincinnati-1870-p260-cut-4704",
+      "name": "Dark horse in front of a house and a row of trees",
+      "specimen_number": "4704",
+      "source_label": "No. 4704 S",
+      "tags": [
+        "horse",
+        "trees",
+        "house",
+        "clouds",
+        "landscape"
+      ],
+      "codepoint": "E000",
+      "glyph": "uniE000",
+      "source_index": 0,
+      "printed_page": null,
+      "pdf_page": 260,
+      "recommended_min_px": 148,
+      "multitone_layers": [
+        {
+          "glyph": "uniE000.primary",
+          "role": "primary",
+          "opacity": 1
+        },
+        {
+          "glyph": "uniE000.secondary",
+          "role": "secondary",
+          "opacity": 0.55
+        },
+        {
+          "glyph": "uniE000.tertiary",
+          "role": "tertiary",
+          "opacity": 0.25
+        }
+      ]
+    },
+    {
+      "id": "cincinnati-1870-p261-cut-4706",
+      "name": "White horse with a long dark mane and a loop of reins",
+      "specimen_number": "4706",
+      "source_label": "No. 4706 R",
+      "tags": [
+        "horse",
+        "mane",
+        "reins",
+        "standing"
+      ],
+      "codepoint": "E001",
+      "glyph": "uniE001",
+      "source_index": 1,
+      "printed_page": null,
+      "pdf_page": 261,
+      "recommended_min_px": 148,
+      "multitone_layers": [
+        {
+          "glyph": "uniE001.primary",
+          "role": "primary",
+          "opacity": 1
+        },
+        {
+          "glyph": "uniE001.secondary",
+          "role": "secondary",
+          "opacity": 0.55
+        },
+        {
+          "glyph": "uniE001.tertiary",
+          "role": "tertiary",
+          "opacity": 0.25
+        }
+      ]
+    }
+  ],
+  "sample_text": " ",
+  "font_export_glyphs": "encoded",
+  "cff_charstring_chunk_bytes": 48000,
+  "compact_svg_paths": true,
+  "sprite_max_bytes": 8000000,
+  "web_bundle_max_bytes": 95000000,
+  "proof_source_image": {
+    "max_pixels": 800,
+    "jpeg_quality": 91
+  },
+  "proof_tone_image": {
+    "max_pixels": 490,
+    "jpeg_quality": 91
+  },
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Potrace 1.16",
+      "FontTools",
+      "Pillow"
+    ],
+    "notes": "The inventory identifies original impressions and their native coordinates. PDF references count from the first scan of the HathiTrust copy."
+  },
+  "otf_uses_truetype_approximations": true
+}

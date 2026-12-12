@@ -1,0 +1,13 @@
+# Cincinnati Hanging Initials 1870
+
+Two-Line Pica Ornamented No. 33 appears in MISCELLANEOUSNESS on page 157 of the HathiTrust copy. The ten letters A, C, E, I, L, M, N, O, S and U each occupy a private-use slot. The opposing supports represent one design in Cincinnati Display Ornaments. Counting from the left, the original selection takes L at 6, N at 9 and S at 17. The short straight joins on L, N, O and U end on printed ink. The M preserves the contact at the lower left of its diamond.
+
+In the 1882 Fifteenth Book, printed page 38 on archive leaf n68, STATE LAWS adds T and W at positions 2 and 8. Position 4 has a heavier shadow and an interruption in the upper right edge of T. The lighter A at 3 and E at 5 show the closely spaced lines along the left face of the block. The 1870 L and S have clearer outlines than the corresponding impressions in 1882. The 1884 S preserves the hatch marks as well. The inventory preserves each earlier occurrence and all nine later positions. Both books together lack B, D, F, G, H, J, K, P, Q, R, V, X, Y and Z.
+
+The later chain slopes down to the right by 0.34 degrees. Its 2,427 dark samples give the correction in the tracing file. Regional thresholds separate fine outline ink from the horizontal hatching and letter. The upper tips of W meet the sides of the diamond. The short interruption at its right corner is joined between surviving ends at the intersection of the fitted diagonals. The measurements file gives the ridge samples and coordinates. The chain is divided at the joints between adjacent letters. Two specks beside the slanted edges of E and a fleck to the left of the T stem are excluded.
+
+## Palmer & Rey comparisons
+
+Restore the individual beads and fine parallel lines on the hanging S. Palmer & Rey show STATE LAWS on PDF page 84 of the 1884 book and printed page 168 of the 1887 book. Both occurrences of S in each book show the hatching. The left S on page 84 retains the thin diagonal at the top and the separate beads. The centre line of the chain falls by 0.27 degrees in the upright scan. Level the whole sort by that angle. Read the faded return of the hook at its own threshold. Fit the common 1,640-unit height with uniform scaling and centre the result within the unchanged advance. Keep L from the earlier plate because the later settings have damage to the lower edge of its shadow.
+
+The comparison inventory in `palmer-rey-1884-comparisons.json` gives the previous recipe and the selected impression for each revised drawing. Earlier assignments and advances stay in place. Native coordinates precede the page turn. The tracing recipe includes any additional turn used to retain the catalogue orientation.

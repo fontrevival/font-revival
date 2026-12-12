@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "feature": "ccmp",
+  "glyphs": {
+    "uniE006": {
+      "master_sha256": "92666c755bb91514b8e8caec25e366731cfa77a81b216161249fc05e84e044d2",
+      "advance_width": 2128,
+      "overlap_font_units": 4,
+      "parts": [
+        {
+          "glyph": "uniE006.part01",
+          "file": "source/font-parts/uniE006.part01.json"
+        },
+        {
+          "glyph": "uniE006.part02",
+          "file": "source/font-parts/uniE006.part02.json"
+        }
+      ],
+      "notes": "Default OpenType ccmp expands this icon into registered outline pieces. Only the final piece advances; the encoded character and total spacing remain unchanged. The base outline is a compatibility fallback for software without shaping."
+    },
+    "uniE00C": {
+      "master_sha256": "793b8c83cbeda4e9166b6b1bc89c150d20218ae061394b766954fc008748fecf",
+      "advance_width": 1398,
+      "overlap_font_units": 4,
+      "parts": [
+        {
+          "glyph": "uniE00C.part01",
+          "file": "source/font-parts/uniE00C.part01.json"
+        },
+        {
+          "glyph": "uniE00C.part02",
+          "file": "source/font-parts/uniE00C.part02.json"
+        }
+      ],
+      "notes": "Default OpenType ccmp expands this icon into registered outline pieces. Only the final piece advances; the encoded character and total spacing remain unchanged. The base outline is a compatibility fallback for software without shaping."
+    }
+  }
+}
