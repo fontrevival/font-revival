@@ -4,7 +4,7 @@ Crosses, chalices, religious symbols and sacred figures from the ecclesiastical 
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**25 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**25 icon(s) · Version 1.002 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/AmericanTypeFoundersCompanyEcclesiasticalCuts1896-Regular.otf) · [TTF](fonts/AmericanTypeFoundersCompanyEcclesiasticalCuts1896-Regular.ttf) · [WOFF2](web/AmericanTypeFoundersCompanyEcclesiasticalCuts1896-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -109,6 +109,7 @@ The fonts and editable font source data are available under your choice of the [
 - [MacKellar, Smiths & Jordan, Eleventh Book of Specimens, 1878, printed p. 942](https://archive.org/details/eleventhbookofsp00mack/page/n863/mode/1up) — Original United States printing published in 1878, public domain. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
 - [Eleventh Book of Specimens, MacKellar, Smiths & Jordan (1885), devotional cuts, p. 942](https://archive.org/details/cu31924032183760/page/n1049/mode/1up) — Original United States publication of 1885, public domain by age. [Rights basis](https://archive.org/details/cu31924032183760).
 - [Eleventh Book of Specimens, MacKellar, Smiths & Jordan (1885), devotional cuts, p. 943](https://archive.org/details/cu31924032183760/page/n1051/mode/1up) — Original United States publication of 1885, public domain by age. [Rights basis](https://archive.org/details/cu31924032183760).
+- [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n153](https://archive.org/details/fifteenthbookofs00cincrich/page/n153/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

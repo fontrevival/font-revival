@@ -4,7 +4,7 @@ Sheep, pigs, bees, and farm tools and equipment from the commercial plates.
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**21 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**21 icon(s) · Version 1.003 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/AmericanTypeFoundersCompanyFarmStockCuts1896-Regular.otf) · [TTF](fonts/AmericanTypeFoundersCompanyFarmStockCuts1896-Regular.ttf) · [WOFF2](web/AmericanTypeFoundersCompanyFarmStockCuts1896-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -110,6 +110,11 @@ The fonts and editable font source data are available under your choice of the [
 - [MacKellar, Smiths & Jordan, Eleventh Book of Specimens, 1878, printed p. 905](https://archive.org/details/eleventhbookofsp00mack/page/n815/mode/1up) — Original United States printing published in 1878, public domain. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
 - [MacKellar, Smiths & Jordan, Eleventh Book of Specimens, 1878, printed p. 903](https://archive.org/details/eleventhbookofsp00mack/page/n811/mode/1up) — Original United States printing published in 1878, public domain. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
 - [MacKellar, Smiths & Jordan, Eleventh Book of Specimens, 1878, printed p. 904](https://archive.org/details/eleventhbookofsp00mack/page/n813/mode/1up) — Original United States printing published in 1878, public domain. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
+- [The Cincinnati Type Foundry Co.’s Specimen and Price-List, 1870. New York Public Library copy, HathiTrust PDF page 223](https://hdl.handle.net/2027/nyp.33433000823397?urlappend=%3Bseq=223) — United States edition published in Cincinnati in 1870. The original printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000823397).
+- [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n146](https://archive.org/details/fifteenthbookofs00cincrich/page/n146/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
+- [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n176](https://archive.org/details/fifteenthbookofs00cincrich/page/n176/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
+- [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n180](https://archive.org/details/fifteenthbookofs00cincrich/page/n180/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
+- [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n182](https://archive.org/details/fifteenthbookofs00cincrich/page/n182/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

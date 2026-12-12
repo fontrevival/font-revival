@@ -318,40 +318,59 @@
       "center": false
     },
     "": {
+      "file": "reference/cincinnati-1882-n0153.jp2",
       "box": [
-        0,
-        0,
-        224,
-        356
+        1046,
+        183,
+        1380,
+        669
       ],
+      "threshold": 168,
       "rotation": 0,
-      "erase": [],
-      "height": 824.8284271247462,
-      "y_min": 25.17157287525381,
-      "center_vertical": false,
-      "bearings": [
-        41.31750288600937,
-        0
+      "erase": [
+        [
+          85,
+          359,
+          93,
+          368
+        ]
       ],
-      "blur": 0.24,
-      "threshold": 149,
-      "component_min_area": 4,
+      "blur": 0.25,
+      "component_min_area": 6,
+      "alphamax": 0.91,
+      "tolerance": 0.21,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 194,
+      "advance_width": 587,
+      "height": 824.3061748424786,
+      "y_min": 25.361740759770697,
+      "bearings": [
+        41.455911767885965,
+        41.9866185096073
+      ],
+      "notes": "The upright and the arms retain narrow inset rules, pointed stars and a stepped base.",
+      "frame_threshold": 184,
       "multitone": {
         "thresholds": {
-          "primary": 72,
-          "secondary": 128,
-          "tertiary": 194
+          "primary": 80,
+          "secondary": 137,
+          "tertiary": 184
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/devotional-943-3165.png",
-      "advance_width": 587,
-      "ink_width": 503.6824971139906,
-      "center": false
+      "monochrome_adaptive_threshold": {
+        "minimum": 97,
+        "maximum": 185,
+        "radius": 3.2,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        0.9987928952357339,
+        -0.015690292302796272,
+        0.015690292302796272,
+        0.9987928952357339,
+        -7.193050976276822,
+        5.218403156869783
+      ]
     },
     "": {
       "box": [

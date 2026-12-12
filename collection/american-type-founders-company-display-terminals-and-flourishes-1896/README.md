@@ -4,7 +4,7 @@ Independent flourishes, foliate terminals, radial stops and conjunctions from la
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**24 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**24 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/DisplayTerminalsAndFlourishes1896-Regular.otf) · [TTF](fonts/DisplayTerminalsAndFlourishes1896-Regular.ttf) · [WOFF2](web/DisplayTerminalsAndFlourishes1896-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -116,6 +116,7 @@ The fonts and editable font source data are available under your choice of the [
 - [American Type Founders Company Collective Specimen Book, printed p. 427, part 20 PDF page 11](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-20-publicdomain.pdf#page=11) — Original United States plate published in 1895/6, public domain. CircuitousRoot scan from the Garland facsimile. The original historical page is retained. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
 - [American Type Founders Company Collective Specimen Book, printed p. 436, part 20 PDF page 20](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-20-publicdomain.pdf#page=20) — Original United States plate published in 1895/6, public domain. CircuitousRoot scan from the Garland facsimile. The original historical page is retained. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
 - [American Type Founders Company Collective Specimen Book, printed p. 437, part 20 PDF page 21](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-20-publicdomain.pdf#page=21) — Original United States plate published in 1895/6, public domain. CircuitousRoot scan from the Garland facsimile. The original historical page is retained. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
+- [Palmer & Rey, New Specimen Book, 1884, archive leaf n140](https://archive.org/details/newspecimenbook00palmrich/page/n140/mode/1up) — Printed in San Francisco in 1884. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/newspecimenbook00palmrich).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

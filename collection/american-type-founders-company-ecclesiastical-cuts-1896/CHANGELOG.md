@@ -1,5 +1,9 @@
 # Changes
 
+## 1.002
+
+- Recover the inset rules and small stars on the cross with a stepped pedestal.
+
 ## 1.001
 
 - Refine 19 numbered devotional cuts from the Philadelphia specimen.

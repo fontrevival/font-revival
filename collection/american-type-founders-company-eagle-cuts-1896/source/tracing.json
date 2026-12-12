@@ -159,52 +159,90 @@
       "notes": "Complete numbered engraving. Nearby prices and separately set descriptions are excluded. The clearer 1878 impression supplies the complete etched shading."
     },
     "": {
+      "file": "reference/cincinnati-1882-n0154.jp2",
       "box": [
-        1634,
-        2166,
-        3887,
-        3186
+        182,
+        2369,
+        1699,
+        3050
       ],
+      "threshold": 216,
       "rotation": 0,
       "erase": [
         [
-          2096,
-          328,
-          2253,
-          706
+          390,
+          397,
+          472,
+          437
         ],
         [
-          979,
-          0,
-          1422,
-          23
+          485,
+          391,
+          574,
+          434
+        ],
+        [
+          759,
+          521,
+          931,
+          564
+        ],
+        [
+          1387,
+          408,
+          1395,
+          416
+        ],
+        [
+          1388,
+          416,
+          1397,
+          427
+        ],
+        [
+          1504,
+          70,
+          1513,
+          76
         ]
       ],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1280,
-      "bearings": [
-        40,
-        40
-      ],
       "blur": 0.25,
-      "threshold": 130,
-      "component_min_area": 4,
+      "component_min_area": 7,
+      "alphamax": 0.91,
+      "tolerance": 0.21,
       "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.39,
-      "frame_threshold": 179,
+      "advance_width": 1360,
+      "height": 571.1875,
+      "y_min": 148.8125,
+      "bearings": [
+        41,
+        40.3125
+      ],
+      "notes": "The spread wings retain their rows of feathers. The bands weave around the flag and staff. The price, number and Mortised belong to the sample lettering.",
+      "frame_threshold": 202,
       "multitone": {
         "thresholds": {
-          "primary": 76,
-          "secondary": 135,
-          "tertiary": 179
+          "primary": 84,
+          "secondary": 145,
+          "tertiary": 202
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/atf-collective-1896-part32-page002.jpg",
-      "notes": "Complete numbered engraving. Nearby prices and separately set descriptions are excluded. The American Type Founders Company impression preserves both blank editable ribbon fields. MacKellar p. 851 prints this same cut with LIBERTY FOREVER! set in the fields."
+      "monochrome_adaptive_threshold": {
+        "minimum": 103,
+        "maximum": 200,
+        "radius": 3.1,
+        "offset": 7
+      },
+      "paper_normalization_radius": 7,
+      "post_trace_transform": [
+        0.999597737023152,
+        0,
+        0,
+        0.999597737023152,
+        -0.8284666468921387,
+        0.9128053188761669
+      ]
     },
     "": {
       "box": [

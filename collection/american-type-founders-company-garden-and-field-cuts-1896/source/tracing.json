@@ -291,39 +291,78 @@
       "notes": "Complete numbered engraving. Nearby prices and separately set descriptions are excluded. The clearer 1878 impression supplies the complete etched shading."
     },
     "": {
+      "file": "reference/cincinnati-1882-n0157.jp2",
       "box": [
-        1244,
-        1262,
-        1923,
-        1883
+        642,
+        642,
+        1373,
+        1377
       ],
+      "threshold": 215,
       "rotation": 0,
-      "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1375,
-      "bearings": [
-        40,
-        40
+      "erase": [
+        [
+          661,
+          161,
+          673,
+          170
+        ],
+        [
+          162,
+          94,
+          169,
+          101
+        ],
+        [
+          570,
+          87,
+          578,
+          94
+        ],
+        [
+          598,
+          119,
+          611,
+          128
+        ]
       ],
-      "blur": 0.2,
-      "threshold": 166,
-      "component_min_area": 3,
+      "blur": 0.24,
+      "component_min_area": 7,
+      "alphamax": 0.91,
+      "tolerance": 0.21,
       "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.31,
-      "frame_threshold": 201,
+      "advance_width": 905,
+      "height": 821.0473750965556,
+      "y_min": 25.952624903444374,
+      "bearings": [
+        42,
+        41.14703851409172
+      ],
+      "notes": "Small berries hang below both sides of the silver dish. The pineapple, individual fruits, engraved stem and foot are distinct.",
+      "frame_threshold": 200,
       "multitone": {
         "thresholds": {
-          "primary": 109,
-          "secondary": 169,
-          "tertiary": 201
+          "primary": 78,
+          "secondary": 142,
+          "tertiary": 200
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/msj-1878-leaf-0811.jp2",
-      "notes": "Complete numbered engraving. Nearby prices and separately set descriptions are excluded. The clearer 1878 impression supplies the complete etched shading."
+      "monochrome_adaptive_threshold": {
+        "minimum": 98,
+        "maximum": 200,
+        "radius": 3.1,
+        "offset": 7
+      },
+      "paper_normalization_radius": 7,
+      "post_trace_transform": [
+        1.0021939274904554,
+        0,
+        0,
+        1.0021939274904554,
+        8.453473900937126,
+        -0.8560626569253031
+      ]
     },
     "": {
       "box": [
