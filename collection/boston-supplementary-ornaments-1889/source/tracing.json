@@ -12,37 +12,46 @@
   },
   "glyphs": {
     "": {
+      "file": "reference/american-type-founders-company-1896-part29-688.jpg",
       "box": [
-        510,
-        786,
-        597,
-        876
+        2470,
+        1937,
+        2595,
+        2058
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 215,
-      "blur": 0.25,
-      "fill_holes": 0,
-      "component_min_area": 2,
-      "tolerance": 0.15,
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "threshold": 147,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.14,
+      "component_min_area": 12,
+      "alphamax": 0.88,
+      "tolerance": 0.17,
+      "fill_holes": 2,
+      "advance_width": 1914,
+      "height": 1788.3019707657468,
+      "y_min": 3.586014615726551,
       "bearings": [
-        64,
-        64
+        83.18367119173583,
+        60.93580499949189
       ],
+      "notes": "Each side of the knot ends on the horizontal joint. A light channel runs between the two central uprights. The later 1896 impression preserves the engraved comb and the two overpasses.",
+      "frame_threshold": 198,
       "multitone": {
-        "separation": "native-mask-bands",
         "thresholds": {
-          "primary": 171,
-          "secondary": 200,
-          "tertiary": 221
-        }
+          "primary": 82,
+          "secondary": 145,
+          "tertiary": 198
+        },
+        "separation": "native-mask-bands"
       },
-      "frame_threshold": 221,
-      "file": "reference/boston-287.jp2",
-      "notes": "Native crop with measured margins and reviewed ink threshold."
+      "post_trace_transform": [
+        0.9973027791415441,
+        0,
+        0,
+        0.9973027791415441,
+        -17.271007121208527,
+        -1.0393133826796657
+      ]
     },
     "": {
       "box": [
@@ -677,34 +686,78 @@
       "notes": "Native crop with measured margins and reviewed ink threshold."
     },
     "": {
+      "file": "reference/cincinnati-1882-n0111.jp2",
       "box": [
-        709,
-        1314,
-        768,
-        1362
+        1870,
+        2007,
+        1903,
+        2061
       ],
-      "paper_normalization_radius": 0,
-      "threshold": 124,
-      "blur": 0.5,
+      "threshold": 168,
+      "rotation": 180,
+      "erase": [],
+      "blur": 0.14,
+      "component_min_area": 6,
+      "alphamax": 0.69,
+      "tolerance": 0.14,
       "fill_holes": 0,
-      "component_min_area": 2,
-      "tolerance": 0.15,
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "advance_width": 1928,
+      "height": 1474.318616220476,
+      "y_min": 163,
       "bearings": [
-        64,
-        64
+        64.04991319375381,
+        63.65189587454779
       ],
+      "notes": "Two light rails run beside the darker zigzag. The inverted repeat follows the loose specimen.",
       "monochrome_adaptive_threshold": {
-        "radius": 7,
-        "offset": 7,
-        "minimum": 110,
-        "maximum": 227
+        "radius": 1.4,
+        "minimum": 101,
+        "maximum": 209,
+        "offset": -4
       },
-      "file": "reference/boston-288.jp2",
-      "notes": "Native crop with measured margins and reviewed ink threshold."
+      "monochrome_threshold_regions": [
+        {
+          "threshold": 122,
+          "points_fraction": [
+            [
+              0.0,
+              0.6111111111111112
+            ],
+            [
+              0.18181818181818182,
+              0.6111111111111112
+            ],
+            [
+              0.5151515151515151,
+              0.42592592592592593
+            ],
+            [
+              0.8484848484848485,
+              0.6111111111111112
+            ],
+            [
+              1.0,
+              0.6111111111111112
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        }
+      ],
+      "post_trace_transform": [
+        0.9606707777113487,
+        0,
+        0,
+        0.9606707777113487,
+        2.5681369208584783,
+        35.55560817002424
+      ]
     },
     "": {
       "box": [
@@ -776,67 +829,113 @@
       "notes": "Native crop with measured margins and reviewed ink threshold."
     },
     "": {
+      "file": "reference/cincinnati-1882-n0111.jp2",
       "box": [
-        405,
-        2307,
-        520,
-        2422
+        1906,
+        1165,
+        2010,
+        1268
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 221,
-      "blur": 0.25,
+      "threshold": 168,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.14,
+      "component_min_area": 12,
+      "alphamax": 0.88,
+      "tolerance": 0.17,
       "fill_holes": 0,
-      "component_min_area": 2,
-      "tolerance": 0.15,
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "advance_width": 1887,
+      "height": 1800.0367074503881,
+      "y_min": -0.03670745038817813,
       "bearings": [
-        64,
+        63.91651185052561,
         64
       ],
-      "file": "reference/boston-288.jp2",
-      "notes": "Native crop with measured margins and reviewed ink threshold."
+      "notes": "Both strokes continue round the return. Reflect the right corner to show the left turn in the Boston setting.",
+      "monochrome_adaptive_threshold": {
+        "minimum": 97,
+        "maximum": 194,
+        "radius": 2.3,
+        "offset": 0
+      },
+      "monochrome_threshold_regions": [
+        {
+          "threshold": 216,
+          "points_fraction": [
+            [
+              0.7307692307692307,
+              0.5825242718446602
+            ],
+            [
+              0.7788461538461539,
+              0.5825242718446602
+            ],
+            [
+              0.7788461538461539,
+              0.6407766990291263
+            ],
+            [
+              0.7307692307692307,
+              0.6407766990291263
+            ]
+          ]
+        }
+      ],
+      "post_trace_transform": [
+        -0.9846567474149865,
+        0,
+        0,
+        0.9846567474149865,
+        1886.0180318345592,
+        13.790573601318101
+      ]
     },
     "": {
+      "file": "reference/cincinnati-1882-n0111.jp2",
       "box": [
-        712,
-        2366,
-        763,
-        2415
+        1375,
+        1155,
+        1408,
+        1209
       ],
-      "paper_normalization_radius": 0,
-      "threshold": 124,
-      "blur": 0.5,
+      "threshold": 168,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.14,
+      "component_min_area": 5,
+      "alphamax": 0.88,
+      "tolerance": 0.17,
       "fill_holes": 0,
-      "component_min_area": 2,
-      "tolerance": 0.15,
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "advance_width": 1928,
+      "height": 1160.6229640621975,
+      "y_min": 317.69487346401183,
       "bearings": [
         64,
-        64
+        61.25521076547466
       ],
+      "notes": "The lighter of the two strokes is continuous through the hollow of the wave.",
+      "frame_threshold": 189,
       "multitone": {
-        "separation": "native-mask-bands",
         "thresholds": {
-          "primary": 154,
-          "secondary": 170,
-          "tertiary": 202
+          "primary": 114,
+          "secondary": 171,
+          "tertiary": 189
         }
       },
-      "frame_threshold": 202,
       "monochrome_adaptive_threshold": {
-        "radius": 7,
-        "offset": 7,
-        "minimum": 110,
-        "maximum": 227
+        "minimum": 108,
+        "maximum": 203,
+        "radius": 2.2,
+        "offset": 1
       },
-      "file": "reference/boston-288.jp2",
-      "notes": "Native crop with measured margins and reviewed ink threshold."
+      "post_trace_transform": [
+        1.0590272074114842,
+        0,
+        0,
+        1.0590272074114842,
+        -4.556286261567152,
+        -44.07117659648782
+      ]
     },
     "": {
       "box": [
@@ -908,28 +1007,43 @@
       "notes": "Native crop with measured margins and reviewed ink threshold."
     },
     "": {
+      "file": "reference/cincinnati-1882-n0111.jp2",
       "box": [
-        1234,
-        1250,
-        1342,
-        1365
+        239,
+        3339,
+        352,
+        3442
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 220,
-      "blur": 0.25,
+      "threshold": 168,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.14,
+      "component_min_area": 16,
+      "alphamax": 0.69,
+      "tolerance": 0.14,
       "fill_holes": 0,
-      "component_min_area": 2,
-      "tolerance": 0.15,
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "advance_width": 1920,
+      "height": 1799.998724489796,
+      "y_min": 0.0012755102040671318,
       "bearings": [
-        64,
-        64
+        64.09018549977874,
+        64.75
       ],
-      "file": "reference/boston-288.jp2",
-      "notes": "Native crop with measured margins and reviewed ink threshold."
+      "notes": "Four triangular openings surround the small crossed centre. Fine lines alternate with heavier ones on both arms.",
+      "monochrome_adaptive_threshold": {
+        "minimum": 95,
+        "maximum": 179,
+        "radius": 2.1,
+        "offset": -2
+      },
+      "post_trace_transform": [
+        0.8875915830030829,
+        0,
+        0,
+        0.8875915830030829,
+        7.284324187581319,
+        101.34846332388281
+      ]
     },
     "": {
       "box": [
@@ -980,94 +1094,123 @@
       "notes": "Native crop with measured margins and reviewed ink threshold."
     },
     "": {
+      "file": "reference/cincinnati-1882-n0111.jp2",
       "box": [
-        1252,
-        3349,
-        1383,
-        3485
+        1197,
+        3110,
+        1334,
+        3243
       ],
-      "paper_normalization_radius": 0,
-      "threshold": 127,
-      "blur": 0.25,
+      "threshold": 168,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.14,
+      "component_min_area": 12,
+      "alphamax": 0.72,
+      "tolerance": 0.14,
       "fill_holes": 0,
-      "component_min_area": 2,
-      "tolerance": 0.15,
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "advance_width": 1928,
+      "height": 1796.7960762922778,
+      "y_min": 1.4642833793065577,
       "bearings": [
-        64,
+        64.09151718703183,
         64
       ],
+      "notes": "The projecting trefoils and nested steps are formed of fine parallel lines.",
       "monochrome_adaptive_threshold": {
-        "radius": 6,
-        "offset": 8,
-        "minimum": 125,
-        "maximum": 225
+        "minimum": 92,
+        "maximum": 181,
+        "radius": 1.8,
+        "offset": -1
       },
-      "file": "reference/boston-288.jp2",
-      "notes": "Native crop with measured margins and reviewed ink threshold."
+      "post_trace_transform": [
+        0.950791562565726,
+        0,
+        0,
+        0.950791562565726,
+        3.0632141682328893,
+        44.43515268506178
+      ]
     },
     "": {
+      "file": "reference/cincinnati-1882-n0111.jp2",
       "box": [
-        797,
-        1515,
-        880,
-        1599
+        1468,
+        3112,
+        1534,
+        3160
       ],
+      "threshold": 168,
       "rotation": 180,
       "erase": [],
-      "height": 922.9379056090214,
-      "y_min": 417.9871136545515,
-      "center_vertical": false,
-      "bearings": [
-        70.823041582486,
-        0
-      ],
-      "blur": 0.125,
-      "threshold": 79,
-      "component_min_area": 2,
+      "blur": 0.14,
+      "component_min_area": 5,
+      "alphamax": 0.72,
+      "tolerance": 0.14,
       "fill_holes": 0,
-      "alphamax": 0.8,
-      "tolerance": 0.15,
-      "frame_threshold": 108,
+      "advance_width": 1928,
+      "height": 870,
+      "y_min": 452,
+      "bearings": [
+        71,
+        63
+      ],
+      "notes": "The printed ruling turns with the pendant. There is an opening under the three striped lobes.",
+      "frame_threshold": 178,
       "multitone": {
         "thresholds": {
-          "primary": 55,
-          "secondary": 79,
-          "tertiary": 108
-        },
-        "separation": "native-mask-bands"
+          "primary": 107,
+          "secondary": 152,
+          "tertiary": 178
+        }
       },
-      "file": "reference/pacific-coast-blue-book-1896-n576.jp2",
-      "advance_width": 1928,
-      "ink_width": 1793.91141423712,
-      "center": false
+      "monochrome_adaptive_threshold": {
+        "minimum": 108,
+        "maximum": 179,
+        "radius": 1.9,
+        "offset": -2
+      },
+      "post_trace_transform": [
+        1.0284154890988713,
+        0,
+        0,
+        1.0284154890988713,
+        11.201389319326267,
+        -36.49735732196382
+      ]
     },
     "": {
+      "file": "reference/cincinnati-1882-n0111.jp2",
       "box": [
-        2079,
-        720,
-        2218,
-        863
+        1196,
+        3539,
+        1342,
+        3683
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 215,
-      "blur": 0.25,
-      "fill_holes": 0,
-      "component_min_area": 2,
-      "tolerance": 0.15,
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "threshold": 147,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.14,
+      "component_min_area": 12,
+      "alphamax": 0.88,
+      "tolerance": 0.17,
+      "fill_holes": 3,
+      "advance_width": 1917,
+      "height": 1800.261983024261,
+      "y_min": -0.30618718877055073,
       "bearings": [
-        64,
-        64
+        64.14199312969978,
+        63.719478163565554
       ],
-      "file": "reference/boston-288.jp2",
-      "notes": "Native crop with measured margins and reviewed ink threshold."
+      "notes": "The dark ornament at the turn opens around a round centre. The two projecting trefoils each have an open eye.",
+      "post_trace_transform": [
+        0.9426441141763617,
+        0,
+        0,
+        0.9426441141763617,
+        3.812769822412747,
+        51.63519140721553
+      ]
     },
     "": {
       "box": [
@@ -1118,100 +1261,136 @@
       "notes": "Native crop with measured margins and reviewed ink threshold."
     },
     "": {
+      "file": "reference/american-type-founders-company-1896-part29-684.jpg",
       "box": [
-        2435,
-        1805,
-        2515,
-        1859
+        3913,
+        3470,
+        4013,
+        3528
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 187,
-      "blur": 0.25,
-      "fill_holes": 0,
-      "component_min_area": 2,
-      "tolerance": 0.15,
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "threshold": 154,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.14,
+      "component_min_area": 12,
+      "alphamax": 0.69,
+      "tolerance": 0.14,
+      "fill_holes": 10,
+      "advance_width": 1928,
+      "height": 572,
+      "y_min": 614,
       "bearings": [
-        64,
+        64.17056150381177,
         64
       ],
-      "file": "reference/boston-288.jp2",
-      "notes": "Native crop with measured margins and reviewed ink threshold."
+      "notes": "Three pierced diamonds form a short linked row. The narrower bar between adjacent diamonds is visible in the longer 1896 row.",
+      "post_trace_transform": [
+        1.0,
+        0,
+        0,
+        1.0,
+        166.58528075190588,
+        0.0
+      ]
     },
     "": {
+      "file": "reference/american-type-founders-company-1896-part29-685.jpg",
       "box": [
-        2056,
-        2835,
-        2177,
-        2945
+        789,
+        3348,
+        953,
+        3504
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 219,
-      "blur": 0.25,
+      "threshold": 151,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.14,
+      "component_min_area": 12,
+      "alphamax": 0.69,
+      "tolerance": 0.14,
       "fill_holes": 0,
-      "component_min_area": 2,
-      "tolerance": 0.15,
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "advance_width": 1928,
+      "height": 1774.0642396999972,
+      "y_min": 12.75,
       "bearings": [
-        64,
-        64
+        63.88878279656455,
+        64.2226848347841
       ],
-      "file": "reference/boston-288.jp2",
-      "notes": "Native crop with measured margins and reviewed ink threshold."
+      "notes": "A small loop intersects the outside square where the straight fret turns.",
+      "post_trace_transform": [
+        1.0002661315637469,
+        0,
+        0,
+        1.0002661315637469,
+        7.595317625717485,
+        -0.2534597103286842
+      ]
     },
     "": {
+      "file": "reference/american-type-founders-company-1896-part29-685.jpg",
       "box": [
-        2259,
-        2886,
-        2343,
-        2942
+        1015,
+        3351,
+        1141,
+        3423
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 219,
-      "blur": 0.25,
+      "threshold": 138,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.14,
+      "component_min_area": 5,
+      "alphamax": 0.69,
+      "tolerance": 0.14,
       "fill_holes": 0,
-      "component_min_area": 2,
-      "tolerance": 0.15,
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "advance_width": 1928,
+      "height": 857.6862996493331,
+      "y_min": 471.31370035066686,
       "bearings": [
-        64,
-        64
+        63.85677323992888,
+        63.878444935287234
       ],
-      "file": "reference/boston-288.jp2",
-      "notes": "Native crop with measured margins and reviewed ink threshold."
+      "notes": "Each open step turns back on itself and rises to the next square.",
+      "post_trace_transform": [
+        1.000061899459806,
+        0,
+        0,
+        1.000061899459806,
+        26.507696236892002,
+        -0.08226438208237141
+      ]
     },
     "": {
+      "file": "reference/cincinnati-1882-n0111.jp2",
       "box": [
-        213,
-        1826,
-        351,
-        1969
+        1212,
+        517,
+        1347,
+        652
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 234,
-      "blur": 0.25,
+      "threshold": 194,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.14,
+      "component_min_area": 16,
+      "alphamax": 0.88,
+      "tolerance": 0.17,
       "fill_holes": 0,
-      "component_min_area": 2,
-      "tolerance": 0.15,
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "advance_width": 1928,
+      "height": 1772.1318595942093,
+      "y_min": 13.909807072457355,
       "bearings": [
-        64,
-        64
+        64.14356460481551,
+        64.03511480022121
       ],
-      "file": "reference/boston-289.jp2",
-      "notes": "Native crop with measured margins and reviewed ink threshold."
+      "notes": "A pointed leaf projects from the turn of the thin rule. The centres of the two trefoils at the angle form a short diagonal pair.",
+      "post_trace_transform": [
+        0.9999526543966942,
+        0,
+        0,
+        0.9999526543966942,
+        29.167425087974948,
+        -0.08953008909634264
+      ]
     },
     "": {
       "box": [
@@ -1510,28 +1689,43 @@
       "notes": "Native crop with measured margins and reviewed ink threshold."
     },
     "": {
+      "file": "reference/american-type-founders-company-1896-part29-684.jpg",
       "box": [
-        1198,
-        2911,
-        1257,
-        2968
+        1905,
+        4254,
+        1968,
+        4317
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 222,
-      "blur": 0.25,
+      "threshold": 168,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.14,
+      "component_min_area": 5,
+      "alphamax": 0.88,
+      "tolerance": 0.17,
       "fill_holes": 0,
-      "component_min_area": 2,
-      "tolerance": 0.15,
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "advance_width": 1861,
+      "height": 1800.0,
+      "y_min": 0.0,
       "bearings": [
-        64,
-        64
+        63.870250676938106,
+        64.25
       ],
-      "file": "reference/boston-289.jp2",
-      "notes": "Native crop with measured margins and reviewed ink threshold."
+      "notes": "A six-pointed star with a pale centre stands inside two rings. The diagonal rays meet neighbouring frames on page 81. The isolated 1896 block shows their full extent.",
+      "monochrome_adaptive_threshold": {
+        "minimum": 98,
+        "maximum": 196,
+        "radius": 2.4,
+        "offset": 2
+      },
+      "post_trace_transform": [
+        0.9459530616805665,
+        0,
+        0,
+        0.9459530616805665,
+        3.329254729381887,
+        48.529995369386484
+      ]
     },
     "": {
       "box": [
@@ -1828,34 +2022,37 @@
       "notes": "Native crop with measured margins and reviewed ink threshold."
     },
     "": {
+      "file": "reference/american-type-founders-company-1896-part29-682.jpg",
       "box": [
-        1173,
-        1055,
-        1232,
-        1091
+        2929,
+        1589,
+        3003,
+        1624
       ],
-      "paper_normalization_radius": 0,
-      "threshold": 127,
-      "blur": 0.25,
+      "threshold": 122,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.14,
+      "component_min_area": 5,
+      "alphamax": 0.88,
+      "tolerance": 0.17,
       "fill_holes": 0,
-      "component_min_area": 2,
-      "tolerance": 0.15,
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "advance_width": 1928,
+      "height": 682.5978153409617,
+      "y_min": 558.9799064415602,
       "bearings": [
-        64,
-        64
+        63.89638764214823,
+        63.66012833158493
       ],
-      "monochrome_adaptive_threshold": {
-        "radius": 6,
-        "offset": 8,
-        "minimum": 125,
-        "maximum": 225
-      },
-      "file": "reference/boston-290.jp2",
-      "notes": "Native crop with measured margins and reviewed ink threshold."
+      "notes": "All three rings meet at small dark joints. The loose piece on folio 682 has clear circular openings.",
+      "post_trace_transform": [
+        0.9732126940682523,
+        0,
+        0,
+        0.9732126940682523,
+        1.610775221780159,
+        24.07618756777117
+      ]
     },
     "": {
       "box": [
@@ -1914,36 +2111,43 @@
       "notes": "Native crop with measured margins and reviewed ink threshold."
     },
     "": {
+      "file": "reference/american-type-founders-company-1896-part29-683.jpg",
       "box": [
-        1055,
-        2625,
-        1160,
-        2742
+        822,
+        4532,
+        982,
+        4701
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 221,
-      "blur": 0.25,
+      "threshold": 168,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.14,
+      "component_min_area": 12,
+      "alphamax": 0.88,
+      "tolerance": 0.17,
       "fill_holes": 0,
-      "component_min_area": 2,
-      "tolerance": 0.15,
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "advance_width": 1928,
+      "height": 1799.5745495996048,
+      "y_min": 0.4254504003952633,
       "bearings": [
         64,
         64
       ],
-      "erase": [
-        [
-          54,
-          64,
-          108,
-          120
-        ]
-      ],
-      "file": "reference/boston-290.jp2",
-      "notes": "Native crop with measured margins and reviewed ink threshold."
+      "notes": "A fine ring joins a pointed lozenge to the dark central diamond. The vertical arm carries the same two shapes in the opposite order.",
+      "monochrome_adaptive_threshold": {
+        "minimum": 99,
+        "maximum": 184,
+        "radius": 2.9,
+        "offset": 3
+      },
+      "post_trace_transform": [
+        0.9999299796686485,
+        0,
+        0,
+        0.9999299796686485,
+        56.8077451710443,
+        -0.04536949957400793
+      ]
     },
     "": {
       "box": [
@@ -2162,28 +2366,37 @@
       "notes": "Native crop with measured margins and reviewed ink threshold."
     },
     "": {
+      "file": "reference/cincinnati-1882-n0110.jp2",
       "box": [
-        2394,
-        2235,
-        2440,
-        2279
+        907,
+        2585,
+        941,
+        2624
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 199,
-      "blur": 0.25,
+      "threshold": 152,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.14,
+      "component_min_area": 5,
+      "alphamax": 0.69,
+      "tolerance": 0.14,
       "fill_holes": 0,
-      "component_min_area": 2,
-      "tolerance": 0.15,
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "advance_width": 1928,
+      "height": 764,
+      "y_min": 518,
       "bearings": [
-        64,
-        64
+        63.9672641627331,
+        63.76708638635819
       ],
-      "file": "reference/boston-290.jp2",
-      "notes": "Native crop with measured margins and reviewed ink threshold."
+      "notes": "Two low stars meet at their horizontal points.",
+      "post_trace_transform": [
+        0.894764239289716,
+        0,
+        0,
+        0.894764239289716,
+        6.7023528481912535,
+        94.71218463925561
+      ]
     },
     "": {
       "box": [
@@ -3935,28 +4148,68 @@
       ]
     },
     "": {
+      "file": "reference/cincinnati-1882-n0120.jp2",
       "box": [
-        2051,
-        696,
-        2279,
-        771
+        1078,
+        873,
+        1366,
+        951
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 229,
-      "blur": 0.25,
+      "threshold": 156,
+      "rotation": 0,
+      "erase": [
+        [
+          0,
+          0,
+          14,
+          77
+        ],
+        [
+          0,
+          0,
+          287,
+          15
+        ],
+        [
+          270,
+          0,
+          287,
+          77
+        ],
+        [
+          0,
+          60,
+          287,
+          77
+        ]
+      ],
+      "blur": 0.71,
+      "component_min_area": 10,
+      "alphamax": 1,
+      "tolerance": 0.16,
       "fill_holes": 0,
-      "component_min_area": 3,
-      "tolerance": 0.15,
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "advance_width": 1928,
+      "height": 204.5202591774521,
+      "y_min": 798,
       "bearings": [
-        64,
+        63.952624903444374,
         64
       ],
-      "file": "reference/boston-295.jp2",
-      "notes": "Native crop with measured margins and reviewed ink threshold."
+      "notes": "Four small circular terminals surround a central oval. The dash recurs after Ourselves on archive leaf n30. The card specimen has the darker hairline. The two portions of the hairline have a measured slope of 0.26 degrees in the original image.",
+      "monochrome_adaptive_threshold": {
+        "radius": 8,
+        "minimum": 122,
+        "maximum": 209,
+        "offset": 14
+      },
+      "post_trace_transform": [
+        1.0014661493190045,
+        0.00454453994160899,
+        -0.00454453994160899,
+        1.0014661493190045,
+        4.877620388913927,
+        -5.721867032113117
+      ]
     },
     "": {
       "box": [
@@ -3983,41 +4236,67 @@
       "notes": "Native crop with measured margins and reviewed ink threshold."
     },
     "": {
+      "file": "reference/cincinnati-1882-n0120.jp2",
       "box": [
-        604,
-        696,
-        745,
-        771
+        2105,
+        873,
+        2298,
+        951
       ],
-      "paper_normalization_radius": 0,
-      "threshold": 127,
-      "blur": 0.25,
+      "threshold": 156,
+      "rotation": 0,
+      "erase": [
+        [
+          0,
+          0,
+          13,
+          77
+        ],
+        [
+          0,
+          0,
+          192,
+          24
+        ],
+        [
+          179,
+          0,
+          192,
+          77
+        ],
+        [
+          0,
+          62,
+          192,
+          77
+        ]
+      ],
+      "blur": 0.71,
+      "component_min_area": 10,
+      "alphamax": 1,
+      "tolerance": 0.16,
       "fill_holes": 0,
-      "component_min_area": 3,
-      "tolerance": 0.15,
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "advance_width": 1928,
+      "height": 268.25488143134726,
+      "y_min": 765.5623602653534,
       "bearings": [
-        64,
-        64
+        64.17716915705236,
+        64.12173757074333
       ],
+      "notes": "The short rule has circular side details and an open centre. The two portions of the hairline have a measured slope of 0.24 degrees in the original image.",
       "monochrome_adaptive_threshold": {
         "radius": 7,
-        "offset": 12,
-        "minimum": 126,
-        "maximum": 223
+        "minimum": 86,
+        "maximum": 209,
+        "offset": 13
       },
-      "file": "reference/boston-295.jp2",
-      "notes": "Native crop with measured margins and reviewed ink threshold.",
       "post_trace_transform": [
-        0.9999305681315824,
-        0.011783841311334314,
-        -0.011783841311334314,
-        0.9999305681315824,
-        10.670890232355093,
-        -11.295994635777333
+        0.9991009486346648,
+        0.004185048788853039,
+        -0.004185048788853039,
+        0.9991009486346648,
+        30.51347167574953,
+        -3.180407135666088
       ]
     },
     "": {
@@ -4077,84 +4356,194 @@
       "notes": "Native crop with measured margins and reviewed ink threshold."
     },
     "": {
+      "file": "reference/cincinnati-1882-n0120.jp2",
       "box": [
-        1180,
-        696,
-        1501,
-        771
+        1385,
+        1017,
+        1775,
+        1110
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 232,
-      "blur": 0.25,
+      "threshold": 156,
+      "rotation": 0,
+      "erase": [
+        [
+          0,
+          0,
+          15,
+          92
+        ],
+        [
+          0,
+          0,
+          389,
+          13
+        ],
+        [
+          366,
+          0,
+          389,
+          92
+        ],
+        [
+          0,
+          50,
+          389,
+          92
+        ]
+      ],
+      "blur": 0.71,
+      "component_min_area": 10,
+      "alphamax": 1,
+      "tolerance": 0.16,
       "fill_holes": 0,
-      "component_min_area": 3,
-      "tolerance": 0.15,
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "advance_width": 1928,
+      "height": 97.11169260737847,
+      "y_min": 851.3793540551524,
       "bearings": [
-        64,
-        64
+        64.01561961441308,
+        63.953486315557484
       ],
-      "file": "reference/boston-295.jp2",
-      "notes": "Native crop with measured margins and reviewed ink threshold.",
+      "notes": "Two small rings flank an open diamond on a continuous rule. The two portions of the hairline have a measured slope of 0.21 degrees in the original image.",
+      "monochrome_adaptive_threshold": {
+        "radius": 9,
+        "minimum": 86,
+        "maximum": 209,
+        "offset": 12
+      },
       "post_trace_transform": [
-        0.9999629201516018,
-        0.008611522622702072,
-        -0.008611522622702072,
-        0.9999629201516018,
-        7.785604925017535,
-        -8.268138142467706
+        0.8845919710189301,
+        0.003242213232061355,
+        -0.003242213232061355,
+        0.8845919710189301,
+        10.104363149017555,
+        100.36623542949823
       ]
     },
     "": {
+      "file": "reference/palmer-rey-1884-n0105.jp2",
       "box": [
-        1931,
-        696,
-        2036,
-        771
+        1281,
+        2573,
+        1317,
+        2664
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 228,
-      "blur": 0.25,
+      "threshold": 199,
+      "rotation": 270,
+      "erase": [],
+      "blur": 0.15,
+      "component_min_area": 12,
+      "alphamax": 0.78,
+      "tolerance": 0.13,
       "fill_holes": 0,
-      "component_min_area": 3,
-      "tolerance": 0.15,
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "advance_width": 1928,
+      "height": 444.1896857379736,
+      "y_min": 678,
       "bearings": [
-        64,
-        64
+        64.07813889471845,
+        64.06881200436692
       ],
-      "file": "reference/boston-295.jp2",
-      "notes": "Native crop with measured margins and reviewed ink threshold."
+      "notes": "The two tiny rings are open. Four curled arms surround the diamond and the hairline reaches the ring on the right.",
+      "monochrome_adaptive_threshold": {
+        "radius": 1.85,
+        "minimum": 185,
+        "maximum": 199,
+        "offset": 7
+      },
+      "post_trace_transform": [
+        0.9905329466060095,
+        0,
+        0,
+        0.9905329466060095,
+        0.7387154297291545,
+        8.351198530419879
+      ]
     },
     "": {
+      "file": "reference/cincinnati-1882-n0120.jp2",
       "box": [
-        136,
-        794,
-        394,
-        878
+        362,
+        1017,
+        684,
+        1110
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 232,
-      "blur": 0.25,
+      "threshold": 156,
+      "rotation": 180,
+      "erase": [
+        [
+          313,
+          0,
+          321,
+          92
+        ],
+        [
+          0,
+          85,
+          321,
+          92
+        ],
+        [
+          0,
+          0,
+          12,
+          92
+        ],
+        [
+          0,
+          0,
+          321,
+          44
+        ]
+      ],
+      "blur": 0.71,
+      "component_min_area": 12,
+      "alphamax": 1,
+      "tolerance": 0.16,
       "fill_holes": 0,
-      "component_min_area": 3,
-      "tolerance": 0.15,
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "advance_width": 1928,
+      "height": 199.3594915573109,
+      "y_min": 800.3600640745813,
       "bearings": [
-        64,
-        64
+        64.01477513332956,
+        64.25
       ],
-      "file": "reference/boston-295.jp2",
-      "notes": "Native crop with measured margins and reviewed ink threshold."
+      "notes": "The centre of the scroll rule has a ring with four smaller terminals. A half turn places the curls on the left as in the Boston setting.",
+      "monochrome_adaptive_threshold": {
+        "radius": 8,
+        "minimum": 131,
+        "maximum": 209,
+        "offset": 11
+      },
+      "monochrome_threshold_regions": [
+        {
+          "threshold": 176,
+          "points_fraction": [
+            [
+              0.7111801242236024,
+              0.12903225806451613
+            ],
+            [
+              0.7950310559006211,
+              0.12903225806451613
+            ],
+            [
+              0.7950310559006211,
+              0.3655913978494624
+            ],
+            [
+              0.7111801242236024,
+              0.3655913978494624
+            ]
+          ]
+        }
+      ],
+      "post_trace_transform": [
+        1.0002955760130179,
+        0,
+        0,
+        1.0002955760130179,
+        5.280831937210564,
+        -0.4678484546333266
+      ]
     },
     "": {
       "box": [
@@ -4205,76 +4594,193 @@
       "notes": "Native crop with measured margins and reviewed ink threshold."
     },
     "": {
+      "file": "reference/cincinnati-1882-n0120.jp2",
       "box": [
-        1160,
-        796,
-        1524,
-        863
+        684,
+        1017,
+        1095,
+        1110
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 226,
-      "blur": 0.25,
+      "threshold": 156,
+      "rotation": 0,
+      "erase": [
+        [
+          0,
+          0,
+          5,
+          92
+        ],
+        [
+          0,
+          0,
+          410,
+          6
+        ],
+        [
+          398,
+          0,
+          410,
+          92
+        ],
+        [
+          0,
+          54,
+          410,
+          92
+        ],
+        [
+          312,
+          0,
+          341,
+          24
+        ]
+      ],
+      "blur": 0.71,
+      "component_min_area": 12,
+      "alphamax": 1,
+      "tolerance": 0.16,
       "fill_holes": 0,
-      "component_min_area": 3,
-      "tolerance": 0.15,
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "advance_width": 1928,
+      "height": 164.08439182435166,
+      "y_min": 817.9156081756483,
       "bearings": [
         64,
         64
       ],
-      "file": "reference/boston-295.jp2",
-      "notes": "Native crop with measured margins and reviewed ink threshold."
+      "notes": "The long rule has separate lozenges and a small axis through the middle diamond.",
+      "monochrome_adaptive_threshold": {
+        "radius": 9,
+        "minimum": 86,
+        "maximum": 209,
+        "offset": 15
+      },
+      "post_trace_transform": [
+        1.000514584294827,
+        0,
+        0,
+        1.000514584294827,
+        9.525423278401718,
+        -0.5053217775202938
+      ]
     },
     "": {
+      "file": "reference/palmer-rey-1884-n0105.jp2",
       "box": [
-        1544,
-        794,
-        1790,
-        878
+        1282,
+        1239,
+        1332,
+        1504
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 231,
+      "threshold": 207,
+      "rotation": 270,
+      "erase": [],
       "blur": 0.25,
+      "component_min_area": 12,
+      "alphamax": 0.78,
+      "tolerance": 0.13,
       "fill_holes": 0,
-      "component_min_area": 3,
-      "tolerance": 0.15,
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "advance_width": 1928,
+      "height": 250.26563834249828,
+      "y_min": 774.7868480725624,
       "bearings": [
-        64,
-        64
+        63.95222266671747,
+        63.88125022778627
       ],
-      "file": "reference/boston-295.jp2",
-      "notes": "Native crop with measured margins and reviewed ink threshold."
+      "notes": "The spiral leads continuously across the upright in the open rectangle. Level the long rule and bridge the five interrupted pixels in its lower step. The 1887 setting preserves the continuation.",
+      "monochrome_adaptive_threshold": {
+        "radius": 3.8,
+        "minimum": 153,
+        "maximum": 207,
+        "offset": 4
+      },
+      "rule_joins": [
+        [
+          105,
+          36,
+          121,
+          36,
+          2
+        ]
+      ],
+      "rule_join_tone": 183,
+      "post_trace_transform": [
+        0.9816383527808232,
+        0.007538589352493766,
+        -0.007538589352493766,
+        0.9816383527808232,
+        7.525131600200439,
+        13.684123092821778
+      ]
     },
     "": {
+      "file": "reference/cincinnati-1882-n0120.jp2",
       "box": [
-        138,
-        894,
-        269,
-        1004
+        561,
+        1529,
+        765,
+        1660
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 232,
-      "blur": 0.25,
+      "threshold": 184,
+      "rotation": 0,
+      "erase": [
+        [
+          0,
+          0,
+          31,
+          130
+        ],
+        [
+          0,
+          0,
+          203,
+          11
+        ],
+        [
+          190,
+          0,
+          203,
+          130
+        ],
+        [
+          0,
+          89,
+          203,
+          130
+        ],
+        [
+          1,
+          4,
+          92,
+          36
+        ],
+        [
+          128,
+          3,
+          181,
+          45
+        ]
+      ],
+      "blur": 0.76,
+      "component_min_area": 9,
+      "alphamax": 1,
+      "tolerance": 0.16,
       "fill_holes": 0,
-      "component_min_area": 3,
-      "tolerance": 0.15,
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "advance_width": 1928,
+      "height": 924,
+      "y_min": 438,
       "bearings": [
-        64,
-        64
+        64.21224617320372,
+        63.56115253051621
       ],
-      "file": "reference/boston-295.jp2",
-      "notes": "Native crop with measured margins and reviewed ink threshold."
+      "notes": "A separate pendant below the central cross and the long upper diamond are visible.",
+      "post_trace_transform": [
+        0.9379225107519692,
+        0,
+        0,
+        0.9379225107519692,
+        3.8980662378721718,
+        55.86982516621515
+      ]
     },
     "": {
       "box": [
@@ -4301,28 +4807,74 @@
       "notes": "Native crop with measured margins and reviewed ink threshold."
     },
     "": {
+      "file": "reference/cincinnati-1882-n0120.jp2",
       "box": [
-        2387,
-        894,
-        2553,
-        1004
+        388,
+        1529,
+        561,
+        1660
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 237,
-      "blur": 0.25,
+      "threshold": 188,
+      "rotation": 0,
+      "erase": [
+        [
+          0,
+          0,
+          19,
+          130
+        ],
+        [
+          0,
+          0,
+          172,
+          5
+        ],
+        [
+          164,
+          0,
+          172,
+          130
+        ],
+        [
+          0,
+          99,
+          172,
+          130
+        ],
+        [
+          20,
+          0,
+          73,
+          28
+        ],
+        [
+          0,
+          94,
+          171,
+          128
+        ]
+      ],
+      "blur": 0.76,
+      "component_min_area": 9,
+      "alphamax": 1,
+      "tolerance": 0.16,
       "fill_holes": 0,
-      "component_min_area": 3,
-      "tolerance": 0.15,
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "advance_width": 1928,
+      "height": 1004.211043199738,
+      "y_min": 397.6765742222771,
       "bearings": [
-        64,
-        64
+        64.07764762311402,
+        63.85826793683191
       ],
-      "file": "reference/boston-295.jp2",
-      "notes": "Native crop with measured margins and reviewed ink threshold."
+      "notes": "The three petals are outlined and four individual scrolls appear below.",
+      "post_trace_transform": [
+        1.0002102023901773,
+        0,
+        0,
+        1.0002102023901773,
+        48.722809295437855,
+        -0.4070863290133957
+      ]
     },
     "": {
       "box": [
@@ -4397,100 +4949,227 @@
       "notes": "Native crop with measured margins and reviewed ink threshold."
     },
     "": {
+      "file": "reference/american-type-founders-company-1896-part28-619.jpg",
       "box": [
-        1311,
-        894,
-        1419,
-        1004
+        2022,
+        1582,
+        2157,
+        1710
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 232,
-      "blur": 0.25,
+      "threshold": 113,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.42,
+      "component_min_area": 16,
+      "alphamax": 0.99,
+      "tolerance": 0.17,
       "fill_holes": 0,
-      "component_min_area": 3,
-      "tolerance": 0.15,
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "advance_width": 1928,
+      "height": 1332.5034724207057,
+      "y_min": 233.4965275792942,
       "bearings": [
-        64,
-        64
+        64.24249799879904,
+        64.02648408675577
       ],
-      "file": "reference/boston-295.jp2",
-      "notes": "Native crop with measured margins and reviewed ink threshold."
+      "notes": "The larger separate printing preserves the open diamond and both spiral tips. The 1882 combinations on page 82 show the same ornament turned on its side.",
+      "post_trace_transform": [
+        0.9997835969976077,
+        0,
+        0,
+        0.9997835969976077,
+        9.637784577330422,
+        0.5469494788516158
+      ]
     },
     "": {
+      "file": "reference/cincinnati-1882-n0120.jp2",
       "box": [
-        1437,
-        894,
-        1644,
-        1004
+        2025,
+        1521,
+        2283,
+        1652
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 232,
-      "blur": 0.25,
+      "threshold": 156,
+      "rotation": 180,
+      "erase": [
+        [
+          231,
+          0,
+          257,
+          130
+        ],
+        [
+          0,
+          121,
+          257,
+          130
+        ],
+        [
+          0,
+          0,
+          9,
+          130
+        ],
+        [
+          0,
+          0,
+          257,
+          39
+        ],
+        [
+          157,
+          7,
+          257,
+          75
+        ],
+        [
+          0,
+          4,
+          106,
+          74
+        ]
+      ],
+      "blur": 0.71,
+      "component_min_area": 12,
+      "alphamax": 1,
+      "tolerance": 0.16,
       "fill_holes": 0,
-      "component_min_area": 3,
-      "tolerance": 0.15,
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "advance_width": 1928,
+      "height": 585.9297628795915,
+      "y_min": 607.0662844122909,
       "bearings": [
-        64,
-        64
+        63.98662368981744,
+        63.73031973732168
       ],
-      "file": "reference/boston-295.jp2",
-      "notes": "Native crop with measured margins and reviewed ink threshold."
+      "notes": "The central eye on the short arc reopens. A curved rule and the two curls beneath it are separate.",
+      "monochrome_adaptive_threshold": {
+        "radius": 10,
+        "minimum": 86,
+        "maximum": 209,
+        "offset": 11
+      },
+      "post_trace_transform": [
+        0.9895394614754334,
+        0,
+        0,
+        0.9895394614754334,
+        0.9668743044372832,
+        9.230686597558588
+      ]
     },
     "": {
+      "file": "reference/cincinnati-1882-n0112.jp2",
       "box": [
-        2210,
-        1009,
-        2535,
-        1119
+        1062,
+        989,
+        1408,
+        1059
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 232,
-      "blur": 0.25,
+      "threshold": 168,
+      "rotation": 180,
+      "erase": [
+        [
+          190,
+          67,
+          345,
+          69
+        ],
+        [
+          0,
+          67,
+          147,
+          69
+        ]
+      ],
+      "blur": 0.63,
+      "component_min_area": 15,
+      "alphamax": 0.93,
+      "tolerance": 0.14,
       "fill_holes": 0,
-      "component_min_area": 3,
-      "tolerance": 0.15,
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "advance_width": 1928,
+      "height": 356.3149041096251,
+      "y_min": 721.8125,
       "bearings": [
         64,
-        64
+        64.10819950931477
       ],
-      "file": "reference/boston-295.jp2",
-      "notes": "Native crop with measured margins and reviewed ink threshold."
+      "notes": "The centre of the scroll retains its open petals and two small leaves. A half turn aligns it with the Boston setting. The neighbouring rule above the petals has been excluded.",
+      "monochrome_adaptive_threshold": {
+        "minimum": 112,
+        "maximum": 195,
+        "radius": 3.5,
+        "offset": -2
+      },
+      "post_trace_transform": [
+        0.9651407556024066,
+        0,
+        0,
+        0.9651407556024066,
+        2.1352829336427703,
+        31.394069135048085
+      ]
     },
     "": {
+      "file": "reference/palmer-rey-1884-n0105.jp2",
       "box": [
-        502,
-        1009,
-        579,
-        1119
+        1922,
+        1219,
+        1997,
+        1294
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 239,
-      "blur": 0.25,
+      "threshold": 199,
+      "rotation": 270,
+      "erase": [],
+      "blur": 0.31,
+      "component_min_area": 16,
+      "alphamax": 0.48,
+      "tolerance": 0.1,
       "fill_holes": 0,
-      "component_min_area": 3,
-      "tolerance": 0.15,
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "advance_width": 1928,
+      "height": 1728.2028679542404,
+      "y_min": 35.80722891566265,
       "bearings": [
         64,
-        64
+        63.925866168387756
       ],
-      "file": "reference/boston-295.jp2",
-      "notes": "Native crop with measured margins and reviewed ink threshold."
+      "notes": "The four little cells in the lower right square and three smaller corner loops are open around the larger central space. The short ends project beyond the final crossing.",
+      "monochrome_adaptive_threshold": {
+        "radius": 3.6,
+        "minimum": 137,
+        "maximum": 199,
+        "offset": 4
+      },
+      "monochrome_threshold_regions": [
+        {
+          "points_fraction": [
+            [
+              0.22666666666666666,
+              0.68
+            ],
+            [
+              0.22666666666666666,
+              0.6
+            ],
+            [
+              0.3466666666666667,
+              0.6
+            ],
+            [
+              0.3466666666666667,
+              0.68
+            ]
+          ],
+          "threshold": 204
+        }
+      ],
+      "post_trace_transform": [
+        1.0059384943397987,
+        0.01114911275211973,
+        -0.01114911275211973,
+        1.0059384943397987,
+        4.02677821594898,
+        -13.347506293114634
+      ]
     },
     "": {
       "box": [
@@ -4565,28 +5244,62 @@
       "notes": "Native crop with measured margins and reviewed ink threshold."
     },
     "": {
+      "file": "reference/cincinnati-1882-n0120.jp2",
       "box": [
-        2000,
-        1009,
-        2182,
-        1119
+        790,
+        2107,
+        900,
+        2311
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 232,
-      "blur": 0.25,
+      "threshold": 182,
+      "rotation": 270,
+      "erase": [
+        [
+          0,
+          0,
+          203,
+          9
+        ],
+        [
+          193,
+          0,
+          203,
+          109
+        ],
+        [
+          0,
+          106,
+          203,
+          109
+        ],
+        [
+          0,
+          0,
+          10,
+          109
+        ]
+      ],
+      "blur": 0.76,
+      "component_min_area": 9,
+      "alphamax": 1,
+      "tolerance": 0.16,
       "fill_holes": 0,
-      "component_min_area": 3,
-      "tolerance": 0.15,
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "advance_width": 1928,
+      "height": 706.2476210996103,
+      "y_min": 546.9348236453072,
       "bearings": [
         64,
         64
       ],
-      "file": "reference/boston-295.jp2",
-      "notes": "Native crop with measured margins and reviewed ink threshold."
+      "notes": "The fine crest has an open diamond, two scrolls and two square terminals. A quarter turn matches the orientation of the Boston setting.",
+      "post_trace_transform": [
+        0.9999966316454659,
+        0,
+        0,
+        0.9999966316454659,
+        4.914860553249241,
+        0.18666529314873515
+      ]
     },
     "": {
       "box": [
@@ -4613,36 +5326,68 @@
       "notes": "Native crop with measured margins and reviewed ink threshold."
     },
     "": {
+      "file": "reference/cincinnati-1882-n0120.jp2",
       "box": [
-        1728,
-        1145,
-        2156,
-        1288
+        978,
+        1341,
+        1487,
+        1472
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 230,
-      "blur": 0.25,
-      "fill_holes": 0,
-      "component_min_area": 3,
-      "tolerance": 0.15,
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
-      ],
+      "threshold": 182,
+      "rotation": 0,
       "erase": [
         [
-          335,
-          63,
-          346,
-          74
+          0,
+          0,
+          13,
+          130
+        ],
+        [
+          497,
+          0,
+          508,
+          130
+        ],
+        [
+          0,
+          117,
+          508,
+          130
+        ],
+        [
+          298,
+          77,
+          333,
+          83
+        ],
+        [
+          217,
+          106,
+          273,
+          129
         ]
       ],
-      "file": "reference/boston-295.jp2",
-      "notes": "Native crop with measured margins and reviewed ink threshold."
+      "blur": 0.76,
+      "component_min_area": 9,
+      "alphamax": 1,
+      "tolerance": 0.16,
+      "fill_holes": 0,
+      "advance_width": 1928,
+      "height": 394.03015229072207,
+      "y_min": 703,
+      "bearings": [
+        64.04533470349023,
+        63.880371223797056
+      ],
+      "notes": "The broken arch encloses a lighter secondary arc and small ornaments.",
+      "post_trace_transform": [
+        0.9792668937351773,
+        0,
+        0,
+        0.9792668937351773,
+        1.372253504438845,
+        18.704096664505187
+      ]
     },
     "": {
       "box": [
@@ -4669,28 +5414,129 @@
       "notes": "Native crop with measured margins and reviewed ink threshold."
     },
     "": {
+      "file": "reference/palmer-rey-1887-n0190.jp2",
       "box": [
-        1032,
-        1145,
-        1119,
-        1288
+        2391,
+        764,
+        2483,
+        842
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 237,
+      "threshold": 198,
+      "rotation": 90,
+      "erase": [],
       "blur": 0.25,
+      "component_min_area": 11,
+      "alphamax": 0.78,
+      "tolerance": 0.13,
       "fill_holes": 0,
-      "component_min_area": 3,
-      "tolerance": 0.15,
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "advance_width": 1928,
+      "height": 1769.7541009690383,
+      "y_min": 15,
       "bearings": [
         64,
-        64
+        64.05621591462409
       ],
-      "file": "reference/boston-295.jp2",
-      "notes": "Native crop with measured margins and reviewed ink threshold."
+      "notes": "The five small openings in the radiating strokes and the thin strip beside the brace distinguish the two parts. Retain the right half of the paired ornament.",
+      "monochrome_adaptive_threshold": {
+        "radius": 3.5,
+        "minimum": 110,
+        "maximum": 198,
+        "offset": 3
+      },
+      "monochrome_threshold_regions": [
+        {
+          "points_fraction": [
+            [
+              0.21739130434782608,
+              0.34615384615384615
+            ],
+            [
+              0.21739130434782608,
+              0.46153846153846156
+            ],
+            [
+              0.14130434782608695,
+              0.46153846153846156
+            ],
+            [
+              0.14130434782608695,
+              0.34615384615384615
+            ]
+          ],
+          "threshold": 163
+        },
+        {
+          "points_fraction": [
+            [
+              0.20652173913043478,
+              0.38461538461538464
+            ],
+            [
+              0.20652173913043478,
+              0.44871794871794873
+            ],
+            [
+              0.20652173913043478,
+              0.44871794871794873
+            ],
+            [
+              0.20652173913043478,
+              0.38461538461538464
+            ]
+          ],
+          "threshold": 183
+        },
+        {
+          "points_fraction": [
+            [
+              0.4891304347826087,
+              0.32051282051282054
+            ],
+            [
+              0.4891304347826087,
+              0.41025641025641024
+            ],
+            [
+              0.391304347826087,
+              0.41025641025641024
+            ],
+            [
+              0.391304347826087,
+              0.32051282051282054
+            ]
+          ],
+          "threshold": 177
+        },
+        {
+          "points_fraction": [
+            [
+              0.41304347826086957,
+              0.5641025641025641
+            ],
+            [
+              0.41304347826086957,
+              0.6538461538461539
+            ],
+            [
+              0.3804347826086957,
+              0.6538461538461539
+            ],
+            [
+              0.3804347826086957,
+              0.5641025641025641
+            ]
+          ],
+          "threshold": 171
+        }
+      ],
+      "post_trace_transform": [
+        0.9999715284028426,
+        0,
+        0,
+        0.9999715284028426,
+        16.9470127556624,
+        0.00042707395732577424
+      ]
     },
     "": {
       "box": [
@@ -4717,52 +5563,108 @@
       "notes": "Native crop with measured margins and reviewed ink threshold."
     },
     "": {
+      "file": "reference/cincinnati-1882-n0120.jp2",
       "box": [
-        1270,
-        1145,
-        1411,
-        1288
+        1485,
+        1516,
+        1667,
+        1652
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 229,
-      "blur": 0.25,
+      "threshold": 175,
+      "rotation": 0,
+      "erase": [
+        [
+          0,
+          0,
+          12,
+          135
+        ],
+        [
+          0,
+          0,
+          181,
+          5
+        ],
+        [
+          161,
+          0,
+          181,
+          135
+        ],
+        [
+          0,
+          123,
+          181,
+          135
+        ],
+        [
+          0,
+          102,
+          44,
+          130
+        ]
+      ],
+      "blur": 0.76,
+      "component_min_area": 9,
+      "alphamax": 1,
+      "tolerance": 0.16,
       "fill_holes": 0,
-      "component_min_area": 3,
-      "tolerance": 0.15,
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "advance_width": 1928,
+      "height": 1349.7595264191646,
+      "y_min": 225,
       "bearings": [
-        64,
+        64.21816641947707,
         64
       ],
-      "file": "reference/boston-295.jp2",
-      "notes": "Native crop with measured margins and reviewed ink threshold."
+      "notes": "The inner lozenge is hollow. The upper point, base and ringed ends of the curling arms are separate.",
+      "post_trace_transform": [
+        0.9984216720092224,
+        0,
+        0,
+        0.9984216720092224,
+        0.06957399288444321,
+        1.5257594245797463
+      ]
     },
     "": {
+      "file": "reference/palmer-rey-1887-n0190.jp2",
       "box": [
-        1557,
-        1145,
-        1629,
-        1288
+        2154,
+        680,
+        2248,
+        742
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 239,
-      "blur": 0.25,
+      "threshold": 178,
+      "rotation": 90,
+      "erase": [
+        [
+          54,
+          0,
+          61,
+          12
+        ]
+      ],
+      "blur": 0.48,
+      "component_min_area": 6,
+      "alphamax": 0.77,
+      "tolerance": 0.12,
       "fill_holes": 0,
-      "component_min_area": 3,
-      "tolerance": 0.15,
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "advance_width": 1230,
+      "height": 1800.418336981021,
+      "y_min": -0.4183369810209001,
       "bearings": [
         64,
-        64
+        63.63287687439811
       ],
-      "file": "reference/boston-295.jp2",
-      "notes": "Native crop with measured margins and reviewed ink threshold."
+      "notes": "The two curved tips and the thin ring at the right remain distinct from the open diamond on the left.",
+      "post_trace_transform": [
+        1.0002324094339006,
+        0,
+        0,
+        1.0002324094339006,
+        20.661519881885397,
+        -0.41833698102095696
+      ]
     },
     "": {
       "box": [
@@ -4915,28 +5817,142 @@
       "notes": "Native crop with measured margins and reviewed ink threshold."
     },
     "": {
+      "file": "reference/palmer-rey-1887-n0190.jp2",
       "box": [
-        515,
-        1490,
-        743,
-        1652
+        1880,
+        655,
+        2059,
+        906
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 232,
-      "blur": 0.25,
+      "threshold": 199,
+      "rotation": 270,
+      "erase": [
+        [
+          55,
+          95,
+          130,
+          178
+        ],
+        [
+          185,
+          108,
+          197,
+          120
+        ]
+      ],
+      "blur": 0.37,
+      "component_min_area": 24,
+      "alphamax": 0.78,
+      "tolerance": 0.13,
       "fill_holes": 0,
-      "component_min_area": 3,
-      "tolerance": 0.15,
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "advance_width": 1928,
+      "height": 1067.5687230296055,
+      "y_min": 366.3700635090752,
       "bearings": [
-        64,
+        63.966659544628,
         64
       ],
-      "file": "reference/boston-295.jp2",
-      "notes": "Native crop with measured margins and reviewed ink threshold."
+      "notes": "The small hanging leaf and the leaf against the long stem both carry short parallel lines. Turn the impression end for end to match the Boston corner.",
+      "monochrome_adaptive_threshold": {
+        "radius": 2.6,
+        "minimum": 125,
+        "maximum": 199,
+        "offset": 3
+      },
+      "monochrome_threshold_regions": [
+        {
+          "points_fraction": [
+            [
+              0.5698324022346368,
+              0.06772908366533864
+            ],
+            [
+              0.5698324022346368,
+              0.16334661354581673
+            ],
+            [
+              0.4301675977653631,
+              0.16334661354581673
+            ],
+            [
+              0.4301675977653631,
+              0.06772908366533864
+            ]
+          ],
+          "threshold": 184
+        },
+        {
+          "points_fraction": [
+            [
+              0.5195530726256983,
+              0.09163346613545817
+            ],
+            [
+              0.5195530726256983,
+              0.10756972111553785
+            ],
+            [
+              0.48044692737430167,
+              0.10756972111553785
+            ],
+            [
+              0.48044692737430167,
+              0.09163346613545817
+            ]
+          ],
+          "threshold": 195
+        },
+        {
+          "points_fraction": [
+            [
+              0.553072625698324,
+              0.11952191235059761
+            ],
+            [
+              0.553072625698324,
+              0.1593625498007968
+            ],
+            [
+              0.5363128491620112,
+              0.1593625498007968
+            ],
+            [
+              0.5363128491620112,
+              0.11952191235059761
+            ]
+          ],
+          "threshold": 188
+        },
+        {
+          "points_fraction": [
+            [
+              0.25139664804469275,
+              0.3944223107569721
+            ],
+            [
+              0.25139664804469275,
+              0.4581673306772908
+            ],
+            [
+              0.19553072625698323,
+              0.4581673306772908
+            ],
+            [
+              0.19553072625698323,
+              0.3944223107569721
+            ]
+          ],
+          "threshold": 179
+        }
+      ],
+      "post_trace_transform": [
+        0.9922686789399845,
+        0,
+        0,
+        0.9922686789399845,
+        0.5194209507091045,
+        7.112613977891897
+      ]
     },
     "": {
       "box": [
@@ -5067,28 +6083,80 @@
       "notes": "Native crop with measured margins and reviewed ink threshold."
     },
     "": {
+      "file": "reference/cincinnati-1882-n0120.jp2",
       "box": [
-        599,
-        1677,
-        730,
-        1946
+        663,
+        2607,
+        858,
+        2908
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 232,
-      "blur": 0.25,
+      "threshold": 156,
+      "rotation": 0,
+      "erase": [
+        [
+          0,
+          0,
+          20,
+          300
+        ],
+        [
+          0,
+          0,
+          194,
+          4
+        ],
+        [
+          154,
+          0,
+          194,
+          300
+        ],
+        [
+          0,
+          282,
+          194,
+          300
+        ],
+        [
+          0,
+          65,
+          44,
+          105
+        ],
+        [
+          0,
+          183,
+          58,
+          301
+        ]
+      ],
+      "blur": 0.71,
+      "component_min_area": 23,
+      "alphamax": 1,
+      "tolerance": 0.16,
       "fill_holes": 0,
-      "component_min_area": 3,
-      "tolerance": 0.15,
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "advance_width": 855,
+      "height": 1799.9770632720144,
+      "y_min": 0.27293672798557544,
       "bearings": [
-        64,
+        63.745928888131814,
         64
       ],
-      "file": "reference/boston-295.jp2",
-      "notes": "Native crop with measured margins and reviewed ink threshold."
+      "notes": "A pair of separate rings sits at the ends of this small scroll crest.",
+      "monochrome_adaptive_threshold": {
+        "radius": 9,
+        "minimum": 86,
+        "maximum": 209,
+        "offset": 11
+      },
+      "post_trace_transform": [
+        1.0000362299597174,
+        0,
+        0,
+        1.0000362299597174,
+        6.512471943625428,
+        -0.05126995082275698
+      ]
     },
     "": {
       "box": [

@@ -13,3 +13,21 @@ The straightening manifest records rigid rotations measured along the straight s
 The editable CFF in source/font.ttx is the canonical master. Use scripts/trace_specimen.py with Potrace 1.16 to reproduce the source traces. The standard collection build produces the font formats, SVGs, PNGs, sprites and historical comparison PDFs.
 
 Pacific Coast Blue Book pp. 567, 572 and 619 supply the same letterpress stocks at a clearer scale. The stronger native impressions preserve continuous curves, open centres and inner hairlines. The Astral Border registers the recovered rays to the established graphic frame.
+
+## Cincinnati card ornaments
+
+Recover the rings, petals and hairlines of twelve Cincinnati card ornaments from page 86 of the Fifteenth Book of Specimens. Cincinnati numbers the ornaments on archive leaf n120. The original catalogue locations on Boston page 295 identify the same stock. A second impression of the long ringed dash appears below Ourselves on n30. The two portions of each long straight rule were measured separately from the central device. The register gives the inclination of the fitted line, measured on native pixels with the vertical axis increasing down the page. The revised outlines retain the original advances and character assignments. The records in `cincinnati-impressions.json` preserve the earlier recipes, catalogue numbers, source locations, native crops and observations for each comparison.
+
+## Cincinnati borders
+
+Recover the interlaced knot, fine double waves, striped trefoils and other details of 16 Cincinnati border pieces in the Boston specimen. Cincinnati’s 1882 book shows the half nonpareil settings on page 80, nonpareil on page 81 and pica on 83a. The Cincinnati section in part 29 of the American Type Founders Company specimen of 1896 shows loose pieces between the composed borders. Those isolated impressions preserve the pierced rosette, ring joints and open spirals. Ryan and Boston use their own numbers. The revised outlines retain the original advances and character assignments. The records in `cincinnati-impressions.json` preserve the earlier recipes, catalogue numbers, source locations, native crops and observations for each comparison.
+
+## Cincinnati display settings
+
+Restore the open crest of Card Ornament No. 45 and the petals and rolled tips of No. 37. Cincinnati printed the pieces in the display on page 82 and numbered them on page 86. The flower follows the lower centre of the top frame on page 82. The isolated crest comes from page 619 in the 1896 American Type Founders Company specimen. The revised outlines retain the original advances and character assignments. The records in `cincinnati-impressions.json` preserve the earlier recipes, catalogue numbers, source locations, native crops and observations for each comparison.
+
+## Palmer & Rey comparisons
+
+Restore the small rings, open squares, spiral rule and hatched leaves of six Cincinnati card ornaments. The San Francisco specimens of Palmer & Rey show the Cincinnati stock on page 105 in 1884 and page 190 in 1887. The pieces change order between the two settings. Compare the individual curls, leaves and angular turns by number. Select Nos. 2, 16 and 44 from 1884 and Nos. 36, 49 and 57 from 1887. For No. 16 the straight edge on the second sheet confirms the short join across five lost pixels below the rectangle. Its two-pixel weight follows the straight segments alongside. The horizontal strokes of Nos. 16 and 44 give the small levelling angles in the record.
+
+The comparison inventory in `palmer-rey-1884-comparisons.json` gives the previous recipe and the selected impression for each revised drawing. Earlier assignments and advances stay in place. Native coordinates precede the page turn. The tracing recipe includes any additional turn used to retain the catalogue orientation.

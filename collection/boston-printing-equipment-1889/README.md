@@ -4,7 +4,7 @@ Engraved composing equipment, pressroom tools, printing presses and bindery mach
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**207 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**207 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/BostonPrintingEquipment1889-Regular.otf) · [TTF](fonts/BostonPrintingEquipment1889-Regular.ttf) · [WOFF2](web/BostonPrintingEquipment1889-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -143,6 +143,11 @@ The fonts and editable font source data are available under your choice of the [
 - [Specimen book from the Boston Type Foundry (1889), printed p. 46, archive leaf 52](https://archive.org/details/specimenbookfrom00unse/page/n52/mode/1up) — 1889 United States publication, public domain by age. The original Library of Congress scan and Internet Archive metadata are retained. [Rights basis](https://archive.org/metadata/specimenbookfrom00unse).
 - [Specimen book from the Boston Type Foundry (1889), printed p. 47, archive leaf 53](https://archive.org/details/specimenbookfrom00unse/page/n53/mode/1up) — 1889 United States publication, public domain by age. The original Library of Congress scan and Internet Archive metadata are retained. [Rights basis](https://archive.org/metadata/specimenbookfrom00unse).
 - [Specimen book from the Boston Type Foundry (1889), printed p. 48, archive leaf 54](https://archive.org/details/specimenbookfrom00unse/page/n54/mode/1up) — 1889 United States publication, public domain by age. The original Library of Congress scan and Internet Archive metadata are retained. [Rights basis](https://archive.org/metadata/specimenbookfrom00unse).
+- [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n29](https://archive.org/details/fifteenthbookofs00cincrich/page/n29/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
+- [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n192](https://archive.org/details/fifteenthbookofs00cincrich/page/n192/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
+- [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n193](https://archive.org/details/fifteenthbookofs00cincrich/page/n193/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
+- [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n199](https://archive.org/details/fifteenthbookofs00cincrich/page/n199/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
+- [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n200](https://archive.org/details/fifteenthbookofs00cincrich/page/n200/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and
@@ -168,5 +173,5 @@ The densest engravings use default OpenType `ccmp` shaping to assemble registere
 
 Download every part and extract them into the same folder.
 
-- [ZIP part 1](downloads/boston-printing-equipment-1889-web.zip) — 88.0 MB
-- [ZIP part 2](downloads/boston-printing-equipment-1889-web-2.zip) — 19.5 MB
+- [ZIP part 1](downloads/boston-printing-equipment-1889-web.zip) — 89.3 MB
+- [ZIP part 2](downloads/boston-printing-equipment-1889-web-2.zip) — 23.9 MB

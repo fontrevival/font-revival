@@ -4,7 +4,7 @@ Ornamental border components, Foster ornaments, typographic charms and decorated
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**230 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**230 icon(s) · Version 1.005 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/BostonSupplementaryOrnaments1889-Regular.otf) · [TTF](fonts/BostonSupplementaryOrnaments1889-Regular.ttf) · [WOFF2](web/BostonSupplementaryOrnaments1889-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -25,7 +25,7 @@ transparent background. Change `height` to resize it; the proportions are retain
 
 ```html
 <img src="collection/boston-supplementary-ornaments-1889/svg/multitone/boston-1889-p287-pica-201-repeat.svg"
-     alt="Interlaced double-heart tile" height="96">
+     alt="Interlaced band with comb edges" height="96">
 ```
 
 An `<img>` has its own colour context: page CSS cannot recolour its internal
@@ -53,7 +53,7 @@ and two strengths of red. Each colour and opacity can be changed independently.
     --fr-tertiary-opacity: 0.25;
   }
 </style>
-<svg class="revival-cut" role="img" aria-label="Interlaced double-heart tile">
+<svg class="revival-cut" role="img" aria-label="Interlaced band with comb edges">
   <use href="collection/boston-supplementary-ornaments-1889/web/icons-multitone.svg#boston-1889-p287-pica-201-repeat"></use>
 </svg>
 ```
@@ -78,7 +78,7 @@ the solid artwork; use the SVG examples above for three-tone artwork.
 <link rel="stylesheet" href="collection/boston-supplementary-ornaments-1889/web/icons.css">
 <span class="fr-icon fr-boston-1889-p287-pica-201-repeat" aria-hidden="true"
       style="font-size:96px;color:#a5422c"></span>
-<span>Interlaced double-heart tile</span>
+<span>Interlaced band with comb edges</span>
 ```
 
 The example hides a decorative icon from screen readers and supplies visible
@@ -116,6 +116,20 @@ The fonts and editable font source data are available under your choice of the [
 - [Pacific Coast Blue Book, 1896, p. 619. Astral, Amhaggar and Star Ornaments No. 2.](https://archive.org/details/pacificcoastblue00amerrich/page/n623/mode/1up) — Original United States printing published in 1896, public domain. [Rights basis](https://archive.org/details/pacificcoastblue00amerrich).
 - [Pacific Coast Blue Book, 1896, p. 567. Borders and Ornaments title.](https://archive.org/details/pacificcoastblue00amerrich/page/n571/mode/1up) — Original United States printing published in 1896, public domain. [Rights basis](https://archive.org/details/pacificcoastblue00amerrich).
 - [Pacific Coast Blue Book, 1896, p. 572. Numbered Borders No. 213.](https://archive.org/details/pacificcoastblue00amerrich/page/n576/mode/1up) — Original United States printing published in 1896, public domain. [Rights basis](https://archive.org/details/pacificcoastblue00amerrich).
+- [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n30](https://archive.org/details/fifteenthbookofs00cincrich/page/n30/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
+- [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n120](https://archive.org/details/fifteenthbookofs00cincrich/page/n120/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
+- [American Type Founders Company, Specimens of Type, 1896. Part 29, PDF p. 3, printed folio 682](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-29-ornaments-and-borders-publicdomain.pdf#page=3) — Historical American Type Founders publication in the US public domain. Native leaf from CircuitousRoot’s public-domain scan of the Garland facsimile. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
+- [American Type Founders Company, Specimens of Type, 1896. Part 29, PDF p. 4, printed folio 683](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-29-ornaments-and-borders-publicdomain.pdf#page=4) — Historical American Type Founders publication in the US public domain. Native leaf from CircuitousRoot’s public-domain scan of the Garland facsimile. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
+- [American Type Founders Company, Specimens of Type, 1896. Part 29, PDF p. 5, printed folio 684](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-29-ornaments-and-borders-publicdomain.pdf#page=5) — Historical American Type Founders publication in the US public domain. Native leaf from CircuitousRoot’s public-domain scan of the Garland facsimile. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
+- [American Type Founders Company, Specimens of Type, 1896. Part 29, PDF p. 6, printed folio 685](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-29-ornaments-and-borders-publicdomain.pdf#page=6) — Historical American Type Founders publication in the US public domain. Native leaf from CircuitousRoot’s public-domain scan of the Garland facsimile. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
+- [American Type Founders Company, Specimens of Type, 1896. Part 29, PDF p. 9, printed folio 688](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-29-ornaments-and-borders-publicdomain.pdf#page=9) — Historical American Type Founders publication in the US public domain. Native leaf from CircuitousRoot’s public-domain scan of the Garland facsimile. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
+- [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n110](https://archive.org/details/fifteenthbookofs00cincrich/page/n110/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
+- [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n111](https://archive.org/details/fifteenthbookofs00cincrich/page/n111/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
+- [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n114](https://archive.org/details/fifteenthbookofs00cincrich/page/n114/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
+- [American Type Founders Company, Specimens of Type, 1896. Part 28, PDF p. 12, printed folio 619](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-28-ornaments-and-borders-publicdomain.pdf#page=12) — Historical American Type Founders publication in the US public domain. Native leaf from CircuitousRoot’s public-domain scan of the Garland facsimile. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
+- [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n112](https://archive.org/details/fifteenthbookofs00cincrich/page/n112/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
+- [Palmer & Rey, New Specimen Book, 1884, archive leaf n105](https://archive.org/details/newspecimenbook00palmrich/page/n105/mode/1up) — Printed in San Francisco in 1884. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/newspecimenbook00palmrich).
+- [Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n190](https://archive.org/details/thirdrevisedspec00palmrich/page/n190/mode/1up) — Printed in San Francisco in 1887. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/thirdrevisedspec00palmrich).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

@@ -10,228 +10,399 @@
   },
   "glyphs": {
     "": {
+      "file": "reference/cincinnati-1882-n0199.jp2",
       "box": [
-        0,
-        0,
-        855,
-        293
+        221,
+        1017,
+        1197,
+        1339
       ],
-      "height": 880,
-      "max_ink_dimension": 1300,
-      "y_min": 10,
-      "center_vertical": true,
-      "bearings": [
-        40,
-        40
+      "threshold": 145,
+      "rotation": 0,
+      "erase": [
+        [
+          195,
+          25,
+          202,
+          32
+        ]
       ],
-      "blur": 0.45,
-      "threshold": 158,
-      "frame_threshold": 208,
-      "component_min_area": 3,
+      "blur": 0.22,
+      "component_min_area": 6,
+      "alphamax": 0.86,
+      "tolerance": 0.23,
       "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.28,
-      "multitone": {
-        "thresholds": {
-          "primary": 79,
-          "secondary": 148,
-          "tertiary": 208
-        },
-        "separation": "native-mask-bands"
-      },
-      "file": "reference/crops/boston-1889-p10-equipment-01.png"
-    },
-    "": {
-      "box": [
-        0,
-        0,
-        855,
-        289
-      ],
-      "height": 880,
-      "max_ink_dimension": 1300,
-      "y_min": 10,
-      "center_vertical": true,
+      "advance_width": 1380,
+      "height": 425.5383325190252,
+      "y_min": 237,
       "bearings": [
-        40,
-        40
+        41,
+        42
       ],
-      "blur": 0.45,
-      "threshold": 158,
-      "frame_threshold": 208,
-      "component_min_area": 3,
-      "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.28,
-      "multitone": {
-        "thresholds": {
-          "primary": 74,
-          "secondary": 148,
-          "tertiary": 208
-        },
-        "separation": "native-mask-bands"
-      },
-      "file": "reference/crops/boston-1889-p10-equipment-02.png"
-    },
-    "": {
-      "box": [
-        0,
-        0,
-        855,
-        289
-      ],
-      "height": 880,
-      "max_ink_dimension": 1300,
-      "y_min": 10,
-      "center_vertical": true,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.45,
-      "threshold": 158,
-      "frame_threshold": 208,
-      "component_min_area": 3,
-      "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.28,
-      "multitone": {
-        "thresholds": {
-          "primary": 76,
-          "secondary": 148,
-          "tertiary": 208
-        },
-        "separation": "native-mask-bands"
-      },
-      "file": "reference/crops/boston-1889-p10-equipment-03.png"
-    },
-    "": {
-      "box": [
-        0,
-        0,
-        841,
-        293
-      ],
-      "height": 880,
-      "max_ink_dimension": 1300,
-      "y_min": 10,
-      "center_vertical": true,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.45,
-      "threshold": 158,
-      "frame_threshold": 208,
-      "component_min_area": 3,
-      "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.28,
+      "notes": "The partitions and both ends of the front rail match the Boston engraving. The larger Cincinnati impression retains the transverse lines on the rail and the fine interior shading.",
+      "frame_threshold": 184,
       "multitone": {
         "thresholds": {
           "primary": 78,
-          "secondary": 148,
-          "tertiary": 208
+          "secondary": 138,
+          "tertiary": 184
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/crops/boston-1889-p10-equipment-04.png"
+      "monochrome_adaptive_threshold": {
+        "radius": 5,
+        "minimum": 118,
+        "maximum": 179,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        0.9885670731707317,
+        0,
+        0,
+        0.9885670731707317,
+        -1.5083841463414274,
+        4.214960851586568
+      ]
+    },
+    "": {
+      "file": "reference/cincinnati-1882-n0199.jp2",
+      "box": [
+        1191,
+        1017,
+        2161,
+        1339
+      ],
+      "threshold": 145,
+      "rotation": 0,
+      "erase": [
+        [
+          31,
+          27,
+          42,
+          36
+        ],
+        [
+          79,
+          171,
+          85,
+          177
+        ]
+      ],
+      "blur": 0.22,
+      "component_min_area": 6,
+      "alphamax": 0.86,
+      "tolerance": 0.23,
+      "fill_holes": 0,
+      "advance_width": 1380,
+      "height": 413.75,
+      "y_min": 243.25,
+      "bearings": [
+        42,
+        42
+      ],
+      "notes": "The Cincinnati impression resolves the front rail and the divisions at the upper right where the Boston impression fades. The outer top and bottom rails slope by 0.147 and 1.017 degrees. The turn of 0.58 degrees follows their mean.",
+      "frame_threshold": 184,
+      "multitone": {
+        "thresholds": {
+          "primary": 78,
+          "secondary": 138,
+          "tertiary": 184
+        },
+        "separation": "native-mask-bands"
+      },
+      "monochrome_adaptive_threshold": {
+        "radius": 5,
+        "minimum": 118,
+        "maximum": 179,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        1.002597671272072,
+        0.01014955256557489,
+        -0.01014955256557489,
+        1.002597671272072,
+        11.926942660378142,
+        -8.28380869447136
+      ]
+    },
+    "": {
+      "file": "reference/cincinnati-1882-n0199.jp2",
+      "box": [
+        1181,
+        1555,
+        2161,
+        1892
+      ],
+      "threshold": 145,
+      "rotation": 0,
+      "erase": [
+        [
+          960,
+          237,
+          970,
+          246
+        ],
+        [
+          0,
+          8,
+          14,
+          79
+        ]
+      ],
+      "blur": 0.22,
+      "component_min_area": 6,
+      "alphamax": 0.86,
+      "tolerance": 0.23,
+      "fill_holes": 0,
+      "advance_width": 1380,
+      "height": 424.5,
+      "y_min": 238.5,
+      "bearings": [
+        41.76239569296599,
+        40.5
+      ],
+      "notes": "The partitions and both ends of the front rail match the Boston engraving. The larger Cincinnati impression retains the transverse lines on the rail and the fine interior shading. The outer top and bottom rails slope by 0.522 and 0.565 degrees. The turn of 0.54 degrees follows their mean.",
+      "frame_threshold": 184,
+      "multitone": {
+        "thresholds": {
+          "primary": 78,
+          "secondary": 138,
+          "tertiary": 184
+        },
+        "separation": "native-mask-bands"
+      },
+      "monochrome_adaptive_threshold": {
+        "radius": 5,
+        "minimum": 118,
+        "maximum": 179,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        0.9997534421315978,
+        0.009422732773174913,
+        -0.009422732773174913,
+        0.9997534421315978,
+        4.05283861971553,
+        -6.821441668766358
+      ]
+    },
+    "": {
+      "file": "reference/cincinnati-1882-n0199.jp2",
+      "box": [
+        227,
+        1555,
+        1212,
+        1892
+      ],
+      "threshold": 145,
+      "rotation": 0,
+      "erase": [
+        [
+          44,
+          13,
+          53,
+          22
+        ],
+        [
+          37,
+          144,
+          47,
+          159
+        ],
+        [
+          973,
+          256,
+          984,
+          321
+        ]
+      ],
+      "blur": 0.22,
+      "component_min_area": 6,
+      "alphamax": 0.86,
+      "tolerance": 0.23,
+      "fill_holes": 0,
+      "advance_width": 1380,
+      "height": 421.65685424949237,
+      "y_min": 239.34314575050763,
+      "bearings": [
+        41,
+        41.60612308660188
+      ],
+      "notes": "The partitions and both ends of the front rail match the Boston engraving. The larger Cincinnati impression retains the transverse lines on the rail and the fine interior shading. The outer top and bottom rails slope by 0.205 and 0.459 degrees. The turn of 0.33 degrees follows their mean.",
+      "frame_threshold": 184,
+      "multitone": {
+        "thresholds": {
+          "primary": 78,
+          "secondary": 138,
+          "tertiary": 184
+        },
+        "separation": "native-mask-bands"
+      },
+      "monochrome_adaptive_threshold": {
+        "radius": 5,
+        "minimum": 118,
+        "maximum": 179,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        1.005853365332721,
+        0.005793363868302021,
+        -0.005793363868302021,
+        1.005853365332721,
+        4.8055055994422755,
+        -6.826481741207416
+      ]
     },
     "": {
+      "file": "reference/cincinnati-1882-n0199.jp2",
       "box": [
-        0,
-        0,
-        845,
-        296
+        1191,
+        2635,
+        2161,
+        2967
       ],
-      "height": 880,
-      "max_ink_dimension": 1300,
-      "y_min": 10,
-      "center_vertical": true,
-      "bearings": [
-        40,
-        40
+      "threshold": 145,
+      "rotation": 0,
+      "erase": [
+        [
+          896,
+          219,
+          910,
+          231
+        ]
       ],
-      "blur": 0.45,
-      "threshold": 158,
-      "frame_threshold": 208,
-      "component_min_area": 3,
+      "blur": 0.22,
+      "component_min_area": 6,
+      "alphamax": 0.86,
+      "tolerance": 0.23,
       "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.28,
+      "advance_width": 1380,
+      "height": 430,
+      "y_min": 232,
+      "bearings": [
+        41,
+        43
+      ],
+      "notes": "The partitions and both ends of the front rail match the Boston engraving. The larger Cincinnati impression retains the transverse lines on the rail and the fine interior shading.",
+      "frame_threshold": 184,
       "multitone": {
         "thresholds": {
-          "primary": 69,
-          "secondary": 148,
-          "tertiary": 208
+          "primary": 78,
+          "secondary": 138,
+          "tertiary": 184
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/crops/boston-1889-p10-equipment-05.png"
+      "monochrome_adaptive_threshold": {
+        "radius": 5,
+        "minimum": 118,
+        "maximum": 179,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        0.9984591679506933,
+        0,
+        0,
+        0.9984591679506933,
+        -0.9352850539290785,
+        -0.30970724191058707
+      ]
     },
     "": {
+      "file": "reference/cincinnati-1882-n0199.jp2",
       "box": [
-        0,
-        0,
-        848,
-        289
+        221,
+        2635,
+        1207,
+        2967
       ],
-      "height": 880,
-      "max_ink_dimension": 1300,
-      "y_min": 10,
-      "center_vertical": true,
+      "threshold": 145,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.22,
+      "component_min_area": 6,
+      "alphamax": 0.86,
+      "tolerance": 0.23,
+      "fill_holes": 0,
+      "advance_width": 1380,
+      "height": 428.5980762113533,
+      "y_min": 235.40192378864668,
       "bearings": [
-        40,
+        41,
         40
       ],
-      "blur": 0.45,
-      "threshold": 158,
-      "frame_threshold": 208,
-      "component_min_area": 3,
-      "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.28,
+      "notes": "The partitions and both ends of the front rail match the Boston engraving. The larger Cincinnati impression retains the transverse lines on the rail and the fine interior shading. The outer top and bottom rails slope by 0.313 and 0.101 degrees. The turn of 0.21 degrees follows their mean.",
+      "frame_threshold": 184,
       "multitone": {
         "thresholds": {
-          "primary": 73,
-          "secondary": 148,
-          "tertiary": 208
+          "primary": 78,
+          "secondary": 138,
+          "tertiary": 184
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/crops/boston-1889-p10-equipment-06.png"
+      "monochrome_adaptive_threshold": {
+        "radius": 5,
+        "minimum": 118,
+        "maximum": 179,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        0.9669610307002885,
+        0.003544112937191774,
+        -0.003544112937191774,
+        0.9669610307002885,
+        1.9866904044733489,
+        12.082704147343534
+      ]
     },
     "": {
+      "file": "reference/cincinnati-1882-n0199.jp2",
       "box": [
-        0,
-        0,
-        851,
-        283
+        227,
+        3173,
+        1202,
+        3505
       ],
-      "height": 880,
-      "max_ink_dimension": 1300,
-      "y_min": 10,
-      "center_vertical": true,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.45,
-      "threshold": 158,
-      "frame_threshold": 208,
-      "component_min_area": 3,
+      "threshold": 145,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.22,
+      "component_min_area": 6,
+      "alphamax": 0.86,
+      "tolerance": 0.23,
       "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.28,
+      "advance_width": 1380,
+      "height": 410,
+      "y_min": 245,
+      "bearings": [
+        41,
+        41
+      ],
+      "notes": "The partitions and both ends of the front rail match the Boston engraving. The larger Cincinnati impression retains the transverse lines on the rail and the fine interior shading. The outer top and bottom rails slope by 0.61 and 0.429 degrees. The turn of 0.43 degrees follows the clear bottom rail.",
+      "frame_threshold": 184,
       "multitone": {
         "thresholds": {
-          "primary": 62,
-          "secondary": 148,
-          "tertiary": 208
+          "primary": 78,
+          "secondary": 138,
+          "tertiary": 184
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/crops/boston-1889-p10-equipment-07.png"
+      "monochrome_adaptive_threshold": {
+        "radius": 5,
+        "minimum": 118,
+        "maximum": 179,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        1.0007115640228932,
+        0.007510396685490845,
+        -0.007510396685490845,
+        1.0007115640228932,
+        1.411660754136922,
+        -6.013847088871077
+      ]
     },
     "": {
       "box": [
@@ -266,196 +437,362 @@
       "file": "reference/crops/boston-1889-p10-equipment-08.png"
     },
     "": {
+      "file": "reference/cincinnati-1882-n0199.jp2",
       "box": [
-        0,
-        0,
-        852,
-        293
+        221,
+        2087,
+        1197,
+        2425
       ],
-      "height": 880,
-      "max_ink_dimension": 1300,
-      "y_min": 10,
-      "center_vertical": true,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.45,
-      "threshold": 158,
-      "frame_threshold": 208,
-      "component_min_area": 3,
+      "threshold": 145,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.22,
+      "component_min_area": 6,
+      "alphamax": 0.86,
+      "tolerance": 0.23,
       "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.28,
+      "advance_width": 1380,
+      "height": 422.38197176654285,
+      "y_min": 239,
+      "bearings": [
+        41,
+        42.4467378801005
+      ],
+      "notes": "The partitions and both ends of the front rail match the Boston engraving. The larger Cincinnati impression retains the transverse lines on the rail and the fine interior shading. The outer top and bottom rails slope by 0.319 and 0.776 degrees. The turn of 0.55 degrees follows their mean.",
+      "frame_threshold": 184,
       "multitone": {
         "thresholds": {
-          "primary": 94,
-          "secondary": 148,
-          "tertiary": 208
+          "primary": 78,
+          "secondary": 138,
+          "tertiary": 184
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/crops/boston-1889-p10-equipment-09.png"
+      "monochrome_adaptive_threshold": {
+        "radius": 5,
+        "minimum": 118,
+        "maximum": 179,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        0.9988393883062048,
+        0.009588463868467366,
+        -0.009588463868467366,
+        0.9988393883062048,
+        3.393422710325499,
+        -5.912367692288952
+      ]
     },
     "": {
+      "file": "reference/cincinnati-1882-n0199.jp2",
       "box": [
-        0,
-        0,
-        858,
-        289
+        1191,
+        2087,
+        2166,
+        2435
       ],
-      "height": 880,
-      "max_ink_dimension": 1300,
-      "y_min": 10,
-      "center_vertical": true,
+      "threshold": 145,
+      "rotation": 0,
+      "erase": [
+        [
+          30,
+          123,
+          40,
+          132
+        ]
+      ],
+      "blur": 0.22,
+      "component_min_area": 6,
+      "alphamax": 0.86,
+      "tolerance": 0.23,
+      "fill_holes": 0,
+      "advance_width": 1380,
+      "height": 425.6568542494924,
+      "y_min": 236,
       "bearings": [
         40,
-        40
+        41
       ],
-      "blur": 0.45,
-      "threshold": 174,
-      "frame_threshold": 208,
-      "component_min_area": 3,
-      "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.28,
+      "notes": "The partitions and both ends of the front rail match the Boston engraving. The larger Cincinnati impression retains the transverse lines on the rail and the fine interior shading.",
+      "frame_threshold": 184,
       "multitone": {
         "thresholds": {
-          "primary": 96,
-          "secondary": 148,
-          "tertiary": 208
+          "primary": 78,
+          "secondary": 138,
+          "tertiary": 184
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/crops/boston-1889-p10-equipment-10.png"
+      "monochrome_adaptive_threshold": {
+        "radius": 5,
+        "minimum": 118,
+        "maximum": 179,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        0.9961656441717791,
+        0,
+        0,
+        0.9961656441717791,
+        -0.8427914110428674,
+        1.5500528916173835
+      ]
     },
     "": {
+      "file": "reference/cincinnati-1882-n0199.jp2",
       "box": [
-        0,
-        0,
-        852,
-        286
+        1191,
+        3173,
+        2161,
+        3505
       ],
-      "height": 880,
-      "max_ink_dimension": 1300,
-      "y_min": 10,
-      "center_vertical": true,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.45,
-      "threshold": 158,
-      "frame_threshold": 208,
-      "component_min_area": 3,
+      "threshold": 145,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.22,
+      "component_min_area": 6,
+      "alphamax": 0.86,
+      "tolerance": 0.23,
       "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.28,
+      "advance_width": 1380,
+      "height": 424.2659863237109,
+      "y_min": 238.7340136762891,
+      "bearings": [
+        41.58578643762691,
+        42
+      ],
+      "notes": "The central partition and curved stops agree. Cincinnati preserves the two fans of close hatching lost in the lighter impression.",
+      "frame_threshold": 184,
       "multitone": {
         "thresholds": {
-          "primary": 90,
-          "secondary": 148,
-          "tertiary": 208
+          "primary": 78,
+          "secondary": 138,
+          "tertiary": 184
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/crops/boston-1889-p10-equipment-11.png"
+      "monochrome_adaptive_threshold": {
+        "radius": 5,
+        "minimum": 118,
+        "maximum": 179,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        1.0009979643131988,
+        0,
+        0,
+        1.0009979643131988,
+        0.6667196775664479,
+        -0.5830750671080978
+      ]
     },
     "": {
+      "file": "reference/cincinnati-1882-n0199.jp2",
       "box": [
-        0,
-        0,
-        598,
-        289
+        195,
+        480,
+        870,
+        812
       ],
-      "height": 880,
-      "max_ink_dimension": 1300,
-      "y_min": 10,
-      "center_vertical": true,
-      "bearings": [
-        40,
-        40
+      "threshold": 145,
+      "rotation": 0,
+      "erase": [
+        [
+          666,
+          267,
+          674,
+          314
+        ]
       ],
-      "blur": 0.45,
-      "threshold": 158,
-      "frame_threshold": 208,
-      "component_min_area": 3,
+      "blur": 0.22,
+      "component_min_area": 6,
+      "alphamax": 0.86,
+      "tolerance": 0.23,
       "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.28,
+      "advance_width": 1380,
+      "height": 594.3137084989847,
+      "y_min": 152.68629150101523,
+      "bearings": [
+        43,
+        42
+      ],
+      "notes": "The partitions and both ends of the front rail match the Boston engraving. The larger Cincinnati impression retains the transverse lines on the rail and the fine interior shading. The outer top and bottom rails slope by 0.176 and 0.212 degrees. The turn of 0.19 degrees follows their mean.",
+      "frame_threshold": 184,
       "multitone": {
         "thresholds": {
-          "primary": 91,
-          "secondary": 148,
-          "tertiary": 208
+          "primary": 78,
+          "secondary": 138,
+          "tertiary": 184
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/crops/boston-1889-p10-equipment-12.png"
+      "monochrome_adaptive_threshold": {
+        "radius": 5,
+        "minimum": 118,
+        "maximum": 179,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        0.9946181874731183,
+        0.0032982913978494626,
+        -0.0032982913978494626,
+        0.9946181874731183,
+        0.716092559935867,
+        2.535354594131549
+      ]
     },
     "": {
+      "file": "reference/cincinnati-1882-n0199.jp2",
       "box": [
-        0,
-        0,
-        599,
-        289
+        854,
+        474,
+        1529,
+        817
       ],
-      "height": 880,
-      "max_ink_dimension": 1300,
-      "y_min": 10,
-      "center_vertical": true,
-      "bearings": [
-        40,
-        40
+      "threshold": 145,
+      "rotation": 0,
+      "erase": [
+        [
+          1,
+          338,
+          12,
+          342
+        ],
+        [
+          78,
+          339,
+          91,
+          342
+        ],
+        [
+          0,
+          10,
+          12,
+          71
+        ],
+        [
+          665,
+          270,
+          674,
+          322
+        ]
       ],
-      "blur": 0.45,
-      "threshold": 158,
-      "frame_threshold": 208,
-      "component_min_area": 3,
+      "blur": 0.22,
+      "component_min_area": 6,
+      "alphamax": 0.86,
+      "tolerance": 0.23,
       "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.28,
+      "advance_width": 1380,
+      "height": 605.3923048454133,
+      "y_min": 146.60769515458674,
+      "bearings": [
+        42.485344790153945,
+        42
+      ],
+      "notes": "The partitions and both ends of the front rail match the Boston engraving. The larger Cincinnati impression retains the transverse lines on the rail and the fine interior shading. The outer top and bottom rails slope by 0.807 and 0.633 degrees. The turn of 0.72 degrees follows their mean.",
+      "frame_threshold": 184,
       "multitone": {
         "thresholds": {
-          "primary": 92,
-          "secondary": 148,
-          "tertiary": 208
+          "primary": 78,
+          "secondary": 138,
+          "tertiary": 184
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/crops/boston-1889-p10-equipment-13.png"
+      "monochrome_adaptive_threshold": {
+        "radius": 5,
+        "minimum": 118,
+        "maximum": 179,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        1.0033082644011595,
+        0.012608607307994157,
+        -0.012608607307994157,
+        1.0033082644011595,
+        10.000287149588821,
+        -9.47444170862632
+      ]
     },
     "": {
+      "file": "reference/cincinnati-1882-n0199.jp2",
       "box": [
-        0,
-        0,
-        605,
-        293
+        1513,
+        485,
+        2188,
+        822
       ],
-      "height": 880,
-      "max_ink_dimension": 1300,
-      "y_min": 10,
-      "center_vertical": true,
-      "bearings": [
-        40,
-        40
+      "threshold": 145,
+      "rotation": 0,
+      "erase": [
+        [
+          182,
+          333,
+          198,
+          336
+        ],
+        [
+          182,
+          333,
+          198,
+          336
+        ],
+        [
+          0,
+          8,
+          10,
+          63
+        ],
+        [
+          46,
+          180,
+          51,
+          184
+        ],
+        [
+          242,
+          326,
+          254,
+          336
+        ]
       ],
-      "blur": 0.45,
-      "threshold": 158,
-      "frame_threshold": 208,
-      "component_min_area": 3,
+      "blur": 0.22,
+      "component_min_area": 6,
+      "alphamax": 0.86,
+      "tolerance": 0.23,
       "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.28,
+      "advance_width": 1380,
+      "height": 602.3480762113534,
+      "y_min": 149.40192378864668,
+      "bearings": [
+        42,
+        42
+      ],
+      "notes": "The partitions and both ends of the front rail match the Boston engraving. The larger Cincinnati impression retains the transverse lines on the rail and the fine interior shading. The outer top and bottom rails slope by 0.622 and 0.738 degrees. The turn of 0.68 degrees follows their mean.",
+      "frame_threshold": 184,
       "multitone": {
         "thresholds": {
-          "primary": 86,
-          "secondary": 148,
-          "tertiary": 208
+          "primary": 78,
+          "secondary": 138,
+          "tertiary": 184
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/crops/boston-1889-p10-equipment-14.png"
+      "monochrome_adaptive_threshold": {
+        "radius": 5,
+        "minimum": 118,
+        "maximum": 179,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        1.0021724702885024,
+        0.011894580490105314,
+        -0.011894580490105314,
+        1.0021724702885024,
+        21.385627603561012,
+        -7.899669212222724
+      ]
     },
     "": {
       "box": [
@@ -1162,36 +1499,101 @@
       "file": "reference/crops/boston-1889-p13-equipment-07.png"
     },
     "": {
+      "file": "reference/cincinnati-1882-n0200.jp2",
       "box": [
-        0,
-        0,
-        538,
-        995
+        1592,
+        248,
+        2214,
+        1360
       ],
-      "height": 880,
-      "max_ink_dimension": 1300,
-      "y_min": 10,
-      "center_vertical": true,
+      "threshold": 145,
+      "rotation": 0,
+      "erase": [
+        [
+          596,
+          59,
+          606,
+          69
+        ],
+        [
+          21,
+          382,
+          29,
+          394
+        ],
+        [
+          613,
+          757,
+          621,
+          769
+        ],
+        [
+          613,
+          757,
+          621,
+          769
+        ],
+        [
+          570,
+          84,
+          589,
+          121
+        ],
+        [
+          592,
+          15,
+          606,
+          27
+        ],
+        [
+          603,
+          82,
+          615,
+          97
+        ],
+        [
+          3,
+          88,
+          15,
+          99
+        ]
+      ],
+      "blur": 0.22,
+      "component_min_area": 6,
+      "alphamax": 0.86,
+      "tolerance": 0.23,
+      "fill_holes": 0,
+      "advance_width": 546,
+      "height": 878.3923048454133,
+      "y_min": 11.0,
       "bearings": [
         40,
-        40
+        41.96889318948291
       ],
-      "blur": 0.45,
-      "threshold": 158,
-      "frame_threshold": 208,
-      "component_min_area": 3,
-      "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.28,
+      "notes": "The galley top, open drawer and curved foot agree. The stronger impression preserves the handles and the shaded side of the cabinet.",
+      "frame_threshold": 181,
       "multitone": {
         "thresholds": {
-          "primary": 82,
-          "secondary": 148,
-          "tertiary": 208
+          "primary": 84,
+          "secondary": 139,
+          "tertiary": 181
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/crops/boston-1889-p14-equipment-01.png"
+      "monochrome_adaptive_threshold": {
+        "radius": 5,
+        "minimum": 112,
+        "maximum": 174,
+        "offset": 7
+      },
+      "post_trace_transform": [
+        0.9753675392759161,
+        0,
+        0,
+        0.9753675392759161,
+        0.7414565441443415,
+        11.482764980077661
+      ]
     },
     "": {
       "box": [
@@ -2946,36 +3348,59 @@
       "file": "reference/crops/boston-1889-p21-equipment-03.png"
     },
     "": {
+      "file": "reference/cincinnati-1882-n0193.jp2",
       "box": [
-        0,
-        0,
-        745,
-        968
+        775,
+        448,
+        1629,
+        1544
       ],
-      "height": 880,
-      "max_ink_dimension": 1300,
-      "y_min": 10,
-      "center_vertical": true,
-      "bearings": [
-        40,
-        40
+      "threshold": 145,
+      "rotation": 0,
+      "erase": [
+        [
+          755,
+          86,
+          773,
+          99
+        ]
       ],
-      "blur": 0.45,
-      "threshold": 174,
-      "frame_threshold": 208,
-      "component_min_area": 3,
+      "blur": 0.22,
+      "component_min_area": 6,
+      "alphamax": 0.86,
+      "tolerance": 0.23,
       "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.28,
+      "advance_width": 750,
+      "height": 877.3005387815323,
+      "y_min": 11.194989972077568,
+      "bearings": [
+        40.61409319284195,
+        40.62900369498982
+      ],
+      "notes": "The illustration of the Universal Rule Shaper has the same wheel, square inset and sliding guide. The denser impression recovers the long ruled planes.",
+      "frame_threshold": 174,
       "multitone": {
         "thresholds": {
-          "primary": 96,
-          "secondary": 148,
-          "tertiary": 208
+          "primary": 79,
+          "secondary": 129,
+          "tertiary": 174
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/crops/boston-1889-p21-equipment-04.png"
+      "monochrome_adaptive_threshold": {
+        "radius": 6,
+        "minimum": 85,
+        "maximum": 159,
+        "offset": 10
+      },
+      "post_trace_transform": [
+        0.9901433663720343,
+        0,
+        0,
+        0.9901433663720343,
+        0.01821517158862207,
+        4.640888111361562
+      ]
     },
     "": {
       "box": [
@@ -5254,36 +5679,113 @@
       "file": "reference/crops/boston-1889-p35-equipment-01.png"
     },
     "": {
+      "file": "reference/cincinnati-1882-n0192.jp2",
       "box": [
-        0,
-        0,
-        791,
-        516
+        232,
+        364,
+        2082,
+        1513
       ],
-      "height": 880,
-      "max_ink_dimension": 1300,
-      "y_min": 10,
-      "center_vertical": true,
-      "bearings": [
-        40,
-        40
+      "threshold": 145,
+      "rotation": 0,
+      "erase": [
+        [
+          1008,
+          265,
+          1017,
+          274
+        ],
+        [
+          526,
+          389,
+          535,
+          399
+        ],
+        [
+          1563,
+          432,
+          1575,
+          445
+        ],
+        [
+          400,
+          507,
+          409,
+          517
+        ],
+        [
+          1002,
+          583,
+          1013,
+          593
+        ],
+        [
+          1699,
+          643,
+          1710,
+          652
+        ],
+        [
+          1656,
+          713,
+          1666,
+          722
+        ],
+        [
+          1779,
+          714,
+          1789,
+          723
+        ],
+        [
+          1817,
+          831,
+          1830,
+          841
+        ],
+        [
+          1835,
+          1050,
+          1847,
+          1067
+        ]
       ],
-      "blur": 0.45,
-      "threshold": 158,
-      "frame_threshold": 208,
-      "component_min_area": 3,
+      "blur": 0.22,
+      "component_min_area": 6,
+      "alphamax": 0.86,
+      "tolerance": 0.23,
       "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.28,
+      "advance_width": 1380,
+      "height": 806,
+      "y_min": 47,
+      "bearings": [
+        42,
+        41
+      ],
+      "notes": "The diagonal screen and raised frame match the small estimate on xxiii and the Boston press. Cincinnati’s larger view preserves the foundry lettering and shading across the table.",
+      "frame_threshold": 178,
       "multitone": {
         "thresholds": {
-          "primary": 93,
-          "secondary": 148,
-          "tertiary": 208
+          "primary": 81,
+          "secondary": 132,
+          "tertiary": 178
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/crops/boston-1889-p35-equipment-02.png"
+      "monochrome_adaptive_threshold": {
+        "radius": 7,
+        "minimum": 91,
+        "maximum": 163,
+        "offset": 11
+      },
+      "post_trace_transform": [
+        0.9969254419677172,
+        0,
+        0,
+        0.9969254419677172,
+        0.12913143735590893,
+        0.5869696978764978
+      ]
     },
     "": {
       "box": [

@@ -1,5 +1,21 @@
 # Changes
 
+## 1.005
+
+- Restore the small rings, open squares, spiral rule and hatched leaves of six Cincinnati card ornaments.
+
+## 1.004
+
+- Restore the open crest of Card Ornament No. 45 and the petals and rolled tips of No. 37.
+
+## 1.003
+
+- Recover the interlaced knot, fine double waves, striped trefoils and other details of 16 Cincinnati border pieces in the Boston specimen.
+
+## 1.002
+
+- Recover the rings, petals and hairlines of twelve Cincinnati card ornaments from page 86 of the Fifteenth Book of Specimens.
+
 ## 1.001
 
 - Restore the Astral Border, both radial Star Ornaments, the striped trefoil repeat, and a chapter-heading finial from clearer 1896 impressions.

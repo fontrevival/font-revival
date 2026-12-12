@@ -42,3 +42,9 @@ assembles their overlapping portions through default OpenType
 outline gives unshaped applications the same character code and
 spacing. The split preserves the full engraved drawing when shaping
 is enabled.
+
+## Cincinnati comparisons
+
+Recover the fine dividers and front rails of thirteen cases, a galley-top cabinet, the Universal rule shaper and the Cincinnati Army press from the 1882 impressions. The Fifteenth Book shows the Army press on xxiii and 8a, the rule shaper on 9a, the cases on 15a and the cabinet on 16a. Separate readings of the top and bottom rails support the small rotations of the cases. The interrupted top edge of the lead case makes its lower rail the better guide. The oblique sides retain the perspective of the original engravings. The revised outlines retain the original advances and character assignments. The records in `cincinnati-impressions.json` preserve the earlier recipes, catalogue numbers, source locations, native crops and observations for each comparison.
+
+For the more detailed engravings, the OpenType ccmp feature places sections of the full outline together. Only the final section advances. Applications without shaping can use the base outline at the same width.
