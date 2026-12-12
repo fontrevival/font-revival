@@ -30,7 +30,7 @@ The combined proof PDF embeds grayscale source previews at a maximum of 500 pixe
 
 Encoded-only font delivery keeps the gallery connected to the full generated SVG contours while the reviewed compact outlines serve desktop and webfont rendering. The PDF proof draws the same delivered TrueType outlines as reusable vector forms.
 
-The ATF impressions retain the earlier cast proportions and advance widths. The revision record preserves both native sources, traced frame measurements and the replaced recipes.
+The American Type Founders Company impressions retain the earlier cast proportions and advance widths. The revision record preserves both native sources, traced frame measurements and the replaced recipes.
 
 Zodiac-man panel No. 1101 uses the 1892 MacKellar impression of No. 2596. Its engraved fur, lettering and folds are clearer than the 1896 facsimile. Run source/prepare_zodiac_1892.py to register the four corners from the retained native image. The source record keeps the earlier recipe, and the new source retains the original dimensions and advance.
 
@@ -41,3 +41,11 @@ Numbered original impressions are registered alongside the 1896 catalogue witnes
 The selected original impressions preserve fine engraving in Nos. 2593, 3186, 2590. The paired 1878 and 1885 charts corroborate the complete casts.
 
 The selected original impressions preserve fine engraving in Nos. 2564. The paired 1878 and 1885 charts corroborate the complete casts.
+
+## Cincinnati comparisons
+
+Refine one engraving using clearer Cincinnati impressions from 1882. The 1870 catalogue identifies No. 4467. Individual strokes define the comb, hackles and long curved tail feathers. The revised outlines retain the original advances and character assignments. The records in `cincinnati-impressions.json` preserve the earlier recipes, catalogue numbers, source locations, native crops and observations for each comparison.
+
+## Source details
+
+Bruce No. 205 and Cincinnati No. 4366 on 1870 PDF page 223 show the same script seal. The loop on the right returns to the left along the foot of the L. The seal reads L S, also seen as separate capitals on seals. Compare Cincinnati 1882, archive leaf n151, No. 554.

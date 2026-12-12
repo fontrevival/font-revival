@@ -1,5 +1,10 @@
 # Changes
 
+## 1.015
+
+- Read the interlaced script letters of the beaded seal as L and S.
+- Refine one engraving using clearer Cincinnati impressions from 1882.
+
 ## 1.014
 
 - Restore the original engraving in MacKellar Nos. 2564.
@@ -10,13 +15,13 @@
 
 ## 1.012
 
-- Restore bruce-1828-p245-cut-314 from ATF 1896 p. 763, No. 2590.
-- Restore bruce-1828-p253-cut-411 from ATF 1896 p. 763, No. 2593.
-- Restore bruce-1828-p253-cut-415 from ATF 1896 p. 763, No. 3186.
+- Restore bruce-1828-p245-cut-314 from American Type Founders Company 1896 p. 763, No. 2590.
+- Restore bruce-1828-p253-cut-411 from American Type Founders Company 1896 p. 763, No. 2593.
+- Restore bruce-1828-p253-cut-415 from American Type Founders Company 1896 p. 763, No. 3186.
 
 ## 1.011
 
-- Restore “Interlaced L and G monogram in a beaded circle” from ATF Collective 1896, p. 807, No. 208B.
+- Restore “Interlaced L and G monogram in a beaded circle” from American Type Founders Company Collective 1896, p. 807, No. 208B.
 - Restore “Skull above crossed bones” from MacKellar, Smiths & Jordan 1878, printed p. 938, No. 2681.
 
 ## 1.010
@@ -25,7 +30,7 @@
 
 ## 1.009
 
-- Restore detail in 1 cuts from the ATF Collective Specimen's Newspaper Cuts plate. Keep their assigned characters and original catalogue citations.
+- Restore detail in 1 cuts from the American Type Founders Company Collective Specimen's Newspaper Cuts plate. Keep their assigned characters and original catalogue citations.
 
 ## 1.008
 

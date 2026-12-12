@@ -9679,27 +9679,43 @@
       "notes": "Observed Hen with chicks. Native geometry and any measured frame rectification recorded in crops.json. No invented engraving."
     },
     "": {
-      "file": "reference/crops/bruce-1828-p309-cut-896.png",
+      "file": "reference/cincinnati-1882-n0181.jp2",
       "box": [
-        0,
-        0,
-        477,
-        437
+        118,
+        179,
+        627,
+        692
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "threshold": 148,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.2,
+      "component_min_area": 2,
+      "alphamax": 0.9,
+      "tolerance": 0.19,
+      "fill_holes": 0,
+      "advance_width": 1928,
+      "height": 1585.0669659743335,
+      "y_min": 107.3125,
       "bearings": [
         64,
         64
       ],
-      "threshold": 135,
-      "blur": 0,
-      "component_min_area": 3,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Observed Standing rooster. Native geometry and any measured frame rectification recorded in crops.json. No invented engraving."
+      "notes": "Individual strokes define the comb, hackles and long curved tail feathers.",
+      "monochrome_adaptive_threshold": {
+        "minimum": 84,
+        "maximum": 165,
+        "radius": 3,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        1.0000695883131294,
+        0,
+        0,
+        1.0000695883131294,
+        104.44018884486525,
+        0.09279310743818314
+      ]
     },
     "": {
       "file": "reference/crops/bruce-1828-p309-cut-897.png",
