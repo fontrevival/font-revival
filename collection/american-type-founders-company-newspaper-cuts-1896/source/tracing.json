@@ -299,40 +299,52 @@
       "center": false
     },
     "": {
+      "file": "reference/cincinnati-1882-n0139.jp2",
       "box": [
-        1242,
-        913,
-        1547,
-        1026
+        430,
+        3289,
+        810,
+        3449
       ],
+      "threshold": 148,
       "rotation": 0,
       "erase": [],
-      "height": 507.12155506471277,
-      "y_min": 185.0,
-      "center_vertical": false,
-      "bearings": [
-        41.86275310653075,
-        0
-      ],
-      "blur": 0.24,
-      "threshold": 145,
+      "blur": 0.2,
       "component_min_area": 4,
+      "alphamax": 0.91,
+      "tolerance": 0.18,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 190,
+      "advance_width": 1360,
+      "height": 507.3503438039893,
+      "y_min": 184.8615612366939,
+      "bearings": [
+        41.922656064975335,
+        42.903868908536424
+      ],
+      "notes": "Both legs of the small horse are distinct above the ground and the narrow spokes meet the rim.",
+      "frame_threshold": 182,
       "multitone": {
         "thresholds": {
-          "primary": 72,
-          "secondary": 128,
-          "tertiary": 190
+          "primary": 83,
+          "secondary": 121,
+          "tertiary": 182
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/mackellar-1885-p765-n849.jp2",
-      "advance_width": 1360,
-      "ink_width": 1275.3867528049545,
-      "center": false
+      "monochrome_adaptive_threshold": {
+        "radius": 3,
+        "minimum": 94,
+        "maximum": 182,
+        "offset": 5
+      },
+      "post_trace_transform": [
+        1.004200423863405,
+        0,
+        0,
+        1.0228596345797067,
+        -4.136514894433617,
+        -13.573207871769227
+      ]
     },
     "": {
       "box": [
@@ -1256,40 +1268,52 @@
       "center": false
     },
     "": {
+      "file": "reference/cincinnati-1882-n0139.jp2",
       "box": [
-        0,
-        0,
-        105,
-        84
+        812,
+        363,
+        906,
+        443
       ],
+      "threshold": 148,
       "rotation": 0,
       "erase": [],
-      "height": 818.9175602738089,
-      "y_min": 30.23497430561643,
-      "center_vertical": false,
-      "bearings": [
-        45.18794100618174,
-        0
-      ],
-      "blur": 0.24,
-      "threshold": 175,
+      "blur": 0.2,
       "component_min_area": 4,
+      "alphamax": 0.93,
+      "tolerance": 0.21,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 198,
+      "advance_width": 1136,
+      "height": 803.1134953128402,
+      "y_min": 34,
+      "bearings": [
+        48.87054896542021,
+        47.85240610586243
+      ],
+      "notes": "The wall at the left is complete and the three windows are separate from the door.",
+      "frame_threshold": 186,
       "multitone": {
         "thresholds": {
-          "primary": 97,
-          "secondary": 151,
-          "tertiary": 198
+          "primary": 109,
+          "secondary": 148,
+          "tertiary": 186
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/newspaper-766-117.png",
-      "advance_width": 1136,
-      "ink_width": 1066.1221994401785,
-      "center": false
+      "monochrome_adaptive_threshold": {
+        "radius": 4,
+        "minimum": 109,
+        "maximum": 186,
+        "offset": 4
+      },
+      "post_trace_transform": [
+        1.0571090735748807,
+        0,
+        0,
+        1.0245323787411156,
+        -2.788970035139414,
+        -9.312175324350562
+      ]
     },
     "": {
       "box": [
@@ -1546,40 +1570,59 @@
       "notes": "The prominent rolled page corners, broad title and numerous stave lines distinguish this engraving from No. 287."
     },
     "": {
+      "file": "reference/cincinnati-1882-n0165.jp2",
       "box": [
-        1429,
-        2955,
-        1614,
-        3083
+        569,
+        2343,
+        791,
+        2510
       ],
+      "threshold": 148,
       "rotation": 0,
-      "erase": [],
-      "height": 818.6875497201892,
-      "y_min": 28.17867908303063,
-      "center_vertical": false,
-      "bearings": [
-        42.85090268776764,
-        0
+      "erase": [
+        [
+          0,
+          23,
+          14,
+          49
+        ]
       ],
-      "blur": 0.24,
-      "threshold": 145,
+      "blur": 0.2,
       "component_min_area": 4,
+      "alphamax": 0.91,
+      "tolerance": 0.18,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 190,
+      "advance_width": 1189,
+      "height": 819,
+      "y_min": 28,
+      "bearings": [
+        42.73923987841909,
+        43.14146096764421
+      ],
+      "notes": "Individual lines of text remain distinct on the open pages and the spines below.",
+      "frame_threshold": 184,
       "multitone": {
         "thresholds": {
-          "primary": 72,
-          "secondary": 128,
-          "tertiary": 190
+          "primary": 93,
+          "secondary": 131,
+          "tertiary": 184
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/mackellar-1885-p765-n849.jp2",
-      "advance_width": 1189,
-      "ink_width": 1103.1490973122322,
-      "center": false
+      "monochrome_adaptive_threshold": {
+        "radius": 3,
+        "minimum": 105,
+        "maximum": 184,
+        "offset": 5
+      },
+      "post_trace_transform": [
+        1.0062450621712327,
+        0,
+        0,
+        1.0216372296839316,
+        -7.298302215876902,
+        -9.917618098302285
+      ]
     },
     "": {
       "box": [
@@ -1688,40 +1731,75 @@
       "center": false
     },
     "": {
+      "file": "reference/cincinnati-1882-n0164.jp2",
       "box": [
-        1550,
-        1659,
-        1685,
-        1787
+        1372,
+        2730,
+        1531,
+        2901
       ],
+      "threshold": 148,
       "rotation": 0,
       "erase": [],
-      "height": 723.2093178577271,
-      "y_min": 123.0,
-      "center_vertical": false,
-      "bearings": [
-        44.0,
-        0
-      ],
-      "blur": 0.24,
-      "threshold": 145,
+      "blur": 0.2,
       "component_min_area": 4,
+      "alphamax": 0.91,
+      "tolerance": 0.18,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 190,
+      "advance_width": 832,
+      "height": 723.2495059114852,
+      "y_min": 123,
+      "bearings": [
+        44.30306154330093,
+        120
+      ],
+      "notes": "The clock hands and graduated edge of the dial stand out from the hatched plinth.",
+      "frame_threshold": 176,
       "multitone": {
         "thresholds": {
-          "primary": 72,
+          "primary": 90,
           "secondary": 128,
-          "tertiary": 190
+          "tertiary": 176
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/mackellar-1885-p766-n851.jp2",
-      "advance_width": 832,
-      "ink_width": 668.0,
-      "center": false
+      "monochrome_adaptive_threshold": {
+        "radius": 3,
+        "minimum": 106,
+        "maximum": 176,
+        "offset": 5
+      },
+      "monochrome_threshold_regions": [
+        {
+          "points_fraction": [
+            [
+              0.41,
+              0.01
+            ],
+            [
+              0.59,
+              0.01
+            ],
+            [
+              0.59,
+              0.071
+            ],
+            [
+              0.41,
+              0.071
+            ]
+          ],
+          "threshold": 153
+        }
+      ],
+      "post_trace_transform": [
+        1.0221333551632337,
+        0,
+        0,
+        1.0125771998160389,
+        -6.803606214860736,
+        -5.5973043766369415
+      ]
     },
     "": {
       "box": [
@@ -1831,40 +1909,59 @@
       "center": false
     },
     "": {
+      "file": "reference/cincinnati-1888-hathi-269.png",
       "box": [
-        0,
-        0,
-        343,
-        135
+        1283,
+        433,
+        1555,
+        527
       ],
+      "threshold": 148,
       "rotation": 0,
-      "erase": [],
-      "height": 390.86579605688445,
-      "y_min": 240.16834890689253,
-      "center_vertical": false,
-      "bearings": [
-        41.548263662801205,
-        0
+      "erase": [
+        [
+          49,
+          83,
+          65,
+          94
+        ]
       ],
-      "blur": 0.24,
-      "threshold": 175,
+      "blur": 0.2,
       "component_min_area": 4,
+      "alphamax": 0.91,
+      "tolerance": 0.18,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 198,
+      "advance_width": 1360,
+      "height": 388.4654688512744,
+      "y_min": 242.07286366775074,
+      "bearings": [
+        42.28515985989332,
+        42
+      ],
+      "notes": "The outline of the palette and the tips of the brushes are present.",
+      "frame_threshold": 178,
       "multitone": {
         "thresholds": {
-          "primary": 97,
-          "secondary": 151,
-          "tertiary": 198
+          "primary": 55,
+          "secondary": 111,
+          "tertiary": 178
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/newspaper-766-370.png",
-      "advance_width": 1360,
-      "ink_width": 1274.6062219400044,
-      "center": false
+      "monochrome_adaptive_threshold": {
+        "radius": 3,
+        "minimum": 94,
+        "maximum": 178,
+        "offset": 5
+      },
+      "post_trace_transform": [
+        1.0269127239802978,
+        0,
+        0,
+        0.9995247526616375,
+        -0.9667026802945884,
+        0.18787352363449372
+      ]
     },
     "": {
       "box": [
@@ -2117,112 +2214,185 @@
       "center": false
     },
     "": {
+      "file": "reference/cincinnati-1882-n0139.jp2",
       "box": [
-        236,
-        1107,
-        352,
-        1206
+        1359,
+        1125,
+        1502,
+        1255
       ],
+      "threshold": 148,
       "rotation": 0,
       "erase": [],
-      "height": 819.0,
-      "y_min": 29.0,
-      "center_vertical": false,
-      "bearings": [
-        44.957168108459484,
-        0
-      ],
-      "blur": 0.24,
-      "threshold": 145,
+      "blur": 0.2,
       "component_min_area": 4,
+      "alphamax": 0.93,
+      "tolerance": 0.21,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 190,
+      "advance_width": 1027,
+      "height": 818.9852765304722,
+      "y_min": 28.81472346952779,
+      "bearings": [
+        45,
+        43
+      ],
+      "notes": "Hatching separates the two oven panels from the decorative supports below.",
+      "frame_threshold": 186,
       "multitone": {
         "thresholds": {
-          "primary": 72,
-          "secondary": 128,
-          "tertiary": 190
+          "primary": 87,
+          "secondary": 126,
+          "tertiary": 186
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/mackellar-1885-p766-n851.jp2",
-      "advance_width": 1027,
-      "ink_width": 939.0428318915406,
-      "center": false
+      "monochrome_adaptive_threshold": {
+        "radius": 4,
+        "minimum": 125,
+        "maximum": 186,
+        "offset": 4
+      },
+      "monochrome_threshold_regions": [
+        {
+          "points_fraction": [
+            [
+              0.22,
+              0.67
+            ],
+            [
+              0.93,
+              0.67
+            ],
+            [
+              0.93,
+              0.98
+            ],
+            [
+              0.22,
+              0.98
+            ]
+          ],
+          "threshold": 159
+        }
+      ],
+      "post_trace_transform": [
+        1.0291123959037707,
+        0,
+        0,
+        1.0044929076776143,
+        -3.891991312502114,
+        -4.009985710617002
+      ]
     },
     "": {
+      "file": "reference/cincinnati-1882-n0160.jp2",
       "box": [
-        1643,
-        2399,
-        1840,
-        2552
+        1111,
+        2072,
+        1345,
+        2266
       ],
+      "threshold": 148,
       "rotation": 0,
-      "erase": [],
-      "height": 818.0,
-      "y_min": 29.0,
-      "center_vertical": false,
-      "bearings": [
-        43.0,
-        0
+      "erase": [
+        [
+          0,
+          16,
+          17,
+          49
+        ]
       ],
-      "blur": 0.24,
-      "threshold": 145,
+      "blur": 0.2,
       "component_min_area": 4,
+      "alphamax": 0.91,
+      "tolerance": 0.18,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 190,
+      "advance_width": 1083,
+      "height": 817.8874363830463,
+      "y_min": 28.787698211766582,
+      "bearings": [
+        43,
+        42
+      ],
+      "notes": "The crown and the turned brim retain their highlights and the reflected light is separate.",
+      "frame_threshold": 180,
       "multitone": {
         "thresholds": {
-          "primary": 72,
-          "secondary": 128,
-          "tertiary": 190
+          "primary": 64,
+          "secondary": 102,
+          "tertiary": 180
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/mackellar-1885-p766-n851.jp2",
-      "advance_width": 1083,
-      "ink_width": 997.8805178903542,
-      "center": false
+      "monochrome_adaptive_threshold": {
+        "radius": 3,
+        "minimum": 77,
+        "maximum": 180,
+        "offset": 5
+      },
+      "post_trace_transform": [
+        1.0090904512904828,
+        0,
+        0,
+        1.0141351609895213,
+        -6.435888439521136,
+        -7.503065876216567
+      ]
     },
     "": {
+      "file": "reference/cincinnati-1882-n0165.jp2",
       "box": [
-        0,
-        0,
-        253,
-        177
+        533,
+        176,
+        801,
+        363
       ],
+      "threshold": 148,
       "rotation": 0,
-      "erase": [],
-      "height": 815.6821039514717,
-      "y_min": 29.41522874462469,
-      "center_vertical": false,
-      "bearings": [
-        38.308541104100115,
-        0
+      "erase": [
+        [
+          224,
+          40,
+          238,
+          55
+        ]
       ],
-      "blur": 0.24,
-      "threshold": 175,
-      "component_min_area": 4,
+      "blur": 0.2,
+      "component_min_area": 2,
+      "alphamax": 0.9,
+      "tolerance": 0.19,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 198,
+      "advance_width": 1238,
+      "height": 814.1758063439704,
+      "y_min": 30.875,
+      "bearings": [
+        41.89375425395402,
+        43.319999999999936
+      ],
+      "notes": "The pitcher has a continuous handle. Vertical fluting and the outline of the bowl are distinct.",
+      "frame_threshold": 182,
       "multitone": {
         "thresholds": {
-          "primary": 97,
-          "secondary": 151,
-          "tertiary": 198
+          "primary": 102,
+          "secondary": 149,
+          "tertiary": 182
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/newspaper-766-403.png",
-      "advance_width": 1238,
-      "ink_width": 1159.0262623125557,
-      "center": false
+      "monochrome_adaptive_threshold": {
+        "minimum": 132,
+        "maximum": 182,
+        "radius": 4,
+        "offset": 4
+      },
+      "post_trace_transform": [
+        0.9753210488232692,
+        0,
+        0,
+        1.0087410758765822,
+        -1.4614341798743453,
+        -2.6296685832715525
+      ]
     },
     "": {
       "box": [
@@ -2333,39 +2503,59 @@
       "center": false
     },
     "": {
+      "file": "reference/cincinnati-1882-n0161.jp2",
       "box": [
-        3277,
-        2360,
-        3776,
-        2618
+        1326,
+        2279,
+        1649,
+        2448
       ],
+      "threshold": 148,
       "rotation": 0,
-      "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1280,
-      "bearings": [
-        40,
-        40
+      "erase": [
+        [
+          0,
+          51,
+          5,
+          78
+        ]
       ],
-      "blur": 0.25,
-      "threshold": 138,
+      "blur": 0.2,
       "component_min_area": 4,
+      "alphamax": 0.91,
+      "tolerance": 0.18,
       "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.31,
-      "frame_threshold": 197,
+      "advance_width": 1360,
+      "height": 635.9802314448764,
+      "y_min": 119.06028691002794,
+      "bearings": [
+        41,
+        44.09005551264204
+      ],
+      "notes": "The boot tops and smaller pair are separate, with crosshatching visible on the ground and behind the heels.",
+      "frame_threshold": 186,
       "multitone": {
         "thresholds": {
-          "primary": 76,
-          "secondary": 135,
-          "tertiary": 197
+          "primary": 67,
+          "secondary": 105,
+          "tertiary": 186
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/atf-collective-1896-part31-page002.jpg",
-      "notes": "Several boots at different heights are shown together. The deep black uppers and light straps remain as printed."
+      "monochrome_adaptive_threshold": {
+        "radius": 3,
+        "minimum": 91,
+        "maximum": 186,
+        "offset": 5
+      },
+      "post_trace_transform": [
+        1.0186024872465298,
+        0,
+        0,
+        1.010042576607732,
+        -2.347194735046969,
+        -4.1649074361154135
+      ]
     },
     "": {
       "box": [
@@ -3122,39 +3312,52 @@
       "center": false
     },
     "": {
+      "file": "reference/cincinnati-1870-hathi-223.png",
       "box": [
-        2520,
-        4202,
-        3162,
-        4488
+        859,
+        524,
+        1160,
+        667
       ],
+      "threshold": 148,
       "rotation": 0,
       "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1280,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.25,
-      "threshold": 138,
-      "component_min_area": 4,
+      "blur": 0.2,
+      "component_min_area": 2,
+      "alphamax": 0.9,
+      "tolerance": 0.19,
       "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.31,
-      "frame_threshold": 197,
+      "advance_width": 1360,
+      "height": 554.8383213578426,
+      "y_min": 159.55555555555554,
+      "bearings": [
+        42,
+        40.51249020565251
+      ],
+      "notes": "The fine engraved lines across the projecting sheet and the separate ends of the rolls survive.",
+      "frame_threshold": 192,
       "multitone": {
         "thresholds": {
-          "primary": 76,
-          "secondary": 135,
-          "tertiary": 197
+          "primary": 86,
+          "secondary": 113,
+          "tertiary": 192
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/atf-collective-1896-part31-page002.jpg",
-      "notes": "The trade inscription and long open display roll survive beside the clustered ends of other rolls."
+      "monochrome_adaptive_threshold": {
+        "minimum": 111,
+        "maximum": 192,
+        "radius": 3,
+        "offset": 5
+      },
+      "post_trace_transform": [
+        1.0192096068541208,
+        0,
+        0,
+        1.001336179790215,
+        -0.8068034878730259,
+        -0.6582332108788478
+      ]
     },
     "": {
       "box": [
@@ -3229,40 +3432,71 @@
       "center": false
     },
     "": {
+      "file": "reference/cincinnati-1882-n0139.jp2",
       "box": [
-        0,
-        0,
-        199,
-        206
+        1584,
+        3538,
+        1797,
+        3750
       ],
+      "threshold": 148,
       "rotation": 0,
-      "erase": [],
-      "height": 819.3243718733723,
-      "y_min": 29.164946473347978,
-      "center_vertical": false,
-      "bearings": [
-        42.49840409365967,
-        0
+      "erase": [
+        [
+          90,
+          0,
+          93,
+          2
+        ],
+        [
+          60,
+          0,
+          62,
+          1
+        ],
+        [
+          0,
+          0,
+          14,
+          9
+        ]
       ],
-      "blur": 0.24,
-      "threshold": 175,
-      "component_min_area": 4,
+      "blur": 0.2,
+      "component_min_area": 2,
+      "alphamax": 0.9,
+      "tolerance": 0.19,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 198,
+      "advance_width": 935,
+      "height": 820.1392654074882,
+      "y_min": 27.23573459251176,
+      "bearings": [
+        44.8628767031696,
+        154
+      ],
+      "notes": "The meridians and the parallel strokes casting a shadow on the right are distinct.",
+      "frame_threshold": 184,
       "multitone": {
         "thresholds": {
-          "primary": 97,
-          "secondary": 151,
-          "tertiary": 198
+          "primary": 104,
+          "secondary": 138,
+          "tertiary": 184
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/newspaper-766-338.png",
-      "advance_width": 935,
-      "ink_width": 742.9317194570682,
-      "center": false
+      "monochrome_adaptive_threshold": {
+        "minimum": 131,
+        "maximum": 184,
+        "radius": 3,
+        "offset": 5
+      },
+      "post_trace_transform": [
+        0.8998039403692719,
+        0,
+        0,
+        0.8998039403692719,
+        1.3413342046670778,
+        41.4808001088461
+      ]
     },
     "": {
       "box": [

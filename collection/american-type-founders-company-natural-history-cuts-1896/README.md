@@ -4,7 +4,7 @@ Sixty complete animal engravings, with the original 1878 printing and the later 
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**60 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**60 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/AmericanTypeFoundersCompanyNaturalHistoryCuts1896-Regular.otf) · [TTF](fonts/AmericanTypeFoundersCompanyNaturalHistoryCuts1896-Regular.ttf) · [WOFF2](web/AmericanTypeFoundersCompanyNaturalHistoryCuts1896-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -109,6 +109,11 @@ The fonts and editable font source data are available under your choice of the [
 - [American Type Founders Company Collective Specimen Book, printed p. 791, part 32 PDF page 23](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-32-cuts-publicdomain.pdf#page=23) — Original United States plate published in 1895/6, public domain. CircuitousRoot scan from the Garland facsimile. The original historical page is retained. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
 - [MacKellar, Smiths & Jordan, Eleventh Book of Specimens, 1878, printed p. 930](https://archive.org/details/eleventhbookofsp00mack/page/n851/mode/1up) — Original United States printing published in 1878, public domain. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
 - [MacKellar, Smiths & Jordan, Eleventh Book of Specimens, 1878, printed p. 931](https://archive.org/details/eleventhbookofsp00mack/page/n853/mode/1up) — Original United States printing published in 1878, public domain. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
+- [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n176](https://archive.org/details/fifteenthbookofs00cincrich/page/n176/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
+- [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n177](https://archive.org/details/fifteenthbookofs00cincrich/page/n177/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
+- [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n178](https://archive.org/details/fifteenthbookofs00cincrich/page/n178/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
+- [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n179](https://archive.org/details/fifteenthbookofs00cincrich/page/n179/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
+- [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n180](https://archive.org/details/fifteenthbookofs00cincrich/page/n180/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and
@@ -121,3 +126,7 @@ python scripts/fontrevival.py sizecheck american-type-founders-company-natural-h
 python scripts/fontrevival.py check american-type-founders-company-natural-history-cuts-1896
 python scripts/fontrevival.py glyph american-type-founders-company-natural-history-cuts-1896 uniE000
 ```
+
+## Detailed icon fonts
+
+The densest engravings use default OpenType `ccmp` shaping to assemble registered outline pieces. Each icon keeps one character code and its original advance width. This retains fine engraved detail while keeping each piece within renderer limits. Keep OpenType shaping enabled. Software that draws glyphs without shaping uses a simplified compatibility outline; use the SVG for full detail in those applications. The source manifest records each piece and the canonical drawing it belongs to.

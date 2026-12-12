@@ -780,46 +780,71 @@
       "notes": "Individually numbered Odd Fellows engraving. Native boundaries checked against the neighbouring stocks and prices."
     },
     "": {
+      "file": "reference/cincinnati-1882-n0153.jp2",
       "box": [
-        1694,
-        2124,
-        3171,
-        2988
+        1208,
+        3150,
+        2220,
+        3736
       ],
+      "threshold": 168,
       "rotation": 0,
       "erase": [
         [
-          384,
-          0,
-          1093,
-          13
+          50,
+          291,
+          58,
+          298
+        ],
+        [
+          19,
+          421,
+          28,
+          431
+        ],
+        [
+          502,
+          11,
+          509,
+          20
         ]
       ],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1350,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.24,
-      "threshold": 146,
-      "component_min_area": 3,
+      "blur": 0.26,
+      "component_min_area": 7,
+      "alphamax": 0.91,
+      "tolerance": 0.21,
       "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.39,
-      "frame_threshold": 194,
+      "advance_width": 1430,
+      "height": 777.0637084989847,
+      "y_min": 48.68629150101524,
+      "bearings": [
+        42.58578643762691,
+        85.18861169915817
+      ],
+      "notes": "Lines in the iris and eyelid and parallel strokes on the links distinguish the two parts of the emblem.",
+      "frame_threshold": 181,
       "multitone": {
         "thresholds": {
-          "primary": 60,
-          "secondary": 170,
-          "tertiary": 194
+          "primary": 76,
+          "secondary": 137,
+          "tertiary": 181
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/atf-collective-1896-part34-page005.jpg",
-      "notes": "Individually numbered Odd Fellows engraving. Native boundaries checked against the neighbouring stocks and prices."
+      "monochrome_adaptive_threshold": {
+        "minimum": 91,
+        "maximum": 180,
+        "radius": 3.25,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        0.9997603197156446,
+        0,
+        0,
+        0.9997603197156446,
+        11.002097506841096,
+        -0.052024085122411634
+      ]
     },
     "": {
       "box": [
