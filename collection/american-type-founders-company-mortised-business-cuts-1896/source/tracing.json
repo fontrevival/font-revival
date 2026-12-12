@@ -432,64 +432,59 @@
       "notes": "Price and catalogue caption are outside the traced artwork. The intact page includes the separately set advertising copy. Exact crop masks preserve the frame and its originally open mortise."
     },
     "": {
+      "file": "reference/cincinnati-1870-hathi-235.png",
       "box": [
-        729,
-        5158,
-        2825,
-        6446
+        1632,
+        2718,
+        2713,
+        3407
       ],
+      "threshold": 148,
       "rotation": 0,
       "erase": [
         [
-          527,
-          129,
-          1685,
-          346
-        ],
-        [
-          674,
-          346,
-          1542,
-          420
-        ],
-        [
-          457,
-          434,
-          1717,
-          697
-        ],
-        [
-          577,
-          725,
-          1588,
-          813
+          335,
+          204,
+          715,
+          357
         ]
       ],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1280,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.25,
-      "threshold": 132,
-      "component_min_area": 4,
+      "blur": 0.2,
+      "component_min_area": 2,
+      "alphamax": 0.9,
+      "tolerance": 0.19,
       "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.39,
-      "frame_threshold": 181,
+      "advance_width": 1360,
+      "height": 794.0070380750287,
+      "y_min": 41.03668653911474,
+      "bearings": [
+        40.796875,
+        39.6875
+      ],
+      "notes": "The border, lettering and the row of glass implements below the central opening show separate strokes.",
+      "frame_threshold": 199,
       "multitone": {
         "thresholds": {
-          "primary": 76,
-          "secondary": 135,
-          "tertiary": 181
+          "primary": 119,
+          "secondary": 166,
+          "tertiary": 199
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/atf-collective-1896-part31-page019.jpg",
-      "notes": "Price and catalogue caption are outside the traced artwork. The intact page includes the separately set advertising copy. Exact crop masks preserve the frame and its originally open mortise."
+      "monochrome_adaptive_threshold": {
+        "minimum": 139,
+        "maximum": 199,
+        "radius": 3,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        1.0045001788906858,
+        0,
+        0,
+        1.0000088640743434,
+        -0.3541101965290636,
+        0.03632311206666827
+      ]
     },
     "": {
       "box": [

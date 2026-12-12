@@ -4,7 +4,7 @@ Five printed terminal designs from the Mezzotint and Mezzotint Condensed banner 
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**5 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**5 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/AmericanTypeFoundersCompanyMezzotintEnds1896-Regular.otf) · [TTF](fonts/AmericanTypeFoundersCompanyMezzotintEnds1896-Regular.ttf) · [WOFF2](web/AmericanTypeFoundersCompanyMezzotintEnds1896-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -100,12 +100,14 @@ The fonts and editable font source data are available under your choice of the [
 
 **Designer:** Historical engravers where identified
 
-**Observed:** The original specimen identifies the ornaments furnished with each body. The native word settings show five different end shapes at their junctions with the banner letters. The regular and Condensed stocks have different end silhouettes and rail treatments.
+**Observed:** The original specimen identifies the ornaments furnished with each body. The native word settings show five different end shapes at their junctions with the banner letters. The regular and Condensed stocks have different end silhouettes and rail treatments. The GOLD and LOS ANGELES settings in the San Francisco specimen preserve a finer oval, the lines around the central column and a separate fan of leaves.
 
 **Interpreted or new:** Original banner terminals are isolated at the visible attachment. The join is squared while the engraved ornaments keep their native detail.
 
 - [American Type Founders Company Collective Specimen Book, printed p. 505, part 21 PDF page 37](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-21-publicdomain.pdf#page=37) — Original United States plate published in 1895/6, public domain. CircuitousRoot scan from the Garland facsimile. The original historical page is retained. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
 - [American Type Founders, Specimens of Modern Printing Types (1897), Mezzotint and Mezzotint Condensed, p. 373, archive leaf 441](https://archive.org/details/specimensofprint00amerrich/page/n441/mode/1up) — Historical United States publication in the public domain by age. [Rights basis](https://archive.org/metadata/specimensofprint00amerrich).
+- [Palmer & Rey, New Specimen Book, 1884, archive leaf n120](https://archive.org/details/newspecimenbook00palmrich/page/n120/mode/1up) — Printed in San Francisco in 1884. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/newspecimenbook00palmrich).
+- [Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n177](https://archive.org/details/thirdrevisedspec00palmrich/page/n177/mode/1up) — Printed in San Francisco in 1887. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/thirdrevisedspec00palmrich).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

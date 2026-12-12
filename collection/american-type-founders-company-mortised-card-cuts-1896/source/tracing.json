@@ -1038,39 +1038,52 @@
       "notes": "Complete original numbered impression at its printed orientation. A 90 degree clockwise turn restores the upright print. Embedded catalogue prices and independent type setting are excluded from the open original. Different hand drawing and card proportions from Nos. 3160 and 2703. The foreground thumb crosses the card edge, and the cuff extends almost vertically."
     },
     "": {
+      "file": "reference/cincinnati-1870-hathi-249.png",
       "box": [
-        1122,
-        5140,
-        2096,
-        6303
+        175,
+        2627,
+        786,
+        3133
       ],
-      "rotation": 270,
+      "threshold": 148,
+      "rotation": 0,
       "erase": [],
+      "blur": 0.2,
+      "component_min_area": 2,
+      "alphamax": 0.9,
+      "tolerance": 0.19,
+      "fill_holes": 0,
+      "advance_width": 1030,
       "height": 825,
       "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1280,
       "bearings": [
         40,
-        40
+        41.51597917737104
       ],
-      "blur": 0.25,
-      "threshold": 137,
-      "component_min_area": 4,
-      "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.31,
-      "frame_threshold": 169,
+      "notes": "The camera, its support, the head covering, book and figures are separately outlined.",
+      "frame_threshold": 207,
       "multitone": {
         "thresholds": {
-          "primary": 76,
-          "secondary": 135,
-          "tertiary": 169
+          "primary": 127,
+          "secondary": 161,
+          "tertiary": 207
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/atf-collective-1896-part31-page028.jpg",
-      "notes": "Complete original numbered impression at its printed orientation. A 90 degree clockwise turn restores the upright print. Embedded catalogue prices and independent type setting are excluded from the open original. Distinct camera-and-book composition. No. 3325 on p. 745 uses a different camera placement, figure arrangement and surrounding objects."
+      "monochrome_adaptive_threshold": {
+        "minimum": 134,
+        "maximum": 207,
+        "radius": 3,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        1.0036867945213004,
+        0,
+        0,
+        1.0023617008900483,
+        -1.1511585753733016,
+        -0.05904252225121809
+      ]
     },
     "": {
       "box": [
@@ -1276,46 +1289,60 @@
       "notes": "Complete original numbered impression at its printed orientation. A 90 degree clockwise turn restores the upright print. Embedded catalogue prices and independent type setting are excluded from the open original. The hand grips the card with extended index finger and a bright series of fingernails. Nos. 3160 and 2704 have different hand drawings and card proportions."
     },
     "": {
+      "file": "reference/cincinnati-1882-n0156.jp2",
       "box": [
-        3425,
-        3505,
-        4261,
-        4923
+        785,
+        680,
+        1703,
+        1205
       ],
-      "rotation": 270,
+      "threshold": 215,
+      "rotation": 0,
       "erase": [
         [
-          813,
-          508,
-          1220,
-          605
+          591,
+          301,
+          780,
+          353
         ]
       ],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1280,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.25,
-      "threshold": 137,
-      "component_min_area": 4,
+      "blur": 0.24,
+      "component_min_area": 7,
+      "alphamax": 0.91,
+      "tolerance": 0.21,
       "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.39,
-      "frame_threshold": 169,
+      "advance_width": 1360,
+      "height": 749.3938769133981,
+      "y_min": 63,
+      "bearings": [
+        41,
+        40.343145750507574
+      ],
+      "notes": "The hand supports a composing stick, with an adjustable knee and a fixed stop enclosing a space for words. Compare the equipment engravings of screw composing sticks. No. 919 and its price are sample type.",
+      "frame_threshold": 200,
       "multitone": {
         "thresholds": {
-          "primary": 76,
-          "secondary": 135,
-          "tertiary": 169
+          "primary": 78,
+          "secondary": 142,
+          "tertiary": 200
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/atf-collective-1896-part31-page028.jpg",
-      "notes": "Complete original numbered impression at its printed orientation. A 90 degree clockwise turn restores the upright print. Embedded catalogue prices and independent type setting are excluded from the open original."
+      "monochrome_adaptive_threshold": {
+        "minimum": 98,
+        "maximum": 200,
+        "radius": 3.1,
+        "offset": 7
+      },
+      "paper_normalization_radius": 7,
+      "post_trace_transform": [
+        0.9655143006823841,
+        -0.004549913073820106,
+        0.004549913073820106,
+        0.9655143006823841,
+        0.8703663185656296,
+        23.135066757870106
+      ]
     },
     "": {
       "box": [

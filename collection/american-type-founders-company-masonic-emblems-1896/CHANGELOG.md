@@ -1,5 +1,13 @@
 # Changes
 
+## 1.002
+
+- Recover the narrow lines on the skull and crossed bones.
+
+## 1.001
+
+- Restore the engraving of the radiant eye and six Masonic emblems, including lines in the rays, crowns, foliage and arch.
+
 ## 1.000
 
 - Revive 106 designs from printed pp. 799, 800, 801, 802.
