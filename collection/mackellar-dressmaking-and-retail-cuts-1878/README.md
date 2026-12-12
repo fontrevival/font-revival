@@ -4,7 +4,7 @@ Independent numbered engravings from MacKellar, Smiths & Jordan’s Eleventh Boo
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**13 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**13 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/MacKellarDressmakingandRetailCuts1878-Regular.otf) · [TTF](fonts/MacKellarDressmakingandRetailCuts1878-Regular.ttf) · [WOFF2](web/MacKellarDressmakingandRetailCuts1878-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -107,6 +107,7 @@ The fonts and editable font source data are available under your choice of the [
 - [MacKellar, Smiths & Jordan, 1878, printed p. 874](https://archive.org/details/eleventhbookofsp00mack/page/n789/mode/1up) — Original United States printing published in 1878, public domain. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
 - [MacKellar, Smiths & Jordan, 1885, printed p. 874](https://archive.org/details/cu31924032183760/page/n975/mode/1up) — Original United States printing published in 1885, public domain. [Rights basis](https://archive.org/details/cu31924032183760).
 - [MacKellar, Smiths & Jordan, 1885, printed p. 874, No. 3374, deskewed cast crop](https://archive.org/details/cu31924032183760/page/n975/mode/1up) — Original United States printing published in 1885, public domain. [Rights basis](https://archive.org/details/cu31924032183760).
+- [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n160](https://archive.org/details/fifteenthbookofs00cincrich/page/n160/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and
@@ -119,3 +120,7 @@ python scripts/fontrevival.py sizecheck mackellar-dressmaking-and-retail-cuts-18
 python scripts/fontrevival.py check mackellar-dressmaking-and-retail-cuts-1878
 python scripts/fontrevival.py glyph mackellar-dressmaking-and-retail-cuts-1878 uniE001
 ```
+
+## Detailed icon fonts
+
+The densest engravings use default OpenType `ccmp` shaping to assemble registered outline pieces. Each icon keeps one character code and its original advance width. This retains fine engraved detail while keeping each piece within renderer limits. Keep OpenType shaping enabled. Software that draws glyphs without shaping uses a simplified compatibility outline; use the SVG for full detail in those applications. The source manifest records each piece and the canonical drawing it belongs to.

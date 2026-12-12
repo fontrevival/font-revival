@@ -4,7 +4,7 @@ Individually engraved and numbered check blank stock for nineteenth-century stat
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**19 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**19 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/MacKellarCheckandBillBlanks1878-Regular.otf) · [TTF](fonts/MacKellarCheckandBillBlanks1878-Regular.ttf) · [WOFF2](web/MacKellarCheckandBillBlanks1878-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -108,6 +108,8 @@ The fonts and editable font source data are available under your choice of the [
 - [MacKellar, Smiths & Jordan, 1885, p. 726, Check and Bill Blanks, ornamental frames.](https://archive.org/details/cu31924032183760/page/n807/mode/1up) — United States original published in 1885, public domain. [Rights basis](https://archive.org/details/cu31924032183760).
 - [MacKellar, Smiths & Jordan, 1878, p. 727, Check and Bill Blanks, panels and backgrounds.](https://archive.org/details/eleventhbookofsp00mack/page/n631/mode/1up) — United States original published in 1878, public domain. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
 - [MacKellar, Smiths & Jordan, 1885, p. 727, Check and Bill Blanks, panels and backgrounds.](https://archive.org/details/cu31924032183760/page/n809/mode/1up) — United States original published in 1885, public domain. [Rights basis](https://archive.org/details/cu31924032183760).
+- [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n144](https://archive.org/details/fifteenthbookofs00cincrich/page/n144/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
+- [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n145](https://archive.org/details/fifteenthbookofs00cincrich/page/n145/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and
@@ -120,3 +122,7 @@ python scripts/fontrevival.py sizecheck mackellar-check-and-bill-blanks-1878
 python scripts/fontrevival.py check mackellar-check-and-bill-blanks-1878
 python scripts/fontrevival.py glyph mackellar-check-and-bill-blanks-1878 uniE001
 ```
+
+## Detailed icon fonts
+
+The densest engravings use default OpenType `ccmp` shaping to assemble registered outline pieces. Each icon keeps one character code and its original advance width. This retains fine engraved detail while keeping each piece within renderer limits. Keep OpenType shaping enabled. Software that draws glyphs without shaping uses a simplified compatibility outline; use the SVG for full detail in those applications. The source manifest records each piece and the canonical drawing it belongs to.

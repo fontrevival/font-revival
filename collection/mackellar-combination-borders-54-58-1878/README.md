@@ -4,7 +4,7 @@ The individually numbered Minionette rail, foliate and engraved spindle componen
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**70 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**70 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/MacKellarCombinationBorders54to581878-Regular.otf) · [TTF](fonts/MacKellarCombinationBorders54to581878-Regular.ttf) · [WOFF2](web/MacKellarCombinationBorders54to581878-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -110,6 +110,8 @@ The fonts and editable font source data are available under your choice of the [
 - [MacKellar, Smiths & Jordan, 1885, p. 635, numbered combination borders.](https://archive.org/details/cu31924032183760/page/n727/mode/1up) — United States original published in 1885, public domain. [Rights basis](https://archive.org/details/cu31924032183760).
 - [MacKellar, Smiths & Jordan, 1878, p. 636, numbered combination borders.](https://archive.org/details/eleventhbookofsp00mack/page/n579/mode/1up) — United States original published in 1878, public domain. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
 - [MacKellar, Smiths & Jordan, 1885, p. 636, numbered combination borders.](https://archive.org/details/cu31924032183760/page/n729/mode/1up) — United States original published in 1885, public domain. [Rights basis](https://archive.org/details/cu31924032183760).
+- [The Cincinnati Type Foundry Co.’s Specimen and Price-List, 1870. New York Public Library copy, HathiTrust PDF page 183](https://hdl.handle.net/2027/nyp.33433000823397?urlappend=%3Bseq=183) — United States edition published in Cincinnati in 1870. The original printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000823397).
+- [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n104](https://archive.org/details/fifteenthbookofs00cincrich/page/n104/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

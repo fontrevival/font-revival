@@ -12,38 +12,83 @@
   },
   "glyphs": {
     "": {
+      "file": "reference/cincinnati-1870-hathi-253.png",
       "box": [
-        0,
-        0,
-        2771,
-        1723
+        326,
+        240,
+        2758,
+        1760
       ],
+      "threshold": 148,
       "rotation": 0,
-      "erase": [],
-      "height": 790,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 2210,
-      "bearings": [
-        40,
-        40
+      "erase": [
+        [
+          1089,
+          0,
+          1313,
+          88
+        ],
+        [
+          2085,
+          1410,
+          2431,
+          1519
+        ],
+        [
+          0,
+          371,
+          62,
+          493
+        ],
+        [
+          1690,
+          1455,
+          2431,
+          1519
+        ],
+        [
+          2240,
+          1368,
+          2431,
+          1519
+        ]
       ],
-      "blur": 0.18,
-      "threshold": 170,
-      "component_min_area": 4,
+      "blur": 0.2,
+      "component_min_area": 2,
+      "alphamax": 0.9,
+      "tolerance": 0.19,
       "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.23,
+      "advance_width": 1388,
+      "height": 790.153841128983,
+      "y_min": 24.828125,
+      "bearings": [
+        40.4895737748048,
+        57.983841654823436
+      ],
+      "notes": "The fence, man’s clothing and engraved flanks of the mule remain distinct. The neighbouring mane belongs to another cut.",
       "frame_threshold": 207,
       "multitone": {
         "thresholds": {
-          "primary": 106,
-          "secondary": 155,
+          "primary": 88,
+          "secondary": 115,
           "tertiary": 207
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/masks/mackellar-1885-p912-horse-cut-2893.png"
+      "monochrome_adaptive_threshold": {
+        "minimum": 88,
+        "maximum": 207,
+        "radius": 3,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        1.0098093849415597,
+        0,
+        0,
+        1.0001947356063077,
+        -0.9126110077991143,
+        -0.17674339015769647
+      ]
     },
     "": {
       "box": [
@@ -148,38 +193,59 @@
       "file": "reference/masks/mackellar-1885-p913-horse-cut-2714.png"
     },
     "": {
+      "file": "reference/cincinnati-1870-hathi-255.png",
       "box": [
-        0,
-        0,
-        2965,
-        1892
+        243,
+        2091,
+        2758,
+        3715
       ],
+      "threshold": 148,
       "rotation": 0,
-      "erase": [],
-      "height": 790,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 2210,
-      "bearings": [
-        40,
-        40
+      "erase": [
+        [
+          1259,
+          115,
+          1535,
+          245
+        ]
       ],
-      "blur": 0.18,
-      "threshold": 170,
-      "component_min_area": 4,
+      "blur": 0.2,
+      "component_min_area": 2,
+      "alphamax": 0.9,
+      "tolerance": 0.19,
       "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.23,
+      "advance_width": 1309,
+      "height": 790.3145917662907,
+      "y_min": 24.828125,
+      "bearings": [
+        40.171875,
+        46.02172724155935
+      ],
+      "notes": "The wheel, hooves, reins, mane, paving and rim of the driver’s hat retain fine engraved strokes.",
       "frame_threshold": 207,
       "multitone": {
         "thresholds": {
-          "primary": 106,
-          "secondary": 155,
+          "primary": 68,
+          "secondary": 95,
           "tertiary": 207
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/masks/mackellar-1885-p914-horse-cut-2812.png"
+      "monochrome_adaptive_threshold": {
+        "minimum": 68,
+        "maximum": 207,
+        "radius": 3,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        0.9957706822137139,
+        0,
+        0,
+        1.0003982174256845,
+        -0.6547229707622364,
+        -0.1818304356420981
+      ]
     },
     "": {
       "box": [

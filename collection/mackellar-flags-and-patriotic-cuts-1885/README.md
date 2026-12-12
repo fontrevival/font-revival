@@ -4,7 +4,7 @@ Numbered flags, eagles, allegories and election engravings.
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**17 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**17 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/MacKellarFlagsAndPatrioticCuts1885-Regular.otf) · [TTF](fonts/MacKellarFlagsAndPatrioticCuts1885-Regular.ttf) · [WOFF2](web/MacKellarFlagsAndPatrioticCuts1885-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -108,6 +108,9 @@ The fonts and editable font source data are available under your choice of the [
 - [MacKellar, Smiths & Jordan, Flags and Patriotic Cuts, 1885, printed p. 841](https://archive.org/details/cu31924032183760/page/n937/mode/1up) — Original United States printing, published in 1885, public domain. [Rights basis](https://archive.org/details/cu31924032183760).
 - [MacKellar, Smiths & Jordan, Flags and Patriotic Cuts, 1878, printed p. 843](https://archive.org/details/eleventhbookofsp00mack/page/n753/mode/1up) — Original United States printing, published in 1878, public domain. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
 - [MacKellar, Smiths & Jordan, Flags and Patriotic Cuts, 1885, printed p. 843](https://archive.org/details/cu31924032183760/page/n939/mode/1up) — Original United States printing, published in 1885, public domain. [Rights basis](https://archive.org/details/cu31924032183760).
+- [The Cincinnati Type Foundry Co.’s Specimen and Price-List, 1870. New York Public Library copy, HathiTrust PDF page 227](https://hdl.handle.net/2027/nyp.33433000823397?urlappend=%3Bseq=227) — United States edition published in Cincinnati in 1870. The original printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000823397).
+- [The Cincinnati Type Foundry Co.’s Specimen and Price-List, 1870. New York Public Library copy, HathiTrust PDF page 229](https://hdl.handle.net/2027/nyp.33433000823397?urlappend=%3Bseq=229) — United States edition published in Cincinnati in 1870. The original printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000823397).
+- [Seventeenth Book of Specimens from the Cincinnati Type Foundry, 1888. New York Public Library copy, printed p. 50, PDF page 274](https://hdl.handle.net/2027/nyp.33433006348324?urlappend=%3Bseq=274) — United States edition published in Cincinnati in 1888. The original printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433006348324).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

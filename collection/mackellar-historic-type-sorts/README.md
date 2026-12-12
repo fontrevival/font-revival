@@ -4,7 +4,7 @@ Individually witnessed letters, figures and signs from historical display type.
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**7 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**7 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/MackellarHistoricTypeSorts-Regular.otf) · [TTF](fonts/MackellarHistoricTypeSorts-Regular.ttf) · [WOFF2](web/MackellarHistoricTypeSorts-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -106,6 +106,8 @@ The fonts and editable font source data are available under your choice of the [
 
 - [MacKellar, Smiths & Jordan, Eleventh Book, 1885, original Filigree specimen, printed page 420, archive leaf 547](https://archive.org/details/cu31924032183760/page/n547/mode/1up) — Public domain specimen published in the United States in 1885. [Rights basis](https://archive.org/details/cu31924032183760).
 - [MacKellar, Smiths & Jordan, Eleventh Book, 1885, index to cuts, archive leaf 15](https://archive.org/details/cu31924032183760/page/n15/mode/1up) — Public domain specimen published in the United States in 1885. [Rights basis](https://archive.org/details/cu31924032183760).
+- [The MacKellar, Smiths & Jordan Co., Specimens of Printing Types (Philadelphia, 1892), Filigree, printed p. 337, archive leaf 285.](https://archive.org/details/specimensofprint00mackrich/page/n285/mode/1up) — United States publication of 1892, public domain by age. Native scan of the University of California library copy. [Rights basis](https://archive.org/metadata/specimensofprint00mackrich).
+- [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n85](https://archive.org/details/fifteenthbookofs00cincrich/page/n85/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

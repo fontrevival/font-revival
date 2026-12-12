@@ -3,7 +3,7 @@
   "kind": "icons",
   "id": "mackellar-horse-cuts-1885",
   "year": 1885,
-  "version": "1.000",
+  "version": "1.001",
   "name": "MacKellar Horse Cuts 1885",
   "style": "Regular",
   "postscript_name": "MacKellarHorseCuts1885-Regular",
@@ -213,6 +213,32 @@
         2780,
         3802
       ]
+    },
+    {
+      "title": "The Cincinnati Type Foundry Co.’s Specimen and Price-List, 1870. New York Public Library copy, HathiTrust PDF page 253",
+      "file": "reference/cincinnati-1870-hathi-253.png",
+      "url": "https://hdl.handle.net/2027/nyp.33433000823397?urlappend=%3Bseq=253",
+      "rights_url": "https://hdl.handle.net/2027/nyp.33433000823397",
+      "rights": "United States edition published in Cincinnati in 1870. The original printing is in the public domain.",
+      "sha256": "1585eca0432d7772ef942a12cfd1a7a47dafa73dc1b9eb406dacf999e6918dc0",
+      "pixels": [
+        2925,
+        3825
+      ],
+      "pdf_page": 253
+    },
+    {
+      "title": "The Cincinnati Type Foundry Co.’s Specimen and Price-List, 1870. New York Public Library copy, HathiTrust PDF page 255",
+      "file": "reference/cincinnati-1870-hathi-255.png",
+      "url": "https://hdl.handle.net/2027/nyp.33433000823397?urlappend=%3Bseq=255",
+      "rights_url": "https://hdl.handle.net/2027/nyp.33433000823397",
+      "rights": "United States edition published in Cincinnati in 1870. The original printing is in the public domain.",
+      "sha256": "fc592d7fa573ebacd2d09bb0cd79e5809b45fff242294823e44c2de177403414",
+      "pixels": [
+        2925,
+        3825
+      ],
+      "pdf_page": 255
     }
   ],
   "icons": [
@@ -221,11 +247,11 @@
       "name": "Mule with handler and a horse looking over the fence",
       "codepoint": "E000",
       "glyph": "uniE000",
-      "source_index": 0,
+      "source_index": 14,
       "printed_page": null,
-      "pdf_page": null,
-      "source_location": "Printed p. 912, archive n827, No. 2893",
-      "source_label": "1878 original, Printed p. 912, archive n827, No. 2893",
+      "pdf_page": 253,
+      "source_location": "Cincinnati Type Foundry, 1870, HathiTrust PDF p. 253",
+      "source_label": "Newspaper Cuts, No. 4652 V",
       "specimen_number": "2893",
       "catalogue_location": {
         "source_index": 1,
@@ -381,11 +407,11 @@
       "name": "Fast black horse with a top-hatted driver and a light sulky",
       "codepoint": "E004",
       "glyph": "uniE004",
-      "source_index": 4,
+      "source_index": 15,
       "printed_page": null,
-      "pdf_page": null,
-      "source_location": "Printed p. 914, archive n831, No. 2812",
-      "source_label": "1878 original, Printed p. 914, archive n831, No. 2812",
+      "pdf_page": 255,
+      "source_location": "Cincinnati Type Foundry, 1870, HathiTrust PDF p. 255",
+      "source_label": "Newspaper Cuts, No. 4657 V",
       "specimen_number": "2812",
       "catalogue_location": {
         "source_index": 5,
@@ -657,5 +683,14 @@
       ]
     }
   ],
-  "otf_uses_truetype_approximations": true
+  "otf_uses_truetype_approximations": true,
+  "proof_sizes": [
+    16,
+    24,
+    32,
+    48,
+    64,
+    192
+  ],
+  "proof_size_gap": 16
 }

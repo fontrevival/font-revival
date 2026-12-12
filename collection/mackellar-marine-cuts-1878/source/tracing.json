@@ -182,38 +182,77 @@
       "file": "reference/engraving-887-1926.png"
     },
     "": {
+      "file": "reference/cincinnati-1882-n0159.jp2",
       "box": [
-        0,
-        0,
-        732,
-        755
+        1318,
+        2127,
+        2178,
+        3010
       ],
+      "threshold": 168,
       "rotation": 0,
-      "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1460,
-      "bearings": [
-        40,
-        40
+      "erase": [
+        [
+          709,
+          228,
+          722,
+          236
+        ],
+        [
+          59,
+          15,
+          69,
+          23
+        ],
+        [
+          690,
+          293,
+          696,
+          302
+        ],
+        [
+          176,
+          216,
+          197,
+          251
+        ]
       ],
-      "blur": 0.24,
-      "threshold": 184,
-      "component_min_area": 3,
+      "blur": 0.26,
+      "component_min_area": 7,
+      "alphamax": 0.91,
+      "tolerance": 0.21,
       "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.28,
-      "frame_threshold": 203,
+      "advance_width": 865,
+      "height": 823.5,
+      "y_min": 25.5,
+      "bearings": [
+        54,
+        42
+      ],
+      "notes": "The lines in the smoke extend behind the two stacks, which stand well clear of the cabins. Measured uprights give a turn of −0.52 degrees.",
+      "frame_threshold": 185,
       "multitone": {
         "thresholds": {
-          "primary": 92,
-          "secondary": 151,
-          "tertiary": 203
+          "primary": 80,
+          "secondary": 141,
+          "tertiary": 185
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/engraving-887-2810.png"
+      "monochrome_adaptive_threshold": {
+        "minimum": 100,
+        "maximum": 184,
+        "radius": 3.65,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        0.9793025856719484,
+        -0.00888811284293263,
+        0.00888811284293263,
+        0.9793025856719484,
+        -0.5371587979545893,
+        12.137056228631309
+      ]
     },
     "": {
       "box": [
@@ -386,38 +425,65 @@
       "file": "reference/engraving-887-1886.png"
     },
     "": {
+      "file": "reference/cincinnati-1888-hathi-295.png",
       "box": [
-        0,
-        0,
-        690,
-        261
+        1166,
+        1353,
+        1758,
+        1571
       ],
+      "threshold": 148,
       "rotation": 0,
-      "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1460,
+      "erase": [
+        [
+          324,
+          206,
+          328,
+          208
+        ],
+        [
+          442,
+          7,
+          446,
+          9
+        ]
+      ],
+      "blur": 0.2,
+      "component_min_area": 2,
+      "alphamax": 0.9,
+      "tolerance": 0.19,
+      "fill_holes": 0,
+      "advance_width": 1540,
+      "height": 514.0783704651719,
+      "y_min": 179.4680273525782,
       "bearings": [
         40,
-        40
+        42.61237040843025
       ],
-      "blur": 0.24,
-      "threshold": 184,
-      "component_min_area": 3,
-      "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.28,
-      "frame_threshold": 203,
+      "notes": "Paddles, lower deck, flags and both thin funnels are clear.",
+      "frame_threshold": 196,
       "multitone": {
         "thresholds": {
-          "primary": 92,
-          "secondary": 151,
-          "tertiary": 203
+          "primary": 116,
+          "secondary": 153,
+          "tertiary": 196
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/engraving-888-2808.png"
+      "monochrome_adaptive_threshold": {
+        "minimum": 126,
+        "maximum": 196,
+        "radius": 3,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        1.0043154236050593,
+        0,
+        0,
+        0.9993110580107506,
+        0.5749283307587802,
+        0.638746859202513
+      ]
     },
     "": {
       "box": [

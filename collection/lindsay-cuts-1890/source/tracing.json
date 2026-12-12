@@ -329,43 +329,52 @@
       }
     },
     "": {
-      "blur": 0.35,
-      "fill_holes": 0,
-      "component_min_area": 2,
-      "tolerance": 0.15,
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
-      ],
+      "file": "reference/cincinnati-1882-n0139.jp2",
       "box": [
-        700,
-        1943,
-        825,
-        2032
+        1615,
+        721,
+        1717,
+        821
       ],
-      "rotation": 270,
-      "threshold": 124,
-      "monochrome_adaptive_threshold": {
-        "radius": 7,
-        "offset": 6,
-        "minimum": 110,
-        "maximum": 227
-      },
-      "file": "reference/lindsay-leaf-207.jp2",
-      "notes": "The engraved outlines and internal details differ from the closest existing designs.",
-      "frame_threshold": 218,
+      "threshold": 148,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.2,
+      "component_min_area": 4,
+      "alphamax": 0.93,
+      "tolerance": 0.21,
+      "fill_holes": 0,
+      "advance_width": 1928,
+      "height": 1619.7553471914193,
+      "y_min": 85.41631159370125,
+      "bearings": [
+        77.84445313061033,
+        87
+      ],
+      "notes": "The engraved foliage, lower branches, trunk and ground are continuous.",
+      "frame_threshold": 186,
       "multitone": {
-        "separation": "native-mask-bands",
         "thresholds": {
-          "primary": 135,
-          "secondary": 181,
-          "tertiary": 218
-        }
-      }
+          "primary": 102,
+          "secondary": 141,
+          "tertiary": 186
+        },
+        "separation": "native-mask-bands"
+      },
+      "monochrome_adaptive_threshold": {
+        "radius": 3,
+        "minimum": 92,
+        "maximum": 186,
+        "offset": 4
+      },
+      "post_trace_transform": [
+        1.0589524392593186,
+        0,
+        0,
+        1.0126644745990137,
+        -17.178985637811365,
+        -25.47192830459369
+      ]
     },
     "": {
       "blur": 0.35,
@@ -524,40 +533,52 @@
       }
     },
     "": {
+      "file": "reference/cincinnati-1882-n0139.jp2",
       "box": [
-        0,
-        0,
-        110,
-        125
+        1552,
+        1129,
+        1652,
+        1258
       ],
+      "threshold": 148,
       "rotation": 0,
       "erase": [],
-      "height": 1786.3494747815596,
-      "y_min": -8.214436556765895,
-      "center_vertical": false,
-      "bearings": [
-        69.95121619012117,
-        0
-      ],
-      "blur": 0.24,
-      "threshold": 175,
+      "blur": 0.2,
       "component_min_area": 4,
+      "alphamax": 0.93,
+      "tolerance": 0.21,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 198,
+      "advance_width": 1491,
+      "height": 1786.6741246168624,
+      "y_min": -8.98109408967439,
+      "bearings": [
+        78.94976607321077,
+        84.83033536062749
+      ],
+      "notes": "The shackle and heart-shaped body have complete edges. Keyhole and circular fittings remain distinct.",
+      "frame_threshold": 186,
       "multitone": {
         "thresholds": {
-          "primary": 97,
-          "secondary": 151,
-          "tertiary": 198
+          "primary": 109,
+          "secondary": 148,
+          "tertiary": 186
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/newspaper-766-207.png",
-      "advance_width": 1491,
-      "ink_width": 1339.4248869476037,
-      "center": false
+      "monochrome_adaptive_threshold": {
+        "radius": 4,
+        "minimum": 145,
+        "maximum": 186,
+        "offset": 3
+      },
+      "post_trace_transform": [
+        0.9545991602884446,
+        0,
+        0,
+        1.000417927002163,
+        3.637857404604347,
+        0.022667253345048266
+      ]
     },
     "": {
       "blur": 0.35,
@@ -757,40 +778,75 @@
       }
     },
     "": {
+      "file": "reference/cincinnati-1882-n0139.jp2",
       "box": [
-        0,
-        0,
-        119,
-        123
+        1194,
+        1125,
+        1312,
+        1256
       ],
+      "threshold": 148,
       "rotation": 0,
       "erase": [],
-      "height": 1795.8062005679,
-      "y_min": -3.4436122787753365,
-      "center_vertical": false,
-      "bearings": [
-        67.23292255329939,
-        0
-      ],
-      "blur": 0.24,
-      "threshold": 175,
+      "blur": 0.2,
       "component_min_area": 4,
+      "alphamax": 0.93,
+      "tolerance": 0.21,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 198,
+      "advance_width": 1794,
+      "height": 1788.2112342724545,
+      "y_min": -3.2220983430402157,
+      "bearings": [
+        82,
+        75
+      ],
+      "notes": "The feet of the stove and the open door carry continuous linework. The pots on top retain their lids.",
+      "frame_threshold": 186,
       "multitone": {
         "thresholds": {
-          "primary": 97,
-          "secondary": 151,
-          "tertiary": 198
+          "primary": 103,
+          "secondary": 142,
+          "tertiary": 186
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/newspaper-766-191.png",
-      "advance_width": 1794,
-      "ink_width": 1643.597141210574,
-      "center": false
+      "monochrome_adaptive_threshold": {
+        "radius": 4,
+        "minimum": 143,
+        "maximum": 186,
+        "offset": 4
+      },
+      "monochrome_threshold_regions": [
+        {
+          "points_fraction": [
+            [
+              0.69,
+              0.61
+            ],
+            [
+              0.94,
+              0.61
+            ],
+            [
+              0.94,
+              0.96
+            ],
+            [
+              0.69,
+              0.96
+            ]
+          ],
+          "threshold": 170
+        }
+      ],
+      "post_trace_transform": [
+        1.0396093662269201,
+        0,
+        0,
+        1.0070522889599105,
+        -8.446014861742015,
+        -10.058705883122684
+      ]
     },
     "": {
       "blur": 0.35,
@@ -949,43 +1005,59 @@
       }
     },
     "": {
-      "blur": 0.35,
-      "fill_holes": 0,
-      "component_min_area": 2,
-      "tolerance": 0.15,
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
-      ],
+      "file": "reference/cincinnati-1882-n0152.jp2",
       "box": [
-        1132,
-        1694,
-        1270,
-        1813
+        405,
+        169,
+        534,
+        300
       ],
-      "rotation": 270,
-      "threshold": 124,
-      "monochrome_adaptive_threshold": {
-        "radius": 7,
-        "offset": 6,
-        "minimum": 110,
-        "maximum": 227
-      },
-      "file": "reference/lindsay-leaf-207.jp2",
-      "notes": "The engraved outlines and internal details differ from the closest existing designs.",
-      "frame_threshold": 217,
+      "threshold": 148,
+      "rotation": 0,
+      "erase": [
+        [
+          39,
+          127,
+          46,
+          130
+        ]
+      ],
+      "blur": 0.22,
+      "component_min_area": 4,
+      "alphamax": 0.88,
+      "tolerance": 0.17,
+      "fill_holes": 0,
+      "advance_width": 1913,
+      "height": 1774.0137628201346,
+      "y_min": 8.986237179865368,
+      "bearings": [
+        65.83039661288892,
+        79.99969754253311
+      ],
+      "notes": "The spokes meet the rim and the two flags retain folds at the ends.",
+      "frame_threshold": 178,
       "multitone": {
-        "separation": "native-mask-bands",
         "thresholds": {
-          "primary": 135,
-          "secondary": 181,
-          "tertiary": 217
-        }
-      }
+          "primary": 67,
+          "secondary": 111,
+          "tertiary": 178
+        },
+        "separation": "native-mask-bands"
+      },
+      "monochrome_adaptive_threshold": {
+        "radius": 3,
+        "minimum": 119,
+        "maximum": 178,
+        "offset": 4
+      },
+      "post_trace_transform": [
+        1.019129126784647,
+        0,
+        0,
+        1.0020093910622903,
+        -10.604287895959487,
+        -4.039884903944426
+      ]
     },
     "": {
       "blur": 0.35,
@@ -1027,40 +1099,52 @@
       }
     },
     "": {
+      "file": "reference/cincinnati-1882-n0139.jp2",
       "box": [
-        0,
-        0,
-        133,
-        140
+        2028,
+        921,
+        2150,
+        1036
       ],
+      "threshold": 148,
       "rotation": 0,
       "erase": [],
-      "height": 1773.5986678778006,
-      "y_min": 24.43140356706028,
-      "center_vertical": false,
-      "bearings": [
-        75.1790127322346,
-        0
-      ],
-      "blur": 0.24,
-      "threshold": 175,
+      "blur": 0.2,
       "component_min_area": 4,
+      "alphamax": 0.93,
+      "tolerance": 0.21,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 198,
+      "advance_width": 1854,
+      "height": 1779.0132971930368,
+      "y_min": 18.9867028069633,
+      "bearings": [
+        70.50283129032266,
+        79.74550908938477
+      ],
+      "notes": "The narrow flared spout and arch of the handle are visible. Hatching follows the curve of the body.",
+      "frame_threshold": 186,
       "multitone": {
         "thresholds": {
-          "primary": 97,
-          "secondary": 151,
-          "tertiary": 198
+          "primary": 94,
+          "secondary": 133,
+          "tertiary": 186
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/newspaper-766-194.png",
-      "advance_width": 1854,
-      "ink_width": 1700.341567968712,
-      "center": false
+      "monochrome_adaptive_threshold": {
+        "radius": 3,
+        "minimum": 94,
+        "maximum": 186,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        0.8967587823213861,
+        0,
+        0,
+        0.8967587823213861,
+        -3.031388860031143,
+        92.30243379911394
+      ]
     },
     "": {
       "blur": 0.35,
@@ -1102,43 +1186,52 @@
       }
     },
     "": {
-      "blur": 0.35,
-      "fill_holes": 0,
-      "component_min_area": 2,
-      "tolerance": 0.15,
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
-      ],
+      "file": "reference/cincinnati-1882-n0152.jp2",
       "box": [
-        1132,
-        577,
-        1270,
-        705
+        676,
+        606,
+        824,
+        735
       ],
-      "rotation": 270,
-      "threshold": 124,
-      "monochrome_adaptive_threshold": {
-        "radius": 7,
-        "offset": 6,
-        "minimum": 110,
-        "maximum": 227
-      },
-      "file": "reference/lindsay-leaf-207.jp2",
-      "notes": "The engraved outlines and internal details differ from the closest existing designs.",
-      "frame_threshold": 216,
+      "threshold": 148,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.22,
+      "component_min_area": 4,
+      "alphamax": 0.88,
+      "tolerance": 0.17,
+      "fill_holes": 0,
+      "advance_width": 1928,
+      "height": 1503.047759352907,
+      "y_min": 159,
+      "bearings": [
+        68.732375131839,
+        73.3966809245212
+      ],
+      "notes": "The five points of the star are distinct and the surrounding rays extend to all four corners.",
+      "frame_threshold": 183,
       "multitone": {
-        "separation": "native-mask-bands",
         "thresholds": {
-          "primary": 159,
-          "secondary": 192,
-          "tertiary": 216
-        }
-      }
+          "primary": 88,
+          "secondary": 132,
+          "tertiary": 183
+        },
+        "separation": "native-mask-bands"
+      },
+      "monochrome_adaptive_threshold": {
+        "radius": 3,
+        "minimum": 116,
+        "maximum": 183,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        1.0194682620452753,
+        0,
+        0,
+        1.0092023370718786,
+        -5.780903443763464,
+        -14.582801976363157
+      ]
     },
     "": {
       "blur": 0.35,
@@ -1408,43 +1501,59 @@
       }
     },
     "": {
-      "blur": 0.35,
-      "fill_holes": 0,
-      "component_min_area": 2,
-      "tolerance": 0.15,
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
-      ],
+      "file": "reference/cincinnati-1882-n0139.jp2",
       "box": [
-        1576,
-        386,
-        1735,
-        642
+        378,
+        3064,
+        648,
+        3198
       ],
-      "rotation": 270,
-      "threshold": 124,
-      "monochrome_adaptive_threshold": {
-        "radius": 7,
-        "offset": 6,
-        "minimum": 110,
-        "maximum": 227
-      },
-      "file": "reference/lindsay-leaf-207.jp2",
-      "notes": "The engraved outlines and internal details differ from the closest existing designs.",
-      "frame_threshold": 214,
+      "threshold": 148,
+      "rotation": 0,
+      "erase": [
+        [
+          185,
+          34,
+          196,
+          43
+        ]
+      ],
+      "blur": 0.2,
+      "component_min_area": 4,
+      "alphamax": 0.93,
+      "tolerance": 0.21,
+      "fill_holes": 0,
+      "advance_width": 1928,
+      "height": 745.6501738119327,
+      "y_min": 527,
+      "bearings": [
+        59.87430504029302,
+        69
+      ],
+      "notes": "The windows and the line below the smoke pass continuously above the hull.",
+      "frame_threshold": 184,
       "multitone": {
-        "separation": "native-mask-bands",
         "thresholds": {
-          "primary": 148,
-          "secondary": 186,
-          "tertiary": 214
-        }
-      }
+          "primary": 84,
+          "secondary": 123,
+          "tertiary": 184
+        },
+        "separation": "native-mask-bands"
+      },
+      "monochrome_adaptive_threshold": {
+        "radius": 3,
+        "minimum": 98,
+        "maximum": 184,
+        "offset": 4
+      },
+      "post_trace_transform": [
+        1.0114992340762525,
+        0,
+        0,
+        1.0114992340762525,
+        83.93896201263021,
+        -9.094594060413897
+      ]
     },
     "": {
       "blur": 0.35,
@@ -1486,40 +1595,52 @@
       }
     },
     "": {
+      "file": "reference/cincinnati-1882-n0139.jp2",
       "box": [
-        0,
-        0,
-        186,
-        117
+        753,
+        2832,
+        939,
+        2967
       ],
+      "threshold": 148,
       "rotation": 0,
       "erase": [],
-      "height": 1230.5064904053222,
-      "y_min": 284.80098742906495,
-      "center_vertical": false,
-      "bearings": [
-        50.778960906636584,
-        0
-      ],
-      "blur": 0.24,
-      "threshold": 175,
+      "blur": 0.2,
       "component_min_area": 4,
+      "alphamax": 0.93,
+      "tolerance": 0.21,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 198,
+      "advance_width": 1928,
+      "height": 1230.5069870594643,
+      "y_min": 285.8732072587211,
+      "bearings": [
+        61.0735294117647,
+        70.99408284023662
+      ],
+      "notes": "The spokes, hopper, frame and the curved trough are separately legible.",
+      "frame_threshold": 186,
       "multitone": {
         "thresholds": {
-          "primary": 97,
-          "secondary": 151,
-          "tertiary": 198
+          "primary": 88,
+          "secondary": 127,
+          "tertiary": 186
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/newspaper-765-271.png",
-      "advance_width": 1928,
-      "ink_width": 1815.228023528106,
-      "center": false
+      "monochrome_adaptive_threshold": {
+        "radius": 4,
+        "minimum": 88,
+        "maximum": 186,
+        "offset": 4
+      },
+      "post_trace_transform": [
+        1.0323002787725402,
+        0,
+        0,
+        1.0041737076775565,
+        -16.348991496175927,
+        -5.836283893479845
+      ]
     },
     "": {
       "blur": 0.35,
@@ -1675,43 +1796,52 @@
       "center": false
     },
     "": {
-      "blur": 0.35,
-      "fill_holes": 0,
-      "component_min_area": 2,
-      "tolerance": 0.15,
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
-      ],
+      "file": "reference/cincinnati-1882-n0139.jp2",
       "box": [
-        2242,
-        1788,
-        2375,
-        2006
+        1165,
+        3298,
+        1407,
+        3442
       ],
-      "rotation": 270,
-      "threshold": 124,
-      "monochrome_adaptive_threshold": {
-        "radius": 7,
-        "offset": 6,
-        "minimum": 110,
-        "maximum": 227
-      },
-      "file": "reference/lindsay-leaf-207.jp2",
-      "notes": "The engraved outlines and internal details differ from the closest existing designs.",
-      "frame_threshold": 212,
+      "threshold": 148,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.2,
+      "component_min_area": 4,
+      "alphamax": 0.91,
+      "tolerance": 0.18,
+      "fill_holes": 0,
+      "advance_width": 1928,
+      "height": 944.1262911284801,
+      "y_min": 428.56120887151985,
+      "bearings": [
+        62.75,
+        64.18256907357181
+      ],
+      "notes": "Both runners and the narrow feet meet the sleigh body. The upholstery has distinct engraved marks.",
+      "frame_threshold": 186,
       "multitone": {
-        "separation": "native-mask-bands",
         "thresholds": {
-          "primary": 135,
-          "secondary": 178,
-          "tertiary": 212
-        }
-      }
+          "primary": 110,
+          "secondary": 148,
+          "tertiary": 186
+        },
+        "separation": "native-mask-bands"
+      },
+      "monochrome_adaptive_threshold": {
+        "radius": 3,
+        "minimum": 116,
+        "maximum": 186,
+        "offset": 5
+      },
+      "post_trace_transform": [
+        1.0185403952883965,
+        0,
+        0,
+        1.0185403952883965,
+        42.3764137215519,
+        -19.198480873936433
+      ]
     },
     "": {
       "blur": 0.35,
@@ -2338,43 +2468,52 @@
       "notes": "Tighten the lower crop edge above the paper blot. The narrow cuff, hand interior and full pointing finger remain visible."
     },
     "": {
-      "blur": 0.35,
-      "fill_holes": 0,
-      "component_min_area": 2,
-      "tolerance": 0.15,
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
-      ],
+      "file": "reference/cincinnati-1882-n0139.jp2",
       "box": [
-        3162,
-        386,
-        3408,
-        555
+        796,
+        2135,
+        990,
+        2265
       ],
-      "rotation": 270,
-      "threshold": 124,
-      "monochrome_adaptive_threshold": {
-        "radius": 7,
-        "offset": 6,
-        "minimum": 110,
-        "maximum": 227
-      },
-      "file": "reference/lindsay-leaf-207.jp2",
-      "notes": "The engraved outlines and internal details differ from the closest existing designs.",
-      "frame_threshold": 200,
+      "threshold": 148,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.2,
+      "component_min_area": 4,
+      "alphamax": 0.93,
+      "tolerance": 0.21,
+      "fill_holes": 0,
+      "advance_width": 1928,
+      "height": 1113.2580992953792,
+      "y_min": 349,
+      "bearings": [
+        76.2329779515771,
+        67.78077031357543
+      ],
+      "notes": "The folded flap and clasp remain separate from the surrounding crosshatching.",
+      "frame_threshold": 186,
       "multitone": {
-        "separation": "native-mask-bands",
         "thresholds": {
-          "primary": 167,
-          "secondary": 188,
-          "tertiary": 200
-        }
-      }
+          "primary": 109,
+          "secondary": 148,
+          "tertiary": 186
+        },
+        "separation": "native-mask-bands"
+      },
+      "monochrome_adaptive_threshold": {
+        "radius": 3,
+        "minimum": 109,
+        "maximum": 186,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        1.0413073804663964,
+        0,
+        0,
+        1.019411347632606,
+        -13.8184749313142,
+        -22.387102113057495
+      ]
     },
     "": {
       "blur": 0.35,
@@ -2502,43 +2641,59 @@
       }
     },
     "": {
-      "blur": 0.35,
-      "fill_holes": 0,
-      "component_min_area": 2,
-      "tolerance": 0.15,
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
-      ],
+      "file": "reference/cincinnati-1882-n0152.jp2",
       "box": [
-        2682,
-        1494,
-        2834,
-        1603
+        662,
+        374,
+        822,
+        510
       ],
-      "rotation": 270,
-      "threshold": 124,
-      "monochrome_adaptive_threshold": {
-        "radius": 7,
-        "offset": 6,
-        "minimum": 110,
-        "maximum": 227
-      },
-      "file": "reference/lindsay-leaf-207.jp2",
-      "notes": "The arm grips a plain angled hammer head and its shorter handle. Its elbow and coat sleeve differ from the larger Boston square-headed hammer and arm.",
-      "frame_threshold": 209,
+      "threshold": 148,
+      "rotation": 0,
+      "erase": [
+        [
+          0,
+          60,
+          18,
+          78
+        ]
+      ],
+      "blur": 0.22,
+      "component_min_area": 4,
+      "alphamax": 0.88,
+      "tolerance": 0.17,
+      "fill_holes": 0,
+      "advance_width": 1745,
+      "height": 1777.0244457991153,
+      "y_min": 17,
+      "bearings": [
+        84.73831159014857,
+        82
+      ],
+      "notes": "The knuckles and folds at the shoulder are separate from the bent arm.",
+      "frame_threshold": 181,
       "multitone": {
-        "separation": "native-mask-bands",
         "thresholds": {
-          "primary": 136,
-          "secondary": 177,
-          "tertiary": 209
-        }
-      }
+          "primary": 104,
+          "secondary": 148,
+          "tertiary": 181
+        },
+        "separation": "native-mask-bands"
+      },
+      "monochrome_adaptive_threshold": {
+        "radius": 3,
+        "minimum": 133,
+        "maximum": 181,
+        "offset": 5
+      },
+      "post_trace_transform": [
+        0.9931322011861213,
+        0,
+        0,
+        1.0169461313190622,
+        5.462356220363517,
+        -11.062525122123816
+      ]
     }
   }
 }

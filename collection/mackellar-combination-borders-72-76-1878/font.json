@@ -2,7 +2,7 @@
   "schema_version": 1,
   "kind": "icons",
   "id": "mackellar-combination-borders-72-76-1878",
-  "version": "1.000",
+  "version": "1.001",
   "name": "MacKellar Combination Borders 72-76 1878",
   "style": "Regular",
   "year": 1878,
@@ -13,7 +13,7 @@
   "copyright": "Copyright (c) 2026 Harold Lehmann",
   "description": "Night-ground rosettes, hatched geometric corners and engraved foliage from MacKellar combination border Series 72 to 76.",
   "observed": "Both early original impressions contain the numbered stock charts on pp. 647–650. The Series 72 letter tiles have a separate text inventory.",
-  "reconstructed": "The clearest native outlines preserve the engraved detail. The inventory cross-references related dimensions, reflections and prior stock.",
+  "reconstructed": "The inventory cross-references related sizes, reflected designs and repeated stock. In Series 76 the shading is taken from the separate impressions in the 1878, 1882 and 1885 books. The Cincinnati comparisons identify the selected sources by number.",
   "sources": [
     {
       "title": "MacKellar, Smiths & Jordan, 1878, p. 647, numbered combination borders.",
@@ -126,6 +126,22 @@
         2780,
         3802
       ]
+    },
+    {
+      "title": "Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n104",
+      "file": "reference/cincinnati-1882-n0104.jp2",
+      "url": "https://archive.org/details/fifteenthbookofs00cincrich/page/n104/mode/1up",
+      "rights_url": "https://archive.org/details/fifteenthbookofs00cincrich",
+      "rights": "United States edition published in Cincinnati in 1882. The original printing is in the public domain.",
+      "archive_leaf": 104,
+      "archive_member": "fifteenthbookofs00cincrich_jp2/fifteenthbookofs00cincrich_0104.jp2",
+      "sha256": "299e55e51a5491b93abe7096ae5129f25e5bec058c6318379f6e9be737889f26",
+      "pixels": [
+        2372,
+        3990
+      ],
+      "pdf_page": null,
+      "printed_page": 74
     }
   ],
   "icons": [
@@ -1845,17 +1861,24 @@
       "specimen_number": "Series 76, No. 1",
       "codepoint": "E060",
       "glyph": "uniE060",
-      "source_index": 7,
+      "source_index": 6,
       "pdf_page": null,
       "printed_page": null,
-      "source_label": "MacKellar, Smiths & Jordan, 1885, p. 650, Series 76 No. 1",
-      "source_location": "1885 specimen, printed p. 650, archive leaf n755",
+      "source_label": "MacKellar, Smiths & Jordan, 1878, p. 650, Series 76 No. 1",
+      "source_location": "MacKellar, Smiths & Jordan, 1878, printed p. 650, archive leaf n605",
       "tags": [
         "letterpress",
         "ornament",
         "border"
       ],
-      "recommended_min_px": 40
+      "recommended_min_px": 40,
+      "catalogue_location": {
+        "source_index": 7,
+        "printed_page": null,
+        "pdf_page": null,
+        "source_label": "MacKellar, Smiths & Jordan, 1885, p. 650, Series 76 No. 1",
+        "source_location": "1885 specimen, printed p. 650, archive leaf n755"
+      }
     },
     {
       "id": "mackellar-1878-border-76-no-2",
@@ -1863,53 +1886,74 @@
       "specimen_number": "Series 76, No. 2",
       "codepoint": "E061",
       "glyph": "uniE061",
-      "source_index": 7,
-      "pdf_page": null,
-      "printed_page": null,
-      "source_label": "MacKellar, Smiths & Jordan, 1885, p. 650, Series 76 No. 2",
-      "source_location": "1885 specimen, printed p. 650, archive leaf n755",
-      "tags": [
-        "letterpress",
-        "ornament",
-        "border"
-      ],
-      "recommended_min_px": 40
-    },
-    {
-      "id": "mackellar-1878-border-76-no-3",
-      "name": "Miniature leaf tile with a dark curled top",
-      "specimen_number": "Series 76, No. 3",
-      "codepoint": "E062",
-      "glyph": "uniE062",
       "source_index": 6,
       "pdf_page": null,
       "printed_page": null,
-      "source_label": "MacKellar, Smiths & Jordan, 1878, p. 650, Series 76 No. 3",
-      "source_location": "1878 specimen, printed p. 650, archive leaf n605",
+      "source_label": "MacKellar, Smiths & Jordan, 1878, p. 650, Series 76 No. 2",
+      "source_location": "MacKellar, Smiths & Jordan, 1878, printed p. 650, archive leaf n605",
       "tags": [
         "letterpress",
         "ornament",
         "border"
       ],
-      "recommended_min_px": 40
+      "recommended_min_px": 40,
+      "catalogue_location": {
+        "source_index": 7,
+        "printed_page": null,
+        "pdf_page": null,
+        "source_label": "MacKellar, Smiths & Jordan, 1885, p. 650, Series 76 No. 2",
+        "source_location": "1885 specimen, printed p. 650, archive leaf n755"
+      }
+    },
+    {
+      "id": "mackellar-1878-border-76-no-3",
+      "name": "Hatched square with two dots and a curved tip",
+      "specimen_number": "Series 76, No. 3",
+      "codepoint": "E062",
+      "glyph": "uniE062",
+      "source_index": 8,
+      "pdf_page": null,
+      "printed_page": null,
+      "source_label": "Combination Border, Series 46, No. 4",
+      "source_location": "Cincinnati Type Foundry, 1882, printed p. 74, archive leaf n104",
+      "tags": [
+        "letterpress",
+        "ornament",
+        "border"
+      ],
+      "recommended_min_px": 40,
+      "catalogue_location": {
+        "source_index": 6,
+        "printed_page": null,
+        "pdf_page": null,
+        "source_label": "MacKellar, Smiths & Jordan, 1878, p. 650, Series 76 No. 3",
+        "source_location": "1878 specimen, printed p. 650, archive leaf n605"
+      }
     },
     {
       "id": "mackellar-1878-border-76-no-4",
-      "name": "Tiny shaded spray with three engraved leaves",
+      "name": "Two dark drops among fine upright strokes",
       "specimen_number": "Series 76, No. 4",
       "codepoint": "E063",
       "glyph": "uniE063",
-      "source_index": 7,
+      "source_index": 6,
       "pdf_page": null,
       "printed_page": null,
-      "source_label": "MacKellar, Smiths & Jordan, 1885, p. 650, Series 76 No. 4",
-      "source_location": "1885 specimen, printed p. 650, archive leaf n755",
+      "source_label": "MacKellar, Smiths & Jordan, 1878, p. 650, Series 76 No. 4",
+      "source_location": "MacKellar, Smiths & Jordan, 1878, printed p. 650, archive leaf n605",
       "tags": [
         "letterpress",
         "ornament",
         "border"
       ],
-      "recommended_min_px": 40
+      "recommended_min_px": 40,
+      "catalogue_location": {
+        "source_index": 7,
+        "printed_page": null,
+        "pdf_page": null,
+        "source_label": "MacKellar, Smiths & Jordan, 1885, p. 650, Series 76 No. 4",
+        "source_location": "1885 specimen, printed p. 650, archive leaf n755"
+      }
     },
     {
       "id": "mackellar-1878-border-76-no-5",
@@ -1921,13 +1965,20 @@
       "pdf_page": null,
       "printed_page": null,
       "source_label": "MacKellar, Smiths & Jordan, 1878, p. 650, Series 76 No. 5",
-      "source_location": "1878 specimen, printed p. 650, archive leaf n605",
+      "source_location": "MacKellar, Smiths & Jordan, 1878, printed p. 650, archive leaf n605",
       "tags": [
         "letterpress",
         "ornament",
         "border"
       ],
-      "recommended_min_px": 40
+      "recommended_min_px": 40,
+      "catalogue_location": {
+        "source_index": 6,
+        "printed_page": null,
+        "pdf_page": null,
+        "source_label": "MacKellar, Smiths & Jordan, 1878, p. 650, Series 76 No. 5",
+        "source_location": "1878 specimen, printed p. 650, archive leaf n605"
+      }
     },
     {
       "id": "mackellar-1878-border-76-no-7",
@@ -1935,17 +1986,24 @@
       "specimen_number": "Series 76, No. 7",
       "codepoint": "E065",
       "glyph": "uniE065",
-      "source_index": 7,
+      "source_index": 6,
       "pdf_page": null,
       "printed_page": null,
-      "source_label": "MacKellar, Smiths & Jordan, 1885, p. 650, Series 76 No. 7",
-      "source_location": "1885 specimen, printed p. 650, archive leaf n755",
+      "source_label": "MacKellar, Smiths & Jordan, 1878, p. 650, Series 76 No. 7",
+      "source_location": "MacKellar, Smiths & Jordan, 1878, printed p. 650, archive leaf n605",
       "tags": [
         "letterpress",
         "ornament",
         "border"
       ],
-      "recommended_min_px": 40
+      "recommended_min_px": 40,
+      "catalogue_location": {
+        "source_index": 7,
+        "printed_page": null,
+        "pdf_page": null,
+        "source_label": "MacKellar, Smiths & Jordan, 1885, p. 650, Series 76 No. 7",
+        "source_location": "1885 specimen, printed p. 650, archive leaf n755"
+      }
     },
     {
       "id": "mackellar-1878-border-76-no-9",
@@ -1953,17 +2011,24 @@
       "specimen_number": "Series 76, No. 9",
       "codepoint": "E066",
       "glyph": "uniE066",
-      "source_index": 7,
+      "source_index": 6,
       "pdf_page": null,
       "printed_page": null,
-      "source_label": "MacKellar, Smiths & Jordan, 1885, p. 650, Series 76 No. 9",
-      "source_location": "1885 specimen, printed p. 650, archive leaf n755",
+      "source_label": "MacKellar, Smiths & Jordan, 1878, p. 650, Series 76 No. 9",
+      "source_location": "MacKellar, Smiths & Jordan, 1878, printed p. 650, archive leaf n605",
       "tags": [
         "letterpress",
         "ornament",
         "border"
       ],
-      "recommended_min_px": 40
+      "recommended_min_px": 40,
+      "catalogue_location": {
+        "source_index": 7,
+        "printed_page": null,
+        "pdf_page": null,
+        "source_label": "MacKellar, Smiths & Jordan, 1885, p. 650, Series 76 No. 9",
+        "source_location": "1885 specimen, printed p. 650, archive leaf n755"
+      }
     },
     {
       "id": "mackellar-1878-border-76-no-10",
@@ -1975,13 +2040,20 @@
       "pdf_page": null,
       "printed_page": null,
       "source_label": "MacKellar, Smiths & Jordan, 1878, p. 650, Series 76 No. 10",
-      "source_location": "1878 specimen, printed p. 650, archive leaf n605",
+      "source_location": "MacKellar, Smiths & Jordan, 1878, printed p. 650, archive leaf n605",
       "tags": [
         "letterpress",
         "ornament",
         "border"
       ],
-      "recommended_min_px": 40
+      "recommended_min_px": 40,
+      "catalogue_location": {
+        "source_index": 6,
+        "printed_page": null,
+        "pdf_page": null,
+        "source_label": "MacKellar, Smiths & Jordan, 1878, p. 650, Series 76 No. 10",
+        "source_location": "1878 specimen, printed p. 650, archive leaf n605"
+      }
     },
     {
       "id": "mackellar-1878-border-76-no-12",
@@ -1989,17 +2061,24 @@
       "specimen_number": "Series 76, No. 12",
       "codepoint": "E068",
       "glyph": "uniE068",
-      "source_index": 7,
+      "source_index": 6,
       "pdf_page": null,
       "printed_page": null,
-      "source_label": "MacKellar, Smiths & Jordan, 1885, p. 650, Series 76 No. 12",
-      "source_location": "1885 specimen, printed p. 650, archive leaf n755",
+      "source_label": "MacKellar, Smiths & Jordan, 1878, p. 650, Series 76 No. 12",
+      "source_location": "MacKellar, Smiths & Jordan, 1878, printed p. 650, archive leaf n605",
       "tags": [
         "letterpress",
         "ornament",
         "border"
       ],
-      "recommended_min_px": 40
+      "recommended_min_px": 40,
+      "catalogue_location": {
+        "source_index": 7,
+        "printed_page": null,
+        "pdf_page": null,
+        "source_label": "MacKellar, Smiths & Jordan, 1885, p. 650, Series 76 No. 12",
+        "source_location": "1885 specimen, printed p. 650, archive leaf n755"
+      }
     },
     {
       "id": "mackellar-1878-border-76-no-14",
@@ -2007,17 +2086,24 @@
       "specimen_number": "Series 76, No. 14",
       "codepoint": "E069",
       "glyph": "uniE069",
-      "source_index": 7,
+      "source_index": 8,
       "pdf_page": null,
       "printed_page": null,
-      "source_label": "MacKellar, Smiths & Jordan, 1885, p. 650, Series 76 No. 14",
-      "source_location": "1885 specimen, printed p. 650, archive leaf n755",
+      "source_label": "Combination Border, Series 46, No. 12",
+      "source_location": "Cincinnati Type Foundry, 1882, printed p. 74, archive leaf n104",
       "tags": [
         "letterpress",
         "ornament",
         "border"
       ],
-      "recommended_min_px": 40
+      "recommended_min_px": 40,
+      "catalogue_location": {
+        "source_index": 7,
+        "printed_page": null,
+        "pdf_page": null,
+        "source_label": "MacKellar, Smiths & Jordan, 1885, p. 650, Series 76 No. 14",
+        "source_location": "1885 specimen, printed p. 650, archive leaf n755"
+      }
     },
     {
       "id": "mackellar-1878-border-76-no-15",
@@ -2025,17 +2111,24 @@
       "specimen_number": "Series 76, No. 15",
       "codepoint": "E06A",
       "glyph": "uniE06A",
-      "source_index": 7,
+      "source_index": 6,
       "pdf_page": null,
       "printed_page": null,
-      "source_label": "MacKellar, Smiths & Jordan, 1885, p. 650, Series 76 No. 15",
-      "source_location": "1885 specimen, printed p. 650, archive leaf n755",
+      "source_label": "MacKellar, Smiths & Jordan, 1878, p. 650, Series 76 No. 15",
+      "source_location": "MacKellar, Smiths & Jordan, 1878, printed p. 650, archive leaf n605",
       "tags": [
         "letterpress",
         "ornament",
         "border"
       ],
-      "recommended_min_px": 40
+      "recommended_min_px": 40,
+      "catalogue_location": {
+        "source_index": 7,
+        "printed_page": null,
+        "pdf_page": null,
+        "source_label": "MacKellar, Smiths & Jordan, 1885, p. 650, Series 76 No. 15",
+        "source_location": "1885 specimen, printed p. 650, archive leaf n755"
+      }
     },
     {
       "id": "mackellar-1878-border-76-no-17",
@@ -2043,17 +2136,24 @@
       "specimen_number": "Series 76, No. 17",
       "codepoint": "E06B",
       "glyph": "uniE06B",
-      "source_index": 7,
+      "source_index": 6,
       "pdf_page": null,
       "printed_page": null,
-      "source_label": "MacKellar, Smiths & Jordan, 1885, p. 650, Series 76 No. 17",
-      "source_location": "1885 specimen, printed p. 650, archive leaf n755",
+      "source_label": "MacKellar, Smiths & Jordan, 1878, p. 650, Series 76 No. 17",
+      "source_location": "MacKellar, Smiths & Jordan, 1878, printed p. 650, archive leaf n605",
       "tags": [
         "letterpress",
         "ornament",
         "border"
       ],
-      "recommended_min_px": 40
+      "recommended_min_px": 40,
+      "catalogue_location": {
+        "source_index": 7,
+        "printed_page": null,
+        "pdf_page": null,
+        "source_label": "MacKellar, Smiths & Jordan, 1885, p. 650, Series 76 No. 17",
+        "source_location": "1885 specimen, printed p. 650, archive leaf n755"
+      }
     },
     {
       "id": "mackellar-1878-border-76-no-18",
@@ -2061,35 +2161,49 @@
       "specimen_number": "Series 76, No. 18",
       "codepoint": "E06C",
       "glyph": "uniE06C",
-      "source_index": 7,
-      "pdf_page": null,
-      "printed_page": null,
-      "source_label": "MacKellar, Smiths & Jordan, 1885, p. 650, Series 76 No. 18",
-      "source_location": "1885 specimen, printed p. 650, archive leaf n755",
-      "tags": [
-        "letterpress",
-        "ornament",
-        "border"
-      ],
-      "recommended_min_px": 40
-    },
-    {
-      "id": "mackellar-1878-border-76-no-19",
-      "name": "Diagonal curled leaf and shaded stand-alone spray",
-      "specimen_number": "Series 76, No. 19",
-      "codepoint": "E06D",
-      "glyph": "uniE06D",
       "source_index": 6,
       "pdf_page": null,
       "printed_page": null,
-      "source_label": "MacKellar, Smiths & Jordan, 1878, p. 650, Series 76 No. 19",
-      "source_location": "1878 specimen, printed p. 650, archive leaf n605",
+      "source_label": "MacKellar, Smiths & Jordan, 1878, p. 650, Series 76 No. 18",
+      "source_location": "MacKellar, Smiths & Jordan, 1878, printed p. 650, archive leaf n605",
       "tags": [
         "letterpress",
         "ornament",
         "border"
       ],
-      "recommended_min_px": 40
+      "recommended_min_px": 40,
+      "catalogue_location": {
+        "source_index": 7,
+        "printed_page": null,
+        "pdf_page": null,
+        "source_label": "MacKellar, Smiths & Jordan, 1885, p. 650, Series 76 No. 18",
+        "source_location": "1885 specimen, printed p. 650, archive leaf n755"
+      }
+    },
+    {
+      "id": "mackellar-1878-border-76-no-19",
+      "name": "Hatched leaf above a scalloped curl",
+      "specimen_number": "Series 76, No. 19",
+      "codepoint": "E06D",
+      "glyph": "uniE06D",
+      "source_index": 8,
+      "pdf_page": null,
+      "printed_page": null,
+      "source_label": "Combination Border, Series 46, No. 17",
+      "source_location": "Cincinnati Type Foundry, 1882, printed p. 74, archive leaf n104",
+      "tags": [
+        "letterpress",
+        "ornament",
+        "border"
+      ],
+      "recommended_min_px": 40,
+      "catalogue_location": {
+        "source_index": 6,
+        "printed_page": null,
+        "pdf_page": null,
+        "source_label": "MacKellar, Smiths & Jordan, 1878, p. 650, Series 76 No. 19",
+        "source_location": "1878 specimen, printed p. 650, archive leaf n605"
+      }
     },
     {
       "id": "mackellar-1878-border-76-no-20",
@@ -2112,5 +2226,6 @@
   ],
   "sample_text": "                                                                                                             ",
   "compact_svg_paths": true,
-  "font_export_glyphs": "encoded"
+  "font_export_glyphs": "encoded",
+  "proof_specimen_labels": true
 }

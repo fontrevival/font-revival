@@ -288,51 +288,90 @@
       }
     },
     "": {
-      "file": "reference/mackellar-1878-p874-n789.jp2",
+      "file": "reference/cincinnati-1882-n0160.jp2",
       "box": [
-        1260,
-        2556,
-        2088,
-        3846
+        1334,
+        1130,
+        2337,
+        2605
       ],
+      "threshold": 215,
       "rotation": 0,
-      "threshold": 193,
-      "component_min_area": 4,
       "erase": [
         [
           0,
           0,
-          36,
-          318
+          284,
+          190
         ],
         [
-          738,
+          379,
           0,
-          828,
-          336
+          701,
+          6
+        ],
+        [
+          0,
+          1112,
+          8,
+          1132
+        ],
+        [
+          154,
+          1465,
+          163,
+          1474
+        ],
+        [
+          490,
+          1346,
+          500,
+          1364
+        ],
+        [
+          974,
+          908,
+          983,
+          915
         ]
       ],
+      "blur": 0.26,
+      "component_min_area": 9,
+      "alphamax": 0.91,
+      "tolerance": 0.21,
       "fill_holes": 0,
-      "blur": 0.08,
-      "alphamax": 0.87,
-      "tolerance": 0.18,
-      "height": 1395,
-      "max_ink_dimension": 1710,
-      "y_min": 151,
+      "advance_width": 1055,
+      "height": 1382.7846096908265,
+      "y_min": 152,
       "bearings": [
-        65,
-        65
+        65.58578643762691,
+        65.72745751406262
       ],
-      "paper_normalization_radius": 9,
-      "frame_threshold": 223,
+      "notes": "A high stand with branching scrolls supports a top hat, peaked caps and hats with broad brims. Walking sticks and umbrellas lean on the lower arms. The engraved shadow and the feet on the floor survive together.",
+      "frame_threshold": 201,
       "multitone": {
-        "separation": "native-mask-bands",
         "thresholds": {
-          "primary": 160,
-          "secondary": 193,
-          "tertiary": 223
-        }
-      }
+          "primary": 70,
+          "secondary": 139,
+          "tertiary": 201
+        },
+        "separation": "native-mask-bands"
+      },
+      "monochrome_adaptive_threshold": {
+        "minimum": 88,
+        "maximum": 198,
+        "radius": 3.2,
+        "offset": 7
+      },
+      "paper_normalization_radius": 8,
+      "post_trace_transform": [
+        1.0019809985721555,
+        0,
+        0,
+        1.0019809985721555,
+        0.3441810226097459,
+        -0.9084355985385173
+      ]
     },
     "": {
       "file": "reference/mackellar-1878-p874-n789.jp2",

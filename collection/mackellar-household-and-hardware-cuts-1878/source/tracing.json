@@ -502,38 +502,95 @@
       }
     },
     "": {
-      "file": "reference/mackellar-1878-p871-n783.jp2",
+      "file": "reference/cincinnati-1882-n0165.jp2",
       "box": [
-        2310,
-        2640,
-        3024,
-        3024
+        1425,
+        177,
+        2190,
+        559
       ],
+      "threshold": 148,
       "rotation": 0,
-      "threshold": 193,
-      "component_min_area": 4,
-      "erase": [],
-      "fill_holes": 0,
-      "blur": 0.08,
-      "alphamax": 0.87,
-      "tolerance": 0.18,
-      "height": 1395,
-      "max_ink_dimension": 1710,
-      "y_min": 151,
-      "bearings": [
-        65,
-        65
+      "erase": [
+        [
+          13,
+          222,
+          16,
+          223
+        ],
+        [
+          17,
+          214,
+          20,
+          214
+        ],
+        [
+          17,
+          215,
+          21,
+          215
+        ],
+        [
+          18,
+          216,
+          24,
+          216
+        ],
+        [
+          23,
+          217,
+          28,
+          217
+        ],
+        [
+          25,
+          218,
+          31,
+          218
+        ],
+        [
+          30,
+          219,
+          31,
+          219
+        ]
       ],
-      "paper_normalization_radius": 9,
-      "frame_threshold": 223,
+      "blur": 0.2,
+      "component_min_area": 2,
+      "alphamax": 0.9,
+      "tolerance": 0.19,
+      "fill_holes": 0,
+      "advance_width": 1840,
+      "height": 825.0784819070726,
+      "y_min": 150.96889318948294,
+      "bearings": [
+        68,
+        67.3599999999999
+      ],
+      "notes": "The shading of the mirror is distinct from its rim. The surrounding implements have separate outlines.",
+      "frame_threshold": 180,
       "multitone": {
-        "separation": "native-mask-bands",
         "thresholds": {
-          "primary": 160,
-          "secondary": 193,
-          "tertiary": 223
-        }
-      }
+          "primary": 100,
+          "secondary": 144,
+          "tertiary": 180
+        },
+        "separation": "native-mask-bands"
+      },
+      "monochrome_adaptive_threshold": {
+        "minimum": 117,
+        "maximum": 180,
+        "radius": 3,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        1.0157613306528792,
+        0,
+        0,
+        1.0037308280008188,
+        -0.8792833199270262,
+        -1.5864513762419392
+      ]
     },
     "": {
       "file": "reference/mackellar-1878-p871-n783.jp2",
