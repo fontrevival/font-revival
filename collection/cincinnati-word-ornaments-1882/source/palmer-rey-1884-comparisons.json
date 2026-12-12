@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "cincinnati-1882-n79-eastlake-scroll",
+      "codepoint": "E004",
+      "glyph": "uniE004",
+      "previous_primary": {
+        "source_index": 4,
+        "printed_page": null,
+        "pdf_page": null,
+        "source_label": "Eastlake, PEARS",
+        "source_location": "Cincinnati Type Foundry, 1882, archive leaf n79, printed p. 49"
+      },
+      "previous_recipe": {
+        "file": "reference/cincinnati-1882-n0079.jp2",
+        "box": [
+          715,
+          3263,
+          761,
+          3381
+        ],
+        "rotation": 0,
+        "erase": [],
+        "threshold": 157,
+        "blur": 0.38,
+        "component_min_area": 9,
+        "fill_holes": 0,
+        "alphamax": 0.97,
+        "tolerance": 0.19,
+        "height": 1640,
+        "y_min": 80,
+        "center_vertical": true,
+        "max_ink_dimension": 2680,
+        "bearings": [
+          80,
+          80
+        ],
+        "monochrome_threshold_regions": [
+          {
+            "threshold": 166,
+            "points_fraction": [
+              [
+                0.41304347826086957,
+                0.5847457627118644
+              ],
+              [
+                0.5434782608695652,
+                0.5847457627118644
+              ],
+              [
+                0.5434782608695652,
+                0.9491525423728814
+              ],
+              [
+                0.41304347826086957,
+                0.9491525423728814
+              ]
+            ]
+          }
+        ]
+      },
+      "source_index": 7,
+      "native_box": [
+        3951,
+        1909,
+        4101,
+        1960
+      ],
+      "advance_width": 705,
+      "original_bounds": [
+        79.92567797591911,
+        80,
+        625.0048678470463,
+        1720
+      ],
+      "revised_bounds": [
+        98.46790780989724,
+        80.00216920201933,
+        606.4696765734554,
+        1720.0001904506207
+      ],
+      "observation": "The lower pair of curls and the upper pair meet at a narrow stem on either side of a round central bead. The larger San Francisco printing shows both joins.",
+      "rotation": 270,
+      "edition": 1884,
+      "archive_leaf": 119,
+      "pdf_page": 119,
+      "comparison_impressions": [
+        {
+          "native_box": [
+            733,
+            1489,
+            880,
+            1538
+          ],
+          "rotation": 90,
+          "edition": 1887,
+          "archive_leaf": 124,
+          "pdf_page": 124,
+          "printed_page": 114,
+          "source_index": 8
+        }
+      ],
+      "source_label": "Eastlake, Two-Line Great Primer, centre of final line",
+      "additional_turn": 0,
+      "original_label": "Eastlake, PEARS",
+      "axes": {
+        "method": "Fit the centre of darkness in the upright crop, measuring the two tapered tips. Weight pixels by their difference below level 163 in rows 5 to 34 and 106 to 134 inclusive, counting from zero. Fit horizontal position against row.",
+        "slope": -0.009794049170567268,
+        "degrees": 0.561
+      },
+      "correction_degrees": 0.561,
+      "correction_order": "before proportional fitting"
+    },
+    {
+      "id": "cincinnati-1882-n79-normanesque-cross",
+      "codepoint": "E00A",
+      "glyph": "uniE00A",
+      "previous_primary": {
+        "source_index": 4,
+        "printed_page": null,
+        "pdf_page": null,
+        "source_label": "Normanesque No. 2, POEMS OF EUROPE",
+        "source_location": "Cincinnati Type Foundry, 1882, archive leaf n79, printed p. 49"
+      },
+      "previous_recipe": {
+        "file": "reference/cincinnati-1882-n0079.jp2",
+        "box": [
+          1470,
+          2750,
+          1509,
+          2819
+        ],
+        "rotation": 0,
+        "erase": [],
+        "threshold": 155,
+        "blur": 0.58,
+        "component_min_area": 5,
+        "fill_holes": 0,
+        "alphamax": 1.12,
+        "tolerance": 0.23,
+        "height": 1640,
+        "y_min": 80,
+        "center_vertical": true,
+        "max_ink_dimension": 2680,
+        "bearings": [
+          80,
+          80
+        ]
+      },
+      "source_index": 9,
+      "native_box": [
+        2342,
+        2082,
+        2492,
+        2173
+      ],
+      "advance_width": 977,
+      "original_bounds": [
+        80.17016304848275,
+        80,
+        896.6502570471151,
+        1719.8714290116893
+      ],
+      "revised_bounds": [
+        80.16396590111404,
+        228.20459575847573,
+        896.6407430712475,
+        1571.6591497119837
+      ],
+      "observation": "Double branches spread from the four arms. The open diamond lies between the four dots.",
+      "rotation": 90,
+      "edition": 1884,
+      "archive_leaf": 124,
+      "pdf_page": 124,
+      "comparison_impressions": [
+        {
+          "native_box": [
+            3707,
+            2171,
+            3780,
+            2218
+          ],
+          "rotation": 90,
+          "edition": 1884,
+          "archive_leaf": 124,
+          "pdf_page": 124,
+          "source_index": 9
+        }
+      ],
+      "source_label": "Normanesque, Double Great Primer, CAN TELS",
+      "additional_turn": 0,
+      "original_label": "Normanesque No. 2, POEMS OF EUROPE",
+      "axes": {
+        "method": "Fit the centre of the upper and lower shanks by row, weighting pixels by the difference below 163 in columns 37 to 53 of rows 18 to 48 and 98 to 135 inclusive in the upright crop, indexed from zero.",
+        "slope": -0.003291743796652677,
+        "degrees": 0.189
+      },
+      "correction_degrees": 0.189,
+      "correction_order": "before proportional fitting"
+    }
+  ]
+}

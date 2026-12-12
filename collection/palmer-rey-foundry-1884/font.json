@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "id": "palmer-rey-foundry-1884",
+  "kind": "icons",
+  "name": "Palmer and Rey Foundry 1884",
+  "style": "Regular",
+  "version": "1.000",
+  "year": 1884,
+  "postscript_name": "PalmerandReyFoundry1884-Regular",
+  "foundry": "Palmer & Rey",
+  "designer": "D. Van Vleck",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "description": "D. Van Vleck’s engraved street view of Palmer & Rey’s San Francisco offices. A pair of horses draws a delivery wagon past the cast-iron arcade.",
+  "observed": "Window shading, reflections and letters cut into dark signs identify the glazing and the different businesses in the building. The engraver signed the pavement at the lower right.",
+  "reconstructed": "Small marks in the surrounding paper are excluded. The perspective view, lettering and signature follow the original engraving. The plate is intended for large display.",
+  "sources": [
+    {
+      "title": "Palmer & Rey, New Specimen Book, 1884, archive leaf n6",
+      "file": "reference/palmer-rey-1884-n0006.jp2",
+      "url": "https://archive.org/details/newspecimenbook00palmrich/page/n6/mode/1up",
+      "rights_url": "https://archive.org/details/newspecimenbook00palmrich",
+      "rights": "Printed in San Francisco in 1884. The original printing is in the public domain in the United States.",
+      "archive_leaf": 6,
+      "archive_member": "newspecimenbook00palmrich_raw_jp2/newspecimenbook00palmrich_raw_0006.jp2",
+      "sha256": "1dba21c041f7370ff0c1161577ed72866dde4dd5413f7baa7c7e0228aaed6c04",
+      "pixels": [
+        5010,
+        3336
+      ],
+      "pdf_page": 6
+    },
+    {
+      "title": "Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n10",
+      "file": "reference/palmer-rey-1887-n0010.jp2",
+      "url": "https://archive.org/details/thirdrevisedspec00palmrich/page/n10/mode/1up",
+      "rights_url": "https://archive.org/details/thirdrevisedspec00palmrich",
+      "rights": "Printed in San Francisco in 1887. The original printing is in the public domain in the United States.",
+      "archive_leaf": 10,
+      "archive_member": "thirdrevisedspec00palmrich_raw_jp2/thirdrevisedspec00palmrich_raw_0010.jp2",
+      "sha256": "48ddcaac7ce940918996a825fbe1be4db5e1a69d362e1ef811ed59e6a1c9f9e0",
+      "pixels": [
+        5010,
+        3336
+      ],
+      "pdf_page": 10
+    },
+    {
+      "title": "Palmer & Rey, Fifth Revised Specimen Book, 1892, frontispiece, PDF page 10",
+      "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/palmer-rey/palmer-rey-1892-google-stanford--Specimen_Book_and_Price_List_of_Printing--also-illus-equipment-ads.pdf#page=10",
+      "rights_url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/palmer-rey/palmer-rey-1892-google-stanford--Specimen_Book_and_Price_List_of_Printing--also-illus-equipment-ads.pdf",
+      "rights": "Published in the United States in 1892. Public domain.",
+      "pdf_page": 10
+    }
+  ],
+  "icons": [
+    {
+      "id": "palmer-rey-1884-n6-premises",
+      "name": "Palmer & Rey’s premises with two horse-drawn wagons",
+      "specimen_number": "Frontispiece, 405 and 407 Palmer & Rey",
+      "source_label": "Frontispiece, 405 and 407 Palmer & Rey",
+      "tags": [
+        "type foundry",
+        "printing",
+        "building",
+        "San Francisco",
+        "wagon",
+        "horses",
+        "windows",
+        "arcade"
+      ],
+      "codepoint": "E000",
+      "glyph": "uniE000",
+      "source_index": 1,
+      "printed_page": null,
+      "pdf_page": 10,
+      "recommended_min_px": 320,
+      "credit": "D. Van Vleck, San Francisco",
+      "catalogue_location": {
+        "source_index": 0,
+        "archive_leaf": 6,
+        "pdf_page": 6,
+        "printed_page": null,
+        "source_label": "Frontispiece, 405 and 407 Palmer & Rey"
+      },
+      "source_location": "Palmer & Rey, 1887, archive leaf n10, PDF page 10",
+      "multitone_layers": [
+        {
+          "glyph": "uniE000.primary",
+          "role": "primary",
+          "opacity": 1
+        },
+        {
+          "glyph": "uniE000.secondary",
+          "role": "secondary",
+          "opacity": 0.55
+        },
+        {
+          "glyph": "uniE000.tertiary",
+          "role": "tertiary",
+          "opacity": 0.25
+        }
+      ]
+    }
+  ],
+  "sample_text": "",
+  "font_export_glyphs": "encoded",
+  "cff_charstring_chunk_bytes": 48000,
+  "compact_svg_paths": true,
+  "sprite_max_bytes": 8000000,
+  "web_bundle_max_bytes": 95000000,
+  "proof_source_image": {
+    "max_pixels": 800,
+    "jpeg_quality": 91
+  },
+  "proof_tone_image": {
+    "max_pixels": 490,
+    "jpeg_quality": 91
+  },
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Potrace 1.16",
+      "FontTools",
+      "Pillow"
+    ],
+    "notes": "The inventory identifies each original colour scan by archive member and checksum. Crops use native pixel coordinates before the quarter turn that sets the leaf upright. PDF pages count from the first scan, including the cover."
+  },
+  "proof_specimen_labels": true,
+  "otf_uses_truetype_approximations": true
+}
