@@ -4194,42 +4194,53 @@
       }
     },
     "": {
-      "file": "reference/crops/caslon-1841-p369-cut-101.png",
+      "file": "reference/cincinnati-1882-n0157.jp2",
       "box": [
-        0,
-        0,
-        513,
-        406
+        167,
+        187,
+        626,
+        529
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "threshold": 215,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.24,
+      "component_min_area": 7,
+      "alphamax": 0.91,
+      "tolerance": 0.21,
+      "fill_holes": 0,
+      "advance_width": 1928,
+      "height": 1366.520790663634,
+      "y_min": 218.75,
       "bearings": [
-        64,
+        64.41392451955943,
         64
       ],
-      "threshold": 150,
-      "blur": 0.2,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Observed historical ornament; uniform scaling, recorded cleanup and measured straightening; any quadrilateral rectification is recorded with the source crop. Recorded monochrome-only thresholds preserve faint engraving; frame and tonal layers use native pixels.",
-      "frame_threshold": 210,
+      "notes": "The openwork of the basket and the engraved lines in the two round fruits remain clear.",
+      "frame_threshold": 200,
       "multitone": {
         "thresholds": {
-          "primary": 85,
-          "secondary": 150,
-          "tertiary": 210
+          "primary": 78,
+          "secondary": 142,
+          "tertiary": 200
         },
         "separation": "native-mask-bands"
       },
       "monochrome_adaptive_threshold": {
-        "radius": 6,
-        "offset": 3,
-        "minimum": 75,
-        "maximum": 215
-      }
+        "minimum": 98,
+        "maximum": 200,
+        "radius": 3.1,
+        "offset": 7
+      },
+      "paper_normalization_radius": 7,
+      "post_trace_transform": [
+        0.9770020485988484,
+        0,
+        0,
+        0.9770020485988484,
+        -5.561047471574284,
+        20.32201002801014
+      ]
     },
     "": {
       "file": "reference/crops/caslon-1841-p370-cut-102.png",

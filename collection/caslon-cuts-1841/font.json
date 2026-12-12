@@ -4,7 +4,7 @@
   "kind": "icons",
   "name": "Caslon Cuts 1841",
   "style": "Regular",
-  "version": "1.002",
+  "version": "1.003",
   "postscript_name": "CaslonCuts1841-Regular",
   "year": 1841,
   "designer": "Individual engravers unidentified in the specimen",
@@ -290,7 +290,7 @@
       "rights_url": "https://archive.org/details/bub_gb_LVsJAAAAQAAJ"
     },
     {
-      "title": "ATF Collective Specimen Book, printed p. 787, part 32 PDF page 19",
+      "title": "American Type Founders Company Collective Specimen Book, printed p. 787, part 32 PDF page 19",
       "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-32-cuts-publicdomain.pdf#page=19",
       "rights_url": "https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html",
       "rights": "Original United States plate published in 1895/6, public domain. CircuitousRoot scan from the Garland facsimile. The original historical page is retained.",
@@ -360,6 +360,22 @@
         2780,
         3802
       ]
+    },
+    {
+      "title": "Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n157",
+      "file": "reference/cincinnati-1882-n0157.jp2",
+      "url": "https://archive.org/details/fifteenthbookofs00cincrich/page/n157/mode/1up",
+      "rights_url": "https://archive.org/details/fifteenthbookofs00cincrich",
+      "rights": "United States edition published in Cincinnati in 1882. The original printing is in the public domain.",
+      "archive_leaf": 157,
+      "archive_member": "fifteenthbookofs00cincrich_jp2/fifteenthbookofs00cincrich_0157.jp2",
+      "sha256": "a1f7a90172419023f1f99aba849d1cf9987271b164ecb4626d0260e7af81076b",
+      "pixels": [
+        2372,
+        3990
+      ],
+      "pdf_page": null,
+      "printed_page": 123
     }
   ],
   "icons": [
@@ -4090,9 +4106,9 @@
       "id": "caslon-1841-p369-cut-101",
       "name": "Basket of fruit and flowers",
       "specimen_number": "Cast Ornaments No. 101",
-      "pdf_page": 370,
+      "pdf_page": null,
       "printed_page": null,
-      "source_index": 23,
+      "source_index": 44,
       "tags": [
         "basket",
         "fruit",
@@ -4117,7 +4133,14 @@
           "role": "tertiary",
           "opacity": 0.25
         }
-      ]
+      ],
+      "catalogue_location": {
+        "source_index": 23,
+        "printed_page": null,
+        "pdf_page": 370
+      },
+      "source_label": "No. 618",
+      "source_location": "Cincinnati Type Foundry, 1882, printed p. 123, archive leaf n157"
     },
     {
       "id": "caslon-1841-p370-cut-102",
@@ -6934,5 +6957,6 @@
   "proof_tone_image": {
     "max_pixels": 448,
     "jpeg_quality": 92
-  }
+  },
+  "proof_specimen_labels": true
 }

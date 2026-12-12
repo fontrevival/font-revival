@@ -10,6 +10,10 @@ Native JP2 leaves preserve the original context. `crops.json` records native rec
 
 The densest engravings retain their complete fitted curves through default OpenType `ccmp` shaping. `font-parts.json` fingerprints each canonical outline and lists its registered pieces in `font-parts/`. Each piece fits CFF and TrueType renderer limits; only the last advances. Stable character codes and original spacing are retained. The actual released fonts are compared with the canonical outlines, including fine hatching and inscriptions. Applications without shaping use the binary compatibility drawings in `truetype-glyphs/`; these lose fine detail and should be replaced by the SVG for large artwork. Other recorded font approximations retain the prior display-size review. SVG and tonal artwork preserve the full canonical paths. See the [icon workflow](../../../docs/ICONS.md) for preparation and format checks.
 
-The ATF impressions retain the earlier cast proportions and advance widths. The revision record preserves both native sources, traced frame measurements and the replaced recipes.
+The American Type Founders Company impressions retain the earlier cast proportions and advance widths. The revision record preserves both native sources, traced frame measurements and the replaced recipes.
 
 The newspaper-impressions register records paired Philadelphia impressions, native rectangles and registration matrices. The two photographed leaves preserve different densities of ink. Each source crop keeps the separate engraved strokes within the existing advance.
+
+## Cincinnati impressions of 1882
+
+Separate the fruit, outer foliage and the interlaced strips in the basket. No. 618 in the Cincinnati Type Foundry specimen of 1882, printed page 123, matches the two round fruits, the stems and the open diamonds in the basket. The revised outlines retain the original advances and character assignments. The records in `cincinnati-impressions.json` preserve the earlier recipes, catalogue numbers, source locations, native crops and observations for each comparison.

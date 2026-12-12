@@ -3,16 +3,16 @@
   "id": "eastlake-1879",
   "name": "Eastlake 1879",
   "style": "Regular",
-  "version": "1.000",
+  "version": "1.001",
   "postscript_name": "Eastlake1879-Regular",
   "year": 1879,
   "designer": "Attributed to William W. Jackson",
-  "foundry": "MacKellar, Smiths & Jordan, Philadelphia. Also shown by John Ryan Foundry and American Type Founders.",
+  "foundry": "MacKellar, Smiths & Jordan, Philadelphia. Also shown by Palmer & Rey, John Ryan Foundry and American Type Founders Company.",
   "description": "Narrow decorated capitals with hairline strokes, angular terminals and diamond details.",
   "license": "MIT OR OFL-1.1",
   "copyright": "Copyright (c) 2026 Harold Lehmann",
   "sample_text": "PERFUMED ZEPHYRS",
-  "observed": "All twenty-six capitals and ten figures. The Collective Specimen supplies Z, the Pacific Coast Blue Book supplies J and K, and the Ryan specimen supplies Q.",
+  "observed": "All twenty-six capitals and ten figures. The Collective Specimen supplies Z, the Pacific Coast Blue Book supplies J and K, and the Ryan specimen supplies Q. Palmer & Rey printed the ampersand between GORDON and GOTCH in 1884 and again in 1887.",
   "reconstructed": "Digital spacing and baseline alignment. The outlines follow the original printed impressions.",
   "sources": [
     {
@@ -35,11 +35,42 @@
       "file": "reference/ryan-1894-leaf-105.jp2",
       "rights": "Nineteenth-century United States publication, public domain by age.",
       "rights_url": "https://archive.org/details/lateststandardfa00ryan/page/n105/mode/1up"
+    },
+    {
+      "title": "Palmer & Rey, New Specimen Book, 1884, archive leaf n119",
+      "file": "reference/palmer-rey-1884-n0119.jp2",
+      "url": "https://archive.org/details/newspecimenbook00palmrich/page/n119/mode/1up",
+      "rights_url": "https://archive.org/details/newspecimenbook00palmrich",
+      "rights": "Printed in San Francisco in 1884. The original printing is in the public domain in the United States.",
+      "archive_leaf": 119,
+      "archive_member": "newspecimenbook00palmrich_raw_jp2/newspecimenbook00palmrich_raw_0119.jp2",
+      "sha256": "49963ec22bf281db8d8b851915b18255f175b6ddfac45f3cc8f047a217acbef0",
+      "pixels": [
+        5010,
+        3336
+      ],
+      "pdf_page": 119
+    },
+    {
+      "title": "Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n124",
+      "file": "reference/palmer-rey-1887-n0124.jp2",
+      "url": "https://archive.org/details/thirdrevisedspec00palmrich/page/n124/mode/1up",
+      "rights_url": "https://archive.org/details/thirdrevisedspec00palmrich",
+      "rights": "Printed in San Francisco in 1887. The original printing is in the public domain in the United States.",
+      "archive_leaf": 124,
+      "archive_member": "thirdrevisedspec00palmrich_raw_jp2/thirdrevisedspec00palmrich_raw_0124.jp2",
+      "sha256": "d4f073ffe1f7ac8f10970b6ea46a149a283cce5a7d0db84b3ca8cd218792bb90",
+      "pixels": [
+        5010,
+        3336
+      ],
+      "pdf_page": 124,
+      "printed_page": 114
     }
   ],
   "character_style": "capitals-only",
-  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789",
-  "character_set_notes": "The complete capitals and figure stock shown by the historical witnesses is encoded.",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789&",
+  "character_set_notes": "The complete capitals, ten figures and ampersand are encoded with a word space.",
   "revival": {
     "author": "Harold Lehmann",
     "tools": [

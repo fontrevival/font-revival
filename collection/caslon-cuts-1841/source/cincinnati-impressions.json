@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "caslon-1841-p369-cut-101",
+      "codepoint": "E072",
+      "glyph": "uniE072",
+      "previous_primary": {
+        "source_index": 23,
+        "printed_page": null,
+        "pdf_page": 370
+      },
+      "previous_recipe": {
+        "file": "reference/crops/caslon-1841-p369-cut-101.png",
+        "box": [
+          0,
+          0,
+          513,
+          406
+        ],
+        "height": 1800,
+        "max_ink_dimension": 1800,
+        "center_vertical": true,
+        "y_min": 0,
+        "bearings": [
+          64,
+          64
+        ],
+        "threshold": 150,
+        "blur": 0.2,
+        "component_min_area": 2,
+        "fill_holes": 0,
+        "tolerance": 0.15,
+        "notes": "Observed historical ornament; uniform scaling, recorded cleanup and measured straightening; any quadrilateral rectification is recorded with the source crop. Recorded monochrome-only thresholds preserve faint engraving; frame and tonal layers use native pixels.",
+        "frame_threshold": 210,
+        "multitone": {
+          "thresholds": {
+            "primary": 85,
+            "secondary": 150,
+            "tertiary": 210
+          },
+          "separation": "native-mask-bands"
+        },
+        "monochrome_adaptive_threshold": {
+          "radius": 6,
+          "offset": 3,
+          "minimum": 75,
+          "maximum": 215
+        }
+      },
+      "source_index": 44,
+      "native_box": [
+        167,
+        187,
+        626,
+        529
+      ],
+      "advance_width": 1928,
+      "original_bounds": [
+        64.41392451955943,
+        218.75,
+        1864,
+        1585.270790663634
+      ],
+      "revised_bounds": [
+        64.41256131084278,
+        239.1640625,
+        1864.0011908023955,
+        1564.848239036474
+      ],
+      "observation": "The openwork of the basket and the engraved lines in the two round fruits remain clear.",
+      "adopted": {
+        "number": "618",
+        "location": "Cincinnati Type Foundry, 1882, printed p. 123, archive leaf n157",
+        "label": "No. 618",
+        "source_index": 44
+      },
+      "printed_page": 123,
+      "source_label": "No. 618",
+      "archive_leaf": 157
+    }
+  ]
+}
