@@ -89,39 +89,78 @@
       }
     },
     "": {
-      "file": "reference/mackellar-1885-p865-n963.jp2",
+      "file": "reference/cincinnati-1882-n0153.jp2",
       "box": [
-        207,
-        2490,
-        777,
-        3007
+        117,
+        1376,
+        908,
+        2080
       ],
+      "threshold": 219,
       "rotation": 0,
-      "threshold": 158,
-      "component_min_area": 4,
+      "erase": [
+        [
+          763,
+          50,
+          771,
+          57
+        ],
+        [
+          672,
+          56,
+          679,
+          63
+        ],
+        [
+          787,
+          456,
+          790,
+          468
+        ],
+        [
+          689,
+          172,
+          697,
+          180
+        ]
+      ],
+      "blur": 0.27,
+      "component_min_area": 8,
+      "alphamax": 0.91,
+      "tolerance": 0.21,
       "fill_holes": 0,
-      "blur": 0.08,
-      "alphamax": 0.85,
-      "tolerance": 0.16,
-      "height": 824,
-      "ink_width": 924,
-      "y_min": 26,
+      "advance_width": 1006,
+      "height": 824.0405183549043,
+      "y_min": 25.95948164509573,
       "bearings": [
-        41,
+        41.213959120616735,
         41
       ],
-      "advance_width": 1006,
-      "paper_normalization_radius": 9,
-      "erase": [],
-      "frame_threshold": 212,
+      "notes": "The engraving shows a hand press over a globe, a curling sheet, upright books and an open case. The upright of the press and the horizontal cloud lines give a turn of −1.46 degrees.",
+      "frame_threshold": 202,
       "multitone": {
-        "separation": "native-mask-bands",
         "thresholds": {
-          "primary": 106,
-          "secondary": 158,
-          "tertiary": 212
-        }
-      }
+          "primary": 86,
+          "secondary": 153,
+          "tertiary": 202
+        },
+        "separation": "native-mask-bands"
+      },
+      "monochrome_adaptive_threshold": {
+        "minimum": 108,
+        "maximum": 203,
+        "radius": 3.15,
+        "offset": 7
+      },
+      "paper_normalization_radius": 7,
+      "post_trace_transform": [
+        0.9998247511030286,
+        -0.025482857681440752,
+        0.025482857681440752,
+        0.9998247511030286,
+        -2.3442360142924485,
+        10.312032741620953
+      ]
     },
     "": {
       "box": [
@@ -194,39 +233,53 @@
       "notes": "Complete numbered engraving. Nearby prices and separately set descriptions are excluded."
     },
     "": {
+      "file": "reference/cincinnati-1882-n0165.jp2",
       "box": [
-        3716,
-        1944,
-        4722,
-        2738
+        132,
+        2621,
+        824,
+        3165
       ],
+      "threshold": 215,
       "rotation": 0,
       "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1280,
+      "blur": 0.26,
+      "component_min_area": 7,
+      "alphamax": 0.91,
+      "tolerance": 0.21,
+      "fill_holes": 0,
+      "advance_width": 1102,
+      "height": 824.5980762113534,
+      "y_min": 25.401923788646684,
       "bearings": [
         40,
         40
       ],
-      "blur": 0.25,
-      "threshold": 130,
-      "component_min_area": 4,
-      "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.31,
-      "frame_threshold": 179,
+      "notes": "The seated figure holds a sheet with an image of a printing press. A similar press appears opposite the word PRINTING in the open volume. The oil lamp at the right has a small flame.",
+      "frame_threshold": 195,
       "multitone": {
         "thresholds": {
-          "primary": 76,
-          "secondary": 135,
-          "tertiary": 179
+          "primary": 55,
+          "secondary": 132,
+          "tertiary": 195
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/atf-collective-1896-part31-page033.jpg",
-      "notes": "Complete numbered engraving. Nearby prices and separately set descriptions are excluded."
+      "monochrome_adaptive_threshold": {
+        "minimum": 67,
+        "maximum": 175,
+        "radius": 3.2,
+        "offset": 7
+      },
+      "paper_normalization_radius": 8,
+      "post_trace_transform": [
+        0.9775932687942956,
+        0,
+        0,
+        0.9775932687942956,
+        -0.08132402056617138,
+        9.46724699635621
+      ]
     },
     "": {
       "box": [
@@ -369,39 +422,83 @@
       "notes": "Complete numbered engraving. Nearby prices and separately set descriptions are excluded."
     },
     "": {
+      "file": "reference/cincinnati-1882-n0153.jp2",
       "box": [
-        1916,
-        3833,
-        2843,
-        4507
+        1603,
+        639,
+        2177,
+        1085
       ],
+      "threshold": 148,
       "rotation": 0,
-      "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1280,
-      "bearings": [
-        40,
-        40
+      "erase": [
+        [
+          17,
+          302,
+          35,
+          304
+        ],
+        [
+          344,
+          17,
+          351,
+          20
+        ],
+        [
+          16,
+          139,
+          21,
+          142
+        ],
+        [
+          15,
+          298,
+          18,
+          299
+        ],
+        [
+          17,
+          293,
+          20,
+          294
+        ]
       ],
-      "blur": 0.25,
-      "threshold": 130,
-      "component_min_area": 4,
+      "blur": 0.2,
+      "component_min_area": 2,
+      "alphamax": 0.9,
+      "tolerance": 0.19,
       "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.31,
-      "frame_threshold": 179,
+      "advance_width": 1181,
+      "height": 823.75,
+      "y_min": 25,
+      "bearings": [
+        41.58578643762691,
+        42
+      ],
+      "notes": "The smoke is hatched, with the edge of the lamp and the hand visible between the clouds.",
+      "frame_threshold": 184,
       "multitone": {
         "thresholds": {
-          "primary": 76,
-          "secondary": 135,
-          "tertiary": 179
+          "primary": 104,
+          "secondary": 153,
+          "tertiary": 184
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/atf-collective-1896-part31-page033.jpg",
-      "notes": "Complete numbered engraving. Nearby prices and separately set descriptions are excluded."
+      "monochrome_adaptive_threshold": {
+        "minimum": 126,
+        "maximum": 184,
+        "radius": 3,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        1.0300352666527728,
+        0,
+        0,
+        1.0023315433144058,
+        -1.6756947617896003,
+        -2.0629516694889958
+      ]
     },
     "": {
       "box": [
@@ -546,39 +643,52 @@
       }
     },
     "": {
+      "file": "reference/cincinnati-1882-n0165.jp2",
       "box": [
-        3919,
-        4812,
-        4685,
-        5283
+        824,
+        2006,
+        1334,
+        2349
       ],
+      "threshold": 168,
       "rotation": 0,
       "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1280,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.25,
-      "threshold": 130,
-      "component_min_area": 4,
+      "blur": 0.26,
+      "component_min_area": 7,
+      "alphamax": 0.91,
+      "tolerance": 0.21,
       "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.31,
-      "frame_threshold": 179,
+      "advance_width": 1360,
+      "height": 816.4749136232067,
+      "y_min": 28.918963290191463,
+      "bearings": [
+        41,
+        42
+      ],
+      "notes": "The clasp, the dark spine and the separate pages of the open book retain fine strokes.",
+      "frame_threshold": 185,
       "multitone": {
         "thresholds": {
-          "primary": 76,
-          "secondary": 135,
-          "tertiary": 179
+          "primary": 70,
+          "secondary": 123,
+          "tertiary": 185
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/atf-collective-1896-part31-page033.jpg",
-      "notes": "Complete numbered engraving. Nearby prices and separately set descriptions are excluded."
+      "monochrome_adaptive_threshold": {
+        "minimum": 85,
+        "maximum": 181,
+        "radius": 3.2,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        1.0009131863210596,
+        0,
+        0,
+        1.0009131863210596,
+        1.1650469496645428,
+        -0.6449331404608643
+      ]
     },
     "": {
       "box": [
@@ -616,74 +726,102 @@
       "notes": "Complete numbered engraving. Nearby prices and separately set descriptions are excluded. A stag with the lower body, forelegs and background. The two nearby smaller head engravings have separate frames."
     },
     "": {
+      "file": "reference/cincinnati-1882-n0156.jp2",
       "box": [
-        3462,
-        5500,
-        4085,
-        6266
+        1839,
+        679,
+        2255,
+        1198
       ],
+      "threshold": 215,
       "rotation": 0,
       "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1280,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.25,
-      "threshold": 130,
-      "component_min_area": 4,
+      "blur": 0.24,
+      "component_min_area": 7,
+      "alphamax": 0.91,
+      "tolerance": 0.21,
       "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.31,
-      "frame_threshold": 179,
+      "advance_width": 711,
+      "height": 824.3972596310255,
+      "y_min": 24.602740368974498,
+      "bearings": [
+        41,
+        40.27864045000422
+      ],
+      "notes": "The faces, printed sheet, type case and curved inscription GUTENBERG’S FIRST PROOF survive together.",
+      "frame_threshold": 200,
       "multitone": {
         "thresholds": {
-          "primary": 76,
-          "secondary": 135,
-          "tertiary": 179
+          "primary": 78,
+          "secondary": 142,
+          "tertiary": 200
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/atf-collective-1896-part31-page033.jpg",
-      "notes": "Complete numbered engraving. Nearby prices and separately set descriptions are excluded. The engraving includes the caption Gutenberg's First Proof on its curved lower ribbon."
+      "monochrome_adaptive_threshold": {
+        "minimum": 98,
+        "maximum": 200,
+        "radius": 3.1,
+        "offset": 7
+      },
+      "paper_normalization_radius": 7,
+      "post_trace_transform": [
+        0.9974396024882353,
+        0,
+        0,
+        0.9974396024882353,
+        5.092174310423559,
+        1.6683435989946247
+      ]
     },
     "": {
+      "file": "reference/cincinnati-1882-n0156.jp2",
       "box": [
-        4117,
-        5495,
-        4662,
-        6299
+        1015,
+        1314,
+        1388,
+        1851
       ],
+      "threshold": 215,
       "rotation": 0,
       "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1280,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.25,
-      "threshold": 130,
-      "component_min_area": 4,
+      "blur": 0.24,
+      "component_min_area": 7,
+      "alphamax": 0.91,
+      "tolerance": 0.21,
       "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.31,
-      "frame_threshold": 179,
+      "advance_width": 611,
+      "height": 822.8958763999664,
+      "y_min": 25.875,
+      "bearings": [
+        40.607695154586736,
+        40.58578643762689
+      ],
+      "notes": "The enlarged engraving shows one compositor reaching into a sloping type case. The other vertical is a leg of the stand. The lower panel is blank.",
+      "frame_threshold": 200,
       "multitone": {
         "thresholds": {
-          "primary": 76,
-          "secondary": 135,
-          "tertiary": 179
+          "primary": 78,
+          "secondary": 142,
+          "tertiary": 200
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/atf-collective-1896-part31-page033.jpg",
-      "notes": "Complete numbered engraving. Nearby prices and separately set descriptions are excluded."
+      "monochrome_adaptive_threshold": {
+        "minimum": 98,
+        "maximum": 200,
+        "radius": 3.1,
+        "offset": 7
+      },
+      "paper_normalization_radius": 7,
+      "post_trace_transform": [
+        0.9988062394984661,
+        0,
+        0,
+        0.9988062394984661,
+        -1.949136616463079,
+        0.5259125168946639
+      ]
     },
     "": {
       "box": [

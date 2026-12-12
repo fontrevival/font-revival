@@ -1,5 +1,9 @@
 # Changes
 
+## 1.003
+
+- Refine 4 engravings using clearer Cincinnati impressions from 1870 and 1882.
+
 ## 1.002
 
 - Restore the engraved detail from the original MacKellar impressions of No. 2390 on p. 864, No. 3147 on p. 864.
