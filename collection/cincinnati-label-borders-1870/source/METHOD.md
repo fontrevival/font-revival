@@ -1,0 +1,9 @@
+# Cincinnati Label Borders 1870
+
+The two plates show Brass Label Borders, including the New Designs on PDF page 205. The frame is the unit of sale. The preparation removes sample lettering, price lists, unrelated marks and any smaller labels nested inside. The pierced crest comes from the setting in No. 60. The fine diagonal above Guttenberg in No. 75 survives in several short sections, parallel to the heavy diagonal below it.
+
+The native scans contain black and white pixels. In each interrupted straight rule, the surviving ink on either side supplies the direction and the thickness. The joins recorded in the tracing recipe bridge only the missing intervals. The top edges of Nos. 33, 48, 59, 60 and 61 measure four to six pixels across. The insets in Nos. 70, 72, 73 and 76, the fine sides of No. 75 and the light rails of No. 77 measure five or six. The upper rule in No. 76 has a gap of 310 pixels between two level stretches.
+
+Four lost turns are inferred. In the coordinates of the crop of No. 60 the two arms of the upper right recess have slopes of 0.454 and −0.454 horizontal pixels per vertical pixel. They meet at (1014, 729). In No. 72 the lower left, lower right and upper right turns of the inset meet at (167, 2007), (1208, 2017) and (1210, 57). The corresponding outer angles remain visible. The recipe records the two inked ends and the intersection for each turn.
+
+Opposed tips establish the axes of the star, lozenge and pointed label. On the other frames the long rails supply the horizontal and vertical directions. The inventory records the angles in degrees. Four thousand units per em preserve the narrow edges of the binary scan when curves are converted to quadratic outlines. The inventory also links repeated sizes and shared constructions to their representative drawings.
