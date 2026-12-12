@@ -29,3 +29,9 @@ The Madisonian dash comes from the independent impression before Reception
 on p. 81. Its thin tail, rounded shoulder and descending tip recur after the
 date on the same line. The adjacent R and the punctuation in the repeat are
 recorded on the native page.
+
+## Palmer & Rey comparisons
+
+Restore the triangular rules and the fine pinheads of two Æsthetic word ornaments. Assortment No. 1 in the 1884 specimen includes the same fan and rayed rosette as the Æsthetic settings on printed page 279. Use the two-line English impressions. Measure the line through opposite rays to level the rosette by 0.48 degrees.
+
+The comparison inventory in `palmer-rey-1884-comparisons.json` gives the previous recipe and the selected impression for each revised drawing. Earlier assignments and advances stay in place. Native coordinates precede the page turn. The tracing recipe includes any additional turn used to retain the catalogue orientation.

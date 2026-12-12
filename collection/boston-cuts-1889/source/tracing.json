@@ -1561,36 +1561,59 @@
       "frame_threshold": 210
     },
     "": {
-      "file": "reference/boston-274.jp2",
+      "file": "reference/cincinnati-1882-n0146.jp2",
       "box": [
-        339,
-        705,
-        537,
-        927
+        2073,
+        472,
+        2289,
+        722
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
+      "threshold": 148,
+      "rotation": 0,
+      "erase": [
+        [
+          205,
+          24,
+          206,
+          26
+        ]
       ],
-      "threshold": 165,
-      "blur": 0.3,
+      "blur": 0.2,
       "component_min_area": 2,
+      "alphamax": 0.9,
+      "tolerance": 0.19,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": " Crop edges measured against native ink to retain complete extremities. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform. Monochrome threshold 165 retains engraved white hatching, compared at 165/175/185.",
+      "advance_width": 1661,
+      "height": 1800.7044964927684,
+      "y_min": -5,
+      "bearings": [
+        72.9070295513255,
+        70.265625
+      ],
+      "notes": "The eyes, whiskers, ears and curly coat are drawn with separate engraved strokes.",
+      "frame_threshold": 150,
       "multitone": {
         "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 185
+          "primary": 70,
+          "secondary": 99,
+          "tertiary": 150
         },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
+        "separation": "native-mask-bands"
       },
-      "frame_threshold": 185
+      "monochrome_adaptive_threshold": {
+        "minimum": 88,
+        "maximum": 150,
+        "radius": 3,
+        "offset": 5
+      },
+      "post_trace_transform": [
+        0.9817701482977513,
+        0,
+        0,
+        1.0032897796371565,
+        -4.6528121641969165,
+        -6.203947735564611
+      ]
     },
     "": {
       "file": "reference/boston-274.jp2",
@@ -1625,36 +1648,52 @@
       "frame_threshold": 185
     },
     "": {
-      "file": "reference/boston-274.jp2",
+      "file": "reference/cincinnati-1882-n0139.jp2",
       "box": [
-        783,
-        705,
-        902,
-        820
+        811,
+        1905,
+        949,
+        2037
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
-      ],
-      "threshold": 185,
-      "blur": 0.3,
-      "component_min_area": 2,
+      "threshold": 148,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.2,
+      "component_min_area": 4,
+      "alphamax": 0.93,
+      "tolerance": 0.21,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": " Crop edges measured against native ink to retain complete extremities. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform.",
+      "advance_width": 1928,
+      "height": 1737.860886994591,
+      "y_min": 30.841616374225083,
+      "bearings": [
+        64.02666354739354,
+        64.1659009051948
+      ],
+      "notes": "The woven coils, entrance and surrounding bees can be distinguished from the dark sides of the hive.",
+      "frame_threshold": 186,
       "multitone": {
         "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 185
+          "primary": 99,
+          "secondary": 138,
+          "tertiary": 186
         },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
+        "separation": "native-mask-bands"
       },
-      "frame_threshold": 185
+      "monochrome_adaptive_threshold": {
+        "radius": 3,
+        "minimum": 99,
+        "maximum": 186,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        0.9826344613716942,
+        0,
+        0,
+        1.0073005398196477,
+        4.499583374119538,
+        -9.450405218560604
+      ]
     },
     "": {
       "box": [
@@ -1693,40 +1732,60 @@
       "center": false
     },
     "": {
+      "file": "reference/cincinnati-1882-n0180.jp2",
       "box": [
-        0,
-        0,
-        354,
-        240
+        128,
+        1668,
+        509,
+        1964
       ],
+      "threshold": 215,
       "rotation": 0,
-      "erase": [],
-      "height": 1298.5386204983029,
-      "y_min": 252.3493369881032,
-      "center_vertical": false,
-      "bearings": [
-        59.26016744897636,
-        0
+      "erase": [
+        [
+          51,
+          2,
+          60,
+          12
+        ]
       ],
-      "blur": 0.24,
-      "threshold": 175,
-      "component_min_area": 4,
+      "blur": 0.26,
+      "component_min_area": 7,
+      "alphamax": 0.91,
+      "tolerance": 0.21,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 198,
+      "advance_width": 1928,
+      "height": 1288.0009541559061,
+      "y_min": 255.99904584409376,
+      "bearings": [
+        64,
+        64
+      ],
+      "notes": "Both the feather strokes over the hen’s back and the lines of shade behind the chicks survive.",
+      "frame_threshold": 194,
       "multitone": {
         "thresholds": {
-          "primary": 97,
-          "secondary": 151,
-          "tertiary": 198
+          "primary": 72,
+          "secondary": 133,
+          "tertiary": 194
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/newspaper-924-2462.png",
-      "advance_width": 1928,
-      "ink_width": 1810.0546299315208,
-      "center": false
+      "monochrome_adaptive_threshold": {
+        "minimum": 78,
+        "maximum": 194,
+        "radius": 3.2,
+        "offset": 6
+      },
+      "paper_normalization_radius": 8,
+      "post_trace_transform": [
+        1.004629028004214,
+        0,
+        0,
+        1.004629028004214,
+        -4.063616647285471,
+        -6.49802119781998
+      ]
     },
     "": {
       "box": [
@@ -1893,36 +1952,59 @@
       "frame_threshold": 185
     },
     "": {
-      "file": "reference/boston-274.jp2",
+      "file": "reference/cincinnati-1882-n0146.jp2",
       "box": [
-        1151,
-        987,
-        1464,
-        1162
+        221,
+        194,
+        610,
+        382
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
+      "threshold": 168,
+      "rotation": 0,
+      "erase": [
+        [
+          275,
+          10,
+          283,
+          18
+        ]
       ],
-      "threshold": 185,
-      "blur": 0.3,
-      "component_min_area": 2,
+      "blur": 0.26,
+      "component_min_area": 5,
+      "alphamax": 0.91,
+      "tolerance": 0.21,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": " Crop edges measured against native ink to retain complete extremities. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform.",
+      "advance_width": 1928,
+      "height": 828.1012044161678,
+      "y_min": 485.925,
+      "bearings": [
+        64.03053614433068,
+        64.27987683917195
+      ],
+      "notes": "The necklace, fine strokes in the hair and parallel lines below the outstretched arm are distinct in this print.",
+      "frame_threshold": 184,
       "multitone": {
         "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 185
+          "primary": 75,
+          "secondary": 136,
+          "tertiary": 184
         },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
+        "separation": "native-mask-bands"
       },
-      "frame_threshold": 185
+      "monochrome_adaptive_threshold": {
+        "minimum": 94,
+        "maximum": 184,
+        "radius": 3.1,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        0.9613726426370178,
+        0,
+        0,
+        0.9613726426370178,
+        2.5026870155614915,
+        36.15455089557031
+      ]
     },
     "": {
       "file": "reference/boston-274.jp2",
@@ -1957,36 +2039,52 @@
       "frame_threshold": 185
     },
     "": {
-      "file": "reference/boston-274.jp2",
+      "file": "reference/cincinnati-1882-n0146.jp2",
       "box": [
-        565,
-        1281,
-        786,
-        1439
+        1096,
+        452,
+        1380,
+        651
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
-      ],
-      "threshold": 185,
-      "blur": 0.3,
-      "component_min_area": 2,
+      "threshold": 168,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.26,
+      "component_min_area": 5,
+      "alphamax": 0.91,
+      "tolerance": 0.21,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": " Crop edges measured against native ink to retain complete extremities. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform.",
+      "advance_width": 1928,
+      "height": 1275.5876768429448,
+      "y_min": 262.2177745648474,
+      "bearings": [
+        63.925028777770535,
+        64.14497329717051
+      ],
+      "notes": "Parallel marks describe the curve of the beak. The fine strokes at the back of the head continue down the throat.",
+      "frame_threshold": 184,
       "multitone": {
         "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 185
+          "primary": 75,
+          "secondary": 136,
+          "tertiary": 184
         },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
+        "separation": "native-mask-bands"
       },
-      "frame_threshold": 185
+      "monochrome_adaptive_threshold": {
+        "minimum": 94,
+        "maximum": 184,
+        "radius": 3.1,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        1.003908126550833,
+        0,
+        0,
+        1.003908126550833,
+        -8.65917985935289,
+        4.473212307425115
+      ]
     },
     "": {
       "file": "reference/boston-274.jp2",
@@ -2021,159 +2119,229 @@
       "frame_threshold": 185
     },
     "": {
-      "file": "reference/ryan-1894-leaf-293.jp2",
+      "file": "reference/cincinnati-1882-n0146.jp2",
       "box": [
-        861,
-        2158,
-        1059,
-        2359
+        1790,
+        463,
+        1998,
+        674
       ],
-      "threshold": 156,
-      "frame_threshold": 204,
-      "blur": 0.24,
-      "component_min_area": 3,
-      "fill_holes": 0,
-      "alphamax": 0.8,
-      "tolerance": 0.34,
-      "height": 1500,
-      "y_min": 0,
-      "bearings": [
-        0,
-        0
-      ],
-      "advance_width": 1871,
-      "post_trace_transform": [
-        1.2001935691997463,
-        0,
-        0,
-        1.2108004876267922,
-        37.2591554913505,
-        -7.656873433246163
-      ],
-      "notes": "Ryan No. 6408. The source fit retains the earlier icon frame and advance.",
-      "multitone": {
-        "thresholds": {
-          "primary": 101,
-          "secondary": 161,
-          "tertiary": 204
-        },
-        "separation": "native-mask-bands"
-      }
-    },
-    "": {
-      "file": "reference/ryan-1894-leaf-293.jp2",
-      "box": [
-        1266,
-        3447,
-        1488,
-        3670
-      ],
-      "threshold": 156,
-      "frame_threshold": 199,
-      "blur": 0.24,
-      "component_min_area": 3,
-      "fill_holes": 0,
-      "alphamax": 0.8,
-      "tolerance": 0.34,
-      "height": 1500,
-      "y_min": 0,
-      "bearings": [
-        0,
-        0
-      ],
-      "advance_width": 1928,
-      "post_trace_transform": [
-        1.214314624227272,
-        0,
-        0,
-        1.185001371298585,
-        55.885524525592054,
-        9.941923332503732
-      ],
-      "notes": "Ryan No. 6434. The source fit retains the earlier icon frame and advance.",
-      "multitone": {
-        "thresholds": {
-          "primary": 87,
-          "secondary": 152,
-          "tertiary": 199
-        },
-        "separation": "native-mask-bands"
-      }
-    },
-    "": {
-      "file": "reference/boston-274.jp2",
-      "box": [
-        339,
-        1626,
-        546,
-        1846
-      ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
-      ],
-      "threshold": 185,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Reviewed native crop; preserve all engraving; exclude catalogue labels and prices. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform.",
-      "multitone": {
-        "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 185
-        },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
-      },
-      "frame_threshold": 185
-    },
-    "": {
-      "box": [
-        1073,
-        2563,
-        1398,
-        2782
-      ],
+      "threshold": 148,
       "rotation": 0,
       "erase": [
         [
-          0,
-          0,
-          324,
-          7
+          37,
+          192,
+          39,
+          195
         ]
       ],
-      "height": 1217.4754831054852,
-      "y_min": 291.3291806194233,
-      "center_vertical": false,
-      "bearings": [
-        63.95677821041075,
-        0
-      ],
-      "blur": 0.24,
-      "threshold": 167,
-      "component_min_area": 4,
+      "blur": 0.2,
+      "component_min_area": 2,
+      "alphamax": 0.9,
+      "tolerance": 0.19,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 201,
+      "advance_width": 1871,
+      "height": 1800.1398891369033,
+      "y_min": -0.1398891369032853,
+      "bearings": [
+        63.76,
+        65
+      ],
+      "notes": "The hatching of the forehead, eye, hanging ear and folds of the neck is visible.",
+      "frame_threshold": 166,
       "multitone": {
         "thresholds": {
-          "primary": 88,
-          "secondary": 148,
-          "tertiary": 201
+          "primary": 86,
+          "secondary": 118,
+          "tertiary": 166
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/msj-1878-leaf-0855.jp2",
+      "monochrome_adaptive_threshold": {
+        "minimum": 87,
+        "maximum": 166,
+        "radius": 3,
+        "offset": 5
+      },
+      "post_trace_transform": [
+        0.9944599383180659,
+        0,
+        0,
+        1.0031729034660066,
+        1.1090238859618466,
+        -6.173745092994864
+      ]
+    },
+    "": {
+      "file": "reference/cincinnati-1882-n0146.jp2",
+      "box": [
+        201,
+        446,
+        472,
+        704
+      ],
+      "threshold": 168,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.26,
+      "component_min_area": 5,
+      "alphamax": 0.91,
+      "tolerance": 0.21,
+      "fill_holes": 0,
       "advance_width": 1928,
-      "ink_width": 1807.3670200846973,
-      "center": false
+      "height": 1763.6061655248463,
+      "y_min": 18.393834475153568,
+      "bearings": [
+        63.70388458692094,
+        64.25
+      ],
+      "notes": "The strands of the mane separate above the eye and behind the ear. Short diagonal marks define the bridge of the nose.",
+      "frame_threshold": 184,
+      "multitone": {
+        "thresholds": {
+          "primary": 75,
+          "secondary": 136,
+          "tertiary": 184
+        },
+        "separation": "native-mask-bands"
+      },
+      "monochrome_adaptive_threshold": {
+        "minimum": 94,
+        "maximum": 184,
+        "radius": 3.1,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        0.9990333831440367,
+        0,
+        0,
+        0.9990333831440367,
+        -6.440493245636617,
+        -0.18239396070339353
+      ]
+    },
+    "": {
+      "file": "reference/cincinnati-1882-n0152.jp2",
+      "box": [
+        600,
+        2765,
+        891,
+        3040
+      ],
+      "threshold": 168,
+      "rotation": 0,
+      "erase": [
+        [
+          20,
+          89,
+          31,
+          98
+        ]
+      ],
+      "blur": 0.26,
+      "component_min_area": 7,
+      "alphamax": 0.91,
+      "tolerance": 0.21,
+      "fill_holes": 0,
+      "advance_width": 1683,
+      "height": 1799.8280036769013,
+      "y_min": 0.17199632309878155,
+      "bearings": [
+        64.21433886999007,
+        64.67982736629665
+      ],
+      "notes": "Each small division of the square can be seen, as well as the two outlines of the circular hinge and the cuff of the raised arm.",
+      "frame_threshold": 185,
+      "multitone": {
+        "thresholds": {
+          "primary": 80,
+          "secondary": 141,
+          "tertiary": 185
+        },
+        "separation": "native-mask-bands"
+      },
+      "monochrome_adaptive_threshold": {
+        "minimum": 100,
+        "maximum": 184,
+        "radius": 3.65,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        0.9830895491048228,
+        0,
+        0,
+        0.9830895491048228,
+        -1.8114042910447097,
+        15.26340395598504
+      ]
+    },
+    "": {
+      "file": "reference/cincinnati-1882-n0152.jp2",
+      "box": [
+        1238,
+        1083,
+        1652,
+        1346
+      ],
+      "threshold": 168,
+      "rotation": 0,
+      "erase": [
+        [
+          224,
+          0,
+          234,
+          10
+        ],
+        [
+          370,
+          177,
+          380,
+          187
+        ],
+        [
+          215,
+          244,
+          238,
+          259
+        ]
+      ],
+      "blur": 0.26,
+      "component_min_area": 7,
+      "alphamax": 0.91,
+      "tolerance": 0.21,
+      "fill_holes": 0,
+      "advance_width": 1928,
+      "height": 1206.0464579847498,
+      "y_min": 296.95354201525004,
+      "bearings": [
+        64.07141393810247,
+        64.1212704218351
+      ],
+      "notes": "A band of diagonal strokes separates the brow from the eyelid. The three oval links cross above the meeting of the two handles.",
+      "frame_threshold": 185,
+      "multitone": {
+        "thresholds": {
+          "primary": 80,
+          "secondary": 141,
+          "tertiary": 185
+        },
+        "separation": "native-mask-bands"
+      },
+      "monochrome_adaptive_threshold": {
+        "minimum": 100,
+        "maximum": 184,
+        "radius": 3.65,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        1.01724731355734,
+        0,
+        0,
+        1.01724731355734,
+        1.1081041713797504,
+        -10.25514667906657
+      ]
     },
     "": {
       "file": "reference/boston-274.jp2",
@@ -2208,40 +2376,53 @@
       "frame_threshold": 185
     },
     "": {
+      "file": "reference/cincinnati-1882-n0152.jp2",
       "box": [
-        1378,
-        3279,
-        1823,
-        3858
+        179,
+        3087,
+        712,
+        3764
       ],
+      "threshold": 168,
       "rotation": 0,
       "erase": [],
-      "height": 1803.1717903488054,
-      "y_min": -1.5656464692374024,
-      "center_vertical": false,
-      "bearings": [
-        64.78541913714191,
-        0
-      ],
-      "blur": 0.24,
-      "threshold": 173,
-      "component_min_area": 4,
+      "blur": 0.26,
+      "component_min_area": 8,
+      "alphamax": 0.91,
+      "tolerance": 0.21,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 201,
+      "advance_width": 1497,
+      "height": 1799.7777777777778,
+      "y_min": 0.22222222222222143,
+      "bearings": [
+        63.64804773874399,
+        64
+      ],
+      "notes": "The striped shadows below the visor, the small links of the oval belt and the narrow hatching at the base remain separate.",
+      "frame_threshold": 202,
       "multitone": {
         "thresholds": {
-          "primary": 89,
+          "primary": 88,
           "secondary": 150,
-          "tertiary": 201
+          "tertiary": 202
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/msj-1878-leaf-0855.jp2",
-      "advance_width": 1497,
-      "ink_width": 1371.0994848690866,
-      "center": false
+      "monochrome_adaptive_threshold": {
+        "minimum": 105,
+        "maximum": 202,
+        "radius": 3.15,
+        "offset": 7
+      },
+      "paper_normalization_radius": 7,
+      "post_trace_transform": [
+        1.0034368333973727,
+        0,
+        0,
+        1.0034368333973727,
+        3.965959763562637,
+        -2.801168033973795
+      ]
     },
     "": {
       "box": [
@@ -2280,36 +2461,65 @@
       "center": false
     },
     "": {
-      "file": "reference/boston-274.jp2",
+      "file": "reference/cincinnati-1882-n0152.jp2",
       "box": [
-        342,
-        1968,
-        540,
-        2078
+        1463,
+        604,
+        1707,
+        730
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "threshold": 148,
+      "rotation": 0,
+      "erase": [
+        [
+          225,
+          27,
+          240,
+          38
+        ],
+        [
+          204,
+          105,
+          213,
+          114
+        ]
+      ],
+      "blur": 0.22,
+      "component_min_area": 4,
+      "alphamax": 0.88,
+      "tolerance": 0.17,
+      "fill_holes": 0,
+      "advance_width": 1928,
+      "height": 949.3845874080606,
+      "y_min": 425.6154125919394,
       "bearings": [
         64,
         64
       ],
-      "threshold": 185,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Reviewed native crop; preserve all engraving; exclude catalogue labels and prices. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform.",
+      "notes": "Three chain links, the upper lid and the fine outer rays are distinct.",
+      "frame_threshold": 177,
       "multitone": {
         "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 185
+          "primary": 84,
+          "secondary": 128,
+          "tertiary": 177
         },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
+        "separation": "native-mask-bands"
       },
-      "frame_threshold": 185
+      "monochrome_adaptive_threshold": {
+        "radius": 3,
+        "minimum": 121,
+        "maximum": 177,
+        "offset": 5
+      },
+      "post_trace_transform": [
+        1.003904071388734,
+        0,
+        0,
+        1.001669336473643,
+        -0.24986056887894392,
+        -1.0957247458326265
+      ]
     },
     "": {
       "file": "reference/boston-274.jp2",
@@ -2729,36 +2939,59 @@
       "notes": "Clearer matching Figgins1834 impression. Preserve canonical ID, PUA mapping and advance. Previous Boston1889 witness and classification are retained in figgins1834-quality-revisions.json."
     },
     "": {
-      "file": "reference/boston-274.jp2",
+      "file": "reference/cincinnati-1882-n0152.jp2",
       "box": [
-        492,
-        2403,
-        612,
-        2544
+        1840,
+        366,
+        1976,
+        496
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
+      "threshold": 148,
+      "rotation": 0,
+      "erase": [
+        [
+          103,
+          15,
+          112,
+          24
+        ]
       ],
-      "threshold": 185,
-      "blur": 0.3,
-      "component_min_area": 2,
+      "blur": 0.22,
+      "component_min_area": 4,
+      "alphamax": 0.88,
+      "tolerance": 0.17,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": " Crop edges measured against native ink to retain complete extremities. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform.",
+      "advance_width": 1928,
+      "height": 1763.8625816508154,
+      "y_min": 18,
+      "bearings": [
+        63.9527027027027,
+        63.99765636006782
+      ],
+      "notes": "The hatched legs of the compasses are visible above the folded square.",
+      "frame_threshold": 177,
       "multitone": {
         "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 185
+          "primary": 76,
+          "secondary": 120,
+          "tertiary": 177
         },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
+        "separation": "native-mask-bands"
       },
-      "frame_threshold": 185
+      "monochrome_adaptive_threshold": {
+        "radius": 3,
+        "minimum": 112,
+        "maximum": 177,
+        "offset": 4
+      },
+      "post_trace_transform": [
+        0.9871805132145858,
+        0,
+        0,
+        1.014444491691419,
+        1.1927152040087776,
+        -14.647617350791961
+      ]
     },
     "": {
       "file": "reference/boston-274.jp2",
@@ -2989,40 +3222,53 @@
       "center": false
     },
     "": {
+      "file": "reference/cincinnati-1882-n0154.jp2",
       "box": [
-        0,
-        0,
-        343,
-        136
+        628,
+        154,
+        1041,
+        301
       ],
+      "threshold": 216,
       "rotation": 0,
       "erase": [],
-      "height": 556.4151138314166,
-      "y_min": 622.5501385404185,
-      "center_vertical": false,
-      "bearings": [
-        61.32789973099613,
-        0
-      ],
-      "blur": 0.24,
-      "threshold": 175,
-      "component_min_area": 4,
+      "blur": 0.25,
+      "component_min_area": 7,
+      "alphamax": 0.91,
+      "tolerance": 0.21,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 198,
+      "advance_width": 1928,
+      "height": 554.375,
+      "y_min": 623,
+      "bearings": [
+        63.71932325130797,
+        63.810314262026395
+      ],
+      "notes": "A fine ribbon passes through the beak and around the wings. Both wing tips are present.",
+      "frame_threshold": 202,
       "multitone": {
         "thresholds": {
-          "primary": 97,
-          "secondary": 151,
-          "tertiary": 198
+          "primary": 84,
+          "secondary": 145,
+          "tertiary": 202
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/newspaper-765-184.png",
-      "advance_width": 1928,
-      "ink_width": 1801.8563657881277,
-      "center": false
+      "monochrome_adaptive_threshold": {
+        "minimum": 103,
+        "maximum": 200,
+        "radius": 3.1,
+        "offset": 7
+      },
+      "paper_normalization_radius": 7,
+      "post_trace_transform": [
+        1.0063698972144663,
+        0,
+        0,
+        1.0063698972144663,
+        3.337129418439986,
+        -5.088650900867265
+      ]
     },
     "": {
       "box": [
@@ -3193,104 +3439,163 @@
       "frame_threshold": 185
     },
     "": {
-      "file": "reference/boston-274.jp2",
+      "file": "reference/cincinnati-1882-n0139.jp2",
       "box": [
-        339,
-        3237,
-        673,
-        3375
+        1457,
+        3285,
+        1840,
+        3441
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
-      ],
-      "threshold": 185,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": " Crop edges measured against native ink to retain complete extremities. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform.",
-      "multitone": {
-        "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 185
-        },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
-      },
-      "frame_threshold": 185
-    },
-    "": {
-      "file": "reference/boston-274.jp2",
-      "box": [
-        755,
-        3274,
-        1148,
-        3525
-      ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
-      ],
-      "threshold": 185,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Reviewed native crop; preserve all engraving; exclude catalogue labels and prices. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform.",
-      "multitone": {
-        "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 185
-        },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
-      },
-      "frame_threshold": 185
-    },
-    "": {
-      "box": [
-        0,
-        0,
-        248,
-        133
-      ],
+      "threshold": 148,
       "rotation": 0,
       "erase": [],
-      "height": 917.6182607858664,
-      "y_min": 443.6173382956495,
-      "center_vertical": false,
-      "bearings": [
-        60.00020134581037,
-        0
-      ],
-      "blur": 0.24,
-      "threshold": 175,
+      "blur": 0.2,
       "component_min_area": 4,
+      "alphamax": 0.91,
+      "tolerance": 0.18,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 198,
+      "advance_width": 1928,
+      "height": 707.4471105554127,
+      "y_min": 546.2576594264054,
+      "bearings": [
+        63.875,
+        63.83520152099777
+      ],
+      "notes": "The pages of the score, the lyre strings and the small instrument at left have continuous edges.",
+      "frame_threshold": 186,
       "multitone": {
         "thresholds": {
           "primary": 97,
-          "secondary": 151,
-          "tertiary": 198
+          "secondary": 135,
+          "tertiary": 186
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/newspaper-765-189.png",
+      "monochrome_adaptive_threshold": {
+        "radius": 3,
+        "minimum": 120,
+        "maximum": 186,
+        "offset": 5
+      },
+      "post_trace_transform": [
+        1.0168689773966066,
+        0,
+        0,
+        1.0093679268419058,
+        -5.857250953357379,
+        -9.25074624879096
+      ]
+    },
+    "": {
+      "file": "reference/cincinnati-1882-n0162.jp2",
+      "box": [
+        1820,
+        191,
+        2318,
+        494
+      ],
+      "threshold": 215,
+      "rotation": 0,
+      "erase": [
+        [
+          145,
+          247,
+          154,
+          256
+        ]
+      ],
+      "blur": 0.26,
+      "component_min_area": 10,
+      "alphamax": 0.91,
+      "tolerance": 0.21,
+      "fill_holes": 0,
       "advance_width": 1928,
-      "ink_width": 1804.0246496237162,
-      "center": false
+      "height": 1037.0890341760226,
+      "y_min": 381.4109658239775,
+      "bearings": [
+        63.72680109112494,
+        64.06391670948415
+      ],
+      "notes": "The long case, metal pedals and the openwork music desk of the square piano are visible. Each of the four legs ends in a scroll.",
+      "frame_threshold": 199,
+      "multitone": {
+        "thresholds": {
+          "primary": 64,
+          "secondary": 135,
+          "tertiary": 199
+        },
+        "separation": "native-mask-bands"
+      },
+      "monochrome_adaptive_threshold": {
+        "minimum": 67,
+        "maximum": 189,
+        "radius": 3.35,
+        "offset": 8
+      },
+      "paper_normalization_radius": 8,
+      "post_trace_transform": [
+        0.9645365552058196,
+        0,
+        0,
+        0.9645365552058196,
+        -1.7943944450781828,
+        29.88175295313215
+      ]
+    },
+    "": {
+      "file": "reference/cincinnati-1882-n0162.jp2",
+      "box": [
+        1140,
+        3662,
+        1391,
+        3792
+      ],
+      "threshold": 148,
+      "rotation": 0,
+      "erase": [
+        [
+          199,
+          0,
+          214,
+          10
+        ]
+      ],
+      "blur": 0.2,
+      "component_min_area": 4,
+      "alphamax": 0.91,
+      "tolerance": 0.18,
+      "fill_holes": 0,
+      "advance_width": 1928,
+      "height": 911.5570700383797,
+      "y_min": 444.4429299616203,
+      "bearings": [
+        63.37092775750759,
+        64.44444444444434
+      ],
+      "notes": "Five legs are separate below the keyboard case. The pedalled lyre and the stop below it have their full outlines.",
+      "frame_threshold": 178,
+      "multitone": {
+        "thresholds": {
+          "primary": 97,
+          "secondary": 135,
+          "tertiary": 178
+        },
+        "separation": "native-mask-bands"
+      },
+      "monochrome_adaptive_threshold": {
+        "radius": 3,
+        "minimum": 122,
+        "maximum": 178,
+        "offset": 5
+      },
+      "post_trace_transform": [
+        0.9925208147749404,
+        0,
+        0,
+        1.0193220637815017,
+        -4.120487647188384,
+        -13.45919269044748
+      ]
     },
     "": {
       "box": [
@@ -3689,68 +3994,128 @@
       "frame_threshold": 185
     },
     "": {
-      "file": "reference/boston-274.jp2",
+      "file": "reference/cincinnati-1882-n0170.jp2",
       "box": [
-        2338,
-        1125,
-        2703,
-        1459
+        255,
+        583,
+        704,
+        972
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "threshold": 215,
+      "rotation": 0,
+      "erase": [
+        [
+          164,
+          13,
+          172,
+          22
+        ],
+        [
+          3,
+          5,
+          37,
+          58
+        ],
+        [
+          124,
+          374,
+          130,
+          385
+        ]
+      ],
+      "blur": 0.26,
+      "component_min_area": 7,
+      "alphamax": 0.91,
+      "tolerance": 0.21,
+      "fill_holes": 0,
+      "advance_width": 1928,
+      "height": 1564,
+      "y_min": 118,
       "bearings": [
         64,
-        64
+        63.951395306477025
       ],
-      "threshold": 185,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Reviewed native crop; preserve all engraving; exclude catalogue labels and prices. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform.",
+      "notes": "The woman holds a small puppet. Her partner has a tall pointed hat, a ruffled collar and a raised baton.",
+      "frame_threshold": 194,
       "multitone": {
         "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 185
+          "primary": 72,
+          "secondary": 133,
+          "tertiary": 194
         },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
+        "separation": "native-mask-bands"
       },
-      "frame_threshold": 185
+      "monochrome_adaptive_threshold": {
+        "minimum": 78,
+        "maximum": 194,
+        "radius": 3.2,
+        "offset": 6
+      },
+      "paper_normalization_radius": 8,
+      "post_trace_transform": [
+        0.9851661720688644,
+        0,
+        0,
+        0.9851661720688644,
+        -1.8561252049061068,
+        14.700141909781792
+      ]
     },
     "": {
-      "file": "reference/boston-274.jp2",
+      "file": "reference/cincinnati-1882-n0170.jp2",
       "box": [
-        1596,
-        1556,
-        1900,
-        1973
+        1555,
+        1168,
+        1936,
+        1660
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
+      "threshold": 215,
+      "rotation": 0,
+      "erase": [
+        [
+          79,
+          356,
+          87,
+          363
+        ]
+      ],
+      "blur": 0.26,
+      "component_min_area": 7,
+      "alphamax": 0.91,
+      "tolerance": 0.21,
+      "fill_holes": 0,
+      "advance_width": 1367,
+      "height": 1800.0810367098086,
       "y_min": 0,
       "bearings": [
-        64,
-        64
+        63.84712989246157,
+        64.44195540103829
       ],
-      "threshold": 185,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": " Crop edges measured against native ink to retain complete extremities. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform.",
+      "notes": "The hand at the back of the cap and the lines of shadow at the toe of the shoe are visible.",
+      "frame_threshold": 194,
       "multitone": {
         "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 185
+          "primary": 72,
+          "secondary": 133,
+          "tertiary": 194
         },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
+        "separation": "native-mask-bands"
       },
-      "frame_threshold": 185
+      "monochrome_adaptive_threshold": {
+        "minimum": 78,
+        "maximum": 194,
+        "radius": 3.2,
+        "offset": 6
+      },
+      "paper_normalization_radius": 8,
+      "post_trace_transform": [
+        0.9881054133167606,
+        0,
+        0,
+        0.9881054133167606,
+        3.98861511492089,
+        24.455608979589783
+      ]
     },
     "": {
       "file": "reference/boston-274.jp2",
@@ -3881,69 +4246,101 @@
       "frame_threshold": 185
     },
     "": {
-      "file": "reference/boston-274.jp2",
+      "file": "reference/cincinnati-1882-n0139.jp2",
       "box": [
-        2078,
-        2134,
-        2231,
-        2245
+        363,
+        516,
+        521,
+        627
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
+      "threshold": 183,
+      "rotation": 0,
+      "erase": [
+        [
+          54,
+          25,
+          58,
+          28
+        ]
       ],
-      "threshold": 215,
-      "blur": 0.3,
-      "component_min_area": 2,
+      "blur": 0.2,
+      "component_min_area": 4,
+      "alphamax": 0.93,
+      "tolerance": 0.21,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Reviewed native crop; preserve all engraving; exclude catalogue labels and prices. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform.",
+      "advance_width": 1928,
+      "height": 1170.0987407353587,
+      "y_min": 319.2154038917095,
+      "bearings": [
+        66.51487340724366,
+        67.94482420665622
+      ],
+      "notes": "The script and its ornamental enclosure retain their hairlines at the two sides.",
+      "frame_threshold": 184,
       "multitone": {
         "thresholds": {
-          "primary": 155,
-          "secondary": 210,
-          "tertiary": 225
+          "primary": 106,
+          "secondary": 149,
+          "tertiary": 184
         },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
+        "separation": "native-mask-bands"
       },
-      "frame_threshold": 225,
-      "paper_normalization_radius": 12
+      "post_trace_transform": [
+        1.0097892742168615,
+        0,
+        0,
+        1.0035595309905296,
+        -3.1605865137198634,
+        -5.090866442541483
+      ]
     },
     "": {
-      "file": "reference/boston-274.jp2",
+      "file": "reference/cincinnati-1882-n0151.jp2",
       "box": [
-        2281,
-        2132,
-        2474,
-        2245
+        1035,
+        2820,
+        1239,
+        2940
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
-      ],
-      "threshold": 185,
-      "blur": 0.3,
-      "component_min_area": 2,
+      "threshold": 148,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.2,
+      "component_min_area": 4,
+      "alphamax": 0.91,
+      "tolerance": 0.18,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Reviewed native crop; preserve all engraving; exclude catalogue labels and prices. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform.",
+      "advance_width": 1928,
+      "height": 1014.3750779818281,
+      "y_min": 392.6665886848386,
+      "bearings": [
+        63.984692533093664,
+        63.843252647398685
+      ],
+      "notes": "The top loop of the flourish and the lower curl are both closed around the lettering.",
+      "frame_threshold": 186,
       "multitone": {
         "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 185
+          "primary": 98,
+          "secondary": 136,
+          "tertiary": 186
         },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
+        "separation": "native-mask-bands"
       },
-      "frame_threshold": 185
+      "monochrome_adaptive_threshold": {
+        "radius": 3,
+        "minimum": 124,
+        "maximum": 186,
+        "offset": 5
+      },
+      "post_trace_transform": [
+        1.0067113740240423,
+        0,
+        0,
+        0.999366944410779,
+        -8.326408332117353,
+        0.17299304704943097
+      ]
     },
     "": {
       "box": [
@@ -4150,43 +4547,51 @@
       "frame_threshold": 185
     },
     "": {
-      "file": "reference/boston-274.jp2",
+      "file": "reference/cincinnati-1882-n0139.jp2",
       "box": [
-        1860,
-        2653,
-        2016,
-        2765
+        979,
+        715,
+        1154,
+        829
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
-      ],
-      "threshold": 185,
-      "blur": 0.3,
-      "component_min_area": 2,
+      "threshold": 148,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.2,
+      "component_min_area": 4,
+      "alphamax": 0.93,
+      "tolerance": 0.21,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": " Crop edges measured against native ink to retain complete extremities. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform. Detached scan speck above barrel explicitly erased.",
+      "advance_width": 1928,
+      "height": 1140.7780937347468,
+      "y_min": 329.4719062652532,
+      "bearings": [
+        64.16654289110153,
+        64.0625
+      ],
+      "notes": "The end of the barrel has its own rim and the lines of the staves run between the hoops.",
+      "frame_threshold": 186,
       "multitone": {
         "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 185
+          "primary": 88,
+          "secondary": 127,
+          "tertiary": 186
         },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
+        "separation": "native-mask-bands"
       },
-      "frame_threshold": 185,
-      "erase": [
-        [
-          98,
-          1,
-          109,
-          11
-        ]
+      "monochrome_adaptive_threshold": {
+        "radius": 3,
+        "minimum": 88,
+        "maximum": 186,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        0.9731741437456123,
+        0,
+        0,
+        1.0155185328124263,
+        1.8833976913822426,
+        -9.477176316661598
       ]
     },
     "": {
@@ -4222,40 +4627,77 @@
       "frame_threshold": 185
     },
     "": {
+      "file": "reference/cincinnati-1882-n0139.jp2",
       "box": [
-        0,
-        0,
-        195,
-        90
+        96,
+        1346,
+        289,
+        1431
       ],
+      "threshold": 148,
       "rotation": 0,
-      "erase": [],
-      "height": 690.3448137754791,
-      "y_min": 559.0692592209872,
-      "center_vertical": false,
-      "bearings": [
-        53.55605272337974,
-        0
+      "erase": [
+        [
+          0,
+          0,
+          15,
+          4
+        ],
+        [
+          0,
+          79,
+          21,
+          84
+        ],
+        [
+          0,
+          22,
+          10,
+          50
+        ],
+        [
+          37,
+          10,
+          44,
+          18
+        ]
       ],
-      "blur": 0.24,
-      "threshold": 175,
+      "blur": 0.2,
       "component_min_area": 4,
+      "alphamax": 0.93,
+      "tolerance": 0.21,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 198,
+      "advance_width": 1928,
+      "height": 679.9733778607563,
+      "y_min": 559.981281133395,
+      "bearings": [
+        64.46324165653158,
+        63.921476729326514
+      ],
+      "notes": "The masts and rigging remain attached all the way to the hull.",
+      "frame_threshold": 166,
       "multitone": {
         "thresholds": {
-          "primary": 97,
-          "secondary": 151,
-          "tertiary": 198
+          "primary": 77,
+          "secondary": 116,
+          "tertiary": 166
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/newspaper-765-160.png",
-      "advance_width": 1928,
-      "ink_width": 1823.4295929762357,
-      "center": false
+      "monochrome_adaptive_threshold": {
+        "radius": 3,
+        "minimum": 89,
+        "maximum": 166,
+        "offset": 5
+      },
+      "post_trace_transform": [
+        1.0654915817727306,
+        0,
+        0,
+        1.0670365051067954,
+        -19.7105933035142,
+        -68.23209626677976
+      ]
     },
     "": {
       "box": [
@@ -4394,40 +4836,52 @@
       "center": false
     },
     "": {
+      "file": "reference/cincinnati-1882-n0139.jp2",
       "box": [
-        4284,
-        1607,
-        4727,
-        1866
+        696,
+        3064,
+        954,
+        3193
       ],
+      "threshold": 148,
       "rotation": 0,
       "erase": [],
-      "height": 906.989471432551,
-      "y_min": 444.8766686411304,
-      "center_vertical": false,
-      "bearings": [
-        56.90499233444597,
-        0
-      ],
-      "blur": 0.24,
-      "threshold": 130,
+      "blur": 0.2,
       "component_min_area": 4,
+      "alphamax": 0.93,
+      "tolerance": 0.21,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 197,
+      "advance_width": 1928,
+      "height": 890.562474338951,
+      "y_min": 454.6715728752538,
+      "bearings": [
+        64,
+        63.70767376998447
+      ],
+      "notes": "The rigging, furled sails and small pennants remain distinct from the masts.",
+      "frame_threshold": 186,
       "multitone": {
         "thresholds": {
-          "primary": 72,
-          "secondary": 128,
-          "tertiary": 197
+          "primary": 93,
+          "secondary": 132,
+          "tertiary": 186
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/atf-collective-1896-part31-page001.jpg",
-      "advance_width": 1928,
-      "ink_width": 1811.1237487857506,
-      "center": false
+      "monochrome_adaptive_threshold": {
+        "radius": 3,
+        "minimum": 105,
+        "maximum": 186,
+        "offset": 4
+      },
+      "post_trace_transform": [
+        0.9482235707892035,
+        0,
+        0,
+        0.9482235707892035,
+        1.0330096292306052,
+        47.315410422230684
+      ]
     },
     "": {
       "box": [
@@ -4466,72 +4920,100 @@
       "center": false
     },
     "": {
+      "file": "reference/cincinnati-1882-n0139.jp2",
       "box": [
-        0,
-        0,
-        247,
-        87
+        1906,
+        1350,
+        2153,
+        1433
       ],
+      "threshold": 148,
       "rotation": 0,
       "erase": [],
-      "height": 494.4618828232209,
-      "y_min": 646.8308317606252,
-      "center_vertical": false,
-      "bearings": [
-        74.77999430980815,
-        0
-      ],
-      "blur": 0.24,
-      "threshold": 175,
+      "blur": 0.2,
       "component_min_area": 4,
+      "alphamax": 0.93,
+      "tolerance": 0.21,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 198,
+      "advance_width": 1928,
+      "height": 496.09279563550024,
+      "y_min": 648.9072043644998,
+      "bearings": [
+        73.05426371368401,
+        73.53182081185469
+      ],
+      "notes": "The upper works, length of the hull and the wisp above the funnel are intact.",
+      "frame_threshold": 186,
       "multitone": {
         "thresholds": {
-          "primary": 97,
-          "secondary": 151,
-          "tertiary": 198
+          "primary": 120,
+          "secondary": 159,
+          "tertiary": 186
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/newspaper-765-161.png",
-      "advance_width": 1928,
-      "ink_width": 1785.5591793105705,
-      "center": false
+      "monochrome_adaptive_threshold": {
+        "radius": 3,
+        "minimum": 120,
+        "maximum": 186,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        1.0140557004495367,
+        0,
+        0,
+        1.0164148129574948,
+        -4.408592591461002,
+        -11.762424057871954
+      ]
     },
     "": {
-      "file": "reference/boston-274.jp2",
+      "file": "reference/cincinnati-1882-n0139.jp2",
       "box": [
-        2468,
-        3296,
-        2660,
-        3387
+        1715,
+        1705,
+        1925,
+        1804
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "threshold": 148,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.2,
+      "component_min_area": 4,
+      "alphamax": 0.93,
+      "tolerance": 0.21,
+      "fill_holes": 0,
+      "advance_width": 1928,
+      "height": 802.7213595499958,
+      "y_min": 498.2786404500042,
       "bearings": [
         64,
-        64
+        64.23549801218292
       ],
-      "threshold": 185,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Reviewed native crop; preserve all engraving; exclude catalogue labels and prices. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform.",
+      "notes": "The cabin, railings and steamer funnels are distinct below the plume of smoke.",
+      "frame_threshold": 186,
       "multitone": {
         "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 185
+          "primary": 115,
+          "secondary": 154,
+          "tertiary": 186
         },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
+        "separation": "native-mask-bands"
       },
-      "frame_threshold": 185
+      "monochrome_adaptive_threshold": {
+        "radius": 3,
+        "minimum": 127,
+        "maximum": 186,
+        "offset": 5
+      },
+      "post_trace_transform": [
+        0.9563041987182875,
+        0,
+        0,
+        0.9563041987182875,
+        3.7528354807478763,
+        36.189055452763796
+      ]
     },
     "": {
       "file": "reference/boston-274.jp2",
@@ -4671,36 +5153,59 @@
       "frame_threshold": 185
     },
     "": {
-      "file": "reference/boston-275.jp2",
+      "file": "reference/cincinnati-1882-n0139.jp2",
       "box": [
-        424,
-        718,
-        577,
-        832
+        330,
+        2359,
+        514,
+        2489
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "threshold": 148,
+      "rotation": 0,
+      "erase": [
+        [
+          170,
+          67,
+          177,
+          73
+        ]
+      ],
+      "blur": 0.2,
+      "component_min_area": 4,
+      "alphamax": 0.93,
+      "tolerance": 0.21,
+      "fill_holes": 0,
+      "advance_width": 1928,
+      "height": 1277.1470036941594,
+      "y_min": 261.36080654674964,
       "bearings": [
         64,
-        64
+        64.01644845473879
       ],
-      "threshold": 185,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": " Crop edges measured against native ink to retain complete extremities. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform.",
+      "notes": "The tail feathers are connected to the wing and both feet touch the ground.",
+      "frame_threshold": 176,
       "multitone": {
         "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 185
+          "primary": 75,
+          "secondary": 114,
+          "tertiary": 176
         },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
+        "separation": "native-mask-bands"
       },
-      "frame_threshold": 185
+      "monochrome_adaptive_threshold": {
+        "radius": 3,
+        "minimum": 94,
+        "maximum": 176,
+        "offset": 5
+      },
+      "post_trace_transform": [
+        0.9824426374691851,
+        0,
+        0,
+        1.0182433264865625,
+        -2.9318202838145453,
+        -15.601378257595343
+      ]
     },
     "": {
       "file": "reference/boston-275.jp2",
@@ -4835,100 +5340,156 @@
       "frame_threshold": 185
     },
     "": {
-      "file": "reference/boston-275.jp2",
+      "file": "reference/cincinnati-1882-n0181.jp2",
       "box": [
-        565,
-        1063,
-        769,
-        1252
+        988,
+        2759,
+        1216,
+        2983
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
+      "threshold": 148,
+      "rotation": 0,
+      "erase": [
+        [
+          196,
+          0,
+          228,
+          37
+        ]
       ],
-      "threshold": 185,
-      "blur": 0.3,
+      "blur": 0.2,
       "component_min_area": 2,
+      "alphamax": 0.9,
+      "tolerance": 0.19,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Reviewed native crop; preserve all engraving; exclude catalogue labels and prices. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform.",
+      "advance_width": 1928,
+      "height": 1740.1334668082834,
+      "y_min": 30,
+      "bearings": [
+        63.88190372413625,
+        64.05327820804314
+      ],
+      "notes": "The heads, feathers, feet and hatched ground of the two birds are separate.",
+      "frame_threshold": 178,
       "multitone": {
         "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 185
+          "primary": 88,
+          "secondary": 115,
+          "tertiary": 178
         },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
+        "separation": "native-mask-bands"
       },
-      "frame_threshold": 185
+      "monochrome_adaptive_threshold": {
+        "minimum": 98,
+        "maximum": 178,
+        "radius": 3,
+        "offset": 5
+      },
+      "post_trace_transform": [
+        1.0262627240979594,
+        0,
+        0,
+        1.0072888254625991,
+        -14.114063307308697,
+        -4.338531977283992
+      ]
     },
     "": {
-      "file": "reference/boston-275.jp2",
+      "file": "reference/cincinnati-1882-n0139.jp2",
       "box": [
-        814,
-        1108,
-        916,
-        1204
+        600,
+        715,
+        717,
+        830
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "threshold": 148,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.2,
+      "component_min_area": 4,
+      "alphamax": 0.93,
+      "tolerance": 0.21,
+      "fill_holes": 0,
+      "advance_width": 1928,
+      "height": 1768.6556249771631,
+      "y_min": 15.621257700663637,
       "bearings": [
         64,
-        64
+        63.722714145994814
       ],
-      "threshold": 185,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Reviewed native crop; preserve all engraving; exclude catalogue labels and prices. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform.",
+      "notes": "The bird has an unbroken breast and the leafy branch retains its side shoots.",
+      "frame_threshold": 186,
       "multitone": {
         "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 185
+          "primary": 106,
+          "secondary": 145,
+          "tertiary": 186
         },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
+        "separation": "native-mask-bands"
       },
-      "frame_threshold": 185
+      "monochrome_adaptive_threshold": {
+        "radius": 3,
+        "minimum": 106,
+        "maximum": 186,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        1.0079217317656077,
+        0,
+        0,
+        1.0010911411615069,
+        2.4218646758687328,
+        -3.8701223080641967
+      ]
     },
     "": {
-      "file": "reference/boston-275.jp2",
+      "file": "reference/cincinnati-1882-n0181.jp2",
       "box": [
-        975,
-        981,
-        1289,
-        1286
+        758,
+        1135,
+        1167,
+        1536
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "threshold": 215,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.26,
+      "component_min_area": 9,
+      "alphamax": 0.91,
+      "tolerance": 0.21,
+      "fill_holes": 0,
+      "advance_width": 1928,
+      "height": 1750.29393733466,
+      "y_min": 24.845299461620748,
       "bearings": [
-        64,
+        63.844579371012856,
         64
       ],
-      "threshold": 185,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": " Crop edges measured against native ink to retain complete extremities. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform.",
+      "notes": "The wing feathers overlap on the dark side of the rooster. A low plant and strokes of shade lie below the tail.",
+      "frame_threshold": 194,
       "multitone": {
         "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 185
+          "primary": 72,
+          "secondary": 133,
+          "tertiary": 194
         },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
+        "separation": "native-mask-bands"
       },
-      "frame_threshold": 185
+      "monochrome_adaptive_threshold": {
+        "minimum": 88,
+        "maximum": 185,
+        "radius": 3.3,
+        "offset": 6
+      },
+      "paper_normalization_radius": 8,
+      "post_trace_transform": [
+        1.0034199466781304,
+        0,
+        0,
+        1.0034199466781304,
+        18.19898994136861,
+        -2.9209087173663875
+      ]
     },
     "": {
       "file": "reference/boston-275.jp2",
@@ -5063,40 +5624,52 @@
       "frame_threshold": 185
     },
     "": {
+      "file": "reference/cincinnati-1882-n0139.jp2",
       "box": [
-        0,
-        0,
-        348,
-        137
+        1467,
+        2831,
+        1849,
+        2964
       ],
+      "threshold": 148,
       "rotation": 0,
       "erase": [],
-      "height": 595.4331842799207,
-      "y_min": 603.1851468951922,
-      "center_vertical": false,
-      "bearings": [
-        59.22170376061158,
-        0
-      ],
-      "blur": 0.24,
-      "threshold": 175,
+      "blur": 0.2,
       "component_min_area": 4,
+      "alphamax": 0.93,
+      "tolerance": 0.21,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 198,
+      "advance_width": 1928,
+      "height": 590.4009707313669,
+      "y_min": 604.7544467966325,
+      "bearings": [
+        64,
+        64
+      ],
+      "notes": "All the riders have complete heads. Reins and the extended legs show through the shadows.",
+      "frame_threshold": 186,
       "multitone": {
         "thresholds": {
-          "primary": 97,
-          "secondary": 151,
-          "tertiary": 198
+          "primary": 99,
+          "secondary": 138,
+          "tertiary": 186
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/newspaper-765-180.png",
-      "advance_width": 1928,
-      "ink_width": 1807.7073955337466,
-      "center": false
+      "monochrome_adaptive_threshold": {
+        "radius": 3,
+        "minimum": 99,
+        "maximum": 186,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        0.9719222462203023,
+        0,
+        0,
+        1.0059881607114496,
+        -0.14686825053991015,
+        -4.87437859450597
+      ]
     },
     "": {
       "file": "reference/boston-275.jp2",
@@ -5167,116 +5740,148 @@
       "center": false
     },
     "": {
-      "file": "reference/ryan-1894-leaf-291.jp2",
+      "file": "reference/cincinnati-1882-n0139.jp2",
       "box": [
-        1449,
-        2870,
-        1590,
-        2974
+        520,
+        912,
+        676,
+        1027
       ],
-      "threshold": 163,
-      "frame_threshold": 202,
-      "blur": 0.24,
-      "component_min_area": 3,
+      "threshold": 148,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.2,
+      "component_min_area": 4,
+      "alphamax": 0.93,
+      "tolerance": 0.21,
       "fill_holes": 0,
-      "alphamax": 0.8,
-      "tolerance": 0.34,
-      "height": 1500,
-      "y_min": 0,
-      "bearings": [
-        0,
-        0
-      ],
       "advance_width": 1928,
-      "post_trace_transform": [
-        0.8745677843300784,
-        0,
-        0,
-        0.8584514274235108,
-        54.64891652023927,
-        255.82015898992074
+      "height": 1262,
+      "y_min": 269,
+      "bearings": [
+        64,
+        63.551973502885176
       ],
-      "notes": "Ryan No. 6239. The source fit retains the earlier icon frame and advance.",
+      "notes": "The mane, saddle and tail remain individually legible. The body is complete above the raised hoof.",
+      "frame_threshold": 186,
       "multitone": {
         "thresholds": {
-          "primary": 83,
-          "secondary": 156,
-          "tertiary": 202
+          "primary": 80,
+          "secondary": 119,
+          "tertiary": 186
         },
         "separation": "native-mask-bands"
-      }
+      },
+      "monochrome_adaptive_threshold": {
+        "radius": 3,
+        "minimum": 102,
+        "maximum": 186,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        1.0185663153693088,
+        0,
+        0,
+        1.0178182409945935,
+        -12.392473652698072,
+        -13.694096307004543
+      ]
     },
     "": {
+      "file": "reference/cincinnati-1882-n0139.jp2",
       "box": [
-        0,
-        0,
-        250,
-        138
+        291,
+        362,
+        437,
+        444
       ],
+      "threshold": 148,
       "rotation": 0,
       "erase": [],
-      "height": 906.2011984824484,
-      "y_min": 448.15417495448145,
-      "center_vertical": false,
-      "bearings": [
-        201.2176127589062,
-        0
-      ],
-      "blur": 0.24,
-      "threshold": 164,
+      "blur": 0.2,
       "component_min_area": 4,
+      "alphamax": 0.93,
+      "tolerance": 0.21,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 198,
+      "advance_width": 1928,
+      "height": 902.2216498636094,
+      "y_min": 448.7783501363906,
+      "bearings": [
+        203.56846756230186,
+        203
+      ],
+      "notes": "The back, belly and hind leg meet the outlines of the neck and tail.",
+      "frame_threshold": 185,
       "multitone": {
         "thresholds": {
-          "primary": 97,
-          "secondary": 151,
-          "tertiary": 198
+          "primary": 106,
+          "secondary": 145,
+          "tertiary": 185
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/newspaper-765-172.png",
-      "advance_width": 1928,
-      "ink_width": 1526.537228407032,
-      "center": false
+      "monochrome_adaptive_threshold": {
+        "radius": 4,
+        "minimum": 136,
+        "maximum": 185,
+        "offset": 4
+      },
+      "post_trace_transform": [
+        0.8820044215901858,
+        0,
+        0,
+        0.8820044215901858,
+        20.08545306617077,
+        106.85694950591949
+      ]
     },
     "": {
+      "file": "reference/cincinnati-1882-n0139.jp2",
       "box": [
-        0,
-        0,
-        157,
-        129
+        1051,
+        2593,
+        1219,
+        2729
       ],
+      "threshold": 148,
       "rotation": 0,
       "erase": [],
-      "height": 1317.0260019057746,
-      "y_min": 246.138167148869,
-      "center_vertical": false,
-      "bearings": [
-        64.24336426288076,
-        0
-      ],
-      "blur": 0.24,
-      "threshold": 175,
+      "blur": 0.2,
       "component_min_area": 4,
+      "alphamax": 0.93,
+      "tolerance": 0.21,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 198,
+      "advance_width": 1928,
+      "height": 1319.3892741888412,
+      "y_min": 240.1456588904977,
+      "bearings": [
+        63.74047358083551,
+        64.23636363636365
+      ],
+      "notes": "The breast, legs and hatching of the flanks are present.",
+      "frame_threshold": 186,
       "multitone": {
         "thresholds": {
-          "primary": 97,
-          "secondary": 151,
-          "tertiary": 198
+          "primary": 92,
+          "secondary": 131,
+          "tertiary": 186
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/newspaper-765-434.png",
-      "advance_width": 1928,
-      "ink_width": 1798.1302473954686,
-      "center": false
+      "monochrome_adaptive_threshold": {
+        "radius": 3,
+        "minimum": 97,
+        "maximum": 186,
+        "offset": 4
+      },
+      "post_trace_transform": [
+        1.0092563066171585,
+        0,
+        0,
+        1.0092563066171585,
+        51.44097724710332,
+        -13.965952279083353
+      ]
     },
     "": {
       "file": "reference/boston-275.jp2",
@@ -5347,36 +5952,53 @@
       "center": false
     },
     "": {
-      "file": "reference/boston-275.jp2",
+      "file": "reference/cincinnati-1882-n0177.jp2",
       "box": [
-        427,
-        2241,
-        816,
-        2467
+        1167,
+        1808,
+        1657,
+        2088
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "threshold": 215,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.26,
+      "component_min_area": 7,
+      "alphamax": 0.91,
+      "tolerance": 0.21,
+      "fill_holes": 0,
+      "advance_width": 1928,
+      "height": 1029.9477809390007,
+      "y_min": 385.0639167094841,
       "bearings": [
-        64,
+        63.72312247338778,
         64
       ],
-      "threshold": 185,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": " Crop edges measured against native ink to retain complete extremities. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform.",
+      "notes": "The dark patches on the shoulder and the irregular marks along the underside of the cow remain distinct.",
+      "frame_threshold": 194,
       "multitone": {
         "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 185
+          "primary": 72,
+          "secondary": 133,
+          "tertiary": 194
         },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
+        "separation": "native-mask-bands"
       },
-      "frame_threshold": 185
+      "monochrome_adaptive_threshold": {
+        "minimum": 78,
+        "maximum": 194,
+        "radius": 3.2,
+        "offset": 6
+      },
+      "paper_normalization_radius": 8,
+      "post_trace_transform": [
+        1.0023895106398766,
+        0,
+        0,
+        1.0023895106398766,
+        -2.203377800038311,
+        -1.0120523207606311
+      ]
     },
     "": {
       "file": "reference/boston-275.jp2",
@@ -5475,36 +6097,52 @@
       "frame_threshold": 185
     },
     "": {
-      "file": "reference/boston-275.jp2",
+      "file": "reference/cincinnati-1882-n0139.jp2",
       "box": [
-        876,
-        2392,
-        1040,
-        2522
+        635,
+        2600,
+        811,
+        2734
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "threshold": 148,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.2,
+      "component_min_area": 4,
+      "alphamax": 0.93,
+      "tolerance": 0.21,
+      "fill_holes": 0,
+      "advance_width": 1928,
+      "height": 1354.9291601475104,
+      "y_min": 222.625,
       "bearings": [
         64,
-        64
+        63.92763744501622
       ],
-      "threshold": 185,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Reviewed native crop; preserve all engraving; exclude catalogue labels and prices. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform.",
+      "notes": "The fleece is distinct from the legs, muzzle and shaded ground below.",
+      "frame_threshold": 184,
       "multitone": {
         "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 185
+          "primary": 84,
+          "secondary": 123,
+          "tertiary": 184
         },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
+        "separation": "native-mask-bands"
       },
-      "frame_threshold": 185
+      "monochrome_adaptive_threshold": {
+        "radius": 3,
+        "minimum": 84,
+        "maximum": 184,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        0.9821868314832135,
+        0,
+        0,
+        1.015066619675074,
+        -15.833232903886937,
+        -15.017519468899536
+      ]
     },
     "": {
       "file": "reference/ryan-1894-leaf-292.jp2",
@@ -5883,36 +6521,71 @@
       "frame_threshold": 185
     },
     "": {
-      "file": "reference/boston-275.jp2",
+      "file": "reference/cincinnati-1882-n0146.jp2",
       "box": [
-        1428,
-        746,
-        1685,
-        896
+        1421,
+        462,
+        1739,
+        663
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
+      "threshold": 168,
+      "rotation": 0,
+      "erase": [
+        [
+          147,
+          15,
+          153,
+          26
+        ],
+        [
+          269,
+          35,
+          282,
+          42
+        ],
+        [
+          83,
+          191,
+          92,
+          199
+        ]
       ],
-      "threshold": 185,
-      "blur": 0.3,
-      "component_min_area": 2,
+      "blur": 0.26,
+      "component_min_area": 5,
+      "alphamax": 0.91,
+      "tolerance": 0.21,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": " Crop edges measured against native ink to retain complete extremities. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform.",
+      "advance_width": 1928,
+      "height": 1072.111111111111,
+      "y_min": 363.8888888888889,
+      "bearings": [
+        64.40899603135713,
+        63.94450474156315
+      ],
+      "notes": "The dog is shown running, with its legs extended. The left patch of ground and the back of the hind leg retain their fine parallel lines.",
+      "frame_threshold": 184,
       "multitone": {
         "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 185
+          "primary": 75,
+          "secondary": 136,
+          "tertiary": 184
         },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
+        "separation": "native-mask-bands"
       },
-      "frame_threshold": 185
+      "monochrome_adaptive_threshold": {
+        "minimum": 94,
+        "maximum": 184,
+        "radius": 3.1,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        1.005676731719644,
+        0,
+        0,
+        1.005676731719644,
+        -12.53728613041892,
+        -8.621940218961413
+      ]
     },
     "": {
       "file": "reference/boston-275.jp2",
@@ -6785,140 +7458,204 @@
       "frame_threshold": 185
     },
     "": {
+      "file": "reference/cincinnati-1882-n0164.jp2",
       "box": [
-        0,
-        0,
-        151,
-        130
+        1019,
+        3119,
+        1186,
+        3270
       ],
+      "threshold": 168,
       "rotation": 0,
-      "erase": [],
-      "height": 1679.974578701062,
-      "y_min": 59.16579969169405,
-      "center_vertical": false,
-      "bearings": [
-        51.40727516440934,
-        0
+      "erase": [
+        [
+          117,
+          141,
+          127,
+          147
+        ]
       ],
-      "blur": 0.24,
-      "threshold": 175,
-      "component_min_area": 4,
+      "blur": 0.26,
+      "component_min_area": 7,
+      "alphamax": 0.91,
+      "tolerance": 0.21,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 198,
+      "advance_width": 1928,
+      "height": 1595.9393178182727,
+      "y_min": 102.31663324216362,
+      "bearings": [
+        63.90141036963864,
+        63.948523727531665
+      ],
+      "notes": "Links of the chain, the short Roman numerals and the movement beside the dial are distinct.",
+      "frame_threshold": 185,
       "multitone": {
         "thresholds": {
-          "primary": 97,
-          "secondary": 151,
-          "tertiary": 198
+          "primary": 70,
+          "secondary": 123,
+          "tertiary": 185
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/newspaper-766-86.png",
-      "advance_width": 1928,
-      "ink_width": 1825.6993271266988,
-      "center": false
+      "monochrome_adaptive_threshold": {
+        "minimum": 85,
+        "maximum": 181,
+        "radius": 3.2,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        1.0202807247797576,
+        0,
+        0,
+        1.0202807247797576,
+        12.616924879282465,
+        -9.338330107715478
+      ]
     },
     "": {
-      "file": "reference/boston-275.jp2",
+      "file": "reference/cincinnati-1882-n0164.jp2",
       "box": [
-        2102,
-        2361,
-        2333,
-        2553
+        985,
+        2718,
+        1281,
+        2948
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
-      ],
-      "threshold": 185,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": " Crop edges measured against native ink to retain complete extremities. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform.",
-      "multitone": {
-        "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 185
-        },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
-      },
-      "frame_threshold": 185
-    },
-    "": {
-      "box": [
-        0,
-        0,
-        258,
-        91
-      ],
+      "threshold": 168,
       "rotation": 0,
       "erase": [],
-      "height": 431.33835361729575,
-      "y_min": 685.090418387243,
-      "center_vertical": false,
-      "bearings": [
-        64.83117667753648,
-        0
-      ],
-      "blur": 0.24,
-      "threshold": 175,
-      "component_min_area": 4,
+      "blur": 0.26,
+      "component_min_area": 7,
+      "alphamax": 0.91,
+      "tolerance": 0.21,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 198,
+      "advance_width": 1928,
+      "height": 1347.0305841442491,
+      "y_min": 226.67008638361742,
+      "bearings": [
+        64,
+        63.789371426869366
+      ],
+      "notes": "The chain and winding ring sit clear of the case and the small cylinder at the right.",
+      "frame_threshold": 185,
       "multitone": {
         "thresholds": {
-          "primary": 97,
-          "secondary": 151,
-          "tertiary": 198
+          "primary": 70,
+          "secondary": 123,
+          "tertiary": 185
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/newspaper-766-177.png",
-      "advance_width": 1928,
-      "ink_width": 1801.0659380676,
-      "center": false
+      "monochrome_adaptive_threshold": {
+        "minimum": 85,
+        "maximum": 181,
+        "radius": 3.2,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        1.0116856167424735,
+        0,
+        0,
+        1.0116856167424735,
+        20.697943697086544,
+        -11.313177407961803
+      ]
     },
-    "": {
-      "file": "reference/boston-275.jp2",
+    "": {
+      "file": "reference/cincinnati-1882-n0139.jp2",
       "box": [
-        1688,
-        2725,
-        2021,
-        2920
+        1591,
+        1352,
+        1858,
+        1427
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "threshold": 148,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.2,
+      "component_min_area": 4,
+      "alphamax": 0.93,
+      "tolerance": 0.21,
+      "fill_holes": 0,
+      "advance_width": 1928,
+      "height": 432.26883933101897,
+      "y_min": 683.731160668981,
       "bearings": [
         64,
-        64
+        63.79676024499122
       ],
-      "threshold": 185,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Reviewed native crop; preserve all engraving; exclude catalogue labels and prices. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform.",
+      "notes": "Both spectacle rims retain their lower edges. The bridge and the folded arms cross separately.",
+      "frame_threshold": 186,
       "multitone": {
         "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 185
+          "primary": 119,
+          "secondary": 158,
+          "tertiary": 186
         },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
+        "separation": "native-mask-bands"
       },
-      "frame_threshold": 185
+      "monochrome_adaptive_threshold": {
+        "radius": 3,
+        "minimum": 119,
+        "maximum": 186,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        0.9624582849645409,
+        0,
+        0,
+        1.0079022846979364,
+        6.252502902127503,
+        -11.534364082557659
+      ]
+    },
+    "": {
+      "file": "reference/cincinnati-1882-n0152.jp2",
+      "box": [
+        2071,
+        358,
+        2288,
+        504
+      ],
+      "threshold": 168,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.23,
+      "component_min_area": 7,
+      "alphamax": 0.91,
+      "tolerance": 0.21,
+      "fill_holes": 0,
+      "advance_width": 1928,
+      "height": 999.5377538267962,
+      "y_min": 400.2122461732037,
+      "bearings": [
+        64,
+        64.07273700095152
+      ],
+      "notes": "Three concentric arcs describe the iris. Hatch marks under the brow are separate from the line of the raised eyelid.",
+      "frame_threshold": 201,
+      "multitone": {
+        "thresholds": {
+          "primary": 84,
+          "secondary": 152,
+          "tertiary": 201
+        },
+        "separation": "native-mask-bands"
+      },
+      "monochrome_adaptive_threshold": {
+        "minimum": 93,
+        "maximum": 201,
+        "radius": 3.4,
+        "offset": 7
+      },
+      "paper_normalization_radius": 6,
+      "post_trace_transform": [
+        1.0115968053055393,
+        0,
+        0,
+        1.0115968053055393,
+        162.752717692298,
+        -11.507653586150695
+      ]
     },
     "": {
       "file": "reference/boston-275.jp2",
@@ -6985,72 +7722,107 @@
       "frame_threshold": 185
     },
     "": {
+      "file": "reference/cincinnati-1882-n0182.jp2",
       "box": [
-        1641,
-        1801,
-        2251,
-        2068
+        1126,
+        181,
+        1810,
+        476
       ],
+      "threshold": 148,
       "rotation": 0,
       "erase": [],
-      "height": 810.5013251558656,
-      "y_min": 495.8152867977969,
-      "center_vertical": false,
-      "bearings": [
-        62.68189690433163,
-        0
-      ],
-      "blur": 0.24,
-      "threshold": 168,
-      "component_min_area": 4,
+      "blur": 0.2,
+      "component_min_area": 2,
+      "alphamax": 0.9,
+      "tolerance": 0.19,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 196,
+      "advance_width": 1928,
+      "height": 810.375,
+      "y_min": 495,
+      "bearings": [
+        63.6393202250021,
+        64.03425461218126
+      ],
+      "notes": "Thin lines model the curve above the individual teeth.",
+      "frame_threshold": 158,
       "multitone": {
         "thresholds": {
-          "primary": 84,
-          "secondary": 142,
-          "tertiary": 196
+          "primary": 68,
+          "secondary": 95,
+          "tertiary": 158
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/msj-1878-leaf-0861.jp2",
-      "advance_width": 1928,
-      "ink_width": 1802.6731257628144,
-      "center": false
+      "monochrome_adaptive_threshold": {
+        "minimum": 68,
+        "maximum": 158,
+        "radius": 3,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        0.9333283394315327,
+        0,
+        0,
+        0.9333283394315327,
+        3.8423649007741005,
+        60.62451083309111
+      ]
     },
     "": {
-      "file": "reference/boston-275.jp2",
+      "file": "reference/cincinnati-1882-n0139.jp2",
       "box": [
-        2383,
-        2881,
-        2508,
-        2954
+        532,
+        1346,
+        677,
+        1427
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
+      "threshold": 148,
+      "rotation": 0,
+      "erase": [
+        [
+          0,
+          53,
+          4,
+          61
+        ]
       ],
-      "threshold": 185,
-      "blur": 0.3,
-      "component_min_area": 2,
+      "blur": 0.2,
+      "component_min_area": 4,
+      "alphamax": 0.93,
+      "tolerance": 0.21,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": " Crop edges measured against native ink to retain complete extremities. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform.",
+      "advance_width": 1928,
+      "height": 912.4999061678789,
+      "y_min": 444,
+      "bearings": [
+        63.859804548351235,
+        64.14087788728261
+      ],
+      "notes": "The teeth and the upper grooves of the plate are distinct.",
+      "frame_threshold": 186,
       "multitone": {
         "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 185
+          "primary": 72,
+          "secondary": 111,
+          "tertiary": 186
         },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
+        "separation": "native-mask-bands"
       },
-      "frame_threshold": 185
+      "monochrome_adaptive_threshold": {
+        "radius": 3,
+        "minimum": 72,
+        "maximum": 186,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        1.010193565767392,
+        0,
+        0,
+        1.035818303132814,
+        -15.742071715644101,
+        -26.317528514427977
+      ]
     },
     "": {
       "file": "reference/boston-275.jp2",
@@ -7154,36 +7926,60 @@
       "center": false
     },
     "": {
-      "file": "reference/boston-275.jp2",
+      "file": "reference/cincinnati-1882-n0166.jp2",
       "box": [
-        2067,
-        3081,
-        2247,
-        3285
+        1085,
+        2185,
+        1322,
+        2438
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
+      "threshold": 215,
+      "rotation": 0,
+      "erase": [
+        [
+          118,
+          224,
+          132,
+          232
+        ]
+      ],
+      "blur": 0.26,
+      "component_min_area": 7,
+      "alphamax": 0.91,
+      "tolerance": 0.21,
+      "fill_holes": 0,
+      "advance_width": 1725,
+      "height": 1799.7624907561387,
       "y_min": 0,
       "bearings": [
-        64,
-        64
+        64.14641304844163,
+        64.56435845066494
       ],
-      "threshold": 185,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Reviewed native crop; preserve all engraving; exclude catalogue labels and prices. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform.",
+      "notes": "The leafy band across the middle, the glint on the foot and the lines inside the mouth survive together.",
+      "frame_threshold": 196,
       "multitone": {
         "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 185
+          "primary": 76,
+          "secondary": 134,
+          "tertiary": 196
         },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
+        "separation": "native-mask-bands"
       },
-      "frame_threshold": 185
+      "monochrome_adaptive_threshold": {
+        "minimum": 76,
+        "maximum": 195,
+        "radius": 3.45,
+        "offset": 7
+      },
+      "paper_normalization_radius": 8,
+      "post_trace_transform": [
+        0.9922308175628244,
+        0,
+        0,
+        0.9922308175628244,
+        -8.006225971562003,
+        6.035767185427403
+      ]
     },
     "": {
       "file": "reference/boston-275.jp2",
@@ -7250,72 +8046,107 @@
       "frame_threshold": 185
     },
     "": {
+      "file": "reference/cincinnati-1882-n0162.jp2",
       "box": [
-        0,
-        0,
-        396,
-        285
+        1141,
+        3338,
+        1391,
+        3514
       ],
+      "threshold": 148,
       "rotation": 0,
       "erase": [],
-      "height": 1278.7588381631638,
-      "y_min": 260.4979855093033,
-      "center_vertical": false,
-      "bearings": [
-        40.9545343226709,
-        0
-      ],
-      "blur": 0.24,
-      "threshold": 175,
+      "blur": 0.2,
       "component_min_area": 4,
+      "alphamax": 0.91,
+      "tolerance": 0.18,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 198,
+      "advance_width": 1928,
+      "height": 1278,
+      "y_min": 261,
+      "bearings": [
+        64.2,
+        64.0
+      ],
+      "notes": "The lining of the open trunk, corner fittings and raised handle are separate.",
+      "frame_threshold": 181,
       "multitone": {
         "thresholds": {
-          "primary": 97,
-          "secondary": 151,
-          "tertiary": 198
+          "primary": 68,
+          "secondary": 106,
+          "tertiary": 181
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/newspaper-873-2685.png",
-      "advance_width": 1928,
-      "ink_width": 1823.3872967001423,
-      "center": false
+      "monochrome_adaptive_threshold": {
+        "radius": 3,
+        "minimum": 81,
+        "maximum": 181,
+        "offset": 5
+      },
+      "post_trace_transform": [
+        0.9897745603142043,
+        0,
+        0,
+        1.0222818160245677,
+        -4.694369873217738,
+        -19.979769437465734
+      ]
     },
     "": {
-      "file": "reference/boston-275.jp2",
+      "file": "reference/cincinnati-1882-n0139.jp2",
       "box": [
-        2047,
-        3508,
-        2284,
-        3636
+        45,
+        3052,
+        340,
+        3197
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "threshold": 148,
+      "rotation": 0,
+      "erase": [
+        [
+          0,
+          0,
+          49,
+          144
+        ]
+      ],
+      "blur": 0.2,
+      "component_min_area": 4,
+      "alphamax": 0.93,
+      "tolerance": 0.21,
+      "fill_holes": 0,
+      "advance_width": 1928,
+      "height": 860.2604628354527,
+      "y_min": 470,
       "bearings": [
         64,
-        64
+        63.865345442483886
       ],
-      "threshold": 185,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Reviewed native crop; preserve all engraving; exclude catalogue labels and prices. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform.",
+      "notes": "The end slats of the trunk and the fastenings at the front are distinct.",
+      "frame_threshold": 142,
       "multitone": {
         "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 185
+          "primary": 57,
+          "secondary": 96,
+          "tertiary": 142
         },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
+        "separation": "native-mask-bands"
       },
-      "frame_threshold": 185
+      "monochrome_adaptive_threshold": {
+        "radius": 3,
+        "minimum": 84,
+        "maximum": 142,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        1.0314965157057423,
+        0,
+        0,
+        1.0097796704482869,
+        -13.725112417509308,
+        -8.599728505710686
+      ]
     },
     "": {
       "file": "reference/boston-275.jp2",
@@ -7382,40 +8213,52 @@
       "frame_threshold": 185
     },
     "": {
+      "file": "reference/cincinnati-1882-n0139.jp2",
       "box": [
-        0,
-        0,
-        250,
-        137
+        1889,
+        2817,
+        2152,
+        2943
       ],
+      "threshold": 148,
       "rotation": 0,
       "erase": [],
-      "height": 829.4784702370699,
-      "y_min": 482.49558363414036,
-      "center_vertical": false,
-      "bearings": [
-        56.660270091855885,
-        0
-      ],
-      "blur": 0.24,
-      "threshold": 175,
+      "blur": 0.2,
       "component_min_area": 4,
+      "alphamax": 0.93,
+      "tolerance": 0.21,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 198,
+      "advance_width": 1928,
+      "height": 827.5463322787589,
+      "y_min": 486.10981137239054,
+      "bearings": [
+        64,
+        64
+      ],
+      "notes": "Both wheels retain their spokes and are joined to the closed carriage body.",
+      "frame_threshold": 186,
       "multitone": {
         "thresholds": {
-          "primary": 97,
-          "secondary": 151,
-          "tertiary": 198
+          "primary": 93,
+          "secondary": 132,
+          "tertiary": 186
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/newspaper-765-77.png",
-      "advance_width": 1928,
-      "ink_width": 1814.2376600733078,
-      "center": false
+      "monochrome_adaptive_threshold": {
+        "radius": 4,
+        "minimum": 93,
+        "maximum": 186,
+        "offset": 4
+      },
+      "post_trace_transform": [
+        0.9783687068333593,
+        0,
+        0,
+        1.007475511599433,
+        3.096369290997359,
+        -8.482957632609214
+      ]
     },
     "": {
       "file": "reference/boston-276.jp2",
@@ -8058,36 +8901,52 @@
       "frame_threshold": 185
     },
     "": {
-      "file": "reference/boston-276.jp2",
+      "file": "reference/cincinnati-1882-n0139.jp2",
       "box": [
-        333,
-        1903,
-        433,
-        1980
+        260,
+        727,
+        376,
+        822
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "threshold": 148,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.2,
+      "component_min_area": 4,
+      "alphamax": 0.93,
+      "tolerance": 0.21,
+      "fill_holes": 0,
+      "advance_width": 1928,
+      "height": 1167.7764222361839,
+      "y_min": 316.22357776381625,
       "bearings": [
         64,
-        64
+        63.629050340356116
       ],
-      "threshold": 185,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Lower label excluded after native crop review. Crop edges measured against native ink to retain complete extremities. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform.",
+      "notes": "The right gable is intact. The roof and the wall show individual engraved lines.",
+      "frame_threshold": 183,
       "multitone": {
         "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 185
+          "primary": 110,
+          "secondary": 149,
+          "tertiary": 183
         },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
+        "separation": "native-mask-bands"
       },
-      "frame_threshold": 185
+      "monochrome_adaptive_threshold": {
+        "radius": 3,
+        "minimum": 110,
+        "maximum": 183,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        1.0234960504659782,
+        0,
+        0,
+        1.0234960504659782,
+        141.6709388271712,
+        -32.5937032238096
+      ]
     },
     "": {
       "box": [
@@ -8190,76 +9049,101 @@
       "frame_threshold": 185
     },
     "": {
-      "file": "reference/boston-276.jp2",
+      "file": "reference/cincinnati-1882-n0182.jp2",
       "box": [
-        639,
-        2016,
-        783,
-        2177
+        653,
+        1205,
+        859,
+        1415
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
-      ],
-      "threshold": 185,
-      "blur": 0.3,
-      "component_min_area": 2,
+      "threshold": 215,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.26,
+      "component_min_area": 5,
+      "alphamax": 0.91,
+      "tolerance": 0.21,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Reviewed native crop; preserve all engraving; exclude catalogue labels and prices. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform.",
-      "multitone": {
-        "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 185
-        },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
-      },
-      "frame_threshold": 185
-    },
-    "": {
-      "file": "reference/ryan-1894-leaf-292.jp2",
-      "box": [
-        1133,
-        2734,
-        1417,
-        2883
+      "advance_width": 1763,
+      "height": 1799.7575528113691,
+      "y_min": 0.24244718863086767,
+      "bearings": [
+        64.00782584599918,
+        64.29138038240626
       ],
-      "threshold": 157,
+      "notes": "A low dome and flag rise above the balustrade. The four columns and the shadow on the right distinguish the portico.",
       "frame_threshold": 194,
-      "blur": 0.24,
-      "component_min_area": 3,
-      "fill_holes": 0,
-      "alphamax": 0.8,
-      "tolerance": 0.34,
-      "height": 1500,
-      "y_min": 0,
-      "bearings": [
-        0,
-        0
-      ],
-      "advance_width": 1928,
-      "post_trace_transform": [
-        0.6207230025735943,
-        0,
-        0,
-        0.6163193223987907,
-        64.07159077353585,
-        438.8749472029748
-      ],
-      "notes": "Ryan No. 6349. The source fit retains the earlier icon frame and advance.",
       "multitone": {
         "thresholds": {
-          "primary": 76,
-          "secondary": 134,
+          "primary": 72,
+          "secondary": 133,
           "tertiary": 194
         },
         "separation": "native-mask-bands"
-      }
+      },
+      "monochrome_adaptive_threshold": {
+        "minimum": 65,
+        "maximum": 172,
+        "radius": 3.1,
+        "offset": 6
+      },
+      "paper_normalization_radius": 8,
+      "post_trace_transform": [
+        1.0039014717416708,
+        0,
+        0,
+        1.0039014717416708,
+        -5.916079399763248,
+        0.7079513751226614
+      ]
+    },
+    "": {
+      "file": "reference/cincinnati-1882-n0182.jp2",
+      "box": [
+        1075,
+        1204,
+        1362,
+        1363
+      ],
+      "threshold": 148,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.2,
+      "component_min_area": 4,
+      "alphamax": 0.91,
+      "tolerance": 0.18,
+      "fill_holes": 0,
+      "advance_width": 1928,
+      "height": 911.4375,
+      "y_min": 444.40625,
+      "bearings": [
+        63.98020584794118,
+        63.81509499797494
+      ],
+      "notes": "The chimneys, three attic vents, wall boards and fine smoke trails survive together.",
+      "frame_threshold": 186,
+      "multitone": {
+        "thresholds": {
+          "primary": 66,
+          "secondary": 104,
+          "tertiary": 186
+        },
+        "separation": "native-mask-bands"
+      },
+      "monochrome_adaptive_threshold": {
+        "radius": 3,
+        "minimum": 111,
+        "maximum": 186,
+        "offset": 5
+      },
+      "post_trace_transform": [
+        1.0600973764251813,
+        0,
+        0,
+        1.0152197932500981,
+        -10.483137855077075,
+        -13.626546630048097
+      ]
     },
     "": {
       "file": "reference/boston-276.jp2",
@@ -8662,36 +9546,53 @@
       "center": false
     },
     "": {
-      "file": "reference/boston-276.jp2",
+      "file": "reference/cincinnati-1882-n0167.jp2",
       "box": [
-        326,
-        2691,
-        540,
-        2855
+        992,
+        1497,
+        1272,
+        1738
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "threshold": 215,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.26,
+      "component_min_area": 7,
+      "alphamax": 0.91,
+      "tolerance": 0.21,
+      "fill_holes": 0,
+      "advance_width": 1928,
+      "height": 1334.402350241908,
+      "y_min": 232.78715014431464,
       "bearings": [
-        64,
+        64.33364320475762,
         64
       ],
-      "threshold": 185,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": " Crop edges measured against native ink to retain complete extremities. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform.",
+      "notes": "Two curved pipe stems intersect at the centre. The central stem and the ridges of both pipes are distinct.",
+      "frame_threshold": 196,
       "multitone": {
         "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 185
+          "primary": 76,
+          "secondary": 134,
+          "tertiary": 196
         },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
+        "separation": "native-mask-bands"
       },
-      "frame_threshold": 185
+      "monochrome_adaptive_threshold": {
+        "minimum": 76,
+        "maximum": 195,
+        "radius": 3.45,
+        "offset": 7
+      },
+      "paper_normalization_radius": 8,
+      "post_trace_transform": [
+        0.9843687452766475,
+        0,
+        0,
+        0.9843687452766475,
+        1.334043507052229,
+        15.761246959754203
+      ]
     },
     "": {
       "file": "reference/boston-276.jp2",
@@ -8858,36 +9759,60 @@
       "center": false
     },
     "": {
-      "file": "reference/boston-276.jp2",
+      "file": "reference/cincinnati-1882-n0182.jp2",
       "box": [
-        998,
-        2929,
-        1445,
-        3056
+        933,
+        599,
+        1466,
+        754
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "threshold": 215,
+      "rotation": 0,
+      "erase": [
+        [
+          506,
+          107,
+          515,
+          113
+        ]
+      ],
+      "blur": 0.26,
+      "component_min_area": 8,
+      "alphamax": 0.91,
+      "tolerance": 0.21,
+      "fill_holes": 0,
+      "advance_width": 1928,
+      "height": 459.8888888888889,
+      "y_min": 670,
       "bearings": [
         64,
-        64
+        64.25
       ],
-      "threshold": 185,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Reviewed native crop; preserve all engraving; exclude catalogue labels and prices. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform.",
+      "notes": "The row of studs on the lid and the narrow diagonal lines on the light end are separate.",
+      "frame_threshold": 194,
       "multitone": {
         "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 185
+          "primary": 72,
+          "secondary": 133,
+          "tertiary": 194
         },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
+        "separation": "native-mask-bands"
       },
-      "frame_threshold": 185
+      "monochrome_adaptive_threshold": {
+        "minimum": 84,
+        "maximum": 183,
+        "radius": 3.2,
+        "offset": 6
+      },
+      "paper_normalization_radius": 8,
+      "post_trace_transform": [
+        0.9838067786841393,
+        0,
+        0,
+        0.9838067786841393,
+        1.0363661642149964,
+        13.788643653881422
+      ]
     },
     "": {
       "file": "reference/boston-276.jp2",
@@ -9114,40 +10039,59 @@
       "frame_threshold": 185
     },
     "": {
+      "file": "reference/cincinnati-1882-n0162.jp2",
       "box": [
-        0,
-        0,
-        302,
-        212
+        237,
+        1901,
+        559,
+        2131
       ],
+      "threshold": 148,
       "rotation": 0,
-      "erase": [],
-      "height": 1283.3157486463365,
-      "y_min": 257.05992761686576,
-      "center_vertical": false,
-      "bearings": [
-        61.849730084868874,
-        0
+      "erase": [
+        [
+          0,
+          0,
+          39,
+          39
+        ]
       ],
-      "blur": 0.24,
-      "threshold": 175,
-      "component_min_area": 4,
+      "blur": 0.2,
+      "component_min_area": 2,
+      "alphamax": 0.9,
+      "tolerance": 0.19,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 198,
+      "advance_width": 1928,
+      "height": 1278.8473087442107,
+      "y_min": 260.57724804560235,
+      "bearings": [
+        63.74949131248048,
+        64.24898375090766
+      ],
+      "notes": "The open door, grate and hatching on the side of the cooking range are distinct.",
+      "frame_threshold": 166,
       "multitone": {
         "thresholds": {
-          "primary": 97,
-          "secondary": 151,
-          "tertiary": 198
+          "primary": 86,
+          "secondary": 123,
+          "tertiary": 166
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/newspaper-766-491.png",
-      "advance_width": 1928,
-      "ink_width": 1803.7589475544366,
-      "center": false
+      "monochrome_adaptive_threshold": {
+        "minimum": 96,
+        "maximum": 166,
+        "radius": 3,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        0.9916328430467567,
+        0,
+        0,
+        1.0051919213658989,
+        -1.6982763286054023,
+        -0.41009911350340644
+      ]
     },
     "": {
       "file": "reference/boston-276.jp2",
@@ -13861,37 +14805,52 @@
       "paper_normalization_radius": 12
     },
     "": {
-      "file": "reference/boston-272.jp2",
+      "file": "reference/cincinnati-1882-n0140.jp2",
       "box": [
-        1727,
-        712,
-        2185,
-        981
+        213,
+        1952,
+        706,
+        2237
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
-      ],
-      "threshold": 210,
-      "frame_threshold": 225,
-      "blur": 0.3,
+      "threshold": 148,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.2,
       "component_min_area": 2,
+      "alphamax": 0.9,
+      "tolerance": 0.19,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Native crop visually reviewed. Catalogue labels excluded; extremities measured with four-pixel clearance.",
+      "advance_width": 1928,
+      "height": 1003.6820487514783,
+      "y_min": 397.762395692966,
+      "bearings": [
+        66.21539030917347,
+        67.11948210964579
+      ],
+      "notes": "The capitals, long upper curve and small curls at the left are continuous.",
+      "frame_threshold": 176,
       "multitone": {
         "thresholds": {
-          "primary": 155,
-          "secondary": 200,
-          "tertiary": 225
+          "primary": 96,
+          "secondary": 129,
+          "tertiary": 176
         },
-        "notes": "Three disjoint vector regions follow observed ink strengths; no new strokes."
+        "separation": "native-mask-bands"
       },
-      "paper_normalization_radius": 12
+      "monochrome_adaptive_threshold": {
+        "minimum": 102,
+        "maximum": 176,
+        "radius": 3,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        1.0136040812331382,
+        0,
+        0,
+        1.0078684911038516,
+        -5.164595659853148,
+        -7.804117160889177
+      ]
     },
     "": {
       "box": [
@@ -13963,70 +14922,100 @@
       "paper_normalization_radius": 12
     },
     "": {
-      "file": "reference/boston-272.jp2",
+      "file": "reference/cincinnati-1882-n0140.jp2",
       "box": [
-        823,
-        1066,
-        1244,
-        1281
+        1316,
+        2589,
+        1806,
+        2843
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "threshold": 168,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.25,
+      "component_min_area": 6,
+      "alphamax": 0.88,
+      "tolerance": 0.18,
+      "fill_holes": 0,
+      "advance_width": 1928,
+      "height": 818,
+      "y_min": 491,
       "bearings": [
         64,
-        64
+        65.3125
       ],
-      "threshold": 210,
-      "frame_threshold": 225,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Native crop visually reviewed. Catalogue labels excluded; extremities measured with four-pixel clearance.",
+      "notes": "Short bars inside both ornaments and a thin outline around the last O survive in this printing.",
+      "frame_threshold": 185,
       "multitone": {
         "thresholds": {
-          "primary": 155,
-          "secondary": 200,
-          "tertiary": 225
+          "primary": 77,
+          "secondary": 137,
+          "tertiary": 185
         },
-        "notes": "Three disjoint vector regions follow observed ink strengths; no new strokes."
+        "separation": "native-mask-bands"
       },
-      "paper_normalization_radius": 12
+      "monochrome_adaptive_threshold": {
+        "minimum": 101,
+        "maximum": 188,
+        "radius": 3.6,
+        "offset": 5
+      },
+      "post_trace_transform": [
+        1.0068545802881184,
+        0,
+        0,
+        1.0068545802881184,
+        31.48889237959372,
+        -5.631021727114444
+      ]
     },
     "": {
-      "file": "reference/boston-272.jp2",
+      "file": "reference/cincinnati-1882-n0140.jp2",
       "box": [
-        1329,
-        1069,
-        1617,
-        1275
+        540,
+        2310,
+        868,
+        2527
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
-      ],
-      "threshold": 210,
-      "frame_threshold": 225,
-      "blur": 0.3,
-      "component_min_area": 2,
+      "threshold": 168,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.25,
+      "component_min_area": 6,
+      "alphamax": 0.88,
+      "tolerance": 0.18,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Native crop visually reviewed. Catalogue labels excluded; extremities measured with four-pixel clearance.",
+      "advance_width": 1928,
+      "height": 1081.1186973360886,
+      "y_min": 363,
+      "bearings": [
+        68,
+        70.8257653858252
+      ],
+      "notes": "The curled left end of the ribbon retains its short vertical lines. The stem and leaves above it stand apart.",
+      "frame_threshold": 185,
       "multitone": {
         "thresholds": {
-          "primary": 155,
-          "secondary": 200,
-          "tertiary": 225
+          "primary": 77,
+          "secondary": 137,
+          "tertiary": 185
         },
-        "notes": "Three disjoint vector regions follow observed ink strengths; no new strokes."
+        "separation": "native-mask-bands"
       },
-      "paper_normalization_radius": 12
+      "monochrome_adaptive_threshold": {
+        "minimum": 101,
+        "maximum": 188,
+        "radius": 3.6,
+        "offset": 5
+      },
+      "post_trace_transform": [
+        1.0037857146703029,
+        0,
+        0,
+        1.0037857146703029,
+        20.397544635767645,
+        -2.07057927079768
+      ]
     },
     "": {
       "file": "reference/boston-272.jp2",
@@ -14062,37 +15051,53 @@
       "paper_normalization_radius": 12
     },
     "": {
-      "file": "reference/boston-272.jp2",
+      "file": "reference/cincinnati-1882-n0140.jp2",
       "box": [
-        2171,
-        1066,
-        2672,
-        1281
+        213,
+        2591,
+        763,
+        2817
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "threshold": 168,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.25,
+      "component_min_area": 6,
+      "alphamax": 0.88,
+      "tolerance": 0.18,
+      "fill_holes": 0,
+      "advance_width": 1928,
+      "height": 674.4094624489538,
+      "y_min": 561.2473918005386,
       "bearings": [
         64,
-        64
+        65.08972071595667
       ],
-      "threshold": 210,
-      "frame_threshold": 225,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Native crop visually reviewed. Catalogue labels excluded; extremities measured with four-pixel clearance.",
+      "notes": "The lower left loop of B has a striped shadow. The long line beneath OF ends in a return stroke clear of the lettering.",
+      "frame_threshold": 197,
       "multitone": {
         "thresholds": {
-          "primary": 155,
-          "secondary": 200,
-          "tertiary": 225
+          "primary": 84,
+          "secondary": 150,
+          "tertiary": 197
         },
-        "notes": "Three disjoint vector regions follow observed ink strengths; no new strokes."
+        "separation": "native-mask-bands"
       },
-      "paper_normalization_radius": 12
+      "monochrome_adaptive_threshold": {
+        "minimum": 81,
+        "maximum": 185,
+        "radius": 2.9,
+        "offset": 6
+      },
+      "paper_normalization_radius": 6,
+      "post_trace_transform": [
+        1.0069290039380785,
+        0,
+        0,
+        1.0069290039380785,
+        -4.47117226778937,
+        -5.0643900974043845
+      ]
     },
     "": {
       "file": "reference/boston-272.jp2",
@@ -14128,70 +15133,107 @@
       "paper_normalization_radius": 12
     },
     "": {
-      "file": "reference/boston-272.jp2",
+      "file": "reference/cincinnati-1882-n0140.jp2",
       "box": [
-        794,
-        1357,
-        1230,
-        1569
+        805,
+        2550,
+        1281,
+        2824
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
+      "threshold": 148,
+      "rotation": 0,
+      "erase": [
+        [
+          0,
+          0,
+          475,
+          32
+        ]
       ],
-      "threshold": 210,
-      "frame_threshold": 225,
-      "blur": 0.3,
+      "blur": 0.2,
       "component_min_area": 2,
+      "alphamax": 0.9,
+      "tolerance": 0.19,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Native crop visually reviewed. Catalogue labels excluded; extremities measured with four-pixel clearance.",
+      "advance_width": 1928,
+      "height": 820.0592546317985,
+      "y_min": 488,
+      "bearings": [
+        68,
+        64.0762597088476
+      ],
+      "notes": "The outer loop and the shaded small OF retain their thin outlines.",
+      "frame_threshold": 176,
       "multitone": {
         "thresholds": {
-          "primary": 155,
-          "secondary": 200,
-          "tertiary": 225
+          "primary": 96,
+          "secondary": 149,
+          "tertiary": 176
         },
-        "notes": "Three disjoint vector regions follow observed ink strengths; no new strokes."
+        "separation": "native-mask-bands"
       },
-      "paper_normalization_radius": 12
+      "monochrome_adaptive_threshold": {
+        "minimum": 126,
+        "maximum": 176,
+        "radius": 3,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        1.0088999900873201,
+        0,
+        0,
+        1.0072529171853026,
+        -4.559041350564485,
+        -5.55392942079834
+      ]
     },
     "": {
-      "file": "reference/boston-272.jp2",
+      "file": "reference/cincinnati-1882-n0140.jp2",
       "box": [
-        1303,
-        1371,
-        1642,
-        1563
+        1457,
+        2331,
+        1831,
+        2508
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
-      ],
-      "threshold": 210,
-      "frame_threshold": 225,
-      "blur": 0.3,
+      "threshold": 148,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.2,
       "component_min_area": 2,
+      "alphamax": 0.9,
+      "tolerance": 0.19,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Native crop visually reviewed. Catalogue labels excluded; extremities measured with four-pixel clearance.",
+      "advance_width": 1928,
+      "height": 832.7884456932564,
+      "y_min": 483.80384757729337,
+      "bearings": [
+        68,
+        68.03688478316712
+      ],
+      "notes": "The thin bands of the lower flourish and the counters of the shaded capitals are visible.",
+      "frame_threshold": 174,
       "multitone": {
         "thresholds": {
-          "primary": 155,
-          "secondary": 200,
-          "tertiary": 225
+          "primary": 94,
+          "secondary": 135,
+          "tertiary": 174
         },
-        "notes": "Three disjoint vector regions follow observed ink strengths; no new strokes."
+        "separation": "native-mask-bands"
       },
-      "paper_normalization_radius": 12
+      "monochrome_adaptive_threshold": {
+        "minimum": 108,
+        "maximum": 174,
+        "radius": 3,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        0.9836848426596362,
+        0,
+        0,
+        1.0094268873043868,
+        -4.2155217982341355,
+        -6.043556485950148
+      ]
     },
     "": {
       "file": "reference/boston-272.jp2",
@@ -14359,37 +15401,52 @@
       "paper_normalization_radius": 12
     },
     "": {
-      "file": "reference/boston-272.jp2",
+      "file": "reference/cincinnati-1882-n0140.jp2",
       "box": [
-        1795,
-        1668,
-        2262,
-        1874
+        1358,
+        3185,
+        1888,
+        3441
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
-      ],
-      "threshold": 210,
-      "frame_threshold": 225,
-      "blur": 0.3,
-      "component_min_area": 2,
+      "threshold": 168,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.25,
+      "component_min_area": 6,
+      "alphamax": 0.88,
+      "tolerance": 0.18,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Native crop visually reviewed. Catalogue labels excluded; extremities measured with four-pixel clearance.",
+      "advance_width": 1928,
+      "height": 771.154261199259,
+      "y_min": 515,
+      "bearings": [
+        64.47262333147026,
+        65.39049323708173
+      ],
+      "notes": "The open square and lozenge under the left stroke of B distinguish the lower arrow. The thin curve under the word is separate from the dotted ornament.",
+      "frame_threshold": 185,
       "multitone": {
         "thresholds": {
-          "primary": 155,
-          "secondary": 200,
-          "tertiary": 225
+          "primary": 77,
+          "secondary": 137,
+          "tertiary": 185
         },
-        "notes": "Three disjoint vector regions follow observed ink strengths; no new strokes."
+        "separation": "native-mask-bands"
       },
-      "paper_normalization_radius": 12
+      "monochrome_adaptive_threshold": {
+        "minimum": 101,
+        "maximum": 188,
+        "radius": 3.6,
+        "offset": 5
+      },
+      "post_trace_transform": [
+        1.0067288005212258,
+        0,
+        0,
+        1.0067288005212258,
+        31.319143022686603,
+        -5.478789869473758
+      ]
     },
     "": {
       "file": "reference/boston-272.jp2",
@@ -14425,37 +15482,52 @@
       "paper_normalization_radius": 12
     },
     "": {
-      "file": "reference/boston-272.jp2",
+      "file": "reference/cincinnati-1882-n0141.jp2",
       "box": [
-        274,
-        1968,
-        534,
-        2149
+        993,
+        875,
+        1281,
+        1115
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
-      ],
-      "threshold": 210,
-      "frame_threshold": 225,
-      "blur": 0.3,
-      "component_min_area": 2,
+      "threshold": 168,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.25,
+      "component_min_area": 6,
+      "alphamax": 0.88,
+      "tolerance": 0.18,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Native crop visually reviewed. Catalogue labels excluded; extremities measured with four-pixel clearance.",
+      "advance_width": 1928,
+      "height": 1325.6927134873108,
+      "y_min": 236.68073564382928,
+      "bearings": [
+        69.82716049382717,
+        72.52920761869427
+      ],
+      "notes": "The upper and lower words share a folded banner. The vertical shading behind the first O, in the fold and at the right edge survives as separate strokes.",
+      "frame_threshold": 185,
       "multitone": {
         "thresholds": {
-          "primary": 155,
-          "secondary": 200,
-          "tertiary": 225
+          "primary": 77,
+          "secondary": 137,
+          "tertiary": 185
         },
-        "notes": "Three disjoint vector regions follow observed ink strengths; no new strokes."
+        "separation": "native-mask-bands"
       },
-      "paper_normalization_radius": 12
+      "monochrome_adaptive_threshold": {
+        "minimum": 101,
+        "maximum": 188,
+        "radius": 3.6,
+        "offset": 5
+      },
+      "post_trace_transform": [
+        1.0148300149684844,
+        0.015056410446335707,
+        -0.015056410446335707,
+        1.0148300149684844,
+        57.19747088545182,
+        -28.227159842517267
+      ]
     },
     "": {
       "file": "reference/boston-272.jp2",
@@ -14524,37 +15596,59 @@
       "paper_normalization_radius": 12
     },
     "": {
-      "file": "reference/boston-272.jp2",
+      "file": "reference/cincinnati-1882-n0141.jp2",
       "box": [
-        1493,
-        1973,
-        1956,
-        2146
+        1665,
+        352,
+        2178,
+        531
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
+      "threshold": 168,
+      "rotation": 0,
+      "erase": [
+        [
+          179,
+          147,
+          197,
+          174
+        ]
       ],
-      "threshold": 210,
-      "frame_threshold": 225,
-      "blur": 0.3,
-      "component_min_area": 2,
+      "blur": 0.25,
+      "component_min_area": 6,
+      "alphamax": 0.88,
+      "tolerance": 0.18,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Native crop visually reviewed. Catalogue labels excluded; extremities measured with four-pixel clearance.",
+      "advance_width": 1928,
+      "height": 576.4706159529031,
+      "y_min": 610.2105096679624,
+      "bearings": [
+        65,
+        64.97650110439622
+      ],
+      "notes": "Diagonal cuts in the shadow of OFFICE and a fine return line under the final E are visible in this impression.",
+      "frame_threshold": 185,
       "multitone": {
         "thresholds": {
-          "primary": 155,
-          "secondary": 200,
-          "tertiary": 225
+          "primary": 77,
+          "secondary": 137,
+          "tertiary": 185
         },
-        "notes": "Three disjoint vector regions follow observed ink strengths; no new strokes."
+        "separation": "native-mask-bands"
       },
-      "paper_normalization_radius": 12
+      "monochrome_adaptive_threshold": {
+        "minimum": 81,
+        "maximum": 185,
+        "radius": 2.9,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        1.001341788648699,
+        0,
+        0,
+        1.001341788648699,
+        0.7209487677533843,
+        -1.1707143441470862
+      ]
     },
     "": {
       "file": "reference/boston-272.jp2",
@@ -14590,37 +15684,52 @@
       "paper_normalization_radius": 12
     },
     "": {
-      "file": "reference/boston-272.jp2",
+      "file": "reference/cincinnati-1882-n0141.jp2",
       "box": [
-        2375,
-        1982,
-        2669,
-        2143
+        1314,
+        336,
+        1641,
+        519
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
-      ],
-      "threshold": 210,
-      "frame_threshold": 225,
-      "blur": 0.3,
-      "component_min_area": 2,
+      "threshold": 168,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.25,
+      "component_min_area": 6,
+      "alphamax": 0.88,
+      "tolerance": 0.18,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Native crop visually reviewed. Catalogue labels excluded; extremities measured with four-pixel clearance.",
+      "advance_width": 1928,
+      "height": 894,
+      "y_min": 455,
+      "bearings": [
+        66.1886116991581,
+        65.57261519526492
+      ],
+      "notes": "Narrow diagonal strokes inside the initial O and both rows of tiny open squares show through the darker frame.",
+      "frame_threshold": 185,
       "multitone": {
         "thresholds": {
-          "primary": 155,
-          "secondary": 200,
-          "tertiary": 225
+          "primary": 77,
+          "secondary": 137,
+          "tertiary": 185
         },
-        "notes": "Three disjoint vector regions follow observed ink strengths; no new strokes."
+        "separation": "native-mask-bands"
       },
-      "paper_normalization_radius": 12
+      "monochrome_adaptive_threshold": {
+        "minimum": 101,
+        "maximum": 188,
+        "radius": 3.6,
+        "offset": 5
+      },
+      "post_trace_transform": [
+        1.0056242969628797,
+        0,
+        0,
+        1.0056242969628797,
+        19.621470496320057,
+        -7.587176602924728
+      ]
     },
     "": {
       "file": "reference/boston-272.jp2",
@@ -14953,37 +16062,59 @@
       "paper_normalization_radius": 12
     },
     "": {
-      "file": "reference/boston-272.jp2",
+      "file": "reference/cincinnati-1882-n0141.jp2",
       "box": [
-        1227,
-        2502,
-        1719,
-        2813
+        760,
+        2766,
+        1349,
+        3135
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
+      "threshold": 168,
+      "rotation": 0,
+      "erase": [
+        [
+          557,
+          153,
+          588,
+          201
+        ]
       ],
-      "threshold": 210,
-      "frame_threshold": 225,
-      "blur": 0.3,
-      "component_min_area": 2,
+      "blur": 0.25,
+      "component_min_area": 6,
+      "alphamax": 0.88,
+      "tolerance": 0.18,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Native crop visually reviewed. Catalogue labels excluded; extremities measured with four-pixel clearance.",
+      "advance_width": 1928,
+      "height": 1121.2126711709034,
+      "y_min": 340.36646549690033,
+      "bearings": [
+        66.54581971436859,
+        66.35888286382692
+      ],
+      "notes": "The broad R and hanging curl at the right end of the ribbon match No. 146. Its larger neighbour No. 152 has a folded return and two thinner spirals instead. The impression of No. 146 preserves the parallel shading along the stem of R.",
+      "frame_threshold": 185,
       "multitone": {
         "thresholds": {
-          "primary": 155,
-          "secondary": 200,
-          "tertiary": 225
+          "primary": 77,
+          "secondary": 137,
+          "tertiary": 185
         },
-        "notes": "Three disjoint vector regions follow observed ink strengths; no new strokes."
+        "separation": "native-mask-bands"
       },
-      "paper_normalization_radius": 12
+      "monochrome_adaptive_threshold": {
+        "minimum": 101,
+        "maximum": 188,
+        "radius": 3.6,
+        "offset": 5
+      },
+      "post_trace_transform": [
+        1.0009399735088964,
+        0,
+        0,
+        1.0009399735088964,
+        1.4847214362904424,
+        -0.7073801863981544
+      ]
     },
     "": {
       "file": "reference/boston-272.jp2",

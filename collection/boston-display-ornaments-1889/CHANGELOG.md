@@ -1,9 +1,13 @@
 # Changes
 
+## 1.004
+
+- Restore the triangular rules and the fine pinheads of two Æsthetic word ornaments.
+
 ## 1.003
 
 - Identify the Artistic floral divider as an eight-armed pinwheel.
-- Record the matched ATF Artistic No. 2, Aesthetic No. 2 and Moxon impressions.
+- Record the matched American Type Founders Company Artistic No. 2, Aesthetic No. 2 and Moxon impressions.
 
 ## 1.002
 

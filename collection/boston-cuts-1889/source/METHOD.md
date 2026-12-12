@@ -221,7 +221,7 @@ each earlier Boston impression and describes its sharper Lindsay witness.
 
 The separate 1892 plate preserves the round head and its short, straight-sided stem. The 1889 mark is smaller and its stem blends into the edge of the round head. The earlier advance and vertical placement are kept.
 
-The ATF impressions retain the earlier cast proportions and advance widths. The revision record preserves both native sources, traced frame measurements and the replaced recipes.
+The American Type Founders Company impressions retain the earlier cast proportions and advance widths. The revision record preserves both native sources, traced frame measurements and the replaced recipes.
 
 Nine lunar faces and profiles use MacKellar’s 1892 native plate, which retains inner crescent contours, forehead lines, iris detail and cheek hatching absent in several later printings. The complete 1896 lunar series and the numbers and recipes previously credited to Boston are registered in mackellar-lunar-witnesses.json. Original Boston IDs and advances remain in use.
 
@@ -230,3 +230,19 @@ The matched original impressions preserve the cast proportions and advance width
 Numbered original impressions are registered alongside the 1896 catalogue witnesses and the previous trace recipes.
 
 The newspaper-impressions register records paired Philadelphia impressions, native rectangles and registration matrices. The two photographed leaves preserve different densities of ink. Each source crop keeps the separate engraved strokes within the existing advance.
+
+## Cincinnati comparisons
+
+Refine 35 engravings using clearer Cincinnati impressions from 1882. The 1870 catalogue identifies Nos. 4001, 4031, 4033, 4035, 4043, 4046, 4094, 4096, 4102, 4104, 4123, 4130, 4138, 4145, 4154, 4163, 4172, 4174, 4184, 4185, 4191, 4017, 4212, 4214, 4225, 4231, 4296, 4368, 4369, 4378, 4399, 4407, 4615, 4617, 4618. The revised outlines retain the original advances and character assignments. The records in `cincinnati-impressions.json` preserve the earlier recipes, catalogue numbers, source locations, native crops and observations for each comparison.
+
+## Source details
+
+No. 2528 shows one high boot and two smaller pieces. Only the centre has a complete shaft, foot, heel and projecting toe. Compare No. 4221 on Cincinnati 1870 PDF page 221 and Cincinnati 1888 No. 221.
+
+## Cincinnati impressions of 1882
+
+Recover the lettering and fine engraved lines of eight commercial headings and twenty-one pictorial cuts. Identify the square piano, cupola, tools and figures. The Cincinnati Type Foundry shows the four Bought of headings on page 106 of the 1882 book and the Office of and Received headings on page 107. The small spaces inside the capitals and the fine strokes around the scroll ends are visible in these settings. The later pages supply clearer portraits, trade scenes and ornaments. No. 1278 on page 128 is a square piano. The long straight case, lid and pedal support distinguish its shape. On page 148 a flag rises above the domed cupola of No. 1322. The revised outlines retain the original advances and character assignments. The records in `cincinnati-impressions.json` preserve the earlier recipes, catalogue numbers, source locations, native crops and observations for each comparison.
+
+## Source details
+
+No. 2528 shows one high boot and two smaller pieces. Only the centre has a complete shaft, foot, heel and projecting toe. Compare No. 4221 on Cincinnati 1870 PDF page 221 and Cincinnati 1888 No. 221.

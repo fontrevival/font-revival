@@ -1,5 +1,14 @@
 # Changes
 
+## 1.016
+
+- Recover the lettering and fine engraved lines of eight commercial headings and twenty-one pictorial cuts. Identify the square piano, cupola, tools and figures.
+
+## 1.015
+
+- Identify the separate pieces beside the boot in No. 2528.
+- Refine 35 engravings using clearer Cincinnati impressions from 1882.
+
 ## 1.014
 
 - Refine 51 engravings using the 1878 and 1885 Philadelphia impressions.
@@ -23,7 +32,7 @@
 
 - Restore nine moon engravings using the original MacKellar foundry specimen of 1892 and the corresponding 1896 almanac plate.
 
-- Restore detail in 9 cuts from the ATF Collective Specimen's illustrated plates. Keep their assigned characters and original catalogue citations.
+- Restore detail in 9 cuts from the American Type Founders Company Collective Specimen's illustrated plates. Keep their assigned characters and original catalogue citations.
 
 ## 1.009
 
