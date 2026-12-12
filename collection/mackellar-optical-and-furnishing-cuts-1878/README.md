@@ -4,7 +4,7 @@ Independent numbered engravings from MacKellar, Smiths & Jordan’s Eleventh Boo
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**12 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**12 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/MacKellarOpticalandFurnishingCuts1878-Regular.otf) · [TTF](fonts/MacKellarOpticalandFurnishingCuts1878-Regular.ttf) · [WOFF2](web/MacKellarOpticalandFurnishingCuts1878-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -106,6 +106,7 @@ The fonts and editable font source data are available under your choice of the [
 
 - [MacKellar, Smiths & Jordan, 1878, printed p. 868](https://archive.org/details/eleventhbookofsp00mack/page/n779/mode/1up) — Original United States printing published in 1878, public domain. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
 - [MacKellar, Smiths & Jordan, 1885, printed p. 868](https://archive.org/details/cu31924032183760/page/n965/mode/1up) — Original United States printing published in 1885, public domain. [Rights basis](https://archive.org/details/cu31924032183760).
+- [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n164](https://archive.org/details/fifteenthbookofs00cincrich/page/n164/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

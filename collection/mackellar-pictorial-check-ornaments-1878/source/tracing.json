@@ -173,38 +173,53 @@
       }
     },
     "": {
-      "file": "reference/msj-1878-p733-n635.jp2",
+      "file": "reference/cincinnati-1882-n0146.jp2",
       "box": [
-        1379,
-        3112,
-        1772,
-        3898
+        1843,
+        2902,
+        2298,
+        3803
       ],
+      "threshold": 168,
       "rotation": 0,
-      "threshold": 202,
-      "component_min_area": 4,
       "erase": [],
+      "blur": 0.27,
+      "component_min_area": 7,
+      "alphamax": 0.91,
+      "tolerance": 0.21,
       "fill_holes": 0,
-      "blur": 0.08,
-      "alphamax": 0.87,
-      "tolerance": 0.14,
-      "height": 1385,
-      "max_ink_dimension": 1660,
-      "y_min": 151,
+      "advance_width": 781,
+      "height": 1384,
+      "y_min": 152,
       "bearings": [
-        63,
-        63
+        65.75444679663241,
+        65.84338444848481
       ],
-      "paper_normalization_radius": 9,
-      "frame_threshold": 232,
+      "notes": "The horizontal cloud lines reach up the obelisk on both sides. The tiny figures at its foot stand clear of the colonnade.",
+      "frame_threshold": 203,
       "multitone": {
-        "separation": "native-mask-bands",
         "thresholds": {
-          "primary": 169,
-          "secondary": 202,
-          "tertiary": 232
-        }
-      }
+          "primary": 85,
+          "secondary": 157,
+          "tertiary": 203
+        },
+        "separation": "native-mask-bands"
+      },
+      "monochrome_adaptive_threshold": {
+        "minimum": 116,
+        "maximum": 204,
+        "radius": 3.15,
+        "offset": 7
+      },
+      "paper_normalization_radius": 7,
+      "post_trace_transform": [
+        0.9998580982119855,
+        0,
+        0,
+        0.9998580982119855,
+        -1.4916763419253698,
+        0.392268920755555
+      ]
     },
     "": {
       "file": "reference/msj-1878-p733-n635.jp2",
@@ -427,38 +442,59 @@
       }
     },
     "": {
-      "file": "reference/msj-1878-p734-n637.jp2",
+      "file": "reference/cincinnati-1870-hathi-241.png",
       "box": [
-        861,
-        2985,
-        1304,
-        3957
+        1784,
+        1903,
+        2183,
+        2768
       ],
+      "threshold": 148,
       "rotation": 0,
-      "threshold": 200,
-      "component_min_area": 4,
-      "erase": [],
+      "erase": [
+        [
+          208,
+          13,
+          210,
+          15
+        ]
+      ],
+      "blur": 0.2,
+      "component_min_area": 2,
+      "alphamax": 0.9,
+      "tolerance": 0.19,
       "fill_holes": 0,
-      "blur": 0.08,
-      "alphamax": 0.87,
-      "tolerance": 0.14,
+      "advance_width": 680,
       "height": 1385,
-      "max_ink_dimension": 1660,
       "y_min": 151,
       "bearings": [
-        63,
-        63
+        65.60612308660187,
+        66
       ],
-      "paper_normalization_radius": 9,
-      "frame_threshold": 228,
+      "notes": "The long stalks form a sheaf above one woman’s head. Both hands, bent arms and apron are clearly delineated.",
+      "frame_threshold": 207,
       "multitone": {
-        "separation": "native-mask-bands",
         "thresholds": {
-          "primary": 161,
-          "secondary": 200,
-          "tertiary": 228
-        }
-      }
+          "primary": 127,
+          "secondary": 161,
+          "tertiary": 207
+        },
+        "separation": "native-mask-bands"
+      },
+      "monochrome_adaptive_threshold": {
+        "minimum": 134,
+        "maximum": 207,
+        "radius": 3,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        0.9734330005644388,
+        0,
+        0,
+        0.999674582668278,
+        1.7106426449679475,
+        0.40970042063793244
+      ]
     },
     "": {
       "file": "reference/msj-1878-p734-n637.jp2",
@@ -511,29 +547,43 @@
       "paper_normalization_radius": 9
     },
     "": {
-      "file": "reference/msj-1878-p735-n639.jp2",
+      "file": "reference/cincinnati-1870-hathi-241.png",
       "box": [
-        300,
-        290,
-        719,
-        1137
+        144,
+        266,
+        512,
+        1018
       ],
+      "threshold": 148,
       "rotation": 0,
-      "threshold": 203,
-      "component_min_area": 4,
       "erase": [],
+      "blur": 0.2,
+      "component_min_area": 2,
+      "alphamax": 0.9,
+      "tolerance": 0.19,
       "fill_holes": 0,
-      "blur": 0.08,
-      "alphamax": 0.87,
-      "tolerance": 0.14,
-      "height": 1385,
-      "max_ink_dimension": 1660,
+      "advance_width": 712,
+      "height": 1384.75,
       "y_min": 151,
       "bearings": [
-        63,
-        63
+        62.87210941031277,
+        62.607695154586736
       ],
-      "paper_normalization_radius": 9
+      "notes": "The dress, raised wreath and flag remain distinct against the finely hatched ground.",
+      "monochrome_adaptive_threshold": {
+        "minimum": 120,
+        "maximum": 207,
+        "radius": 3,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        0.9828248214219644,
+        0,
+        0,
+        1.000036437642796,
+        1.1998518660844866,
+        -0.13998058978143035
+      ]
     },
     "": {
       "file": "reference/msj-1878-p735-n639.jp2",
@@ -595,69 +645,105 @@
       "paper_normalization_radius": 9
     },
     "": {
-      "file": "reference/msj-1885-p735-n819.jp2",
+      "file": "reference/cincinnati-1870-hathi-241.png",
       "box": [
-        271,
-        1787,
-        682,
-        2537
+        2267,
+        2825,
+        2713,
+        3640
       ],
+      "threshold": 148,
       "rotation": 0,
-      "threshold": 167,
-      "component_min_area": 4,
       "erase": [
         [
-          110,
-          244,
-          268,
-          328
+          112,
+          256,
+          307,
+          404
         ]
       ],
+      "blur": 0.2,
+      "component_min_area": 2,
+      "alphamax": 0.9,
+      "tolerance": 0.19,
       "fill_holes": 0,
-      "blur": 0.08,
-      "alphamax": 0.87,
-      "tolerance": 0.14,
-      "height": 1385,
-      "max_ink_dimension": 1660,
-      "y_min": 151,
+      "advance_width": 828,
+      "height": 1385.25,
+      "y_min": 150.75,
       "bearings": [
         63,
         63
+      ],
+      "notes": "The arch, seated figures, rigging and small structures on the horizon retain the fine engraving.",
+      "monochrome_adaptive_threshold": {
+        "minimum": 125,
+        "maximum": 207,
+        "radius": 3,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        0.9887323943661972,
+        0,
+        0,
+        0.9999406253922988,
+        0.7098591549295747,
+        -0.04723114612977497
       ]
     },
     "": {
-      "file": "reference/msj-1878-p735-n639.jp2",
+      "file": "reference/cincinnati-1870-hathi-241.png",
       "box": [
-        2485,
-        2093,
-        2931,
-        2901
+        1063,
+        1125,
+        1449,
+        1822
       ],
+      "threshold": 148,
       "rotation": 0,
-      "threshold": 202,
-      "component_min_area": 4,
-      "erase": [],
-      "fill_holes": 0,
-      "blur": 0.08,
-      "alphamax": 0.87,
-      "tolerance": 0.14,
-      "height": 1385,
-      "max_ink_dimension": 1660,
-      "y_min": 151,
-      "bearings": [
-        63,
-        63
+      "erase": [
+        [
+          253,
+          11,
+          259,
+          15
+        ]
       ],
-      "paper_normalization_radius": 9,
-      "frame_threshold": 232,
+      "blur": 0.2,
+      "component_min_area": 2,
+      "alphamax": 0.9,
+      "tolerance": 0.19,
+      "fill_holes": 0,
+      "advance_width": 797,
+      "height": 1353.139815425588,
+      "y_min": 151.67157287525382,
+      "bearings": [
+        64,
+        65.25566683793625
+      ],
+      "notes": "The feathers, clothing, hand, straps and decorated hem are legible.",
+      "frame_threshold": 207,
       "multitone": {
-        "separation": "native-mask-bands",
         "thresholds": {
-          "primary": 173,
-          "secondary": 202,
-          "tertiary": 232
-        }
-      }
+          "primary": 118,
+          "secondary": 145,
+          "tertiary": 207
+        },
+        "separation": "native-mask-bands"
+      },
+      "monochrome_adaptive_threshold": {
+        "minimum": 118,
+        "maximum": 207,
+        "radius": 3,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        0.9921906882051468,
+        0,
+        0,
+        0.9992214359579755,
+        0.49979595487059214,
+        1.2569507262636535
+      ]
     },
     "": {
       "file": "reference/msj-1885-p735-n819.jp2",
@@ -691,29 +777,43 @@
       ]
     },
     "": {
-      "file": "reference/msj-1878-p735-n639.jp2",
+      "file": "reference/cincinnati-1870-hathi-241.png",
       "box": [
-        896,
-        3046,
-        1216,
-        3904
+        157,
+        2023,
+        470,
+        2778
       ],
+      "threshold": 148,
       "rotation": 0,
-      "threshold": 203,
-      "component_min_area": 4,
       "erase": [],
+      "blur": 0.2,
+      "component_min_area": 2,
+      "alphamax": 0.9,
+      "tolerance": 0.19,
       "fill_holes": 0,
-      "blur": 0.08,
-      "alphamax": 0.87,
-      "tolerance": 0.14,
-      "height": 1385,
-      "max_ink_dimension": 1660,
-      "y_min": 151,
+      "advance_width": 589,
+      "height": 1385.0405183549042,
+      "y_min": 150.95948164509574,
       "bearings": [
-        63,
-        63
+        62.6393202250021,
+        63.5
       ],
-      "paper_normalization_radius": 9
+      "notes": "The fine lines of the drapery separate the figures, and the devices below have clean outlines.",
+      "monochrome_adaptive_threshold": {
+        "minimum": 80,
+        "maximum": 207,
+        "radius": 3,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        0.9837634001594004,
+        0,
+        0,
+        1.0000292551298948,
+        1.1541077150395154,
+        -0.04493587951833433
+      ]
     },
     "": {
       "file": "reference/msj-1878-p735-n639.jp2",
@@ -750,29 +850,43 @@
       }
     },
     "": {
-      "file": "reference/msj-1878-p735-n639.jp2",
+      "file": "reference/cincinnati-1870-hathi-241.png",
       "box": [
-        2039,
-        3052,
-        2368,
-        3916
+        528,
+        2029,
+        833,
+        2781
       ],
+      "threshold": 148,
       "rotation": 0,
-      "threshold": 203,
-      "component_min_area": 4,
       "erase": [],
+      "blur": 0.2,
+      "component_min_area": 2,
+      "alphamax": 0.9,
+      "tolerance": 0.19,
       "fill_holes": 0,
-      "blur": 0.08,
-      "alphamax": 0.87,
-      "tolerance": 0.14,
-      "height": 1385,
-      "max_ink_dimension": 1660,
+      "advance_width": 600,
+      "height": 1385.0405183549042,
       "y_min": 151,
       "bearings": [
         63,
         63
       ],
-      "paper_normalization_radius": 9
+      "notes": "The two figures, hem of the dress and devices below retain fine outlines.",
+      "monochrome_adaptive_threshold": {
+        "minimum": 142,
+        "maximum": 207,
+        "radius": 3,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        0.9713114754098361,
+        0,
+        0,
+        0.9999293064103474,
+        1.8073770491803316,
+        0.010674732037614376
+      ]
     },
     "": {
       "file": "reference/msj-1878-p735-n639.jp2",

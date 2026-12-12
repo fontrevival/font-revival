@@ -760,38 +760,52 @@
       "file": "reference/newspaper-765-253.png"
     },
     "": {
+      "file": "reference/cincinnati-1882-n0139.jp2",
       "box": [
-        0,
-        0,
-        237,
-        119
+        1661,
+        2134,
+        1896,
+        2264
       ],
+      "threshold": 148,
       "rotation": 0,
       "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1460,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.24,
-      "threshold": 175,
-      "component_min_area": 3,
+      "blur": 0.2,
+      "component_min_area": 4,
+      "alphamax": 0.93,
+      "tolerance": 0.21,
       "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.28,
-      "frame_threshold": 203,
+      "advance_width": 1540,
+      "height": 741.57896809978,
+      "y_min": 67.18327885747436,
+      "bearings": [
+        48.76850327254062,
+        41.824237563423594
+      ],
+      "notes": "The neck and bill meet the head and the fine edges of the water survive beside the reeds.",
+      "frame_threshold": 186,
       "multitone": {
         "thresholds": {
-          "primary": 92,
-          "secondary": 151,
-          "tertiary": 203
+          "primary": 83,
+          "secondary": 122,
+          "tertiary": 186
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/newspaper-765-360.png"
+      "monochrome_adaptive_threshold": {
+        "radius": 3,
+        "minimum": 83,
+        "maximum": 186,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        1.0160360038486789,
+        0,
+        0,
+        1.0158157110051171,
+        -3.52545125177096,
+        -7.987083756904383
+      ]
     },
     "": {
       "box": [
@@ -862,38 +876,52 @@
       "file": "reference/newspaper-765-381.png"
     },
     "": {
+      "file": "reference/cincinnati-1882-n0154.jp2",
       "box": [
-        0,
-        0,
-        282,
-        179
+        1246,
+        2123,
+        1567,
+        2318
       ],
+      "threshold": 148,
       "rotation": 0,
       "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1460,
+      "blur": 0.2,
+      "component_min_area": 2,
+      "alphamax": 0.9,
+      "tolerance": 0.19,
+      "fill_holes": 0,
+      "advance_width": 1493,
+      "height": 823.7220353845958,
+      "y_min": 24.111823376457647,
       "bearings": [
         40,
         40
       ],
-      "blur": 0.24,
-      "threshold": 175,
-      "component_min_area": 3,
-      "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.28,
-      "frame_threshold": 203,
+      "notes": "The rays, eyes and wing feathers are present above the flames and twisted wreath.",
+      "frame_threshold": 169,
       "multitone": {
         "thresholds": {
-          "primary": 92,
-          "secondary": 151,
-          "tertiary": 203
+          "primary": 89,
+          "secondary": 120,
+          "tertiary": 169
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/newspaper-765-382.png"
+      "monochrome_adaptive_threshold": {
+        "minimum": 113,
+        "maximum": 169,
+        "radius": 3,
+        "offset": 5
+      },
+      "post_trace_transform": [
+        1.0176433438247416,
+        0,
+        0,
+        1.006299439178576,
+        -4.464811672347423,
+        -5.294482457316235
+      ]
     },
     "": {
       "box": [
@@ -1712,72 +1740,107 @@
       "file": "reference/newspaper-765-252.png"
     },
     "": {
+      "file": "reference/cincinnati-1882-n0171.jp2",
       "box": [
-        0,
-        0,
-        366,
-        139
+        1464,
+        1256,
+        1836,
+        1394
       ],
+      "threshold": 148,
       "rotation": 0,
-      "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1460,
-      "bearings": [
-        40,
-        40
+      "erase": [
+        [
+          6,
+          33,
+          9,
+          35
+        ]
       ],
-      "blur": 0.24,
-      "threshold": 175,
-      "component_min_area": 3,
+      "blur": 0.2,
+      "component_min_area": 4,
+      "alphamax": 0.91,
+      "tolerance": 0.18,
       "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.28,
-      "frame_threshold": 203,
+      "advance_width": 1540,
+      "height": 502.8916802856314,
+      "y_min": 184.5625,
+      "bearings": [
+        47.3327237361146,
+        40.98572486648595
+      ],
+      "notes": "The thumb, pointing finger, folds at the wrist and the lines inside the cuff are distinct.",
+      "frame_threshold": 186,
       "multitone": {
         "thresholds": {
-          "primary": 92,
-          "secondary": 151,
-          "tertiary": 203
+          "primary": 119,
+          "secondary": 157,
+          "tertiary": 186
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/newspaper-765-120-right.png"
+      "monochrome_adaptive_threshold": {
+        "radius": 3,
+        "minimum": 131,
+        "maximum": 186,
+        "offset": 5
+      },
+      "post_trace_transform": [
+        0.997034032553159,
+        0,
+        0,
+        0.998959155301959,
+        0.47212420611606376,
+        -0.028141634838732443
+      ]
     },
     "": {
+      "file": "reference/cincinnati-1882-n0171.jp2",
       "box": [
-        0,
-        0,
-        352,
-        148
+        1836,
+        1257,
+        2210,
+        1402
       ],
+      "threshold": 148,
       "rotation": 0,
       "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1460,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.24,
-      "threshold": 175,
-      "component_min_area": 3,
+      "blur": 0.2,
+      "component_min_area": 4,
+      "alphamax": 0.91,
+      "tolerance": 0.18,
       "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.28,
-      "frame_threshold": 203,
+      "advance_width": 1540,
+      "height": 528.6137397460722,
+      "y_min": 173,
+      "bearings": [
+        41,
+        41.036286194862214
+      ],
+      "notes": "The engraving shows separate folds in the cuff and fine lines on the thumb and pointing finger.",
+      "frame_threshold": 186,
       "multitone": {
         "thresholds": {
-          "primary": 92,
-          "secondary": 151,
-          "tertiary": 203
+          "primary": 116,
+          "secondary": 154,
+          "tertiary": 186
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/newspaper-765-120-left.png"
+      "monochrome_adaptive_threshold": {
+        "radius": 3,
+        "minimum": 132,
+        "maximum": 186,
+        "offset": 5
+      },
+      "post_trace_transform": [
+        1.0045467939861552,
+        0,
+        0,
+        1.0046523660345883,
+        -0.18641855343230418,
+        -2.552824249263722
+      ]
     }
   }
 }

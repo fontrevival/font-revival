@@ -2,7 +2,7 @@
   "schema_version": 1,
   "kind": "icons",
   "id": "mackellar-optical-and-furnishing-cuts-1878",
-  "version": "1.000",
+  "version": "1.001",
   "name": "MacKellar Optical and Furnishing Cuts 1878",
   "style": "Regular",
   "year": 1878,
@@ -42,6 +42,22 @@
       "url": "https://archive.org/details/cu31924032183760/page/n965/mode/1up",
       "rights_url": "https://archive.org/details/cu31924032183760",
       "rights": "Original United States printing published in 1885, public domain."
+    },
+    {
+      "title": "Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n164",
+      "file": "reference/cincinnati-1882-n0164.jp2",
+      "url": "https://archive.org/details/fifteenthbookofs00cincrich/page/n164/mode/1up",
+      "rights_url": "https://archive.org/details/fifteenthbookofs00cincrich",
+      "rights": "United States edition published in Cincinnati in 1882. The original printing is in the public domain.",
+      "archive_leaf": 164,
+      "archive_member": "fifteenthbookofs00cincrich_jp2/fifteenthbookofs00cincrich_0164.jp2",
+      "sha256": "6ddec9348c9d118254cc96f42a0b8bae9df2a2232e437d96d117373c482e83c5",
+      "pixels": [
+        2372,
+        3990
+      ],
+      "pdf_page": null,
+      "printed_page": 130
     }
   ],
   "icons": [
@@ -191,11 +207,11 @@
       "specimen_number": "2207",
       "codepoint": "E005",
       "glyph": "uniE005",
-      "source_index": 0,
+      "source_index": 2,
       "printed_page": null,
       "pdf_page": null,
-      "source_label": "MacKellar, Smiths & Jordan, 1878, p. 868, No. 2207",
-      "source_location": "Original 1878 printed p. 868, archive leaf n779",
+      "source_label": "No. 1538",
+      "source_location": "Cincinnati Type Foundry, 1882, printed p. 130, archive leaf n164",
       "tags": [
         "letterpress",
         "historical engraving",
@@ -218,7 +234,14 @@
           "role": "tertiary",
           "opacity": 0.24
         }
-      ]
+      ],
+      "catalogue_location": {
+        "source_index": 0,
+        "printed_page": null,
+        "pdf_page": null,
+        "source_label": "MacKellar, Smiths & Jordan, 1878, p. 868, No. 2207",
+        "source_location": "Original 1878 printed p. 868, archive leaf n779"
+      }
     },
     {
       "id": "mackellar-1878-p868-specialty-2340",
@@ -469,5 +492,6 @@
   "sample_text": "           ",
   "compact_svg_paths": true,
   "font_export_glyphs": "encoded",
-  "otf_uses_truetype_approximations": true
+  "otf_uses_truetype_approximations": true,
+  "proof_specimen_labels": true
 }

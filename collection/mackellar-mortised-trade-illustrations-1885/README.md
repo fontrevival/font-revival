@@ -4,7 +4,7 @@ Independently numbered engraved advertising and trade blocks.
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**21 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**21 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/MacKellarMortisedTradeIllustrations1885-Regular.otf) · [TTF](fonts/MacKellarMortisedTradeIllustrations1885-Regular.ttf) · [WOFF2](web/MacKellarMortisedTradeIllustrations1885-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -113,6 +113,7 @@ The fonts and editable font source data are available under your choice of the [
 - [MacKellar, Smiths & Jordan, 1885, printed p. 801](https://archive.org/details/cu31924032183760/page/n897/mode/1up) — Original United States printing published in 1885, public domain. [Rights basis](https://archive.org/details/cu31924032183760).
 - [MacKellar, Smiths & Jordan, 1885, printed p. 802](https://archive.org/details/cu31924032183760/page/n899/mode/1up) — Original United States printing published in 1885, public domain. [Rights basis](https://archive.org/details/cu31924032183760).
 - [MacKellar, Smiths & Jordan, 1878, printed p. 802](https://archive.org/details/eleventhbookofsp00mack/page/n713/mode/1up) — Original United States printing published in 1878, public domain. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
+- [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n157](https://archive.org/details/fifteenthbookofs00cincrich/page/n157/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

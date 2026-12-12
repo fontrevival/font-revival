@@ -4,7 +4,7 @@ Seven engraved advertising blocks from the Philadelphia foundry’s Eleventh Boo
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**7 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**7 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/MacKellarMortisedAdvertisements1878-Regular.otf) · [TTF](fonts/MacKellarMortisedAdvertisements1878-Regular.ttf) · [WOFF2](web/MacKellarMortisedAdvertisements1878-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -105,6 +105,10 @@ The fonts and editable font source data are available under your choice of the [
 **Interpreted or new:** The separately set advertising copy has been cleared. Both small elephant cuts retain their engraved ribbon lettering, individual boot and tusk details. Three ink levels follow the native impression.
 
 - [Eleventh Book of Specimens, MacKellar, Smiths & Jordan, 1878, mortised advertisements, p. 796](https://archive.org/details/eleventhbookofsp00mack/page/n705/mode/1up) — Original United States publication, public domain by age. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
+- [The Cincinnati Type Foundry Co.’s Specimen and Price-List, 1870. New York Public Library copy, HathiTrust PDF page 231](https://hdl.handle.net/2027/nyp.33433000823397?urlappend=%3Bseq=231) — United States edition published in Cincinnati in 1870. The original printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000823397).
+- [The Cincinnati Type Foundry Co.’s Specimen and Price-List, 1870. New York Public Library copy, HathiTrust PDF page 233](https://hdl.handle.net/2027/nyp.33433000823397?urlappend=%3Bseq=233) — United States edition published in Cincinnati in 1870. The original printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000823397).
+- [The Cincinnati Type Foundry Co.’s Specimen and Price-List, 1870. New York Public Library copy, HathiTrust PDF page 235](https://hdl.handle.net/2027/nyp.33433000823397?urlappend=%3Bseq=235) — United States edition published in Cincinnati in 1870. The original printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000823397).
+- [The Cincinnati Type Foundry Co.’s Specimen and Price-List, 1870. New York Public Library copy, HathiTrust PDF page 237](https://hdl.handle.net/2027/nyp.33433000823397?urlappend=%3Bseq=237) — United States edition published in Cincinnati in 1870. The original printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000823397).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and
@@ -118,6 +122,6 @@ python scripts/fontrevival.py check mackellar-mortised-advertisements-1878
 python scripts/fontrevival.py glyph mackellar-mortised-advertisements-1878 uniE000
 ```
 
-## Detailed engravings and font limits
+## Detailed icon fonts
 
-SVG and the editable CFF master retain the full outlines. The OTF, TTF and webfonts use reviewed approximations for outlines exceeding font renderer limits. Their measurements and master fingerprints are recorded in `source/truetype-glyphs/`; see `source/METHOD.md` for display-size review.
+The densest engravings use default OpenType `ccmp` shaping to assemble registered outline pieces. Each icon keeps one character code and its original advance width. This retains fine engraved detail while keeping each piece within renderer limits. Keep OpenType shaping enabled. Software that draws glyphs without shaping uses a simplified compatibility outline; use the SVG for full detail in those applications. The source manifest records each piece and the canonical drawing it belongs to.
