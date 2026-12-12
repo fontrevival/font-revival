@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Scrolls and a hanging point around a rosette: three-tone and monochrome SVGs, icon fonts and HTML examples.">
+  <meta name="theme-color" content="#f4f0e7">
+  <title>Scrolls and a hanging point around a rosette — Ornaments &amp; cuts — Font Revival</title>
+  <link rel="icon" href="../site/favicon.ico" sizes="16x16 32x32 48x48 64x64">
+  <link rel="icon" href="../site/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../site/icon-fonts/icons.css">
+  <link rel="stylesheet" href="../site/icons.css">
+  <script defer src="../site/icon-detail.js"></script>
+  <style>
+    @font-face{font-family:"erebus-1894";src:url("../collection/erebus-1894/web/Erebus1894-Regular.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"hades-1894";src:url("../collection/hades-1894/web/Hades1894-Regular.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"quaint-gothic-1894";src:url("../collection/quaint-gothic-1894/web/QuaintGothic1894-Regular.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"remington-1888";src:url("../collection/remington-1888/web/Remington1888-Regular.woff2") format("woff2");font-display:swap}
+        :root{--paper:#f4f0e7;--ink:#24251f;--muted:#68675c;--rule:#cbc6b8;--red:#a5422c;--sample-size:56px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.6}a{color:inherit;text-underline-offset:4px}a:hover{color:var(--red)}a:focus-visible,input:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:5px}.wrap{width:min(1200px,calc(100% - 80px));margin:auto}.skip{position:absolute;left:20px;top:-100px;background:var(--paper);padding:12px}.skip:focus{top:12px}header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;padding:24px 0 0;gap:18px 20px}.wordmark{display:inline-flex;align-items:center;gap:12px;white-space:nowrap;font-family:"quaint-gothic-1894",sans-serif;font-size:25px;font-weight:normal;text-decoration:none;letter-spacing:normal}nav{display:flex;gap:26px;font-size:13px}.hero{padding:32px 0 70px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px 40px;align-items:end}.eyebrow{display:grid;grid-column:1 / -1;font-family:"erebus-1894",serif;color:var(--red);font-size:clamp(24px,3vw,36px);letter-spacing:4px;text-transform:uppercase;margin:0}h1{font-family:"oriole-1894",serif;font-weight:normal;font-size:clamp(64px,8.4vw,112px);line-height:1.2;letter-spacing:normal;margin:0;position:relative;height:2.5em}h1 em{color:var(--red);font-weight:normal;font-style:normal}.intro{font-family:"remington-1888",monospace;font-size:19px;max-width:360px;justify-self:end;margin:0 0 6px;color:var(--muted)}.intro a{font-family:Arial,Helvetica,sans-serif;display:inline-block;margin-top:20px;color:var(--ink);font-size:13px}.collection-bar{border-top:1px solid var(--ink);border-bottom:1px solid var(--rule);padding:16px 0;display:flex;align-items:center;justify-content:space-between;gap:20px}.collection-bar h2{font-size:11px;font-weight:normal;letter-spacing:2px;margin:0;text-transform:uppercase}.collection-bar span{color:var(--muted);font-size:12px}.tester{display:flex;gap:32px;align-items:end;padding:28px 0 36px}.text-control{flex:1}.tester label{display:block;font-size:11px;color:var(--muted);margin-bottom:9px}input[type=text]{width:100%;border:0;border-bottom:1px solid var(--rule);border-radius:0;background:transparent;font:16px Arial;color:var(--ink);padding:10px 0}input[type=range]{accent-color:var(--red);width:160px}output{font-variant-numeric:tabular-nums}.font-card{border-top:1px solid var(--rule);padding:32px 0 36px}.card-meta{display:flex;justify-content:space-between;gap:20px;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:1.3px}.font-card h2{font-size:clamp(68px,8vw,104px);font-weight:400;line-height:1.4;margin:22px 0 8px}.description{color:var(--muted);max-width:720px;font-size:14px;margin:0 0 20px}.type-sample{font-size:var(--sample-size);line-height:1.65;padding:6px 0 20px;overflow-wrap:anywhere;min-height:130px}.coverage{font-size:11px;color:var(--muted);letter-spacing:.3px}.downloads{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.downloads a{border:1px solid var(--rule);text-decoration:none;padding:8px 14px;font-size:11px}.downloads a:hover{border-color:var(--red);background:#eee6d9}.mission{border-top:1px solid var(--ink);padding:55px 0 65px;display:grid;grid-template-columns:1fr 1fr;gap:80px;margin-top:25px}.mission h2{font-family:"quaint-gothic-1894",sans-serif;font-size:39px;line-height:1.2;font-weight:normal;letter-spacing:normal;margin:0}.mission p{font-family:"remington-1888",monospace;font-size:14px;color:var(--muted);margin:0 0 18px}.mission a{color:var(--ink)}footer{border-top:1px solid var(--rule);padding:22px 0 35px;display:flex;justify-content:space-between;gap:20px;font-size:11px;color:var(--muted)}.notice{font-size:11px!important}
+    .wordmark-stop{color:var(--red)}
+    .header-ornament{display:block;flex:none;height:40pt;width:auto;pointer-events:none}
+    .header-rule{display:flex;align-items:center;flex:0 0 100%;gap:8px}
+    .header-rule .terminal{height:28pt}
+    .header-rule > span{height:1px;background:var(--ink);flex:1}
+    .tester .field-label{display:flex;align-items:center;gap:9px}
+    .field-manicule{display:block;flex:none;width:30px;height:auto}
+    /* The generator resolves this shared ornament URL for each page's depth. */
+    details > summary{display:flex;align-items:center;gap:8px;list-style:none;cursor:pointer}
+    details > summary::marker{content:""}
+    details > summary::-webkit-details-marker{display:none}
+    details > summary::before{content:"";flex:0 0 18px;width:18px;height:18px;background:url("../collection/boston-ornaments-1889/svg/boston-1889-p258-word-1-3.svg") center / contain no-repeat;transform:rotate(0deg)}
+    details[open] > summary::before{transform:rotate(90deg)}
+    details > summary:focus-visible{outline:3px solid var(--red);outline-offset:5px}
+    .type-source-coverage{max-width:720px;color:var(--muted);font-size:13px}
+    .type-source-coverage summary{color:var(--ink);font-size:12px}
+    .type-source-coverage dl{margin:8px 0 14px 26px}
+    .type-source-coverage dt{font-weight:600}
+    .type-source-coverage dd{margin:2px 0 10px}
+    /* Hades includes its shadow offset; both faces share one origin and wrapping. */
+    .eyebrow > span{grid-area:1 / 1;min-width:0}
+    .eyebrow-shadow{font-family:"hades-1894",serif;color:var(--muted);visibility:hidden;pointer-events:none;user-select:none}
+    .eyebrow.is-layered .eyebrow-shadow{visibility:visible}
+    .eyebrow-face{position:relative}
+    .hero-face{position:absolute;inset:0;display:grid;grid-template-rows:1fr 1fr;opacity:1;transition:opacity 1.4s ease}
+    .hero-face.is-hidden{opacity:0}
+    .hero-line{display:block;width:max-content;max-width:100%;white-space:nowrap;align-self:center}
+    .hero-animation-toggle{border:0;border-bottom:1px solid var(--rule);background:none;padding:0;color:var(--muted);font:11px Arial,Helvetica,sans-serif;cursor:pointer}
+    .hero-animation-control{height:22px;margin-top:12px}
+    @media(max-width:650px){.wrap{width:calc(100% - 40px)}header{padding:20px 0 0;justify-content:center;gap:16px}nav{gap:14px}.hero{grid-template-columns:1fr;padding:28px 0 55px;gap:28px}h1{font-size:clamp(50px,16vw,64px)}.intro{justify-self:start;max-width:440px;font-size:17px}.tester{flex-direction:column;align-items:stretch;gap:20px}.size-control{display:flex;gap:20px;align-items:center}.size-control label{margin:0}.font-card h2{font-size:clamp(32px,8vw,52px);overflow-wrap:anywhere}.mission{grid-template-columns:1fr;gap:24px;padding:40px 0}.mission h2{font-size:34px}.type-sample{font-size:min(var(--sample-size),64px)}footer{flex-direction:column;gap:8px}}
+    @media(max-width:360px){.wordmark{font-size:21px;gap:8px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero-face{transition:none}}
+    .editor-section{margin-bottom:55px}.editor-section .collection-bar a{font-size:12px}.editor-intro{font-family:"remington-1888",monospace;color:var(--muted);font-size:15px;max-width:700px;margin:20px 0}.editor-preview{display:block;width:100%;height:774px;border:1px solid var(--rule);background:var(--paper)}.editor-caption{font-size:11px;color:var(--muted);margin:12px 0}.editor-caption a{white-space:nowrap}
+    @media(max-width:780px){.editor-preview{height:713px}}
+    @media(max-width:480px){.editor-preview{height:660px}.site-header nav{flex-wrap:wrap;justify-content:center;gap:10px 14px}.editor-section .collection-bar{gap:10px}.editor-section .collection-bar a{font-size:10px}.editor-intro{font-size:13px}}
+
+/* This historical cut contains capitals without lowercase aliases. */
+#celtic-no2-1897 h2,#celtic-no2-1897 .type-sample{text-transform:uppercase}
+
+  </style>
+</head>
+<body class="icon-detail-page">
+  <a class="skip" href="#icon">Skip to icon</a>
+  <div class="wrap">
+    <header class="site-header">
+  <a class="wordmark" href="../index.html">
+    <img class="header-ornament ribbon" src="../site/header-ornaments/ribbon-left.svg" width="58" height="53" alt="">
+    <span>Font Revival<span class="wordmark-stop">.</span></span>
+    <img class="header-ornament ribbon" src="../site/header-ornaments/ribbon-right.svg" width="58" height="53" alt="">
+  </a>
+  <nav aria-label="Main"><a href="../index.html#collection">Typefaces</a><a href="../icons.html" aria-current="page">Ornaments &amp; cuts</a><a href="../editor/index.html">Editor ↗</a><a href="https://github.com/fontrevival/font-revival">GitHub ↗</a></nav>
+  <div class="header-rule" aria-hidden="true">
+    <img class="header-ornament terminal" src="../site/header-ornaments/terminal-left.svg" width="91" height="53" alt="">
+    <span></span>
+    <img class="header-ornament terminal" src="../site/header-ornaments/terminal-right.svg" width="91" height="53" alt="">
+  </div>
+</header>
+    <main id="icon">
+      <p class="back-link"><a href="../icons.html#collection">← All ornaments &amp; cuts</a></p>
+      <article class="icon-card" id="cincinnati-1882-n107-border-tm-16-corner">
+  <p class="card-meta icon-location"><a href="../icons.html?collection=cincinnati#collection">Cincinnati Type Foundry</a><a href="../icons.html?collection=cincinnati&amp;plate=cincinnati-wide-minionette-borders-1882#collection">Cincinnati Wide Minionette Borders 1882</a><span>Two-Line Minionette No. 16, corner</span></p>
+  <h1>Scrolls and a hanging point around a rosette</h1>
+  <ul class="tags" aria-label="Themes and search terms"><li>border</li><li>ornament</li><li>corner</li></ul>
+  <div class="section-links"><a href="../icons.html?section=ornamental-corners#collection">Ornamental corners</a><a href="../icons.html?section=borders-and-frames#collection">Borders and frames</a></div>
+  <p>Cincinnati Type Foundry, 1882, archive leaf n107, printed p. 77.</p>
+  <p class="source-citation"><a href="https://archive.org/details/fifteenthbookofs00cincrich/page/n107/mode/1up">Two-Line Minionette Border No. 16, corner</a></p>
+  <div class="tester controls">
+    <div class="size-control"><label for="icon-size">ICON SIZE / <output id="size-output" for="icon-size">192</output> PX</label><input id="icon-size" type="range" min="16" max="320" value="192"></div>
+    <div class="colour-control"><label for="icon-color">COLOUR</label><input type="color" id="icon-color" value="#24251f"></div>
+  </div>
+  <div class="renderings" role="group" aria-label="Formats for Scrolls and a hanging point around a rosette">
+
+    <figure><div class="art"><svg data-icon-format="monochrome" role="img" aria-label="Scrolls and a hanging point around a rosette" viewBox="0 -1880 1816 2000" style="width:0.908000em;height:1em"><path fill="currentColor" transform="scale(1,-1)" d="M1383 1710c-109 -10 -167 -35 -203 -87l-29 -42l-48 16c-72 24 -138 22 -194 -7c-26 -13 -50 -24 -53 -24c-4 0 -9 15 -12 32c-9 59 -25 85 -59 99c-51 21 -89 18 -117 -10c-30 -30 -29 -76 1 -78c39 -2 43 -5 43 -26c0 -22 -26 -55 -43 -55c-5 0 -17 6 -26 16c-23 21 -31 13 -12 -14c8 -12 24 -22 36 -23c11 0 15 -2 9 -5c-25 -10 -61 7 -72 33c-9 22 -11 24 -14 9c-3 -10 4 -29 17 -41c31 -33 86 -32 125 3c41 38 46 78 13 111c-18 21 -28 26 -36 18c-16 -17 -35 -13 -35 9c0 39 78 53 113 19c12 -11 27 -37 32 -58c10 -33 9 -44 -5 -76C777 1446 704 1403 587 1395c-113 -7 -213 32 -309 122c-29 26 -45 37 -52 30c-7 -7 -3 -14 11 -25c12 -8 22 -19 22 -24c0 -5 15 -22 33 -39c19 -16 34 -34 34 -38c0 -5 11 -26 23 -47c14 -20 29 -62 35 -95c10 -49 10 -71 -5 -139C361 1046 344 1014 294 974C263 950 249 944 214 946c-56 2 -97 32 -106 76c-5 25 -2 39 11 52c17 19 43 17 43 -5c0 -6 -6 -14 -12 -17c-18 -7 3 -38 36 -54c32 -16 89 -3 113 25c53 62 35 154 -34 172c-18 5 -27 2 -35 -14c-6 -11 -15 -20 -20 -20c-14 0 -11 41 6 66c20 29 56 27 79 -5l21 -27l5 17c5 11 -2 30 -19 55c-33 47 -87 68 -131 51c-23 -8 -30 -8 -34 2c-9 21 24 73 52 83c32 13 94 -3 102 -25c7 -18 25 -19 25 -1c0 19 -43 52 -86 65c-80 24 -107 72 -93 167l7 44H280l27 -27c15 -15 33 -46 38 -69c13 -48 38 -86 56 -87c19 0 14 24 -7 43c-28 26 -26 86 5 116c12 14 34 24 48 24h25l-7 -47c-4 -30 -2 -54 6 -69c16 -31 68 -77 94 -83c39 -10 44 2 9 24c-27 15 -36 27 -36 46c0 35 34 62 77 62l34 1l-18 13c-21 16 -69 10 -94 -12c-10 -8 -18 -26 -18 -38c0 -32 -21 -23 -31 12c-4 17 -3 41 5 60l12 33l-20 14c-29 21 -68 16 -103 -15l-32 -28l-34 28l-32 28H105l2 -97l2 -98l32 -27l32 -27l-29 -20c-34 -24 -47 -70 -30 -111l9 -27l32 7c50 12 106 10 110 -2c3 -8 -4 -13 -15 -13c-55 0 -83 -34 -76 -93c3 -24 6 -28 31 -26c55 4 78 -29 54 -75c-7 -11 -21 -18 -39 -18c-34 0 -38 -17 -7 -29l21 -9H209c-35 -1 -49 18 -38 54c9 34 -1 51 -33 51c-43 0 -70 -59 -53 -115c10 -39 45 -78 63 -72c6 3 15 1 19 -5c3 -5 18 -10 34 -10h28L203 869C180 826 177 808 177 739c1 -61 4 -83 17 -97c20 -22 21 -41 3 -41c-18 0 -61 -51 -77 -92C97 456 85 349 85 211C85 101 87 80 99 80c13 0 15 22 15 145c0 138 8 213 31 275c12 34 69 92 89 92c8 0 15 6 15 14c0 8 -3 14 -8 14c-15 0 -40 81 -40 129c1 61 33 142 69 171c44 33 113 60 140 53c19 -5 23 -3 19 8c-31 82 -30 193 4 258c20 40 81 97 129 119c45 21 146 27 187 10c47 -20 50 -19 50 23c0 20 12 60 25 87c30 59 80 93 162 109c47 7 63 6 98 -7c24 -9 48 -22 54 -29c13 -17 37 -7 37 15c0 29 60 85 111 103c55 18 222 31 360 26c73 -2 89 0 89 11c0 13 -22 15 -137 14c-76 -1 -173 -5 -215 -10ZM463 1369c4 -5 7 -19 6 -29c-1 -17 -1 -17 -5 2c-5 25 -32 29 -32 6c0 -12 -3 -13 -12 -5c-8 6 -17 8 -20 4c-3 -3 -6 0 -6 8c0 35 50 44 69 14ZM295 1058c-6 -15 -21 -28 -32 -31c-16 -3 -15 1 8 21c16 15 27 37 27 52c1 22 2 23 6 6c2 -12 -2 -34 -9 -48ZM1446 1615c-98 -7 -159 -21 -188 -43c-28 -19 -42 -80 -31 -124c15 -61 37 -69 164 -61c60 4 160 9 224 12c63 3 117 7 119 9c21 19 -153 21 -279 4c-34 -5 -86 -10 -114 -10c-42 0 -55 4 -76 25c-20 21 -24 31 -19 62c2 20 13 45 23 55c37 37 79 45 276 49c154 3 190 7 190 18c0 10 -20 13 -98 11c-55 -1 -141 -4 -191 -7ZM953 1506c-24 -13 -54 -38 -65 -56c-19 -28 -22 -43 -19 -97c2 -52 8 -70 29 -99c60 -78 179 -86 250 -19c39 37 50 72 42 133c-10 83 -67 139 -154 154c-31 6 -49 2 -83 -16ZM1087 1473c36 -24 45 -34 63 -70c24 -44 13 -100 -28 -145l-32 -34h-58c-49 1 -63 5 -84 24c-37 35 -52 70 -52 120c0 37 5 49 36 83l38 38h45c26 0 56 -7 72 -16ZM1576 1323c-58 -3 -156 -10 -218 -12l-113 -7l-5 -34c-8 -45 -57 -103 -109 -128c-47 -24 -133 -29 -151 -11c-6 6 -17 11 -25 11c-9 0 -11 -10 -6 -43c4 -28 1 -61 -10 -98C909 898 785 807 686 814l-37 4l4 -24c9 -60 4 -134 -11 -167C621 585 566 538 514 521C482 509 477 504 481 484c5 -32 3 -148 -5 -286L468 80h16c14 0 16 14 17 90c0 48 2 97 5 108c4 25 6 168 3 192c-3 13 4 21 29 29c83 29 155 131 155 225v51l27 5c14 3 41 8 61 12l35 9l10 -33l10 -32L806 723C765 706 751 688 744 645c-3 -20 -16 -47 -28 -59c-29 -28 -29 -35 -1 -67c17 -20 26 -24 53 -18c21 5 31 11 31 24c0 13 7 18 28 18c52 0 76 16 89 57l11 40l26 -6c46 -12 52 -25 52 -117C1004 382 962 303 868 257c-75 -37 -91 -27 -35 21c36 30 42 58 23 94c-18 36 -50 55 -91 54C676 426 624 319 674 239c26 -42 63 -56 139 -51c46 3 71 10 101 30c91 60 140 176 138 323c-1 54 3 87 8 84c5 -4 9 -11 9 -19c0 -22 41 -53 69 -53h25l6 -45c3 -32 -1 -57 -14 -87c-9 -24 -18 -45 -18 -47c0 -1 31 -5 68 -8c88 -9 161 -33 223 -76c14 -9 32 -17 40 -17c12 0 29 -13 95 -74c14 -14 31 -22 37 -18c7 4 -8 26 -40 61c-28 31 -66 86 -84 123c-19 37 -37 75 -41 84c-5 8 -11 57 -14 107l-7 92l-51 -25c-36 -16 -65 -22 -93 -20l-41 3l-3 34c-4 37 -33 66 -68 67c-13 0 -21 5 -19 12c3 8 38 12 110 12l105 1l63 29c90 43 148 102 172 172c13 41 16 65 10 85c-4 16 -6 34 -3 41c7 18 -58 71 -96 78c-73 13 -126 -19 -141 -88c-15 -63 23 -110 87 -110c43 0 63 14 71 48c7 38 25 29 25 -11c0 -36 -26 -81 -69 -120c-69 -60 -140 -84 -243 -82c-43 1 -63 -2 -59 -9c3 -5 2 -9 -3 -9c-8 0 -31 69 -31 90c0 3 10 6 24 6c14 0 36 12 50 25c20 20 23 31 19 58c-4 29 -2 35 16 42c39 14 48 34 34 65c-10 21 -21 28 -50 30c-30 3 -37 0 -42 -16c-4 -17 -13 -21 -43 -21c-29 0 -45 -6 -67 -27c-15 -16 -28 -38 -28 -50c0 -15 -4 -19 -15 -15c-9 3 -26 9 -39 11l-23 6l6 50c7 72 8 74 50 74c62 0 127 28 173 74c38 38 68 92 62 111c-3 10 33 16 76 16c18 -1 98 3 176 10c79 6 152 9 162 6c22 -7 57 2 57 14c0 13 -46 15 -159 8ZM1510 1113c6 0 25 -14 41 -30c25 -24 30 -37 30 -75c0 -47 -41 -146 -59 -146c-5 0 2 20 15 45c28 54 30 88 9 131c-20 40 -30 46 -72 46c-42 0 -60 -18 -55 -55c2 -22 7 -27 30 -27c14 0 25 5 24 9c0 6 -10 9 -20 7c-23 -4 -20 25 4 41c13 7 22 5 36 -8c40 -36 14 -87 -43 -87c-82 0 -97 104 -20 143c17 9 39 13 49 11c11 -3 25 -5 31 -5ZM1251 1043c7 -7 11 -14 11 -18c0 -16 -30 -37 -43 -32c-17 7 -19 48 -2 55c18 8 21 8 34 -5ZM1175 999c0 -4 -14 -8 -32 -8c-19 0 -31 4 -29 8c3 4 17 8 33 8c16 0 28 -4 28 -8ZM1209 948c5 -21 1 -32 -19 -51c-32 -32 -48 -32 -83 2c-26 26 -41 68 -18 54c5 -2 9 -12 9 -19c0 -15 37 -38 47 -30c2 4 -3 13 -14 20l-18 14l17 17c14 15 20 16 36 5l19 -11v21c0 27 16 12 24 -22ZM1061 897c40 -27 61 -67 60 -118c-1 -48 -25 -92 -63 -115c-22 -13 -40 -16 -78 -10c-58 7 -73 16 -102 64c-73 121 67 258 183 179ZM1494 828c-7 -8 -16 -14 -21 -14c-6 0 -5 6 2 14c6 8 16 14 21 14c6 0 5 -6 -2 -14ZM1455 806c0 -5 -15 -16 -33 -24c-43 -21 -45 -8 -2 14c37 19 35 19 35 10ZM1185 676c11 -11 19 -30 19 -43c0 -27 -31 -61 -57 -61c-27 0 -58 34 -58 62c0 24 39 64 63 64c7 0 22 -10 33 -22ZM865 648c8 -9 11 -9 11 0c0 16 17 14 23 -4c7 -17 -9 -52 -30 -68c-34 -24 -99 11 -99 52c0 13 4 11 16 -6c17 -25 37 -29 29 -5c-7 17 9 42 27 42c6 0 16 -5 23 -11ZM1337 576c-2 -2 -17 -5 -32 -6c-17 -1 -39 -12 -53 -29c-26 -29 -50 -29 -61 -1c-11 27 13 41 74 44c58 3 80 0 72 -8ZM775 553c0 -16 -6 -25 -18 -27c-26 -6 -39 11 -25 37c14 27 43 21 43 -10ZM1414 432c17 -49 36 -86 53 -105c35 -38 11 -40 -42 -5c-44 31 -169 68 -207 61c-46 -9 -36 11 32 59c30 21 74 62 98 90l45 52l5 -62c3 -34 11 -73 16 -90ZM1277 514c3 -5 -1 -9 -9 -9c-9 0 -15 4 -15 9c0 6 4 10 8 10c6 0 13 -4 16 -10ZM1243 484c0 -4 -4 -8 -10 -8c-4 0 -9 6 -9 15c0 8 5 12 9 9c6 -3 10 -10 10 -16ZM798 394c46 -23 54 -76 17 -110C796 266 788 264 766 273c-36 14 -42 38 -15 60c29 23 49 8 31 -22c-12 -18 -11 -20 5 -17c21 4 28 42 12 62c-16 19 -44 17 -67 -6c-28 -27 -25 -69 5 -100c25 -24 49 -30 110 -26c20 2 22 0 10 -8C839 204 769 203 737 215c-75 28 -76 154 -1 184c27 11 32 11 62 -5ZM949 882C893 859 876 791 914 738c24 -35 54 -54 68 -45c14 9 12 24 -2 24c-24 0 -55 39 -55 67c0 35 33 78 62 78c24 0 73 -49 73 -74c0 -17 18 -17 25 0c7 22 -26 73 -58 88c-31 17 -49 18 -78 6ZM1125 672c-11 -3 -17 -14 -17 -33c0 -16 5 -28 10 -28c5 0 9 6 9 13c0 8 9 21 20 28c10 8 16 17 12 20c-7 6 -8 6 -34 0ZM621 1304C516 1281 452 1182 465 1065c5 -42 14 -60 46 -100c49 -57 102 -84 167 -84c97 0 180 63 199 150c18 79 5 148 -36 197c-54 63 -141 93 -220 76ZM759 1253c25 -14 55 -39 66 -56c46 -70 36 -169 -25 -230C753 920 697 902 638 918c-72 19 -110 60 -137 144c-13 39 6 113 37 153c49 63 144 79 221 38ZM595 1229c-41 -23 -51 -33 -66 -81C499 1056 557 958 649 945c57 -9 100 5 138 45c66 68 47 196 -35 238c-48 25 -110 25 -157 1ZM653 1205c30 -36 -25 -95 -67 -73c-25 14 -23 35 7 63c29 27 45 30 60 10ZM760 1195c19 -20 22 -29 14 -42c-6 -8 -24 -17 -41 -19c-25 -3 -31 2 -44 26l-15 29l21 14c29 22 39 20 65 -8ZM702 1106c12 -23 -13 -51 -39 -44c-17 4 -26 40 -12 54c12 12 41 6 51 -10ZM807 1081c2 -8 -8 -27 -21 -42l-24 -28l-20 19c-26 23 -26 42 1 70l21 22l20 -13c11 -7 21 -19 23 -28ZM631 1052c-10 -48 -42 -60 -67 -24c-20 28 -20 45 0 66l15 18l29 -15c26 -13 28 -18 23 -45ZM710 1026c28 -27 27 -46 -5 -59c-31 -12 -51 -9 -64 13c-8 12 -5 21 13 41c27 29 29 29 56 5ZM347 884C314 868 289 837 269 787c-9 -23 -9 -42 -1 -83C293 582 438 529 535 607c77 62 78 176 3 246c-52 49 -129 62 -191 31ZM476 856c41 -19 62 -42 77 -87c17 -51 4 -98 -40 -136C486 609 468 601 442 601c-44 0 -89 21 -121 59c-44 54 -26 150 39 192c35 23 73 24 116 4ZM240 508C206 473 194 432 184 312C174 184 178 80 195 80c11 0 14 36 17 166c5 181 18 236 60 258c30 16 81 2 105 -30l19 -25L385 321C370 140 371 80 389 80c11 0 14 15 15 80c0 44 3 110 7 147c16 162 -6 216 -93 225l-49 4L240 508Z"/></svg></div><figcaption>Monochrome SVG</figcaption></figure>
+    <figure><div class="art" role="img" aria-label="Scrolls and a hanging point around a rosette"><span class="grid-icon" aria-hidden="true" style="font-family:'browse-cincinnati-wide-minionette-borders-1882'">&#xE001;</span></div><figcaption>Monochrome icon font</figcaption></figure>
+  </div>
+  <div class="downloads"><a download href="../collection/cincinnati-wide-minionette-borders-1882/downloads/cincinnati-wide-minionette-borders-1882-web.zip">Download web bundle (ZIP)</a><a download href="../collection/cincinnati-wide-minionette-borders-1882/svg/cincinnati-1882-n107-border-tm-16-corner.svg">Monochrome SVG</a><a download href="../collection/cincinnati-wide-minionette-borders-1882/web/icons.svg">Monochrome sprite</a><a download href="../collection/cincinnati-wide-minionette-borders-1882/fonts/CincinnatiWideMinionetteBorders1882-Regular.otf">OTF</a> <a download href="../collection/cincinnati-wide-minionette-borders-1882/fonts/CincinnatiWideMinionetteBorders1882-Regular.ttf">TTF</a> <a download href="../collection/cincinnati-wide-minionette-borders-1882/web/CincinnatiWideMinionetteBorders1882-Regular.woff2">WOFF2</a><a href="../collection/cincinnati-wide-minionette-borders-1882/specimens/specimen.pdf">Comparison PDF</a><a href="../collection/cincinnati-wide-minionette-borders-1882/font.json">Source record</a></div>
+  <div class="foundry-links foundry-downloads"><a href="https://github.com/fontrevival/font-revival/releases/latest/download/cincinnati-icons.zip">Foundry ZIP 1 of 3</a> <a href="https://github.com/fontrevival/font-revival/releases/latest/download/cincinnati-icons-2.zip">Foundry ZIP 2 of 3</a> <a href="https://github.com/fontrevival/font-revival/releases/latest/download/cincinnati-icons-3.zip">Foundry ZIP 3 of 3</a> <a href="https://github.com/fontrevival/font-revival/releases/latest/download/cincinnati-icons.json">Archive manifest</a></div>
+  <details><summary>Use this icon in HTML</summary>
+    <p><a download href="../collection/cincinnati-wide-minionette-borders-1882/downloads/cincinnati-wide-minionette-borders-1882-web.zip">Download the web bundle (ZIP)</a>, unzip it, then place the extracted <code>collection</code> folder beside your HTML file. Keep its subfolders together. The examples below will then work as written; adjust the paths if you put the folder elsewhere. The bundle includes the SVGs, PNGs, fonts, CSS, instructions and license notices.</p>
+    <h3>Monochrome image</h3>
+    <p>This displays the monochrome artwork with a transparent background. Set the height; the width follows the original proportions.</p>
+    <pre><code data-example="image">&lt;img src=&quot;collection/cincinnati-wide-minionette-borders-1882/svg/cincinnati-1882-n107-border-tm-16-corner.svg&quot;
+     alt=&quot;Scrolls and a hanging point around a rosette&quot; height=&quot;96&quot;&gt;</code></pre>
+    <p>An image has its own colour context, so page CSS cannot recolour its internal regions. For a decorative image beside a text label, use <code>alt=""</code>.</p>
+    <h3>SVG with your own colours</h3>
+    <p>On an HTTP(S) page, load the sprite from the same site. This complete example uses dark primary ink and two strengths of red. Each region has an independent colour and opacity; set the secondary and tertiary values alike for a two-tone appearance.</p>
+    <pre><code data-example="sprite">&lt;style&gt;
+  .revival-cut {
+    display: inline-block;
+    font-size: 96px;
+    height: 1em;
+    width: 0.908000em;
+    vertical-align: middle;
+    --fr-primary-color: #24251f;
+    --fr-secondary-color: #a5422c;
+    --fr-tertiary-color: #a5422c;
+    --fr-primary-opacity: 1;
+    --fr-secondary-opacity: 0.55;
+    --fr-tertiary-opacity: 0.25;
+  }
+&lt;/style&gt;
+&lt;svg class=&quot;revival-cut&quot; role=&quot;img&quot; aria-label=&quot;Scrolls and a hanging point around a rosette&quot;&gt;
+  &lt;use href=&quot;collection/cincinnati-wide-minionette-borders-1882/web/icons.svg#cincinnati-1882-n107-border-tm-16-corner&quot;&gt;&lt;/use&gt;
+&lt;/svg&gt;</code></pre>
+    <h3>Monochrome icon font</h3>
+    <p>Copy the whole <code>web/</code> folder, including CSS and webfonts. Font size and colour use ordinary CSS. The icon font draws the solid version; use SVG for three-tone artwork.</p>
+    <pre><code data-example="font">&lt;link rel=&quot;stylesheet&quot; href=&quot;collection/cincinnati-wide-minionette-borders-1882/web/icons.css&quot;&gt;
+&lt;span class=&quot;fr-icon fr-cincinnati-1882-n107-border-tm-16-corner&quot; aria-hidden=&quot;true&quot;
+      style=&quot;font-size:96px;color:#a5422c&quot;&gt;&lt;/span&gt;
+&lt;span&gt;Scrolls and a hanging point around a rosette&lt;/span&gt;</code></pre>
+    <p>The decorative font icon is hidden from screen readers and has a visible text label. An icon conveying meaning on its own needs <code>role="img"</code> and an <code>aria-label</code> instead of <code>aria-hidden</code>.</p>
+  </details>
+  <details><summary>Compare with the historical impression</summary><img class="comparison" loading="lazy" src="../collection/cincinnati-wide-minionette-borders-1882/specimens/cincinnati-1882-n107-border-tm-16-corner.png" alt="Historical scan beside the three-tone and monochrome vector revivals"></details>
+</article>
+    </main>
+    <footer><span>© 2026 Harold Lehmann</span><span><a href="../LICENSE">Artwork: MIT</a> · <a href="../FONT-LICENSES.txt">Fonts: MIT or SIL OFL 1.1</a> · Made to be shared.</span></footer>
+  </div>
+</body>
+</html>
