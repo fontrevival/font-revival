@@ -1,5 +1,14 @@
 # Changes
 
+## 1.007
+
+- Restore the feather lines on four eagles and the stippled detail of two pointing hands.
+
+## 1.006
+
+- Recover the faint line between the left bead and the diamond of Dash H.
+- Refine 2 engravings using clearer Cincinnati impressions from 1870.
+
 ## 1.005
 
 - Refine a schooner engraving using the 1878 and 1885 Philadelphia impressions.
@@ -10,7 +19,7 @@
 
 ## 1.003
 
-- Restore detail in 6 cuts from the ATF Collective Specimen's illustrated plates. Keep their assigned characters and original catalogue citations.
+- Restore detail in 6 cuts from the American Type Founders Company Collective Specimen's illustrated plates. Keep their assigned characters and original catalogue citations.
 
 ## 1.002
 

@@ -577,8 +577,22 @@ Selected matching Bruce1828 impressions improve engraving detail. The exact nati
 
 The compact font outlines for Capitol Nos. 29, 31 and 32 are bound to the current aligned masters. Nos. 29 and 32 use the documented coverage-screen method to preserve faint borders and apparent shading; this screening is a modern font-format interpretation. No. 31 uses ordinary binary reduction. `capitol-font-format-review.json` and `specimens/capitol-format-review.pdf` record the comparisons at 48, 96, 192 and 384 pixels. Full-detail master and SVG drawings, identifiers and advances are preserved.
 
-The ATF impressions retain the earlier cast proportions and advance widths. The revision record preserves both native sources, traced frame measurements and the replaced recipes.
+The American Type Founders Company impressions retain the earlier cast proportions and advance widths. The revision record preserves both native sources, traced frame measurements and the replaced recipes.
 
 The Pacific Coast Blue Book supplies stronger original impressions of the exact castings. The source records retain both native witnesses, positions, measured outlines and chosen threshold.
 
 The newspaper-impressions register records paired Philadelphia impressions, native rectangles and registration matrices. The two photographed leaves preserve different densities of ink. Each source crop keeps the separate engraved strokes within the existing advance.
+
+## Cincinnati comparisons
+
+Refine 2 engravings using clearer Cincinnati impressions from 1870. The 1870 catalogue identifies Nos. 4541, 4596. The revised outlines retain the original advances and character assignments. The records in `cincinnati-impressions.json` preserve the earlier recipes, catalogue numbers, source locations, native crops and observations for each comparison.
+
+## Source details
+
+A faint stroke joins the left bead to the diamond in Dash H. In the normalized working crop, columns 941–957 retain ink up to level 222. Compare Cincinnati No. 86 of 1870 and No. 76 of 1882. A higher local threshold recovers the original stroke without changing the curves of the bead or the disjoint tone layers.
+
+For the more detailed engravings, the OpenType ccmp feature places sections of the full outline together. Only the final section advances. Applications without shaping can use the base outline at the same width.
+
+## Cincinnati impressions of 1882
+
+Restore the feather lines on four eagles and the stippled detail of two pointing hands. The four eagle engravings in the Cincinnati Type Foundry specimen of 1882 occur on printed pages 120 and 121. The two pointing hands on page 137 share the field of fine dots on the fingers. Both hands preserve the direction shown in the earlier revival. The revised outlines retain the original advances and character assignments. The records in `cincinnati-impressions.json` preserve the earlier recipes, catalogue numbers, source locations, native crops and observations for each comparison.
