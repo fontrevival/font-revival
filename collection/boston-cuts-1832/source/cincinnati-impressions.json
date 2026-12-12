@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "boston-1832-p199-newspaper-6",
+      "codepoint": "E17D",
+      "glyph": "uniE17D",
+      "previous_primary": {
+        "source_index": 0,
+        "printed_page": null,
+        "pdf_page": 199
+      },
+      "previous_recipe": {
+        "file": "reference/pdf-199.png",
+        "box": [
+          69,
+          2200,
+          368,
+          2450
+        ],
+        "height": 1800,
+        "max_ink_dimension": 1800,
+        "center_vertical": true,
+        "y_min": 0,
+        "bearings": [
+          64,
+          64
+        ],
+        "paper_normalization_radius": 0,
+        "threshold": 135,
+        "frame_threshold": 155,
+        "blur": 0.3,
+        "component_min_area": 3,
+        "fill_holes": 0,
+        "tolerance": 0.15,
+        "notes": "Observed historical impression, uniformly scaled. Catalogue labels excluded; documented erasures remove only separate type and neighbouring fragments. Three vector tones interpret observed scan strength.",
+        "multitone": {
+          "thresholds": {
+            "primary": 105,
+            "secondary": 135,
+            "tertiary": 155
+          },
+          "separation": "native-mask-bands",
+          "round_inputs": false
+        }
+      },
+      "source_index": 104,
+      "native_box": [
+        1116,
+        888,
+        1337,
+        1073
+      ],
+      "earlier_impression": {
+        "source_index": 103,
+        "pdf_page": 223,
+        "specimen_number": "4316",
+        "native_box": [
+          665,
+          259,
+          840,
+          408
+        ]
+      },
+      "advance_width": 1928,
+      "original_bounds": [
+        69.85978037206182,
+        186.75856365304531,
+        1860.090939331332,
+        1618.5780400941296
+      ],
+      "revised_bounds": [
+        69.859375,
+        186.75390625,
+        1860.09375,
+        1618.578125
+      ],
+      "observation": "The windows, chimney tops and palings of the fence have their inner edges. Sloping lines define the roof.",
+      "adopted": {
+        "number": "687",
+        "location": "Cincinnati Type Foundry, 1882, printed p. 148, archive leaf n182",
+        "label": "No. 687",
+        "source_index": 104
+      }
+    }
+  ]
+}

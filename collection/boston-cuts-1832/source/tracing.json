@@ -13255,38 +13255,52 @@
       }
     },
     "": {
-      "file": "reference/pdf-199.png",
+      "file": "reference/cincinnati-1882-n0182.jp2",
       "box": [
-        69,
-        2200,
-        368,
-        2450
+        1116,
+        888,
+        1337,
+        1073
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
-      ],
-      "paper_normalization_radius": 0,
-      "threshold": 135,
-      "frame_threshold": 155,
-      "blur": 0.3,
-      "component_min_area": 3,
+      "threshold": 148,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.2,
+      "component_min_area": 2,
+      "alphamax": 0.9,
+      "tolerance": 0.19,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Observed historical impression, uniformly scaled. Catalogue labels excluded; documented erasures remove only separate type and neighbouring fragments. Three vector tones interpret observed scan strength.",
+      "advance_width": 1928,
+      "height": 1431.8194764410844,
+      "y_min": 186.75856365304531,
+      "bearings": [
+        69.85978037206182,
+        67.90906066866796
+      ],
+      "notes": "The windows, chimney tops and palings of the fence have their inner edges. Sloping lines define the roof.",
+      "frame_threshold": 176,
       "multitone": {
         "thresholds": {
-          "primary": 105,
-          "secondary": 135,
-          "tertiary": 155
+          "primary": 77,
+          "secondary": 104,
+          "tertiary": 176
         },
-        "separation": "native-mask-bands",
-        "round_inputs": false
-      }
+        "separation": "native-mask-bands"
+      },
+      "monochrome_adaptive_threshold": {
+        "minimum": 105,
+        "maximum": 176,
+        "radius": 3,
+        "offset": 5
+      },
+      "post_trace_transform": [
+        1.0360134021755036,
+        0,
+        0,
+        1.0024991958278202,
+        -13.021291801978577,
+        3.5518356155112087
+      ]
     },
     "": {
       "file": "reference/pdf-199.png",
