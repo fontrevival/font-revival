@@ -4,7 +4,7 @@ MacKellar’s Combination Border Series 91, Section 1 in the 1896 American Type 
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**24 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**24 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/CollectiveMackellarBorder91Section11896-Regular.otf) · [TTF](fonts/CollectiveMackellarBorder91Section11896-Regular.ttf) · [WOFF2](web/CollectiveMackellarBorder91Section11896-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -25,7 +25,7 @@ transparent background. Change `height` to resize it; the proportions are retain
 
 ```html
 <img src="collection/american-type-founders-company-collective-mackellar-border-91-1-1896/svg/american-type-founders-company-collective-1896-p653-border91s1-1.svg"
-     alt="Hanging spider" height="96">
+     alt="Striped spider with a pointed abdomen" height="96">
 ```
 
 An `<img>` has its own colour context: page CSS cannot recolour its internal
@@ -53,7 +53,7 @@ and two strengths of red. Each colour and opacity can be changed independently.
     --fr-tertiary-opacity: 0.25;
   }
 </style>
-<svg class="revival-cut" role="img" aria-label="Hanging spider">
+<svg class="revival-cut" role="img" aria-label="Striped spider with a pointed abdomen">
   <use href="collection/american-type-founders-company-collective-mackellar-border-91-1-1896/web/icons.svg#american-type-founders-company-collective-1896-p653-border91s1-1"></use>
 </svg>
 ```
@@ -78,7 +78,7 @@ the solid artwork; use the SVG examples above for three-tone artwork.
 <link rel="stylesheet" href="collection/american-type-founders-company-collective-mackellar-border-91-1-1896/web/icons.css">
 <span class="fr-icon fr-american-type-founders-company-collective-1896-p653-border91s1-1" aria-hidden="true"
       style="font-size:96px;color:#a5422c"></span>
-<span>Hanging spider</span>
+<span>Striped spider with a pointed abdomen</span>
 ```
 
 The example hides a decorative icon from screen readers and supplies visible
@@ -105,6 +105,8 @@ The fonts and editable font source data are available under your choice of the [
 **Interpreted or new:** Native trace crops preserve the engraved rules, hatching and picture elements. The inventory links the numbered repeats and reflected mates to the retained outlines.
 
 - [American Type Founders, Specimens of Type. Part 28, PDF p. 38, printed folio 653](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-28-ornaments-and-borders-publicdomain.pdf#page=38) — Historical American Type Founders publication in the US public domain. Native leaf from CircuitousRoot’s public-domain scan of the Garland facsimile. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
+- [Palmer & Rey, New Specimen Book, 1884, archive leaf n104](https://archive.org/details/newspecimenbook00palmrich/page/n104/mode/1up) — Printed in San Francisco in 1884. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/newspecimenbook00palmrich).
+- [Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n199](https://archive.org/details/thirdrevisedspec00palmrich/page/n199/mode/1up) — Printed in San Francisco in 1887. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/thirdrevisedspec00palmrich).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

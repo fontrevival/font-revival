@@ -4,7 +4,7 @@ MacKellar’s Combination Ornaments Series 9 in the 1896 American Type Founders 
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**22 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**22 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/CollectiveMackellarCombination91896-Regular.otf) · [TTF](fonts/CollectiveMackellarCombination91896-Regular.ttf) · [WOFF2](web/CollectiveMackellarCombination91896-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -105,6 +105,9 @@ The fonts and editable font source data are available under your choice of the [
 **Interpreted or new:** The outlines retain the native pen lines, rules and engraved accents. The chart inventory records the matching numbered counterparts and composed showings.
 
 - [American Type Founders, Specimens of Type. Part 28, PDF p. 32, printed folio 639](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-28-ornaments-and-borders-publicdomain.pdf#page=32) — Historical American Type Founders publication in the US public domain. Native leaf from CircuitousRoot’s public-domain scan of the Garland facsimile. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
+- [Palmer & Rey, New Specimen Book, 1884, archive leaf n101](https://archive.org/details/newspecimenbook00palmrich/page/n101/mode/1up) — Printed in San Francisco in 1884. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/newspecimenbook00palmrich).
+- [Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n194](https://archive.org/details/thirdrevisedspec00palmrich/page/n194/mode/1up) — Printed in San Francisco in 1887. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/thirdrevisedspec00palmrich).
+- [Palmer & Rey, New Specimen Book, 1884, archive leaf n22](https://archive.org/details/newspecimenbook00palmrich/page/n22/mode/1up) — Printed in San Francisco in 1884. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/newspecimenbook00palmrich).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

@@ -1,10 +1,10 @@
 # American Type Founders Company Collective Typographic Flourishes 1896
 
-Cincinnati Type Foundry’s numbered Typographic Flourishes, printed in the 1896 American Type Founders collective specimen.
+Cincinnati Type Foundry’s numbered Typographic Flourishes, printed in the 1896 American Type Founders Company collective specimen.
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**54 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**54 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/CollectiveTypographicFlourishes1896-Regular.otf) · [TTF](fonts/CollectiveTypographicFlourishes1896-Regular.ttf) · [WOFF2](web/CollectiveTypographicFlourishes1896-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -102,9 +102,11 @@ The fonts and editable font source data are available under your choice of the [
 
 **Observed:** The native page credits the Cincinnati Type Foundry and prints two series of individually numbered pen flourishes.
 
-**Interpreted or new:** Both printed series are inventoried. The selected impression supplies each curved contour and its separate fine strokes.
+**Interpreted or new:** The two series are inventoried by the 1896 chart. Twenty-seven designs use sharper Cincinnati impressions of 1882. No. 93 uses a reflection of No. 92. Short joins between surviving stroke ends are recorded for Nos. 72, 98 and 101.
 
 - [American Type Founders, Specimens of Type. Part 28, PDF p. 11, printed folio 618](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-28-ornaments-and-borders-publicdomain.pdf#page=11) — Historical American Type Founders publication in the US public domain. Native leaf from CircuitousRoot’s public-domain scan of the Garland facsimile. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
+- [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n118](https://archive.org/details/fifteenthbookofs00cincrich/page/n118/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
+- [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n119](https://archive.org/details/fifteenthbookofs00cincrich/page/n119/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and
