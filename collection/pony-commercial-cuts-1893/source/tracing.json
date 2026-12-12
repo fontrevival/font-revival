@@ -132,28 +132,43 @@
       "notes": "Complete registered native impression, printed p. 393."
     },
     "": {
-      "file": "reference/pony-1893-p393.png",
+      "file": "reference/cincinnati-1870-hathi-223.png",
       "box": [
-        69,
-        1196,
-        300,
-        1314
+        383,
+        2384,
+        757,
+        2569
       ],
+      "threshold": 148,
       "rotation": 0,
-      "threshold": 157,
-      "blur": 0.24,
+      "erase": [],
+      "blur": 0.2,
       "component_min_area": 2,
-      "fill_holes": 1,
-      "alphamax": 0.83,
-      "tolerance": 0.29,
-      "height": 760,
-      "max_ink_dimension": 1280,
-      "y_min": 20,
+      "alphamax": 0.9,
+      "tolerance": 0.19,
+      "fill_holes": 0,
+      "advance_width": 1360,
+      "height": 614.967190101033,
+      "y_min": 20.06391670948407,
       "bearings": [
-        40,
-        40
+        39.830653421158914,
+        39.63684757573856
       ],
-      "notes": "Complete registered native impression, printed p. 393."
+      "notes": "Small folds inside the cuff, the thumb and individual strokes of crosshatching on the hand are distinct.",
+      "monochrome_adaptive_threshold": {
+        "minimum": 129,
+        "maximum": 192,
+        "radius": 3,
+        "offset": 5
+      },
+      "post_trace_transform": [
+        0.9971992080606593,
+        0,
+        0,
+        0.9993372985594686,
+        0.07140095194847618,
+        0.0771707382946829
+      ]
     },
     "": {
       "file": "reference/pony-1893-p395.png",
@@ -288,58 +303,91 @@
       "notes": "Complete registered native impression, printed p. 395."
     },
     "": {
-      "file": "reference/pony-1893-p395.png",
+      "file": "reference/cincinnati-1882-n0170.jp2",
       "box": [
-        75,
-        635,
-        163,
-        724
+        832,
+        194,
+        1042,
+        404
       ],
+      "threshold": 215,
       "rotation": 0,
-      "threshold": 155,
-      "blur": 0.24,
-      "component_min_area": 2,
-      "fill_holes": 1,
-      "alphamax": 0.83,
-      "tolerance": 0.29,
-      "height": 760,
-      "max_ink_dimension": 1280,
-      "y_min": 20,
-      "bearings": [
-        40,
-        40
+      "erase": [
+        [
+          11,
+          163,
+          18,
+          171
+        ]
       ],
-      "notes": "Complete registered native impression, printed p. 395."
+      "blur": 0.26,
+      "component_min_area": 19,
+      "alphamax": 0.91,
+      "tolerance": 0.21,
+      "fill_holes": 0,
+      "advance_width": 812,
+      "height": 760.2310873274142,
+      "y_min": 19.700992574136095,
+      "bearings": [
+        40.08972071595671,
+        39.467774564847446
+      ],
+      "notes": "Pale seams divide the costume at the neck, waist and knee. The cap ends in small bells.",
+      "monochrome_adaptive_threshold": {
+        "minimum": 78,
+        "maximum": 194,
+        "radius": 3.2,
+        "offset": 6
+      },
+      "paper_normalization_radius": 5,
+      "post_trace_transform": [
+        0.9830601163755097,
+        0,
+        0,
+        0.9830601163755097,
+        0.736888944510838,
+        6.842015646262894
+      ]
     },
     "": {
-      "file": "reference/pony-1893-p395.png",
+      "file": "reference/cincinnati-1882-n0154.jp2",
       "box": [
-        331,
-        632,
-        446,
-        739
+        1067,
+        981,
+        1323,
+        1211
       ],
+      "threshold": 216,
       "rotation": 0,
-      "threshold": 170,
-      "blur": 0.24,
-      "component_min_area": 1,
-      "fill_holes": 1,
-      "alphamax": 0.83,
-      "tolerance": 0.29,
-      "height": 760,
-      "max_ink_dimension": 1280,
-      "y_min": 20,
+      "erase": [],
+      "blur": 0.25,
+      "component_min_area": 7,
+      "alphamax": 0.91,
+      "tolerance": 0.21,
+      "fill_holes": 0,
+      "advance_width": 890,
+      "height": 760.0914545922262,
+      "y_min": 19.90854540777377,
       "bearings": [
-        40,
-        40
+        39.820038007916466,
+        39.91796067500627
       ],
-      "notes": "Complete registered native impression, printed p. 395.",
+      "notes": "The enlarged image shows a bird rising from flames over crossed logs. An open star and short rays appear above the head.",
       "monochrome_adaptive_threshold": {
-        "radius": 8,
-        "offset": 12,
-        "minimum": 74,
-        "maximum": 178
-      }
+        "minimum": 103,
+        "maximum": 200,
+        "radius": 3.1,
+        "offset": 7
+      },
+      "paper_normalization_radius": 7,
+      "post_trace_transform": [
+        0.9517667322433988,
+        0,
+        0,
+        0.9517667322433988,
+        2.0578808961253685,
+        19.24757980652737
+      ]
     },
     "": {
       "file": "reference/mackellar-1878-p874-n789.jp2",

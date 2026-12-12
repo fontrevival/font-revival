@@ -570,35 +570,112 @@
       "max_ink_dimension": 980
     },
     "": {
-      "file": "reference/mackellar-eleventh-book-1885-n0333.jp2",
+      "file": "reference/cincinnati-1882-n0116.jp2",
       "box": [
-        264,
-        321,
-        442,
-        511
+        430,
+        1252,
+        680,
+        1495
       ],
-      "rotation": 0,
+      "threshold": 184,
+      "rotation": 90,
       "erase": [
         [
-          0,
-          180,
+          217,
+          169,
+          221,
+          174
+        ],
+        [
+          233,
+          122,
+          235,
+          125
+        ],
+        [
+          83,
+          199,
+          85,
+          201
+        ],
+        [
+          239,
           178,
-          190
+          241,
+          179
+        ],
+        [
+          223,
+          167,
+          225,
+          168
         ]
       ],
-      "threshold": 168,
-      "blur": 0.17,
+      "blur": 0.16,
       "component_min_area": 2,
+      "alphamax": 0.86,
+      "tolerance": 0.18,
       "fill_holes": 0,
-      "alphamax": 0.87,
-      "tolerance": 0.2,
-      "height": 806,
+      "advance_width": 887,
+      "height": 806.014055771273,
       "y_min": 43,
       "bearings": [
         42,
         42
       ],
-      "max_ink_dimension": 980
+      "notes": "The separately printed corner preserves the hatched lobes and the curved tips where the MacKellar setting meets adjoining rules. The stronger right impression is turned a quarter turn counterclockwise.",
+      "monochrome_threshold_regions": [
+        {
+          "points_fraction": [
+            [
+              0.68,
+              0.0
+            ],
+            [
+              0.99,
+              0.0
+            ],
+            [
+              0.99,
+              0.32
+            ],
+            [
+              0.68,
+              0.32
+            ]
+          ],
+          "threshold": 176
+        },
+        {
+          "points_fraction": [
+            [
+              0.265,
+              0.545
+            ],
+            [
+              0.49,
+              0.545
+            ],
+            [
+              0.49,
+              0.735
+            ],
+            [
+              0.265,
+              0.735
+            ]
+          ],
+          "threshold": 164
+        }
+      ],
+      "post_trace_transform": [
+        1.0077475787050514,
+        0,
+        0,
+        1.000017438922175,
+        -0.32539830561211147,
+        -0.0007498736535467287
+      ]
     },
     "": {
       "file": "reference/mackellar-1885-p10-trefoil-rim.png",

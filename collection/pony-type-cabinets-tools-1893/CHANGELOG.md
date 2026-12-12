@@ -1,5 +1,9 @@
 # Changes
 
+## 1.003
+
+- Recover the individual points along the tops of the brass leaders from Cincinnati page 91.
+
 ## 1.002
 
 - Recover the engraved teeth and face hatching of the three brass leaders from Pacific p. 16.

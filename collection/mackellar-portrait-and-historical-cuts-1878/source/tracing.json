@@ -80,38 +80,53 @@
       }
     },
     "": {
-      "file": "reference/mackellar-1878-p856-n771.jp2",
+      "file": "reference/cincinnati-1882-n0156.jp2",
       "box": [
-        1008,
-        1350,
-        1650,
-        2124
+        1509,
+        1855,
+        2251,
+        2780
       ],
+      "threshold": 215,
       "rotation": 0,
-      "threshold": 193,
-      "component_min_area": 4,
       "erase": [],
+      "blur": 0.24,
+      "component_min_area": 7,
+      "alphamax": 0.91,
+      "tolerance": 0.21,
       "fill_holes": 0,
-      "blur": 0.08,
-      "alphamax": 0.87,
-      "tolerance": 0.18,
-      "height": 1395,
-      "max_ink_dimension": 1710,
-      "y_min": 151,
+      "advance_width": 1244,
+      "height": 1390.2871084004487,
+      "y_min": 154.80306154330094,
       "bearings": [
-        65,
-        65
+        66,
+        66.80137018448727
       ],
-      "paper_normalization_radius": 9,
-      "frame_threshold": 223,
+      "notes": "The hair and collar remain distinct within the double oval. Fine shading behind the shoulders meets the two sprays of long leaves.",
+      "frame_threshold": 200,
       "multitone": {
-        "separation": "native-mask-bands",
         "thresholds": {
-          "primary": 160,
-          "secondary": 193,
-          "tertiary": 223
-        }
-      }
+          "primary": 78,
+          "secondary": 142,
+          "tertiary": 200
+        },
+        "separation": "native-mask-bands"
+      },
+      "monochrome_adaptive_threshold": {
+        "minimum": 98,
+        "maximum": 200,
+        "radius": 3.1,
+        "offset": 7
+      },
+      "paper_normalization_radius": 7,
+      "post_trace_transform": [
+        0.9905245784005691,
+        0,
+        0,
+        0.9905245784005691,
+        -0.5350939027638333,
+        8.197096587424085
+      ]
     },
     "": {
       "file": "reference/mackellar-1878-p856-n771.jp2",
@@ -384,38 +399,60 @@
       }
     },
     "": {
-      "file": "reference/mackellar-1878-p856-n771.jp2",
+      "file": "reference/cincinnati-1882-n0156.jp2",
       "box": [
-        2130,
-        3114,
-        2412,
-        3510
+        137,
+        168,
+        449,
+        564
       ],
+      "threshold": 215,
       "rotation": 0,
-      "threshold": 193,
-      "component_min_area": 4,
-      "erase": [],
+      "erase": [
+        [
+          19,
+          347,
+          27,
+          355
+        ]
+      ],
+      "blur": 0.24,
+      "component_min_area": 7,
+      "alphamax": 0.91,
+      "tolerance": 0.21,
       "fill_holes": 0,
-      "blur": 0.08,
-      "alphamax": 0.87,
-      "tolerance": 0.18,
-      "height": 1395,
-      "max_ink_dimension": 1710,
-      "y_min": 151,
+      "advance_width": 1142,
+      "height": 1389.4014966210066,
+      "y_min": 155.59850337899346,
       "bearings": [
         65,
-        65
+        66.44296001627822
       ],
-      "paper_normalization_radius": 9,
-      "frame_threshold": 223,
+      "notes": "The neck ruff, shaded side of the cap and separate locks of the beard are visible.",
+      "frame_threshold": 200,
       "multitone": {
-        "separation": "native-mask-bands",
         "thresholds": {
-          "primary": 160,
-          "secondary": 193,
-          "tertiary": 223
-        }
-      }
+          "primary": 78,
+          "secondary": 142,
+          "tertiary": 200
+        },
+        "separation": "native-mask-bands"
+      },
+      "monochrome_adaptive_threshold": {
+        "minimum": 98,
+        "maximum": 200,
+        "radius": 3.1,
+        "offset": 7
+      },
+      "paper_normalization_radius": 7,
+      "post_trace_transform": [
+        1.0039464343288225,
+        0,
+        0,
+        1.0039464343288225,
+        -1.9709475755679478,
+        -0.893822261647756
+      ]
     },
     "": {
       "file": "reference/mackellar-1878-p856-n771.jp2",

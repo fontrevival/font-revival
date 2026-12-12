@@ -1,5 +1,9 @@
 # Changes
 
+## 1.005
+
+- Replace the inferred lowercase z with the measured letter from Palmer & Rey’s 1884 specimen, checked against their 1887 printing.
+
 ## 1.004
 
 - Restore original J, Q, Z and f and identify Cincinnati as the historical originator.

@@ -1,5 +1,9 @@
 # Changes
 
+## 1.003
+
+- Restore the engraved handle and fine shadow lines of Barth’s lead cutter, the full base of the Little Giant and the two rails of the galley rack.
+
 ## 1.002
 
 - Restore engraved detail in 3 designs from the Pacific Coast Blue Book. Their original catalogue citations and assigned characters remain available.

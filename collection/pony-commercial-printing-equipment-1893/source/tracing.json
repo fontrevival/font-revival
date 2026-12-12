@@ -475,39 +475,77 @@
       "notes": "Registered whole catalogue engraving with historical shadows and proportions."
     },
     "": {
-      "file": "reference/pony-1893-p443.png",
+      "file": "reference/cincinnati-1882-n0200.jp2",
       "box": [
-        79,
-        789,
-        300,
-        1329
+        970,
+        242,
+        1450,
+        1402
       ],
+      "threshold": 145,
       "rotation": 0,
-      "erase": [],
-      "height": 825,
+      "erase": [
+        [
+          190,
+          341,
+          198,
+          351
+        ],
+        [
+          206,
+          346,
+          215,
+          355
+        ],
+        [
+          439,
+          377,
+          450,
+          387
+        ],
+        [
+          470,
+          852,
+          479,
+          862
+        ]
+      ],
+      "blur": 0.22,
+      "component_min_area": 6,
+      "alphamax": 0.86,
+      "tolerance": 0.23,
+      "fill_holes": 0,
+      "advance_width": 399,
+      "height": 824.0405183549043,
       "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1375,
       "bearings": [
-        40,
+        40.278640450004204,
         40
       ],
-      "blur": 0.42,
-      "threshold": 145,
-      "frame_threshold": 206,
-      "component_min_area": 3,
-      "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.29,
+      "notes": "The long rails and the pegs of the galley rack resolve separately. There is a partial line of lettering below the left post.",
+      "frame_threshold": 181,
       "multitone": {
         "thresholds": {
-          "primary": 61,
-          "secondary": 150,
-          "tertiary": 206
+          "primary": 84,
+          "secondary": 139,
+          "tertiary": 181
         },
         "separation": "native-mask-bands"
       },
-      "notes": "Registered whole catalogue engraving with historical shadows and proportions."
+      "monochrome_adaptive_threshold": {
+        "radius": 5,
+        "minimum": 112,
+        "maximum": 174,
+        "offset": 7
+      },
+      "post_trace_transform": [
+        0.9744143628798356,
+        0,
+        0,
+        0.9744143628798356,
+        0.41551446022049277,
+        10.713975417524068
+      ]
     },
     "": {
       "file": "reference/pony-1893-p444.png",
@@ -1305,74 +1343,107 @@
       "notes": "Registered whole catalogue engraving with historical shadows and proportions."
     },
     "": {
-      "file": "reference/pony-1893-p452.png",
+      "file": "reference/cincinnati-1882-n0195.jp2",
       "box": [
-        253,
-        179,
-        582,
-        574
+        1376,
+        2915,
+        2124,
+        3737
       ],
+      "threshold": 145,
       "rotation": 0,
-      "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1375,
+      "erase": [
+        [
+          300,
+          102,
+          355,
+          161
+        ]
+      ],
+      "blur": 0.22,
+      "component_min_area": 6,
+      "alphamax": 0.86,
+      "tolerance": 0.23,
+      "fill_holes": 0,
+      "advance_width": 747,
+      "height": 823.781106810517,
+      "y_min": 25.25,
       "bearings": [
         40,
         40
       ],
-      "blur": 0.42,
-      "threshold": 157,
-      "frame_threshold": 206,
-      "component_min_area": 3,
-      "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.29,
+      "notes": "The loop handle reads Golding & Co. Boston. This impression retains the full rectangular foot and the shadow at both corners.",
+      "frame_threshold": 181,
       "multitone": {
         "thresholds": {
-          "primary": 61,
-          "secondary": 150,
-          "tertiary": 206
+          "primary": 84,
+          "secondary": 139,
+          "tertiary": 181
         },
         "separation": "native-mask-bands"
       },
-      "notes": "Registered whole catalogue engraving with historical shadows and proportions."
+      "monochrome_adaptive_threshold": {
+        "radius": 5,
+        "minimum": 112,
+        "maximum": 174,
+        "offset": 7
+      },
+      "post_trace_transform": [
+        0.9110298881816191,
+        0,
+        0,
+        0.9110298881816191,
+        3.684926323790023,
+        39.297306494256816
+      ]
     },
     "": {
-      "file": "reference/pony-1893-p452.png",
+      "file": "reference/cincinnati-1882-n0195.jp2",
       "box": [
-        214,
-        850,
-        627,
-        1003
+        264,
+        2541,
+        1154,
+        2841
       ],
+      "threshold": 145,
       "rotation": 0,
       "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1375,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.42,
-      "threshold": 157,
-      "frame_threshold": 206,
-      "component_min_area": 3,
+      "blur": 0.22,
+      "component_min_area": 6,
+      "alphamax": 0.86,
+      "tolerance": 0.23,
       "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.29,
+      "advance_width": 1455,
+      "height": 487.7373751548362,
+      "y_min": 194.0,
+      "bearings": [
+        40.53588673192749,
+        40.1908994313078
+      ],
+      "notes": "The curve of the lever and three holes on the bed match the changeable-knife cutter. The Cincinnati impression reveals the engraved handle, feet and the two small shadows.",
+      "frame_threshold": 181,
       "multitone": {
         "thresholds": {
-          "primary": 61,
-          "secondary": 150,
-          "tertiary": 206
+          "primary": 84,
+          "secondary": 139,
+          "tertiary": 181
         },
         "separation": "native-mask-bands"
       },
-      "notes": "Registered whole catalogue engraving with historical shadows and proportions."
+      "monochrome_adaptive_threshold": {
+        "radius": 5,
+        "minimum": 112,
+        "maximum": 174,
+        "offset": 7
+      },
+      "post_trace_transform": [
+        0.9559334049944905,
+        0,
+        0,
+        0.9559334049944905,
+        0.8646504246562472,
+        19.16985618983125
+      ]
     },
     "": {
       "file": "reference/pony-1893-p452.png",

@@ -4,7 +4,7 @@ Decorative corners, stops and scrolls used on the Philadelphia foundry’s front
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**14 icon(s) · Version 1.002 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**14 icon(s) · Version 1.003 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/MacKellarSpecimenPageOrnaments1885-Regular.otf) · [TTF](fonts/MacKellarSpecimenPageOrnaments1885-Regular.ttf) · [WOFF2](web/MacKellarSpecimenPageOrnaments1885-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -121,6 +121,8 @@ The fonts and editable font source data are available under your choice of the [
 - [Eleventh Book of Specimens (1885), Glyptic, p. 374](https://archive.org/details/cu31924032183760/page/n453/mode/1up) — Original United States specimen or signed grant published in 1878–1892, public domain by age. [Rights basis](https://archive.org/details/cu31924032183760/page/n453/mode/1up).
 - [Specimens of Printing Types (1892), Glyptic, p. 262](https://archive.org/details/specimensofprint00mackrich/page/n230/mode/1up) — Original United States specimen or signed grant published in 1878–1892, public domain by age. [Rights basis](https://archive.org/details/specimensofprint00mackrich/page/n230/mode/1up).
 - [Eleventh Book of Specimens (1878), preface and foundry signature](https://archive.org/details/eleventhbookofsp00mack/page/n13/mode/1up) — United States original, published 1878. Public domain by age. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
+- [The Cincinnati Type Foundry Co.’s Specimen and Price-List, 1870. New York Public Library copy, HathiTrust PDF page 195](https://hdl.handle.net/2027/nyp.33433000823397?urlappend=%3Bseq=195) — United States edition published in Cincinnati in 1870. The original printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000823397).
+- [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n116](https://archive.org/details/fifteenthbookofs00cincrich/page/n116/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

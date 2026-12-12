@@ -114,38 +114,52 @@
       "file": "reference/engraving-935-2996.png"
     },
     "": {
+      "file": "reference/cincinnati-1882-n0170.jp2",
       "box": [
-        0,
-        0,
-        189,
-        284
+        2119,
+        222,
+        2349,
+        546
       ],
+      "threshold": 148,
       "rotation": 0,
       "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1460,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.24,
-      "threshold": 163,
-      "component_min_area": 3,
+      "blur": 0.2,
+      "component_min_area": 2,
+      "alphamax": 0.9,
+      "tolerance": 0.19,
       "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.28,
-      "frame_threshold": 203,
+      "advance_width": 572,
+      "height": 820.5381408169985,
+      "y_min": 28.25,
+      "bearings": [
+        43.02388876036309,
+        44.76700051380885
+      ],
+      "notes": "The woman’s head, the arm around her waist and the flounces on the skirt are clearly outlined.",
+      "frame_threshold": 149,
       "multitone": {
         "thresholds": {
-          "primary": 92,
-          "secondary": 151,
-          "tertiary": 203
+          "primary": 69,
+          "secondary": 107,
+          "tertiary": 149
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/engraving-935-3020.png"
+      "monochrome_adaptive_threshold": {
+        "minimum": 100,
+        "maximum": 149,
+        "radius": 3,
+        "offset": 5
+      },
+      "post_trace_transform": [
+        0.9423792519285115,
+        0,
+        0,
+        0.9423792519285115,
+        2.5015809274370895,
+        24.932376218373804
+      ]
     },
     "": {
       "box": [
@@ -216,38 +230,77 @@
       "file": "reference/engraving-935-2897.png"
     },
     "": {
+      "file": "reference/cincinnati-1882-n0170.jp2",
       "box": [
-        0,
-        0,
-        424,
-        439
+        229,
+        1116,
+        719,
+        1653
       ],
+      "threshold": 168,
       "rotation": 0,
-      "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1460,
-      "bearings": [
-        40,
-        40
+      "erase": [
+        [
+          398,
+          0,
+          486,
+          55
+        ],
+        [
+          50,
+          94,
+          193,
+          176
+        ],
+        [
+          212,
+          6,
+          273,
+          41
+        ],
+        [
+          357,
+          514,
+          426,
+          535
+        ]
       ],
-      "blur": 0.24,
-      "threshold": 180,
-      "component_min_area": 3,
+      "blur": 0.26,
+      "component_min_area": 8,
+      "alphamax": 0.91,
+      "tolerance": 0.21,
       "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.28,
-      "frame_threshold": 203,
+      "advance_width": 850,
+      "height": 823.9256785729058,
+      "y_min": 25.25,
+      "bearings": [
+        42,
+        41.821272832474165
+      ],
+      "notes": "The layered skirts and the horizontal strokes of the ground are distinct. The dancers’ joined hands and the face of the man survive above them.",
+      "frame_threshold": 162,
       "multitone": {
         "thresholds": {
-          "primary": 92,
-          "secondary": 151,
-          "tertiary": 203
+          "primary": 62,
+          "secondary": 114,
+          "tertiary": 162
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/engraving-935-3019.png"
+      "monochrome_adaptive_threshold": {
+        "minimum": 75,
+        "maximum": 155,
+        "radius": 3.45,
+        "offset": 9
+      },
+      "post_trace_transform": [
+        1.0005966271356,
+        0,
+        0,
+        1.0005966271356,
+        3.8025173104248893,
+        -0.7249697762712799
+      ]
     },
     "": {
       "box": [

@@ -1,8 +1,16 @@
 # Changes
 
+## 1.003
+
+- Restore the inner strokes of Office of and the fine hatching on its folded ribbon.
+
+## 1.002
+
+- Recover the engraved lines and leaf tips of Nos. 3295 and 3296 from the Cincinnati printing.
+
 ## 1.001
 
-- Restore detail in 2 cuts from the ATF Collective Specimen's Check and Bill Blanks plate. Keep their assigned characters and original catalogue citations.
+- Restore detail in 2 cuts from the American Type Founders Company Collective Specimen's Check and Bill Blanks plate. Keep their assigned characters and original catalogue citations.
 
 ## 1.000
 

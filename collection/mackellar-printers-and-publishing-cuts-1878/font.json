@@ -2,7 +2,7 @@
   "schema_version": 1,
   "kind": "icons",
   "id": "mackellar-printers-and-publishing-cuts-1878",
-  "version": "1.000",
+  "version": "1.001",
   "name": "MacKellar Printers and Publishing Cuts 1878",
   "style": "Regular",
   "year": 1878,
@@ -42,6 +42,22 @@
       "url": "https://archive.org/details/cu31924032183760/page/n963/mode/1up",
       "rights_url": "https://archive.org/details/cu31924032183760",
       "rights": "Original United States printing published in 1885, public domain."
+    },
+    {
+      "title": "Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n165",
+      "file": "reference/cincinnati-1882-n0165.jp2",
+      "url": "https://archive.org/details/fifteenthbookofs00cincrich/page/n165/mode/1up",
+      "rights_url": "https://archive.org/details/fifteenthbookofs00cincrich",
+      "rights": "United States edition published in Cincinnati in 1882. The original printing is in the public domain.",
+      "archive_leaf": 165,
+      "archive_member": "fifteenthbookofs00cincrich_jp2/fifteenthbookofs00cincrich_0165.jp2",
+      "sha256": "64c71e686cfd1244b67d3aaaf0291cc77a3173eb2a9262764557a16c7ca9fbd8",
+      "pixels": [
+        2372,
+        3990
+      ],
+      "pdf_page": null,
+      "printed_page": 131
     }
   ],
   "icons": [
@@ -257,19 +273,20 @@
     },
     {
       "id": "mackellar-1878-p865-specialty-2258",
-      "name": "Two large ledgers and a narrow upright book",
+      "name": "Upright ledger with a banded spine and panelled cover",
       "specimen_number": "2258",
       "codepoint": "E007",
       "glyph": "uniE007",
-      "source_index": 0,
+      "source_index": 2,
       "printed_page": null,
       "pdf_page": null,
-      "source_label": "MacKellar, Smiths & Jordan, 1878, p. 865, No. 2258",
-      "source_location": "Original 1878 printed p. 865, archive leaf n777",
+      "source_label": "No. 673",
+      "source_location": "Cincinnati Type Foundry, 1882, printed p. 131, archive leaf n165",
       "tags": [
-        "letterpress",
-        "historical engraving",
-        "trade cut"
+        "ledger",
+        "book",
+        "cover",
+        "binding"
       ],
       "recommended_min_px": 160,
       "multitone_layers": [
@@ -288,7 +305,14 @@
           "role": "tertiary",
           "opacity": 0.24
         }
-      ]
+      ],
+      "catalogue_location": {
+        "source_index": 0,
+        "printed_page": null,
+        "pdf_page": null,
+        "source_label": "MacKellar, Smiths & Jordan, 1878, p. 865, No. 2258",
+        "source_location": "Original 1878 printed p. 865, archive leaf n777"
+      }
     },
     {
       "id": "mackellar-1878-p865-specialty-2494",
@@ -399,5 +423,6 @@
   "sample_text": "         ",
   "compact_svg_paths": true,
   "font_export_glyphs": "encoded",
-  "otf_uses_truetype_approximations": true
+  "otf_uses_truetype_approximations": true,
+  "proof_specimen_labels": true
 }

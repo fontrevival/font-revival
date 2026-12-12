@@ -35,40 +35,52 @@
       "notes": "Whole small advertising cut as printed."
     },
     "": {
+      "file": "reference/cincinnati-1882-n0139.jp2",
       "box": [
-        0,
-        0,
-        236,
-        97
+        716,
+        1349,
+        957,
+        1429
       ],
+      "threshold": 148,
       "rotation": 0,
       "erase": [],
-      "height": 360.71699722743114,
-      "y_min": 13.966186169859007,
-      "center_vertical": false,
-      "bearings": [
-        37.32817036216825,
-        0
-      ],
-      "blur": 0.24,
-      "threshold": 175,
+      "blur": 0.2,
       "component_min_area": 4,
+      "alphamax": 0.93,
+      "tolerance": 0.21,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 198,
+      "advance_width": 1320,
+      "height": 353.8422306909181,
+      "y_min": 20,
+      "bearings": [
+        40.29130072975212,
+        40.83065342115901
+      ],
+      "notes": "The slender shaft joins the bow of the key to the bit.",
+      "frame_threshold": 186,
       "multitone": {
         "thresholds": {
-          "primary": 97,
-          "secondary": 151,
-          "tertiary": 198
+          "primary": 120,
+          "secondary": 159,
+          "tertiary": 186
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/newspaper-766-171.png",
-      "advance_width": 1320,
-      "ink_width": 1244.3073876030164,
-      "center": false
+      "monochrome_adaptive_threshold": {
+        "radius": 4,
+        "minimum": 142,
+        "maximum": 186,
+        "offset": 4
+      },
+      "post_trace_transform": [
+        0.9897506787745046,
+        0,
+        0,
+        1.0159731482798022,
+        -3.6074797994813252,
+        -4.383355558715266
+      ]
     },
     "": {
       "file": "reference/pony-1893-p394.png",
@@ -132,42 +144,52 @@
       }
     },
     "": {
-      "file": "reference/pony-1893-p394.png",
+      "file": "reference/cincinnati-1882-n0139.jp2",
       "box": [
-        319,
-        709,
-        401,
-        764
+        1393,
+        915,
+        1565,
+        1031
       ],
-      "threshold": 154,
+      "threshold": 148,
+      "rotation": 0,
+      "erase": [],
       "blur": 0.2,
-      "component_min_area": 2,
-      "fill_holes": 1,
-      "alphamax": 0.85,
-      "tolerance": 0.28,
-      "height": 700,
-      "max_ink_dimension": 1240,
-      "y_min": 20,
+      "component_min_area": 4,
+      "alphamax": 0.93,
+      "tolerance": 0.21,
+      "fill_holes": 0,
+      "advance_width": 1210,
+      "height": 690.6391934532503,
+      "y_min": 31.360806546749657,
       "bearings": [
-        40,
+        39.426062923949374,
         40
       ],
-      "notes": "Whole small advertising cut as printed.",
-      "monochrome_adaptive_threshold": {
-        "radius": 6,
-        "offset": 14,
-        "minimum": 67,
-        "maximum": 181
-      },
-      "frame_threshold": 215,
+      "notes": "The pig has a curled tail, continuous belly, ear, snout and a pale mark on the flank.",
+      "frame_threshold": 186,
       "multitone": {
         "thresholds": {
-          "primary": 77,
-          "secondary": 154,
-          "tertiary": 215
+          "primary": 96,
+          "secondary": 135,
+          "tertiary": 186
         },
         "separation": "native-mask-bands"
-      }
+      },
+      "monochrome_adaptive_threshold": {
+        "radius": 3,
+        "minimum": 96,
+        "maximum": 186,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        1.0402379326149902,
+        0,
+        0,
+        1.0032639653174822,
+        -1.3079121244788894,
+        -2.3565829592221235
+      ]
     },
     "": {
       "box": [

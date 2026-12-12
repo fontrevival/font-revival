@@ -223,38 +223,53 @@
       }
     },
     "": {
-      "file": "reference/mackellar-1878-p865-n777.jp2",
+      "file": "reference/cincinnati-1882-n0165.jp2",
       "box": [
-        162,
-        1344,
-        594,
-        1950
+        1752,
+        2006,
+        2206,
+        2687
       ],
+      "threshold": 215,
       "rotation": 0,
-      "threshold": 193,
-      "component_min_area": 4,
       "erase": [],
+      "blur": 0.26,
+      "component_min_area": 7,
+      "alphamax": 0.91,
+      "tolerance": 0.21,
       "fill_holes": 0,
-      "blur": 0.08,
-      "alphamax": 0.87,
-      "tolerance": 0.18,
-      "height": 1395,
-      "max_ink_dimension": 1710,
-      "y_min": 151,
+      "advance_width": 1061,
+      "height": 1389.5059171597634,
+      "y_min": 153.99408284023667,
       "bearings": [
-        65,
-        65
+        65.25566683793627,
+        67.34314575050757
       ],
-      "paper_normalization_radius": 9,
-      "frame_threshold": 223,
+      "notes": "The capital letters on the spine remain distinct from the banding. Both outer edges of the spine give a turn of 0.3 degrees.",
+      "frame_threshold": 198,
       "multitone": {
-        "separation": "native-mask-bands",
         "thresholds": {
-          "primary": 160,
-          "secondary": 193,
-          "tertiary": 223
-        }
-      }
+          "primary": 66,
+          "secondary": 138,
+          "tertiary": 198
+        },
+        "separation": "native-mask-bands"
+      },
+      "monochrome_adaptive_threshold": {
+        "minimum": 90,
+        "maximum": 195,
+        "radius": 3.2,
+        "offset": 6
+      },
+      "paper_normalization_radius": 7,
+      "post_trace_transform": [
+        1.0006833699505127,
+        0.005239613925087251,
+        -0.005239613925087251,
+        1.0006833699505127,
+        11.270574650867502,
+        -2.8965385077987094
+      ]
     },
     "": {
       "file": "reference/mackellar-1878-p865-n777.jp2",

@@ -4,7 +4,7 @@
   "kind": "icons",
   "name": "Pony Type Cabinets and Tools 1893",
   "style": "Regular",
-  "version": "1.002",
+  "version": "1.003",
   "postscript_name": "PonyTypeCabinetsAndTools1893-Regular",
   "year": 1893,
   "designer": "Historical engravers credited where legible",
@@ -304,7 +304,7 @@
       ]
     },
     {
-      "title": "Pacific Coast Blue Book, ATF, 1896, p. 8",
+      "title": "Pacific Coast Blue Book, American Type Founders Company, 1896, p. 8",
       "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n12/mode/1up",
       "rights_url": "https://archive.org/details/pacificcoastblue00amerrich",
       "rights": "Original United States printing published in 1896, public domain.",
@@ -330,6 +330,22 @@
         2320,
         4004
       ]
+    },
+    {
+      "title": "Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n125",
+      "file": "reference/cincinnati-1882-n0125.jp2",
+      "url": "https://archive.org/details/fifteenthbookofs00cincrich/page/n125/mode/1up",
+      "rights_url": "https://archive.org/details/fifteenthbookofs00cincrich",
+      "rights": "United States edition published in Cincinnati in 1882. The original printing is in the public domain.",
+      "archive_leaf": 125,
+      "archive_member": "fifteenthbookofs00cincrich_jp2/fifteenthbookofs00cincrich_0125.jp2",
+      "sha256": "b2a9e2b7731e2a930bc17ede011656e8c437244b50d970221d2ff6a5ac0622ad",
+      "pixels": [
+        2372,
+        3990
+      ],
+      "pdf_page": null,
+      "printed_page": 91
     }
   ],
   "icons": [
@@ -881,11 +897,11 @@
       "id": "pony-1893-p410-brass-leaders",
       "name": "Three sizes of brass leaders in pitched section",
       "specimen_number": "p. 410",
-      "source_label": "Pacific Coast Blue Book, p. 16, Labor-Saving Brass Leaders",
-      "source_index": 19,
+      "source_label": "Brass Leaders, three lengths",
+      "source_index": 20,
       "printed_page": null,
       "pdf_page": null,
-      "source_location": "Printed p. 16, Internet Archive leaf n20",
+      "source_location": "Cincinnati Type Foundry, 1882, printed p. 91, archive leaf n125",
       "codepoint": "E00F",
       "glyph": "uniE00F",
       "tags": [
@@ -1550,5 +1566,7 @@
     ],
     "notes": "Registered tool and composing furniture illustrations, printed pp. 406–419 and 429."
   },
-  "otf_uses_truetype_approximations": true
+  "otf_uses_truetype_approximations": true,
+  "proof_size_gap": 13,
+  "proof_specimen_labels": true
 }

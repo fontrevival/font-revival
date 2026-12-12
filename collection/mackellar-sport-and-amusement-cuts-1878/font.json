@@ -4,7 +4,7 @@
   "id": "mackellar-sport-and-amusement-cuts-1878",
   "name": "MacKellar Sport and Amusement Cuts 1878",
   "style": "Regular",
-  "version": "1.000",
+  "version": "1.002",
   "year": 1878,
   "postscript_name": "MacKellarSportandAmusementCuts1878-Regular",
   "foundry": "MacKellar, Smiths & Jordan, Philadelphia",
@@ -44,6 +44,35 @@
         2780,
         3802
       ]
+    },
+    {
+      "title": "The Cincinnati Type Foundry Co.’s Specimen and Price-List, 1870. New York Public Library copy, HathiTrust PDF page 223",
+      "file": "reference/cincinnati-1870-hathi-223.png",
+      "url": "https://hdl.handle.net/2027/nyp.33433000823397?urlappend=%3Bseq=223",
+      "rights_url": "https://hdl.handle.net/2027/nyp.33433000823397",
+      "rights": "United States edition published in Cincinnati in 1870. The original printing is in the public domain.",
+      "sha256": "3b22ed38dee9045c9a31c019258fb030491e37e453095d373c17c5729307868f",
+      "pixels": [
+        2925,
+        3825
+      ],
+      "pdf_page": 223
+    },
+    {
+      "title": "Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n170",
+      "file": "reference/cincinnati-1882-n0170.jp2",
+      "url": "https://archive.org/details/fifteenthbookofs00cincrich/page/n170/mode/1up",
+      "rights_url": "https://archive.org/details/fifteenthbookofs00cincrich",
+      "rights": "United States edition published in Cincinnati in 1882. The original printing is in the public domain.",
+      "archive_leaf": 170,
+      "archive_member": "fifteenthbookofs00cincrich_jp2/fifteenthbookofs00cincrich_0170.jp2",
+      "sha256": "213736f7a0c27b3b7e329af33e1a7de16b4d817370bcac04507ca79bef64f007",
+      "pixels": [
+        2372,
+        3990
+      ],
+      "pdf_page": null,
+      "printed_page": 136
     }
   ],
   "icons": [
@@ -195,11 +224,11 @@
           "opacity": 0.25
         }
       ],
-      "source_index": 0,
+      "source_index": 3,
       "printed_page": null,
       "pdf_page": null,
-      "source_location": "Eleventh Book of Specimens, 1878, p. 935, No. 3020",
-      "source_label": "Eleventh Book of Specimens, 1878, p. 935, No. 3020",
+      "source_location": "Cincinnati Type Foundry, 1882, printed p. 136, archive leaf n170",
+      "source_label": "No. 634",
       "catalogue_location": {
         "source_index": 1,
         "printed_page": 935,
@@ -315,11 +344,11 @@
           "opacity": 0.25
         }
       ],
-      "source_index": 0,
+      "source_index": 3,
       "printed_page": null,
       "pdf_page": null,
-      "source_location": "Eleventh Book of Specimens, 1878, p. 935, No. 3019",
-      "source_label": "Eleventh Book of Specimens, 1878, p. 935, No. 3019",
+      "source_location": "Cincinnati Type Foundry, 1882, printed p. 136, archive leaf n170",
+      "source_label": "No. 631",
       "catalogue_location": {
         "source_index": 1,
         "printed_page": 935,
@@ -689,5 +718,7 @@
     }
   ],
   "sample_text": "               ",
-  "otf_uses_truetype_approximations": true
+  "otf_uses_truetype_approximations": true,
+  "proof_size_gap": 7,
+  "proof_specimen_labels": true
 }

@@ -4,7 +4,7 @@
   "kind": "icons",
   "name": "Pony Unique Borders 1893",
   "style": "Regular",
-  "version": "1.000",
+  "version": "1.001",
   "year": 1893,
   "postscript_name": "PonyUniqueBorders1893-Regular",
   "designer": "Unidentified in the historical specimen",
@@ -360,12 +360,12 @@
     },
     {
       "id": "pony-1893-p345-no-108",
-      "name": "Unique Border No. 108. Broad isolated teardrop repeat",
+      "name": "Broad teardrop with a sharp left point",
       "specimen_number": "Characters No. 108",
       "printed_page": null,
-      "pdf_page": null,
-      "source_index": 2,
-      "source_location": "Printed page 345, Google Books reader image PA345",
+      "pdf_page": 147,
+      "source_index": 9,
+      "source_location": "Palmer & Rey, 1884, archive leaf n147, PDF page 147, Four Line Combination Dashes, left teardrop",
       "codepoint": "E013",
       "glyph": "uniE013",
       "recommended_min_px": 64,
@@ -374,7 +374,14 @@
         "unique-borders",
         "border",
         "repeat"
-      ]
+      ],
+      "catalogue_location": {
+        "source_index": 2,
+        "printed_page": null,
+        "pdf_page": null,
+        "source_location": "Printed page 345, Google Books reader image PA345"
+      },
+      "source_label": "Four Line Combination Dashes, left teardrop"
     },
     {
       "id": "pony-1893-p345-no-110",
@@ -1475,6 +1482,21 @@
       "rights_url": "https://catalog.hathitrust.org/Record/008609009",
       "rights": "Nineteenth-century United States publication in the public domain. New York Public Library copy digitized by Google Books.",
       "sha256": "0580bc8dd642d921ef90341a17ffb60bfcf52ec0460553529c57caf9853d304d"
+    },
+    {
+      "title": "Palmer & Rey, New Specimen Book, 1884, archive leaf n147",
+      "file": "reference/palmer-rey-1884-n0147.jp2",
+      "url": "https://archive.org/details/newspecimenbook00palmrich/page/n147/mode/1up",
+      "rights_url": "https://archive.org/details/newspecimenbook00palmrich",
+      "rights": "Printed in San Francisco in 1884. The original printing is in the public domain in the United States.",
+      "archive_leaf": 147,
+      "archive_member": "newspecimenbook00palmrich_raw_jp2/newspecimenbook00palmrich_raw_0147.jp2",
+      "sha256": "fbe89584b6ffe44e069f987626b4369506bd69bbfff77367a54e06fbb3e0ce9e",
+      "pixels": [
+        5010,
+        3336
+      ],
+      "pdf_page": 147
     }
   ]
 }

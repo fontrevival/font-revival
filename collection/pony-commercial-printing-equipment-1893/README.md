@@ -4,7 +4,7 @@ Engraved price-list tools for the commercial composing, printing and mailing roo
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**48 icon(s) · Version 1.002 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**48 icon(s) · Version 1.003 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/PonyCommercialPrintingEquipment1893-Regular.otf) · [TTF](fonts/PonyCommercialPrintingEquipment1893-Regular.ttf) · [WOFF2](web/PonyCommercialPrintingEquipment1893-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -128,6 +128,8 @@ The fonts and editable font source data are available under your choice of the [
 - [Pacific Coast Blue Book, 1896, p. 57](https://archive.org/details/pacificcoastblue00amerrich/page/n61/mode/1up) — Original United States printing published in 1896, public domain. [Rights basis](https://archive.org/details/pacificcoastblue00amerrich).
 - [Pacific Coast Blue Book, 1896, p. 60](https://archive.org/details/pacificcoastblue00amerrich/page/n64/mode/1up) — Original United States printing published in 1896, public domain. [Rights basis](https://archive.org/details/pacificcoastblue00amerrich).
 - [Pacific Coast Blue Book, 1896, p. 81](https://archive.org/details/pacificcoastblue00amerrich/page/n85/mode/1up) — Original United States printing published in 1896, public domain. [Rights basis](https://archive.org/details/pacificcoastblue00amerrich).
+- [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n195](https://archive.org/details/fifteenthbookofs00cincrich/page/n195/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
+- [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n200](https://archive.org/details/fifteenthbookofs00cincrich/page/n200/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

@@ -4,7 +4,7 @@ Locomotives, passenger and goods trains, and horse-drawn streetcars.
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**13 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**13 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/MacKellarRailwayCuts1878-Regular.otf) · [TTF](fonts/MacKellarRailwayCuts1878-Regular.ttf) · [WOFF2](web/MacKellarRailwayCuts1878-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -108,6 +108,7 @@ The fonts and editable font source data are available under your choice of the [
 - [Eleventh Book of Specimens, MacKellar, Smiths & Jordan (1885), printed p. 895](https://archive.org/details/cu31924032183760/page/n989/mode/1up) — Original United States publication of 1885, public domain by age. [Rights basis](https://archive.org/details/cu31924032183760).
 - [Eleventh Book of Specimens, MacKellar, Smiths & Jordan (1878), printed p. 896](https://archive.org/details/eleventhbookofsp00mack/page/n805/mode/1up) — Original United States publication of 1878, public domain by age. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
 - [Eleventh Book of Specimens, MacKellar, Smiths & Jordan (1885), printed p. 896](https://archive.org/details/cu31924032183760/page/n991/mode/1up) — Original United States publication of 1885, public domain by age. [Rights basis](https://archive.org/details/cu31924032183760).
+- [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n158](https://archive.org/details/fifteenthbookofs00cincrich/page/n158/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

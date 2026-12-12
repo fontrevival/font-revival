@@ -541,46 +541,65 @@
       "notes": "Registered whole catalogue engraving with historical shadows and proportions."
     },
     "": {
+      "file": "reference/cincinnati-1882-n0125.jp2",
       "box": [
-        418,
-        2750,
-        2276,
-        3387
+        504,
+        3092,
+        1732,
+        3541
       ],
+      "threshold": 151,
       "rotation": 0,
-      "erase": [],
-      "height": 455.0502575587439,
-      "y_min": 204.50417103205012,
-      "center_vertical": false,
-      "bearings": [
-        40.2277428057554,
-        0
+      "erase": [
+        [
+          1091,
+          60,
+          1104,
+          76
+        ],
+        [
+          1165,
+          35,
+          1178,
+          43
+        ]
       ],
-      "blur": 0.24,
-      "threshold": 110,
-      "component_min_area": 4,
-      "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 167,
+      "blur": 0.18,
+      "component_min_area": 6,
+      "alphamax": 0.86,
+      "tolerance": 0.2,
+      "fill_holes": 5,
+      "advance_width": 1455,
+      "height": 445.0204081632653,
+      "y_min": 214.9795918367347,
+      "bearings": [
+        40,
+        40.25
+      ],
+      "notes": "The three rows of teeth have distinct triangular points. The horizontal hatching and the two notches on either side of the second piece have dark edges around an open groove.",
+      "frame_threshold": 178,
       "multitone": {
         "thresholds": {
-          "primary": 61,
-          "secondary": 113,
-          "tertiary": 167
+          "primary": 75,
+          "secondary": 130,
+          "tertiary": 178
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/pacific-coast-blue-book-1896-p016-n020.jp2",
-      "advance_width": 1455,
-      "ink_width": 1375.6217401079139,
-      "center": false,
       "monochrome_adaptive_threshold": {
-        "radius": 5,
-        "offset": 8,
-        "minimum": 51,
-        "maximum": 150
-      }
+        "radius": 3,
+        "offset": 4,
+        "minimum": 84,
+        "maximum": 155
+      },
+      "post_trace_transform": [
+        0.9916148228293211,
+        0,
+        0,
+        0.9916148228293211,
+        0.7072626453881412,
+        2.9923693128275772
+      ]
     },
     "": {
       "file": "reference/pony-1893-p411.jpg",

@@ -1,5 +1,17 @@
 # Changes
 
+## 1.009
+
+- Identify the running jester and recover the pale seams and bells of the costume.
+
+## 1.008
+
+- Identify the phoenix, radiant star and flames and restore the feather lines on the spread wings.
+
+## 1.007
+
+- Refine one engraving using clearer Cincinnati impressions from 1870.
+
 ## 1.006
 
 - Restore the engraved detail from the original MacKellar impressions of No. 3353 on p. 874.
@@ -18,7 +30,7 @@
 
 ## 1.002
 
-- Restore detail in 1 cuts from the ATF Collective Specimen's Newspaper Cuts plate. Keep their assigned characters and original catalogue citations.
+- Restore detail in 1 cuts from the American Type Founders Company Collective Specimen's Newspaper Cuts plate. Keep their assigned characters and original catalogue citations.
 
 ## 1.001
 

@@ -4,7 +4,7 @@
   "id": "mackellar-specimen-page-ornaments-1885",
   "name": "MacKellar Specimen Page Ornaments 1885",
   "style": "Regular",
-  "version": "1.002",
+  "version": "1.003",
   "year": 1885,
   "postscript_name": "MacKellarSpecimenPageOrnaments1885-Regular",
   "foundry": "MacKellar, Smiths & Jordan",
@@ -212,6 +212,34 @@
       "rights": "United States original, published 1878. Public domain by age.",
       "rights_url": "https://archive.org/details/eleventhbookofsp00mack",
       "archive_leaf": 13
+    },
+    {
+      "title": "The Cincinnati Type Foundry Co.’s Specimen and Price-List, 1870. New York Public Library copy, HathiTrust PDF page 195",
+      "file": "reference/cincinnati-1870-hathi-195.png",
+      "url": "https://hdl.handle.net/2027/nyp.33433000823397?urlappend=%3Bseq=195",
+      "rights_url": "https://hdl.handle.net/2027/nyp.33433000823397",
+      "rights": "United States edition published in Cincinnati in 1870. The original printing is in the public domain.",
+      "sha256": "a77dbe9f6c1a5b888b5af59908785f161accc4c2420d59b099bbabd6dddee44a",
+      "pixels": [
+        5850,
+        7650
+      ],
+      "pdf_page": 195
+    },
+    {
+      "title": "Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n116",
+      "file": "reference/cincinnati-1882-n0116.jp2",
+      "url": "https://archive.org/details/fifteenthbookofs00cincrich/page/n116/mode/1up",
+      "rights_url": "https://archive.org/details/fifteenthbookofs00cincrich",
+      "rights": "United States edition published in Cincinnati in 1882. The original printing is in the public domain.",
+      "archive_leaf": 116,
+      "archive_member": "fifteenthbookofs00cincrich_jp2/fifteenthbookofs00cincrich_0116.jp2",
+      "sha256": "76bd960e6363dd42614043c06ae79d34d7d681934f73ca178df082a873fca917",
+      "pixels": [
+        2372,
+        3990
+      ],
+      "pdf_page": null
     }
   ],
   "icons": [
@@ -398,11 +426,11 @@
     {
       "id": "mackellar-1885-p250-rule-corner",
       "name": "Lancet corner with two hatched flower heads",
-      "source_index": 8,
+      "source_index": 18,
       "codepoint": "E009",
       "glyph": "uniE009",
-      "source_location": "Printed p. 250, top left corner, archive leaf n333",
-      "source_label": "Eleventh Book of Specimens, 1885. Printed p. 250, top left corner, archive leaf n333",
+      "source_location": "Cincinnati Type Foundry, 1882, printed 83c, archive leaf n116",
+      "source_label": "Metal Corners, No. 73",
       "printed_page": null,
       "pdf_page": null,
       "specimen_number": "Unnumbered",
@@ -412,7 +440,14 @@
         "frame",
         "ornament",
         "scroll"
-      ]
+      ],
+      "catalogue_location": {
+        "source_index": 8,
+        "printed_page": null,
+        "pdf_page": null,
+        "source_label": "Eleventh Book of Specimens, 1885. Printed p. 250, top left corner, archive leaf n333",
+        "source_location": "Printed p. 250, top left corner, archive leaf n333"
+      }
     },
     {
       "id": "mackellar-1885-p10-trefoil-rim",

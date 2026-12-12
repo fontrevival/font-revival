@@ -1,5 +1,9 @@
 # Changes
 
+## 1.003
+
+- Recover the separate terminals of the floral corner on page 250 from a Cincinnati impression without the adjoining rules.
+
 ## 1.002
 
 - Add two Glyptic terminals and recover fine details in the trefoil terminal and four-bead cross.
