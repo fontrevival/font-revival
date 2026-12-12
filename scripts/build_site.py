@@ -25,7 +25,7 @@ SITE_BASE = 'https://font-revival.com/'
 DOWNLOAD_BASE = 'https://raw.githubusercontent.com/fontrevival/font-revival/main/'
 CSS_URL = re.compile(r'url\(\s*[\'"]?([^\s\)\'"]+)[\'"]?\s*\)')
 DETAIL_SVG = re.compile(r'(<svg\b[^>]*\bdata-icon-format="(multitone|monochrome)"[^>]*>)(.*?)(</svg>)', re.S)
-EXTERNAL_SVG_MINIMUM = 512 * 1024
+EXTERNAL_SVG_MINIMUM = 448 * 1024
 PACKED_SVG_SCRIPT = re.compile(r'<script\b[^>]*\bdata-packed-svg[^>]*>.*?</script>', re.S)
 DETAIL_STYLE = re.compile(rb'<style>(.*?)</style>', re.S)
 PACKING_VERSION = hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
