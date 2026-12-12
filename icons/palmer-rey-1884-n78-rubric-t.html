@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Rubric initial T with fine scrolls: three-tone and monochrome SVGs, icon fonts and HTML examples.">
+  <meta name="theme-color" content="#f4f0e7">
+  <title>Rubric initial T with fine scrolls — Ornaments &amp; cuts — Font Revival</title>
+  <link rel="icon" href="../site/favicon.ico" sizes="16x16 32x32 48x48 64x64">
+  <link rel="icon" href="../site/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../site/icon-fonts/icons.css">
+  <link rel="stylesheet" href="../site/icons.css">
+  <script defer src="../site/icon-detail.js"></script>
+  <style>
+    @font-face{font-family:"erebus-1894";src:url("../collection/erebus-1894/web/Erebus1894-Regular.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"hades-1894";src:url("../collection/hades-1894/web/Hades1894-Regular.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"quaint-gothic-1894";src:url("../collection/quaint-gothic-1894/web/QuaintGothic1894-Regular.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"remington-1888";src:url("../collection/remington-1888/web/Remington1888-Regular.woff2") format("woff2");font-display:swap}
+        :root{--paper:#f4f0e7;--ink:#24251f;--muted:#68675c;--rule:#cbc6b8;--red:#a5422c;--sample-size:56px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.6}a{color:inherit;text-underline-offset:4px}a:hover{color:var(--red)}a:focus-visible,input:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:5px}.wrap{width:min(1200px,calc(100% - 80px));margin:auto}.skip{position:absolute;left:20px;top:-100px;background:var(--paper);padding:12px}.skip:focus{top:12px}header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;padding:24px 0 0;gap:18px 20px}.wordmark{display:inline-flex;align-items:center;gap:12px;white-space:nowrap;font-family:"quaint-gothic-1894",sans-serif;font-size:25px;font-weight:normal;text-decoration:none;letter-spacing:normal}nav{display:flex;gap:26px;font-size:13px}.hero{padding:32px 0 70px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px 40px;align-items:end}.eyebrow{display:grid;grid-column:1 / -1;font-family:"erebus-1894",serif;color:var(--red);font-size:clamp(24px,3vw,36px);letter-spacing:4px;text-transform:uppercase;margin:0}h1{font-family:"oriole-1894",serif;font-weight:normal;font-size:clamp(64px,8.4vw,112px);line-height:1.2;letter-spacing:normal;margin:0;position:relative;height:2.5em}h1 em{color:var(--red);font-weight:normal;font-style:normal}.intro{font-family:"remington-1888",monospace;font-size:19px;max-width:360px;justify-self:end;margin:0 0 6px;color:var(--muted)}.intro a{font-family:Arial,Helvetica,sans-serif;display:inline-block;margin-top:20px;color:var(--ink);font-size:13px}.collection-bar{border-top:1px solid var(--ink);border-bottom:1px solid var(--rule);padding:16px 0;display:flex;align-items:center;justify-content:space-between;gap:20px}.collection-bar h2{font-size:11px;font-weight:normal;letter-spacing:2px;margin:0;text-transform:uppercase}.collection-bar span{color:var(--muted);font-size:12px}.tester{display:flex;gap:32px;align-items:end;padding:28px 0 36px}.text-control{flex:1}.tester label{display:block;font-size:11px;color:var(--muted);margin-bottom:9px}input[type=text]{width:100%;border:0;border-bottom:1px solid var(--rule);border-radius:0;background:transparent;font:16px Arial;color:var(--ink);padding:10px 0}input[type=range]{accent-color:var(--red);width:160px}output{font-variant-numeric:tabular-nums}.font-card{border-top:1px solid var(--rule);padding:32px 0 36px}.card-meta{display:flex;justify-content:space-between;gap:20px;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:1.3px}.font-card h2{font-size:clamp(68px,8vw,104px);font-weight:400;line-height:1.4;margin:22px 0 8px}.description{color:var(--muted);max-width:720px;font-size:14px;margin:0 0 20px}.type-sample{font-size:var(--sample-size);line-height:1.65;padding:6px 0 20px;overflow-wrap:anywhere;min-height:130px}.coverage{font-size:11px;color:var(--muted);letter-spacing:.3px}.downloads{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.downloads a{border:1px solid var(--rule);text-decoration:none;padding:8px 14px;font-size:11px}.downloads a:hover{border-color:var(--red);background:#eee6d9}.mission{border-top:1px solid var(--ink);padding:55px 0 65px;display:grid;grid-template-columns:1fr 1fr;gap:80px;margin-top:25px}.mission h2{font-family:"quaint-gothic-1894",sans-serif;font-size:39px;line-height:1.2;font-weight:normal;letter-spacing:normal;margin:0}.mission p{font-family:"remington-1888",monospace;font-size:14px;color:var(--muted);margin:0 0 18px}.mission a{color:var(--ink)}footer{border-top:1px solid var(--rule);padding:22px 0 35px;display:flex;justify-content:space-between;gap:20px;font-size:11px;color:var(--muted)}.notice{font-size:11px!important}
+    .wordmark-stop{color:var(--red)}
+    .header-ornament{display:block;flex:none;height:40pt;width:auto;pointer-events:none}
+    .header-rule{display:flex;align-items:center;flex:0 0 100%;gap:8px}
+    .header-rule .terminal{height:28pt}
+    .header-rule > span{height:1px;background:var(--ink);flex:1}
+    .tester .field-label{display:flex;align-items:center;gap:9px}
+    .field-manicule{display:block;flex:none;width:30px;height:auto}
+    /* The generator resolves this shared ornament URL for each page's depth. */
+    details > summary{display:flex;align-items:center;gap:8px;list-style:none;cursor:pointer}
+    details > summary::marker{content:""}
+    details > summary::-webkit-details-marker{display:none}
+    details > summary::before{content:"";flex:0 0 18px;width:18px;height:18px;background:url("../collection/boston-ornaments-1889/svg/boston-1889-p258-word-1-3.svg") center / contain no-repeat;transform:rotate(0deg)}
+    details[open] > summary::before{transform:rotate(90deg)}
+    details > summary:focus-visible{outline:3px solid var(--red);outline-offset:5px}
+    .type-source-coverage{max-width:720px;color:var(--muted);font-size:13px}
+    .type-source-coverage summary{color:var(--ink);font-size:12px}
+    .type-source-coverage dl{margin:8px 0 14px 26px}
+    .type-source-coverage dt{font-weight:600}
+    .type-source-coverage dd{margin:2px 0 10px}
+    /* Hades includes its shadow offset; both faces share one origin and wrapping. */
+    .eyebrow > span{grid-area:1 / 1;min-width:0}
+    .eyebrow-shadow{font-family:"hades-1894",serif;color:var(--muted);visibility:hidden;pointer-events:none;user-select:none}
+    .eyebrow.is-layered .eyebrow-shadow{visibility:visible}
+    .eyebrow-face{position:relative}
+    .hero-face{position:absolute;inset:0;display:grid;grid-template-rows:1fr 1fr;opacity:1;transition:opacity 1.4s ease}
+    .hero-face.is-hidden{opacity:0}
+    .hero-line{display:block;width:max-content;max-width:100%;white-space:nowrap;align-self:center}
+    .hero-animation-toggle{border:0;border-bottom:1px solid var(--rule);background:none;padding:0;color:var(--muted);font:11px Arial,Helvetica,sans-serif;cursor:pointer}
+    .hero-animation-control{height:22px;margin-top:12px}
+    @media(max-width:650px){.wrap{width:calc(100% - 40px)}header{padding:20px 0 0;justify-content:center;gap:16px}nav{gap:14px}.hero{grid-template-columns:1fr;padding:28px 0 55px;gap:28px}h1{font-size:clamp(50px,16vw,64px)}.intro{justify-self:start;max-width:440px;font-size:17px}.tester{flex-direction:column;align-items:stretch;gap:20px}.size-control{display:flex;gap:20px;align-items:center}.size-control label{margin:0}.font-card h2{font-size:clamp(32px,8vw,52px);overflow-wrap:anywhere}.mission{grid-template-columns:1fr;gap:24px;padding:40px 0}.mission h2{font-size:34px}.type-sample{font-size:min(var(--sample-size),64px)}footer{flex-direction:column;gap:8px}}
+    @media(max-width:360px){.wordmark{font-size:21px;gap:8px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero-face{transition:none}}
+    .editor-section{margin-bottom:55px}.editor-section .collection-bar a{font-size:12px}.editor-intro{font-family:"remington-1888",monospace;color:var(--muted);font-size:15px;max-width:700px;margin:20px 0}.editor-preview{display:block;width:100%;height:774px;border:1px solid var(--rule);background:var(--paper)}.editor-caption{font-size:11px;color:var(--muted);margin:12px 0}.editor-caption a{white-space:nowrap}
+    @media(max-width:780px){.editor-preview{height:713px}}
+    @media(max-width:480px){.editor-preview{height:660px}.site-header nav{flex-wrap:wrap;justify-content:center;gap:10px 14px}.editor-section .collection-bar{gap:10px}.editor-section .collection-bar a{font-size:10px}.editor-intro{font-size:13px}}
+
+/* This historical cut contains capitals without lowercase aliases. */
+#celtic-no2-1897 h2,#celtic-no2-1897 .type-sample{text-transform:uppercase}
+
+  </style>
+</head>
+<body class="icon-detail-page">
+  <a class="skip" href="#icon">Skip to icon</a>
+  <div class="wrap">
+    <header class="site-header">
+  <a class="wordmark" href="../index.html">
+    <img class="header-ornament ribbon" src="../site/header-ornaments/ribbon-left.svg" width="58" height="53" alt="">
+    <span>Font Revival<span class="wordmark-stop">.</span></span>
+    <img class="header-ornament ribbon" src="../site/header-ornaments/ribbon-right.svg" width="58" height="53" alt="">
+  </a>
+  <nav aria-label="Main"><a href="../index.html#collection">Typefaces</a><a href="../icons.html" aria-current="page">Ornaments &amp; cuts</a><a href="../editor/index.html">Editor ↗</a><a href="https://github.com/fontrevival/font-revival">GitHub ↗</a></nav>
+  <div class="header-rule" aria-hidden="true">
+    <img class="header-ornament terminal" src="../site/header-ornaments/terminal-left.svg" width="91" height="53" alt="">
+    <span></span>
+    <img class="header-ornament terminal" src="../site/header-ornaments/terminal-right.svg" width="91" height="53" alt="">
+  </div>
+</header>
+    <main id="icon">
+      <p class="back-link"><a href="../icons.html#collection">← All ornaments &amp; cuts</a></p>
+      <article class="icon-card" id="palmer-rey-1884-n78-rubric-t">
+  <p class="card-meta icon-location"><a href="../icons.html?collection=palmer-rey#collection">Palmer &amp; Rey</a><a href="../icons.html?collection=palmer-rey&amp;plate=palmer-rey-renaissance-and-rubric-1884#collection">Palmer and Rey Renaissance and Rubric 1884</a><span>Double Pica Rubric, THE CHURCH MILITANT, T</span></p>
+  <h1>Rubric initial T with fine scrolls</h1>
+  <ul class="tags" aria-label="Themes and search terms"><li>rubric</li><li>initial</li><li>capital</li><li>blackletter</li><li>scrollwork</li><li>T</li></ul>
+  <div class="section-links"><a href="../icons.html?section=art-initials#collection">Decorated letters and figures</a></div>
+  <p>Specimen PDF page 78 (unnumbered leaf).</p>
+  <p class="source-citation"><a href="https://archive.org/details/newspecimenbook00palmrich/page/n78/mode/1up">Double Pica Rubric, THE CHURCH MILITANT, T</a></p>
+  <div class="tester controls">
+    <div class="size-control"><label for="icon-size">ICON SIZE / <output id="size-output" for="icon-size">192</output> PX</label><input id="icon-size" type="range" min="16" max="320" value="192"></div>
+    <div class="colour-control"><label for="icon-color">COLOUR</label><input type="color" id="icon-color" value="#24251f"></div>
+  </div>
+  <div class="renderings" role="group" aria-label="Formats for Rubric initial T with fine scrolls">
+
+    <figure><div class="art"><svg data-icon-format="monochrome" role="img" aria-label="Rubric initial T with fine scrolls" viewBox="0 -1880 1614 2000" style="width:0.807000em;height:1em"><path fill="currentColor" transform="scale(1,-1)" d="M219.984375 1671.515625c-35.40625 -46.46875 -35.46875 -41.46875 -15.53125 -113.21875C223.265625 1494.53125 259.625 1468 296.3125 1492.484375c35.703125 22.453125 75.96875 2.984375 70.46875 -36.09375c-2.625 -29.03125 -12.546875 -35.171875 -55.546875 -35.71875c-29 -0.375 -68.859375 -11.890625 -89.671875 -26.15625c-18.796875 -15.25 -46.640625 -27.609375 -61.640625 -27.8125c-45 -0.578125 -29.609375 -30.375 18.515625 -39.75c29.078125 -5.625 53.296875 -23.328125 68.65625 -50.125c29.71875 -55.625 40.671875 -52.484375 62.890625 8.8125c21.1875 62.28125 78.421875 122.03125 156.890625 164.046875l59.5625 33.765625L781.421875 1486.75c285.96875 3.6875 288.984375 2.734375 338.359375 -102.640625c31.921875 -71.59375 58.078125 -83.265625 57.359375 -28.265625c-1.09375 85 110.953125 159.453125 249.859375 167.25c54.96875 3.703125 79.578125 34.03125 34.453125 42.4375c-15.03125 2.8125 -66.984375 -0.859375 -115.890625 -8.5c-138.765625 -19.78125 -914.890625 -14.8125 -965.171875 6.546875C336.125 1584 315.609375 1623.734375 320.90625 1678.8125c5.34375 50.078125 -61.578125 44.21875 -100.921875 -7.296875ZM1380.65625 1472.484375c-67.71875 -21.875 -122.09375 -71.578125 -165.0625 -151.140625c-33.1875 -63.4375 -36.953125 -81.484375 -20.828125 -91.28125c28.234375 -17.640625 57.828125 13.75 57.21875 61.75c-0.921875 70.984375 157.625 184.046875 224.953125 158.90625c12.0625 -3.84375 30.984375 2.40625 41.8125 15.546875c15.734375 20.203125 10.703125 23.140625 -39.265625 20.5c-33 -0.421875 -75.921875 -6.984375 -98.828125 -14.28125ZM743.0625 1437.25C599.65625 1390.390625 450.21875 1267.453125 312.640625 1079.65625C195.6875 920.140625 139.46875 859.40625 106.46875 858.984375c-43 -0.5625 -30.5 -38.40625 25.984375 -75.671875C161.6875 764.6875 185.96875 743 186.046875 737C186.234375 723 231.5625 620.578125 274.6875 533.125C401.953125 281.75 543.1875 186.5625 807.40625 171.96875c97.078125 -5.75 128.03125 -1.34375 196.65625 27.546875c87.53125 37.125 195.203125 140.53125 266.703125 257.46875C1339.3125 569.875 1396.484375 634.625 1433.359375 644.09375c50.828125 13.65625 44.5625 34.578125 -19.78125 60.75c-30.171875 12.609375 -100.84375 63.703125 -155.515625 116c-54.640625 49.296875 -113.296875 99.546875 -131.4375 110.3125c-19.109375 7.75 -34.328125 25.5625 -34.46875 36.5625c-0.40625 31 50.109375 68.65625 93.109375 69.203125c40 0.515625 55.28125 -21.28125 22.40625 -31.703125c-30.859375 -11.40625 0.78125 -60 36.703125 -53.53125c23.953125 3.296875 35.78125 16.453125 38.40625 45.5c10.78125 95.140625 -153.484375 114.015625 -200.296875 22.40625C1062 979.328125 1055.0625 974.234375 1020.90625 985.796875c-23.078125 5.703125 -85.125 9.90625 -141.09375 7.171875l-97.953125 -4.265625l-10.75 57.875C758.21875 1115.421875 792.0625 1204.859375 836.875 1219.4375c38.828125 13.5 103.375 -28.671875 103.859375 -65.65625c0.21875 -17 -5.609375 -30.078125 -14.609375 -30.203125c-7 -0.078125 -15.09375 6.8125 -15.203125 15.8125c-0.125 9 -15.1875 13.796875 -33.140625 10.578125c-49.890625 -8.65625 -45.1875 -63.59375 6.890625 -68.921875c94.125 -8.78125 131.203125 61.703125 68.21875 137.890625c-35.59375 45.546875 -111.65625 50.5625 -168.171875 12.828125c-45.609375 -30.59375 -76.109375 -147 -52.34375 -206.6875c24.796875 -60.6875 20.078125 -82.75 -18.734375 -98.25C601.203125 883.375 570.234375 647.953125 662.65625 538.140625c49.765625 -58.375 108.140625 -87.625 175.171875 -89.75C901.875 446.21875 926.1875 421.53125 914.84375 370.375C905.390625 328.25 869.515625 318.78125 856.046875 354.609375c-11.359375 27.859375 -53.359375 27.3125 -63 -0.8125C768.875 290.484375 874.203125 265.84375 930.5 319.578125c26.671875 26.34375 30.46875 42.390625 23.921875 84.3125c-7.5625 42.90625 -2.75 57.96875 27.921875 83.375c66.25 58.859375 72.828125 90.9375 58.75 251.765625c-8.34375 103.90625 -5.890625 146.9375 4.109375 147.078125c33 0.421875 65.90625 -70.15625 72 -155.09375c9.296875 -99.890625 12.375 -105.84375 44.96875 -74.421875c33.5625 34.4375 82.796875 16.078125 83.390625 -29.921875c0.578125 -45 -33.21875 -60.4375 -82.484375 -40.078125l-36.234375 17.546875l0.703125 -54C1129.40625 406.15625 1025.515625 241.796875 918.78125 221.421875C835 203.328125 664.625 231.140625 612.125 269.453125C513.1875 341.1875 422.890625 596.046875 448.078125 737.375C456.46875 784.484375 435 820.21875 416.40625 788.96875C398.78125 759.75 349.59375 773.109375 331.125 809.875c-29.78125 60.625 32.5625 111.421875 76.21875 60.984375c27.421875 -32.640625 45.171875 -13.40625 44.3125 53.578125c-2.53125 195.984375 164.46875 429.15625 352.625 495.59375c40.828125 13.53125 68.609375 30.890625 62.5625 34.8125C853.65625 1468.671875 836.6875 1466.453125 743.0625 1437.25ZM980.4375 945.265625c35.171875 -13.546875 39.265625 -20.484375 33.953125 -74.5625c-7.65625 -103.109375 -28.625 -106.375 -121.796875 -16.578125c-45.5625 43.421875 -79.078125 83.984375 -74.1875 92.046875c9.796875 16.140625 114.796875 16.484375 162.03125 -0.90625ZM828.484375 862.296875L884.3125 799.015625l-36 -0.46875C759.328125 797.40625 701.578125 699.65625 737.71875 612.109375c15.515625 -39.796875 107.5 -115.625 107.15625 -89.625c-0.09375 8 18.703125 23.25 42.578125 33.546875c66.640625 27.875 77.40625 124.015625 14.203125 139.203125c-38.125 9.5 -81.6875 -25.0625 -69.28125 -55.90625C840.59375 621.4375 852.671875 616.59375 881.5625 624.96875c55.828125 13.71875 42.328125 -25.453125 -13.40625 -46.171875c-35.84375 -12.46875 -46.875 -9.609375 -71.25 19.078125c-63 76.1875 -15.140625 165.8125 88.84375 167.15625c87 1.125 124.578125 -43.390625 116.78125 -137.5c-5.8125 -91.078125 -37.40625 -123.5 -123.25 -135.609375C784.40625 480.703125 739.140625 501.125 690.234375 571.5C634.140625 655.78125 632.9375 748.765625 685.90625 829.453125c30.390625 46.40625 74.734375 97.984375 86.734375 98.140625c0 0 25.390625 -29.6875 55.84375 -65.296875ZM229.890625 749.5625C229.953125 744.5625 227 741.53125 223 741.46875c-5 -0.0625 -8.046875 2.90625 -8.109375 7.90625c-0.046875 4 2.921875 7.03125 7.921875 7.09375c4 0.046875 7.03125 -2.90625 7.078125 -6.90625ZM527.4375 1406.453125C511.5 1401.25 491.625 1392 484.703125 1384.90625c-22.71875 -21.296875 21.203125 -14.734375 72.890625 9.9375c42.75 19.5625 27.671875 25.359375 -30.15625 11.609375ZM885.546875 1400.078125c-89.625 -29.15625 -142.21875 -60.828125 -202.4375 -121.625c-125.390625 -125.625 -172.515625 -271.25 -171.328125 -518.25C514.578125 544.21875 567.859375 366.890625 651.8125 293.96875C694.28125 257.515625 692.984375 280.5 648.15625 344.9375C561.5 472.828125 523.203125 727.34375 557.234375 957.8125c22.953125 158.296875 145.71875 332.90625 274.953125 392.578125c41.765625 18.546875 99.609375 31.296875 154.59375 32c78 1 84.953125 4.09375 60.734375 21.78125c-32.296875 22.59375 -83.296875 21.9375 -161.96875 -4.09375ZM406.421875 1329.890625c-10.953125 -4.140625 -19.796875 -16.25 -19.625 -30.25c0.234375 -18 3.234375 -17.96875 23.96875 3.296875c26.65625 26.359375 23.515625 37.3125 -4.34375 26.953125ZM1406.640625 544.75C1378.09375 509.375 1328.984375 439.734375 1296.625 390.3125C1214.234375 265.234375 1138.140625 194.25 1047.609375 157.078125c-157.1875 -64.046875 -308.265625 -58.984375 -450.25 17.1875c-79.546875 41.96875 -112.59375 44.546875 -61.0625 4.203125c82.8125 -62.9375 154.15625 -88.015625 270.25 -95.515625c249.25 -16.78125 392.109375 72.078125 568.515625 351.375c41.1875 63.53125 84.46875 119.09375 99.421875 123.296875c13.921875 5.171875 25.765625 18.328125 25.609375 30.328125c-0.515625 40 -44.265625 20.4375 -93.453125 -43.203125Z"/></svg></div><figcaption>Monochrome SVG</figcaption></figure>
+    <figure><div class="art" role="img" aria-label="Rubric initial T with fine scrolls"><span class="grid-icon" aria-hidden="true" style="font-family:'browse-palmer-rey-renaissance-and-rubric-1884'">&#xE01C;</span></div><figcaption>Monochrome icon font</figcaption></figure>
+  </div>
+  <div class="downloads"><a download href="../collection/palmer-rey-renaissance-and-rubric-1884/downloads/palmer-rey-renaissance-and-rubric-1884-web.zip">Download web bundle (ZIP)</a><a download href="../collection/palmer-rey-renaissance-and-rubric-1884/svg/palmer-rey-1884-n78-rubric-t.svg">Monochrome SVG</a><a download href="../collection/palmer-rey-renaissance-and-rubric-1884/web/icons.svg">Monochrome sprite</a><a download href="../collection/palmer-rey-renaissance-and-rubric-1884/fonts/PalmerandReyRenaissanceandRubric1884-Regular.otf">OTF</a> <a download href="../collection/palmer-rey-renaissance-and-rubric-1884/fonts/PalmerandReyRenaissanceandRubric1884-Regular.ttf">TTF</a> <a download href="../collection/palmer-rey-renaissance-and-rubric-1884/web/PalmerandReyRenaissanceandRubric1884-Regular.woff2">WOFF2</a><a href="../collection/palmer-rey-renaissance-and-rubric-1884/specimens/specimen.pdf">Comparison PDF</a><a href="../collection/palmer-rey-renaissance-and-rubric-1884/font.json">Source record</a></div>
+  <div class="foundry-links foundry-downloads"><a href="https://github.com/fontrevival/font-revival/releases/latest/download/palmer-rey-icons.zip">Foundry collection ZIP</a> <a href="https://github.com/fontrevival/font-revival/releases/latest/download/palmer-rey-icons.json">Archive manifest</a></div>
+  <details><summary>Use this icon in HTML</summary>
+    <p><a download href="../collection/palmer-rey-renaissance-and-rubric-1884/downloads/palmer-rey-renaissance-and-rubric-1884-web.zip">Download the web bundle (ZIP)</a>, unzip it, then place the extracted <code>collection</code> folder beside your HTML file. Keep its subfolders together. The examples below will then work as written; adjust the paths if you put the folder elsewhere. The bundle includes the SVGs, PNGs, fonts, CSS, instructions and license notices.</p>
+    <h3>Monochrome image</h3>
+    <p>This displays the monochrome artwork with a transparent background. Set the height; the width follows the original proportions.</p>
+    <pre><code data-example="image">&lt;img src=&quot;collection/palmer-rey-renaissance-and-rubric-1884/svg/palmer-rey-1884-n78-rubric-t.svg&quot;
+     alt=&quot;Rubric initial T with fine scrolls&quot; height=&quot;96&quot;&gt;</code></pre>
+    <p>An image has its own colour context, so page CSS cannot recolour its internal regions. For a decorative image beside a text label, use <code>alt=""</code>.</p>
+    <h3>SVG with your own colours</h3>
+    <p>On an HTTP(S) page, load the sprite from the same site. This complete example uses dark primary ink and two strengths of red. Each region has an independent colour and opacity; set the secondary and tertiary values alike for a two-tone appearance.</p>
+    <pre><code data-example="sprite">&lt;style&gt;
+  .revival-cut {
+    display: inline-block;
+    font-size: 96px;
+    height: 1em;
+    width: 0.807000em;
+    vertical-align: middle;
+    --fr-primary-color: #24251f;
+    --fr-secondary-color: #a5422c;
+    --fr-tertiary-color: #a5422c;
+    --fr-primary-opacity: 1;
+    --fr-secondary-opacity: 0.55;
+    --fr-tertiary-opacity: 0.25;
+  }
+&lt;/style&gt;
+&lt;svg class=&quot;revival-cut&quot; role=&quot;img&quot; aria-label=&quot;Rubric initial T with fine scrolls&quot;&gt;
+  &lt;use href=&quot;collection/palmer-rey-renaissance-and-rubric-1884/web/icons.svg#palmer-rey-1884-n78-rubric-t&quot;&gt;&lt;/use&gt;
+&lt;/svg&gt;</code></pre>
+    <h3>Monochrome icon font</h3>
+    <p>Copy the whole <code>web/</code> folder, including CSS and webfonts. Font size and colour use ordinary CSS. The icon font draws the solid version; use SVG for three-tone artwork.</p>
+    <pre><code data-example="font">&lt;link rel=&quot;stylesheet&quot; href=&quot;collection/palmer-rey-renaissance-and-rubric-1884/web/icons.css&quot;&gt;
+&lt;span class=&quot;fr-icon fr-palmer-rey-1884-n78-rubric-t&quot; aria-hidden=&quot;true&quot;
+      style=&quot;font-size:96px;color:#a5422c&quot;&gt;&lt;/span&gt;
+&lt;span&gt;Rubric initial T with fine scrolls&lt;/span&gt;</code></pre>
+    <p>The decorative font icon is hidden from screen readers and has a visible text label. An icon conveying meaning on its own needs <code>role="img"</code> and an <code>aria-label</code> instead of <code>aria-hidden</code>.</p>
+  </details>
+  <details><summary>Compare with the historical impression</summary><img class="comparison" loading="lazy" src="../collection/palmer-rey-renaissance-and-rubric-1884/specimens/palmer-rey-1884-n78-rubric-t.png" alt="Historical scan beside the three-tone and monochrome vector revivals"></details>
+</article>
+    </main>
+    <footer><span>© 2026 Harold Lehmann</span><span><a href="../LICENSE">Artwork: MIT</a> · <a href="../FONT-LICENSES.txt">Fonts: MIT or SIL OFL 1.1</a> · Made to be shared.</span></footer>
+  </div>
+</body>
+</html>
