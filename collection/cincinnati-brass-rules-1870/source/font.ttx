@@ -1,0 +1,912 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ttFont sfntVersion="OTTO" ttLibVersion="4.64">
+
+  <GlyphOrder>
+    <!-- The 'id' attribute is only for humans; it is ignored when parsed. -->
+    <GlyphID id="0" name=".notdef"/>
+    <GlyphID id="1" name="uniE000"/>
+    <GlyphID id="2" name="uniE001"/>
+    <GlyphID id="3" name="uniE002"/>
+    <GlyphID id="4" name="uniE003"/>
+    <GlyphID id="5" name="uniE004"/>
+    <GlyphID id="6" name="space"/>
+  </GlyphOrder>
+
+  <head>
+    <!-- Most of this table will be recalculated by the compiler -->
+    <tableVersion value="1.0"/>
+    <fontRevision value="1.0"/>
+    <checkSumAdjustment value="0xfe4e2b51"/>
+    <magicNumber value="0x5f0f3cf5"/>
+    <flags value="00000000 00000011"/>
+    <unitsPerEm value="2000"/>
+    <created value="Thu Jan  1 00:00:00 2026"/>
+    <modified value="Thu Jan  1 00:00:00 2026"/>
+    <xMin value="60"/>
+    <yMin value="0"/>
+    <xMax value="2532"/>
+    <yMax value="1069"/>
+    <macStyle value="00000000 00000000"/>
+    <lowestRecPPEM value="3"/>
+    <fontDirectionHint value="2"/>
+    <indexToLocFormat value="0"/>
+    <glyphDataFormat value="0"/>
+  </head>
+
+  <hhea>
+    <tableVersion value="0x00010000"/>
+    <ascent value="1880"/>
+    <descent value="-120"/>
+    <lineGap value="0"/>
+    <advanceWidthMax value="2610"/>
+    <minLeftSideBearing value="60"/>
+    <minRightSideBearing value="60"/>
+    <xMaxExtent value="2533"/>
+    <caretSlopeRise value="1"/>
+    <caretSlopeRun value="0"/>
+    <caretOffset value="0"/>
+    <reserved0 value="0"/>
+    <reserved1 value="0"/>
+    <reserved2 value="0"/>
+    <reserved3 value="0"/>
+    <metricDataFormat value="0"/>
+    <numberOfHMetrics value="7"/>
+  </hhea>
+
+  <maxp>
+    <tableVersion value="0x5000"/>
+    <numGlyphs value="7"/>
+  </maxp>
+
+  <OS_2>
+    <!-- The fields 'usFirstCharIndex' and 'usLastCharIndex'
+         will be recalculated by the compiler -->
+    <version value="3"/>
+    <xAvgCharWidth value="2064"/>
+    <usWeightClass value="400"/>
+    <usWidthClass value="5"/>
+    <fsType value="00000000 00000000"/>
+    <ySubscriptXSize value="0"/>
+    <ySubscriptYSize value="0"/>
+    <ySubscriptXOffset value="0"/>
+    <ySubscriptYOffset value="0"/>
+    <ySuperscriptXSize value="0"/>
+    <ySuperscriptYSize value="0"/>
+    <ySuperscriptXOffset value="0"/>
+    <ySuperscriptYOffset value="0"/>
+    <yStrikeoutSize value="0"/>
+    <yStrikeoutPosition value="0"/>
+    <sFamilyClass value="0"/>
+    <panose>
+      <bFamilyType value="0"/>
+      <bSerifStyle value="0"/>
+      <bWeight value="0"/>
+      <bProportion value="0"/>
+      <bContrast value="0"/>
+      <bStrokeVariation value="0"/>
+      <bArmStyle value="0"/>
+      <bLetterForm value="0"/>
+      <bMidline value="0"/>
+      <bXHeight value="0"/>
+    </panose>
+    <ulUnicodeRange1 value="00000000 00000000 00000000 00000001"/>
+    <ulUnicodeRange2 value="00010000 00000000 00000000 00000000"/>
+    <ulUnicodeRange3 value="00000000 00000000 00000000 00000000"/>
+    <ulUnicodeRange4 value="00000000 00000000 00000000 00000000"/>
+    <achVendID value="????"/>
+    <fsSelection value="00000000 00000000"/>
+    <usFirstCharIndex value="32"/>
+    <usLastCharIndex value="57348"/>
+    <sTypoAscender value="1880"/>
+    <sTypoDescender value="-120"/>
+    <sTypoLineGap value="0"/>
+    <usWinAscent value="1880"/>
+    <usWinDescent value="120"/>
+    <ulCodePageRange1 value="00000000 00000000 00000000 00000000"/>
+    <ulCodePageRange2 value="00000000 00000000 00000000 00000000"/>
+    <sxHeight value="960"/>
+    <sCapHeight value="1640"/>
+    <usDefaultChar value="0"/>
+    <usBreakChar value="32"/>
+    <usMaxContext value="0"/>
+  </OS_2>
+
+  <name>
+    <namerecord nameID="0" platformID="3" platEncID="1" langID="0x409">
+      Copyright (c) 2026 Harold Lehmann. Historical design: Historical engravers uncredited.
+    </namerecord>
+    <namerecord nameID="1" platformID="3" platEncID="1" langID="0x409">
+      Cincinnati Brass Rules 1870
+    </namerecord>
+    <namerecord nameID="2" platformID="3" platEncID="1" langID="0x409">
+      Regular
+    </namerecord>
+    <namerecord nameID="3" platformID="3" platEncID="1" langID="0x409">
+      CincinnatiBrassRules1870-Regular;1.000
+    </namerecord>
+    <namerecord nameID="4" platformID="3" platEncID="1" langID="0x409">
+      Cincinnati Brass Rules 1870 Regular
+    </namerecord>
+    <namerecord nameID="5" platformID="3" platEncID="1" langID="0x409">
+      Version 1.000
+    </namerecord>
+    <namerecord nameID="6" platformID="3" platEncID="1" langID="0x409">
+      CincinnatiBrassRules1870-Regular
+    </namerecord>
+    <namerecord nameID="8" platformID="3" platEncID="1" langID="0x409">
+      Harold Lehmann
+    </namerecord>
+    <namerecord nameID="9" platformID="3" platEncID="1" langID="0x409">
+      Historical engravers uncredited
+    </namerecord>
+    <namerecord nameID="10" platformID="3" platEncID="1" langID="0x409">
+      Five brass rules with upright blocks, alternating dots and bars, waves, curved links and scallops.
+    </namerecord>
+    <namerecord nameID="11" platformID="3" platEncID="1" langID="0x409">
+      https://github.com/haroldus-/font-revival
+    </namerecord>
+    <namerecord nameID="13" platformID="3" platEncID="1" langID="0x409">
+      Font Revival font licensing
+
+Copyright (c) 2026 Harold Lehmann
+SPDX-License-Identifier: MIT OR OFL-1.1
+
+The Font Software is available under your choice of the MIT License (LICENSE)
+or the SIL Open Font License, Version 1.1 (OFL.txt). You may choose either
+license; you do not have to comply with both. No Reserved Font Names are
+declared. Keep the notices required by the license you choose when
+redistributing the Font Software.
+
+Within each collection/&lt;family&gt;/ directory, or its corresponding directory
+in a release archive, this choice covers the following original project work:
+
+- Desktop fonts in fonts/ (.otf and .ttf).
+- Webfonts in web/ (.woff and .woff2).
+- Editable font source data under source/ (.ttx, .json and .svg), including
+  masters, glyph outlines, tracing data and reviewed font approximations.
+
+It also covers the generated browsing fonts in site/icon-fonts/ (.woff2).
+The license field in font.json describes this Font Software, rather than
+every file in a family directory.
+
+Other original project work, including standalone SVG/PNG artwork outside
+source/, CSS, scripts, documentation and specimen layouts, uses the MIT
+License. Historical reference material retains its recorded rights status;
+no ownership of underlying public-domain designs is claimed. These grants
+apply only to rights held by the project copyright holder.
+
+The separately developed Font Revival editor is proprietary and is covered
+by its own notices. These licenses do not license the editor.
+
+License texts accompany this notice in LICENSE and OFL.txt.
+https://font-revival.com/FONT-LICENSES.txt
+
+MIT License
+
+Copyright (c) 2026 Harold Lehmann
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Copyright (c) 2026 Harold Lehmann
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://openfontlicense.org
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION &amp; CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+    </namerecord>
+    <namerecord nameID="14" platformID="3" platEncID="1" langID="0x409">
+      https://font-revival.com/FONT-LICENSES.txt
+    </namerecord>
+    <namerecord nameID="16" platformID="3" platEncID="1" langID="0x409">
+      Cincinnati Brass Rules 1870
+    </namerecord>
+    <namerecord nameID="17" platformID="3" platEncID="1" langID="0x409">
+      Regular
+    </namerecord>
+  </name>
+
+  <cmap>
+    <tableVersion version="0"/>
+    <cmap_format_4 platformID="0" platEncID="3" language="0">
+      <map code="0x20" name="space"/><!-- SPACE -->
+      <map code="0xe000" name="uniE000"/><!-- ???? -->
+      <map code="0xe001" name="uniE001"/><!-- ???? -->
+      <map code="0xe002" name="uniE002"/><!-- ???? -->
+      <map code="0xe003" name="uniE003"/><!-- ???? -->
+      <map code="0xe004" name="uniE004"/><!-- ???? -->
+    </cmap_format_4>
+    <cmap_format_4 platformID="3" platEncID="1" language="0">
+      <map code="0x20" name="space"/><!-- SPACE -->
+      <map code="0xe000" name="uniE000"/><!-- ???? -->
+      <map code="0xe001" name="uniE001"/><!-- ???? -->
+      <map code="0xe002" name="uniE002"/><!-- ???? -->
+      <map code="0xe003" name="uniE003"/><!-- ???? -->
+      <map code="0xe004" name="uniE004"/><!-- ???? -->
+    </cmap_format_4>
+  </cmap>
+
+  <post>
+    <formatType value="3.0"/>
+    <italicAngle value="0.0"/>
+    <underlinePosition value="0"/>
+    <underlineThickness value="0"/>
+    <isFixedPitch value="0"/>
+    <minMemType42 value="0"/>
+    <maxMemType42 value="0"/>
+    <minMemType1 value="0"/>
+    <maxMemType1 value="0"/>
+  </post>
+
+  <CFF>
+    <major value="1"/>
+    <minor value="0"/>
+    <CFFFont name="CincinnatiBrassRules1870-Regular">
+      <version value="1.000"/>
+      <Notice value="Copyright (c) 2026 Harold Lehmann. Historical design: Historical engravers uncredited."/>
+      <Copyright value="Copyright (c) 2026 Harold Lehmann"/>
+      <FullName value="Cincinnati Brass Rules 1870 Regular"/>
+      <FamilyName value="Cincinnati Brass Rules 1870"/>
+      <Weight value="Regular"/>
+      <isFixedPitch value="0"/>
+      <ItalicAngle value="0"/>
+      <UnderlinePosition value="-100"/>
+      <UnderlineThickness value="50"/>
+      <PaintType value="0"/>
+      <CharstringType value="2"/>
+      <FontMatrix value="0.0005 0 0 0.0005 0 0"/>
+      <FontBBox value="60 0 2532 1069"/>
+      <StrokeWidth value="0"/>
+      <!-- charset is dumped separately as the 'GlyphOrder' element -->
+      <Encoding name="StandardEncoding"/>
+      <Private>
+        <BlueScale value="0.039625"/>
+        <BlueShift value="7"/>
+        <BlueFuzz value="1"/>
+        <ForceBold value="0"/>
+        <LanguageGroup value="0"/>
+        <ExpansionFactor value="0.06"/>
+        <initialRandomSeed value="0"/>
+        <defaultWidthX value="0"/>
+        <nominalWidthX value="0"/>
+      </Private>
+      <CharStrings>
+        <CharString name=".notdef" raw="1">
+          f8ecc716 f874f950 fc74fd50 06b3b315
+          f900f824 fd00fc24 070e 
+        </CharString>
+        <CharString name="space" raw="1">
+          f9b40e   
+        </CharString>
+        <CharString name="uniE000" raw="1">
+          1c0a32ff 02dad800 fa73158a 8afb27ff
+          fffebc00 fb46ffff feb00008 fbd9ffff
+          fe700005 ff000008 007805f8 d38c05f7
+          d0ff0000 9000f800 ffffffa0 00ff0081
+          0400ffff ff3c0008 f715ffff ff3800f7
+          b9ffffff 8400f779 ffffff64 0008f833
+          fffffebc 0005ffff fff400a4 0566ffff
+          fef00005 4dfffffe e4001cf9 74ff0002
+          14007fff 0001f800 08858c86 fffffffc
+          008a8a08 fffd7528 00ffffa0 dc0015ff
+          00000800 7f8d87ff 000b0400 fffff608
+          0008ff00 3a1800ff ffcf1800 ff001d04
+          00fffff5 0c00d5ff fffd2400 08bcffff
+          fe140005 99ff0007 080005ff 0006fc00
+          8f9aff00 060800ff 000afc00 ff000304
+          0008ff00 16fc00ff 00070c00 ff0015fc
+          00ff000e 0800ff00 12f800ff 00130800
+          08ff0007 fc00ff00 080400ff 0007fc00
+          ff000704 008d8b08 8dff0000 0400ff00
+          090400ff fff90400 ff000904 00fffff7
+          040008ff 000a0400 fffff704 00ff000a
+          0400ffff f904008d 8b088d8b 91fffffc
+          0400ff00 060400ff fffa0400 089085ff
+          00070400 fffffb04 008fff00 00040008
+          8e8b96ff fffc0400 ff000a04 00fffffb
+          040008ff 00130400 fffff608 0005beff
+          ffff1800 05bbffff fe1400a2 ff00030c
+          00ff000a fc00ff00 09040008 8d8c95ff
+          00030800 ff0008fc 00ff0003 04000898
+          ff000304 00ff000d fc00ff00 080800ff
+          0014f800 ff001108 0008ff00 10fc00ff
+          000d0800 ff000ffc 00ff000b 08008d8b
+          088d8b95 fffff904 00ff000a 0400ffff
+          f8040008 ff001608 00ffffed 0c00ff00
+          150800ff fff30800 98fffffa 080008ff
+          00060400 8993ffff fd04008f ffffff04
+          0008ff00 120400ff fff80800 a4fffffd
+          0800b2ff 00001400 08aeff00 00100095
+          ff000104 0097ff00 06040008 ff0007fc
+          00ff0004 040096ff 00030400 91ff0000
+          04000891 ff000004 00ff0008 fc00ff00
+          03040090 8f088fff 00040400 ff0004fc
+          008e8d8b 088fff00 000400ff 0024f400
+          ff001d10 00ff0007 fc00ff00 09040008
+          ff0003fc 008f8fff 00040400 8d8b088d
+          8bff0009 0400ffff f90400ff 00090400
+          fffff704 0008ff00 2c1000ff ffd71400
+          ff002308 00fffff2 1000caff fffe1c00
+          08beffff fe1800a0 ff000408 00ff0028
+          f800ff00 11140008 ff000dfc 00ff0006
+          0400ff00 1ff800ff 00161000 ff000bfc
+          00ff000c 040008ff 000bf800 ff000c04
+          0097ff00 010800ff 00080400 fffff504
+          0008ff00 05040083 ff002e10 00ffffdf
+          140092ff 00000400 088d8b91 fffffd04
+          00ff0005 0400ffff fc040008 ff000d04
+          00fffff7 0400aaff fffb1000 baff0000
+          140008b4 ff000010 00a8ff00 061000ff
+          0007f800 95088dff 00030400 93ff0002
+          0400918b 0897ff00 000800ff 0005fc00
+          8fff002c f000ff00 25140008 95ff0007
+          0400ff00 01fc00ff 00010400 ff000804
+          00fffffc 0400088f 88ff0006 0400ffff
+          fc04008d 87088e88 ff000404 00fffffd
+          04008d8b 088d8b95 fffffa04 00ff000a
+          0400ffff f8040008 ff000a04 00fffff8
+          0400ff00 090400ff fffa0400 8cff0000
+          0400088d 8b9088ff 00050400 fffffc04
+          0008ff00 0e0400ff fff70400 99fffffe
+          0800c9ff fffe1c00 08c2ffff ff180005
+          ff0015fc 00ff0007 0c000596 ff000504
+          00ff000b fc00ff00 0504008d 8c088dff
+          00020400 8e8c8d8b 0892ff00 000400ff
+          0021f400 ff001610 00ff000c fc00ff00
+          0e040008 ff0005fc 00ff0007 0400ff00
+          06fc00ff 00060400 8d8b088e 8bff000e
+          0800ffff f50800ff 001f0c00 ffffe60c
+          000892ff fff90400 ff000704 00fffffb
+          04008c8b 088c8b93 fffffd04 00ff0009
+          0400ffff fc040008 93fffffd 0400ff00
+          0a0400ff fffb0400 91fffffe 04000898
+          fffffb04 00f704ff ffff3400 94ff0005
+          0400088f 8dff000c fc00ff00 05040098
+          ff000408 0008ff00 17fc00ff 00090c00
+          ff0016f8 00ff000d 0800ff00 13f800ff
+          00130800 08ff000a fc00ff00 0b0800ff
+          0001fc00 8fffffff fc009808 fffffff8
+          0099057c ff0001f8 000583ff 0001fc00
+          3dff0000 e00033ff ffffd800 0834ffff
+          fed800fc b5ff0000 0c00fcd6 8b08feaf
+          ff000028 0005ff00 0004007c 050e
+        </CharString>
+        <CharString name="uniE001" raw="1">
+          1c0a32ff 0052f800 ff0390cc 00158989
+          ffffff04 0085ff00 00040086 08ff0000
+          0400848c 89ff0004 0400ffff fd040008
+          8f888dff ffff0400 93ff0001 04000898
+          ff000208 00ff0002 fc00ff00 030400ff
+          fffffc00 9608ffff fff80097 fffffcfc
+          00ff0002 fc007cff 0000f800 0880ffff
+          fff80005 fffffd04 00fffffb fc0005f7
+          17ff0000 58001589 89ffffff 040085ff
+          00000400 8508ff00 0008007c 8a8cc2ff
+          ffff2400 08d2ff00 0030008d 8b8e8e08
+          ff0005fc 00ff0006 0400ffff fbf4009e
+          fffff7fc 00ff0002 f8000889 8c6fff00
+          00ec006c ffffffec 000852ff ffffdc00
+          05fffffd 0400ffff fbfc0005 ff00effc
+          00ff0002 a0001586 8afffffc 0800ffff
+          f7fc00ff 00000400 8108ff00 00080084
+          ff000704 00fffff9 040092ff 00000400
+          0895ff00 000800ff 0008fc00 ff000404
+          00ff0000 fc00ff00 05040008 ff0002fc
+          0092ffff fdf80099 fffffbfc 00ff0002
+          fc000888 8d7fff00 00f80084 fffffcf8
+          0008f714 fffffe58 0015ffff fe040089
+          8afffffb fc00ffff ff080084 08ff0000
+          0400838b 89ff0003 0400ffff fd040008
+          ff000404 008705ff 0076fc00 ff000050
+          00058dff 00040400 05ff0001 fc008d8c
+          90ffffff fc008f08 fffffffc 0091ffff
+          fefc008e 87ff0003 fc0008ff fffbfc00
+          8f0552ff ffffd800 055effff ffe4007e
+          fffffff4 00888908 ff00eb04 00fffffe
+          9c001588 87ffffff 040088ff 00000400
+          8508ff00 00080080 8e8897ff ffff0800
+          08ff000e 0400ffff ff0800ff 0001fc00
+          ff000204 00ffffff f8009a08 ff0000f8
+          0098ffff fcfc00ff 0002fc00 7fffffff
+          f8000885 fffffffc 00888aff fffc0400
+          fffffcfc 0008ff00 8dfc00ff 00026000
+          15fffffa 0400ffff fdfc008a 89ffffff
+          04008508 fffffe08 00fffff5 fc00ff00
+          010400ff fffa0400 9088088e ffffff04
+          00ff0014 0400ffff ff0c00ab ffffff18
+          0008b9ff ffff1c00 91ff0000 0400ff00
+          05fc00ff 00030400 0891ff00 03040005
+          fffffef8 009505ff fffef400 9c8c8b50
+          ff0000d8 000868ff 0000e800 7bfffffe
+          f80087ff fffefc00 08f7fcff fffff000
+          15fffffe 04008a88 8a8affff fdfc0008
+          fffffd04 0088ff00 0008007b ff000204
+          008608ff 00020400 fffffd04 0005c8ff
+          00002800 05c1ff00 00240092 ff000004
+          00ff0002 fc008d08 8dff0002 0400ff00
+          00fc008e 8a8d088a 8efffffe fc00ff00
+          03fc00ff fffffc00 8f08ffff fdf80097
+          8a8b4eff ffffd800 086effff ffec0072
+          fffffef0 0089ffff fffc0008 f780ff00
+          00a00015 fffffb04 00fffffe fc00ffff
+          fc0400ff fff8fc00 ff000004 008108ff
+          ffff0800 848c898e fffffe04 0008ff00
+          040400ff fffd0400 9aff0000 0800ff00
+          04fc00ff 00020400 0893ff00 050400ff
+          fffdf000 a082ff00 02f80008 fffffbfc
+          008d88ff fffffc00 83fffffe fc0008ff
+          00830400 ffffff58 001589ff fffffc00
+          88898b88 08fffffe 080084ff 00000400
+          80ff0002 04008708 ff000204 008805f7
+          0aff0000 500005ff 0001fc00 8e05ff00
+          03fc00ff 00090400 fffffaf4 00ff000f
+          fc0082ff 0001fc00 08fffff9 fc00ff00
+          00fc002b ff0000c0 00fffffb 0400ffff
+          fdfc0008 fc8effff fbac0015 fffffd04
+          0086ff00 00080080 ff000304 008508ff
+          00020400 878dffff ff040090 ff000004
+          00088e8b 8fff0001 0400ff00 01fc008c
+          0890ff00 030400ff 0001f800 96fffffc
+          fc009208 fffffdfc 00ff0006 fc000582
+          fffffffc 000583ff 0000fc00 89fffffe
+          fc008a88 08f96eff ffffe800 15fffffc
+          080084ff 00000800 7f8f8708 ff000204
+          00fffffe 04008f8b 93ff0000 08000897
+          ff000008 0005ff00 02fc0090 05ff0003
+          fc00ff00 070400ff fffdf800 97fffff9
+          fc00ff00 03fc0008 89ff0000 fc0085ff
+          0000fc00 86ffffff fc000881 fffffffc
+          000589ff fffafc00 05f71cff 00015c00
+          15fffffb 0400ffff f9fc00ff ffff0800
+          7eff0005 0400ffff fc040008 ff000304
+          008892ff 00000800 b2ffffff 180008cb
+          ff00002c 008e8bff 0003fc00 ff000304
+          00088c8d ff0001fc 00ff0004 0400ffff
+          fffc0090 08ffffff fc009289 ff0002fc
+          00fffffc fc008e08 fffffbfc 00ff0003
+          fc0005fb 02ffffff b80005ff fffd0400
+          fffffbfc 0005f77c ff00019c 00158a8a
+          fffffe04 0085ffff ff0400ff fffafc00
+          08ffffff 040083ff 00010400 898effff
+          fd040008 ff000504 00fffffc 040098ff
+          ffff0800 ff0004fc 00ff0005 0400088d
+          8cff0000 fc0090ff 0000fc00 8f08ffff
+          fffc0092 8b8effff fcfc008f 08fffffc
+          fc00ff00 03fc0088 8b85ffff fffc0008
+          86ffffff fc00ffff fc0400ff fffefc00
+          898908f7 1fff0001 5c001588 89fffffc
+          0800ffff f3fc00ff 00000400 85088b89
+          ff000204 00888eff fffd0400 08ff0004
+          0400ffff fc040005 bdff0000 200005c4
+          ff000028 008d8cff 0000f800 9708ff00
+          01f80096 fffffdfc 008f85ff 0003fc00
+          08fffff8 fc00ff00 02fc002c ff0000c0
+          00fffffc 0400ffff fbfc0008 0e
+        </CharString>
+        <CharString name="uniE002" raw="1">
+          1c0a32ff 07ca4800 ff03ef34 0015ffff
+          e6fc00ff fffb1000 fffff6f0 00ffffe5
+          0400ffff f8cc00ff ffb10400 08fffffa
+          d400ffff c0040005 ff0017f4 00ffffed
+          f00005ff 001ef000 ffffe7ec 00ff0047
+          fc00ffff fdd000ff 00141000 ff0016f4
+          0008ff00 151000ff 0016f000 ffffff5c
+          00f71dff ffec0c00 ff001310 0008ffff
+          f00c00ff 000e0800 ffffca04 00ff0009
+          2400ffff e0fc00ff fffa1800 08fff8a2
+          f800ffff f7ec0015 ffffe5f8 00fffff1
+          1400ffff fcf80083 ffffffd0 003e08ff
+          ffffcc00 4205ff00 15f800ff ffeff400
+          05ff001d f000ffff e7ec00c2 ffffffd8
+          00ff001e 1000ff00 17ec0008 ff001608
+          00ff000f f40005ff 00002800 c405ff00
+          003400dc fffff914 00ff0019 0400ffff
+          e90400ff 000b1000 08ffffe5 0c00ff00
+          0c100058 ff000024 00ffffe9 f400ffff
+          f30c0008 ff00c7fc 00fffff8 7c0015ff
+          fff1f800 fffff108 00fffffd f400ffff
+          f00400ff ffffd400 4908ffff ffc0002c
+          ff0006f8 00fffff5 f800ff00 430800ff
+          0007d400 08a3ff00 01f000ff 001c0400
+          ff0005ec 00ff000b 0400ff00 04fc0008
+          ff001404 00ff0006 f00005ff fffa3800
+          ff005104 0005ffff f94000ff 00630400
+          fffff808 00ff000b 08004eff 00002800
+          086aff00 001800ff fff1fc00 fffffc08
+          00fffff3 f800ffff f3080008 ff00cc04
+          00ff0002 780015ff fff2f400 fffff308
+          00fffffd f40078ff ffffd800 4b08ffff
+          ffbc0028 ff0005fc 00fffff7 fc00d6ff
+          ffffd000 08bfffff ffdc0005 ff000f14
+          00ff001f f40005ff 000e1000 ff001af8
+          00ff0001 080095ff fff82800 ff003a04
+          0008ffff fa1800ff 00240400 fffff814
+          00ff0021 0800ffff fb040090 08fffffb
+          0400ff00 050400ff ffe60400 ff000614
+          00ffffe5 0400ff00 03100008 61ff0003
+          1c0081ff fffe0800 fffff4f8 00fffff3
+          080008ff 00e50400 ff000764 0015ffff
+          e6fc00ff fffb1000 fffff7f4 00fffff0
+          0800ffff f7d800ff ffc10400 08fffffb
+          e400ffff d70400ff 0001f400 79ff000b
+          f000ffff e6f80008 ff000de8 00ffffde
+          f40005b5 fffffbe4 0005ff00 2efc00ff
+          fffbe000 ff002508 00ff000b e800ff00
+          091000ff 0017fc00 08ff0008 1000ff00
+          15f800ff fffe4000 ff006004 00fffff6
+          0c00ff00 16040008 fffff118 00ff0021
+          0c00ffff d90800ff 000c1800 ffffc3f8
+          00fffff4 280008ff 00c2f800 fffff480
+          0015ffff e9f400ff ffef0c00 05ffffff
+          d0004405 ffffffc0 002bff00 0af400ff
+          ffeffc00 c9ffffff d40008b0 ffffffe8
+          00ff000b 0400ff00 02f800ff 00130c00
+          ff0012f4 0008ff00 151000ff 0015f000
+          05fffffa 2c00ff00 42040005 fffff744
+          00ff0066 0800ffff fd040090 56ff0000
+          24000869 ff000018 00ffffee fc00ffff
+          fb0c00ff ffeef800 fffff40c 0008ff00
+          d60800ff 000a7000 15ffffe9 f800ffff
+          f80c00ff fff2e400 ffffd50c 00ffffff
+          d8004f08 ffffffe0 0058ff00 01f800ff
+          fff5fc00 ff0012f4 00ffffed f40008ff
+          0013f000 ffffe9f4 00aaffff fbec00ff
+          00330400 ff0009dc 0008ff00 230400ff
+          0006e800 ff000914 00ff0018 fc00ffff
+          fb3400ff 004e0400 08fffff9 3800ff00
+          580400ff fff60c00 ff000e04 0053ffff
+          ff280008 74ff0000 1000ffff e6fc00ff
+          fffe1000 85fffffd 040008ff 00c1f400
+          fffff07c 0015ffff f5f800ff fff20800
+          fffff9ec 00ffffe0 0400ffff fce40063
+          08fffffc d400ffff bf040005 ff0019f0
+          00ffffe9 f00005ff 0016f400 ffffebf0
+          0093ffff fef800b2 ff0003e8 0008ff00
+          3e0800ff 0006d800 ff000b08 00ff000b
+          f800ff00 002800c9 08ff0000 2c00cbff
+          fff32000 ff002f08 00ffffeb 0400ff00
+          0b0c0008 fffff804 00ff0004 0800ffff
+          e60400ff 00041000 73ff0000 10000868
+          ff000018 00fffff6 fc00ffff fd0400ff
+          fff4f400 ffffee08 0008ff00 de0c00ff
+          000e6c00 15ffffe5 f800ffff f71000ff
+          fff7f400 ffffeb08 00ffffff d0004708
+          ffffffc4 002fff00 08f800ff fff2f800
+          ceffffff d40008db ffffffcc 008eff00
+          03fc00ff 00004000 e608ff00 004000ef
+          fffff80c 00ff000e 04004eff ffff2c00
+          0872ff00 001000ff ffe6fc00 fffffe10
+          0085ffff fd040008 ff00c2f8 00fffff4
+          7c0015ff fff3f400 fffff208 00fffffa
+          f400ffff ec0400ff fffee000 5a08ffff
+          fce800ff ffda0400 ff0003e8 00ffffdd
+          fc00ff00 04f800ff fff5fc00 08ff0012
+          e800ffff daf400ff 0066fc00 fffffabc
+          00ff0019 1800ff00 23f00008 ff001010
+          00ff0015 f400ff00 004400f0 fffff014
+          00ff001f 0c0008ff fff11400 ff001d08
+          00fffff4 0400ff00 05080057 ff000024
+          00086dff 00001400 fffff1fc 00fffffc
+          0800ffff f3f800ff fff30800 08ff01a2
+          0400ff00 04e80015 fffff1f8 00fffff5
+          0c00ffff fdf8007f ffffffd0 004508ff
+          ffffc000 2cff0006 fc00ffff f5fc00cf
+          ffffffd4 0008d4ff ffffcc00 ff000e0c
+          00ff0016 f800ffff f74400ff 00610400
+          08fffffb 2000ff00 300400ff fff91000
+          ff001804 00fffff7 0400ff00 07080008
+          ffffed08 00ff000e 0c003eff ffff3400
+          ffffebf8 00fffff2 0c0008ff 00de0400
+          ff00046c 0015ffff e4f800ff fff71400
+          fffff9f0 00ffffeb 0400ffff ffd00042
+          08ffffff d0004105 ff0013f4 00fffff0
+          f00005ff 0011f800 fffff0f4 0093ffff
+          fefc00ff 00270400 ff0006e8 0008ff00
+          3f0800ff 000bd400 ff000b08 00ff000b
+          f800ff00 023400d7 08ff0002 3800ff00
+          56fc00ff fff20c00 ff00140c 004fffff
+          ff280008 74ff0000 100071ff fffe1000
+          84fffffd 0400080e  
+        </CharString>
+        <CharString name="uniE003" raw="1">
+          1c0a32ff 0954d000 ff03fbe8 0015ffff
+          dcf400ff fffa3c00 ffffb2fc 00fffffd
+          8000ffff c60400ff 00016000 08ffff85
+          0400ff00 03d000fb 54ff0001 4000ffff
+          5dfc00ff fffe1000 084cffff ff6c00ff
+          ff9c0400 ff0002a4 00ffffc6 0800ff00
+          05640008 ffffa708 00ff0005 94006dff
+          ffff3400 ffffc8ec 00fffff3 5c0008ff
+          ffbbe400 ffffef70 005dff00 014c00ff
+          ff6d2400 ff0014f8 0008ffff a71400ff
+          000c9400 ffff7ef0 00fffff7 d800ffff
+          b6dc00ff ffe97c00 08ffffc0 e000ffff
+          ed680005 ffffda1c 00ff0011 400005ff
+          ffde1800 ff000f38 00ffffe5 0800ff00
+          033000fb 17ff0000 dc0008ff ff7ffc00
+          ffffffd4 006fffff fe3000ff ffebe800
+          fffff220 0008ffff dfdc00ff ffeb3800
+          ffffd804 00ff0001 4400ffff d42400ff
+          00174800 08ffffe8 1800ff00 0e2800ff
+          ffe80800 ff000428 00ffffdd fc00ffff
+          fe380008 ffffd6fc 00fffffe 4400ffff
+          f9fc00ff fffd0c00 ffffffe4 007b08ff
+          ffffe800 7dff000a f400ffff f7ec00ff
+          0029ec00 fffff3bc 0008ff00 45e000ff
+          ffeb8c00 ff0053f0 00fffff6 7000ff00
+          081400ff 000bf400 08ff0003 0400ff00
+          03fc00ff 000a0800 ff0004f0 0094ffff
+          fef00008 93ffffff f000ff00 270800ff
+          0005c000 ff00280c 00ff0005 bc0008ff
+          003b1000 ff0008a0 00afffff ffc400ff
+          0073ec00 fffff53c 0008ff00 90ec00ff
+          fff20c00 ff000afc 00fffffe f000ff00
+          341000ff 0009a800 08ff0046 1400ff00
+          0b8800ff 00980400 ff000204 00ff0066
+          f000ffff f5540008 ff0056f4 00fffff8
+          6c00b3ff 0000bc00 ff005814 00ff000a
+          700008ff 003d0c00 ff000798 00ff0043
+          0800ff00 039000ff 001df800 fffffbcc
+          0008ff00 bfd800ff ffe8c000 b5fffffe
+          b800ff00 491800ff 000e8800 08ff005f
+          2000ff00 126000a3 ffffffd8 00ff00aa
+          e000ffff ebe00008 ff008fe4 00ffffef
+          100005ff 00481800 ff000e88 0005ff00
+          280c00ff 0007bc00 ff003c0c 00ff0006
+          9c00aeff ffffc400 08c8ff00 009c0005
+          ff00005c 00c005ff ffd8fc00 ffffff40
+          000575ff ffff2400 ffffd2f8 00fffffb
+          4c00ffff dbf800ff fffb3c00 08fffe55
+          4800ffff 93cc0015 fffff3e8 00fffff1
+          1400ffff cff000ff fff85000 ffff8cf4
+          00fffff8 c00008ff ffb1f800 fffffc84
+          00ffff8a 1c00ff00 0ec400ff ffe91c00
+          ff001228 0008ffff f11400ff 000c1800
+          ffffa5f0 00fffff7 9800ffff c8e000ff
+          ffec5c00 08ffffcb e400ffff ef5800ff
+          ff600800 ff00040c 00ffffba 2000ff00
+          13740008 ffffb224 00ff0015 84005dff
+          00004c00 ffffc6dc 00ffffec 600008ff
+          ffb9d800 ffffe774 00ffff60 fc00ffff
+          ff0c00ff ffb42800 ff001780 0008ffff
+          c02000ff 00136800 4eff0000 6800ffff
+          a9e000ff ffec9000 08ffffab e000ffff
+          ec8c00ff ff5b0800 ff000514 00ffffc3
+          2400ff00 16680008 ffffd918 00ff000e
+          400005ff ffff2000 fb1905ff 0033ec00
+          fffff3ac 0005ff00 47e400ff ffef8400
+          ff00b804 00ff0001 cc00ff00 372000ff
+          0011a400 08ff0035 1c00ff00 10a800af
+          ffffffc4 00ff005a e000ffff ed680008
+          ff0063dc 00ffffeb 5800ff00 c80800ff
+          0003b000 ff003128 00ff0017 b00008ff
+          00262000 ff0012c0 00ff0020 fc00ffff
+          fdc800ff 0052d800 ffffe774 0008ff00
+          44e000ff ffeb8c00 f747ffff ffd400ff
+          00322000 ff0013ac 0008ff00 2f2000ff
+          0011b400 ff00490c 00ff0007 8400ff00
+          19ec00ff fff3d400 08ff0049 c800ffff
+          de8400ff 0092f000 fffff70c 00ff006a
+          2c00ff00 194c0008 ff005420 00ff0013
+          7400ff00 350c00ff 0005a800 ff000bec
+          00fffff4 ec0008ff 0005f800 fffffaf4
+          00ff0025 f000ffff f5c000ff 0025f400
+          fffff9c0 0008ff00 48ec00ff fff38800
+          ff005b08 00ff0003 6800ff00 5b2000ff
+          00126800 08ff001c 0800ff00 04d000ff
+          002d0800 ff0005b4 00a5ffff ffd40008
+          bbff0000 b00005ff 0000d000 f70f05ff
+          ffec0400 ff000320 0005ffff f40400ff
+          00021400 ffffc9f4 00fffff8 5c00ffff
+          c7ec00ff fff55c00 08ffffc8 ec00ffff
+          f45c00ff ffbef400 fffff770 0075ff00
+          00240008 62ff0000 4400ffff a91400ff
+          000c9000 ffffcd18 00ff000f 580008ff
+          ffc11c00 ff001168 00ffffe1 0400ff00
+          023400ff fff4ec00 fffff314 00080e
+        </CharString>
+        <CharString name="uniE004" raw="1">
+          1c0a32ff 0725f800 ff0421cc 0015fffe
+          f6fc00ff fffda000 ffffd9fc 00fffffe
+          3800ffff e7ec00ff fff32800 08fffff0
+          f400ffff f71800ff ffedf400 fffffa1c
+          0083ff00 000c0008 7aff0000 1c00ffff
+          e4e800ff fff02800 ffffd9d0 00ffffe0
+          3c0008ff ffd6c400 ffffdb40 006fff00
+          002c00ff ffdd3c00 ff002538 0008ffff
+          e52c00ff 001c2800 ffffec0c 00ff0008
+          2000ffff 892c00ff 001cb800 08ffffb7
+          1c00ff00 12740005 fffc4404 00ff0005
+          d80005ff ffff6000 2305ff01 dc0800ff
+          00031800 05ff01a3 0400ff00 027000c9
+          fffffea0 00ff002f ec00ffff f3b40008
+          ff001ef4 00fffff7 d000ff00 39f000ff
+          fff6a400 ff0028f8 00fffffa c00008ff
+          0027f800 fffffbc4 00ff002c f000ffff
+          f5b800ff 000cf800 fffff9ec 0008ff00
+          17ec00ff fff3d800 05ff0015 1c00ff00
+          0fe00005 ff000f10 00ff000b e800ff00
+          140800ff 0004e400 a6ffffff d40008a1
+          ffffffdc 00ff001f 0800ff00 03d000ff
+          000f0400 ff0003e8 0008ff00 100800ff
+          0004e800 ff00190c 00ff0006 d800ff00
+          0f0400ff 0003e800 08ff000f 0800ff00
+          04ec00ff 00de0800 ff0003a4 00f7a1ff
+          ffff5c00 08ff01e0 0400ff00 00100005
+          ff000098 00ec05ff ff37fc00 ffffff38
+          0005fb03 ffffffac 00ffff1e fc00ffff
+          fe6000ff ff5afc00 ffffff04 0008fffc
+          ffc000ff ff35b000 15fffff4 f800ffff
+          fa1000ff fff1f000 fffff618 00fffffa
+          f800ffff fb080008 fffffaf8 00fffffb
+          0800ffff f4fc00ff fffc1000 83ff0000
+          0c000884 ff00000c 00fffff4 f800ffff
+          fb1000ff fffaf400 fffff908 0008ffff
+          e6d400ff ffe32800 ffff84f4 00fffff9
+          c000fc85 ff000108 0008fb98 ff000098
+          0005ffff ffbc0061 05ff01a5 0400ff00
+          00700005 f838ffff ff6c0005 ff002a18
+          00ff000e c00005ff 00482800 ff001990
+          00ff001c 1400ff00 0cd400ff 00192000
+          ff0013d8 0008ff00 182000ff 0013dc00
+          05fffff0 1c00ff00 11180005 fffff314
+          00ff000f 1400ffff fc0400ff 00010400
+          ffffeef0 00fffff7 1c0008ff 007e0400
+          ff00013c 0015ffff ede400ff ffed1c00
+          ff0006f0 00fffff5 f400ff00 33d800ff
+          ffe7b000 08ff0028 e000ffff ebc000ff
+          0013fc00 fffffbe0 00b9ff00 00b80008
+          ceff0000 9800ff00 331c00ff 0011b000
+          ff000728 00ff0019 f40008ff 000a3000
+          ff001cf0 00ffffee 0c00ff00 091c00ff
+          ffdde800 fffff034 0008ffff d4e000ff
+          ffec4400 33ff0000 8c00ffff d62400ff
+          00164000 08ffffd9 2000ff00 143c0086
+          ff000108 00fffff1 ec00ffff f2180008
+          ff0173fc 00fffffd b80015ff fff2ec00
+          fffff314 00ffffff e4007897 fffffff0
+          000890ff fffff800 ff000bf0 00fffff6
+          ec00ff00 08f000ff fff4f400 08ff0007
+          f000ffff f4f400ff 000ff000 fffff4e4
+          00ff0009 f800ffff fcf00008 ff000afc
+          00fffffc f000ff00 20f400ff fff6cc00
+          ff001ef0 00fffff7 d00008ff 002fec00
+          fffff1b4 00ff0031 fc00ffff feb400ff
+          013ffc00 fffffc0c 0008f75c fffffdc8
+          00f744ff 0000ec00 ff000f04 00ff0001
+          e80008ff 00160400 ff0002dc 00ff0005
+          0800ff00 03f800ff 00001c00 9d08ff00
+          002000a1 05fffe8b fc00ffff fe480005
+          fb60ffff ff3c00ff ff560400 ff00030c
+          00fffffd 0400ff00 03040008 fffffe04
+          00ff0004 0400ffff f10800ff 00041800
+          7bff0000 1800087b ff000018 00ffffe4
+          0c00ff00 072c00ff ffed1000 ff000a20
+          0008ffff ee0c00ff 00091c00 ffffed0c
+          00ff0007 1c0085ff 00000800 0886ff00
+          000800ff fff30c00 ff000814 00fffff4
+          1000ff00 09140008 ffffe620 00ff0014
+          280080ff 00011000 fffff0e8 00fffff2
+          1800080e   
+        </CharString>
+      </CharStrings>
+    </CFFFont>
+
+    <GlobalSubrs>
+      <!-- The 'index' attribute is only for humans; it is ignored when parsed. -->
+    </GlobalSubrs>
+  </CFF>
+
+  <hmtx>
+    <mtx name=".notdef" width="600" lsb="60"/>
+    <mtx name="space" width="800" lsb="0"/>
+    <mtx name="uniE000" width="2610" lsb="80"/>
+    <mtx name="uniE001" width="2610" lsb="80"/>
+    <mtx name="uniE002" width="2610" lsb="80"/>
+    <mtx name="uniE003" width="2610" lsb="79"/>
+    <mtx name="uniE004" width="2610" lsb="79"/>
+  </hmtx>
+
+</ttFont>
