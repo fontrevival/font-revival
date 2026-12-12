@@ -169,6 +169,14 @@ def validate_icon_metadata(path, m, *, source_exists=Path.is_file):
     icons = m.get("icons")
     if not isinstance(icons, list) or not icons:
         raise ValueError("Icon collections need a nonempty icons list.")
+    if type(m.get("proof_specimen_labels", False)) is not bool:
+        raise ValueError("proof_specimen_labels must be a boolean.")
+    if 'proof_sizes' in m:
+        sizes = m['proof_sizes']
+        if (not isinstance(sizes, list) or len(sizes) < 2 or
+                any(type(s) is not int or not 1 <= s <= 192 for s in sizes) or
+                sizes != sorted(set(sizes))):
+            raise ValueError("Choose two or more increasing proof sizes from 1 to 192 points.")
     ids, codes, glyphs = set(), set(), set()
     recipe = json.loads((path / "source/tracing.json").read_text())
     for icon in icons:
@@ -992,6 +1000,11 @@ def proof_image(image, settings, default_pixels):
     return ImageReader(preview)
 
 
+def specimen_label(value):
+    """Only prefix bare item numbers. Plates also carry headings and unnumbered cuts."""
+    return 'No. ' + value if value[0].isdigit() else value
+
+
 def icon_proofs(path, m, font):
     recipe = json.loads((path / "source/tracing.json").read_text())
     file = path / "fonts" / f'{m["postscript_name"]}.ttf'
@@ -1051,7 +1064,9 @@ def icon_proofs(path, m, font):
         if gray is not None:
             gray = gray.crop(gray.getbbox())
         c.setFont("Helvetica", 18)
-        title = f'{icon["name"]} / No. {icon["specimen_number"]}'
+        number = icon['specimen_number']
+        identifier = specimen_label(number) if m.get('proof_specimen_labels') else 'No. ' + number
+        title = f'{icon["name"]} / {identifier}'
         if icon['printed_page'] is None:
             fit_pdf(c, title, "Helvetica", 18, 36, 553, 770)
         else:
@@ -1084,6 +1099,8 @@ def icon_proofs(path, m, font):
                               "Three distinct ink tones interpret the engraving; the solid version remains available. Proportions are retained."))
         c.drawString(36, 83, "Paper, specimen number and price are excluded. See source/METHOD.md for measured cleanup settings.")
         c.showPage()
+        proof_gap = m.get('proof_size_gap', 22)
+        proof_sizes = m.get('proof_sizes', (16, 24, 32, 48, 64, 96, 192))
         if gray is not None:
             size_title = icon["name"] + " / Three-tone at different sizes"
             c.setFont("Helvetica", 18)
@@ -1093,11 +1110,11 @@ def icon_proofs(path, m, font):
                 c.drawString(36, 553, size_title)
             x = 36
             tonal_reader = proof_image(full_gray, m.get('proof_tone_image', {}), 448)
-            for size in (16, 24, 32, 48, 64, 96, 192):
+            for size in proof_sizes:
                 width = size * full_gray.width / full_gray.height
                 c.drawImage(tonal_reader, x, 305, width, size, mask="auto")
                 c.setFont("Helvetica", 9); c.drawString(x, 282, f"{size} pt")
-                x += width + 22
+                x += width + proof_gap
             c.setFont("Helvetica", 11)
             c.drawString(36, 180, "Sizes use the font em box. Original proportions. Raster shown in this PDF; download SVG for vector artwork.")
             c.drawString(36, 158, "The standard icon font and solid SVG remain monochrome. No additional shading has been invented.")
@@ -1109,11 +1126,11 @@ def icon_proofs(path, m, font):
         else:
             c.drawString(36, 553, size_title)
         x = 36
-        for size in (16, 24, 32, 48, 64, 96, 192):
+        for size in proof_sizes:
             c.setFont("Helvetica", 9); c.drawString(x, 282, f"{size} pt")
             draw_icon(x, 305, size)
             x += (font['hmtx'][icon['glyph']][0] * size / font['head'].unitsPerEm
-                  if vector_font is not None else pdfmetrics.stringWidth(ch, name, size)) + 22
+                  if vector_font is not None else pdfmetrics.stringWidth(ch, name, size)) + proof_gap
         c.setFont("Helvetica", 18); c.drawString(36, 215, "Illustrated detail")
         draw_icon(220, 210, 48)
         c.setFont("Helvetica", 12)
@@ -1135,7 +1152,7 @@ def icon_proofs(path, m, font):
             source_label = ImageFont.load_default(size=14)
             draw.text((40, 52), icon['source_label'], font=source_label, fill=INK)
         else:
-            draw.text((40, 24), f'{icon["name"]} / No. {icon["specimen_number"]} / {m["year"]}', font=label, fill=INK)
+            draw.text((40, 24), f'{icon["name"]} / {identifier} / {m["year"]}', font=label, fill=INK)
         draw.text((40, 76), "Historical scan", font=label, fill=ACCENT)
         mono_x = 1160 if gray is not None else 650
         draw.text((mono_x, 76), "Monochrome vector", font=label, fill=ACCENT)
@@ -1489,7 +1506,10 @@ def verify_reusable_icon_artwork(path, m):
     previous = next((entry for entry in plates if entry['id'] == m['id']), {})
     baseline = {key: value for key, value in previous.items()
                 if key not in ('version', 'characters', 'glyphs', 'web_bundle_parts')}
-    if baseline != {key: value for key, value in m.items() if key != 'version'}:
+    # A gallery may expand a foundry name. Its credit fingerprint still has
+    # to match the exact unexpanded wording used for the artwork and proofs.
+    current = gallery_credits(m) if 'credit_sha256' in baseline else m
+    if baseline != {key: value for key, value in current.items() if key != 'version'}:
         raise ValueError('Artwork metadata changed; run a full build before reusing artwork.')
     expected = dict(line.split('  ', 1)[::-1] for line in (path / 'SHA256SUMS.txt').read_text().splitlines())
     def artwork_input_or_output(name):
@@ -1711,12 +1731,50 @@ def text_source_coverage(metadata):
     return f'<details class="type-source-coverage"><summary>Historical source coverage</summary><dl>{rows}</dl></details>'
 
 
+def gallery_credits(m):
+    """Expand older credits for readers without editing source identifiers or URLs."""
+    fields = {'foundry', 'observed', 'notes', 'character_set_notes', 'source_label',
+              'source_location', 'title', 'rights'}
+
+    def expand(item):
+        result = item.copy()
+        for key, value in item.items():
+            if key in fields and isinstance(value, str) and 'ATF' in value:
+                text = re.sub(r'(?<![\w/-])ATF(?![\w/-])', 'American Type Founders Company', value)
+                result[key] = text
+            elif key in ('icons', 'sources') and isinstance(value, list):
+                result[key] = [expand(entry) for entry in value]
+            elif key in ('catalogue_location', 'revival') and isinstance(value, dict):
+                result[key] = expand(value)
+        return result
+
+    display = expand(m)
+    if display == m:
+        return m
+    if m.get('kind') == 'icons':
+        # Version increments alone can reuse the original artwork.
+        original = {k: v for k, v in m.items() if k != 'version'}
+        raw = json.dumps(original, sort_keys=True, ensure_ascii=False).encode()
+        display['credit_sha256'] = hashlib.sha256(raw).hexdigest()
+    return display
+
+
+def gallery_title_style(m, profile, cmap):
+    """Avoid mixing ornamental capitals with fallback letters in a family name."""
+    if "gallery_title" in profile:
+        return profile["gallery_title"]
+    if m.get("character_style") == "capitals-only" and any(
+            c.isalpha() and ord(c) not in cmap for c in m["name"]):
+        return "neutral"
+    return None
+
+
 def iter_catalog_outputs(*, source_exists=Path.is_file):
     """Render the catalog one output at a time without modifying the collection."""
     entries, icon_collections = [], []
     cards, styles = [], []
     for path in families():
-        m = metadata(path, source_exists=source_exists)
+        m = gallery_credits(metadata(path, source_exists=source_exists))
         with TTFont(path / "fonts" / f'{m["postscript_name"]}.otf') as font:
             m = m | {"characters": len(font.getBestCmap()), "glyphs": len(font.getGlyphOrder())}
             if m.get("kind") == "icons":
@@ -1724,6 +1782,8 @@ def iter_catalog_outputs(*, source_exists=Path.is_file):
                     m = m | {'web_bundle_parts': json.loads((path / 'downloads/bundles.json').read_text())['parts']}
                 icon_collections.append((m, m["icons"]))
                 continue
+            profile = proof_profile(path)
+            title_style = gallery_title_style(m, profile, font.getBestCmap())
         entries.append(m)
         e = {key: html.escape(str(value), quote=True) for key, value in m.items() if isinstance(value, (str, int))}
         base = f'collection/{m["id"]}'
@@ -1732,8 +1792,6 @@ def iter_catalog_outputs(*, source_exists=Path.is_file):
                          for folder, ext in [("fonts", "otf"), ("fonts", "ttf"), ("web", "woff2")])
         heading = e["name"]
         heading_face = f"'{m['id']}',serif"
-        profile = proof_profile(path)
-        title_style = profile.get("gallery_title")
         sample_direction = ' dir="auto"' if profile.get("specimen_direction") == "rtl" else ""
         if title_style == "neutral":
             heading_face = "Arial,Helvetica,sans-serif"
@@ -1918,7 +1976,7 @@ def icon_detail(m, r, sections, foundry=None):
                             f'<a href="{plate}">{html.escape(m["name"])}</a>')
         foundry_downloads = f'  <div class="foundry-links foundry-downloads">{foundry_download_links(foundry)}</div>\n'
     return f'''<article class="icon-card" id="{r['id']}">
-  <p class="card-meta icon-location">{collection_links}<span>No. {html.escape(r['specimen_number'])}</span></p>
+  <p class="card-meta icon-location">{collection_links}<span>{html.escape(specimen_label(r['specimen_number']))}</span></p>
   <h1>{title}</h1>
   <ul class="tags" aria-label="Themes and search terms">{tags}</ul>
   <div class="section-links">{section_links}</div>
@@ -2418,22 +2476,24 @@ def comparison(args):
     path = family_dir(args.id)
     m = metadata(path)
     after = path / "fonts" / f'{m["postscript_name"]}.ttf'
-    for file in (Path(args.before), after):
+    samples = (("Before", Path(args.before), getattr(args, "before_text", None) or args.text),
+               ("After", after, args.text))
+    for _, file, sample in samples:
         with TTFont(file) as font:
-            if any(ord(ch) not in font.getBestCmap() for ch in args.text):
+            if any(ord(ch) not in font.getBestCmap() for ch in sample):
                 raise ValueError(f"Comparison text contains characters absent from {file}.")
     output = Path(args.output)
     output.parent.mkdir(parents=True, exist_ok=True)
     c = canvas.Canvas(str(output), pagesize=(842, 595), invariant=1)
     c.setTitle(m["name"] + " | Revision comparison")
     c.setAuthor(COPYRIGHT_HOLDER)
-    for index, (label, file) in enumerate((("Before", args.before), ("After", after))):
+    for index, (label, file, sample) in enumerate(samples):
         name = f"comparison-{index}-{digest(Path(file))[:12]}"
         register_pdf_font(name, file)
         top = 550 - index * 280
         c.setFont("Helvetica", 11); c.drawString(40, top, m["name"] + " / " + label)
         for size, offset in [(84, 112), (36, 183), (20, 226)]:
-            fit_pdf(c, args.text, name, size, 40, top - offset, 762)
+            fit_pdf(c, sample, name, size, 40, top - offset, 762)
     c.save()
     print(f"Wrote {output}")
 
@@ -2477,6 +2537,7 @@ def main():
     sub.add_argument("id"); sub.add_argument("character")
     sub = commands.add_parser("compare", help="Make a before/after PDF for a font revision")
     sub.add_argument("id"); sub.add_argument("--before", required=True); sub.add_argument("--text", required=True)
+    sub.add_argument("--before-text", help="Use a separate sample for an earlier revision missing a new character")
     sub.add_argument("--output", default="workspace/comparison.pdf")
     args = parser.parse_args()
     try:

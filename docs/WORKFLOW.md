@@ -85,6 +85,11 @@ python scripts/fontrevival.py compare nero-1888 --before workspace/nero-before.t
 python scripts/fontrevival.py build nero-1888
 ```
 
+When adding a character, use `--before-text` to supply a sample the earlier font
+can display. For example, use `--before-text "GORDON GOTCH"` with
+`--text "GORDON & GOTCH"` to show the addition of an ampersand. Each line is
+checked against the character map of the font that will display it.
+
 The final build includes the review PDF in the checksums. Use a meaningful filename
 and keep review proofs that explain design decisions. Git preserves previous masters
 and releases; a revision should be a focused commit.

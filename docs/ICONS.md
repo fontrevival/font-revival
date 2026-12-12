@@ -221,6 +221,64 @@ Individual revisions use `source/glyphs/<glyph-name>.json`, exactly as typefaces
 do. Both font and SVG outputs are derived after those overrides are applied.
 Generated SVGs, manifests and CSS are not separate editable masters.
 
+For pale foil stamped on a dark binding, set `light_on_dark` to `true`
+on the tracing entry. The crop uses the original scan coordinates. Contrast
+measurements and thresholds then treat the light marks as ink. The historical
+comparison retains the colours of the source.
+
+If an engraved rectangular frame is skewed by capture, measure the straight
+sides on the upright crop. Record their intersections in `frame_corners`
+starting at the upper left and continuing clockwise. Coordinates are local
+to the crop after any quarter turn. The same transformation applies to all
+ink bands. Leave enough paper around the frame for its edges to survive
+the adjustment. A building drawn in perspective can retain sloping lines
+inside its rectangular frame.
+
+For a continuous border, measure one complete repeat along the printed
+strip. Set `clip_to_frame` to `true` when the four corners delimit the
+chosen interval. This samples only that interval, rounding the mean length
+of the opposing sides to native pixels. Check the join against the next
+impression. Keep the default margins for a freestanding frame.
+
+When the same type occurs twice within an engraving, an intact impression
+can supply a damaged stroke. Each `repeat_ink` entry gives
+`[left, top, right, bottom, x, y]` in pixels of the rotated crop. The
+source box excludes its right and bottom edges. Its upper left moves to
+`(x, y)` at the original scale. Each transfer keeps the darker sample,
+reads from the unaltered crop and precedes erasure. Record the matching
+impressions and the limits of the repair in the family method.
+
+For a broken straight rule, an optional `rule_joins` entry
+in the tracing recipe lists `[x0, y0, x1, y1, width]` segments in native
+pixels after crop rotation and erasure. By default both ends must land on
+surviving black ink before any joins are applied. On a grayscale scan,
+`rule_join_tone` can specify the measured gray level of a hairline from
+0 through 254. Both ends must be at least that dark. The join preserves
+darker pixels along its course and appears only in masks that include its
+gray level. If a mitre has dropped out, the form
+`[x0, y0, x_intersection, y_intersection, x1, y1, width]` allows one corner
+where the two surviving straight runs would meet. The intersection must be
+inside the crop. Record the evidence for the alignment, any inferred corner
+and the stroke width in the plate's method notes. The reference scan stays
+unchanged.
+
+For a long hairline whose contrast varies along the scan, measure the
+inclination and the stroke width at half the contrast with the paper.
+Use `frame_corners` to level the crop. In that aligned crop, `straight_rules`
+can list `[left, top, right, bottom, margin]` in native pixels. Right and
+bottom are exclusive. Select only the plain lengths of the rule. Leave the
+engraving and any deliberate gaps outside the rectangles. Each margin above
+and below the rule must contain only paper. In each successive group of up
+to 32 columns, at least half must show a stroke six gray levels darker than
+the paper on both sides. The tracing step clears those margins and sets the
+measured band to black. Use separate bands for separate runs. This option
+is for monochrome crops without repeated ink or added joins.
+
+For wide icons, set `proof_size_gap` in `font.json` to the number of points
+between examples on each size page of the specimen PDF. The default is 22.
+Check that the largest example fits on the page and adjacent size labels
+remain easy to read. This setting leaves the font advances unchanged.
+
 For multi-tone artwork, unencoded `.primary`, `.secondary` and optional `.tertiary`
 glyphs in the same master hold the separate regions. `font.json` stores ordered
 `multitone_layers`, roles and default opacity. The preparation recipe records
@@ -362,6 +420,16 @@ with `compare --text` using the actual Private Use character. Rebuild afterwards
 so the proof enters the checksums. Review each icon at several sizes, beside
 ordinary text, in the SVG and font browser renderings, and against its source.
 Run the shared checks and commit sources and regenerated outputs together.
+
+For unusually wide engravings, check the last example on both size pages.
+In `font.json`, `proof_size_gap` sets the gap between examples in points.
+`proof_sizes` accepts an increasing list of point sizes up to 192, such as
+`[16, 24, 32, 48, 64, 192]`. Both settings apply only to the PDF proofs.
+
+Set `proof_specimen_labels` to `true` for plates containing descriptive headings,
+series labels or unnumbered pieces. The gallery and these proofs add “No.” only
+when the identifier starts with a digit. Older plates without this flag keep
+their original proof captions on rebuild.
 
 The checks validate manifest coverage, nonempty outlines, embedding and dual-license
 metadata, clipping, spacing across all font formats, reviewed sizing limits,

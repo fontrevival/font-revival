@@ -58,6 +58,83 @@ def components(mask, value):
     return result
 
 
+def rectify_frame(crop, corners, *, clip=False):
+    """Square a measured printed rule in native crop coordinates, preserving scale."""
+    if (not isinstance(corners, (tuple, list)) or len(corners) != 4 or
+            any(not isinstance(p, (tuple, list)) or len(p) != 2 or
+                any(type(v) not in (int, float) or not math.isfinite(v) or
+                    not 0 <= v <= bound for v, bound in zip(p, crop.size))
+                for p in corners)):
+        raise ValueError('Frame corners must be four finite points inside the crop.')
+    # Clockwise in image coordinates. Each adjacent pair of edges must turn
+    # the same way, so a malformed quadrilateral cannot fold a drawing over.
+    tl, tr, br, bl = corners
+    points = [tl, tr, br, bl, tl, tr]
+    if (max(tl[0], bl[0]) >= min(tr[0], br[0]) or
+            max(tl[1], tr[1]) >= min(bl[1], br[1]) or
+            any((x1-x0)*(y2-y1) <= (y1-y0)*(x2-x1)
+                for (x0, y0), (x1, y1), (x2, y2) in zip(points, points[1:], points[2:]))):
+        raise ValueError('Expected convex frame corners from top left clockwise.')
+    width = (math.dist(tl, tr) + math.dist(bl, br)) / 2
+    height = (math.dist(tl, bl) + math.dist(tr, br)) / 2
+    if not 1 <= width <= crop.width or not 1 <= height <= crop.height:
+        raise ValueError('The measured frame must fit the crop at native scale.')
+
+    if clip:
+        # The two ends of a measured repeat can run through continuous
+        # ink. Sample that interval once, without the adjacent impressions.
+        quad = tuple(value for point in (tl, bl, br, tr) for value in point)
+        return crop.transform((round(width), round(height)), Image.Transform.QUAD, quad,
+                              resample=Image.Resampling.BICUBIC, fillcolor=255)
+
+    # Extend the bilinear map to the existing margins so no edge of the
+    # printed frame becomes a crop boundary. All masks use the same map.
+    def sample(x, y):
+        u = (x - crop.width / 2) / width + .5
+        v = (y - crop.height / 2) / height + .5
+        return tuple((1-v)*((1-u)*tl[k] + u*tr[k]) +
+                     v*((1-u)*bl[k] + u*br[k]) for k in (0, 1))
+
+    quad = (sample(0, 0) + sample(0, crop.height) +
+            sample(crop.width, crop.height) + sample(crop.width, 0))
+    return crop.transform(crop.size, Image.Transform.QUAD, quad,
+                          resample=Image.Resampling.BICUBIC, fillcolor=255)
+
+
+def straighten_rules(crop, spans):
+    """Set the measured width of horizontal runs after leveling the scan."""
+    samples = crop.load()
+    bands = []
+    for span in spans:
+        if (not isinstance(span, (list, tuple)) or len(span) != 5 or
+                not all(type(n) is int for n in span)):
+            raise ValueError('A straight rule needs a rectangle and a sample margin.')
+        x, y, right, bottom, margin = span
+        if not (0 <= x < right <= crop.width and margin > 0 and
+                0 <= y-margin < y < bottom < bottom+margin <= crop.height):
+            raise ValueError('The rule and both sample margins must fit the aligned crop.')
+        if any(x < r and right > l and y-margin < b and bottom+margin > t
+               for l, t, r, b in bands):
+            raise ValueError('Straight rule sample bands must be disjoint.')
+        bands.append((x, y-margin, right, bottom+margin))
+        # Read every run before drawing. A blank interval or another rule
+        # crossing the band cannot supply evidence for this horizontal run.
+        for start in range(x, right, 32):
+            stop = min(start+32, right)
+            hits = 0
+            for col in range(start, stop):
+                paper = min(samples[col, y-margin], samples[col, bottom+margin-1])
+                ink = min(samples[col, row] for row in range(y, bottom))
+                hits += paper - ink >= 6
+            if hits * 2 < stop - start:
+                raise ValueError('Straight rule lacks a visible run in the measured band.')
+    result = crop.copy()
+    for band, (x, y, right, bottom, _) in zip(bands, spans):
+        result.paste(255, band)
+        result.paste(0, (x, y, right, bottom))
+    return result
+
+
 def clean_crop(image, entry):
     crop = image.crop(entry['box']).convert('L')
     rotation = entry.get('rotation', 0)
@@ -65,6 +142,9 @@ def clean_crop(image, entry):
         raise ValueError('Crop rotation must be a counterclockwise quarter turn.')
     if rotation:
         crop = crop.rotate(rotation, expand=True)
+    # A stamped cloth binding can show pale foil against dark fabric.
+    if entry.get('light_on_dark'):
+        crop = ImageOps.invert(crop)
     # Optional illumination correction for weak impressions on uneven paper.
     # Estimate the paper locally without adding or closing engraved strokes.
     radius = entry.get('paper_normalization_radius', 0)
@@ -74,9 +154,57 @@ def clean_crop(image, entry):
         crop = Image.frombytes('L', crop.size, bytes(
             min(255, round(value * 255 / max(background, 1)))
             for value, background in zip(crop.tobytes(), paper.tobytes())))
+    # A second strike in the same setting can supply part of a damaged letter.
+    # Read all donors from the unmodified impression, at the native scale.
+    repeats = entry.get('repeat_ink', [])
+    if repeats:
+        original = crop.copy()
+        for region in repeats:
+            if len(region) != 6 or not all(type(n) is int for n in region):
+                raise ValueError('Repeat ink needs a source box and target origin in crop pixels.')
+            l, t, r, b, x, y = region
+            if not (0 <= l < r <= crop.width and 0 <= t < b <= crop.height and
+                    0 <= x <= crop.width - (r-l) and 0 <= y <= crop.height - (b-t)):
+                raise ValueError('Repeat ink source and target must fit the rotated crop.')
+            donor = original.crop((l, t, r, b))
+            target = (x, y, x+r-l, y+b-t)
+            crop.paste(ImageChops.darker(crop.crop(target), donor), target)
     draw = ImageDraw.Draw(crop)
     for rectangle in entry.get('erase', []):
         draw.rectangle(rectangle, fill=255)
+    # A broken brass rule can have a measurable gap between two inked ends.
+    # Check every anchor on the original crop before adding any joins.
+    joins = entry.get('rule_joins', [])
+    tone = entry.get('rule_join_tone', 0)
+    if type(tone) is not int or not 0 <= tone < 255:
+        raise ValueError('A rule join tone must be an integer from 0 through 254.')
+    for join in joins:
+        if len(join) not in (5, 7) or not all(type(n) is int for n in join) or join[-1] <= 0:
+            raise ValueError('Rule joins need two endpoints, an optional corner and a positive width.')
+        if len(join) == 7 and not (0 <= join[2] < crop.width and 0 <= join[3] < crop.height):
+            raise ValueError('The intersection of two rules must be within the crop.')
+        for x, y in (join[:2], join[-3:-1]):
+            if not (0 <= x < crop.width and 0 <= y < crop.height) or crop.getpixel((x, y)) > tone:
+                ink = f'ink at least as dark as {tone}' if tone else 'black ink'
+                raise ValueError(f'Rule join endpoint {(x, y)} must land on surviving {ink}.')
+    if joins and tone:
+        overlay = Image.new('L', crop.size, 255)
+        draw = ImageDraw.Draw(overlay)
+    for join in joins:
+        draw.line(join[:-1], fill=tone, width=join[-1], joint='curve')
+    if joins and tone:
+        crop = ImageChops.darker(crop, overlay)
+    clip = entry.get('clip_to_frame', False)
+    if type(clip) is not bool or (clip and 'frame_corners' not in entry):
+        raise ValueError('clip_to_frame requires a boolean and a measured frame.')
+    if 'frame_corners' in entry:
+        crop = rectify_frame(crop, entry['frame_corners'], clip=clip)
+    if 'straight_rules' in entry:
+        spans = entry['straight_rules']
+        if (not isinstance(spans, list) or not spans or joins or repeats or
+                entry.get('multitone') or 'frame_corners' not in entry):
+            raise ValueError('Straight rules need an aligned monochrome crop without added ink.')
+        crop = straighten_rules(crop, spans)
     crop = ImageOps.expand(crop, border=4, fill=255)
     crop = crop.filter(ImageFilter.GaussianBlur(entry.get('blur', 0.55)))
     mask = crop.point(lambda p: 0 if p < entry.get('threshold', 135) else 255)
@@ -149,6 +277,10 @@ def monochrome_image(image, entry):
     if not adaptive and not regions:
         return image
     crop = image.crop(entry['box']).convert('L')
+    # Measure contrast in ink space. Preserve the native polarity for
+    # clean_crop, which also processes the unadjusted frame and tone bands.
+    if entry.get('light_on_dark'):
+        crop = ImageOps.invert(crop)
     original = crop
     threshold = entry.get('threshold', 135)
     if adaptive:
@@ -174,6 +306,8 @@ def monochrome_image(image, entry):
         adjusted = original.point(lambda value: round(value * threshold / region['threshold']))
         crop.paste(adjusted, (0, 0), mask)
     result = image.convert('L').copy()
+    if entry.get('light_on_dark'):
+        crop = ImageOps.invert(crop)
     result.paste(crop, entry['box'])
     return result
 

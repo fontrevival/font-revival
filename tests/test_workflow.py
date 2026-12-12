@@ -5,6 +5,7 @@ import importlib.util
 import io
 import json
 import shutil
+import sys
 import tempfile
 import unittest
 import zipfile
@@ -18,6 +19,7 @@ from fontTools.ttLib import TTFont
 from PIL import Image
 
 REPO = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(REPO / "scripts"))
 spec = importlib.util.spec_from_file_location("fontrevival", REPO / "scripts/fontrevival.py")
 revival = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(revival)
@@ -188,6 +190,15 @@ class WorkflowTests(unittest.TestCase):
         revival.write_json(self.family / 'font.json', original | {'character_set': ' ABC'})
         with self.assertRaisesRegex(ValueError, 'character_set_notes'):
             revival.metadata(self.family)
+
+    def test_capitals_only_gallery_heading_respects_coverage_and_explicit_title_style(self):
+        face = dict(name="Scroll Initials", character_style="capitals-only")
+        capitals = set(range(ord("A"), ord("Z") + 1))
+        self.assertEqual(revival.gallery_title_style(face, {}, capitals), "neutral")
+        self.assertEqual(revival.gallery_title_style(face, {"gallery_title": "capitals"}, capitals),
+                         "capitals")
+        self.assertIsNone(revival.gallery_title_style(face, {}, set(range(128))))
+        self.assertIsNone(revival.gallery_title_style({"name": "Roman"}, {}, capitals))
 
     def test_capitals_without_lowercase_aliases_keep_full_specimen_title(self):
         from fontTools import subset
@@ -364,6 +375,25 @@ class WorkflowTests(unittest.TestCase):
                                      text="j ij ji", output=second_proof))
         for font in (second_before, after):
             self.assertIn(revival.digest(font)[:12].encode(), second_proof.read_bytes())
+
+    def test_comparison_checks_each_sample_against_its_own_character_map(self):
+        before = self.root / "before.ttf"
+        with TTFont(self.family / "fonts/Johnson1892-Regular.ttf") as font:
+            for subtable in font["cmap"].tables:
+                if subtable.isUnicode():
+                    subtable.cmap.pop(ord("j"), None)
+            font.save(before)
+        args = Namespace(id="johnson-1892", before=before, text="ij",
+                         output=self.root / "new-letter.pdf")
+        with self.assertRaisesRegex(ValueError, "absent from .*before.ttf"):
+            revival.comparison(args)
+        args.before_text = "i"
+        with patch.object(revival, "fit_pdf", wraps=revival.fit_pdf) as fit:
+            revival.comparison(args)
+        self.assertEqual([call.args[1] for call in fit.call_args_list], ["i"] * 3 + ["ij"] * 3)
+        args.text = "\U0010ffff"
+        with self.assertRaisesRegex(ValueError, "absent from .*Johnson1892-Regular.ttf"):
+            revival.comparison(args)
 
     def test_reference_path_cannot_escape_family(self):
         m = json.loads((self.family / "font.json").read_text())

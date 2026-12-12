@@ -23,6 +23,179 @@ import trace_specimen as tracing
 
 
 class TracingTests(unittest.TestCase):
+    def test_pale_foil_retains_contrast_after_turn_and_erasure(self):
+        image = Image.new('L', (42, 38), 37)
+        draw = ImageDraw.Draw(image)
+        draw.rectangle((12, 9, 18, 18), fill=211)
+        draw.rectangle((22, 7, 25, 22), fill=138)
+        before = image.tobytes()
+        normal = image.point(lambda p: 255 - p)
+        entry = dict(box=[6, 3, 32, 25], rotation=90, blur=0, threshold=145,
+                     component_min_area=4, erase=[[10, 8, 12, 14]])
+        for settings in ({}, {'monochrome_threshold_regions': [
+                dict(threshold=90, points_fraction=[[0.5, 0], [1, 0], [1, 1], [0.5, 1]])]},
+                {'monochrome_adaptive_threshold':
+                    dict(radius=3, offset=4, minimum=98, maximum=170)}):
+            pos = entry | settings
+            neg = pos | {'light_on_dark': True}
+            expected = tracing.clean_crop(tracing.monochrome_image(normal, pos), pos)
+            actual = tracing.clean_crop(tracing.monochrome_image(image, neg), neg)
+            self.assertEqual(actual.tobytes(), expected.tobytes())
+            self.assertEqual((0, 255), actual.getextrema())
+        self.assertEqual(image.tobytes(), before)
+
+    def test_square_frame_with_measured_corners_after_clearing_type(self):
+        page = Image.new('L', (160, 100), 255)
+        corners = [(19, 8), (143, 15), (138, 89), (15, 92)]
+        pen = ImageDraw.Draw(page)
+        pen.line(corners + [corners[0]], fill=30, width=3)
+        pen.rectangle((45, 35, 56, 43), fill=0)
+        pen.rectangle((79, 47, 85, 53), fill=160)
+        initial = page.tobytes()
+        entry = dict(box=[0, 0, *page.size], frame_corners=corners, blur=0,
+                     fill_holes=0, erase=[[44, 34, 57, 44]], component_min_area=3)
+        for tone in (100, 190):
+            result = tracing.clean_crop(page, entry | {'threshold': tone})
+            self.assertEqual((168, 108), result.size)
+            for x in (32, 79, 132):
+                for y in (14, 94):
+                    self.assertEqual(0, result.getpixel((x + 4, y)))
+            for y in (25, 55, 76):
+                for x in (22, 146):
+                    self.assertEqual(0, result.getpixel((x, y + 4)))
+            self.assertEqual((255, 255), result.crop((39, 27, 70, 52)).getextrema())
+            self.assertEqual(255 if tone < 160 else 0, result.getpixel((86, 53)))
+        self.assertEqual(initial, page.tobytes())
+
+    def test_repeat_clips_only_the_measured_interval_after_the_page_turn(self):
+        strip = Image.new('L', (80, 40), 255)
+        draw = ImageDraw.Draw(strip)
+        draw.line((0, 5, 79, 13), fill=0, width=4)
+        draw.rectangle((9, 16, 14, 20), fill=0)
+        draw.rectangle((49, 20, 54, 24), fill=0)
+        draw.rectangle((60, 21, 70, 27), fill=0)
+        page = strip.transpose(Image.Transpose.ROTATE_270)
+        entry = dict(box=[0, 0, *page.size], rotation=90, clip_to_frame=True,
+                     frame_corners=[[17, 3], [57, 7], [57, 31], [17, 27]],
+                     component_min_area=2, fill_holes=0, blur=0)
+        tile = tracing.clean_crop(page, entry)
+        self.assertEqual((48, 32), tile.size)
+        for x in (4, 13, 43):
+            self.assertEqual(0, tile.getpixel((x, 8)))
+            self.assertEqual(255, tile.getpixel((x, 19)))
+        self.assertEqual(0, tile.getpixel((38, 19)))
+        for bad in ('true', 1, None):
+            with self.subTest(bad=bad), self.assertRaises(ValueError):
+                tracing.clean_crop(page, entry | {'clip_to_frame': bad})
+        del entry['frame_corners']
+        with self.assertRaises(ValueError):
+            tracing.clean_crop(page, entry)
+
+    def test_invalid_frame_measurements(self):
+        page = Image.new('L', (20, 20), 255)
+        for corners in ([], [[0, 0], [5, 4], [20, 9], [2, 7]],
+                        [[1, 2], [14, 2], [2, 15], [14, 15]],
+                        [[1, 1], [21, 1], [19, 19], [1, 19]],
+                        [[0, 0], [19, 0], [19, float('nan')], [0, 19]]):
+            with self.subTest(corners=corners), self.assertRaises(ValueError):
+                tracing.rectify_frame(page, corners)
+
+    def test_repeat_ink_uses_native_samples_before_erasure_without_chaining(self):
+        page = Image.new('L', (18, 9), 255)
+        page.putpixel((3, 3), 110)
+        page.putpixel((8, 3), 15)
+        original = page.tobytes()
+        entry = dict(box=[1, 1, 17, 8], blur=0, fill_holes=0, component_min_area=1,
+                     repeat_ink=[[2, 2, 4, 3, 6, 2], [6, 2, 8, 3, 10, 2]],
+                     erase=[[2, 2, 3, 2]])
+        light = tracing.clean_crop(page, entry | {'threshold': 120})
+        dark = tracing.clean_crop(page, entry | {'threshold': 50})
+        self.assertEqual([255, 0, 0, 255, 0], [light.getpixel((x+4, 6)) for x in (2, 6, 7, 10, 11)])
+        self.assertEqual([255, 255, 0, 255, 0], [dark.getpixel((x+4, 6)) for x in (2, 6, 7, 10, 11)])
+        self.assertEqual(page.tobytes(), original)
+        for bad in ([2, 2, 2, 3, 4, 2], [0, 0, 2, 3, 15, 2], [1, 1, 2, 3, -1, 0],
+                    [0, 0, 1, 8, 0, 0], [1, 1, 2, 2, 4], [1, 1, 2, 2, True, 2]):
+            with self.subTest(bad=bad), self.assertRaises(ValueError):
+                tracing.clean_crop(page, entry | {'repeat_ink': [bad]})
+
+    def test_straight_rules_measure_the_leveled_unmodified_scan(self):
+        page = Image.new('L', (95, 19), 212)
+        draw = ImageDraw.Draw(page)
+        draw.line((4, 9, 90, 9), fill=195)
+        draw.line((4, 10, 26, 10), fill=190)
+        draw.rectangle((41, 3, 51, 14), fill=0)
+        original = page.tobytes()
+        entry = dict(box=[0, 0, 95, 19], blur=0, fill_holes=0, threshold=140,
+                     component_min_area=1, frame_corners=[[4, 3], [91, 3], [91, 16], [4, 16]],
+                     straight_rules=[[4, 8, 41, 11, 4], [52, 8, 91, 11, 4]])
+        result = tracing.clean_crop(page, entry)
+        self.assertEqual(76 * 3 + 11 * 12, result.histogram()[0])
+        self.assertEqual(page.tobytes(), original)
+        # An ordinary threshold cannot distinguish this hairline.
+        plain = {k: v for k, v in entry.items() if k != 'straight_rules'}
+        self.assertEqual(11 * 12, tracing.clean_crop(page, plain).histogram()[0])
+        for span in ([1, 3, 8, 5, 2], [4, 8, 41, 11, 3], [1, 8, 40, 11, 0],
+                     [-1, 8, 25, 11, 3], [1, 8, 96, 11, 3], [1, 8, 15, 8, 2],
+                     [1, 8, 10, 11, True], [1, 9], '12345', None):
+            with self.subTest(span=span), self.assertRaises(ValueError):
+                tracing.clean_crop(page, entry | {'straight_rules': entry['straight_rules'] + [span]})
+        for change in (dict(straight_rules=None), dict(straight_rules=[]),
+                       dict(erase=[[4, 9, 36, 10]]), dict(rule_joins=[[43, 8, 43, 12, 1]])):
+            with self.subTest(change=change), self.assertRaises(ValueError):
+                tracing.clean_crop(page, entry | change)
+        del entry['frame_corners']
+        with self.assertRaises(ValueError):
+            tracing.clean_crop(page, entry)
+
+    def test_rule_joins_use_ink_after_rotation_and_erasure_without_chaining(self):
+        page = Image.new('L', (30, 30), 255)
+        draw = ImageDraw.Draw(page)
+        draw.line((5, 12, 10, 12), fill=0)
+        draw.line((14, 12, 19, 12), fill=0)
+        original = page.tobytes()
+        entry = {'box': [5, 5, 20, 20], 'rotation': 90, 'blur': 0, 'fill_holes': 0,
+                 'component_min_area': 1, 'rule_joins': [[7, 5, 7, 9, 1]]}
+        result = tracing.clean_crop(page, entry)
+        self.assertEqual(15, result.histogram()[0])
+        self.assertEqual(original, page.tobytes())
+        with self.assertRaisesRegex(ValueError, 'surviving black ink'):
+            tracing.clean_crop(page, entry | {'erase': [[7, 5, 7, 5]]})
+        for bad in ([7, 7, 7, 9, 1], [7, -1, 7, 9, 1], [7, 5, 7, 9, 0], [7, 5, 9, 1]):
+            with self.subTest(join=bad), self.assertRaises(ValueError):
+                tracing.clean_crop(page, entry | {'rule_joins': entry['rule_joins'] + [bad]})
+
+    def test_gray_rule_joins_preserve_darker_ink_and_only_fill_the_measured_tone(self):
+        page = Image.new('L', (19, 9), 255)
+        draw = ImageDraw.Draw(page)
+        draw.line((1, 4, 5, 4), fill=110)
+        draw.line((13, 4, 17, 4), fill=135)
+        draw.line((9, 2, 9, 6), fill=0)
+        entry = dict(box=[0, 0, 19, 9], blur=0, fill_holes=0, component_min_area=1,
+                     rule_joins=[[5, 4, 13, 4, 1]], rule_join_tone=135)
+        for threshold, count in [(100, 5), (135, 10), (136, 21)]:
+            with self.subTest(threshold=threshold):
+                result = tracing.clean_crop(page, entry | {'threshold': threshold})
+                self.assertEqual(count, result.histogram()[0])
+        for tone in (134, 255, -1, 142.5, True):
+            with self.subTest(tone=tone), self.assertRaises(ValueError):
+                tracing.clean_crop(page, entry | {'rule_join_tone': tone})
+        with self.assertRaises(ValueError):
+            tracing.clean_crop(page, entry | {'erase': [[13, 4, 13, 4]]})
+
+    def test_broken_mitre_meets_at_the_measured_intersection(self):
+        page = Image.new('L', (20, 20), 255)
+        draw = ImageDraw.Draw(page)
+        draw.line((1, 3, 5, 3), fill=0)
+        draw.line((12, 10, 12, 18), fill=0)
+        join = [5, 3, 12, 3, 12, 10, 1]
+        entry = dict(box=[0, 0, 20, 20], blur=0, fill_holes=0, rule_joins=[join])
+        result = tracing.clean_crop(page, entry)
+        self.assertEqual(27, result.histogram()[0])
+        self.assertEqual(255, page.getpixel((12, 3)))
+        for extra in ([12, 3, 5, 3, 1], [5, 3, 12, -1, 12, 10, 1], [5, 3, 12, 3, 12, 9, 1]):
+            with self.subTest(extra=extra), self.assertRaises(ValueError):
+                tracing.clean_crop(page, entry | {'rule_joins': [join, extra]})
+
     def test_monochrome_adjustment_retains_faint_strokes_without_moving_native_frame(self):
         image = Image.new('L', (50, 30), 255)
         draw = ImageDraw.Draw(image)

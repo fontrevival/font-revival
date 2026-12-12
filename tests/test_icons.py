@@ -48,6 +48,40 @@ class CommittedIconProofTests(unittest.TestCase):
 
 
 class IconWorkflowTests(unittest.TestCase):
+    def test_gallery_expands_foundry_credits_without_modifying_package_metadata(self):
+        url = 'https://example.org/ATF/1896.pdf'
+        data = dict(kind='icons', version='1.000', sources=[dict(title='1896 ATF Collective', url=url)],
+                    icons=[dict(source_label='ATF No. 7', catalogue_location=dict(source_location='ATF p. 7'))])
+        shown = revival.gallery_credits(data)
+        self.assertEqual(shown['sources'][0], dict(title='1896 American Type Founders Company Collective', url=url))
+        self.assertEqual(shown['icons'][0]['source_label'], 'American Type Founders Company No. 7')
+        self.assertEqual(shown['icons'][0]['catalogue_location']['source_location'],
+                         'American Type Founders Company p. 7')
+        self.assertEqual(data['icons'][0]['source_label'], 'ATF No. 7')
+        self.assertEqual(revival.gallery_credits(data | {'version': '1.001'})['credit_sha256'],
+                         shown['credit_sha256'])
+        mixed = data | {'sources': shown['sources']}
+        self.assertNotEqual(revival.gallery_credits(mixed)['credit_sha256'], shown['credit_sha256'])
+        self.assertEqual(revival.gallery_credits({'observed': 'ATF showing'}),
+                         {'observed': 'American Type Founders Company showing'})
+
+    def test_specimen_label_preserves_headings_and_printed_prefixes(self):
+        for value in ('Series 33, No. 6', 'No. 33, S', 'Scripts', 'Unnumbered'):
+            self.assertEqual(revival.specimen_label(value), value)
+        self.assertEqual(revival.specimen_label('3145a'), 'No. 3145a')
+        m = revival.metadata(self.family)
+        revival.validate_icon_metadata(self.family, m | {'proof_specimen_labels': True})
+        with self.assertRaisesRegex(ValueError, 'proof_specimen_labels'):
+            revival.validate_icon_metadata(self.family, m | {'proof_specimen_labels': 'false'})
+
+    def test_wide_icons_allow_a_shorter_proof_row(self):
+        m = revival.metadata(self.family)
+        sizes = [16, 24, 32, 48, 64, 192]
+        revival.validate_icon_metadata(self.family, m | {'proof_sizes': sizes})
+        for bad in ([], [12], [16, 16], [16, 12], [False, 48], [0, 12], [12, 193], '12'):
+            with self.subTest(sizes=bad), self.assertRaisesRegex(ValueError, 'proof sizes'):
+                revival.validate_icon_metadata(self.family, m | {'proof_sizes': bad})
+
     def test_font_only_revision_reuses_verified_artwork_and_matches_full_build(self):
         m = revival.metadata(self.family) | {'font_export_glyphs': 'encoded',
                                              'otf_uses_truetype_approximations': True}
