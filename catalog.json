@@ -1538,7 +1538,7 @@
       "id": "atlanta-1889",
       "name": "Atlanta 1889",
       "style": "Regular",
-      "version": "1.002",
+      "version": "1.003",
       "postscript_name": "Atlanta1889-Regular",
       "year": 1889,
       "designer": "Unidentified in the consulted historical specimen",
@@ -1547,8 +1547,8 @@
       "license": "MIT OR OFL-1.1",
       "copyright": "Copyright (c) 2026 Harold Lehmann",
       "sample_text": "FAIR SIGN",
-      "observed": "Directly sampled characters: 2458ABCDEFGHIKLMNOPQRSTUVXY. See source/tracing.json for individual native crops; larger impressions anchor the master and smaller ones supply missing sorts. Additional directly traced impressions supply 3679W. Exact editions, pages, crops, scale anchors and cleanup are recorded in source/tracing.json and reference/specimen-restoration-sources.json.",
-      "reconstructed": "Inferred alphabet and figure companions: JZ01. Explicit repairs of small observed impressions: VX. Details and construction bases are recorded per glyph in source/companions.json. Some missing forms are adapted from the adjacent related historical design, with that page retained as a secondary source. Punctuation and remaining symbols are new MIT project drawings. Lowercase aliases capitals. Spacing and optical-size harmonisation are modern choices; 1889 dates the specimen, not a claimed first issue.",
+      "observed": "Directly sampled characters: 2458ABCDEFGHIKLMNOPQRSTUVXY. See source/tracing.json for individual native crops; larger impressions anchor the master and smaller ones supply missing sorts. Additional directly traced impressions supply 3679W. Exact editions, pages, crops, scale anchors and cleanup are recorded in source/tracing.json and reference/specimen-restoration-sources.json. The Cincinnati Type Foundry printed 1 in CHORUS 16, V in VOICE on page 121 of its 1888 compact edition.",
+      "reconstructed": "Inferred alphabet and figure companions: JZ0. Explicit repairs of small observed impressions: X. Details and construction bases are recorded per glyph in source/companions.json. Some missing forms are adapted from the adjacent related historical design, with that page retained as a secondary source. Punctuation and remaining symbols are new MIT project drawings. Lowercase aliases capitals. Spacing and optical-size harmonisation are modern choices; 1889 dates the specimen, not a claimed first issue. The Cincinnati forms follow measured outlines with stroke weights fitted to the display master. All advances are preserved.",
       "sources": [
         {
           "title": "Specimen book from the Boston type foundry (1889), Atlanta; printed p. 187, one-based PDF page 193, Internet Archive leaf 193",
@@ -1570,6 +1570,23 @@
           "file": "reference/atf1898-leaf-439.jp2",
           "rights": "1898 US publication, public domain by age. Historical scan and institutional metadata retained; no modern digital font used. Native JP2 page.",
           "rights_url": "https://archive.org/metadata/deskbookofprinti00amer"
+        },
+        {
+          "title": "The Seventeenth Book of Specimens from the Cincinnati Type Foundry, 1888. New York Public Library copy, HathiTrust page 347, printed page 121.",
+          "url": "https://hdl.handle.net/2027/nyp.33433006348324?urlappend=%3Bseq=347",
+          "file": "reference/cincinnati-1888-hathi-347.png",
+          "rights": "Original United States printing published in Cincinnati in 1888. The printing is in the public domain.",
+          "rights_url": "https://hdl.handle.net/2027/nyp.33433006348324",
+          "sha256": "f0e679b3432f12325098f4ee906d808360656a6dbbde45c53e379df31292c28b",
+          "pixels": [
+            4058,
+            6432
+          ],
+          "pdf_page": 347,
+          "hathi_page": 347,
+          "image_object": 4852,
+          "source_pdf_sha256": "59acbb7032ddc8e0a7dcba0326b1de7ab62c664008ab57a499d17cd200161bb5",
+          "printed_page": 121
         }
       ],
       "revival": {
@@ -2802,6 +2819,155 @@
     },
     {
       "schema_version": 1,
+      "id": "cincinnati-english-roman-1888",
+      "name": "Cincinnati English Roman 1888",
+      "style": "Regular",
+      "postscript_name": "CincinnatiEnglishRoman1888-Regular",
+      "year": 1888,
+      "version": "1.000",
+      "designer": "Uncredited in the foundry specimen",
+      "foundry": "Cincinnati Type Foundry",
+      "description": "A compact book roman with a looped Q, a curled foot on the R and separately cut small capitals.",
+      "observed": "On page 17 the Cincinnati Type Foundry printed two related settings, English No. 2 and Three-Line Nonpareil No. 4. Both include complete alphabets, small capitals and lining figures. The Latin text shows the joined ff in effrenata and the æ in præsidium.",
+      "reconstructed": "One scalable family combines the two settings. English supplies M, N, W, 4, the question mark and small capital B. The larger setting supplies the rest. Separation of touching serifs, alignment, side bearings, the shared digit width and kerning are editorial.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "character_style": "mixed-case",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789,?æ",
+      "character_set_notes": "Both letter cases, ten figures, space, æ, comma and question mark. OpenType features provide the 26 printed small capitals and the ff ligature.",
+      "sample_text": "Cincinnati English Roman",
+      "sources": [
+        {
+          "title": "The Seventeenth Book of Specimens from the Cincinnati Type Foundry, 1888. New York Public Library copy, HathiTrust page 55, printed page 17.",
+          "url": "https://hdl.handle.net/2027/nyp.33433006348324?urlappend=%3Bseq=55",
+          "file": "reference/cincinnati-1888-hathi-055.png",
+          "rights": "Original United States printing published in Cincinnati in 1888. The printing is in the public domain.",
+          "rights_url": "https://hdl.handle.net/2027/nyp.33433006348324",
+          "sha256": "2ff7627d9e29dd2781eac458548698a84c0735c0475c0b632f3c9c5f77a53720",
+          "pixels": [
+            4030,
+            6460
+          ],
+          "pdf_page": 55,
+          "hathi_page": 55,
+          "image_object": 764,
+          "source_pdf_sha256": "59acbb7032ddc8e0a7dcba0326b1de7ab62c664008ab57a499d17cd200161bb5",
+          "printed_page": 17
+        },
+        {
+          "title": "The Seventeenth Book of Specimens from the Cincinnati Type Foundry, 1888. New York Public Library copy, HathiTrust page 55, Google PDF page 56, image 405, printed page 17.",
+          "url": "https://hdl.handle.net/2027/nyp.33433006348324?urlappend=%3Bseq=55",
+          "file": "reference/cincinnati-1888-nypl-056-405.png",
+          "rights": "Original United States printing published in Cincinnati in 1888. The printing is in the public domain.",
+          "rights_url": "https://hdl.handle.net/2027/nyp.33433006348324",
+          "sha256": "c72c231dd4635a5b7a824a0060a0d40ff7ae78b1ff8fca75453ccd18ffed9816",
+          "pixels": [
+            4030,
+            6460
+          ],
+          "pdf_page": 56,
+          "hathi_page": 55,
+          "image_object": 405,
+          "source_pdf_sha256": "aaa22dc16066947c5a113c87973515d4eeb6f0cd4386b05d64339d3112647e53",
+          "printed_page": 17
+        }
+      ],
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Pillow",
+          "Potrace 1.16",
+          "FontTools"
+        ],
+        "notes": "The two PDF image objects are parallel encodings of the same printed page. The inventory gives the body, image and native crop for each drawing."
+      },
+      "characters": 66,
+      "glyphs": 94
+    },
+    {
+      "schema_version": 1,
+      "id": "cincinnati-german-no-3-1888",
+      "name": "Cincinnati German No. 3 1888",
+      "style": "Regular",
+      "postscript_name": "CincinnatiGermanNo31888-Regular",
+      "year": 1888,
+      "version": "1.000",
+      "designer": "Uncredited in the specimens",
+      "foundry": "Cincinnati Type Foundry",
+      "description": "A Fraktur book face with a double curve in W, a loop below x and separate long and round forms of s.",
+      "observed": "The Cincinnati Type Foundry printed Long Primer German No. 3 on page 93. The chart has an I between P and R. The corresponding German No. 411 in the American Type Founders Company specimen of 1896 supplies Q. Its chart has long s and omits j. Both j and round s appear in Cincinnati.",
+      "reconstructed": "One scalable rendering of the two matching settings. The historical I serves for J as in the printed prose. The hyphen key enters the printed double hyphen. The separation of two touching dots on ö, alignment, spacing and kerning are editorial.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "character_style": "mixed-case",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz1234567890äöüßſ.,⸗-",
+      "character_set_notes": "Uppercase with the original shared I and J, lowercase, long s, ß, three lowercase umlauts, figures, period, comma, double hyphen and space.",
+      "sample_text": "Das Buch der Natur",
+      "sources": [
+        {
+          "title": "The Seventeenth Book of Specimens from the Cincinnati Type Foundry, 1888. New York Public Library copy, HathiTrust page 131, printed page 93.",
+          "url": "https://hdl.handle.net/2027/nyp.33433006348324?urlappend=%3Bseq=131",
+          "file": "reference/cincinnati-1888-hathi-131.png",
+          "rights": "Original United States printing published in Cincinnati in 1888. The printing is in the public domain.",
+          "rights_url": "https://hdl.handle.net/2027/nyp.33433006348324",
+          "sha256": "e5405f6405b959a355e2f2e27e95611c5769d51d0e49dcccd2e0a642a941a158",
+          "pixels": [
+            4026,
+            6430
+          ],
+          "pdf_page": 131,
+          "hathi_page": 131,
+          "image_object": 1828,
+          "source_pdf_sha256": "59acbb7032ddc8e0a7dcba0326b1de7ab62c664008ab57a499d17cd200161bb5",
+          "printed_page": 93
+        },
+        {
+          "title": "The Seventeenth Book of Specimens from the Cincinnati Type Foundry, 1888. New York Public Library copy, HathiTrust page 131, Google PDF page 132, image 958, printed page 93.",
+          "url": "https://hdl.handle.net/2027/nyp.33433006348324?urlappend=%3Bseq=131",
+          "file": "reference/cincinnati-1888-nypl-132-958.png",
+          "rights": "Original United States printing published in Cincinnati in 1888. The printing is in the public domain.",
+          "rights_url": "https://hdl.handle.net/2027/nyp.33433006348324",
+          "sha256": "838d9c3cb60ef6cd995f9879b0041e2c8579d1ea199d9cc30053c974436f74dd",
+          "pixels": [
+            4026,
+            6430
+          ],
+          "pdf_page": 132,
+          "hathi_page": 131,
+          "image_object": 958,
+          "source_pdf_sha256": "aaa22dc16066947c5a113c87973515d4eeb6f0cd4386b05d64339d3112647e53",
+          "printed_page": 93
+        },
+        {
+          "title": "American Type Founders Company Collective Specimen Book 1896, German Plain Faces, 10 Point German No. 411, printed p. 565",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-23-blackletter-text-german-publicdomain.pdf#page=24",
+          "rights_url": "https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html",
+          "pdf_part": 23,
+          "pdf_page": 24,
+          "printed_page": 565,
+          "file": "reference/american-type-founders-company-collective-1896-p565.jpg",
+          "sha256": "5bb85f92cac65771addbeede7721e3800380fb5a6fc6d4d027689b1d8345e702",
+          "pixels": [
+            5080,
+            7007
+          ],
+          "rights": "Historical United States specimen in the public domain by age. Original source image retained."
+        }
+      ],
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Pillow",
+          "Potrace 1.16",
+          "FontTools"
+        ],
+        "notes": "The native Cincinnati page survives in two binary encodings. The inventory identifies the original files and chart coordinates, including the 1896 comparison."
+      },
+      "characters": 72,
+      "glyphs": 71
+    },
+    {
+      "schema_version": 1,
       "id": "cincinnati-gothic-initials-1883",
       "name": "Cincinnati Gothic Initials 1883",
       "style": "Regular",
@@ -2971,20 +3137,20 @@
       "id": "cincinnati-roman-no-11-1882",
       "name": "Cincinnati Roman No. 11 1882",
       "style": "Regular",
-      "version": "1.000",
+      "version": "1.001",
       "postscript_name": "CincinnatiRomanNo111882-Regular",
       "year": 1882,
       "designer": "Uncredited in the original foundry catalogue",
       "foundry": "Cincinnati Type Foundry",
       "description": "A compact Cincinnati book Roman with documented small capitals and lining numerals.",
-      "observed": "The Small Pica No. 11 specimen on p. 2 supplies the complete explicit lowercase row. Its exact size on p. 13 prints every capital, small capital and figure. The original Roman text supplies punctuation.",
-      "reconstructed": "Digital baseline fitting, spacing and separation of contacts between neighboring impressions.",
+      "observed": "The Small Pica No. 11 specimen on p. 2 supplies the complete explicit lowercase row. Its exact size on p. 13 prints every capital, small capital and figure. The original Roman text supplies punctuation. The separate Long Primer No. 11 table headed With German Accents on printed page 95 in the Cincinnati Type Foundry specimen of 1888 supplies ä, ö and ü.",
+      "reconstructed": "Digital baseline fitting, spacing and separation of contacts between neighboring impressions. The 1888 image loses the fine joins in the lowercase bases. Each printed pair of dots is aligned over the complete corresponding letter from the earlier setting.",
       "license": "MIT OR OFL-1.1",
       "copyright": "Copyright (c) 2026 Harold Lehmann",
       "sample_text": "Cincinnati Foundry",
       "character_style": "mixed-case",
-      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789,?",
-      "character_set_notes": "A–Z, a–z, ten lining figures and original comma and question mark. Small capitals use original dedicated sorts.",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789,?äöü",
+      "character_set_notes": "A–Z, a–z, ten lining figures and original comma and question mark. Small capitals use original dedicated sorts. The lowercase ä, ö and ü are precomposed. The small capitals retain their original coverage.",
       "sources": [
         {
           "title": "Cincinnati Type Foundry, Fifteenth Book of Specimens (1882), p. 2, Small Pica No. 11",
@@ -3013,6 +3179,23 @@
           "url": "https://archive.org/details/fifteenthbookofs00cincrich/page/n43/mode/1up",
           "rights_url": "https://archive.org/metadata/fifteenthbookofs00cincrich",
           "rights": "Original United States printing of 1882, public domain by age. Native Bancroft Library JP2 in Internet Archive."
+        },
+        {
+          "title": "The Seventeenth Book of Specimens from the Cincinnati Type Foundry, 1888. New York Public Library copy, HathiTrust page 133, printed page 95.",
+          "url": "https://hdl.handle.net/2027/nyp.33433006348324?urlappend=%3Bseq=133",
+          "file": "reference/cincinnati-1888-hathi-133.png",
+          "rights": "Original United States printing published in Cincinnati in 1888. The printing is in the public domain.",
+          "rights_url": "https://hdl.handle.net/2027/nyp.33433006348324",
+          "sha256": "41c54ffed8220eae53ca13172ccb7c3f5992134fa063e59a19e0388435cf8eb7",
+          "pixels": [
+            4026,
+            6436
+          ],
+          "pdf_page": 133,
+          "hathi_page": 133,
+          "image_object": 1856,
+          "source_pdf_sha256": "59acbb7032ddc8e0a7dcba0326b1de7ab62c664008ab57a499d17cd200161bb5",
+          "printed_page": 95
         }
       ],
       "revival": {
@@ -3024,8 +3207,8 @@
         ],
         "notes": "Both preserved source settings identify the same original cutting."
       },
-      "characters": 65,
-      "glyphs": 92
+      "characters": 68,
+      "glyphs": 95
     },
     {
       "schema_version": 1,
@@ -3087,6 +3270,90 @@
       },
       "characters": 65,
       "glyphs": 92
+    },
+    {
+      "schema_version": 1,
+      "id": "cincinnati-roman-no-13-1888",
+      "name": "Cincinnati Roman No. 13 1888",
+      "style": "Regular",
+      "postscript_name": "CincinnatiRomanNo131888-Regular",
+      "year": 1888,
+      "version": "1.000",
+      "designer": "Uncredited in the foundry specimen",
+      "foundry": "Cincinnati Type Foundry",
+      "description": "An old-style book roman with a loop in the tail of Q, a descending J and figures that rise and fall among the lowercase letters.",
+      "observed": "The Cincinnati Type Foundry printed Long Primer No. 13 with German accents on page 95. The chart includes the capital and lowercase alphabets, ä, ö, ü and old-style figures. Pages 6 and 9 show the same design in English and Latin.",
+      "reconstructed": "The German chart and text supply most capitals, all ten figures and the accented letters. The English passage and Latin text supply clearer impressions of several letters, including the looped Q. Straight joins restore measured gaps between surviving ends of thin strokes. The alignment, spacing and kerning are editorial.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "character_style": "mixed-case",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789äöüæ.,?",
+      "character_set_notes": "Both letter cases, old-style figures, space, ä, ö, ü, æ, period, comma and question mark. OpenType standard ligatures provide the printed ff, fi and fl. The small capitals lose too much detail to include.",
+      "sample_text": "Das Buch der Natur",
+      "sources": [
+        {
+          "title": "The Seventeenth Book of Specimens from the Cincinnati Type Foundry, 1888. New York Public Library copy, HathiTrust page 133, printed page 95.",
+          "url": "https://hdl.handle.net/2027/nyp.33433006348324?urlappend=%3Bseq=133",
+          "file": "reference/cincinnati-1888-hathi-133.png",
+          "rights": "Original United States printing published in Cincinnati in 1888. The printing is in the public domain.",
+          "rights_url": "https://hdl.handle.net/2027/nyp.33433006348324",
+          "sha256": "41c54ffed8220eae53ca13172ccb7c3f5992134fa063e59a19e0388435cf8eb7",
+          "pixels": [
+            4026,
+            6436
+          ],
+          "pdf_page": 133,
+          "hathi_page": 133,
+          "image_object": 1856,
+          "source_pdf_sha256": "59acbb7032ddc8e0a7dcba0326b1de7ab62c664008ab57a499d17cd200161bb5",
+          "printed_page": 95
+        },
+        {
+          "title": "The Seventeenth Book of Specimens from the Cincinnati Type Foundry, 1888. New York Public Library copy, HathiTrust page 44, printed page 6.",
+          "url": "https://hdl.handle.net/2027/nyp.33433006348324?urlappend=%3Bseq=44",
+          "file": "reference/cincinnati-1888-hathi-044.png",
+          "rights": "Original United States printing published in Cincinnati in 1888. The printing is in the public domain.",
+          "rights_url": "https://hdl.handle.net/2027/nyp.33433006348324",
+          "sha256": "c8244af649a38b3498aba5460cf8cb5db17cb0ff458126e3ec79214a028915c1",
+          "pixels": [
+            4030,
+            6442
+          ],
+          "pdf_page": 44,
+          "hathi_page": 44,
+          "image_object": 610,
+          "source_pdf_sha256": "59acbb7032ddc8e0a7dcba0326b1de7ab62c664008ab57a499d17cd200161bb5",
+          "printed_page": 6
+        },
+        {
+          "title": "The Seventeenth Book of Specimens from the Cincinnati Type Foundry, 1888. New York Public Library copy, HathiTrust page 47, printed page 9.",
+          "url": "https://hdl.handle.net/2027/nyp.33433006348324?urlappend=%3Bseq=47",
+          "file": "reference/cincinnati-1888-hathi-047.png",
+          "rights": "Original United States printing published in Cincinnati in 1888. The printing is in the public domain.",
+          "rights_url": "https://hdl.handle.net/2027/nyp.33433006348324",
+          "sha256": "bb0c900e401215b7b5bb17f400619f34c94783f885c5a685e0de3675a6a0046a",
+          "pixels": [
+            4030,
+            6438
+          ],
+          "pdf_page": 47,
+          "hathi_page": 47,
+          "image_object": 652,
+          "source_pdf_sha256": "59acbb7032ddc8e0a7dcba0326b1de7ab62c664008ab57a499d17cd200161bb5",
+          "printed_page": 9
+        }
+      ],
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Pillow",
+          "Potrace 1.16",
+          "FontTools"
+        ],
+        "notes": "The three binary images preserve the original PDF image dimensions. The inventory gives the body, image and native crop for each drawing."
+      },
+      "characters": 70,
+      "glyphs": 74
     },
     {
       "schema_version": 1,
@@ -3276,20 +3543,20 @@
       "id": "cincinnati-roman-no-8-1882",
       "name": "Cincinnati Roman No. 8 1882",
       "style": "Regular",
-      "version": "1.000",
+      "version": "1.001",
       "postscript_name": "CincinnatiRomanNo81882-Regular",
       "year": 1882,
       "designer": "Uncredited in the original foundry catalogue",
       "foundry": "Cincinnati Type Foundry",
       "description": "A named Cincinnati book Roman with original small capitals and lining figures.",
-      "observed": "Pica No. 8 supplies the lowercase alphabet on printed p. 2. The complete uppercase, small-cap and figure rows are printed at exactly the same body on p. 14. The Roman text on those two pages supplies the observed punctuation.",
-      "reconstructed": "Digital spacing and alignment across the original proof lines. Narrow contacts between abutting letters were separated at the original impressions.",
+      "observed": "Pica No. 8 supplies the lowercase alphabet on printed p. 2. The complete uppercase, small-cap and figure rows are printed at exactly the same body on p. 14. The Roman text on those two pages supplies the observed punctuation. The separate Long Primer No. 8 table headed With German Accents on printed page 95 in the Cincinnati Type Foundry specimen of 1888 supplies ä, ö and ü.",
+      "reconstructed": "Digital spacing and alignment across the original proof lines. Narrow contacts between abutting letters were separated at the original impressions. The 1888 image loses the fine joins in the lowercase bases. Each printed pair of dots is aligned over the complete corresponding letter from the earlier setting.",
       "license": "MIT OR OFL-1.1",
       "copyright": "Copyright (c) 2026 Harold Lehmann",
       "sample_text": "Cincinnati Roman",
       "character_style": "mixed-case",
-      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,?!",
-      "character_set_notes": "A–Z, a–z, ten lining figures and four observed punctuation marks. OpenType features use the independently printed small capitals.",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,?!äöü",
+      "character_set_notes": "A–Z, a–z, ten lining figures and four observed punctuation marks. OpenType features use the independently printed small capitals. The lowercase ä, ö and ü are precomposed. The small capitals retain their original coverage.",
       "sources": [
         {
           "title": "Cincinnati Type Foundry, Fifteenth Book of Specimens (1882), printed p. 2, Pica No. 8",
@@ -3318,6 +3585,23 @@
           "url": "https://archive.org/details/fifteenthbookofs00cincrich/page/n44/mode/1up",
           "rights_url": "https://archive.org/metadata/fifteenthbookofs00cincrich",
           "rights": "Original 1882 Cincinnati publication, public domain by age. Bancroft Library copy and unaltered Internet Archive JP2."
+        },
+        {
+          "title": "The Seventeenth Book of Specimens from the Cincinnati Type Foundry, 1888. New York Public Library copy, HathiTrust page 133, printed page 95.",
+          "url": "https://hdl.handle.net/2027/nyp.33433006348324?urlappend=%3Bseq=133",
+          "file": "reference/cincinnati-1888-hathi-133.png",
+          "rights": "Original United States printing published in Cincinnati in 1888. The printing is in the public domain.",
+          "rights_url": "https://hdl.handle.net/2027/nyp.33433006348324",
+          "sha256": "41c54ffed8220eae53ca13172ccb7c3f5992134fa063e59a19e0388435cf8eb7",
+          "pixels": [
+            4026,
+            6436
+          ],
+          "pdf_page": 133,
+          "hathi_page": 133,
+          "image_object": 1856,
+          "source_pdf_sha256": "59acbb7032ddc8e0a7dcba0326b1de7ab62c664008ab57a499d17cd200161bb5",
+          "printed_page": 95
         }
       ],
       "revival": {
@@ -3329,8 +3613,8 @@
         ],
         "notes": "The Pica source retains one specific optical form of the historical No. 8 cutting."
       },
-      "characters": 67,
-      "glyphs": 94
+      "characters": 70,
+      "glyphs": 97
     },
     {
       "schema_version": 1,
@@ -4785,7 +5069,7 @@
       "id": "facade-1889",
       "name": "Facade 1889",
       "style": "Regular",
-      "version": "1.002",
+      "version": "1.003",
       "postscript_name": "Facade1889-Regular",
       "year": 1889,
       "designer": "Unidentified in the consulted historical specimen",
@@ -4794,8 +5078,8 @@
       "license": "MIT OR OFL-1.1",
       "copyright": "Copyright (c) 2026 Harold Lehmann",
       "sample_text": "SUMMER MORNING",
-      "observed": "Directly sampled characters: 12356789ABCDEFGHILMNOPQRSTUVWXY. Printed page 191, PDF page 197. Larger impressions anchor the master; smaller sizes supply additional characters. The tiny K impression informs a separately documented reconstruction. Additional directly traced impressions supply 4. Exact editions, pages, crops, scale anchors and cleanup are recorded in source/tracing.json and reference/specimen-restoration-sources.json.",
-      "reconstructed": "Inferred companion letters and figures: JZ0. K is redrawn from its tiny impression, using the larger I to restore stem weight and flared terminals. Punctuation and remaining symbols are new project drawings. Lowercase input aliases the capitals. Spacing and harmonisation of optical sizes are modern choices. The 1889 suffix dates the source, not a claim of first release.",
+      "observed": "Directly sampled characters: 12356789ABCDEFGHILMNOPQRSTUVWXY. Printed page 191, PDF page 197. Larger impressions anchor the master; smaller sizes supply additional characters. Additional directly traced impressions supply 4. Exact editions, pages, crops, scale anchors and cleanup are recorded in source/tracing.json and reference/specimen-restoration-sources.json. The Cincinnati Type Foundry printed K in REMARKABLE on page 112 of its 1888 compact edition.",
+      "reconstructed": "Inferred companion letters and figures: JZ0. Punctuation and remaining symbols are new project drawings. Lowercase input aliases the capitals. Spacing and harmonisation of optical sizes are modern choices. The 1889 suffix dates the source, not a claim of first release. The Cincinnati forms follow measured outlines with stroke weights fitted to the display master. All advances are preserved.",
       "sources": [
         {
           "title": "Specimen book from the Boston type foundry (1889), Facade; printed p. 191, one-based PDF page 197, Internet Archive leaf 197",
@@ -4810,6 +5094,23 @@
           "file": "reference/atf1898-leaf-346.jp2",
           "rights": "1898 US publication, public domain by age. Historical scan and institutional metadata retained; no modern digital font used. Native JP2 page.",
           "rights_url": "https://archive.org/metadata/deskbookofprinti00amer"
+        },
+        {
+          "title": "The Seventeenth Book of Specimens from the Cincinnati Type Foundry, 1888. New York Public Library copy, HathiTrust page 338, Google PDF page 339, image 3186, printed page 112.",
+          "url": "https://hdl.handle.net/2027/nyp.33433006348324?urlappend=%3Bseq=338",
+          "file": "reference/cincinnati-1888-nypl-339-3186.png",
+          "rights": "Original United States printing published in Cincinnati in 1888. The printing is in the public domain.",
+          "rights_url": "https://hdl.handle.net/2027/nyp.33433006348324",
+          "sha256": "007d602e45e5dd719a6f9d0dfb5c97cad1423f959711a50374461b42ad8d6f4b",
+          "pixels": [
+            4058,
+            6438
+          ],
+          "pdf_page": 339,
+          "hathi_page": 338,
+          "image_object": 3186,
+          "source_pdf_sha256": "aaa22dc16066947c5a113c87973515d4eeb6f0cd4386b05d64339d3112647e53",
+          "printed_page": 112
         }
       ],
       "revival": {
@@ -7237,6 +7538,86 @@
     },
     {
       "schema_version": 1,
+      "id": "marder-luse-circular-gothic-1889",
+      "name": "Marder Luse Circular Gothic 1889",
+      "style": "Regular",
+      "postscript_name": "MarderLuseCircularGothic1889-Regular",
+      "year": 1889,
+      "version": "1.000",
+      "designer": "William F. Capitain",
+      "foundry": "Marder, Luse & Co., Chicago",
+      "description": "A light, forward-sloping Gothic with a low V-shaped bar crossing A and H, a hooked Q and a long final stroke on n.",
+      "observed": "The Chicago specimen sets Circular Gothic in five sizes. The A in COMPANY and the H in TELEPHONE extend below the line. Palmer & Rey show the same broad W and rounded terminals. William F. Capitain’s drawing shows two forms of H and M and the paired vowels.",
+      "reconstructed": "Chicago supplies 48 outlines, Palmer & Rey supply eleven and the signed patent drawing supplies sixteen, including X, Z, j and q. The space, spacing pairs, baseline alignment and allowances for curved letters are editorial. The question mark follows the separation of the dot in the drawing.",
+      "character_style": "mixed-case",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,;:!?-&$ÆŒæœ",
+      "character_set_notes": "Complete upper and lower case, all ten figures, nine punctuation and currency signs, Æ, Œ, æ, œ and space.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "sample_text": "Pro Bono Publico",
+      "sources": [
+        {
+          "title": "Abridged Specimen Book of Printing Type from Marder, Luse & Co., Type Founders, Chicago, Ill., 1889. New York Public Library copy, HathiTrust page 55, printed page 49.",
+          "url": "https://hdl.handle.net/2027/nyp.33433000824080?urlappend=%3Bseq=55",
+          "file": "reference/marder-luse-1889-p49.png",
+          "rights": "Original United States printing published in Chicago in 1889. The printing is in the public domain.",
+          "rights_url": "https://hdl.handle.net/2027/nyp.33433000824080",
+          "sha256": "c87b69b105b4533cba60a6c1a04f9bbb0c1e88b38bf17b36a3d0dd9c67d220f0",
+          "pixels": [
+            4968,
+            6814
+          ],
+          "pdf_page": 55,
+          "hathi_page": 55,
+          "image_object": 764,
+          "source_pdf_sha256": "6de15b9425fe4385c3eadc631d03081ce0954392a42e91327367f0a030539ffc",
+          "printed_page": 49
+        },
+        {
+          "title": "Palmer & Rey, Third Revised Specimen Book, 1887. Circular Gothic, printed page 95, PDF page 105.",
+          "file": "reference/palmer-1887-n105.jp2",
+          "url": "https://archive.org/details/thirdrevisedspec00palmrich/page/n105/mode/1up",
+          "rights_url": "https://archive.org/details/thirdrevisedspec00palmrich",
+          "rights": "Printed in San Francisco in 1887. The original printing is in the public domain in the United States.",
+          "archive_leaf": 105,
+          "archive_member": "thirdrevisedspec00palmrich_raw_jp2/thirdrevisedspec00palmrich_raw_0105.jp2",
+          "sha256": "d915ec314560ca930c8d1c5a535386941e4ce5c91ed107f1adb089ce93a9bf4e",
+          "pixels": [
+            5010,
+            3336
+          ],
+          "pdf_page": 105,
+          "printed_page": 95
+        },
+        {
+          "title": "William F. Capitain, Font of Printing Type. United States design patent 16,102, May 26, 1885, drawing on page 1.",
+          "file": "reference/capitain-d16102.png",
+          "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D016102",
+          "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D016102",
+          "rights": "Original United States patent drawing published in 1885. The drawing is in the public domain in the United States.",
+          "sha256": "cd3551c3b1172bf0677107b14ee1dd943c1cbbec8c87db040eab0ff25209a8d5",
+          "pixels": [
+            2320,
+            3408
+          ],
+          "pdf_page": 1,
+          "source_pdf_sha256": "0439890aef292e1f3917d9ba68b586cab9fbd86e320e7f6c5465cf6e374b7cf3"
+        }
+      ],
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Pillow",
+          "Potrace 1.16",
+          "FontTools"
+        ],
+        "notes": "Preserve the incline of the printed strokes. The M and the descending H follow the large Chicago setting. See source/inventory.json for the individual witnesses."
+      },
+      "characters": 76,
+      "glyphs": 77
+    },
+    {
+      "schema_version": 1,
       "id": "marder-old-style-no-3-1889",
       "name": "Marder Old Style No. 3 1889",
       "version": "1.000",
@@ -7302,7 +7683,7 @@
       "schema_version": 1,
       "id": "marder-roman-no-17-1889",
       "name": "Marder Roman No. 17 1889",
-      "version": "1.000",
+      "version": "1.001",
       "postscript_name": "MarderRomanNo171889-Regular",
       "style": "Regular",
       "year": 1889,
@@ -7530,7 +7911,7 @@
       "id": "modoc-1884",
       "name": "Modoc 1884",
       "style": "Regular",
-      "version": "1.000",
+      "version": "1.001",
       "postscript_name": "Modoc1884-Regular",
       "year": 1884,
       "designer": "John Graham",
@@ -7539,7 +7920,7 @@
       "license": "MIT OR OFL-1.1",
       "sample_text": "South Home Coming 48",
       "description": "A light ornamental face with long hooked terminals, alternating round and angular shapes, and decorated uppercase strokes.",
-      "observed": "Complete uppercase and lowercase alphabets, lining and descending figures, witnessed punctuation and AE/OE ligatures. Most sorts come from the original Marder showing and the matching Ryan and American Type Founders Company Pacific specimens. US design patent D15,237 supplies rare letters and symbols.",
+      "observed": "Complete uppercase and lowercase alphabets, lining and descending figures, witnessed punctuation and AE/OE ligatures. Most sorts come from the original Marder showing and the matching Ryan and American Type Founders Company Pacific specimens. US design patent D15,237 supplies rare letters and symbols. Palmer & Rey’s 1887 specimen supplies the capital O in GROWN and the figure 5 beside “of azure blue” on page 142.",
       "reconstructed": "Digital word space, outline scaling and proportional spacing. The source recipes retain historical terminal shapes and descenders.",
       "character_set": " &,-.0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyzÆŒ",
       "character_set_notes": "Both complete letter cases, all ten original figures, and observed punctuation and ligatures.",
@@ -7595,6 +7976,22 @@
           "rights": "Nineteenth-century U.S. specimen in the public domain. University of Michigan copy. Lossless extraction of a native Hathi image.",
           "sha256": "48dd1a7a716d7af845b87d3604e934020342411e3ab3909bb568b33297837506",
           "printed_page": 363
+        },
+        {
+          "title": "Palmer & Rey, Third Revised Specimen Book, 1887. Modoc, printed page 142, PDF page 152.",
+          "file": "reference/palmer-rey-1887-n0152.jp2",
+          "url": "https://archive.org/details/thirdrevisedspec00palmrich/page/n152/mode/1up",
+          "rights_url": "https://archive.org/details/thirdrevisedspec00palmrich",
+          "rights": "Printed in San Francisco in 1887. The original printing is in the public domain in the United States.",
+          "archive_leaf": 152,
+          "archive_member": "thirdrevisedspec00palmrich_raw_jp2/thirdrevisedspec00palmrich_raw_0152.jp2",
+          "sha256": "5239050ca5e284b80132921214729e1f35ba001b54ec2c6fe3f5ae3cc8a45ccd",
+          "pixels": [
+            5010,
+            3336
+          ],
+          "pdf_page": 152,
+          "printed_page": 142
         }
       ],
       "revival": {
@@ -8104,6 +8501,645 @@
       "copyright": "Copyright (c) 2026 Harold Lehmann",
       "characters": 104,
       "glyphs": 78
+    },
+    {
+      "schema_version": 1,
+      "id": "palmer-rey-concave-1887",
+      "name": "Palmer and Rey Concave 1887",
+      "style": "Regular",
+      "postscript_name": "PalmerReyConcave1887-Regular",
+      "year": 1887,
+      "version": "1.000",
+      "designer": "Uncredited in the specimen",
+      "foundry": "Palmer & Rey",
+      "description": "Wide display capitals with scooped stems, pointed bowls and a loop in the tail of Q.",
+      "observed": "Palmer & Rey printed Concave in ten sizes. GOLD PINS shows the pointed O and the deeply curved sides of I. A note beneath that line says that figures accompany each size. Other printers show the J in JACKDAW, Q in SQUALLS and Z in MATERIALIZED.",
+      "reconstructed": "The larger Palmer & Rey impressions supply 21 capitals. Cincinnati supplies F, the figures 1 through 9 and the two stops. Marder, Luse & Co. supply J, Q and X. The MacKellar, Smiths & Jordan setting supplies Z and zero. The common cap line, overshoots, space, bearings, pair spacing and shared figure width are editorial.",
+      "character_style": "capitals-only",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789.,",
+      "character_set_notes": "A through Z, all ten figures, period, comma and space. The stars and ends between words are separately catalogued ornaments.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "sample_text": "GOLD PINS",
+      "sources": [
+        {
+          "title": "Palmer & Rey, Third Revised Specimen Book, 1887. Concave, printed page 67, PDF page 77.",
+          "file": "reference/palmer-rey-1887-n0077.jp2",
+          "url": "https://archive.org/details/thirdrevisedspec00palmrich/page/n77/mode/1up",
+          "rights_url": "https://archive.org/details/thirdrevisedspec00palmrich",
+          "rights": "Printed in San Francisco in 1887. The original printing is in the public domain in the United States.",
+          "archive_leaf": 77,
+          "archive_member": "thirdrevisedspec00palmrich_raw_jp2/thirdrevisedspec00palmrich_raw_0077.jp2",
+          "sha256": "9148fccf6863e60e194824c6f3fe698c6a7dc3c630d4d4ff19dcf2b4bda01a94",
+          "pixels": [
+            5010,
+            3336
+          ],
+          "pdf_page": 77,
+          "printed_page": 67
+        },
+        {
+          "title": "Cincinnati Type Foundry, Seventeenth Book of Specimens, 1888. Concave, printed page 76, New York Public Library copy.",
+          "file": "reference/cincinnati-1888-p76-nypl115.png",
+          "url": "https://hdl.handle.net/2027/nyp.33433006348324?urlappend=%3Bseq=114",
+          "rights_url": "https://hdl.handle.net/2027/nyp.33433006348324",
+          "rights": "Original 1888 United States printing in the public domain. The linked HathiTrust rendition counts this page as 114. The Google PDF of the same copy includes a wrapper and numbers it 115.",
+          "printed_page": 76,
+          "pdf_page": 115,
+          "source_pdf_sha256": "aaa22dc16066947c5a113c87973515d4eeb6f0cd4386b05d64339d3112647e53",
+          "image_object": 848,
+          "sha256": "904977062f833f82ec2ae387dda465419b014579791336740fbab6427a0f49a6",
+          "pixels": [
+            4026,
+            6430
+          ]
+        },
+        {
+          "title": "Marder, Luse & Co., 1889. Concave, printed page 40, PDF page 46.",
+          "file": "reference/marder-luse-1889-p40-concave.png",
+          "url": "https://babel.hathitrust.org/cgi/pt?id=nyp.33433000824080&seq=46",
+          "rights_url": "https://babel.hathitrust.org/cgi/pt?id=nyp.33433000824080",
+          "rights": "United States specimen printed in 1889, in the public domain. Original embedded page image.",
+          "printed_page": 40,
+          "pdf_page": 46,
+          "sha256": "97011922539c82b2fb2748305b55a0132e25c7ad3b09482b3323ca3f0e25fb6b",
+          "pixels": [
+            4968,
+            6814
+          ]
+        },
+        {
+          "title": "Marder, Luse & Co., 1890. Concave, printed page 280, PDF page 288.",
+          "file": "reference/marder-luse-1890-p280-concave.png",
+          "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015033790497&seq=288",
+          "rights_url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015033790497",
+          "rights": "United States specimen printed in 1890, in the public domain. Original embedded page image.",
+          "printed_page": 280,
+          "pdf_page": 288,
+          "sha256": "444dfc5d3b5bdf93e0f5e79ab1884ec94edda5dd5c112bed3f2dd5aaa56c919b",
+          "pixels": [
+            2480,
+            4084
+          ]
+        },
+        {
+          "title": "MacKellar, Smiths & Jordan, Eleventh Book of Specimens, 1878. Long Primer Concave, printed page 359.",
+          "file": "reference/mackellar-1878-p359-n367.jp2",
+          "url": "https://archive.org/details/eleventhbookofsp00mack/page/n367/mode/1up",
+          "rights_url": "https://archive.org/details/eleventhbookofsp00mack",
+          "rights": "The 1878 United States printing is in the public domain.",
+          "archive_leaf": 367,
+          "printed_page": 359,
+          "archive_member": "eleventhbookofsp00mack_jp2/eleventhbookofsp00mack_0367.jp2",
+          "sha256": "72d8a4e126d57c132256a3c1401bfa33a301beedc268f0014118154addf32006",
+          "pixels": [
+            3025,
+            4201
+          ]
+        }
+      ],
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Pillow",
+          "Potrace 1.16",
+          "FontTools"
+        ],
+        "notes": "Five specimens supply one set of capitals and figures. The inventory links each outline to its printed line. Adjustments to the scan angle precede tracing."
+      },
+      "characters": 39,
+      "glyphs": 40
+    },
+    {
+      "schema_version": 1,
+      "id": "palmer-rey-condensed-concave-1887",
+      "name": "Palmer and Rey Condensed Concave 1887",
+      "style": "Regular",
+      "postscript_name": "PalmerReyCondensedConcave1887-Regular",
+      "year": 1887,
+      "version": "1.000",
+      "designer": "Uncredited in the specimens",
+      "foundry": "Palmer & Rey",
+      "description": "Tall display capitals with pointed bowls, flared stems and diamond crossbars. A curled tail drops below the Q.",
+      "observed": "Palmer & Rey printed this face as Condensed Concave in 1884 and Concave Condensed in 1887. The large capitals have narrow counters and sharp projections at the middle of each bowl. The Q in QUARREL appears on page 282 of the Marder, Luse & Co. specimen of 1890.",
+      "reconstructed": "Every inked shape follows a printed sort. The larger Palmer & Rey settings supply 21 capitals. Marder, Luse & Co. supply L, Q, U, W and Z. The figures come from the American Type Founders Company specimen of 1896. Palmer & Rey supply the apostrophe and exclamation mark. The ampersand comes from MacKellar, Smiths & Jordan. Scaling, spacing, kerning and the shared widths of the figures are editorial.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "character_style": "capitals-only",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!&’'",
+      "character_set_notes": "A to Z, all ten figures, space, ampersand, exclamation mark and apostrophe. Both apostrophe encodings select the same printed sort.",
+      "sample_text": "BRAVE OLD KNIGHTS",
+      "sources": [
+        {
+          "title": "Palmer & Rey, Third Revised Specimen Book, 1887. Concave Condensed, printed page 66, archive leaf 76.",
+          "url": "https://archive.org/details/thirdrevisedspec00palmrich/page/n76/mode/1up",
+          "rights": "Printed in San Francisco in 1887. The original printing is in the public domain in the United States.",
+          "rights_url": "https://archive.org/details/thirdrevisedspec00palmrich",
+          "file": "reference/palmer-rey-1887-n0076.jp2",
+          "sha256": "64639ae4969ccc1a62105f7fb89b02f46feecce02d05a2dc6f57e68e5e3bfbdb",
+          "pixels": [
+            5010,
+            3336
+          ],
+          "archive_leaf": 76,
+          "archive_member": "thirdrevisedspec00palmrich_raw_jp2/thirdrevisedspec00palmrich_raw_0076.jp2",
+          "pdf_page": 76,
+          "printed_page": 66
+        },
+        {
+          "title": "Palmer & Rey, New Specimen Book, 1884. Condensed Concave, archive leaf 47.",
+          "url": "https://archive.org/details/newspecimenbook00palmrich/page/n47/mode/1up",
+          "rights": "Printed in San Francisco in 1884. The original printing is in the public domain in the United States.",
+          "rights_url": "https://archive.org/details/newspecimenbook00palmrich",
+          "file": "reference/palmer-rey-1884-n0047.jp2",
+          "sha256": "aa40234fa93a6a238cfc54b0a52842446b592f4c0029c38870f54b7dce6d27c8",
+          "pixels": [
+            5010,
+            3336
+          ],
+          "archive_leaf": 47,
+          "archive_member": "newspecimenbook00palmrich_raw_jp2/newspecimenbook00palmrich_raw_0047.jp2",
+          "pdf_page": 47
+        },
+        {
+          "title": "Abridged Specimen Book of Printing Type from Marder, Luse & Co., Type Founders, Chicago, Ill. (1889), Concave Condensed, printed page 42, PDF page 48.",
+          "url": "https://www.galleyrack.com/images/artifice/letters/press/noncomptype/typography/marder-luse/marder-luse-1889-hathi-nyp-33433000824080-png.pdf#page=48",
+          "rights": "Historical nineteenth-century U.S. specimen in the public domain. Native image extracted without resampling.",
+          "rights_url": "https://babel.hathitrust.org/cgi/pt?id=nyp.33433000824080&seq=48",
+          "file": "reference/marder-luse-1889-p42.png",
+          "sha256": "5ea431c8fbec50f9f65587000e55ec86b080e09cae99fd79887ab85223d433fe",
+          "pixels": [
+            2484,
+            3407
+          ],
+          "printed_page": 42,
+          "pdf_page": 48
+        },
+        {
+          "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago (1890), Concave Condensed, printed page 282, PDF page 290.",
+          "url": "https://www.galleyrack.com/images/artifice/letters/press/noncomptype/typography/marder-luse/marder-luse-1890-hathi-mich-39015033790497-png.pdf#page=290",
+          "rights": "Historical nineteenth-century U.S. specimen in the public domain. Native image extracted without resampling.",
+          "rights_url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015033790497&seq=290",
+          "file": "reference/marder-luse-1890-p282.png",
+          "sha256": "ca0d6ddc8c3a6dc1829f15096c5865a74cd0f3571b9093a93d2065c1d3f9dbc6",
+          "pixels": [
+            2480,
+            4084
+          ],
+          "printed_page": 282,
+          "pdf_page": 290
+        },
+        {
+          "title": "American Type Founders Company, Collective Specimen (1896), Condensed Concave Series, printed page 187. Eighteen-point figures. Part 12, PDF page 1.",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-12-display-publicdomain.pdf#page=1",
+          "rights": "Public-domain nineteenth-century United States specimen. Native crop from the historical page in the reprint.",
+          "rights_url": "https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html",
+          "file": "reference/american-type-founders-company-1896-p187.png",
+          "sha256": "9ab9c0267ee71a37847f2c8eff96aea0de566cef086e1a5a477cc4a3300058ce",
+          "pixels": [
+            1960,
+            690
+          ],
+          "printed_page": 187,
+          "pdf_page": 1,
+          "native_box": [
+            350,
+            2970,
+            2310,
+            3660
+          ],
+          "native_pixels": [
+            5080,
+            7007
+          ],
+          "native_sha256": "dd0e9e10f90bfa83d3469b2f41bff39ff23e35e51c6f20acbe87fe6cf355d265"
+        },
+        {
+          "title": "MacKellar, Smiths & Jordan, Eleventh Book of Specimens, revised issue (1885), Condensed Concave, printed page 358*, archive leaf 425.",
+          "url": "https://archive.org/details/cu31924032183760/page/n425/mode/1up",
+          "rights": "Printed in Philadelphia in 1885. The original printing is in the public domain in the United States.",
+          "rights_url": "https://archive.org/details/cu31924032183760",
+          "file": "reference/mackellar-smiths-jordan-1885-n0425.jp2",
+          "sha256": "dc0e61d5bf056987334be65d3c314b57012ca8ff18256cdbbcbf74fd33d76de0",
+          "pixels": [
+            2780,
+            3802
+          ],
+          "archive_leaf": 425,
+          "archive_member": "cu31924032183760_jp2/cu31924032183760_0425.jp2",
+          "printed_page": "358*"
+        }
+      ],
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Pillow",
+          "Potrace 1.16",
+          "FontTools"
+        ],
+        "notes": "Each line was levelled separately from its printed capitals or figures. The inventory gives the body and original crop of every drawing."
+      },
+      "characters": 41,
+      "glyphs": 41
+    },
+    {
+      "schema_version": 1,
+      "id": "palmer-rey-elzevir-italic-1887",
+      "name": "Palmer and Rey Elzevir Italic 1887",
+      "style": "Regular",
+      "postscript_name": "PalmerReyElzevirItalic1887-Regular",
+      "year": 1887,
+      "version": "1.000",
+      "designer": "Uncredited in the specimen",
+      "foundry": "Palmer & Rey",
+      "description": "An italic with curled capitals, a loop in the w, descending figures and a separate long s.",
+      "observed": "Palmer & Rey printed Elzevir Italic in Long Primer, Pica and English. The English J has a crossbar. Its N has a curled entry and a long right leg. Beneath the alphabet are two combinations beginning with Q and a row of joined letters.",
+      "reconstructed": "The English setting supplies the main alphabet. Pica supplies q, u and the closed zero. Long Primer supplies j and x. The alternate capitals and the punctuation also come from this sheet. Sizing, spacing and the choice of default forms are editorial.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "character_style": "mixed-case",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789ſ.,;!?-’",
+      "character_set_notes": "Both cases, all ten figures, long s, space, period, comma, semicolon, hyphen, apostrophe, question mark and exclamation point. Stylistic set ss01 selects eight alternate capitals. Discretionary ligatures select thirteen printed combinations.",
+      "sample_text": "The Elzevir types",
+      "sources": [
+        {
+          "title": "Palmer & Rey, Third Revised Specimen Book, 1887. Elzevir, printed page 26, PDF page 36.",
+          "file": "reference/palmer-rey-1887-n0036.jp2",
+          "url": "https://archive.org/details/thirdrevisedspec00palmrich/page/n36/mode/1up",
+          "rights_url": "https://archive.org/details/thirdrevisedspec00palmrich",
+          "rights": "Printed in San Francisco in 1887. The original printing is in the public domain in the United States.",
+          "archive_leaf": 36,
+          "archive_member": "thirdrevisedspec00palmrich_raw_jp2/thirdrevisedspec00palmrich_raw_0036.jp2",
+          "sha256": "2392ee5466b82999241bbe71642011b20c5b8edb1e0af3869af9e2573b9b40e4",
+          "pixels": [
+            5010,
+            3336
+          ],
+          "pdf_page": 36,
+          "printed_page": 26
+        }
+      ],
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Pillow",
+          "Potrace 1.16",
+          "FontTools"
+        ],
+        "notes": "The inventory records each printed body and word. The three settings share one scalable font."
+      },
+      "characters": 71,
+      "glyphs": 93
+    },
+    {
+      "schema_version": 1,
+      "id": "palmer-rey-geometric-italic-1887",
+      "name": "Palmer and Rey Geometric Italic 1887",
+      "style": "Regular",
+      "postscript_name": "PalmerReyGeometricItalic1887-Regular",
+      "year": 1887,
+      "version": "1.000",
+      "designer": "Central Type Foundry, St. Louis",
+      "foundry": "Palmer & Rey",
+      "description": "Fine sloping lines give this italic its square bowls, flat feet and long, angular serifs. A short hook hangs from the centre of Q.",
+      "observed": "Palmer & Rey show Geometric Italic in six bodies. The Double Pica sample has a flat crossbar on A and an open S with short vertical ends. Cincinnati shows the low central hook of Q twice. The American Type Founders Company credits the Central Type Foundry of St. Louis with the design.",
+      "reconstructed": "The pen lines follow printed letters from Palmer & Rey, Cincinnati, Boston and the American Type Founders Company. The drawing aligns the stems to a common slope, squares the corners and restores breaks in the fine lines. Stroke weight, spacing and tabular figure widths are editorial.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "character_style": "mixed-case",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,;-’$",
+      "character_set_notes": "Both cases, ten figures, space, period, comma, semicolon, hyphen, apostrophe and dollar sign. The standard ligature feature joins fi as printed by Boston.",
+      "sample_text": "Quickly Vanishing Illusions",
+      "sources": [
+        {
+          "title": "Palmer & Rey, Third Revised Specimen Book, 1887. Geometric Italic, printed page 107, PDF page 117.",
+          "url": "https://archive.org/details/thirdrevisedspec00palmrich/page/n117/mode/1up",
+          "rights_url": "https://archive.org/details/thirdrevisedspec00palmrich",
+          "rights": "San Francisco, 1887. University of California copy. The original United States printing is in the public domain.",
+          "archive_leaf": 117,
+          "archive_member": "thirdrevisedspec00palmrich_raw_jp2/thirdrevisedspec00palmrich_raw_0117.jp2",
+          "printed_page": 107,
+          "pdf_page": 117,
+          "file": "reference/palmer-rey-1887-n0117.jp2",
+          "sha256": "b08594707b956fd342ca6d8731ee1b9114dfd285b11bbe77f59fd6d4a3be736e",
+          "pixels": [
+            5010,
+            3336
+          ]
+        },
+        {
+          "title": "Cincinnati Type Foundry, The Seventeenth Book of Specimens, Compact Edition, 1888. Job type, printed page 107, HathiTrust page 333.",
+          "url": "https://hdl.handle.net/2027/nyp.33433006348324?urlappend=%3Bseq=333",
+          "rights_url": "https://hdl.handle.net/2027/nyp.33433006348324",
+          "rights": "Cincinnati, 1888. New York Public Library copy, HathiTrust. The original United States printing is in the public domain.",
+          "printed_page": 107,
+          "pdf_page": 333,
+          "file": "reference/cincinnati-1888-hathi-333.png",
+          "sha256": "46b9aa41f39132cefb3974c26c40e8e943973faea24a1a4a101bd7ccc4752aa0",
+          "pixels": [
+            4058,
+            6436
+          ]
+        },
+        {
+          "title": "Boston Type Foundry, Specimen Book, 1889. Geometric Italicized, printed page 93, archive leaf 99.",
+          "url": "https://archive.org/details/specimenbookfrom00unse/page/n99/mode/1up",
+          "rights_url": "https://archive.org/details/specimenbookfrom00unse",
+          "rights": "Boston, 1889. The original United States printing is in the public domain.",
+          "archive_leaf": 99,
+          "archive_member": "specimenbookfrom00unse_jp2/specimenbookfrom00unse_0099.jp2",
+          "printed_page": 93,
+          "file": "reference/boston-1889-n0099.jp2",
+          "sha256": "9cb62e94b194004af29525b94effd33a05e2914544697ae6bd73a7066b41d326",
+          "pixels": [
+            2827,
+            3969
+          ]
+        },
+        {
+          "title": "American Type Founders Company, Collective Specimen Book, 1896. Geometric Italic, printed page 259, part 15, PDF page 8.",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-15-publicdomain.pdf#page=8",
+          "rights_url": "https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html",
+          "rights": "Original plate of 1895–96, from the Garland facsimile scanned by CircuitousRoot. The original United States printing is in the public domain.",
+          "printed_page": 259,
+          "pdf_part": 15,
+          "pdf_page": 8,
+          "file": "reference/american-type-founders-company-1896-p259.jpg",
+          "sha256": "523ab730fc90a5643109c7f1db804093e8bb4f8c5b02a96ebb883327517e7c88",
+          "pixels": [
+            5080,
+            7007
+          ]
+        }
+      ],
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Pillow",
+          "skia-pathops 0.9.0",
+          "FontTools"
+        ],
+        "notes": "The measured strokes and crop coordinates in source/tracing.json document each printed form. The body labels in the inventory identify source settings for one scalable design."
+      },
+      "characters": 69,
+      "glyphs": 71
+    },
+    {
+      "schema_version": 1,
+      "id": "palmer-rey-medieval-initials-series-100-1887",
+      "name": "Palmer and Rey Medieval Initials Series 100 1887",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "PalmerReyMedievalInitials1001887-Regular",
+      "year": 1887,
+      "designer": "Uncredited in the specimen",
+      "foundry": "Palmer & Rey",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "description": "Very fine curves, diamond points and double hairlines. A diagonal pair of strokes crosses the D, O and Q.",
+      "observed": "The printer sets A to U, then W, X and Z. The V and Y flank a small rosette in the last row. The T has a round bowl and a curled centre.",
+      "reconstructed": "The five lines define a common cap line and baseline. Uniform scaling preserves the unequal widths and the tails beneath the line. Spacing and line metrics are editorial. A lighter threshold at the upper tip of Y recovers the thin ink beside its ball terminal. A small enclosed break in the stroke is filled. The horizontal bars of V and Y align with the other letters, allowing their curled tips to rise above the capitals.",
+      "sample_text": "GOLDEN HOUR",
+      "character_style": "capitals-only",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "character_set_notes": "A–Z and space. The specimen prices a set of 27 characters and shows 26 letters. The intervening rosette is catalogued as an ornament. The identity of any further sort is uncertain.",
+      "sources": [
+        {
+          "title": "Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n232",
+          "file": "reference/palmer-rey-1887-n0232.jp2",
+          "url": "https://archive.org/details/thirdrevisedspec00palmrich/page/n232/mode/1up",
+          "rights_url": "https://archive.org/details/thirdrevisedspec00palmrich",
+          "rights": "Printed in San Francisco in 1887. The original printing is in the public domain in the United States.",
+          "archive_leaf": 232,
+          "archive_member": "thirdrevisedspec00palmrich_raw_jp2/thirdrevisedspec00palmrich_raw_0232.jp2",
+          "sha256": "d995c8feb620eaa3a6f7acbf709e3cba09ba73dd6cafa1af231938021b5eaa24",
+          "pixels": [
+            5010,
+            3336
+          ],
+          "pdf_page": 232,
+          "printed_page": 222
+        }
+      ],
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "FontTools",
+          "Pillow"
+        ],
+        "notes": "Mediæval Initials, Series No. 100, on printed page 222. The original scan supplies all letter outlines. Turn the source crop 90 degrees counterclockwise, then correct the measured slope of the rows by 0.4 degrees counterclockwise."
+      },
+      "characters": 27,
+      "glyphs": 28
+    },
+    {
+      "schema_version": 1,
+      "id": "palmer-rey-medieval-initials-series-101-1887",
+      "name": "Palmer and Rey Medieval Initials Series 101 1887",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "PalmerReyMedievalInitials1011887-Regular",
+      "year": 1887,
+      "designer": "Uncredited in the specimen",
+      "foundry": "Palmer & Rey",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "description": "Broad strokes, trefoil-like terminals and a pair of diagonal strokes through C, O and Q. A second T curls around a spiral.",
+      "observed": "The five rows run from A to Z with two successive forms of T. A forked crossbar, a straight outer stem and a descending stroke distinguish E from the rounded letter in Series 100.",
+      "reconstructed": "The five lines define a common cap line and baseline. Uniform scaling preserves the unequal widths and the tails beneath the line. Spacing and line metrics are editorial.",
+      "sample_text": "THE QUICK FOX",
+      "character_style": "capitals-only",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "character_set_notes": "A–Z and space. The specimen shows all 27 initials in the priced set. Stylistic set 1 selects the spiral T.",
+      "sources": [
+        {
+          "title": "Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n233",
+          "file": "reference/palmer-rey-1887-n0233.jp2",
+          "url": "https://archive.org/details/thirdrevisedspec00palmrich/page/n233/mode/1up",
+          "rights_url": "https://archive.org/details/thirdrevisedspec00palmrich",
+          "rights": "Printed in San Francisco in 1887. The original printing is in the public domain in the United States.",
+          "archive_leaf": 233,
+          "archive_member": "thirdrevisedspec00palmrich_raw_jp2/thirdrevisedspec00palmrich_raw_0233.jp2",
+          "sha256": "91440257b81cde7add8404ff2d856bde3d5b1a70f56659e5725912985d8ac858",
+          "pixels": [
+            5010,
+            3336
+          ],
+          "pdf_page": 233,
+          "printed_page": 223
+        }
+      ],
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "FontTools",
+          "Pillow"
+        ],
+        "notes": "Mediæval Initials, Series No. 101, on printed page 223. The original scan supplies all letter outlines. Turn the source crop 270 degrees counterclockwise, then correct the measured slope of the rows by 0.95 degrees counterclockwise."
+      },
+      "characters": 27,
+      "glyphs": 29
+    },
+    {
+      "schema_version": 1,
+      "id": "palmer-rey-old-style-antique-1887",
+      "name": "Palmer and Rey Old Style Antique 1887",
+      "style": "Regular",
+      "postscript_name": "PalmerReyOldStyleAntique1887-Regular",
+      "year": 1887,
+      "version": "1.000",
+      "designer": "Uncredited in the specimen",
+      "foundry": "Palmer & Rey",
+      "description": "A broad slab serif with a long foot on the L, a descending J and old-style figures.",
+      "observed": "Palmer & Rey printed Old Style Antique in seven sizes. The Great Primer setting reads “EVERY MAN WILL BE THY Friend if thou hast wherewith to spend 8”. The Government Printing Office shows four complete alphabets under the same name.",
+      "reconstructed": "The 1897 sheet supplies the capitals J, Q, X and Z and the lowercase j, q, x and z missing from this page. Its clear impressions of C, G, K, P, b, g, y and the figures 0 through 3 complete the selection. The other printed characters come from Palmer & Rey. The two pages agree on the shape of the L, the curled foot of t and the heights of the low figures. Vertical alignment, spacing and pair adjustments are editorial.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "character_style": "mixed-case",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,;’",
+      "character_set_notes": "Both cases, all ten figures, space, period, comma, semicolon and right single quotation mark for the apostrophe.",
+      "sample_text": "Old Style Antique",
+      "sources": [
+        {
+          "title": "Palmer & Rey, Third Revised Specimen Book, 1887. Old Style Antique, printed page 118, archive leaf n128.",
+          "file": "reference/palmer-rey-1887-n0128.jp2",
+          "url": "https://archive.org/details/thirdrevisedspec00palmrich/page/n128/mode/1up",
+          "rights_url": "https://archive.org/details/thirdrevisedspec00palmrich",
+          "rights": "Printed in San Francisco in 1887. The original printing is in the public domain in the United States.",
+          "archive_leaf": 128,
+          "archive_member": "thirdrevisedspec00palmrich_raw_jp2/thirdrevisedspec00palmrich_raw_0128.jp2",
+          "sha256": "4fd09ecd946742dcc9939a623af31f291dbf38227a415cb833d8de0f51bf59f8",
+          "pixels": [
+            5010,
+            3336
+          ],
+          "pdf_page": 128,
+          "printed_page": 118
+        },
+        {
+          "title": "United States Government Printing Office, Specimens of the Job Division Type, 1897. Old Style Antique, printed page 69, archive leaf n145.",
+          "file": "reference/gpo1897-leaf-145.jp2",
+          "url": "https://archive.org/details/specimensofjobdi00unit/page/n145/mode/1up",
+          "rights_url": "https://archive.org/metadata/specimensofjobdi00unit",
+          "rights": "The United States Government Printing Office published this specimen in Washington in 1897. The original publication is in the public domain in the United States.",
+          "archive_leaf": 145,
+          "archive_member": "specimensofjobdi00unit_jp2/specimensofjobdi00unit_0145.jp2",
+          "sha256": "387c1852926757e71547c3f6bed70c9b5e8b6ab45b560c3a331467bdcc68fa9f",
+          "pixels": [
+            2674,
+            3813
+          ],
+          "printed_page": 69
+        }
+      ],
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Pillow",
+          "Potrace 1.16",
+          "FontTools"
+        ],
+        "notes": "The inventory records the book, body and source position for each printed character. All bodies contribute to one scalable design."
+      },
+      "characters": 67,
+      "glyphs": 68
+    },
+    {
+      "schema_version": 1,
+      "id": "palmer-rey-scotch-old-style-italic-1887",
+      "name": "Palmer and Rey Scotch Old Style Italic 1887",
+      "style": "Regular",
+      "postscript_name": "PalmerReyScotchOldStyleItalic1887-Regular",
+      "year": 1887,
+      "version": "1.000",
+      "designer": "Uncredited in the specimens",
+      "foundry": "Palmer & Rey",
+      "description": "An italic with a looped w, curled Q and old-style figures. The f and j sweep below the line.",
+      "observed": "Palmer & Rey called this face Scotch Old Styles in 1884 and Old Styles, Series 2 in 1887. In the Pacific Coast Blue Book it appears under Old Style No. 2. Compare the long J and curled Q at Pica and 12 point. The Q tail turns to the right from the bowl at Long Primer and 10 point.",
+      "reconstructed": "Palmer & Rey supply the ten figures, j, q, x and the hyphen. Larger impressions in the American Type Founders Company specimen of 1896 supply both alphabets apart from those three letters. The z is in Santa Cruz. Scaling, word space, side bearings, kerning and the shared figure width are editorial.",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "character_style": "mixed-case",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,:?-’'",
+      "character_set_notes": "Both letter cases, ten figures, space, full stop, comma, colon, question mark, hyphen and apostrophe. The straight and curved apostrophes share a drawing.",
+      "sample_text": "The Santa Cruz celebration",
+      "sources": [
+        {
+          "title": "Palmer & Rey, Third Revised Specimen Book, 1887. Old Styles, Series 2, printed page 24, archive leaf 34.",
+          "url": "https://archive.org/details/thirdrevisedspec00palmrich/page/n34/mode/1up",
+          "rights": "Printed in San Francisco in 1887. The original printing is in the public domain in the United States.",
+          "rights_url": "https://archive.org/details/thirdrevisedspec00palmrich",
+          "file": "reference/palmer-rey-1887-n0034.jp2",
+          "sha256": "90f90ac63dc78568ee0053428277468e9d7069e76e6eeb99ceb65eb4c56c10ff",
+          "pixels": [
+            5010,
+            3336
+          ],
+          "archive_leaf": 34,
+          "archive_member": "thirdrevisedspec00palmrich_raw_jp2/thirdrevisedspec00palmrich_raw_0034.jp2",
+          "pdf_page": 34,
+          "printed_page": 24
+        },
+        {
+          "title": "Palmer & Rey, Third Revised Specimen Book, 1887. Old Styles, Series 2, printed page 25, archive leaf 35.",
+          "url": "https://archive.org/details/thirdrevisedspec00palmrich/page/n35/mode/1up",
+          "rights": "Printed in San Francisco in 1887. The original printing is in the public domain in the United States.",
+          "rights_url": "https://archive.org/details/thirdrevisedspec00palmrich",
+          "file": "reference/palmer-rey-1887-n0035.jp2",
+          "sha256": "e9c96cf30c4742c41d58373e92c7651af063a56779f7e8b163c52e06e00f1407",
+          "pixels": [
+            5010,
+            3336
+          ],
+          "archive_leaf": 35,
+          "archive_member": "thirdrevisedspec00palmrich_raw_jp2/thirdrevisedspec00palmrich_raw_0035.jp2",
+          "pdf_page": 35,
+          "printed_page": 25
+        },
+        {
+          "title": "American Type Founders Company, Pacific Coast Blue Book, 1896. Old Style No. 2, printed page 171, archive leaf 175.",
+          "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n175/mode/1up",
+          "rights": "Nineteenth-century United States printing in the public domain.",
+          "rights_url": "https://archive.org/details/pacificcoastblue00amerrich",
+          "file": "reference/american-type-founders-company-pacific-1896-n0175.jp2",
+          "sha256": "b410497798679d20c9770870e8f874f3b162845a684e728a852b15bfcb9daad2",
+          "pixels": [
+            2320,
+            4004
+          ],
+          "archive_leaf": 175,
+          "archive_member": "pacificcoastblue00amerrich_jp2/pacificcoastblue00amerrich_0175.jp2",
+          "printed_page": 171
+        },
+        {
+          "title": "American Type Founders Company, Pacific Coast Blue Book, 1896. Old Style No. 2, printed page 172, archive leaf 176.",
+          "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n176/mode/1up",
+          "rights": "Nineteenth-century United States printing in the public domain.",
+          "rights_url": "https://archive.org/details/pacificcoastblue00amerrich",
+          "file": "reference/american-type-founders-company-pacific-1896-n0176.jp2",
+          "sha256": "c1f6e6ebdac5e827245f65c701d2b925378e7b130395a794b90ef3f913be67e8",
+          "pixels": [
+            2320,
+            4004
+          ],
+          "archive_leaf": 176,
+          "archive_member": "pacificcoastblue00amerrich_jp2/pacificcoastblue00amerrich_0176.jp2",
+          "printed_page": 172
+        }
+      ],
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Pillow",
+          "Potrace 1.16",
+          "FontTools"
+        ],
+        "notes": "The inventory records each printed body, setting and native image rectangle."
+      },
+      "characters": 70,
+      "glyphs": 70
     },
     {
       "schema_version": 1,
@@ -9648,7 +10684,7 @@
       "id": "trinal-1888",
       "name": "Trinal 1888",
       "style": "Regular",
-      "version": "1.002",
+      "version": "1.003",
       "postscript_name": "Trinal1888-Regular",
       "year": 1888,
       "designer": "William F. Capitain",
@@ -9656,7 +10692,7 @@
       "description": "Curled Victorian capitals with fine serifs, open bowls, and looping terminals, based on Trinal’s larger sizes.",
       "license": "MIT OR OFL-1.1",
       "sample_text": "PENSION BUREAU",
-      "observed": "A–Z, 0–9 and ampersand, from the 1888 patent and named 1888/1894 specimens. The 24-point letters anchor the revival; documented 18- and 36-point impressions and the patent supply missing forms. K, Q, W, Z, 0, 6 and 7 are redrawn to repair damaged or rough patent impressions.",
+      "observed": "A–Z, 0–9 and ampersand, from the 1888 patent and named 1888, 1889 and 1894 specimens. The 24-point letters anchor the revival; documented 18- and 36-point impressions and the patent supply missing forms. K, Q, W, Z, 0, 6 and 7 are redrawn to repair damaged or rough patent impressions. H and M follow the 36-point TRIUMPHS in the 1889 specimen.",
       "reconstructed": "Modern punctuation and symbols are newly drawn companions. Lowercase input aliases the capitals; this is a capitals-only display face. Spacing, kerning and harmonisation between optical sizes are new. The separate swash initial alphabet and small-size variants are not included.",
       "sources": [
         {
@@ -9686,6 +10722,23 @@
           "file": "reference/USD18671.pdf",
           "rights": "1888 US patent publication, beyond the maximum copyright term; its specification grants a seven-year design patent term. Plate reproduced from the historical patent, not a later digital font.",
           "rights_url": "https://www.copyright.gov/circs/circ15a.pdf"
+        },
+        {
+          "title": "Abridged Specimen Book of Printing Type from Marder, Luse & Co., Type Founders, Chicago, Ill., 1889. New York Public Library copy, HathiTrust page 63, printed page 57.",
+          "url": "https://hdl.handle.net/2027/nyp.33433000824080?urlappend=%3Bseq=63",
+          "file": "reference/marder-luse-1889-hathi-063.png",
+          "rights": "Original United States printing published in Chicago in 1889. The printing is in the public domain.",
+          "rights_url": "https://hdl.handle.net/2027/nyp.33433000824080",
+          "sha256": "2c478947e49ef163e53c8472cdaae1095302f16bbf5881fc7d6a7ee437e36533",
+          "pixels": [
+            4968,
+            6814
+          ],
+          "pdf_page": 63,
+          "hathi_page": 63,
+          "image_object": 876,
+          "source_pdf_sha256": "6de15b9425fe4385c3eadc631d03081ce0954392a42e91327367f0a030539ffc",
+          "printed_page": 57
         }
       ],
       "revival": {
@@ -9708,7 +10761,7 @@
       "id": "victoria-1889",
       "name": "Victoria 1889",
       "style": "Regular",
-      "version": "1.002",
+      "version": "1.003",
       "postscript_name": "Victoria1889-Regular",
       "year": 1889,
       "designer": "Unidentified in the consulted historical specimen",
@@ -9717,8 +10770,8 @@
       "license": "MIT OR OFL-1.1",
       "copyright": "Copyright (c) 2026 Harold Lehmann",
       "sample_text": "BAKED FRESH",
-      "observed": "Directly sampled characters: 0124568ABCDEFGHIKLMNOPQRSTUWX£. See source/tracing.json for individual native crops; larger impressions anchor the master and smaller ones supply missing sorts. Additional directly traced impressions supply 379Y. Exact editions, pages, crops, scale anchors and cleanup are recorded in source/tracing.json and reference/specimen-restoration-sources.json.",
-      "reconstructed": "Inferred alphabet and figure companions: JVZ. Explicit repairs of small observed impressions: W. Details and construction bases are recorded per glyph in source/companions.json. Some missing forms are adapted from the adjacent related historical design, with that page retained as a secondary source. Punctuation and remaining symbols are new MIT project drawings. Lowercase aliases capitals. Spacing and optical-size harmonisation are modern choices; 1889 dates the specimen, not a claimed first issue.",
+      "observed": "Directly sampled characters: 0124568ABCDEFGHIKLMNOPQRSTUWX£. See source/tracing.json for individual native crops; larger impressions anchor the master and smaller ones supply missing sorts. Additional directly traced impressions supply 379Y. Exact editions, pages, crops, scale anchors and cleanup are recorded in source/tracing.json and reference/specimen-restoration-sources.json. The Cincinnati Type Foundry printed J in JOURNEYINGS, V in LOVES, Z in GAZETTEER on page 120 of its 1888 compact edition.",
+      "reconstructed": "The smaller W is repaired from an observed impression. Punctuation and remaining symbols are project drawings. Lowercase input maps to the capitals. The historical date refers to the Boston specimen. The Cincinnati forms follow measured outlines with stroke weights fitted to the display master. All advances are preserved.",
       "sources": [
         {
           "title": "Specimen book from the Boston type foundry (1889), Victoria; printed p. 186, one-based PDF page 192, Internet Archive leaf 192",
@@ -9728,7 +10781,7 @@
           "rights_url": "https://archive.org/metadata/specimenbookfrom00unse"
         },
         {
-          "title": "Specimen book from the Boston type foundry (1889), Atlanta; printed p. 187, one-based PDF page 193, Internet Archive leaf 193; related historical design used only for explicitly inferred companions",
+          "title": "Specimen book from the Boston type foundry (1889), Atlanta; printed p. 187, one-based PDF page 193, Internet Archive leaf 193 (related design retained for comparison)",
           "url": "https://archive.org/details/specimenbookfrom00unse/page/n193/mode/1up",
           "file": "reference/pdf-193.jp2",
           "rights": "1889 US publication, public domain under the maximum historical 95-year term. Library of Congress scan hosted by Internet Archive; retained institutional metadata says the Library is unaware of copyright restrictions. Original native JP2 leaf; no modern digital typeface used.",
@@ -9740,6 +10793,23 @@
           "file": "reference/atf1898-leaf-438.jp2",
           "rights": "1898 US publication, public domain by age. Historical scan and institutional metadata retained; no modern digital font used. Native JP2 page.",
           "rights_url": "https://archive.org/metadata/deskbookofprinti00amer"
+        },
+        {
+          "title": "The Seventeenth Book of Specimens from the Cincinnati Type Foundry, 1888. New York Public Library copy, HathiTrust page 346, printed page 120.",
+          "url": "https://hdl.handle.net/2027/nyp.33433006348324?urlappend=%3Bseq=346",
+          "file": "reference/cincinnati-1888-hathi-346.png",
+          "rights": "Original United States printing published in Cincinnati in 1888. The printing is in the public domain.",
+          "rights_url": "https://hdl.handle.net/2027/nyp.33433006348324",
+          "sha256": "86f5d66453ed00e296197ad8a1f6ac46bc55b29910693e94086d6bf799406942",
+          "pixels": [
+            4058,
+            6458
+          ],
+          "pdf_page": 346,
+          "hathi_page": 346,
+          "image_object": 4838,
+          "source_pdf_sha256": "59acbb7032ddc8e0a7dcba0326b1de7ab62c664008ab57a499d17cd200161bb5",
+          "printed_page": 120
         }
       ],
       "revival": {
@@ -9760,7 +10830,7 @@
       "id": "washington-1889",
       "name": "Washington 1889",
       "style": "Regular",
-      "version": "1.003",
+      "version": "1.004",
       "postscript_name": "Washington1889-Regular",
       "year": 1889,
       "designer": "Unidentified in the consulted historical specimen",
@@ -9769,8 +10839,8 @@
       "license": "MIT OR OFL-1.1",
       "copyright": "Copyright (c) 2026 Harold Lehmann",
       "sample_text": "Musical Academy",
-      "observed": "The 1889 Boston page anchors the face. Central/Boston 1892 and American Type Founders Company 1896/1898 supply larger 4579VWbghkmpuwy impressions. The complete Washington alphabets in the 1897 GPO Job Division specimen, p. 49, establish JQZjq and replace the smaller f/v/z reconstructions. All A–Z and a–z now have located historical impressions. Exact crops and measured baselines distinguish source forms from digital weight harmonisation.",
-      "reconstructed": "The small observed zero remains redrawn. Punctuation and remaining symbols are project drawings. Spacing and weight harmonisation are digital work; h/k/m/w and Z/j/z have wider advances to fit their observed outlines. J/Q/Z/j/q use actual Washington impressions, including the crossing Q tail and curled j descender. The 1889 suffix dates the principal source, not a claim of first release.",
+      "observed": "The 1889 Boston page anchors the face. Central/Boston 1892 and American Type Founders Company 1896/1898 supply larger 4579VWbghkmpuwy impressions. The complete Washington alphabets in the 1897 GPO Job Division specimen, p. 49, establish JQZjq and replace the smaller f/v/z reconstructions. All A–Z and a–z now have located historical impressions. Exact crops and measured baselines distinguish source forms from digital weight harmonisation. The Cincinnati Type Foundry printed 0 in $30 on page 122 of its 1888 compact edition.",
+      "reconstructed": "Punctuation and remaining symbols are project drawings. Spacing and weight harmonisation are digital work; h/k/m/w and Z/j/z have wider advances to fit their observed outlines. J/Q/Z/j/q use actual Washington impressions, including the crossing Q tail and curled j descender. The 1889 suffix dates the principal source, not a claim of first release. The Cincinnati forms follow measured outlines with stroke weights fitted to the display master. All advances are preserved.",
       "sources": [
         {
           "title": "Specimen book from the Boston type foundry (1889), Washington; printed p. 184, one-based PDF page 190, Internet Archive leaf 190",
@@ -9787,7 +10857,7 @@
           "rights_url": "https://archive.org/metadata/CentralBoston1892Specimen"
         },
         {
-          "title": "American Type Founders Collective Specimen Book (1895/1896), Washington Series, printed p. 460",
+          "title": "American Type Founders Company Collective Specimen Book (1895/1896), Washington Series, printed p. 460",
           "url": "https://www.galleyrack.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-smallpart-323-washington-series-central-type-foundry-publicdomain.pdf",
           "file": "reference/atf1896-washington-middle.png",
           "rights": "Original 1895/1896 US specimen material is public domain, expressly identified as such by scan provider David M. MacMillan / Circuitous Root. This is a lossless crop of the historical page image extracted from the scan of the Garland facsimile; modern introductions and commentary are excluded.",
@@ -9806,6 +10876,23 @@
           "file": "reference/gpo1897-leaf-107.jp2",
           "rights": "1897 US government publication, public domain by age. Library of Congress copy digitized by Internet Archive. Retained archive metadata states that the Library is unaware of copyright restrictions. Native JPEG 2000 page; no modern digital font used.",
           "rights_url": "https://archive.org/metadata/specimensofjobdi00unit"
+        },
+        {
+          "title": "The Seventeenth Book of Specimens from the Cincinnati Type Foundry, 1888. New York Public Library copy, HathiTrust page 348, printed page 122.",
+          "url": "https://hdl.handle.net/2027/nyp.33433006348324?urlappend=%3Bseq=348",
+          "file": "reference/cincinnati-1888-hathi-348.png",
+          "rights": "Original United States printing published in Cincinnati in 1888. The printing is in the public domain.",
+          "rights_url": "https://hdl.handle.net/2027/nyp.33433006348324",
+          "sha256": "4c596bcc9e3d4f65202f798be7af0d01ebfe1d813ca9a5ff3ded76ed5d06a704",
+          "pixels": [
+            4058,
+            6458
+          ],
+          "pdf_page": 348,
+          "hathi_page": 348,
+          "image_object": 4866,
+          "source_pdf_sha256": "59acbb7032ddc8e0a7dcba0326b1de7ab62c664008ab57a499d17cd200161bb5",
+          "printed_page": 122
         }
       ],
       "revival": {
