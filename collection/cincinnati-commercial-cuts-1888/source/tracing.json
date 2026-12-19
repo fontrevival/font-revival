@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "font_metrics": {
+    "units_per_em": 1000,
+    "ascent": 940,
+    "descent": -60,
+    "win_ascent": 940,
+    "win_descent": 60,
+    "line_gap": 0,
+    "cap_height": 820,
+    "x_height": 480
+  },
+  "glyphs": {
+    "": {
+      "file": "reference/cincinnati-1888-hathi-232.png",
+      "box": [
+        1623,
+        1592,
+        1822,
+        1729
+      ],
+      "rotation": 0,
+      "erase": [],
+      "threshold": 236,
+      "blur": 0.85,
+      "component_min_area": 12,
+      "fill_holes": 0,
+      "alphamax": 0.9,
+      "tolerance": 0.25,
+      "height": 820,
+      "y_min": 40,
+      "center_vertical": true,
+      "max_ink_dimension": 1340,
+      "bearings": [
+        40,
+        40
+      ]
+    },
+    "": {
+      "file": "reference/cincinnati-1888-nypl-238-1832.png",
+      "box": [
+        0,
+        0,
+        648,
+        192
+      ],
+      "rotation": 0,
+      "erase": [],
+      "threshold": 145,
+      "blur": 0.26,
+      "component_min_area": 4,
+      "fill_holes": 0,
+      "alphamax": 0.9,
+      "tolerance": 0.25,
+      "height": 820,
+      "y_min": 40,
+      "center_vertical": true,
+      "max_ink_dimension": 1340,
+      "bearings": [
+        40,
+        40
+      ],
+      "monochrome_adaptive_threshold": {
+        "radius": 4,
+        "minimum": 70,
+        "maximum": 198,
+        "offset": 7
+      },
+      "frame_threshold": 197,
+      "multitone": {
+        "thresholds": {
+          "primary": 76,
+          "secondary": 144,
+          "tertiary": 197
+        },
+        "separation": "native-mask-bands"
+      },
+      "post_trace_transform": [
+        0.999981342,
+        0.006108614,
+        -0.006108614,
+        0.999981342,
+        2.762123485,
+        -4.328720226
+      ]
+    }
+  }
+}

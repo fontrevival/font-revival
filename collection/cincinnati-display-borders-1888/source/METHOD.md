@@ -1,0 +1,3 @@
+# Cincinnati Display Borders 1888
+
+The left end of the striped panel and a section of its upper edge supply two drawings. The letters inside the frame are excluded. Surviving ink and the opposite end support short straight repairs to the fine outline, hatching and triangles. The border of leaves uses one repeat and the upper left angle. Five measured joins close short breaks in two rings, the diagonal stem and the outer scallop. The shaded divider uses the upper central impression. Three joins along the printed perpendicular stop bridge breaks of six, three and thirty-six pixels. Small interruptions remain in the original shading.

@@ -1,0 +1,7 @@
+# Cincinnati Display Initials 1888
+
+The illustrated letters are separate designs in private-use slots. The source text on printed page 80 identifies the two blackletter series. The examples on printed pages 87 and 88 extend the diamond, floral and hooked designs in the earlier Cincinnati and Palmer & Rey specimens.
+
+The New York Public Library copy survives here in two digital versions. The HathiTrust pages supply the blackletter, floral and diamond settings. The hooked letters come from the finer original layers of Google PDF page 127. Its distinct image objects retain separate groups of PURE WINES. Some edges flake away in the binary image. The tracing record gives measured joins across breaks in the fine strokes. The two cuts of E in PURE WINES confirm the fine lower edge of the shadow. A narrow strip beside I belongs to W and is excluded.
+
+The rail on BANGLE PIN is divided between the letters. Each diamond hangs from a small loop. The letters, links and shadows are original ink. B preserves the clearest outline. The surviving tips of G and P and short stretches of ink along the same slopes locate their sides. The missing right corner of the P tile follows the diagonal below the visible upper segment and the line back to its foot, with the neighbouring I as a check on its height. The thin joins on the surrounding diamonds and the shadow outlines are recorded in native crop pixels. No missing letter is supplied.

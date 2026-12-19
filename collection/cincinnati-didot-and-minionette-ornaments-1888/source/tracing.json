@@ -1,0 +1,240 @@
+{
+  "schema_version": 1,
+  "font_metrics": {
+    "units_per_em": 2000,
+    "ascent": 1880,
+    "descent": -120,
+    "win_ascent": 1880,
+    "win_descent": 120,
+    "line_gap": 0,
+    "cap_height": 1640,
+    "x_height": 960
+  },
+  "glyphs": {
+    "": {
+      "file": "reference/cincinnati-1888-hathi-112.png",
+      "box": [
+        3086,
+        5446,
+        3234,
+        5589
+      ],
+      "rotation": 0,
+      "erase": [],
+      "threshold": 128,
+      "blur": 0.25,
+      "component_min_area": 2,
+      "fill_holes": 0,
+      "alphamax": 1.0,
+      "tolerance": 0.17,
+      "height": 1640,
+      "y_min": 80,
+      "center_vertical": true,
+      "max_ink_dimension": 2680,
+      "bearings": [
+        80,
+        80
+      ]
+    },
+    "": {
+      "file": "reference/cincinnati-1888-hathi-113.png",
+      "box": [
+        551,
+        2805,
+        658,
+        2894
+      ],
+      "rotation": 0,
+      "erase": [],
+      "threshold": 128,
+      "blur": 0.25,
+      "component_min_area": 2,
+      "fill_holes": 0,
+      "alphamax": 1.0,
+      "tolerance": 0.17,
+      "height": 1640,
+      "y_min": 80,
+      "center_vertical": true,
+      "max_ink_dimension": 2680,
+      "bearings": [
+        80,
+        80
+      ]
+    },
+    "": {
+      "file": "reference/cincinnati-1888-hathi-189.png",
+      "box": [
+        530,
+        824,
+        603,
+        877
+      ],
+      "rotation": 270,
+      "erase": [],
+      "threshold": 228,
+      "blur": 0.28,
+      "component_min_area": 4,
+      "fill_holes": 0,
+      "alphamax": 1.0,
+      "tolerance": 0.23,
+      "height": 1640,
+      "y_min": 80,
+      "center_vertical": true,
+      "max_ink_dimension": 2680,
+      "bearings": [
+        80,
+        80
+      ],
+      "frame_threshold": 232,
+      "multitone": {
+        "thresholds": {
+          "primary": 144,
+          "secondary": 198,
+          "tertiary": 232
+        },
+        "separation": "native-mask-bands"
+      },
+      "monochrome_threshold_regions": [
+        {
+          "threshold": 214,
+          "shape": "ellipse",
+          "points_fraction": [
+            [
+              0.31,
+              0.05
+            ],
+            [
+              0.97,
+              0.93
+            ]
+          ]
+        }
+      ]
+    },
+    "": {
+      "file": "reference/cincinnati-1888-hathi-189.png",
+      "box": [
+        527,
+        694,
+        604,
+        771
+      ],
+      "rotation": 0,
+      "erase": [
+        [
+          37,
+          74,
+          43,
+          76
+        ],
+        [
+          74,
+          72,
+          76,
+          76
+        ]
+      ],
+      "threshold": 241,
+      "blur": 0.28,
+      "component_min_area": 4,
+      "fill_holes": 0,
+      "alphamax": 1.0,
+      "tolerance": 0.23,
+      "height": 1640,
+      "y_min": 80,
+      "center_vertical": true,
+      "max_ink_dimension": 2680,
+      "bearings": [
+        80,
+        80
+      ],
+      "frame_threshold": 241,
+      "multitone": {
+        "thresholds": {
+          "primary": 148,
+          "secondary": 206,
+          "tertiary": 241
+        },
+        "separation": "native-mask-bands"
+      },
+      "monochrome_threshold_regions": [
+        {
+          "threshold": 205,
+          "shape": "polygon",
+          "points_fraction": [
+            [
+              0.35064935064935066,
+              0.5844155844155844
+            ],
+            [
+              0.4805194805194805,
+              0.37662337662337664
+            ],
+            [
+              0.6363636363636364,
+              0.33766233766233766
+            ],
+            [
+              0.8181818181818182,
+              0.4155844155844156
+            ],
+            [
+              0.948051948051948,
+              0.5584415584415584
+            ],
+            [
+              0.961038961038961,
+              0.7142857142857143
+            ],
+            [
+              0.7792207792207793,
+              0.8961038961038961
+            ],
+            [
+              0.6493506493506493,
+              0.961038961038961
+            ],
+            [
+              0.45454545454545453,
+              0.8571428571428571
+            ],
+            [
+              0.36363636363636365,
+              0.7012987012987013
+            ],
+            [
+              0.5714285714285714,
+              0.7012987012987013
+            ],
+            [
+              0.5714285714285714,
+              0.5844155844155844
+            ]
+          ]
+        },
+        {
+          "threshold": 229,
+          "shape": "polygon",
+          "points_fraction": [
+            [
+              0.35064935064935066,
+              0.5974025974025974
+            ],
+            [
+              0.5584415584415584,
+              0.5974025974025974
+            ],
+            [
+              0.5584415584415584,
+              0.6883116883116883
+            ],
+            [
+              0.35064935064935066,
+              0.6883116883116883
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}

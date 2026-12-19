@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "cincinnati-english-roman-1888",
+  "name": "Cincinnati English Roman 1888",
+  "style": "Regular",
+  "postscript_name": "CincinnatiEnglishRoman1888-Regular",
+  "year": 1888,
+  "version": "1.000",
+  "designer": "Uncredited in the foundry specimen",
+  "foundry": "Cincinnati Type Foundry",
+  "description": "A compact book roman with a looped Q, a curled foot on the R and separately cut small capitals.",
+  "observed": "On page 17 the Cincinnati Type Foundry printed two related settings, English No. 2 and Three-Line Nonpareil No. 4. Both include complete alphabets, small capitals and lining figures. The Latin text shows the joined ff in effrenata and the æ in præsidium.",
+  "reconstructed": "One scalable family combines the two settings. English supplies M, N, W, 4, the question mark and small capital B. The larger setting supplies the rest. Separation of touching serifs, alignment, side bearings, the shared digit width and kerning are editorial.",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "character_style": "mixed-case",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789,?æ",
+  "character_set_notes": "Both letter cases, ten figures, space, æ, comma and question mark. OpenType features provide the 26 printed small capitals and the ff ligature.",
+  "sample_text": "Cincinnati English Roman",
+  "sources": [
+    {
+      "title": "The Seventeenth Book of Specimens from the Cincinnati Type Foundry, 1888. New York Public Library copy, HathiTrust page 55, printed page 17.",
+      "url": "https://hdl.handle.net/2027/nyp.33433006348324?urlappend=%3Bseq=55",
+      "file": "reference/cincinnati-1888-hathi-055.png",
+      "rights": "Original United States printing published in Cincinnati in 1888. The printing is in the public domain.",
+      "rights_url": "https://hdl.handle.net/2027/nyp.33433006348324",
+      "sha256": "2ff7627d9e29dd2781eac458548698a84c0735c0475c0b632f3c9c5f77a53720",
+      "pixels": [
+        4030,
+        6460
+      ],
+      "pdf_page": 55,
+      "hathi_page": 55,
+      "image_object": 764,
+      "source_pdf_sha256": "59acbb7032ddc8e0a7dcba0326b1de7ab62c664008ab57a499d17cd200161bb5",
+      "printed_page": 17
+    },
+    {
+      "title": "The Seventeenth Book of Specimens from the Cincinnati Type Foundry, 1888. New York Public Library copy, HathiTrust page 55, Google PDF page 56, image 405, printed page 17.",
+      "url": "https://hdl.handle.net/2027/nyp.33433006348324?urlappend=%3Bseq=55",
+      "file": "reference/cincinnati-1888-nypl-056-405.png",
+      "rights": "Original United States printing published in Cincinnati in 1888. The printing is in the public domain.",
+      "rights_url": "https://hdl.handle.net/2027/nyp.33433006348324",
+      "sha256": "c72c231dd4635a5b7a824a0060a0d40ff7ae78b1ff8fca75453ccd18ffed9816",
+      "pixels": [
+        4030,
+        6460
+      ],
+      "pdf_page": 56,
+      "hathi_page": 55,
+      "image_object": 405,
+      "source_pdf_sha256": "aaa22dc16066947c5a113c87973515d4eeb6f0cd4386b05d64339d3112647e53",
+      "printed_page": 17
+    }
+  ],
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Pillow",
+      "Potrace 1.16",
+      "FontTools"
+    ],
+    "notes": "The two PDF image objects are parallel encodings of the same printed page. The inventory gives the body, image and native crop for each drawing."
+  }
+}

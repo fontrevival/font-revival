@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "id": "cincinnati-combination-borders-1888",
+  "kind": "icons",
+  "name": "Cincinnati Combination Borders 1888",
+  "style": "Regular",
+  "version": "1.000",
+  "year": 1888,
+  "postscript_name": "CincinnatiCombinationBorders1888-Regular",
+  "foundry": "Cincinnati Type Foundry",
+  "designer": "Historical engravers uncredited",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "description": "A small rosette and two corners with inward finials from the Cincinnati Type Foundry.",
+  "observed": "A ring with eight rays sits in the centre of the upper ornament on the Original Borders title leaf. It appears alone between Insurance and Companies on page 147. The related Three-Line Minionette No. 6 combines it with a pointed arch. Page 136 shows the two corners alongside loose units and full frames of Nonpareil Borders Nos. 239 and 240.",
+  "reconstructed": "Contours follow the printed ink. The tracing record identifies the crop and any cleaning or rotation for each design.",
+  "sources": [
+    {
+      "title": "The Seventeenth Book of Specimens from the Cincinnati Type Foundry, 1888. New York Public Library copy, HathiTrust page 159.",
+      "url": "https://hdl.handle.net/2027/nyp.33433006348324?urlappend=%3Bseq=159",
+      "file": "reference/cincinnati-1888-hathi-159.png",
+      "rights": "Original United States printing published in Cincinnati in 1888. The printing is in the public domain.",
+      "rights_url": "https://hdl.handle.net/2027/nyp.33433006348324",
+      "sha256": "89bc61f102fa71b0a41887f1322b9beab84bb32b3a80844df4a72c50b3d392de",
+      "pixels": [
+        4026,
+        6444
+      ],
+      "pdf_page": 159,
+      "hathi_page": 159,
+      "image_object": 2220,
+      "source_pdf_sha256": "59acbb7032ddc8e0a7dcba0326b1de7ab62c664008ab57a499d17cd200161bb5"
+    },
+    {
+      "title": "The Seventeenth Book of Specimens from the Cincinnati Type Foundry, 1888. New York Public Library copy, HathiTrust page 174, printed page 136.",
+      "url": "https://hdl.handle.net/2027/nyp.33433006348324?urlappend=%3Bseq=174",
+      "file": "reference/cincinnati-1888-hathi-174.png",
+      "rights": "Original United States printing published in Cincinnati in 1888. The printing is in the public domain.",
+      "rights_url": "https://hdl.handle.net/2027/nyp.33433006348324",
+      "sha256": "5acec752a3f3e876f5579424a6b3c88dd179c5a5dee2c04905777f9c81291821",
+      "pixels": [
+        4026,
+        6434
+      ],
+      "pdf_page": 174,
+      "hathi_page": 174,
+      "image_object": 2430,
+      "source_pdf_sha256": "59acbb7032ddc8e0a7dcba0326b1de7ab62c664008ab57a499d17cd200161bb5",
+      "printed_page": 136
+    }
+  ],
+  "icons": [
+    {
+      "id": "cincinnati-1888-p159-border-rays",
+      "name": "Eight tapering rays around an open ring",
+      "specimen_number": "Original Borders, centre of upper ornament",
+      "source_label": "Original Borders, centre of upper ornament",
+      "tags": [
+        "rosette",
+        "rays",
+        "ring"
+      ],
+      "codepoint": "E000",
+      "glyph": "uniE000",
+      "source_index": 0,
+      "printed_page": null,
+      "pdf_page": 159,
+      "recommended_min_px": 110,
+      "source_location": "New York Public Library copy, HathiTrust page 159"
+    },
+    {
+      "id": "cincinnati-1888-p174-border-n239z",
+      "name": "Rounded corner with two inward scrolls and diamond tips",
+      "specimen_number": "Nonpareil Border No. 239, scrolls turned inwards",
+      "source_label": "Nonpareil Border No. 239, scrolls turned inwards",
+      "tags": [
+        "border",
+        "corner",
+        "curl",
+        "diamond"
+      ],
+      "codepoint": "E001",
+      "glyph": "uniE001",
+      "source_index": 1,
+      "printed_page": 136,
+      "pdf_page": 174,
+      "recommended_min_px": 110,
+      "source_location": "New York Public Library copy, HathiTrust page 174, printed page 136"
+    },
+    {
+      "id": "cincinnati-1888-p174-border-n240i",
+      "name": "Square corner with a diagonal and two inward twigs",
+      "specimen_number": "Nonpareil Border No. 240, twig finials turned inwards",
+      "source_label": "Nonpareil Border No. 240, twig finials turned inwards",
+      "tags": [
+        "border",
+        "corner",
+        "twig",
+        "diagonal"
+      ],
+      "codepoint": "E002",
+      "glyph": "uniE002",
+      "source_index": 1,
+      "printed_page": 136,
+      "pdf_page": 174,
+      "recommended_min_px": 110,
+      "source_location": "New York Public Library copy, HathiTrust page 174, printed page 136"
+    }
+  ],
+  "sample_text": "  ",
+  "font_export_glyphs": "encoded",
+  "cff_charstring_chunk_bytes": 48000,
+  "compact_svg_paths": true,
+  "sprite_max_bytes": 8000000,
+  "web_bundle_max_bytes": 95000000,
+  "proof_source_image": {
+    "max_pixels": 800,
+    "jpeg_quality": 91
+  },
+  "proof_tone_image": {
+    "max_pixels": 490,
+    "jpeg_quality": 91
+  },
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Potrace 1.16",
+      "FontTools",
+      "Pillow"
+    ],
+    "notes": "The inventory distinguishes the two paginations and the preliminary matter. Page coordinates start at the top left of the named original image. Each source identifies its PDF, page and image object."
+  },
+  "proof_specimen_labels": true
+}

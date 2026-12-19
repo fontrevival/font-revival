@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "id": "cincinnati-commercial-cuts-1888",
+  "kind": "icons",
+  "name": "Cincinnati Commercial Cuts 1888",
+  "style": "Regular",
+  "version": "1.000",
+  "year": 1888,
+  "postscript_name": "CincinnatiCommercialCuts1888-Regular",
+  "foundry": "Cincinnati Type Foundry",
+  "designer": "Historical engravers uncredited",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "description": "A script date prefix and a numbered check blank from the 1888 Compact Edition.",
+  "observed": "The date prefix leaves room for the last digit of the year. The check blank has a rolled end, lettering in relief and a sprig passing through the right edge.",
+  "reconstructed": "Contours follow the printed ink. The tracing record identifies the crop and any cleaning or rotation for each design.",
+  "sources": [
+    {
+      "title": "The Seventeenth Book of Specimens from the Cincinnati Type Foundry, 1888. New York Public Library copy, HathiTrust page 232, printed page 10.",
+      "url": "https://hdl.handle.net/2027/nyp.33433006348324?urlappend=%3Bseq=232",
+      "file": "reference/cincinnati-1888-hathi-232.png",
+      "rights": "Original United States printing published in Cincinnati in 1888. The printing is in the public domain.",
+      "rights_url": "https://hdl.handle.net/2027/nyp.33433006348324",
+      "sha256": "0b259e518163fc82a8ae4ec4b65fc08b2bef4d5275c64dcb937f84d4a24bceee",
+      "pixels": [
+        2054,
+        3219
+      ],
+      "pdf_page": 232,
+      "hathi_page": 232,
+      "image_object": 3242,
+      "source_pdf_sha256": "59acbb7032ddc8e0a7dcba0326b1de7ab62c664008ab57a499d17cd200161bb5",
+      "printed_page": 10
+    },
+    {
+      "title": "The Seventeenth Book of Specimens from the Cincinnati Type Foundry, 1888. New York Public Library copy, HathiTrust page 237, Google PDF page 238, image 1832, printed page 15.",
+      "url": "https://hdl.handle.net/2027/nyp.33433006348324?urlappend=%3Bseq=237",
+      "file": "reference/cincinnati-1888-nypl-238-1832.png",
+      "rights": "Original United States printing published in Cincinnati in 1888. The printing is in the public domain.",
+      "rights_url": "https://hdl.handle.net/2027/nyp.33433006348324",
+      "sha256": "6c397af4aea5133f673abba82f98ce0bf1b9c0e30bae77127d2645074e90c7f5",
+      "pixels": [
+        648,
+        192
+      ],
+      "pdf_page": 238,
+      "hathi_page": 237,
+      "image_object": 1832,
+      "source_pdf_sha256": "aaa22dc16066947c5a113c87973515d4eeb6f0cd4386b05d64339d3112647e53",
+      "printed_page": 15
+    }
+  ],
+  "icons": [
+    {
+      "id": "cincinnati-1888-p232-logotype-174",
+      "name": "Sloping 188 date prefix with rounded figures",
+      "specimen_number": "174",
+      "source_label": "Bill-Head Logotypes, No. 174",
+      "tags": [
+        "date",
+        "188",
+        "script",
+        "figures"
+      ],
+      "codepoint": "E000",
+      "glyph": "uniE000",
+      "source_index": 0,
+      "printed_page": 10,
+      "pdf_page": 232,
+      "recommended_min_px": 72,
+      "source_location": "New York Public Library copy, HathiTrust page 232, printed page 10"
+    },
+    {
+      "id": "cincinnati-1888-p237-blank-168",
+      "name": "No. in a sloping panel with a rolled end and flowering sprigs",
+      "specimen_number": "168",
+      "source_label": "Check Blanks, No. 168",
+      "tags": [
+        "number",
+        "scroll",
+        "flowers",
+        "check blank"
+      ],
+      "codepoint": "E001",
+      "glyph": "uniE001",
+      "source_index": 1,
+      "printed_page": 15,
+      "pdf_page": 238,
+      "recommended_min_px": 165,
+      "source_location": "New York Public Library copy, HathiTrust page 237, Google PDF page 238, image 1832, printed page 15",
+      "multitone_layers": [
+        {
+          "glyph": "uniE001.primary",
+          "role": "primary",
+          "opacity": 1
+        },
+        {
+          "glyph": "uniE001.secondary",
+          "role": "secondary",
+          "opacity": 0.55
+        },
+        {
+          "glyph": "uniE001.tertiary",
+          "role": "tertiary",
+          "opacity": 0.25
+        }
+      ]
+    }
+  ],
+  "sample_text": " ",
+  "font_export_glyphs": "encoded",
+  "cff_charstring_chunk_bytes": 48000,
+  "compact_svg_paths": true,
+  "sprite_max_bytes": 8000000,
+  "web_bundle_max_bytes": 95000000,
+  "proof_source_image": {
+    "max_pixels": 800,
+    "jpeg_quality": 91
+  },
+  "proof_tone_image": {
+    "max_pixels": 490,
+    "jpeg_quality": 91
+  },
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Potrace 1.16",
+      "FontTools",
+      "Pillow"
+    ],
+    "notes": "The inventory distinguishes the two paginations and the preliminary matter. Page coordinates start at the top left of the named original image. Each source identifies its PDF, page and image object."
+  },
+  "proof_specimen_labels": true
+}
