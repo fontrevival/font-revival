@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "id": "cincinnati-german-no-3-1888",
+  "name": "Cincinnati German No. 3 1888",
+  "style": "Regular",
+  "postscript_name": "CincinnatiGermanNo31888-Regular",
+  "year": 1888,
+  "version": "1.000",
+  "designer": "Uncredited in the specimens",
+  "foundry": "Cincinnati Type Foundry",
+  "description": "A Fraktur book face with a double curve in W, a loop below x and separate long and round forms of s.",
+  "observed": "The Cincinnati Type Foundry printed Long Primer German No. 3 on page 93. The chart has an I between P and R. The corresponding German No. 411 in the American Type Founders Company specimen of 1896 supplies Q. Its chart has long s and omits j. Both j and round s appear in Cincinnati.",
+  "reconstructed": "One scalable rendering of the two matching settings. The historical I serves for J as in the printed prose. The hyphen key enters the printed double hyphen. The separation of two touching dots on ö, alignment, spacing and kerning are editorial.",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "character_style": "mixed-case",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz1234567890äöüßſ.,⸗-",
+  "character_set_notes": "Uppercase with the original shared I and J, lowercase, long s, ß, three lowercase umlauts, figures, period, comma, double hyphen and space.",
+  "sample_text": "Das Buch der Natur",
+  "sources": [
+    {
+      "title": "The Seventeenth Book of Specimens from the Cincinnati Type Foundry, 1888. New York Public Library copy, HathiTrust page 131, printed page 93.",
+      "url": "https://hdl.handle.net/2027/nyp.33433006348324?urlappend=%3Bseq=131",
+      "file": "reference/cincinnati-1888-hathi-131.png",
+      "rights": "Original United States printing published in Cincinnati in 1888. The printing is in the public domain.",
+      "rights_url": "https://hdl.handle.net/2027/nyp.33433006348324",
+      "sha256": "e5405f6405b959a355e2f2e27e95611c5769d51d0e49dcccd2e0a642a941a158",
+      "pixels": [
+        4026,
+        6430
+      ],
+      "pdf_page": 131,
+      "hathi_page": 131,
+      "image_object": 1828,
+      "source_pdf_sha256": "59acbb7032ddc8e0a7dcba0326b1de7ab62c664008ab57a499d17cd200161bb5",
+      "printed_page": 93
+    },
+    {
+      "title": "The Seventeenth Book of Specimens from the Cincinnati Type Foundry, 1888. New York Public Library copy, HathiTrust page 131, Google PDF page 132, image 958, printed page 93.",
+      "url": "https://hdl.handle.net/2027/nyp.33433006348324?urlappend=%3Bseq=131",
+      "file": "reference/cincinnati-1888-nypl-132-958.png",
+      "rights": "Original United States printing published in Cincinnati in 1888. The printing is in the public domain.",
+      "rights_url": "https://hdl.handle.net/2027/nyp.33433006348324",
+      "sha256": "838d9c3cb60ef6cd995f9879b0041e2c8579d1ea199d9cc30053c974436f74dd",
+      "pixels": [
+        4026,
+        6430
+      ],
+      "pdf_page": 132,
+      "hathi_page": 131,
+      "image_object": 958,
+      "source_pdf_sha256": "aaa22dc16066947c5a113c87973515d4eeb6f0cd4386b05d64339d3112647e53",
+      "printed_page": 93
+    },
+    {
+      "title": "American Type Founders Company Collective Specimen Book 1896, German Plain Faces, 10 Point German No. 411, printed p. 565",
+      "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-23-blackletter-text-german-publicdomain.pdf#page=24",
+      "rights_url": "https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html",
+      "pdf_part": 23,
+      "pdf_page": 24,
+      "printed_page": 565,
+      "file": "reference/american-type-founders-company-collective-1896-p565.jpg",
+      "sha256": "5bb85f92cac65771addbeede7721e3800380fb5a6fc6d4d027689b1d8345e702",
+      "pixels": [
+        5080,
+        7007
+      ],
+      "rights": "Historical United States specimen in the public domain by age. Original source image retained."
+    }
+  ],
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Pillow",
+      "Potrace 1.16",
+      "FontTools"
+    ],
+    "notes": "The native Cincinnati page survives in two binary encodings. The inventory identifies the original files and chart coordinates, including the 1896 comparison."
+  }
+}
