@@ -1,5 +1,9 @@
 # Changes
 
+## 1.003
+
+- Recover the armour and shaded figures of the mounted and standing knights.
+
 ## 1.002
 
 - Recover the narrow lines on the skull and crossed bones.

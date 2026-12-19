@@ -4,7 +4,7 @@ Twenty-five numbered society devices from the American Type Founders Company mis
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**25 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**25 icon(s) · Version 1.002 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/MiscellaneousSocietyEmblems1896-Regular.otf) · [TTF](fonts/MiscellaneousSocietyEmblems1896-Regular.ttf) · [WOFF2](web/MiscellaneousSocietyEmblems1896-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -108,6 +108,7 @@ The fonts and editable font source data are available under your choice of the [
 - [MacKellar, Smiths & Jordan, Eleventh Book of Specimens, 1878, printed p. 933](https://archive.org/details/eleventhbookofsp00mack/page/n855/mode/1up) — Original United States printing published in 1878, public domain. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
 - [Eleventh Book of Specimens, MacKellar, Smiths & Jordan (1878), engraved cuts, p. 904](https://archive.org/details/eleventhbookofsp00mack/page/n813/mode/1up) — Original United States publication of 1878, public domain by age. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
 - [Eleventh Book of Specimens, MacKellar, Smiths & Jordan (1885), engraved cuts, p. 904](https://archive.org/details/cu31924032183760/page/n999/mode/1up) — Original United States publication of 1885, public domain by age. [Rights basis](https://archive.org/details/cu31924032183760).
+- [The Seventeenth Book of Specimens from the Cincinnati Type Foundry, 1888. New York Public Library copy, HathiTrust page 239, Google PDF page 240, image 1865, printed page 17.](https://hdl.handle.net/2027/nyp.33433006348324?urlappend=%3Bseq=239) — Original United States printing published in Cincinnati in 1888. The printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433006348324).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

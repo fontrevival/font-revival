@@ -19,3 +19,9 @@ For the more detailed engravings, the OpenType ccmp feature places sections of t
 ## Carriages and a faceted star
 
 Recover the canopy supports, the line of the whip and the lighter engraved facets on the large star. No. 854 has a short fringe under its canopy. No. 371 has the letters COAL on its tilted cart. Both appear on the carriage pages of the 1882 Cincinnati specimen. On the preceding page No. 1486 has the dark facet on the left of its upper point. No. 1410 shades the opposite half. The revised outlines retain the original advances and character assignments. The records in `cincinnati-impressions.json` preserve the earlier recipes, catalogue numbers, source locations, native crops and observations for each comparison.
+
+## Cut Department in the Cincinnati Compact Edition of 1888
+
+Restore the canopy supports on covered carriage No. 3471. The impression of No. 2225 in Cincinnati on printed page 68 preserves the thin ties beneath the hood, both upright bars and the footboard. Level the ground line before fitting the drawing proportionally within the earlier bounds. Keep all earlier catalogue references and the original advance.
+
+The comparison inventory in `cincinnati-1888-comparisons.json` gives the previous recipe and the selected impression for each revised drawing. Earlier assignments and advances stay in place. Native coordinates precede the page turn. The tracing recipe includes any additional turn used to retain the catalogue orientation.

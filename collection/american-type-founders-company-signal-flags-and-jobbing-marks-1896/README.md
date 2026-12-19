@@ -4,7 +4,7 @@ Wavy signal flags, lettered weather indicators, prescription signs, crosses, ope
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**49 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**49 icon(s) · Version 1.002 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/SignalFlagsAndJobbingMarks1896-Regular.otf) · [TTF](fonts/SignalFlagsAndJobbingMarks1896-Regular.ttf) · [WOFF2](web/SignalFlagsAndJobbingMarks1896-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -109,6 +109,7 @@ The fonts and editable font source data are available under your choice of the [
 - [John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 377, archive leaf 283](https://archive.org/details/lateststandardfa00ryan/page/n283/mode/1up) — 1894 United States foundry publication in the public domain. Library of Congress copy digitized by Internet Archive. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
 - [MacKellar, Smiths & Jordan, Eleventh Book of Specimens (Philadelphia, 1878), printed p. 717, Recipe Marks, archive leaf 619.](https://archive.org/details/eleventhbookofsp00mack/page/n619/mode/1up) — United States foundry book published in 1878, public domain by age. [Rights basis](https://archive.org/metadata/eleventhbookofsp00mack).
 - [The MacKellar, Smiths & Jordan Co., Specimens of Printing Types (Philadelphia, 1892), printed p. 472, medical signs, archive leaf 384.](https://archive.org/details/specimensofprint00mackrich/page/n384/mode/1up) — United States foundry book published in 1892, public domain by age. [Rights basis](https://archive.org/metadata/specimensofprint00mackrich).
+- [Abridged Specimen Book of Printing Type from Marder, Luse & Co., Type Founders, Chicago, Ill., 1889. New York Public Library copy, HathiTrust page 77, printed page 71.](https://hdl.handle.net/2027/nyp.33433000824080?urlappend=%3Bseq=77) — Original United States printing published in Chicago in 1889. The printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000824080).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

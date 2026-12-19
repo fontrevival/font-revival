@@ -12,49 +12,86 @@
   },
   "glyphs": {
     "": {
-      "file": "reference/palmer-rey-1884-n0104.jp2",
+      "file": "reference/palmer-rey-1887-n0235.jp2",
       "box": [
-        2998,
-        1080,
-        3086,
-        1168
+        2931,
+        1876,
+        3012,
+        1960
       ],
-      "threshold": 188,
+      "threshold": 183,
       "rotation": 90,
-      "erase": [
-        [
-          28,
-          76,
-          37,
-          81
-        ]
-      ],
+      "erase": [],
       "blur": 0.23,
       "component_min_area": 4,
-      "alphamax": 0.86,
-      "tolerance": 0.18,
-      "fill_holes": 0,
+      "alphamax": 0.81,
+      "tolerance": 0.15,
+      "fill_holes": 3,
       "advance_width": 1602,
-      "height": 1540.2956223988126,
-      "y_min": 75.83547669217315,
+      "height": 1496.0249155514628,
+      "y_min": 97.96875,
       "bearings": [
-        63.95075578623981,
-        63.56938737663495
+        63.953125,
+        63.56690968947328
       ],
-      "notes": "Fine stripes separate the legs and mark the pointed abdomen of the hanging spider.",
+      "notes": "The long bent legs are continuous and the two rows of stripes stand separately across the pointed abdomen.",
       "monochrome_adaptive_threshold": {
-        "radius": 2.75,
-        "minimum": 108,
-        "maximum": 188,
-        "offset": 5
+        "radius": 1.8,
+        "minimum": 110,
+        "maximum": 183,
+        "offset": -2
       },
+      "monochrome_threshold_regions": [
+        {
+          "points_fraction": [
+            [
+              0.469136,
+              0.642857
+            ],
+            [
+              0.469136,
+              0.714286
+            ],
+            [
+              0.395062,
+              0.714286
+            ],
+            [
+              0.395062,
+              0.642857
+            ]
+          ],
+          "threshold": 176
+        },
+        {
+          "points_fraction": [
+            [
+              0.333333,
+              0.535714
+            ],
+            [
+              0.333333,
+              0.607143
+            ],
+            [
+              0.234568,
+              0.607143
+            ],
+            [
+              0.234568,
+              0.535714
+            ]
+          ],
+          "threshold": 149
+        }
+      ],
       "post_trace_transform": [
-        0.9715507155970876,
-        0,
-        0,
-        0.9715507155970876,
-        1.771509988026196,
-        24.134176307417647
+        0.9742990283410847,
+        0.021769670775025073,
+        -0.021769670775025073,
+        0.9742990283410847,
+        27.786077655258737,
+        13.853956366142256
       ]
     },
     "": {

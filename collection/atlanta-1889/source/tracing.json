@@ -8,6 +8,9 @@
     "x_height": 700
   },
   "review_words": [
+    "CHORUS 16",
+    "VOICE",
+    "VIVID 123",
     "FAIR SIGN",
     "QUICK BROWN FOX",
     "JAZZ VEXES WALTZ",
@@ -521,26 +524,25 @@
       "notes": "Observed impression; transcribed row 14, sort 5. Pixel measurements retained in source/rows.json."
     },
     "V": {
-      "file": "reference/pdf-193.jp2",
+      "file": "reference/cincinnati-1888-hathi-347.png",
       "box": [
-        1537,
-        3149,
-        1567,
-        3171
+        2441,
+        3723,
+        2639,
+        3860
       ],
       "rotation": 0,
       "height": 700,
       "y_min": 0,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.45,
-      "threshold": 150,
-      "fill_holes": 40,
-      "component_min_area": 4,
-      "tolerance": 0.25,
-      "notes": "Observed impression; transcribed row 16, sort 2. Pixel measurements retained in source/rows.json."
+      "ink_width": 932,
+      "advance_width": 1012,
+      "center": true,
+      "blur": 0.9,
+      "threshold": 123,
+      "keep_components": 1,
+      "alphamax": 1.0,
+      "tolerance": 0.23,
+      "notes": "Cincinnati Type Foundry, Three-Line Nonpareil Atlanta, printed page 121, VOICE. The 198 by 137 pixel impression is fitted to a width of 932 units with the earlier advance."
     },
     "5": {
       "file": "reference/pdf-193.jp2",
@@ -722,6 +724,27 @@
       "height": 730,
       "y_min": -10,
       "notes": "Observed 12-point 9; ATF 1898, leaf 439. Row: 9. Uniform scale from 70-pixel ordinary cap body; original digital advance retained."
+    },
+    "1": {
+      "file": "reference/cincinnati-1888-hathi-347.png",
+      "box": [
+        2504,
+        3495,
+        2555,
+        3632
+      ],
+      "rotation": 0,
+      "height": 700,
+      "y_min": 0,
+      "ink_width": 262,
+      "advance_width": 354,
+      "center": true,
+      "blur": 0.9,
+      "threshold": 123,
+      "keep_components": 1,
+      "alphamax": 1.0,
+      "tolerance": 0.23,
+      "notes": "Cincinnati Type Foundry, Three-Line Nonpareil Atlanta, printed page 121, CHORUS 16. The 51 by 137 pixel impression is fitted to a width of 262 units with the earlier advance."
     }
   }
 }

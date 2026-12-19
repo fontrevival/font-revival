@@ -257,12 +257,14 @@
       "notes": "Strongest 24-point independent impression. Where an isolated numeral label enters the crop, the recorded top mask removes it. The original includes differentiated stroke shapes and any detached engraving."
     },
     "": {
+      "file": "reference/atf-collective-1896-part17-page009.jpg",
       "box": [
         2817,
         2790,
         3123,
         3026
       ],
+      "threshold": 145,
       "rotation": 0,
       "erase": [
         [
@@ -270,22 +272,33 @@
           0,
           306,
           4
+        ],
+        [
+          197,
+          79,
+          208,
+          88
+        ],
+        [
+          46,
+          121,
+          55,
+          131
         ]
       ],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1280,
-      "bearings": [
-        40,
-        40
-      ],
       "blur": 0.25,
-      "threshold": 145,
       "component_min_area": 4,
-      "fill_holes": 0,
       "alphamax": 0.94,
       "tolerance": 0.31,
+      "fill_holes": 0,
+      "advance_width": 1129,
+      "height": 823.3852888900916,
+      "y_min": 25.824028967635527,
+      "bearings": [
+        43,
+        45.25599785188251
+      ],
+      "notes": "Keep the closed upper petal of the 1896 impression. The Chicago print confirms that its interior and the space above the short stem are clear. Exclude two detached specks.",
       "frame_threshold": 169,
       "multitone": {
         "thresholds": {
@@ -295,8 +308,14 @@
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/atf-collective-1896-part17-page009.jpg",
-      "notes": "Strongest 24-point independent impression. Where an isolated numeral label enters the crop, the recorded top mask removes it. The original includes differentiated stroke shapes and any detached engraving."
+      "post_trace_transform": [
+        1.0023539769517207,
+        0,
+        0,
+        1.0023539769517207,
+        -3.108282939779201,
+        -1.0299041652069718
+      ]
     },
     "": {
       "box": [

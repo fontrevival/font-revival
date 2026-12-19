@@ -1,5 +1,13 @@
 # Changes
 
+## 1.007
+
+- Recover the face, hand, fringe and panel outline in the tobacco advertisement.
+
+## 1.006
+
+- Restore the outline of the bather and the fine hatching inside and above the BATHS tub.
+
 ## 1.005
 
 - Recover the narrow bars and arched panels of the tall cage.

@@ -12,40 +12,65 @@
   },
   "glyphs": {
     "": {
+      "file": "reference/palmer-rey-1887-n0186.jp2",
       "box": [
-        0,
-        0,
-        444,
-        163
+        966,
+        1695,
+        1126,
+        2148
       ],
-      "rotation": 0,
-      "erase": [],
-      "height": 425.73482366415016,
-      "y_min": 224.41096147589798,
-      "center_vertical": false,
-      "bearings": [
-        38.16201019535647,
-        0
+      "threshold": 182,
+      "rotation": 90,
+      "erase": [
+        [
+          418,
+          62,
+          424,
+          68
+        ],
+        [
+          445,
+          94,
+          453,
+          101
+        ]
       ],
-      "blur": 0.24,
-      "threshold": 175,
-      "component_min_area": 4,
+      "blur": 0.2,
+      "component_min_area": 3,
+      "alphamax": 0.94,
+      "tolerance": 0.17,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 198,
+      "advance_width": 1360,
+      "height": 425.969856544986,
+      "y_min": 224,
+      "bearings": [
+        42,
+        42.584262088483
+      ],
+      "notes": "The engraved contours in all three links continue through the turns. The two places where the links cross are clear in the stronger impression.",
+      "frame_threshold": 182,
       "multitone": {
         "thresholds": {
-          "primary": 97,
-          "secondary": 151,
-          "tertiary": 198
+          "primary": 104,
+          "secondary": 152,
+          "tertiary": 182
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/newspaper-766-296.png",
-      "advance_width": 1360,
-      "ink_width": 1279.5741073196211,
-      "center": false
+      "monochrome_adaptive_threshold": {
+        "radius": 2.72,
+        "minimum": 95,
+        "maximum": 182,
+        "offset": 3
+      },
+      "post_trace_transform": [
+        0.9930604282946675,
+        0,
+        0,
+        0.9930604282946675,
+        -5.666900558144107,
+        5.770921748102296
+      ]
     }
   }
 }

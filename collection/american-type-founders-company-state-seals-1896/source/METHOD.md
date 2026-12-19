@@ -13,3 +13,9 @@ Refine one engraving using clearer Cincinnati impressions from 1882. The 1870 ca
 Recover the finely hatched skies, feathers and landscapes on the seals of Mississippi, Kansas and Illinois. The Cincinnati Type Foundry specimen of 1882 shows Nos. 1329, 538 and 537 on printed page 117. A measured turn of 1.99 degrees levels the Kansas scene. The 1888 book repeats No. 538 at a smaller scale. The revised outlines retain the original advances and character assignments. The records in `cincinnati-impressions.json` preserve the earlier recipes, catalogue numbers, source locations, native crops and observations for each comparison.
 
 For the more detailed engravings, the OpenType ccmp feature places sections of the full outline together. Only the final section advances. Applications without shaping can use the base outline at the same width.
+
+## Cut Department in the Cincinnati Compact Edition of 1888
+
+Recover the eagle, banner and field in the state seal of Iowa. The Cincinnati Type Foundry prints this seal on page 75 as No. 531. Its lighter impression separates the feather tips, the ribbon and the steam vessel behind the soldier. Preserve the original advance and catalogue reference.
+
+The comparison inventory in `cincinnati-1888-comparisons.json` gives the previous recipe and the selected impression for each revised drawing. Earlier assignments and advances stay in place. Native coordinates precede the page turn. The tracing recipe includes any additional turn used to retain the catalogue orientation.

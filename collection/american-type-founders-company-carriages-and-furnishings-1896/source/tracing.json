@@ -186,39 +186,52 @@
       ]
     },
     "": {
+      "file": "reference/cincinnati-1888-hathi-292.png",
       "box": [
-        171,
-        2638,
-        813,
-        3119
+        1373,
+        1677,
+        1893,
+        2078
       ],
+      "threshold": 145,
       "rotation": 0,
       "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1375,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.2,
-      "threshold": 167,
-      "component_min_area": 3,
+      "blur": 0.25,
+      "component_min_area": 4,
+      "alphamax": 0.91,
+      "tolerance": 0.18,
       "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.31,
-      "frame_threshold": 202,
+      "advance_width": 1143,
+      "height": 798.7470241932419,
+      "y_min": 26.34314575050762,
+      "bearings": [
+        41.46166748097488,
+        44.636994981155794
+      ],
+      "notes": "The low suspended step, crossed braces, high projecting shaft and eight spokes match No. 3471. Cincinnati preserves both uprights and the thin diagonal ties beneath the canopy.",
+      "frame_threshold": 205,
       "multitone": {
         "thresholds": {
-          "primary": 85,
-          "secondary": 170,
-          "tertiary": 202
+          "primary": 87,
+          "secondary": 145,
+          "tertiary": 205
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/msj-1878-leaf-0807.jp2",
-      "notes": "Complete numbered engraving. Nearby prices and separately set descriptions are excluded. The clearer 1878 impression supplies the complete etched shading."
+      "monochrome_adaptive_threshold": {
+        "radius": 4,
+        "minimum": 88,
+        "maximum": 205,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        1.0052959670898494,
+        -0.007544802888873377,
+        0.007544802888873377,
+        1.0052959670898494,
+        6.490763593706333,
+        0.1940176334161947
+      ]
     },
     "": {
       "box": [

@@ -840,27 +840,37 @@
       "notes": "Single oval ink spot. Measured native source bounds in the inventory."
     },
     "": {
-      "file": "reference/atf-1896-p591.jpg",
+      "file": "reference/marder-luse-1889-hathi-077.png",
       "box": [
-        3189,
-        4169,
-        3268,
-        4228
+        2467,
+        5505,
+        2553,
+        5603
       ],
-      "threshold": 151,
-      "blur": 0.3,
-      "component_min_area": 6,
+      "threshold": 136,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.58,
+      "component_min_area": 10,
+      "alphamax": 1.14,
+      "tolerance": 0.24,
       "fill_holes": 0,
-      "alphamax": 0.91,
-      "tolerance": 0.3,
-      "height": 1630,
-      "max_ink_dimension": 1630,
+      "advance_width": 1760,
+      "height": 1162.512800325608,
       "y_min": 115,
       "bearings": [
         65,
-        65
+        64.70242626913068
       ],
-      "notes": "Teardrop ink spot with a satellite. Measured native source bounds in the inventory."
+      "notes": "The teardrop and its round satellite recur in the same positions without an isolated spot to the upper left.",
+      "post_trace_transform": [
+        1.0001133703056055,
+        0,
+        0,
+        1.0001133703056055,
+        299.43117108044294,
+        -0.006621861706889831
+      ]
     },
     "": {
       "file": "reference/atf-1896-p591.jpg",

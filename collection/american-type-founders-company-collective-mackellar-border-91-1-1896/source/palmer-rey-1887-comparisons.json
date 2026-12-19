@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "american-type-founders-company-collective-1896-p653-border91s1-1",
+      "codepoint": "E001",
+      "glyph": "uniE001",
+      "previous_primary": {
+        "source_index": 1,
+        "printed_page": null,
+        "pdf_page": 104,
+        "source_label": "Combination Border Series 91, Section 1, No. 1",
+        "source_location": "Palmer & Rey, 1884, archive leaf n104, PDF page 104, Combination Border Series 91, Section 1, No. 1"
+      },
+      "previous_recipe": {
+        "file": "reference/palmer-rey-1884-n0104.jp2",
+        "box": [
+          2998,
+          1080,
+          3086,
+          1168
+        ],
+        "threshold": 188,
+        "rotation": 90,
+        "erase": [
+          [
+            28,
+            76,
+            37,
+            81
+          ]
+        ],
+        "blur": 0.23,
+        "component_min_area": 4,
+        "alphamax": 0.86,
+        "tolerance": 0.18,
+        "fill_holes": 0,
+        "advance_width": 1602,
+        "height": 1540.2956223988126,
+        "y_min": 75.83547669217315,
+        "bearings": [
+          63.95075578623981,
+          63.56938737663495
+        ],
+        "notes": "Fine stripes separate the legs and mark the pointed abdomen of the hanging spider.",
+        "monochrome_adaptive_threshold": {
+          "radius": 2.75,
+          "minimum": 108,
+          "maximum": 188,
+          "offset": 5
+        },
+        "post_trace_transform": [
+          0.9715507155970876,
+          0,
+          0,
+          0.9715507155970876,
+          1.771509988026196,
+          24.134176307417647
+        ]
+      },
+      "source_index": 3,
+      "native_box": [
+        2931,
+        1876,
+        3012,
+        1960
+      ],
+      "advance_width": 1602,
+      "original_bounds": [
+        63.953125,
+        97.96875,
+        1538.4330903105267,
+        1593.9936655514628
+      ],
+      "revised_bounds": [
+        63.95446427465312,
+        120.37859792545547,
+        1538.4375,
+        1571.5946388751354
+      ],
+      "observation": "The long bent legs are continuous and the two rows of stripes stand separately across the pointed abdomen.",
+      "rotation": 270,
+      "edition": 1887,
+      "archive_leaf": 235,
+      "pdf_page": 235,
+      "printed_page": 225,
+      "comparison_impressions": [
+        {
+          "native_box": [
+            2058,
+            1196,
+            2136,
+            1320
+          ],
+          "rotation": 270,
+          "edition": 1887,
+          "archive_leaf": 189,
+          "pdf_page": 189,
+          "printed_page": 179,
+          "source_index": 4
+        }
+      ],
+      "source_label": "Spider at the foot of the brass rule sizes, also Word Ornaments No. 3, character 65",
+      "additional_turn": 180,
+      "original_label": "Combination Border Series 91, Section 1, No. 1",
+      "axes": {
+        "method": "Fit the two rows of leaders immediately beside the spider and the rule below, using pixels darker than 171. Take the median of the three slopes.",
+        "samples": [
+          {
+            "upright": [
+              864,
+              2948,
+              1216,
+              2992
+            ],
+            "pixels": 373,
+            "degrees": 1.2,
+            "residual": 1.32
+          },
+          {
+            "upright": [
+              868,
+              2904,
+              1208,
+              2944
+            ],
+            "pixels": 406,
+            "degrees": 1.276,
+            "residual": 1.57
+          },
+          {
+            "upright": [
+              1272,
+              3064,
+              1576,
+              3096
+            ],
+            "pixels": 328,
+            "degrees": 1.347,
+            "residual": 1.68
+          }
+        ],
+        "counterclockwise_degrees": 1.28
+      },
+      "correction_degrees": 1.28,
+      "correction_order": "before proportional fitting"
+    }
+  ]
+}

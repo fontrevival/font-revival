@@ -1,5 +1,9 @@
 # Changes
 
+## 1.004
+
+- Restore the vessel base, denture contours, guitar and score, balloon netting and fleece from the stronger 1887 impressions.
+
 ## 1.003
 
 - Refine 11 engravings using clearer Cincinnati impressions from 1870, 1882 and 1888.

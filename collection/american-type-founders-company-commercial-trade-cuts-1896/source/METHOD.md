@@ -21,3 +21,15 @@ For the more detailed engravings, the OpenType ccmp feature places sections of t
 ## Decorative cage
 
 Recover the narrow bars and arched panels of the tall cage. The narrow uprights below the projecting roof identify No. 1597 on printed page 148 of the Cincinnati Type Foundry specimen of 1882. Straightening by 0.49 degrees aligns the long bars above the shaped base. The revised outlines retain the original advances and character assignments. The records in `cincinnati-impressions.json` preserve the earlier recipes, catalogue numbers, source locations, native crops and observations for each comparison.
+
+## Palmer & Rey comparisons
+
+Restore the outline of the bather and the fine hatching inside and above the BATHS tub. Compare the outlines and interior strokes in the Cast News Cuts on printed pages 175 and 176 of Palmer & Rey’s 1887 specimen. Read faint lines against the local paper and use separate levels for dark and pale ink. Use the long straight edges where present to correct tilt. Fit each drawing proportionally inside the established bounds.
+
+The comparison inventory in `palmer-rey-1887-comparisons.json` gives the previous recipe and the selected impression for each revised drawing. Earlier assignments and advances stay in place. Native coordinates precede the page turn. The tracing recipe includes any additional turn used to retain the catalogue orientation.
+
+## Tobacco figure in Cincinnati’s 1888 Compact Edition
+
+Recover the face, hand, fringe and panel outline in the tobacco advertisement. Cincinnati’s Compact Edition of 1888 prints the figure as No. 910, with a clearer view of the three flowers, the two rows of fringe and the right side of the mortised panel. Omit the stock number and price inside the panel. Level the long sides of the panel by the median angle of five vertical strokes and preserve the original width.
+
+The comparison inventory in `cincinnati-1888-comparisons.json` gives the previous recipe and the selected impression for each revised drawing. Earlier assignments and advances stay in place. Native coordinates precede the page turn. The tracing recipe includes any additional turn used to retain the catalogue orientation.

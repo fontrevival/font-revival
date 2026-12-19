@@ -3,7 +3,7 @@
   "notes": "Reviewed against the native crops, source comparison and multi-size word proofs. These limits guard body size without equalising historical widths.",
   "rules": [
     {
-      "characters": "ABCDEFGHIJKLMNOPRSTUVWXYZabcdefghijklmnoprstuvwxyz",
+      "characters": "ABCDEFGHIJKLMNOPRSTUWXYZabcdefghijklmnoprstuwxyz",
       "y_max": [
         665,
         735
@@ -15,7 +15,7 @@
       "notes": "Reviewed capital body range: retain moderate optical overshoot and impression irregularity. Lowercase aliases capitals."
     },
     {
-      "characters": "0123456789",
+      "characters": "023456789",
       "y_max": [
         660,
         745
@@ -37,6 +37,46 @@
         0
       ],
       "notes": "Retain the observed or explicitly inferred Q tail below the baseline rather than shrinking the full outline to cap height."
+    },
+    {
+      "characters": "1",
+      "y_min": [
+        -5,
+        5
+      ],
+      "y_max": [
+        694,
+        706
+      ],
+      "ink_width": [
+        256,
+        268
+      ],
+      "advance_width": [
+        354,
+        354
+      ],
+      "notes": "Cincinnati Type Foundry, Three-Line Nonpareil Atlanta, printed page 121, CHORUS 16. The 51 by 137 pixel impression is fitted to a width of 262 units with the earlier advance. The long rising flag begins at about 620 units and the stem is centred near 173. Reduce its horizontal extent from 128 to 99 units in line with the stems of 8. Retain the asymmetrical foot and its tapered ends."
+    },
+    {
+      "characters": "Vv",
+      "y_min": [
+        -5,
+        5
+      ],
+      "y_max": [
+        694,
+        706
+      ],
+      "ink_width": [
+        926,
+        938
+      ],
+      "advance_width": [
+        1012,
+        1012
+      ],
+      "notes": "Cincinnati Type Foundry, Three-Line Nonpareil Atlanta, printed page 121, VOICE. The 198 by 137 pixel impression is fitted to a width of 932 units with the earlier advance. The left and right strokes pass near 327 and 694 at half height. Equalize the printed spans of 132 and 132 units to about 100 against A. Keep the wide straight foot with two pointed ends."
     }
   ]
 }

@@ -44,3 +44,23 @@ Digital advances are retained except where the source-proportioned outline
 needs additional sidebearings, as recorded per glyph. Compare the retained
 source crops with `../specimens/source-review.pdf` and the revision with
 `../specimens/specimen-restoration-review.pdf`.
+
+## Cincinnati Type Foundry, 1888
+
+Use CHORUS 16 and VOICE on printed page 121 for the figure 1 and capital V. The flag on 1 rises from the left. The two arms of V share a long baseline serif.
+
+Cincinnati Type Foundry, Three-Line Nonpareil Atlanta, printed page 121, CHORUS 16. The 51 by 137 pixel impression is fitted to a width of 262 units with the earlier advance. The long rising flag begins at about 620 units and the stem is centred near 173. Reduce its horizontal extent from 128 to 99 units in line with the stems of 8. Retain the asymmetrical foot and its tapered ends.
+
+Cincinnati Type Foundry, Three-Line Nonpareil Atlanta, printed page 121, VOICE. The 198 by 137 pixel impression is fitted to a width of 932 units with the earlier advance. The left and right strokes pass near 327 and 694 at half height. Equalize the printed spans of 132 and 132 units to about 100 against A. Keep the wide straight foot with two pointed ends.
+
+The O in VOICE is plain. The example in SON has a central dot. The plain O remains the default.
+
+The original binary image, caption and body labels are identified in
+`reference/cincinnati-1888.json`. The crop recipe in `tracing.json`
+retains the observed silhouette. The final contours follow the measured
+centre lines, terminal directions and extent of the print. They have
+been redrawn at the weight of the larger display letters in the master.
+The source proof labels these measured drawings as redrawn. The same
+paths appear in `companions.json` for preparation and in `glyphs/` for
+the regular build. The advances and character assignments are unchanged.
+The paired words are in `specimens/cincinnati-1888-review.pdf`.

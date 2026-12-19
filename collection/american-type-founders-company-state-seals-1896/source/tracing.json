@@ -47,39 +47,52 @@
       "notes": "Complete numbered engraving. Nearby prices and separately set descriptions are excluded."
     },
     "": {
+      "file": "reference/cincinnati-1888-nypl-300-2811.png",
       "box": [
-        1957,
-        803,
-        2765,
-        1593
+        0,
+        0,
+        396,
+        392
       ],
+      "threshold": 145,
       "rotation": 0,
       "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1280,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.25,
-      "threshold": 130,
+      "blur": 0.26,
       "component_min_area": 4,
+      "alphamax": 0.91,
+      "tolerance": 0.18,
       "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.31,
-      "frame_threshold": 179,
+      "advance_width": 908,
+      "height": 824.4142135623731,
+      "y_min": 25.585786437626904,
+      "bearings": [
+        40.25,
+        41.45360218224994
+      ],
+      "notes": "The divided ribbon, steam vessel, soldier, agricultural tools and eagle identify No. 2781. The lighter Cincinnati image separates the letters of the motto and the wing feathers.",
+      "frame_threshold": 197,
       "multitone": {
         "thresholds": {
           "primary": 76,
-          "secondary": 135,
-          "tertiary": 179
+          "secondary": 144,
+          "tertiary": 197
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/atf-collective-1896-part32-page017.jpg",
-      "notes": "Complete numbered engraving. Nearby prices and separately set descriptions are excluded."
+      "monochrome_adaptive_threshold": {
+        "radius": 4,
+        "minimum": 70,
+        "maximum": 198,
+        "offset": 7
+      },
+      "post_trace_transform": [
+        0.9986963563290528,
+        0,
+        0,
+        0.9986963563290528,
+        -1.6952469658202176,
+        0.4740191818723929
+      ]
     },
     "": {
       "box": [

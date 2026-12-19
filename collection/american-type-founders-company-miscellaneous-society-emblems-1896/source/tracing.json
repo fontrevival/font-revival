@@ -411,39 +411,52 @@
       "notes": "Complete numbered emblem. The separately set stock numbers, prices and society labels are excluded."
     },
     "": {
+      "file": "reference/cincinnati-1888-nypl-240-1865.png",
       "box": [
-        2996,
-        2341,
-        3614,
-        2854
+        0,
+        0,
+        296,
+        240
       ],
+      "threshold": 145,
       "rotation": 0,
       "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1280,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.25,
-      "threshold": 130,
-      "component_min_area": 4,
+      "blur": 0.32,
+      "component_min_area": 5,
+      "alphamax": 0.91,
+      "tolerance": 0.19,
       "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.31,
-      "frame_threshold": 175,
+      "advance_width": 1031,
+      "height": 814,
+      "y_min": 34,
+      "bearings": [
+        41,
+        41.21816641947703
+      ],
+      "notes": "The tips and forks of both antlers, the ear and the muzzle align after allowing for the different printing angle. The lighter impression separates the tines, eye and nostril and keeps the hatching of the neck.",
+      "frame_threshold": 189,
       "multitone": {
         "thresholds": {
-          "primary": 76,
-          "secondary": 135,
-          "tertiary": 175
+          "primary": 83,
+          "secondary": 137,
+          "tertiary": 189
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/atf-collective-1896-part34-page012.jpg",
-      "notes": "Complete numbered emblem. The separately set stock numbers, prices and society labels are excluded. The open antler profile and broad neck silhouette differ from the finer small No. 3193A."
+      "monochrome_adaptive_threshold": {
+        "radius": 4,
+        "minimum": 87,
+        "maximum": 188,
+        "offset": 10
+      },
+      "post_trace_transform": [
+        0.9376516315999994,
+        0,
+        0,
+        0.9376516315999994,
+        2.556283104399995,
+        27.634017830623634
+      ]
     },
     "": {
       "box": [

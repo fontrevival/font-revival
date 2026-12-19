@@ -302,46 +302,65 @@
       "notes": "Complete numbered engraving. Nearby prices and separately set descriptions are excluded."
     },
     "": {
+      "file": "reference/cincinnati-1888-nypl-268-2298.png",
       "box": [
-        2483,
-        2438,
-        3411,
-        3874
+        0,
+        406,
+        470,
+        1159
       ],
+      "threshold": 145,
       "rotation": 0,
       "erase": [
         [
-          513,
-          998,
-          762,
-          1095
+          351,
+          0,
+          469,
+          89
+        ],
+        [
+          258,
+          455,
+          357,
+          602
         ]
       ],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1280,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.25,
-      "threshold": 130,
+      "blur": 0.28,
       "component_min_area": 4,
+      "alphamax": 0.91,
+      "tolerance": 0.18,
       "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.39,
-      "frame_threshold": 179,
+      "advance_width": 593,
+      "height": 824.8149686595403,
+      "y_min": 25.185031340459663,
+      "bearings": [
+        40.0342546121812,
+        40.25
+      ],
+      "notes": "The branch, the three flowers in the raised hand and the two rows of fringe match No. 3421. The Cincinnati printing separates the face, hand, garment and packages and preserves the right edge of the blank panel.",
+      "frame_threshold": 215,
       "multitone": {
         "thresholds": {
-          "primary": 76,
-          "secondary": 135,
-          "tertiary": 179
+          "primary": 97,
+          "secondary": 162,
+          "tertiary": 215
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/atf-collective-1896-part31-page029.jpg",
-      "notes": "Complete numbered engraving. Nearby prices and separately set descriptions are excluded. The crop recipe records measured exclusions."
+      "monochrome_adaptive_threshold": {
+        "radius": 4,
+        "minimum": 106,
+        "maximum": 218,
+        "offset": 4
+      },
+      "post_trace_transform": [
+        1.0016590023982797,
+        0.0045454150870367456,
+        -0.0045454150870367456,
+        1.0016590023982797,
+        4.5056648577016745,
+        -0.889673030876736
+      ]
     },
     "": {
       "file": "reference/cincinnati-1882-n0167.jp2",
@@ -814,39 +833,65 @@
       "notes": "Complete numbered engraving. Nearby prices and separately set descriptions are excluded. The crop recipe records measured exclusions."
     },
     "": {
+      "file": "reference/palmer-rey-1887-n0186.jp2",
       "box": [
-        3167,
-        1335,
-        3633,
-        1556
+        1473,
+        2340,
+        1615,
+        2651
       ],
-      "rotation": 0,
-      "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1280,
-      "bearings": [
-        40,
-        40
+      "threshold": 176,
+      "rotation": 90,
+      "erase": [
+        [
+          233,
+          15,
+          240,
+          20
+        ],
+        [
+          265,
+          137,
+          270,
+          142
+        ]
       ],
-      "blur": 0.25,
-      "threshold": 130,
-      "component_min_area": 4,
-      "fill_holes": 0,
+      "blur": 0.17,
+      "component_min_area": 2,
       "alphamax": 0.94,
-      "tolerance": 0.31,
-      "frame_threshold": 179,
+      "tolerance": 0.17,
+      "fill_holes": 0,
+      "advance_width": 1360,
+      "height": 555.3677187347196,
+      "y_min": 159.45360218224988,
+      "bearings": [
+        40.55316556949319,
+        40.018256498291976
+      ],
+      "notes": "Fine strokes shade the shoulders and the tub at either end of BATHS. The light diagonal strokes of the shadow above the tub separate.",
+      "frame_threshold": 176,
       "multitone": {
         "thresholds": {
-          "primary": 76,
-          "secondary": 135,
-          "tertiary": 179
+          "primary": 103,
+          "secondary": 144,
+          "tertiary": 176
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/atf-collective-1896-part31-page030.jpg",
-      "notes": "Complete numbered engraving. Nearby prices and separately set descriptions are excluded. Solid BATHS letters on a reversed-out tablet and simplified hatching identify this separate composition from the outline lettering in Boston's tub, No. 2957."
+      "monochrome_adaptive_threshold": {
+        "radius": 1.95,
+        "minimum": 84,
+        "maximum": 176,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        1.0176110059901708,
+        0.007589272054492599,
+        -0.007589272054492599,
+        1.0176110059901708,
+        2.64614070865332,
+        -11.893485104589956
+      ]
     },
     "": {
       "box": [

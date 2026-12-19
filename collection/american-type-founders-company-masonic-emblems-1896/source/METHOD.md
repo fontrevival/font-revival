@@ -13,3 +13,9 @@ Restore the engraving of the radiant eye and six Masonic emblems, including line
 ## Skull above crossed bones
 
 Recover the narrow lines on the skull and crossed bones. The Cincinnati impression of No. 550 on printed page 132 of the 1882 specimen has a white skull with separate hatching at the sides. The black skull and the version in an oval on the same page are different designs. The revised outlines retain the original advances and character assignments. The records in `cincinnati-impressions.json` preserve the earlier recipes, catalogue numbers, source locations, native crops and observations for each comparison.
+
+## Society emblems in the 1888 Compact Edition
+
+Recover the armour and shaded figures of the mounted and standing knights. The lighter impressions on page 18 of the 1888 Compact Edition separate the horse and rider, and reveal the raised sword and armour of the standing knight. The two drawings retain their original codes and advances.
+
+The comparison inventory in `cincinnati-1888-comparisons.json` gives the previous recipe and the selected impression for each revised drawing. Earlier assignments and advances stay in place. Native coordinates precede the page turn. The tracing recipe includes any additional turn used to retain the catalogue orientation.

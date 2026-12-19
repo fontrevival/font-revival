@@ -4,7 +4,7 @@ Engraved commercial words, abbreviations and script initials from the four Handy
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**49 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**49 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/AmericanTypeFoundersCompanyPacificHandyLogotypes1896-Regular.otf) · [TTF](fonts/AmericanTypeFoundersCompanyPacificHandyLogotypes1896-Regular.ttf) · [WOFF2](web/AmericanTypeFoundersCompanyPacificHandyLogotypes1896-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -106,6 +106,7 @@ The fonts and editable font source data are available under your choice of the [
 
 - [Handy Logotypes, Pacific Coast Blue Book, 1896, printed p. 552](https://archive.org/details/pacificcoastblue00amerrich/page/n556/mode/1up) — Original United States catalogue printed in 1896, public domain by age. [Rights basis](https://archive.org/details/pacificcoastblue00amerrich).
 - [Handy Logotypes, Pacific Coast Blue Book, 1896, printed p. 553](https://archive.org/details/pacificcoastblue00amerrich/page/n557/mode/1up) — Original United States catalogue printed in 1896, public domain by age. [Rights basis](https://archive.org/details/pacificcoastblue00amerrich).
+- [Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n250](https://archive.org/details/thirdrevisedspec00palmrich/page/n250/mode/1up) — Printed in San Francisco in 1887. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/thirdrevisedspec00palmrich).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

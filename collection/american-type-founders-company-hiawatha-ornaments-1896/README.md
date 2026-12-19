@@ -4,7 +4,7 @@ Numbered cast ornaments including paired crescent faces, grape and flower motifs
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**9 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**9 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/AmericanTypeFoundersCompanyHiawathaOrnaments1896-Regular.otf) · [TTF](fonts/AmericanTypeFoundersCompanyHiawathaOrnaments1896-Regular.ttf) · [WOFF2](web/AmericanTypeFoundersCompanyHiawathaOrnaments1896-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -105,6 +105,7 @@ The fonts and editable font source data are available under your choice of the [
 **Interpreted or new:** Native ink is isolated with measured masks and traced with original proportions. Separate bands retain light engraving details.
 
 - [American Type Founders Company Collective Specimen Book, printed p. 356, part 17 PDF page 9](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-17-publicdomain.pdf#page=9) — Original United States plate published in 1895/6, public domain. CircuitousRoot scan from the Garland facsimile. The original historical page is retained. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
+- [Abridged Specimen Book of Printing Type from Marder, Luse & Co., Type Founders, Chicago, Ill., 1889. New York Public Library copy, HathiTrust page 61, printed page 55.](https://hdl.handle.net/2027/nyp.33433000824080?urlappend=%3Bseq=61) — Original United States printing published in Chicago in 1889. The printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000824080).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

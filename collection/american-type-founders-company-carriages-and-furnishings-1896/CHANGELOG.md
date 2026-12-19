@@ -1,5 +1,9 @@
 # Changes
 
+## 1.005
+
+- Restore the canopy supports on covered carriage No. 3471.
+
 ## 1.004
 
 - Recover the canopy supports, the line of the whip and the lighter engraved facets on the large star.
