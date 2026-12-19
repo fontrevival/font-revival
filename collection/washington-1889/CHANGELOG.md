@@ -1,5 +1,9 @@
 # Changes
 
+## 1.004
+
+- Fit zero to the price $30 on printed page 122. The oval has its own counter, independent of capital O. The new source is the Cincinnati Type Foundry specimen of 1888. All advances and character assignments are unchanged.
+
 ## 1.003
 
 - Offer fonts and editable font data under the choice MIT or SIL OFL 1.1,

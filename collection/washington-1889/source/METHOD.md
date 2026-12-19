@@ -26,9 +26,9 @@ baselines preserve ascenders and descenders independently of the body height.
 | ATF, *Collective Specimen Book*, 1895/1896 | Printed p. 460 | 54-point `5` in “Not 5 Fit”; 48-point `7p` in “Hid 7 Tip”; 42-point `g` in “Pig”; 30-point `w` in “Show”; 24-point `V` in “Violets” |
 | ATF, *A desk book of printing types*, 1898 | Printed pp. 444–445, native leaves 446–447 | 54-point `h` in “March”; 48-point `y4` in “Monday 4”; 42-point `W` in “Washers”; 30-point `b` and `9` in “Abundance $89” |
 
-The retained native leaves and lossless ATF 1896 crop are described in
+The retained native leaves and lossless American Type Founders Company 1896 crop are described in
 `reference/supplemental-sources.json`. Institutional metadata and source links
-are retained with them. The ATF 1896 crop excludes the modern facsimile's
+are retained with them. The American Type Founders Company 1896 crop excludes the modern facsimile's
 introductory material. `tracing.json` selects the exact individual impressions
 and records cleanup, height, baseline, and advance. The new entries refer to
 zero-based row numbers in `supplemental-rows.json`.
@@ -110,13 +110,7 @@ python scripts/fontrevival.py build washington-1889
 Normal release builds use the canonical `font.ttx`, not the tracing recipe.
 Inspect source comparisons, the full inventory and words at several sizes.
 
-## Remaining reconstructions
-
-The original zero crop is retained for comparison, but its enlarged scan
-outline is replaced with an explicit drawing. Its entry in `companions.json`
-explains the source relationship and inferred details.
-The source-comparison proof labels these as redrawn, as it does the documented
-display-weight refinements above.
+## Other source coverage
 
 Every A–Z and a–z character now has a located Washington impression. Punctuation
 and additional symbols remain project drawings. The 1897 full alphabet supplies
@@ -124,3 +118,19 @@ evidence for these letters independently of the other specimen pages.
 
 The existing vertical font metrics retain sufficient room for the descenders.
 The `g`, `p`, and `y` depths follow the selected larger impressions.
+
+## Cincinnati Type Foundry, 1888
+
+Fit zero to the price $30 on printed page 122. The oval has its own counter, independent of capital O.
+
+Cincinnati Type Foundry, Three-Line Nonpareil Washington, printed page 122, $30. The 83 by 96 pixel impression is fitted to a width of 607 units with the earlier advance. The printed outer oval spans 83 by 96 pixels. The upper and lower ends of the inner oval are offset by less than one source pixel. The two side strokes reduce from 144 and 146 to 97 units to match the other lining figures. The ends are 89 and 90 units thick.
+
+The original binary image, caption and body labels are identified in
+`reference/cincinnati-1888.json`. The crop recipe in `tracing.json`
+retains the observed silhouette. The final contours follow the measured
+centre lines, terminal directions and extent of the print. They have
+been redrawn at the weight of the larger display letters in the master.
+The source proof labels these measured drawings as redrawn. The same
+paths appear in `companions.json` for preparation and in `glyphs/` for
+the regular build. The advances and character assignments are unchanged.
+The paired words are in `specimens/cincinnati-1888-review.pdf`.

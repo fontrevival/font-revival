@@ -3,7 +3,7 @@
   "notes": "Reviewed against the native crops, source comparison and multi-size word proofs. These limits guard body size without equalising historical widths.",
   "rules": [
     {
-      "characters": "ABCDEFGHIJKLMNOPRSTUVWXYZabcdefghijklmnoprstuvwxyz",
+      "characters": "ABCDEFGHIKLMNOPRSTUWXYabcdefghiklmnoprstuwxy",
       "y_max": [
         665,
         735
@@ -37,6 +37,66 @@
         0
       ],
       "notes": "Retain the observed or explicitly inferred Q tail below the baseline rather than shrinking the full outline to cap height."
+    },
+    {
+      "characters": "Jj",
+      "y_min": [
+        -17,
+        -7
+      ],
+      "y_max": [
+        694,
+        706
+      ],
+      "ink_width": [
+        445,
+        457
+      ],
+      "advance_width": [
+        527,
+        527
+      ],
+      "notes": "Cincinnati Type Foundry, Nonpareil Victoria, printed page 120, JOURNEYINGS. The 28 by 34 pixel impression is fitted to a width of 451 units with the earlier advance. The small impression locates the flared head, the right stem near 400 and the raised hook on the left. The printed stem spans roughly 9 pixels of the 28 pixel crop. The fitted stem measures 87 units, between the weights of I and H. The bowl uses the depth and weight of U."
+    },
+    {
+      "characters": "Vv",
+      "y_min": [
+        -5,
+        5
+      ],
+      "y_max": [
+        694,
+        706
+      ],
+      "ink_width": [
+        649,
+        661
+      ],
+      "advance_width": [
+        723,
+        723
+      ],
+      "notes": "Cincinnati Type Foundry, Three-Line Nonpareil Victoria, printed page 120, LOVES. The 138 by 137 pixel impression is fitted to a width of 655 units with the earlier advance. Both diagonal strokes carry nearly equal weight. At the middle of the impression they lie near 224 and 490 units. The flared foot runs continuously between both upturned ends. The cross section of the diagonals is reduced from about 124 to 90 units at the weight of A."
+    },
+    {
+      "characters": "Zz",
+      "y_min": [
+        -5,
+        5
+      ],
+      "y_max": [
+        694,
+        706
+      ],
+      "ink_width": [
+        608,
+        620
+      ],
+      "advance_width": [
+        710,
+        710
+      ],
+      "notes": "Cincinnati Type Foundry, Pica Victoria, printed page 120, GAZETTEER. The 74 by 84 pixel impression is fitted to a width of 614 units with the earlier advance. The diagonal follows the printed line through 355 at half height. A descending wedge at the left end and an ascending wedge on the right distinguish the terminals. The bars reduce from about 126 units on the Pica impression to 81 in the display E."
     }
   ]
 }

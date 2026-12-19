@@ -27,8 +27,8 @@ and useful typographic punctuation are supplied. There are no accent extensions.
 `tracing.json` records every selected crop at full scan resolution. Ryan's 24-point
 UNEXCELLED and STANDARD FACES supply the large A, C, D, E, L, N, R, S, U and X;
 the Inland Printer 24-point lines supply B, F, P, T, V and figures 1–4. Ryan's
-36-point showing supplies G, I, M, O and 5; its 18-point figures supply 8 and 9.
-The patent supplies H, J, Q, W, Y, Z, 0, 6 and 7. The ampersand comes from Ryan's
+36-point showing supplies G, I, O and 5; its 18-point figures supply 8 and 9.
+The patent supplies J, Q, W, Y, Z, 0, 6 and 7. The ampersand comes from Ryan's
 20-point line on p. 131.
 
 The font uses 1000 units per em and a nominal 700-unit cap height. Curved forms
@@ -47,7 +47,7 @@ The remaining punctuation and symbols are new companion drawings.
 
 See [the shared tracing instructions](../../../docs/TRACING.md) for pinned tools,
 cleanup and the exact preparation command. The canonical source is `font.ttx`;
-the tracing recipe recreates this initial release, not future unrecorded TTX edits.
+the tracing recipe records the selected impressions and the digital fitting.
 
 ## Acquisition
 
@@ -68,3 +68,21 @@ The patent's specification grants seven years. All underlying publications are
 nineteenth-century US material; Circular 15A supplies the public-domain term basis.
 The MIT license covers the project's digital revival, not a claim to ownership
 of the historical pages.
+
+
+## Commercial H and M
+
+The 1889 Chicago abridgement shows Trinal Series Two in Double Great
+Primer on printed page 57. Both replacement letters come from TRIUMPHS.
+The H in DELIGHT confirms the rising curled tip on the middle stroke.
+The M preserves the uninterrupted inner edge of the right diagonal.
+The curved crossbar on the smaller H and the straight arms of the small
+Y belong to other cuts. The looped K follows the patent at the design
+size. BANK on the facing page has the lighter, open join of the smaller
+cut. The separate swash initials have their own terminals.
+
+The full page comes from HathiTrust sequence 63 in the New York Public
+Library copy. The page image is the lossless native grayscale decode.
+The two boxes use that image at its original size, measured from the top
+left. The new impressions have 286 and 287 rows of ink respectively.
+Both retain the original cap height, left bearing and advance.

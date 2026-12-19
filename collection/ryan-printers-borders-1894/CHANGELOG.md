@@ -1,5 +1,13 @@
 # Changes
 
+## 1.006
+
+- Recover the scalloped turn, the narrow shaded corner and the open Greek key.
+
+## 1.005
+
+- Recover the open links and ring corner of No. 284 and the fine stems, dots and crossing strokes of nineteen pieces from Nonpareil Borders Nos. 25 to 31.
+
 ## 1.004
 
 - Recover the fine hairlines, links, spirals, beads and hatching of 29 border pieces on Ryan pages 366 and 367. Identify the shaded bead in No. 63 and the bevelled faces of No. 96.

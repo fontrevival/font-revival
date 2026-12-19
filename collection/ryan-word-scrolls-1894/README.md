@@ -4,7 +4,7 @@ Engraved ribbon stock and separate word ornament sidepieces and centres.
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**46 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**46 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/RyanWordScrolls1894-Regular.otf) · [TTF](fonts/RyanWordScrolls1894-Regular.ttf) · [WOFF2](web/RyanWordScrolls1894-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -106,6 +106,7 @@ The fonts and editable font source data are available under your choice of the [
 
 - [John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 372, archive leaf 278](https://archive.org/details/lateststandardfa00ryan/page/n278/mode/1up) — 1894 United States foundry publication in the public domain. Library of Congress copy digitized by Internet Archive. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
 - [John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 373, archive leaf 279](https://archive.org/details/lateststandardfa00ryan/page/n279/mode/1up) — 1894 United States foundry publication in the public domain. Library of Congress copy digitized by Internet Archive. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
+- [Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n209](https://archive.org/details/thirdrevisedspec00palmrich/page/n209/mode/1up) — Printed in San Francisco in 1887. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/thirdrevisedspec00palmrich).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

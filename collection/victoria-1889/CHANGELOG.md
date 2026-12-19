@@ -1,5 +1,9 @@
 # Changes
 
+## 1.003
+
+- Replace the inferred J, V and Z with forms from JOURNEYINGS, LOVES and GAZETTEER on printed page 120. The new source is the Cincinnati Type Foundry specimen of 1888. All advances and character assignments are unchanged.
+
 ## 1.002
 
 - Offer fonts and editable font data under the choice MIT or SIL OFL 1.1,

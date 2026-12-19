@@ -1,5 +1,10 @@
 # Changes
 
+## 1.003
+
+- Restore the curled bar on H and the inner diagonal on M from the 1889 Chicago printing of TRIUMPHS.
+- Preserve character coverage, spacing, kerning and all other outlines.
+
 ## 1.002
 
 - Offer fonts and editable font data under the choice MIT or SIL OFL 1.1,

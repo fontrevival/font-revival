@@ -1013,28 +1013,29 @@
       "notes": "Complete engraving with surviving native proportions."
     },
     "": {
+      "file": "reference/ryan-1894-leaf-329.jp2",
       "box": [
         206,
         529,
         1062,
         1137
       ],
+      "threshold": 145,
       "rotation": 0,
       "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1375,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.46,
-      "threshold": 166,
-      "component_min_area": 3,
+      "blur": 0.28,
+      "component_min_area": 16,
+      "alphamax": 0.91,
+      "tolerance": 0.21,
       "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.31,
+      "advance_width": 1262,
+      "height": 822,
+      "y_min": 26,
+      "bearings": [
+        41.25,
+        41.577215392551125
+      ],
+      "notes": "The Skeleton Chase in Cincinnati confirms the two parallel outlines and their opposite shaded edges. Ryan’s larger grayscale impression preserves the fine upper and right edges. Use local contrast and compensate for the lean of both uprights.",
       "frame_threshold": 200,
       "multitone": {
         "thresholds": {
@@ -1044,8 +1045,20 @@
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/ryan-1894-leaf-329.jp2",
-      "notes": "Complete engraving with surviving native proportions."
+      "monochrome_adaptive_threshold": {
+        "radius": 9,
+        "minimum": 151,
+        "maximum": 199,
+        "offset": 10
+      },
+      "post_trace_transform": [
+        1.0023159084003788,
+        0.001240867094599669,
+        0.01582616726727862,
+        1.0023159084003788,
+        -7.7197001442117426,
+        -1.9284649294237965
+      ]
     },
     "": {
       "box": [

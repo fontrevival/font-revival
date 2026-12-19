@@ -44,3 +44,25 @@ Digital advances are retained except where the source-proportioned outline
 needs additional sidebearings, as recorded per glyph. Compare the retained
 source crops with `../specimens/source-review.pdf` and the revision with
 `../specimens/specimen-restoration-review.pdf`.
+
+## Cincinnati Type Foundry, 1888
+
+Replace the inferred J, V and Z with forms from JOURNEYINGS, LOVES and GAZETTEER on printed page 120.
+
+Cincinnati Type Foundry, Nonpareil Victoria, printed page 120, JOURNEYINGS. The 28 by 34 pixel impression is fitted to a width of 451 units with the earlier advance. The small impression locates the flared head, the right stem near 400 and the raised hook on the left. The printed stem spans roughly 9 pixels of the 28 pixel crop. The fitted stem measures 87 units, between the weights of I and H. The bowl uses the depth and weight of U.
+
+Cincinnati Type Foundry, Three-Line Nonpareil Victoria, printed page 120, LOVES. The 138 by 137 pixel impression is fitted to a width of 655 units with the earlier advance. Both diagonal strokes carry nearly equal weight. At the middle of the impression they lie near 224 and 490 units. The flared foot runs continuously between both upturned ends. The cross section of the diagonals is reduced from about 124 to 90 units at the weight of A.
+
+Cincinnati Type Foundry, Pica Victoria, printed page 120, GAZETTEER. The 74 by 84 pixel impression is fitted to a width of 614 units with the earlier advance. The diagonal follows the printed line through 355 at half height. A descending wedge at the left end and an ascending wedge on the right distinguish the terminals. The bars reduce from about 126 units on the Pica impression to 81 in the display E.
+
+The O in LOVES and BOYS has a central dot. The larger O in SOLD confirms the plain O used in this font. The round second E in SERIES is another variant.
+
+The original binary image, caption and body labels are identified in
+`reference/cincinnati-1888.json`. The crop recipe in `tracing.json`
+retains the observed silhouette. The final contours follow the measured
+centre lines, terminal directions and extent of the print. They have
+been redrawn at the weight of the larger display letters in the master.
+The source proof labels these measured drawings as redrawn. The same
+paths appear in `companions.json` for preparation and in `glyphs/` for
+the regular build. The advances and character assignments are unchanged.
+The paired words are in `specimens/cincinnati-1888-review.pdf`.

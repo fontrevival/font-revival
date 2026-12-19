@@ -299,22 +299,28 @@
       "notes": "Historical impression; candidate row 2, character 7. Crop coordinates in original scan pixels, x right / y down."
     },
     "H": {
-      "file": "reference/patent-plate.png",
+      "file": "reference/marder-luse-1889-hathi-063.png",
       "box": [
-        1577,
-        1535,
-        1645,
-        1610
+        2929,
+        4450,
+        3211,
+        4756
       ],
+      "rotation": 0,
       "height": 700,
       "y_min": 0,
+      "ink_width": 606,
+      "advance_width": 696,
       "bearings": [
         45,
         45
       ],
-      "blur": 0.65,
-      "fill_holes": 4,
-      "notes": "Supplement from D18,671 plate, 9 October 1888. Largest connected ink component; see method notes for repairs."
+      "threshold": 127,
+      "blur": 1.15,
+      "tolerance": 0.36,
+      "alphamax": 1,
+      "keep_components": 1,
+      "notes": "Marder, Luse & Co., printed page 57. Trinal Series Two, Double Great Primer, TRIUMPHS. The middle stroke ends in a fine curl against the right stem. Compare its second impression in DELIGHT. Fit the new ink to the established width and advance."
     },
     "I": {
       "file": "reference/ryan-1894-p131.png",
@@ -367,20 +373,28 @@
       "notes": "Historical impression; candidate row 0, character 6. Crop coordinates in original scan pixels, x right / y down."
     },
     "M": {
-      "file": "reference/ryan-1894-p131.png",
+      "file": "reference/marder-luse-1889-hathi-063.png",
       "box": [
-        519,
-        3072,
-        705,
-        3260
+        2335,
+        4449,
+        2644,
+        4756
       ],
+      "rotation": 0,
       "height": 700,
       "y_min": 0,
+      "ink_width": 691,
+      "advance_width": 775,
       "bearings": [
         42,
         42
       ],
-      "notes": "Historical impression; candidate row 2, character 1. Crop coordinates in original scan pixels, x right / y down."
+      "threshold": 127,
+      "blur": 1.15,
+      "tolerance": 0.36,
+      "alphamax": 1,
+      "keep_components": 1,
+      "notes": "Marder, Luse & Co., printed page 57. Trinal Series Two, Double Great Primer, TRIUMPHS. The inner edge of the right diagonal is intact. Compare the two smaller impressions in MOVEMENT on printed page 56. Fit the new ink to the established width and advance."
     },
     "N": {
       "file": "reference/ryan-1894-p130.png",
@@ -614,5 +628,11 @@
       ],
       "notes": "Evidence for the looped K. The damaged trace is replaced by the repaired drawing in companions.json."
     }
-  }
+  },
+  "review_words": [
+    "TRIUMPHS   DELIGHT",
+    "MORNING   HARMONY",
+    "HOME   HILL   MORE",
+    "THE  MIDNIGHT  HOUR"
+  ]
 }

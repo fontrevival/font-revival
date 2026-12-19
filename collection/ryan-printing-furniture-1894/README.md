@@ -4,7 +4,7 @@ Printshop cabinets, case racks, working stands, brackets, chases and proof press
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**35 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**35 icon(s) · Version 1.002 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/RyanPrintingFurniture1894-Regular.otf) · [TTF](fonts/RyanPrintingFurniture1894-Regular.ttf) · [WOFF2](web/RyanPrintingFurniture1894-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -117,6 +117,7 @@ The fonts and editable font source data are available under your choice of the [
 - [Latest and Standard Faces in Type, printed p. 424](https://archive.org/details/lateststandardfa00ryan/page/n330/mode/1up) — United States edition, 1894, public domain. Library of Congress copy and scan. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
 - [Latest and Standard Faces in Type, printed p. 425](https://archive.org/details/lateststandardfa00ryan/page/n331/mode/1up) — United States edition, 1894, public domain. Library of Congress copy and scan. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
 - [Pacific Coast Blue Book, 1896, p. 53](https://archive.org/details/pacificcoastblue00amerrich/page/n57/mode/1up) — Original United States printing published in 1896, public domain. [Rights basis](https://archive.org/details/pacificcoastblue00amerrich).
+- [The Seventeenth Book of Specimens from the Cincinnati Type Foundry, 1888. New York Public Library copy, HathiTrust page 31, Google PDF page 32, image 212, printed page xxv.](https://hdl.handle.net/2027/nyp.33433006348324?urlappend=%3Bseq=31) — Original United States printing published in Cincinnati in 1888. The printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433006348324).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and
