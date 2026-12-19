@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "id": "cincinnati-roman-no-13-1888",
+  "name": "Cincinnati Roman No. 13 1888",
+  "style": "Regular",
+  "postscript_name": "CincinnatiRomanNo131888-Regular",
+  "year": 1888,
+  "version": "1.000",
+  "designer": "Uncredited in the foundry specimen",
+  "foundry": "Cincinnati Type Foundry",
+  "description": "An old-style book roman with a loop in the tail of Q, a descending J and figures that rise and fall among the lowercase letters.",
+  "observed": "The Cincinnati Type Foundry printed Long Primer No. 13 with German accents on page 95. The chart includes the capital and lowercase alphabets, ä, ö, ü and old-style figures. Pages 6 and 9 show the same design in English and Latin.",
+  "reconstructed": "The German chart and text supply most capitals, all ten figures and the accented letters. The English passage and Latin text supply clearer impressions of several letters, including the looped Q. Straight joins restore measured gaps between surviving ends of thin strokes. The alignment, spacing and kerning are editorial.",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "character_style": "mixed-case",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789äöüæ.,?",
+  "character_set_notes": "Both letter cases, old-style figures, space, ä, ö, ü, æ, period, comma and question mark. OpenType standard ligatures provide the printed ff, fi and fl. The small capitals lose too much detail to include.",
+  "sample_text": "Das Buch der Natur",
+  "sources": [
+    {
+      "title": "The Seventeenth Book of Specimens from the Cincinnati Type Foundry, 1888. New York Public Library copy, HathiTrust page 133, printed page 95.",
+      "url": "https://hdl.handle.net/2027/nyp.33433006348324?urlappend=%3Bseq=133",
+      "file": "reference/cincinnati-1888-hathi-133.png",
+      "rights": "Original United States printing published in Cincinnati in 1888. The printing is in the public domain.",
+      "rights_url": "https://hdl.handle.net/2027/nyp.33433006348324",
+      "sha256": "41c54ffed8220eae53ca13172ccb7c3f5992134fa063e59a19e0388435cf8eb7",
+      "pixels": [
+        4026,
+        6436
+      ],
+      "pdf_page": 133,
+      "hathi_page": 133,
+      "image_object": 1856,
+      "source_pdf_sha256": "59acbb7032ddc8e0a7dcba0326b1de7ab62c664008ab57a499d17cd200161bb5",
+      "printed_page": 95
+    },
+    {
+      "title": "The Seventeenth Book of Specimens from the Cincinnati Type Foundry, 1888. New York Public Library copy, HathiTrust page 44, printed page 6.",
+      "url": "https://hdl.handle.net/2027/nyp.33433006348324?urlappend=%3Bseq=44",
+      "file": "reference/cincinnati-1888-hathi-044.png",
+      "rights": "Original United States printing published in Cincinnati in 1888. The printing is in the public domain.",
+      "rights_url": "https://hdl.handle.net/2027/nyp.33433006348324",
+      "sha256": "c8244af649a38b3498aba5460cf8cb5db17cb0ff458126e3ec79214a028915c1",
+      "pixels": [
+        4030,
+        6442
+      ],
+      "pdf_page": 44,
+      "hathi_page": 44,
+      "image_object": 610,
+      "source_pdf_sha256": "59acbb7032ddc8e0a7dcba0326b1de7ab62c664008ab57a499d17cd200161bb5",
+      "printed_page": 6
+    },
+    {
+      "title": "The Seventeenth Book of Specimens from the Cincinnati Type Foundry, 1888. New York Public Library copy, HathiTrust page 47, printed page 9.",
+      "url": "https://hdl.handle.net/2027/nyp.33433006348324?urlappend=%3Bseq=47",
+      "file": "reference/cincinnati-1888-hathi-047.png",
+      "rights": "Original United States printing published in Cincinnati in 1888. The printing is in the public domain.",
+      "rights_url": "https://hdl.handle.net/2027/nyp.33433006348324",
+      "sha256": "bb0c900e401215b7b5bb17f400619f34c94783f885c5a685e0de3675a6a0046a",
+      "pixels": [
+        4030,
+        6438
+      ],
+      "pdf_page": 47,
+      "hathi_page": 47,
+      "image_object": 652,
+      "source_pdf_sha256": "59acbb7032ddc8e0a7dcba0326b1de7ab62c664008ab57a499d17cd200161bb5",
+      "printed_page": 9
+    }
+  ],
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Pillow",
+      "Potrace 1.16",
+      "FontTools"
+    ],
+    "notes": "The three binary images preserve the original PDF image dimensions. The inventory gives the body, image and native crop for each drawing."
+  }
+}

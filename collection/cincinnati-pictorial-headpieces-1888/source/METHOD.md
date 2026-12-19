@@ -1,0 +1,5 @@
+# Cincinnati Pictorial Headpieces 1888
+
+The numbered settings read after a clockwise quarter turn. The separately printed decorations on the titles and the bill of fare already stand upright. The inventory records the numbered settings and identifies the actual impression used for each drawing. Page references distinguish the HathiTrust scans and the separate image objects in the New York Public Library PDF.
+
+The larger black and white images supply the sharpest lines in the small scrolls. The engraved panels retain three tone levels as well as a monochrome outline. No. 1968 uses the title impression for its terminal rays. No. 1955 uses the Brass Rules heading for its small leaf tips. The fruit and ribbon of No. 1924 have finer shading in the bill of fare. Small marks from adjoining matter and stray ink outside the designs are excluded. The shelf of No. 2007 is levelled against its two long edges. The broad shapes, fine hatching and remaining interruptions of the printed lines follow the selected impressions.
