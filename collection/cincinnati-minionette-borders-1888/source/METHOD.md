@@ -1,0 +1,3 @@
+# Cincinnati Minionette Borders 1888
+
+Each figure uses a single impression. The lighter gray settings supply the shaded arches, tiny leaves, teeth and engraved strokes. Local contrast separates their fine outlines in monochrome. Two joins one and two pixels wide in the lower edges of the narrow diamonds of No. 35 bridge measured breaks between surviving points. The fine lozenges in No. 35 and the shaded scallops and arches in the minionette and one-half patterns use regional thresholds for pale areas. Small original interruptions in the thin rules are retained. The cross and leaves of No. 39 follow the upright setting on page 150. The leaf angle of Two-Line No. 38 and the broken strip of Three-Line No. 7 await stronger sources.
