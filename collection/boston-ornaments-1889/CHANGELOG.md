@@ -1,5 +1,9 @@
 # Changes
 
+## 1.013
+
+- Restore the fine rings of three fasteners and the continuous edges of two horizontal pins.
+
 ## 1.012
 
 - Recover the outer folds and shaded returns of the two striped ribbon ends from the numbered Motto row. Recover petal hatching and the two centres of Series D, No. 5 from clearer impressions in Harper.

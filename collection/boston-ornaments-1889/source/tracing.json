@@ -20624,37 +20624,52 @@
       }
     },
     "": {
-      "file": "reference/boston-270.jp2",
+      "file": "reference/palmer-rey-1887-n0189.jp2",
       "box": [
-        1705,
-        2021,
-        1773,
-        2098
+        3496,
+        2204,
+        3600,
+        2304
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "threshold": 188,
+      "rotation": 270,
+      "erase": [],
+      "blur": 0.38,
+      "component_min_area": 7,
+      "alphamax": 0.87,
+      "tolerance": 0.16,
+      "fill_holes": 1,
+      "advance_width": 1894,
+      "height": 1727.2787321283365,
+      "y_min": 61.77104548490074,
       "bearings": [
-        64,
-        64
+        101,
+        93.84635296605438
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 180,
-      "frame_threshold": 230,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Native scan crop measured against the page grid; catalogue label excluded. Observed orientation retained. Reviewed native contact sheets; recorded masks exclude nested neighbours and catalogue labels without changing ornamental linework. Keep the engraved white spaces open in dense small forms at monochrome threshold 180.",
+      "notes": "A clear interval separates the arcs of the upper half. The concentric lower arcs remain visible below the dark slot.",
+      "frame_threshold": 164,
       "multitone": {
         "thresholds": {
-          "primary": 180,
-          "secondary": 215,
-          "tertiary": 230
+          "primary": 80,
+          "secondary": 121,
+          "tertiary": 164
         },
-        "notes": "Three disjoint regions interpret scan ink strengths after local paper correction; the printed page does not establish separately coloured inks."
-      }
+        "separation": "native-mask-bands"
+      },
+      "monochrome_adaptive_threshold": {
+        "radius": 3,
+        "minimum": 81,
+        "maximum": 188,
+        "offset": 2
+      },
+      "post_trace_transform": [
+        0.9934720503230674,
+        0,
+        0,
+        0.9934720503230674,
+        -7.457493707558001,
+        1.663363226853562
+      ]
     },
     "": {
       "file": "reference/boston-270.jp2",
@@ -20954,70 +20969,100 @@
       }
     },
     "": {
-      "file": "reference/boston-270.jp2",
+      "file": "reference/palmer-rey-1887-n0234.jp2",
       "box": [
-        1046,
-        2165,
-        1111,
-        2242
+        1238,
+        1008,
+        1302,
+        1072
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "threshold": 194,
+      "rotation": 90,
+      "erase": [],
+      "blur": 0.38,
+      "component_min_area": 7,
+      "alphamax": 0.87,
+      "tolerance": 0.16,
+      "fill_holes": 1,
+      "advance_width": 1906,
+      "height": 1733.855718955135,
+      "y_min": 42,
       "bearings": [
-        64,
-        64
+        102,
+        98.70240606996686
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 180,
-      "frame_threshold": 230,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Native scan crop measured against the page grid; catalogue label excluded. Observed orientation retained. Reviewed native contact sheets; recorded masks exclude nested neighbours and catalogue labels without changing ornamental linework. Keep the engraved white spaces open in dense small forms at monochrome threshold 180.",
+      "notes": "The central opening is round. Concentric rings continue along the shaded right side of the medium head.",
+      "frame_threshold": 179,
       "multitone": {
         "thresholds": {
-          "primary": 180,
-          "secondary": 215,
-          "tertiary": 230
+          "primary": 92,
+          "secondary": 141,
+          "tertiary": 179
         },
-        "notes": "Three disjoint regions interpret scan ink strengths after local paper correction; the printed page does not establish separately coloured inks."
-      }
+        "separation": "native-mask-bands"
+      },
+      "monochrome_adaptive_threshold": {
+        "radius": 2.5,
+        "minimum": 72,
+        "maximum": 194,
+        "offset": 3
+      },
+      "post_trace_transform": [
+        1.0287744954042515,
+        0,
+        0,
+        1.0287744954042515,
+        12.588575535001723,
+        -38.95178178135052
+      ]
     },
     "": {
-      "file": "reference/boston-270.jp2",
+      "file": "reference/palmer-rey-1887-n0234.jp2",
       "box": [
-        1187,
-        2165,
-        1266,
-        2242
+        1230,
+        900,
+        1310,
+        980
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "threshold": 194,
+      "rotation": 90,
+      "erase": [],
+      "blur": 0.38,
+      "component_min_area": 7,
+      "alphamax": 0.87,
+      "tolerance": 0.16,
+      "fill_holes": 1,
+      "advance_width": 1928,
+      "height": 1733.4874437115755,
+      "y_min": 30.40123943770834,
       "bearings": [
-        64,
-        64
+        88,
+        83.6040918119661
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 180,
-      "frame_threshold": 230,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Native scan crop measured against the page grid; catalogue label excluded. Observed orientation retained. Reviewed native contact sheets; recorded masks exclude nested neighbours and catalogue labels without changing ornamental linework. Keep the engraved white spaces open in dense small forms at monochrome threshold 180.",
+      "notes": "Five rings surround a round opening. The lighter top and dark right rim can be distinguished from the adjacent inner rings.",
+      "frame_threshold": 179,
       "multitone": {
         "thresholds": {
-          "primary": 180,
-          "secondary": 215,
-          "tertiary": 230
+          "primary": 92,
+          "secondary": 141,
+          "tertiary": 179
         },
-        "notes": "Three disjoint regions interpret scan ink strengths after local paper correction; the printed page does not establish separately coloured inks."
-      }
+        "separation": "native-mask-bands"
+      },
+      "monochrome_adaptive_threshold": {
+        "radius": 2.5,
+        "minimum": 72,
+        "maximum": 194,
+        "offset": 3
+      },
+      "post_trace_transform": [
+        1.0096077751728585,
+        0,
+        0,
+        1.0096077751728585,
+        -2.9649336054168316,
+        -18.06904003081138
+      ]
     },
     "": {
       "file": "reference/boston-270.jp2",
@@ -21053,70 +21098,100 @@
       }
     },
     "": {
-      "file": "reference/boston-270.jp2",
+      "file": "reference/palmer-rey-1887-n0189.jp2",
       "box": [
-        1484,
-        2165,
-        1566,
-        2242
+        3396,
+        1596,
+        3444,
+        1748
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "threshold": 167,
+      "rotation": 90,
+      "erase": [],
+      "blur": 0.24,
+      "component_min_area": 23,
+      "alphamax": 0.87,
+      "tolerance": 0.16,
+      "fill_holes": 1,
+      "advance_width": 1928,
+      "height": 201.36867634026146,
+      "y_min": 790.131662329873,
       "bearings": [
-        64,
-        64
+        93.48679076038789,
+        121.61604663204571
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 180,
-      "frame_threshold": 230,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Native scan crop measured against the page grid; catalogue label excluded. Observed orientation retained. Reviewed native contact sheets; recorded masks exclude nested neighbours and catalogue labels without changing ornamental linework. Keep the engraved white spaces open in dense small forms at monochrome threshold 180.",
+      "notes": "The short shaft has two straight, separate edges and a narrow highlight between its blunt ends.",
+      "frame_threshold": 158,
       "multitone": {
         "thresholds": {
-          "primary": 180,
-          "secondary": 215,
-          "tertiary": 230
+          "primary": 78,
+          "secondary": 114,
+          "tertiary": 158
         },
-        "notes": "Three disjoint regions interpret scan ink strengths after local paper correction; the printed page does not establish separately coloured inks."
-      }
+        "separation": "native-mask-bands"
+      },
+      "monochrome_adaptive_threshold": {
+        "radius": 4,
+        "minimum": 84,
+        "maximum": 167,
+        "offset": 8
+      },
+      "post_trace_transform": [
+        1.0819945159191393,
+        0.002738239339141828,
+        -0.002738239339141828,
+        1.0819945159191393,
+        121.18117986487857,
+        -68.47187672711289
+      ]
     },
     "": {
-      "file": "reference/boston-270.jp2",
+      "file": "reference/palmer-rey-1887-n0189.jp2",
       "box": [
-        1626,
-        2165,
-        1730,
-        2242
+        3396,
+        1988,
+        3444,
+        2172
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "threshold": 167,
+      "rotation": 270,
+      "erase": [],
+      "blur": 0.24,
+      "component_min_area": 23,
+      "alphamax": 0.87,
+      "tolerance": 0.16,
+      "fill_holes": 1,
+      "advance_width": 1928,
+      "height": 145.63302501435987,
+      "y_min": 828,
       "bearings": [
-        64,
-        64
+        70.0,
+        105
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 180,
-      "frame_threshold": 230,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Native scan crop measured against the page grid; catalogue label excluded. Observed orientation retained. Reviewed native contact sheets; recorded masks exclude nested neighbours and catalogue labels without changing ornamental linework. Keep the engraved white spaces open in dense small forms at monochrome threshold 180.",
+      "notes": "The pin tapers to a continuous point. The short highlight starts at the square end.",
+      "frame_threshold": 158,
       "multitone": {
         "thresholds": {
-          "primary": 180,
-          "secondary": 215,
-          "tertiary": 230
+          "primary": 80,
+          "secondary": 120,
+          "tertiary": 158
         },
-        "notes": "Three disjoint regions interpret scan ink strengths after local paper correction; the printed page does not establish separately coloured inks."
-      }
+        "separation": "native-mask-bands"
+      },
+      "monochrome_adaptive_threshold": {
+        "radius": 4,
+        "minimum": 81,
+        "maximum": 167,
+        "offset": 8
+      },
+      "post_trace_transform": [
+        1.013816437574893,
+        0.01606789170899485,
+        -0.01606789170899485,
+        1.013816437574893,
+        123.02086421906813,
+        -9.844892109828265
+      ]
     },
     "": {
       "file": "reference/boston-270.jp2",
