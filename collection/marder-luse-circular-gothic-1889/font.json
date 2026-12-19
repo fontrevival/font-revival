@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "id": "marder-luse-circular-gothic-1889",
+  "name": "Marder Luse Circular Gothic 1889",
+  "style": "Regular",
+  "postscript_name": "MarderLuseCircularGothic1889-Regular",
+  "year": 1889,
+  "version": "1.000",
+  "designer": "William F. Capitain",
+  "foundry": "Marder, Luse & Co., Chicago",
+  "description": "A light, forward-sloping Gothic with a low V-shaped bar crossing A and H, a hooked Q and a long final stroke on n.",
+  "observed": "The Chicago specimen sets Circular Gothic in five sizes. The A in COMPANY and the H in TELEPHONE extend below the line. Palmer & Rey show the same broad W and rounded terminals. William F. Capitain’s drawing shows two forms of H and M and the paired vowels.",
+  "reconstructed": "Chicago supplies 48 outlines, Palmer & Rey supply eleven and the signed patent drawing supplies sixteen, including X, Z, j and q. The space, spacing pairs, baseline alignment and allowances for curved letters are editorial. The question mark follows the separation of the dot in the drawing.",
+  "character_style": "mixed-case",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,;:!?-&$ÆŒæœ",
+  "character_set_notes": "Complete upper and lower case, all ten figures, nine punctuation and currency signs, Æ, Œ, æ, œ and space.",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "sample_text": "Pro Bono Publico",
+  "sources": [
+    {
+      "title": "Abridged Specimen Book of Printing Type from Marder, Luse & Co., Type Founders, Chicago, Ill., 1889. New York Public Library copy, HathiTrust page 55, printed page 49.",
+      "url": "https://hdl.handle.net/2027/nyp.33433000824080?urlappend=%3Bseq=55",
+      "file": "reference/marder-luse-1889-p49.png",
+      "rights": "Original United States printing published in Chicago in 1889. The printing is in the public domain.",
+      "rights_url": "https://hdl.handle.net/2027/nyp.33433000824080",
+      "sha256": "c87b69b105b4533cba60a6c1a04f9bbb0c1e88b38bf17b36a3d0dd9c67d220f0",
+      "pixels": [
+        4968,
+        6814
+      ],
+      "pdf_page": 55,
+      "hathi_page": 55,
+      "image_object": 764,
+      "source_pdf_sha256": "6de15b9425fe4385c3eadc631d03081ce0954392a42e91327367f0a030539ffc",
+      "printed_page": 49
+    },
+    {
+      "title": "Palmer & Rey, Third Revised Specimen Book, 1887. Circular Gothic, printed page 95, PDF page 105.",
+      "file": "reference/palmer-1887-n105.jp2",
+      "url": "https://archive.org/details/thirdrevisedspec00palmrich/page/n105/mode/1up",
+      "rights_url": "https://archive.org/details/thirdrevisedspec00palmrich",
+      "rights": "Printed in San Francisco in 1887. The original printing is in the public domain in the United States.",
+      "archive_leaf": 105,
+      "archive_member": "thirdrevisedspec00palmrich_raw_jp2/thirdrevisedspec00palmrich_raw_0105.jp2",
+      "sha256": "d915ec314560ca930c8d1c5a535386941e4ce5c91ed107f1adb089ce93a9bf4e",
+      "pixels": [
+        5010,
+        3336
+      ],
+      "pdf_page": 105,
+      "printed_page": 95
+    },
+    {
+      "title": "William F. Capitain, Font of Printing Type. United States design patent 16,102, May 26, 1885, drawing on page 1.",
+      "file": "reference/capitain-d16102.png",
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D016102",
+      "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D016102",
+      "rights": "Original United States patent drawing published in 1885. The drawing is in the public domain in the United States.",
+      "sha256": "cd3551c3b1172bf0677107b14ee1dd943c1cbbec8c87db040eab0ff25209a8d5",
+      "pixels": [
+        2320,
+        3408
+      ],
+      "pdf_page": 1,
+      "source_pdf_sha256": "0439890aef292e1f3917d9ba68b586cab9fbd86e320e7f6c5465cf6e374b7cf3"
+    }
+  ],
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Pillow",
+      "Potrace 1.16",
+      "FontTools"
+    ],
+    "notes": "Preserve the incline of the printed strokes. The M and the descending H follow the large Chicago setting. See source/inventory.json for the individual witnesses."
+  }
+}

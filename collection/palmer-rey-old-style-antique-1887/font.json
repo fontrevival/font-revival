@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": "palmer-rey-old-style-antique-1887",
+  "name": "Palmer and Rey Old Style Antique 1887",
+  "style": "Regular",
+  "postscript_name": "PalmerReyOldStyleAntique1887-Regular",
+  "year": 1887,
+  "version": "1.000",
+  "designer": "Uncredited in the specimen",
+  "foundry": "Palmer & Rey",
+  "description": "A broad slab serif with a long foot on the L, a descending J and old-style figures.",
+  "observed": "Palmer & Rey printed Old Style Antique in seven sizes. The Great Primer setting reads “EVERY MAN WILL BE THY Friend if thou hast wherewith to spend 8”. The Government Printing Office shows four complete alphabets under the same name.",
+  "reconstructed": "The 1897 sheet supplies the capitals J, Q, X and Z and the lowercase j, q, x and z missing from this page. Its clear impressions of C, G, K, P, b, g, y and the figures 0 through 3 complete the selection. The other printed characters come from Palmer & Rey. The two pages agree on the shape of the L, the curled foot of t and the heights of the low figures. Vertical alignment, spacing and pair adjustments are editorial.",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "character_style": "mixed-case",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,;’",
+  "character_set_notes": "Both cases, all ten figures, space, period, comma, semicolon and right single quotation mark for the apostrophe.",
+  "sample_text": "Old Style Antique",
+  "sources": [
+    {
+      "title": "Palmer & Rey, Third Revised Specimen Book, 1887. Old Style Antique, printed page 118, archive leaf n128.",
+      "file": "reference/palmer-rey-1887-n0128.jp2",
+      "url": "https://archive.org/details/thirdrevisedspec00palmrich/page/n128/mode/1up",
+      "rights_url": "https://archive.org/details/thirdrevisedspec00palmrich",
+      "rights": "Printed in San Francisco in 1887. The original printing is in the public domain in the United States.",
+      "archive_leaf": 128,
+      "archive_member": "thirdrevisedspec00palmrich_raw_jp2/thirdrevisedspec00palmrich_raw_0128.jp2",
+      "sha256": "4fd09ecd946742dcc9939a623af31f291dbf38227a415cb833d8de0f51bf59f8",
+      "pixels": [
+        5010,
+        3336
+      ],
+      "pdf_page": 128,
+      "printed_page": 118
+    },
+    {
+      "title": "United States Government Printing Office, Specimens of the Job Division Type, 1897. Old Style Antique, printed page 69, archive leaf n145.",
+      "file": "reference/gpo1897-leaf-145.jp2",
+      "url": "https://archive.org/details/specimensofjobdi00unit/page/n145/mode/1up",
+      "rights_url": "https://archive.org/metadata/specimensofjobdi00unit",
+      "rights": "The United States Government Printing Office published this specimen in Washington in 1897. The original publication is in the public domain in the United States.",
+      "archive_leaf": 145,
+      "archive_member": "specimensofjobdi00unit_jp2/specimensofjobdi00unit_0145.jp2",
+      "sha256": "387c1852926757e71547c3f6bed70c9b5e8b6ab45b560c3a331467bdcc68fa9f",
+      "pixels": [
+        2674,
+        3813
+      ],
+      "printed_page": 69
+    }
+  ],
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Pillow",
+      "Potrace 1.16",
+      "FontTools"
+    ],
+    "notes": "The inventory records the book, body and source position for each printed character. All bodies contribute to one scalable design."
+  }
+}

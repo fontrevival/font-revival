@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "palmer-rey-elzevir-italic-1887",
+  "name": "Palmer and Rey Elzevir Italic 1887",
+  "style": "Regular",
+  "postscript_name": "PalmerReyElzevirItalic1887-Regular",
+  "year": 1887,
+  "version": "1.000",
+  "designer": "Uncredited in the specimen",
+  "foundry": "Palmer & Rey",
+  "description": "An italic with curled capitals, a loop in the w, descending figures and a separate long s.",
+  "observed": "Palmer & Rey printed Elzevir Italic in Long Primer, Pica and English. The English J has a crossbar. Its N has a curled entry and a long right leg. Beneath the alphabet are two combinations beginning with Q and a row of joined letters.",
+  "reconstructed": "The English setting supplies the main alphabet. Pica supplies q, u and the closed zero. Long Primer supplies j and x. The alternate capitals and the punctuation also come from this sheet. Sizing, spacing and the choice of default forms are editorial.",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "character_style": "mixed-case",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789ſ.,;!?-’",
+  "character_set_notes": "Both cases, all ten figures, long s, space, period, comma, semicolon, hyphen, apostrophe, question mark and exclamation point. Stylistic set ss01 selects eight alternate capitals. Discretionary ligatures select thirteen printed combinations.",
+  "sample_text": "The Elzevir types",
+  "sources": [
+    {
+      "title": "Palmer & Rey, Third Revised Specimen Book, 1887. Elzevir, printed page 26, PDF page 36.",
+      "file": "reference/palmer-rey-1887-n0036.jp2",
+      "url": "https://archive.org/details/thirdrevisedspec00palmrich/page/n36/mode/1up",
+      "rights_url": "https://archive.org/details/thirdrevisedspec00palmrich",
+      "rights": "Printed in San Francisco in 1887. The original printing is in the public domain in the United States.",
+      "archive_leaf": 36,
+      "archive_member": "thirdrevisedspec00palmrich_raw_jp2/thirdrevisedspec00palmrich_raw_0036.jp2",
+      "sha256": "2392ee5466b82999241bbe71642011b20c5b8edb1e0af3869af9e2573b9b40e4",
+      "pixels": [
+        5010,
+        3336
+      ],
+      "pdf_page": 36,
+      "printed_page": 26
+    }
+  ],
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Pillow",
+      "Potrace 1.16",
+      "FontTools"
+    ],
+    "notes": "The inventory records each printed body and word. The three settings share one scalable font."
+  }
+}

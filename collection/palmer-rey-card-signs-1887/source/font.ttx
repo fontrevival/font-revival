@@ -1,0 +1,576 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ttFont sfntVersion="OTTO" ttLibVersion="4.64">
+
+  <GlyphOrder>
+    <!-- The 'id' attribute is only for humans; it is ignored when parsed. -->
+    <GlyphID id="0" name=".notdef"/>
+    <GlyphID id="1" name="uniE000"/>
+    <GlyphID id="2" name="uniE001"/>
+    <GlyphID id="3" name="uniE002"/>
+    <GlyphID id="4" name="space"/>
+  </GlyphOrder>
+
+  <head>
+    <!-- Most of this table will be recalculated by the compiler -->
+    <tableVersion value="1.0"/>
+    <fontRevision value="1.0"/>
+    <checkSumAdjustment value="0x4de10d36"/>
+    <magicNumber value="0x5f0f3cf5"/>
+    <flags value="00000000 00000011"/>
+    <unitsPerEm value="2000"/>
+    <created value="Thu Jan  1 00:00:00 2026"/>
+    <modified value="Thu Jan  1 00:00:00 2026"/>
+    <xMin value="60"/>
+    <yMin value="0"/>
+    <xMax value="1601"/>
+    <yMax value="1724"/>
+    <macStyle value="00000000 00000000"/>
+    <lowestRecPPEM value="3"/>
+    <fontDirectionHint value="2"/>
+    <indexToLocFormat value="0"/>
+    <glyphDataFormat value="0"/>
+  </head>
+
+  <hhea>
+    <tableVersion value="0x00010000"/>
+    <ascent value="1880"/>
+    <descent value="-120"/>
+    <lineGap value="0"/>
+    <advanceWidthMax value="1680"/>
+    <minLeftSideBearing value="60"/>
+    <minRightSideBearing value="60"/>
+    <xMaxExtent value="1601"/>
+    <caretSlopeRise value="1"/>
+    <caretSlopeRun value="0"/>
+    <caretOffset value="0"/>
+    <reserved0 value="0"/>
+    <reserved1 value="0"/>
+    <reserved2 value="0"/>
+    <reserved3 value="0"/>
+    <metricDataFormat value="0"/>
+    <numberOfHMetrics value="5"/>
+  </hhea>
+
+  <maxp>
+    <tableVersion value="0x5000"/>
+    <numGlyphs value="5"/>
+  </maxp>
+
+  <OS_2>
+    <!-- The fields 'usFirstCharIndex' and 'usLastCharIndex'
+         will be recalculated by the compiler -->
+    <version value="3"/>
+    <xAvgCharWidth value="1256"/>
+    <usWeightClass value="400"/>
+    <usWidthClass value="5"/>
+    <fsType value="00000000 00000000"/>
+    <ySubscriptXSize value="0"/>
+    <ySubscriptYSize value="0"/>
+    <ySubscriptXOffset value="0"/>
+    <ySubscriptYOffset value="0"/>
+    <ySuperscriptXSize value="0"/>
+    <ySuperscriptYSize value="0"/>
+    <ySuperscriptXOffset value="0"/>
+    <ySuperscriptYOffset value="0"/>
+    <yStrikeoutSize value="0"/>
+    <yStrikeoutPosition value="0"/>
+    <sFamilyClass value="0"/>
+    <panose>
+      <bFamilyType value="0"/>
+      <bSerifStyle value="0"/>
+      <bWeight value="0"/>
+      <bProportion value="0"/>
+      <bContrast value="0"/>
+      <bStrokeVariation value="0"/>
+      <bArmStyle value="0"/>
+      <bLetterForm value="0"/>
+      <bMidline value="0"/>
+      <bXHeight value="0"/>
+    </panose>
+    <ulUnicodeRange1 value="00000000 00000000 00000000 00000001"/>
+    <ulUnicodeRange2 value="00010000 00000000 00000000 00000000"/>
+    <ulUnicodeRange3 value="00000000 00000000 00000000 00000000"/>
+    <ulUnicodeRange4 value="00000000 00000000 00000000 00000000"/>
+    <achVendID value="????"/>
+    <fsSelection value="00000000 00000000"/>
+    <usFirstCharIndex value="32"/>
+    <usLastCharIndex value="57346"/>
+    <sTypoAscender value="1880"/>
+    <sTypoDescender value="-120"/>
+    <sTypoLineGap value="0"/>
+    <usWinAscent value="1880"/>
+    <usWinDescent value="120"/>
+    <ulCodePageRange1 value="00000000 00000000 00000000 00000000"/>
+    <ulCodePageRange2 value="00000000 00000000 00000000 00000000"/>
+    <sxHeight value="960"/>
+    <sCapHeight value="1640"/>
+    <usDefaultChar value="0"/>
+    <usBreakChar value="32"/>
+    <usMaxContext value="0"/>
+  </OS_2>
+
+  <name>
+    <namerecord nameID="0" platformID="3" platEncID="1" langID="0x409">
+      Copyright (c) 2026 Harold Lehmann. Historical design: Historical engravers uncredited.
+    </namerecord>
+    <namerecord nameID="1" platformID="3" platEncID="1" langID="0x409">
+      Palmer and Rey Card Signs 1887
+    </namerecord>
+    <namerecord nameID="2" platformID="3" platEncID="1" langID="0x409">
+      Regular
+    </namerecord>
+    <namerecord nameID="3" platformID="3" platEncID="1" langID="0x409">
+      PalmerandReyCardSigns1887-Regular;1.000
+    </namerecord>
+    <namerecord nameID="4" platformID="3" platEncID="1" langID="0x409">
+      Palmer and Rey Card Signs 1887 Regular
+    </namerecord>
+    <namerecord nameID="5" platformID="3" platEncID="1" langID="0x409">
+      Version 1.000
+    </namerecord>
+    <namerecord nameID="6" platformID="3" platEncID="1" langID="0x409">
+      PalmerandReyCardSigns1887-Regular
+    </namerecord>
+    <namerecord nameID="8" platformID="3" platEncID="1" langID="0x409">
+      Harold Lehmann
+    </namerecord>
+    <namerecord nameID="9" platformID="3" platEncID="1" langID="0x409">
+      Historical engravers uncredited
+    </namerecord>
+    <namerecord nameID="10" platformID="3" platEncID="1" langID="0x409">
+      Three broad suit signs for large cards in the San Francisco specimen.
+    </namerecord>
+    <namerecord nameID="11" platformID="3" platEncID="1" langID="0x409">
+      https://github.com/haroldus-/font-revival
+    </namerecord>
+    <namerecord nameID="13" platformID="3" platEncID="1" langID="0x409">
+      Font Revival font licensing
+
+Copyright (c) 2026 Harold Lehmann
+SPDX-License-Identifier: MIT OR OFL-1.1
+
+The Font Software is available under your choice of the MIT License (LICENSE)
+or the SIL Open Font License, Version 1.1 (OFL.txt). You may choose either
+license; you do not have to comply with both. No Reserved Font Names are
+declared. Keep the notices required by the license you choose when
+redistributing the Font Software.
+
+Within each collection/&lt;family&gt;/ directory, or its corresponding directory
+in a release archive, this choice covers the following original project work:
+
+- Desktop fonts in fonts/ (.otf and .ttf).
+- Webfonts in web/ (.woff and .woff2).
+- Editable font source data under source/ (.ttx, .json and .svg), including
+  masters, glyph outlines, tracing data and reviewed font approximations.
+
+It also covers the generated browsing fonts in site/icon-fonts/ (.woff2).
+The license field in font.json describes this Font Software, rather than
+every file in a family directory.
+
+Other original project work, including standalone SVG/PNG artwork outside
+source/, CSS, scripts, documentation and specimen layouts, uses the MIT
+License. Historical reference material retains its recorded rights status;
+no ownership of underlying public-domain designs is claimed. These grants
+apply only to rights held by the project copyright holder.
+
+The separately developed Font Revival editor is proprietary and is covered
+by its own notices. These licenses do not license the editor.
+
+License texts accompany this notice in LICENSE and OFL.txt.
+https://font-revival.com/FONT-LICENSES.txt
+
+MIT License
+
+Copyright (c) 2026 Harold Lehmann
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Copyright (c) 2026 Harold Lehmann
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://openfontlicense.org
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION &amp; CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+    </namerecord>
+    <namerecord nameID="14" platformID="3" platEncID="1" langID="0x409">
+      https://font-revival.com/FONT-LICENSES.txt
+    </namerecord>
+    <namerecord nameID="16" platformID="3" platEncID="1" langID="0x409">
+      Palmer and Rey Card Signs 1887
+    </namerecord>
+    <namerecord nameID="17" platformID="3" platEncID="1" langID="0x409">
+      Regular
+    </namerecord>
+  </name>
+
+  <cmap>
+    <tableVersion version="0"/>
+    <cmap_format_4 platformID="0" platEncID="3" language="0">
+      <map code="0x20" name="space"/><!-- SPACE -->
+      <map code="0xe000" name="uniE000"/><!-- ???? -->
+      <map code="0xe001" name="uniE001"/><!-- ???? -->
+      <map code="0xe002" name="uniE002"/><!-- ???? -->
+    </cmap_format_4>
+    <cmap_format_4 platformID="3" platEncID="1" language="0">
+      <map code="0x20" name="space"/><!-- SPACE -->
+      <map code="0xe000" name="uniE000"/><!-- ???? -->
+      <map code="0xe001" name="uniE001"/><!-- ???? -->
+      <map code="0xe002" name="uniE002"/><!-- ???? -->
+    </cmap_format_4>
+  </cmap>
+
+  <post>
+    <formatType value="3.0"/>
+    <italicAngle value="0.0"/>
+    <underlinePosition value="0"/>
+    <underlineThickness value="0"/>
+    <isFixedPitch value="0"/>
+    <minMemType42 value="0"/>
+    <maxMemType42 value="0"/>
+    <minMemType1 value="0"/>
+    <maxMemType1 value="0"/>
+  </post>
+
+  <CFF>
+    <major value="1"/>
+    <minor value="0"/>
+    <CFFFont name="PalmerandReyCardSigns1887-Regular">
+      <version value="1.000"/>
+      <Notice value="Copyright (c) 2026 Harold Lehmann. Historical design: Historical engravers uncredited."/>
+      <Copyright value="Copyright (c) 2026 Harold Lehmann"/>
+      <FullName value="Palmer and Rey Card Signs 1887 Regular"/>
+      <FamilyName value="Palmer and Rey Card Signs 1887"/>
+      <Weight value="Regular"/>
+      <isFixedPitch value="0"/>
+      <ItalicAngle value="0"/>
+      <UnderlinePosition value="-100"/>
+      <UnderlineThickness value="50"/>
+      <PaintType value="0"/>
+      <CharstringType value="2"/>
+      <FontMatrix value="0.0005 0 0 0.0005 0 0"/>
+      <FontBBox value="60 0 1601 1724"/>
+      <StrokeWidth value="0"/>
+      <!-- charset is dumped separately as the 'GlyphOrder' element -->
+      <Encoding name="StandardEncoding"/>
+      <Private>
+        <BlueScale value="0.039625"/>
+        <BlueShift value="7"/>
+        <BlueFuzz value="1"/>
+        <ForceBold value="0"/>
+        <LanguageGroup value="0"/>
+        <ExpansionFactor value="0.06"/>
+        <initialRandomSeed value="0"/>
+        <defaultWidthX value="0"/>
+        <nominalWidthX value="0"/>
+      </Private>
+      <CharStrings>
+        <CharString name=".notdef" raw="1">
+          f8ecc716 f874f950 fc74fd50 06b3b315
+          f900f824 fd00fc24 070e 
+        </CharString>
+        <CharString name="space" raw="1">
+          f9b40e   
+        </CharString>
+        <CharString name="uniE000" raw="1">
+          1c0681ff 0182d000 ff06a678 0015ffff
+          b53800ff ffea3c00 ffffaa8c 00ffffca
+          2400ffff db8000ff ffcea000 08ffffe0
+          6c00ffff d5ac00ff ffd01c00 ffff9384
+          00ffffee a000ffff c1d00008 ffffe044
+          00ffff83 ac00ff00 0d7000ff ff732000
+          ff003b7c 00ffff6e 980008ff 00179400
+          ffffc640 00ff0034 1000ffff 988400ff
+          000e3400 ffffec24 0008ff00 040800ff
+          fffd0c00 ff000a30 00ffffed 1c00ff00
+          0b3000ff ffed1c00 08ff002f e400ffff
+          a87c00ff 001e7800 ffffd34c 00ff004c
+          0400ffff 9bc40008 ff0087cc 00ffff50
+          6000ff00 a4b400ff ff58ac00 ff0060a0
+          00ffffc2 fc0008ff 001b2c00 ffffef44
+          00ff0008 0800ffff fe1400ff 000ef000
+          ff000528 0008ff00 1fe400ff 000b5400
+          ff00fc7c 00ff00f8 9400ff00 56ec00ff
+          0069e400 08ff000f d400ff00 122800ff
+          0016b400 ff001c3c 00ff000c dc00ff00
+          0e240008 ff0016bc 00ff001a 3800ff00
+          59a000ff 0087ec00 ffffffec 009308ff
+          fffffc00 8cff0004 ec00ff00 080c00ff
+          0006ec00 ff000714 0008ff00 14c800ff
+          00163800 ff0040a0 00ff0087 a800ff00
+          1b3800ff 004d4800 08ff000e 9800ff00
+          282800ff 000f9000 ff002a28 00ff0003
+          e400ff00 0b0c0008 b6ff0062 7000ff00
+          060c00ff 00c01000 ffffddf4 00ff0066
+          ac0008ff ffef8000 ff0031d4 00ffffe3
+          6c00ff00 38b800ff ffecc800 ff0015cc
+          0008ffff f6e000ff 000ae800 fffff8e4
+          00ff000a f000ffff fff8008e 08ffffff
+          cc00a0ff ff993400 ff004df4 00ffffc3
+          b800ff00 1a640008 ffff8578 00ff0034
+          c000ffff 553400ff ffea4400 ffff97d4
+          00ffffae f00008ff ffe23800 ffffe9b4
+          00ffffca ac00ffff bd7400ff 00002400
+          7d08ff00 000c0087 fffffc10 00fffff9
+          f400ffff fc0800ff fffbf400 08fffff9
+          1000ffff faf000ff fffaf000 ff0004f4
+          00fffff3 bc00ff00 1ae00008 ffffe154
+          00ff0041 b000ffff c17800ff 00346000
+          ffffb0b8 00ff001b 300008ff ffc5c800
+          ff001468 00ffff8b fc00ff00 00d400ff
+          ffba3000 ffffed48 00080e 
+        </CharString>
+        <CharString name="uniE001" raw="1">
+          1c05fdff 02dac000 ff06afa8 0015ffff
+          df3000ff ffedac00 ffffb680 00ffffcd
+          4000ffff f91c00ff fff5ec00 08fffff9
+          1800ffff f6f000ff ffbca000 ffffc150
+          00ffffc7 8000ffff ce6c0008 fffffa10
+          00fffff9 f000ffff fb1400ff fff8f400
+          ff00000c 008608ff 00000c00 87fffffe
+          0800ffff fbf80087 fffffff8 000885ff
+          fffff000 ffffce80 00ffffcf 7c00ffff
+          bbc400ff ffb45000 08ffff95 2c00ffff
+          8be800ff ff950400 ffff38e8 00ffffe3
+          5c00ffff 79b00008 fffffa44 00ffffe5
+          f400ffff f95400ff ffe0ec00 fffffc24
+          00fffff1 f80008ff fff56400 ffffd9e4
+          00ff0004 8400ffff 6a0800ff 000b8c00
+          ffffcb1c 0008ff00 28cc00ff ff4e6800
+          ff009020 00ffff92 7800ff00 9bbc00ff
+          001a9400 08ff0058 dc00ff00 0ee800ff
+          00439800 ff0028b0 00ff0026 5c00ff00
+          3e640008 ff001898 00ff0028 4400ff00
+          0d1400ff fff92000 fffff574 00ffffd1
+          e40008ff fffd2800 fffff1f8 00fffffd
+          4800ffff e3f800ff 00003800 7508ff00
+          0050006d fffffb30 00ffffec f400ffff
+          ef6400ff ffd8d400 08fffff4 4c00ffff
+          e3e400ff fff36000 ffffdadc 00fffffc
+          3000ffff edf80008 fffffc30 00ffffec
+          f400ffff f64c00ff ffe2e800 fffff828
+          00ffffef ec0008ff ffed6400 ffffd9cc
+          00ff0000 180082ff 00131000 fffff934
+          0008ff00 070800ff fffd1000 ff005c0c
+          00fffffc f000f3ff 00001000 08ff00bd
+          0800ffff fdec0005 ffffffc0 00a305ff
+          ffffe000 98fffffa d400ff00 10f000ff
+          fff9ec00 ff0007f4 0008ffff f1d400ff
+          0010d800 fffff088 00ff002d d800ffff
+          f78800ff 002dec00 08fffffb d000ff00
+          11f400ff fff58000 ff0030e8 00fffff6
+          9000ff00 2be80008 fffff68c 00ff002b
+          e800ffff f88000ff 0030ec00 ff0000d4
+          00ff0011 040008ff 0001b400 ff001e04
+          0005ff00 1d7000ff ffd44c00 05ff002f
+          b800ffff ba7c00ff 00213c00 ffffe854
+          00ff0056 3000ffff ede00008 ff005830
+          00ffffed e800ff00 38e400ff 000b9400
+          ff00526c 00ff0038 d40008ff 00498000
+          ff0031c0 00ff0020 6c00ff00 385800ff
+          0020b000 ff008254 0008ff00 0e7400ff
+          00362800 fffffab8 00ff007c f400ffff
+          ed2c00ff 0051d000 08ffffe7 f000ff00
+          67c400ff ffec8800 ff002ecc 00ffffbf
+          e800ff00 6a5c0008 ffffaa88 00ff0090
+          2400ffff 735c00ff 00a09400 ffff67b8
+          00ff007e 740008ff ffe9cc00 ff0012c8
+          00ffffe4 c400ff00 16b800ff fff6ec00
+          ff0007e8 0008ffff e3c000ff 0018b800
+          ffff9e5c 00c980ff ffffe400 0886ffff
+          fff400ff fff50c00 fffffbe4 00fffff7
+          0c00ffff fbe80008 0e 
+        </CharString>
+        <CharString name="uniE002" raw="1">
+          1c0690ff 02dbc400 ff06acf4 0015ffff
+          be2800ff fff05400 ffff85c0 00ffffb5
+          c400ffff ed6000ff ffdbcc00 08fffffd
+          1000ffff f9f800ff fff62800 ffffefe8
+          00fffff7 2000ffff f3e80008 fffff81c
+          00fffff4 ec00ffff ef5000ff ffe0d400
+          fffff640 00ffffe7 e80008ff ffed6c00
+          ffffd5cc 00ffffff 140083ff 0000ac00
+          4a08ff00 017800ff ffd20400 ff000354
+          00ffffe0 0800ff00 062800ff fff01000
+          08ff0005 2400ffff f20c00ff 00083800
+          ffffea14 00ff0006 2800ffff f1100008
+          ff000b50 00ffffe1 2000ff00 176000ff
+          ffdb3c00 ff001120 00fffff4 2c0008ff
+          000e1800 fffff724 00ff001b 6c00ffff
+          d64800ff fffb0c00 fffffbf0 00088a8a
+          ffffe7e8 00ff0008 c000ffff e5e400ff
+          000bbc00 08ffffd0 c400ff00 168400ff
+          fffafc00 ff0000f4 00ffffc8 0400ffff
+          fe700008 ffff3b04 0089ffff 6da800ff
+          ff5b8000 ff00100c 00ffff37 280008ff
+          0005cc00 ffffb10c 00ff0000 0c0087ff
+          0020ac00 ffffbe54 0008ff00 393000ff
+          ff8b9400 ff006294 0052ff00 8b0400ff
+          00006800 08ff0063 fc00ff00 010400ff
+          005b9400 ff0029f0 00ff0059 2400ff00
+          55ec0008 ff002d8c 00ff002b 7400ff00
+          010800ff fffe0400 fffff0e0 00ffffa8
+          d80008ff ffe95400 ffff7dc4 00ffffed
+          d400ffff aed000ff ffdf4800 ffff81a8
+          0008ffff f66000ff ffdae400 fffff860
+          00ffffdb ec00ffff ff0c0086 08ff0000
+          340077ff 00191000 fffff940 00ff0051
+          0400ffff ffd40008 ff014804 00ffffff
+          5400ffff f90400ff fffef000 ffffffb0
+          00a908ff fffff000 92fffff5 a800ff00
+          21e400ff fff3a800 ff0021e0 0008ffff
+          f3a800ff 0021e000 fffff088 00ff002d
+          d800ffff fac400ff 0015f400 08fffffb
+          c800ff00 15f400ff fff69c00 ff0025e8
+          00fffffa c400ff00 17f40008 fffff9c0
+          00ff0017 f000ffff f99400ff 0028f000
+          fffffcbc 00ff001a f80008ff fffdb800
+          ff001bf8 00fffffa 9000ff00 29f400ff
+          fffdc000 ff0018fc 0008ffff fa7800ff
+          0034f000 ff0004f8 00ff0003 0c00ff00
+          1d6400ff ffd94c00 08ff0020 6c00ffff
+          d65400ff 004c8400 ffffcdc8 00ff0037
+          2c00ffff ef900008 ff00281c 00fffff5
+          6800ff00 651c00ff fff50800 ff000ef0
+          00ff0007 240008ff 0007f800 ff000318
+          00ff000f fc00ff00 02280096 ff00001c
+          0008ff00 42fc00ff 0000b000 ff006e2c
+          00ff0053 2000ff00 263000ff 004f6400
+          08ff0031 fc00ff00 648400ff 00013c00
+          ff00ad04 00ffffd0 1400ff00 5a840008
+          ffffdb4c 00ff0044 a400ffff 9e5800cb
+          ffffa6d8 00ff000f 180008ff ffc0e400
+          ff000a5c 00ffff9f 1400ffff f80400ff
+          ffd72c00 ffffee98 0008ffff ee1800ff
+          fff7d000 fffff008 00fffffb d400ffff
+          fdfc00ff 0001fc00 08fffffc f800ff00
+          02f800ff 001f8400 ff002f54 00ff000e
+          e000ff00 0d280008 ff003090 00ff002a
+          7c00ff00 239800ff 008b6000 fffff10c
+          00ff005c dc0008ff fff66400 ff003be4
+          00fffffa e000ff00 0cf400ff ffe08800
+          ff002db0 0008ffff dc7800ff 0033a400
+          fffff2e4 00ff000a dc00ffff cda800ff
+          00218000 08ffffa8 6c00ff00 381c00ff
+          ff77cc00 ff00149c 00ffff8b 4000ffff
+          e5d00008 0e  
+        </CharString>
+      </CharStrings>
+    </CFFFont>
+
+    <GlobalSubrs>
+      <!-- The 'index' attribute is only for humans; it is ignored when parsed. -->
+    </GlobalSubrs>
+  </CFF>
+
+  <hmtx>
+    <mtx name=".notdef" width="600" lsb="60"/>
+    <mtx name="space" width="800" lsb="0"/>
+    <mtx name="uniE000" width="1665" lsb="77"/>
+    <mtx name="uniE001" width="1533" lsb="82"/>
+    <mtx name="uniE002" width="1680" lsb="81"/>
+  </hmtx>
+
+</ttFont>

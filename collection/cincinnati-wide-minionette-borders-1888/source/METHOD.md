@@ -1,0 +1,3 @@
+# Cincinnati Wide Minionette Borders 1888
+
+Each cut records a separate repeat, end or larger component in its printed proportions. Repeated corners and turns use a single example. The six-line pica side with grapes comes from the lower frame. The other parts of this design come from the isolated examples. Monochrome contours and lighter ink layers use the gray page images. The pale engraved areas use local contrast to preserve fine outlines. The small isolated smudge above the left ribbon of Eight-Line Minionette No. 1 is excluded. Small interruptions in the fine lines remain as printed. Separate impressions of the three advertised tints remain to be found.

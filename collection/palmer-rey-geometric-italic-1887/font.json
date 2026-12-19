@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "id": "palmer-rey-geometric-italic-1887",
+  "name": "Palmer and Rey Geometric Italic 1887",
+  "style": "Regular",
+  "postscript_name": "PalmerReyGeometricItalic1887-Regular",
+  "year": 1887,
+  "version": "1.000",
+  "designer": "Central Type Foundry, St. Louis",
+  "foundry": "Palmer & Rey",
+  "description": "Fine sloping lines give this italic its square bowls, flat feet and long, angular serifs. A short hook hangs from the centre of Q.",
+  "observed": "Palmer & Rey show Geometric Italic in six bodies. The Double Pica sample has a flat crossbar on A and an open S with short vertical ends. Cincinnati shows the low central hook of Q twice. The American Type Founders Company credits the Central Type Foundry of St. Louis with the design.",
+  "reconstructed": "The pen lines follow printed letters from Palmer & Rey, Cincinnati, Boston and the American Type Founders Company. The drawing aligns the stems to a common slope, squares the corners and restores breaks in the fine lines. Stroke weight, spacing and tabular figure widths are editorial.",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "character_style": "mixed-case",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,;-’$",
+  "character_set_notes": "Both cases, ten figures, space, period, comma, semicolon, hyphen, apostrophe and dollar sign. The standard ligature feature joins fi as printed by Boston.",
+  "sample_text": "Quickly Vanishing Illusions",
+  "sources": [
+    {
+      "title": "Palmer & Rey, Third Revised Specimen Book, 1887. Geometric Italic, printed page 107, PDF page 117.",
+      "url": "https://archive.org/details/thirdrevisedspec00palmrich/page/n117/mode/1up",
+      "rights_url": "https://archive.org/details/thirdrevisedspec00palmrich",
+      "rights": "San Francisco, 1887. University of California copy. The original United States printing is in the public domain.",
+      "archive_leaf": 117,
+      "archive_member": "thirdrevisedspec00palmrich_raw_jp2/thirdrevisedspec00palmrich_raw_0117.jp2",
+      "printed_page": 107,
+      "pdf_page": 117,
+      "file": "reference/palmer-rey-1887-n0117.jp2",
+      "sha256": "b08594707b956fd342ca6d8731ee1b9114dfd285b11bbe77f59fd6d4a3be736e",
+      "pixels": [
+        5010,
+        3336
+      ]
+    },
+    {
+      "title": "Cincinnati Type Foundry, The Seventeenth Book of Specimens, Compact Edition, 1888. Job type, printed page 107, HathiTrust page 333.",
+      "url": "https://hdl.handle.net/2027/nyp.33433006348324?urlappend=%3Bseq=333",
+      "rights_url": "https://hdl.handle.net/2027/nyp.33433006348324",
+      "rights": "Cincinnati, 1888. New York Public Library copy, HathiTrust. The original United States printing is in the public domain.",
+      "printed_page": 107,
+      "pdf_page": 333,
+      "file": "reference/cincinnati-1888-hathi-333.png",
+      "sha256": "46b9aa41f39132cefb3974c26c40e8e943973faea24a1a4a101bd7ccc4752aa0",
+      "pixels": [
+        4058,
+        6436
+      ]
+    },
+    {
+      "title": "Boston Type Foundry, Specimen Book, 1889. Geometric Italicized, printed page 93, archive leaf 99.",
+      "url": "https://archive.org/details/specimenbookfrom00unse/page/n99/mode/1up",
+      "rights_url": "https://archive.org/details/specimenbookfrom00unse",
+      "rights": "Boston, 1889. The original United States printing is in the public domain.",
+      "archive_leaf": 99,
+      "archive_member": "specimenbookfrom00unse_jp2/specimenbookfrom00unse_0099.jp2",
+      "printed_page": 93,
+      "file": "reference/boston-1889-n0099.jp2",
+      "sha256": "9cb62e94b194004af29525b94effd33a05e2914544697ae6bd73a7066b41d326",
+      "pixels": [
+        2827,
+        3969
+      ]
+    },
+    {
+      "title": "American Type Founders Company, Collective Specimen Book, 1896. Geometric Italic, printed page 259, part 15, PDF page 8.",
+      "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-15-publicdomain.pdf#page=8",
+      "rights_url": "https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html",
+      "rights": "Original plate of 1895–96, from the Garland facsimile scanned by CircuitousRoot. The original United States printing is in the public domain.",
+      "printed_page": 259,
+      "pdf_part": 15,
+      "pdf_page": 8,
+      "file": "reference/american-type-founders-company-1896-p259.jpg",
+      "sha256": "523ab730fc90a5643109c7f1db804093e8bb4f8c5b02a96ebb883327517e7c88",
+      "pixels": [
+        5080,
+        7007
+      ]
+    }
+  ],
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Pillow",
+      "skia-pathops 0.9.0",
+      "FontTools"
+    ],
+    "notes": "The measured strokes and crop coordinates in source/tracing.json document each printed form. The body labels in the inventory identify source settings for one scalable design."
+  }
+}

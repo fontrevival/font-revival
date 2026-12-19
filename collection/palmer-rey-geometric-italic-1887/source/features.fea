@@ -1,0 +1,32 @@
+feature liga {
+    sub f i by f_i;
+} liga;
+
+feature kern {
+    pos T a -39;
+    pos T e -37;
+    pos T o -37;
+    pos T r -25;
+    pos T u -25;
+    pos Y o -36;
+    pos Y e -34;
+    pos Y a -31;
+    pos V a -22;
+    pos W a -23;
+    pos P a -28;
+    pos P e -23;
+    pos P o -23;
+    pos F a -23;
+    pos L T -46;
+    pos L Y -45;
+    pos L V -22;
+    pos L W -18;
+    pos F period -39;
+    pos P period -45;
+    pos T period -32;
+    pos Y period -40;
+    pos Y comma -40;
+    pos T comma -32;
+    pos P comma -45;
+    pos F comma -39;
+} kern;
