@@ -1,5 +1,9 @@
 # Changes
 
+## 1.017
+
+- Restore fine hatching and open detail in the railway cuts, wheeled vehicles, buildings and other Boston newspaper illustrations.
+
 ## 1.016
 
 - Recover the lettering and fine engraved lines of eight commercial headings and twenty-one pictorial cuts. Identify the square piano, cupola, tools and figures.

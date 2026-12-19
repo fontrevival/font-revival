@@ -3339,36 +3339,52 @@
       "frame_threshold": 185
     },
     "": {
-      "file": "reference/boston-274.jp2",
+      "file": "reference/palmer-rey-1887-n0186.jp2",
       "box": [
-        542,
-        3028,
-        722,
-        3158
+        2762,
+        1426,
+        2890,
+        1641
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
-      ],
-      "threshold": 185,
-      "blur": 0.3,
+      "threshold": 176,
+      "rotation": 90,
+      "erase": [],
+      "blur": 0.17,
       "component_min_area": 2,
+      "alphamax": 0.94,
+      "tolerance": 0.17,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": " Crop edges measured against native ink to retain complete extremities. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform.",
+      "advance_width": 1928,
+      "height": 1014.7647458279259,
+      "y_min": 392.6460920345689,
+      "bearings": [
+        63.87670593898148,
+        64.14277931021888
+      ],
+      "notes": "The strings and bridge of the guitar lie above the separate lines of the music and the curved horn. The strings of the small lyre also separate.",
+      "frame_threshold": 176,
       "multitone": {
         "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 185
+          "primary": 79,
+          "secondary": 134,
+          "tertiary": 176
         },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
+        "separation": "native-mask-bands"
       },
-      "frame_threshold": 185
+      "monochrome_adaptive_threshold": {
+        "radius": 1.95,
+        "minimum": 84,
+        "maximum": 176,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        1.0183329977630697,
+        0,
+        0,
+        1.0183329977630697,
+        -18.60826687982717,
+        -18.604941431115435
+      ]
     },
     "": {
       "box": [
@@ -3634,43 +3650,51 @@
       "center": false
     },
     "": {
-      "file": "reference/boston-274.jp2",
+      "file": "reference/palmer-rey-1887-n0185.jp2",
       "box": [
-        559,
-        3478,
-        676,
-        3539
+        1482,
+        2468,
+        1553,
+        2602
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "threshold": 187,
+      "rotation": 270,
+      "erase": [],
+      "blur": 0.22,
+      "component_min_area": 4,
+      "alphamax": 0.94,
+      "tolerance": 0.17,
+      "fill_holes": 0,
+      "advance_width": 1928,
+      "height": 897.9586185756984,
+      "y_min": 451.13752206645927,
       "bearings": [
         64,
-        64
+        64.25
       ],
-      "threshold": 185,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": " Crop edges measured against native ink to retain complete extremities. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform. Detached scan speck to the left of the piano explicitly erased.",
+      "notes": "The music rest and the line across the front rail are separate again. The low stretcher between the front legs is visible.",
+      "frame_threshold": 187,
       "multitone": {
         "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 185
+          "primary": 112,
+          "secondary": 156,
+          "tertiary": 187
         },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
+        "separation": "native-mask-bands"
       },
-      "frame_threshold": 185,
-      "erase": [
-        [
-          1,
-          29,
-          12,
-          45
-        ]
+      "monochrome_adaptive_threshold": {
+        "radius": 3.2,
+        "minimum": 111,
+        "maximum": 187,
+        "offset": 2
+      },
+      "post_trace_transform": [
+        0.9235365457482778,
+        -0.016036547384070145,
+        0.016036547384070145,
+        0.9235365457482778,
+        -2.3442162897932803,
+        87.93150067580075
       ]
     },
     "": {
@@ -5121,36 +5145,52 @@
       }
     },
     "": {
-      "file": "reference/boston-275.jp2",
+      "file": "reference/palmer-rey-1887-n0186.jp2",
       "box": [
-        161,
-        715,
-        348,
-        828
+        2971,
+        1167,
+        3103,
+        1382
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "threshold": 180,
+      "rotation": 90,
+      "erase": [],
+      "blur": 0.2,
+      "component_min_area": 3,
+      "alphamax": 0.94,
+      "tolerance": 0.17,
+      "fill_holes": 0,
+      "advance_width": 1928,
+      "height": 1040.6680644572984,
+      "y_min": 380,
       "bearings": [
-        64,
+        63.960248602156064,
         64
       ],
-      "threshold": 185,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Reviewed native crop; preserve all engraving; exclude catalogue labels and prices. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform.",
+      "notes": "A long straight bill, a narrow spotted back and upright plants to the right identify this wading bird. The smaller engraved lines on the breast and the vegetation are clear.",
+      "frame_threshold": 180,
       "multitone": {
         "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 185
+          "primary": 68,
+          "secondary": 123,
+          "tertiary": 180
         },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
+        "separation": "native-mask-bands"
       },
-      "frame_threshold": 185
+      "monochrome_adaptive_threshold": {
+        "radius": 2.4,
+        "minimum": 93,
+        "maximum": 180,
+        "offset": 4
+      },
+      "post_trace_transform": [
+        0.9999420662209223,
+        0.0206577132545817,
+        -0.0206577132545817,
+        0.9999420662209223,
+        9.875709881361331,
+        -27.67555866257885
+      ]
     },
     "": {
       "file": "reference/cincinnati-1882-n0139.jp2",
@@ -5916,40 +5956,52 @@
       "frame_threshold": 185
     },
     "": {
+      "file": "reference/palmer-rey-1887-n0186.jp2",
       "box": [
-        0,
-        0,
-        253,
-        131
+        3160,
+        1724,
+        3288,
+        1963
       ],
-      "rotation": 0,
+      "threshold": 176,
+      "rotation": 90,
       "erase": [],
-      "height": 894.5748902611563,
-      "y_min": 452.132515186554,
-      "center_vertical": false,
-      "bearings": [
-        64.3700778135131,
-        0
-      ],
-      "blur": 0.24,
-      "threshold": 175,
-      "component_min_area": 4,
+      "blur": 0.17,
+      "component_min_area": 2,
+      "alphamax": 0.94,
+      "tolerance": 0.17,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 198,
+      "advance_width": 1928,
+      "height": 886.4802723427351,
+      "y_min": 456.6393202250021,
+      "bearings": [
+        63.90326309121329,
+        63.70123782296355
+      ],
+      "notes": "Fine diagonal lines run across the flank, with separate planes of shadow on the shoulder and haunch.",
+      "frame_threshold": 176,
       "multitone": {
         "thresholds": {
-          "primary": 97,
-          "secondary": 151,
-          "tertiary": 198
+          "primary": 58,
+          "secondary": 125,
+          "tertiary": 176
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/newspaper-765-219.png",
-      "advance_width": 1928,
-      "ink_width": 1802.525975704958,
-      "center": false
+      "monochrome_adaptive_threshold": {
+        "radius": 1.95,
+        "minimum": 84,
+        "maximum": 176,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        1.0179279377466681,
+        0,
+        0,
+        1.0179279377466681,
+        -4.27680178633932,
+        -18.623209471597534
+      ]
     },
     "": {
       "file": "reference/cincinnati-1882-n0177.jp2",
@@ -6620,36 +6672,52 @@
       "frame_threshold": 185
     },
     "": {
-      "file": "reference/boston-275.jp2",
+      "file": "reference/palmer-rey-1887-n0186.jp2",
       "box": [
-        1965,
-        755,
-        2205,
-        907
+        960,
+        1376,
+        1127,
+        1649
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "threshold": 176,
+      "rotation": 90,
+      "erase": [],
+      "blur": 0.17,
+      "component_min_area": 2,
+      "alphamax": 0.94,
+      "tolerance": 0.17,
+      "fill_holes": 0,
+      "advance_width": 1928,
+      "height": 1110.8794659743335,
+      "y_min": 344.6205340256666,
       "bearings": [
         64,
-        64
+        63.617781333739686
       ],
-      "threshold": 185,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Reviewed native crop; preserve all engraving; exclude catalogue labels and prices. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform.",
+      "notes": "The head, jaw, curled tail and thin ground lines are intact. The fine hatch marks continue along the neck and through the body.",
+      "frame_threshold": 176,
       "multitone": {
         "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 185
+          "primary": 78,
+          "secondary": 132,
+          "tertiary": 176
         },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
+        "separation": "native-mask-bands"
       },
-      "frame_threshold": 185
+      "monochrome_adaptive_threshold": {
+        "radius": 1.95,
+        "minimum": 84,
+        "maximum": 176,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        0.9859184491311317,
+        -0.00779344965917612,
+        0.00779344965917612,
+        0.9859184491311317,
+        -16.031528730222135,
+        21.312235409645382
+      ]
     },
     "": {
       "file": "reference/boston-275.jp2",
@@ -6889,40 +6957,52 @@
       "center": false
     },
     "": {
+      "file": "reference/palmer-rey-1887-n0185.jp2",
       "box": [
-        0,
-        0,
-        258,
-        79
+        2222,
+        1449,
+        2299,
+        1707
       ],
-      "rotation": 0,
+      "threshold": 180,
+      "rotation": 270,
       "erase": [],
-      "height": 428.0676809280608,
-      "y_min": 686.0,
-      "center_vertical": false,
-      "bearings": [
-        60.23784369764491,
-        0
-      ],
-      "blur": 0.24,
-      "threshold": 175,
-      "component_min_area": 4,
+      "blur": 0.2,
+      "component_min_area": 3,
+      "alphamax": 0.94,
+      "tolerance": 0.17,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 198,
+      "advance_width": 1928,
+      "height": 427.8771804291216,
+      "y_min": 685.75,
+      "bearings": [
+        63.7408331663665,
+        64
+      ],
+      "notes": "Short stripes continue across the back. The eye, small speckles, lower fins and scale lines remain distinct.",
+      "frame_threshold": 180,
       "multitone": {
         "thresholds": {
-          "primary": 97,
-          "secondary": 151,
-          "tertiary": 198
+          "primary": 74,
+          "secondary": 137,
+          "tertiary": 180
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/newspaper-765-176.png",
-      "advance_width": 1928,
-      "ink_width": 1804.2270364954413,
-      "center": false
+      "monochrome_adaptive_threshold": {
+        "radius": 2.4,
+        "minimum": 93,
+        "maximum": 180,
+        "offset": 4
+      },
+      "post_trace_transform": [
+        1.023629618251487,
+        0,
+        0,
+        1.023629618251487,
+        81.85306373432593,
+        -20.55443659352602
+      ]
     },
     "": {
       "box": [
@@ -8261,36 +8341,52 @@
       ]
     },
     "": {
-      "file": "reference/boston-276.jp2",
+      "file": "reference/palmer-rey-1887-n0186.jp2",
       "box": [
-        834,
-        689,
-        1077,
-        809
+        2559,
+        2384,
+        2687,
+        2658
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
-      ],
-      "threshold": 185,
-      "blur": 0.3,
+      "threshold": 176,
+      "rotation": 90,
+      "erase": [],
+      "blur": 0.17,
       "component_min_area": 2,
+      "alphamax": 0.94,
+      "tolerance": 0.17,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": " Crop edges measured against native ink to retain complete extremities. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform.",
+      "advance_width": 1928,
+      "height": 853.8933909283227,
+      "y_min": 473.1066090716773,
+      "bearings": [
+        63.75135849392452,
+        64.14285714285711
+      ],
+      "notes": "The large rear wheel, small forward wheel, traces, passengers and driver now have distinct openings.",
+      "frame_threshold": 176,
       "multitone": {
         "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 185
+          "primary": 61,
+          "secondary": 119,
+          "tertiary": 176
         },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
+        "separation": "native-mask-bands"
       },
-      "frame_threshold": 185
+      "monochrome_adaptive_threshold": {
+        "radius": 1.95,
+        "minimum": 84,
+        "maximum": 176,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        0.9856210743436856,
+        0.009134700647190307,
+        -0.009134700647190307,
+        0.9856210743436856,
+        3.1146472922765724,
+        1.556659000816694
+      ]
     },
     "": {
       "file": "reference/boston-276.jp2",
@@ -8325,40 +8421,52 @@
       "frame_threshold": 185
     },
     "": {
+      "file": "reference/palmer-rey-1887-n0185.jp2",
       "box": [
-        0,
-        0,
-        361,
-        119
+        4109,
+        1479,
+        4228,
+        1863
       ],
-      "rotation": 0,
+      "threshold": 176,
+      "rotation": 270,
       "erase": [],
-      "height": 485.74291129809427,
-      "y_min": 657.1859297449289,
-      "center_vertical": false,
-      "bearings": [
-        60.15380450602963,
-        0
-      ],
-      "blur": 0.24,
-      "threshold": 175,
-      "component_min_area": 4,
+      "blur": 0.17,
+      "component_min_area": 2,
+      "alphamax": 0.94,
+      "tolerance": 0.17,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 198,
+      "advance_width": 1928,
+      "height": 486.16840894459153,
+      "y_min": 656.9594816450957,
+      "bearings": [
+        64,
+        64
+      ],
+      "notes": "The larger impression separates the passenger windows and shows the curl of the long ornament painted on the side of the tram.",
+      "frame_threshold": 176,
       "multitone": {
         "thresholds": {
-          "primary": 97,
-          "secondary": 151,
-          "tertiary": 198
+          "primary": 59,
+          "secondary": 112,
+          "tertiary": 176
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/newspaper-765-479.png",
-      "advance_width": 1928,
-      "ink_width": 1809.5498082011,
-      "center": false
+      "monochrome_adaptive_threshold": {
+        "radius": 1.95,
+        "minimum": 84,
+        "maximum": 176,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        1.0135128381644518,
+        0.007953199023140924,
+        -0.007953199023140924,
+        1.0135128381644518,
+        -0.5816406349092631,
+        -19.340625004767958
+      ]
     },
     "": {
       "file": "reference/boston-276.jp2",
@@ -8393,40 +8501,52 @@
       "frame_threshold": 185
     },
     "": {
+      "file": "reference/palmer-rey-1887-n0186.jp2",
       "box": [
-        0,
-        0,
-        302,
-        125
+        2365,
+        591,
+        2490,
+        916
       ],
-      "rotation": 0,
+      "threshold": 187,
+      "rotation": 90,
       "erase": [],
-      "height": 665.745035703399,
-      "y_min": 565.2256850993627,
-      "center_vertical": false,
-      "bearings": [
-        63.16023389694802,
-        0
-      ],
-      "blur": 0.24,
-      "threshold": 175,
-      "component_min_area": 4,
+      "blur": 0.21,
+      "component_min_area": 3,
+      "alphamax": 0.94,
+      "tolerance": 0.17,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 198,
+      "advance_width": 1928,
+      "height": 662.6817838662486,
+      "y_min": 568.4472935058305,
+      "bearings": [
+        64.05509904941509,
+        63.875
+      ],
+      "notes": "Separate spokes connect the two hubs to the rims. The short bars on the raised seat and both projecting shafts remain clear.",
+      "frame_threshold": 187,
       "multitone": {
         "thresholds": {
-          "primary": 97,
-          "secondary": 151,
-          "tertiary": 198
+          "primary": 92,
+          "secondary": 145,
+          "tertiary": 187
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/newspaper-765-501.png",
-      "advance_width": 1928,
-      "ink_width": 1801.9004634887735,
-      "center": false
+      "monochrome_adaptive_threshold": {
+        "radius": 3.5,
+        "minimum": 118,
+        "maximum": 187,
+        "offset": 2
+      },
+      "post_trace_transform": [
+        1.0055366539634862,
+        -0.009010372355572636,
+        0.009010372355572636,
+        1.0055366539634862,
+        -15.947331108817593,
+        2.421926406851526
+      ]
     },
     "": {
       "file": "reference/boston-276.jp2",
@@ -8533,148 +8653,196 @@
       "center": false
     },
     "": {
+      "file": "reference/palmer-rey-1887-n0185.jp2",
       "box": [
-        0,
-        0,
-        119,
-        85
+        1929,
+        2062,
+        2010,
+        2165
       ],
-      "rotation": 0,
+      "threshold": 188,
+      "rotation": 270,
       "erase": [],
-      "height": 1415.7131386553046,
-      "y_min": 200.2768922308176,
-      "center_vertical": false,
-      "bearings": [
-        44.313269264632424,
-        0
-      ],
-      "blur": 0.24,
-      "threshold": 175,
+      "blur": 0.32,
       "component_min_area": 4,
+      "alphamax": 0.94,
+      "tolerance": 0.17,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 198,
+      "advance_width": 1928,
+      "height": 1395.6430278132668,
+      "y_min": 202.07721805489663,
+      "bearings": [
+        64,
+        63.986174430086294
+      ],
+      "notes": "The first engine in the small railway set shows the linkage below the boiler, the slim upright fittings and the edge of the smoke trail.",
+      "frame_threshold": 188,
       "multitone": {
         "thresholds": {
-          "primary": 97,
-          "secondary": 151,
-          "tertiary": 198
+          "primary": 104,
+          "secondary": 158,
+          "tertiary": 188
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/newspaper-765-162.png",
-      "advance_width": 1928,
-      "ink_width": 1838.3785050848826,
-      "center": false
+      "monochrome_adaptive_threshold": {
+        "radius": 3.3,
+        "minimum": 135,
+        "maximum": 188,
+        "offset": 2
+      },
+      "post_trace_transform": [
+        0.9790141701019442,
+        0.002985111295642589,
+        -0.002985111295642589,
+        0.9790141701019442,
+        -17.686620542587775,
+        13.701580683652082
+      ]
     },
     "": {
+      "file": "reference/palmer-rey-1887-n0185.jp2",
       "box": [
-        0,
-        0,
-        102,
-        84
+        1931,
+        1956,
+        2006,
+        2045
       ],
-      "rotation": 0,
+      "threshold": 188,
+      "rotation": 270,
       "erase": [],
-      "height": 1402.0431603943518,
-      "y_min": 204.19587529260815,
-      "center_vertical": false,
-      "bearings": [
-        51.655663617902064,
-        0
-      ],
-      "blur": 0.24,
-      "threshold": 191,
+      "blur": 0.32,
       "component_min_area": 4,
+      "alphamax": 0.94,
+      "tolerance": 0.17,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 219,
+      "advance_width": 1928,
+      "height": 1379.0294664563942,
+      "y_min": 210.213482424735,
+      "bearings": [
+        64.2182554666982,
+        63.870431990158295
+      ],
+      "notes": "The upper load, small vertical bars, lower panels and two wheels of the tender separate in this impression.",
+      "frame_threshold": 188,
       "multitone": {
         "thresholds": {
-          "primary": 130,
-          "secondary": 182,
-          "tertiary": 219
+          "primary": 116,
+          "secondary": 152,
+          "tertiary": 188
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/newspaper-765-163.png",
-      "advance_width": 1928,
-      "ink_width": 1846.6060901844996,
-      "center": false
+      "monochrome_adaptive_threshold": {
+        "radius": 3.3,
+        "minimum": 108,
+        "maximum": 188,
+        "offset": 2
+      },
+      "post_trace_transform": [
+        1.0204513428292497,
+        0.009795930101274407,
+        -0.009795930101274407,
+        1.0204513428292497,
+        24.480764589291653,
+        -40.66966132802543
+      ]
     },
     "": {
+      "file": "reference/palmer-rey-1887-n0185.jp2",
       "box": [
-        0,
-        0,
-        108,
-        87
+        1936,
+        1843,
+        2010,
+        1940
       ],
-      "rotation": 0,
+      "threshold": 188,
+      "rotation": 270,
       "erase": [],
-      "height": 1358.9084239122385,
-      "y_min": 228.67386775058947,
-      "center_vertical": false,
-      "bearings": [
-        42.83452386577517,
-        0
-      ],
-      "blur": 0.24,
-      "threshold": 191,
+      "blur": 0.32,
       "component_min_area": 4,
+      "alphamax": 0.94,
+      "tolerance": 0.17,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 219,
+      "advance_width": 1928,
+      "height": 1350.04405095949,
+      "y_min": 224.9559490405099,
+      "bearings": [
+        64,
+        64
+      ],
+      "notes": "Fine cross hatching falls in four panels between the horizontal and vertical bars. The wheels sit above the straight track.",
+      "frame_threshold": 188,
       "multitone": {
         "thresholds": {
-          "primary": 130,
-          "secondary": 182,
-          "tertiary": 219
+          "primary": 134,
+          "secondary": 163,
+          "tertiary": 188
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/newspaper-765-164.png",
-      "advance_width": 1928,
-      "ink_width": 1820.9019412637126,
-      "center": false
+      "monochrome_adaptive_threshold": {
+        "radius": 3.3,
+        "minimum": 144,
+        "maximum": 188,
+        "offset": 2
+      },
+      "post_trace_transform": [
+        0.9626924074829069,
+        0.002469921612614805,
+        -0.002469921612614805,
+        0.9626924074829069,
+        -2.3163430810305954,
+        28.942342626334153
+      ]
     },
     "": {
+      "file": "reference/palmer-rey-1887-n0185.jp2",
       "box": [
-        0,
-        0,
-        277,
-        87
+        1937,
+        1595,
+        2010,
+        1827
       ],
-      "rotation": 0,
+      "threshold": 188,
+      "rotation": 270,
       "erase": [],
-      "height": 535.5331517475931,
-      "y_min": 631.6962891708393,
-      "center_vertical": false,
-      "bearings": [
-        60.89500028499845,
-        0
-      ],
-      "blur": 0.24,
-      "threshold": 191,
+      "blur": 0.2,
       "component_min_area": 4,
+      "alphamax": 0.94,
+      "tolerance": 0.17,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 219,
+      "advance_width": 1928,
+      "height": 534.3122074073901,
+      "y_min": 632.8279330867972,
+      "bearings": [
+        63.959481645095735,
+        64
+      ],
+      "notes": "The two tiers of the passenger car, the repeated window heads and the openings below are clear along its length.",
+      "frame_threshold": 188,
       "multitone": {
         "thresholds": {
-          "primary": 130,
-          "secondary": 182,
-          "tertiary": 219
+          "primary": 116,
+          "secondary": 150,
+          "tertiary": 188
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/newspaper-765-165.png",
-      "advance_width": 1928,
-      "ink_width": 1806.0047436766702,
-      "center": false
+      "monochrome_adaptive_threshold": {
+        "radius": 3,
+        "minimum": 100,
+        "maximum": 188,
+        "offset": 2
+      },
+      "post_trace_transform": [
+        0.9492468022374787,
+        0.0022018218505626993,
+        -0.0022018218505626993,
+        0.9492468022374787,
+        4.9873944003446695,
+        40.35578115432338
+      ]
     },
     "": {
       "file": "reference/boston-276.jp2",
@@ -8805,100 +8973,148 @@
       "frame_threshold": 185
     },
     "": {
-      "file": "reference/boston-276.jp2",
+      "file": "reference/palmer-rey-1887-n0186.jp2",
       "box": [
-        792,
-        1716,
-        984,
-        1840
+        2365,
+        1978,
+        2498,
+        2203
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
-      ],
-      "threshold": 185,
-      "blur": 0.3,
+      "threshold": 176,
+      "rotation": 90,
+      "erase": [],
+      "blur": 0.17,
       "component_min_area": 2,
+      "alphamax": 0.94,
+      "tolerance": 0.17,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Reviewed native crop; preserve all engraving; exclude catalogue labels and prices. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform.",
+      "advance_width": 1928,
+      "height": 1033.200935883371,
+      "y_min": 383,
+      "bearings": [
+        64.12,
+        64.36606846051586
+      ],
+      "notes": "The stack, headlamp, fittings above the boiler and the paired driving wheels separate in this larger impression.",
+      "frame_threshold": 176,
       "multitone": {
         "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 185
+          "primary": 72,
+          "secondary": 117,
+          "tertiary": 176
         },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
+        "separation": "native-mask-bands"
       },
-      "frame_threshold": 185
+      "monochrome_adaptive_threshold": {
+        "radius": 1.95,
+        "minimum": 84,
+        "maximum": 176,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        0.9741335733937523,
+        -0.005595366504302838,
+        0.005595366504302838,
+        0.9741335733937523,
+        -16.122822072627628,
+        28.653605881818066
+      ]
     },
     "": {
-      "file": "reference/boston-276.jp2",
+      "file": "reference/palmer-rey-1887-n0186.jp2",
       "box": [
-        1021,
-        1751,
-        1154,
-        1840
+        2365,
+        2246,
+        2465,
+        2389
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
-      ],
-      "threshold": 185,
-      "blur": 0.3,
-      "component_min_area": 2,
+      "threshold": 179,
+      "rotation": 90,
+      "erase": [],
+      "blur": 0.19,
+      "component_min_area": 4,
+      "alphamax": 0.94,
+      "tolerance": 0.17,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": " Crop edges measured against native ink to retain complete extremities. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform.",
+      "advance_width": 1928,
+      "height": 1146.1391780920692,
+      "y_min": 326.8608219079308,
+      "bearings": [
+        64.06592175413007,
+        63.744140831877075
+      ],
+      "notes": "The inset panel contains a row of fine uprights. The ledge above the wheels and the projecting top rim are visible.",
+      "frame_threshold": 179,
       "multitone": {
         "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 185
+          "primary": 84,
+          "secondary": 124,
+          "tertiary": 179
         },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
+        "separation": "native-mask-bands"
       },
-      "frame_threshold": 185
+      "monochrome_adaptive_threshold": {
+        "radius": 2.1,
+        "minimum": 90,
+        "maximum": 179,
+        "offset": 5
+      },
+      "post_trace_transform": [
+        1.0303519862544803,
+        0.011058192993751624,
+        -0.011058192993751624,
+        1.0303519862544803,
+        16.9450584457785,
+        -43.35795174213138
+      ]
     },
     "": {
-      "file": "reference/boston-276.jp2",
+      "file": "reference/palmer-rey-1887-n0186.jp2",
       "box": [
-        1176,
-        1736,
-        1405,
-        1838
+        2365,
+        2430,
+        2473,
+        2658
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "threshold": 180,
+      "rotation": 90,
+      "erase": [],
+      "blur": 0.2,
+      "component_min_area": 3,
+      "alphamax": 0.94,
+      "tolerance": 0.17,
+      "fill_holes": 0,
+      "advance_width": 1928,
+      "height": 781.875,
+      "y_min": 509.125,
       "bearings": [
-        64,
+        63.943136365445795,
         64
       ],
-      "threshold": 185,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Reviewed native crop; preserve all engraving; exclude catalogue labels and prices. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform.",
+      "notes": "The complete top and bottom rails frame the separate slats and crossing braces. The smaller Agate version shows the same arrangement.",
+      "frame_threshold": 180,
       "multitone": {
         "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 185
+          "primary": 86,
+          "secondary": 140,
+          "tertiary": 180
         },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
+        "separation": "native-mask-bands"
       },
-      "frame_threshold": 185
+      "monochrome_adaptive_threshold": {
+        "radius": 2.4,
+        "minimum": 93,
+        "maximum": 180,
+        "offset": 4
+      },
+      "post_trace_transform": [
+        1.0268546121336626,
+        0.007961109327380849,
+        -0.007961109327380849,
+        1.0268546121336626,
+        9.54844172624314,
+        -25.449113653407835
+      ]
     },
     "": {
       "file": "reference/cincinnati-1882-n0139.jp2",
@@ -9098,148 +9314,216 @@
       ]
     },
     "": {
-      "file": "reference/cincinnati-1882-n0182.jp2",
+      "file": "reference/palmer-rey-1887-n0186.jp2",
       "box": [
-        1075,
-        1204,
-        1362,
-        1363
+        740,
+        1957,
+        898,
+        2249
       ],
-      "threshold": 148,
-      "rotation": 0,
-      "erase": [],
-      "blur": 0.2,
-      "component_min_area": 4,
-      "alphamax": 0.91,
-      "tolerance": 0.18,
+      "threshold": 176,
+      "rotation": 90,
+      "erase": [
+        [
+          45,
+          0,
+          52,
+          3
+        ],
+        [
+          274,
+          116,
+          289,
+          121
+        ]
+      ],
+      "blur": 0.17,
+      "component_min_area": 2,
+      "alphamax": 0.94,
+      "tolerance": 0.17,
       "fill_holes": 0,
       "advance_width": 1928,
-      "height": 911.4375,
-      "y_min": 444.40625,
+      "height": 911.4419089111977,
+      "y_min": 444.40311219580514,
       "bearings": [
-        63.98020584794118,
-        63.81509499797494
+        63.97773145373705,
+        63.81683538735365
       ],
-      "notes": "The chimneys, three attic vents, wall boards and fine smoke trails survive together.",
+      "notes": "The light print separates the window shutters, porch posts, gable and fence. The fine shadow continues across the yard.",
+      "frame_threshold": 176,
+      "multitone": {
+        "thresholds": {
+          "primary": 64,
+          "secondary": 123,
+          "tertiary": 176
+        },
+        "separation": "native-mask-bands"
+      },
+      "monochrome_adaptive_threshold": {
+        "radius": 1.95,
+        "minimum": 84,
+        "maximum": 176,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        1.000829277418542,
+        -0.01617481248785599,
+        0.01617481248785599,
+        1.000829277418542,
+        27.134588629570544,
+        6.544011908817424
+      ]
+    },
+    "": {
+      "file": "reference/palmer-rey-1887-n0186.jp2",
+      "box": [
+        3554,
+        1311,
+        3687,
+        1527
+      ],
+      "threshold": 180,
+      "rotation": 90,
+      "erase": [
+        [
+          46,
+          11,
+          52,
+          15
+        ]
+      ],
+      "blur": 0.2,
+      "component_min_area": 3,
+      "alphamax": 0.94,
+      "tolerance": 0.17,
+      "fill_holes": 0,
+      "advance_width": 1928,
+      "height": 1058.4389326531777,
+      "y_min": 370.5610673468222,
+      "bearings": [
+        63.85924029875799,
+        64.15916955017292
+      ],
+      "notes": "The roof has clear courses between the chimneys. The separate window panes and porch columns are visible under the eaves.",
+      "frame_threshold": 180,
+      "multitone": {
+        "thresholds": {
+          "primary": 59,
+          "secondary": 110,
+          "tertiary": 180
+        },
+        "separation": "native-mask-bands"
+      },
+      "monochrome_adaptive_threshold": {
+        "radius": 2.4,
+        "minimum": 93,
+        "maximum": 180,
+        "offset": 4
+      },
+      "post_trace_transform": [
+        0.999443713431923,
+        -0.006818802462812492,
+        0.006818802462812492,
+        0.999443713431923,
+        -17.34750455959818,
+        7.682314245960697
+      ]
+    },
+    "": {
+      "file": "reference/palmer-rey-1887-n0186.jp2",
+      "box": [
+        3555,
+        941,
+        3691,
+        1087
+      ],
+      "threshold": 176,
+      "rotation": 90,
+      "erase": [],
+      "blur": 0.17,
+      "component_min_area": 2,
+      "alphamax": 0.94,
+      "tolerance": 0.17,
+      "fill_holes": 0,
+      "advance_width": 1928,
+      "height": 1685.9727313784258,
+      "y_min": 57.027268621574216,
+      "bearings": [
+        63.94682431430817,
+        63.91596777135078
+      ],
+      "notes": "The four upper windows, their separate shutters, the rail and the fence on the right are visible.",
+      "frame_threshold": 176,
+      "multitone": {
+        "thresholds": {
+          "primary": 69,
+          "secondary": 123,
+          "tertiary": 176
+        },
+        "separation": "native-mask-bands"
+      },
+      "monochrome_adaptive_threshold": {
+        "radius": 1.95,
+        "minimum": 84,
+        "maximum": 176,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        0.992766315963875,
+        -0.00197355284946818,
+        0.00197355284946818,
+        0.992766315963875,
+        -19.69952847372349,
+        6.152145483259005
+      ]
+    },
+    "": {
+      "file": "reference/palmer-rey-1887-n0186.jp2",
+      "box": [
+        2087,
+        2091,
+        2230,
+        2233
+      ],
+      "threshold": 186,
+      "rotation": 90,
+      "erase": [],
+      "blur": 0.2,
+      "component_min_area": 3,
+      "alphamax": 0.94,
+      "tolerance": 0.17,
+      "fill_holes": 0,
+      "advance_width": 1928,
+      "height": 1530.9248764963681,
+      "y_min": 134.56177901563035,
+      "bearings": [
+        64.0,
+        63.870072602351
+      ],
+      "notes": "The ribbed canopy covers two closed umbrellas. Fine strokes separate the folds in the upper canopy and the ribs and tips below it.",
       "frame_threshold": 186,
       "multitone": {
         "thresholds": {
-          "primary": 66,
-          "secondary": 104,
+          "primary": 113,
+          "secondary": 155,
           "tertiary": 186
         },
         "separation": "native-mask-bands"
       },
       "monochrome_adaptive_threshold": {
-        "radius": 3,
-        "minimum": 111,
+        "radius": 3.2,
+        "minimum": 96,
         "maximum": 186,
-        "offset": 5
+        "offset": 4
       },
       "post_trace_transform": [
-        1.0600973764251813,
-        0,
-        0,
-        1.0152197932500981,
-        -10.483137855077075,
-        -13.626546630048097
+        1.0275788909429573,
+        0.004230804221664746,
+        -0.004230804221664746,
+        1.0275788909429573,
+        141.19206058956195,
+        -44.48295948956297
       ]
-    },
-    "": {
-      "file": "reference/boston-276.jp2",
-      "box": [
-        1091,
-        2038,
-        1289,
-        2171
-      ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
-      ],
-      "threshold": 185,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Reviewed native crop; preserve all engraving; exclude catalogue labels and prices. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform.",
-      "multitone": {
-        "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 185
-        },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
-      },
-      "frame_threshold": 185
-    },
-    "": {
-      "file": "reference/boston-276.jp2",
-      "box": [
-        1306,
-        2041,
-        1439,
-        2165
-      ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
-      ],
-      "threshold": 185,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Reviewed native crop; preserve all engraving; exclude catalogue labels and prices. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform.",
-      "multitone": {
-        "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 185
-        },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
-      },
-      "frame_threshold": 185
-    },
-    "": {
-      "file": "reference/boston-276.jp2",
-      "box": [
-        317,
-        2310,
-        466,
-        2435
-      ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
-      ],
-      "threshold": 185,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": " Crop edges measured against native ink to retain complete extremities. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform.",
-      "multitone": {
-        "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 185
-        },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
-      },
-      "frame_threshold": 185
     },
     "": {
       "file": "reference/boston-276.jp2",
@@ -9815,36 +10099,52 @@
       ]
     },
     "": {
-      "file": "reference/boston-276.jp2",
+      "file": "reference/palmer-rey-1887-n0186.jp2",
       "box": [
-        317,
-        3129,
-        548,
-        3260
+        1676,
+        2393,
+        1813,
+        2648
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "threshold": 172,
+      "rotation": 90,
+      "erase": [],
+      "blur": 0.22,
+      "component_min_area": 6,
+      "alphamax": 0.94,
+      "tolerance": 0.17,
+      "fill_holes": 0,
+      "advance_width": 1928,
+      "height": 905.6967545181815,
+      "y_min": 447,
       "bearings": [
         64,
         64
       ],
-      "threshold": 185,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Reviewed native crop; preserve all engraving; exclude catalogue labels and prices. The complete light-ink trace defines the shared frame, preventing tonal clipping; both editions retain the same transform.",
+      "notes": "The lines of type in the open pages, raised spine bands and the separate edges of both volumes are visible.",
+      "frame_threshold": 172,
       "multitone": {
         "thresholds": {
-          "primary": 130,
-          "secondary": 165,
-          "tertiary": 185
+          "primary": 104,
+          "secondary": 134,
+          "tertiary": 172
         },
-        "notes": "Native crop and rendered proof review: these darker-paper pages use 130/165/185 levels to exclude scan grain and paper stains that enter at 210. The lightest retained trace matches the reviewed monochrome ink."
+        "separation": "native-mask-bands"
       },
-      "frame_threshold": 185
+      "monochrome_adaptive_threshold": {
+        "radius": 2.2,
+        "minimum": 85,
+        "maximum": 172,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        1.00870981848316,
+        0.0049383282208762935,
+        -0.0049383282208762935,
+        1.00870981848316,
+        -0.9995178827309701,
+        -13.83454870736125
+      ]
     },
     "": {
       "file": "reference/boston-276.jp2",

@@ -246,3 +246,9 @@ Recover the lettering and fine engraved lines of eight commercial headings and t
 ## Source details
 
 No. 2528 shows one high boot and two smaller pieces. Only the centre has a complete shaft, foot, heel and projecting toe. Compare No. 4221 on Cincinnati 1870 PDF page 221 and Cincinnati 1888 No. 221.
+
+## Palmer & Rey comparisons
+
+Restore fine hatching and open detail in the railway cuts, wheeled vehicles, buildings and other Boston newspaper illustrations. Compare the outlines and interior strokes in the Cast News Cuts on printed pages 175 and 176 of Palmer & Rey’s 1887 specimen. Read faint lines against the local paper and use separate levels for dark and pale ink. Use the long straight edges where present to correct tilt. Fit each drawing proportionally inside the established bounds.
+
+The comparison inventory in `palmer-rey-1887-comparisons.json` gives the previous recipe and the selected impression for each revised drawing. Earlier assignments and advances stay in place. Native coordinates precede the page turn. The tracing recipe includes any additional turn used to retain the catalogue orientation.

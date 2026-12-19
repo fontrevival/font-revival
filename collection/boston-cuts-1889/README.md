@@ -4,7 +4,7 @@ Historical ornaments, pictorial cuts, decorated initials and symbols from the Bo
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**478 icon(s) · Version 1.016 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**478 icon(s) · Version 1.017 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/BostonCuts1889-Regular.otf) · [TTF](fonts/BostonCuts1889-Regular.ttf) · [WOFF2](web/BostonCuts1889-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -163,6 +163,8 @@ The fonts and editable font source data are available under your choice of the [
 - [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n170](https://archive.org/details/fifteenthbookofs00cincrich/page/n170/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
 - [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n177](https://archive.org/details/fifteenthbookofs00cincrich/page/n177/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
 - [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n180](https://archive.org/details/fifteenthbookofs00cincrich/page/n180/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
+- [Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n185](https://archive.org/details/thirdrevisedspec00palmrich/page/n185/mode/1up) — Printed in San Francisco in 1887. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/thirdrevisedspec00palmrich).
+- [Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n186](https://archive.org/details/thirdrevisedspec00palmrich/page/n186/mode/1up) — Printed in San Francisco in 1887. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/thirdrevisedspec00palmrich).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and
@@ -180,5 +182,5 @@ python scripts/fontrevival.py glyph boston-cuts-1889 uniE000
 
 Download every part and extract them into the same folder.
 
-- [ZIP part 1](downloads/boston-cuts-1889-web.zip) — 86.9 MB
-- [ZIP part 2](downloads/boston-cuts-1889-web-2.zip) — 19.5 MB
+- [ZIP part 1](downloads/boston-cuts-1889-web.zip) — 87.5 MB
+- [ZIP part 2](downloads/boston-cuts-1889-web-2.zip) — 19.9 MB
