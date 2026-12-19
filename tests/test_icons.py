@@ -612,6 +612,7 @@ class IconWorkflowTests(unittest.TestCase):
                 self.assertFalse(any(label.startswith(prefix + ' ') for prefix in issuer_prefixes), label)
             for rule in category['selectors']:
                 self.assertLessEqual(set(rule.get('icons', [])), ids)
+                self.assertLessEqual(set(rule.get('icons_none', [])), ids)
                 self.assertLessEqual(set(rule.get('sections', [])), section_ids)
         for key in ['ships-steamers-and-yachts', 'horses-and-mules', 'american-flags-and-eagles',
                     'musical-instruments', 'maps-and-diagrams', 'borders-and-frames',
@@ -626,6 +627,10 @@ class IconWorkflowTests(unittest.TestCase):
         self.assertIn('gpo', membership['ships-steamers-and-yachts'])
         self.assertIn('farming-and-harvest', icon_categories['baltimore-1832-p141-125'])
         self.assertIn('dogs', icon_categories['baltimore-1832-p209-357-04'])
+        self.assertNotIn('musical-instruments', icon_categories['cincinnati-1888-p282-cut-1746'])
+        self.assertIn('cattle-sheep-and-swine', icon_categories['cincinnati-1888-p282-cut-1746'])
+        self.assertIn('musical-instruments', icon_categories['cincinnati-1888-p286-cut-1775'])
+        self.assertNotIn('labels-and-panels', icon_categories['cincinnati-1888-p281-cut-1835'])
         self.assertIn('american-flags-and-eagles', icon_categories['baltimore-1832-p135-103'])
         self.assertNotIn('pointing-hands-outlined', icon_categories['baltimore-1832-p129-80'])
 
@@ -647,6 +652,32 @@ class IconWorkflowTests(unittest.TestCase):
             m['icons'][0]['printed_page'] = invalid
             with self.assertRaises(ValueError):
                 revival.validate_icon_metadata(self.family, m)
+
+    def test_preliminary_folio_uses_drawing_source_and_preserves_pdf_page(self):
+        m = revival.metadata(self.family)
+        icon = m['icons'][0]
+        icon['catalogue_location'] = {k: icon[k] for k in ('source_index', 'pdf_page', 'printed_page')}
+        m['sources'].append(m['sources'][icon['source_index']] | {'printed_folio': 'xxiii'})
+        icon.update(source_index=len(m['sources']) - 1, pdf_page=30, printed_page=None)
+        self.assertEqual(revival.icon_folio(m, icon), 'xxiii')
+        with TTFont(self.family / 'fonts' / (m['postscript_name'] + '.otf')) as font:
+            record = revival.icon_records(m, font)[0]
+        page = revival.icon_detail(m, record, [])
+        self.assertIn('Specimen PDF page 30 (printed p. xxiii)', page)
+        self.assertNotIn('unnumbered leaf', page)
+        m['sources'][-1]['printed_folio'] = '<bad label>'
+        with self.assertRaisesRegex(ValueError, 'printed_folio'):
+            revival.icon_folio(m, icon)
+
+    def test_proof_can_show_original_orientation_after_turning_to_measure(self):
+        page = Image.new('L', (6, 6))
+        entry = {'box': [2, 0, 5, 5], 'rotation': 90}
+        self.assertEqual(revival.icon_proof_crop(page, entry).size, (5, 3))
+        entry['proof_rotation'] = 0
+        self.assertEqual(revival.icon_proof_crop(page, entry).size, (3, 5))
+        self.assertEqual(entry['rotation'], 90)
+        with self.assertRaisesRegex(ValueError, 'proof_rotation'):
+            revival.icon_proof_crop(page, entry | {'proof_rotation': 45})
 
     def test_non_pdf_sheet_has_explicit_location_and_source_link(self):
         m = revival.metadata(self.family)

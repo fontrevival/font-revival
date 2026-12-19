@@ -146,8 +146,11 @@ external `<use>` references can be blocked by browser origin restrictions.
 historical specimen sections. Categories such as ships, horses, borders and maps
 span collections; one icon can belong to several categories. Selectors use reviewed
 icon IDs, subject tags and historical sections. Conditions within a selector combine
-with AND, and alternative selectors combine with OR. Scope tag matches by type where
-needed: a border's historical “Great Primer” size does not make it an educational cut.
+with AND, and alternative selectors combine with OR. Scope tag matches by type
+where needed. Use `tags_none` for shared exceptions and `icons_none` for individual
+exceptions to one selector. For example, a ram's horn remains searchable as
+“horn” without placing the ram among musical instruments. Other selectors can
+still match the same design.
 The original headings and page references remain searchable source context.
 The `section` URL parameter and catalogue field carry category IDs. Choices
 within each filter group combine with OR; groups and search combine with AND.
@@ -430,6 +433,18 @@ Set `proof_specimen_labels` to `true` for plates containing descriptive headings
 series labels or unnumbered pieces. The gallery and these proofs add “No.” only
 when the identifier starts with a digit. Older plates without this flag keep
 their original proof captions on rebuild.
+
+For preliminary leaves numbered in Roman numerals, put the printed label
+(for example, `"xxiii"`) in the drawing source’s `printed_folio`. Keep the
+icon’s `printed_page` null and record its one-based `pdf_page`. The comparison
+proofs and detail page use the drawing source even when an earlier catalogue
+impression determines the section.
+
+The comparison crop normally follows the tracing recipe’s `rotation`. When a
+temporary turn helps measure a rule and the final outline returns to its
+printed orientation, set `proof_rotation` to `0` on that glyph in
+`source/tracing.json`. The angle is measured counterclockwise from the original
+crop and accepts 0, 90, 180 or 270 degrees.
 
 The checks validate manifest coverage, nonempty outlines, embedding and dual-license
 metadata, clipping, spacing across all font formats, reviewed sizing limits,

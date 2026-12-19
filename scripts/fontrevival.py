@@ -195,7 +195,7 @@ def validate_icon_metadata(path, m, *, source_exists=Path.is_file):
                 raise ValueError(f"Icon needs {key}.")
         if "printed_page" not in icon or (icon["printed_page"] is not None and
                 (type(icon["printed_page"]) is not int or icon["printed_page"] < 1)):
-            raise ValueError("Icon needs a positive printed_page or null for an unnumbered leaf.")
+            raise ValueError("Icon needs a positive printed_page or null for a leaf without an Arabic page number.")
         if 'pdf_page' in icon and icon['pdf_page'] is None:
             if (icon['printed_page'] is not None or
                     not isinstance(icon.get('source_location'), str) or
@@ -1005,6 +1005,24 @@ def specimen_label(value):
     return 'No. ' + value if value[0].isdigit() else value
 
 
+def icon_folio(m, icon):
+    """Read nonnumeric folios from the impression used for the drawing."""
+    if icon["printed_page"] is not None:
+        return icon["printed_page"]
+    folio = m["sources"][icon["source_index"]].get("printed_folio")
+    if folio is not None and (not isinstance(folio, str) or not re.fullmatch(r"[A-Za-z0-9]+", folio)):
+        raise ValueError("A printed_folio must be a nonempty alphanumeric label.")
+    return folio
+
+
+def icon_proof_crop(source, entry):
+    crop = source.crop(entry["box"])
+    rotation = entry.get("proof_rotation", entry.get("rotation", 0))
+    if "proof_rotation" in entry and (type(rotation) is not int or rotation not in (0, 90, 180, 270)):
+        raise ValueError("The proof_rotation must be 0, 90, 180 or 270 degrees.")
+    return crop.rotate(rotation, expand=True) if rotation else crop
+
+
 def icon_proofs(path, m, font):
     recipe = json.loads((path / "source/tracing.json").read_text())
     file = path / "fonts" / f'{m["postscript_name"]}.ttf'
@@ -1055,9 +1073,7 @@ def icon_proofs(path, m, font):
             source_pages.clear()
             with Image.open(path / entry["file"]) as source:
                 source_pages[entry["file"]] = source.convert("RGB")
-        crop = source_pages[entry["file"]].crop(entry["box"])
-        if entry.get('rotation'):
-            crop = crop.rotate(entry['rotation'], expand=True)
+        crop = icon_proof_crop(source_pages[entry["file"]], entry)
         gray_file = path / "png/multitone" / f'{icon["id"]}.png'
         full_gray = Image.open(gray_file).convert("RGBA") if icon.get("multitone_layers") else None
         gray = full_gray
@@ -1071,7 +1087,8 @@ def icon_proofs(path, m, font):
             fit_pdf(c, title, "Helvetica", 18, 36, 553, 770)
         else:
             c.drawString(36, 553, title)
-        page_label = (f'printed p. {icon["printed_page"]}' if icon['printed_page'] is not None else 'unnumbered leaf')
+        folio = icon_folio(m, icon)
+        page_label = f'printed p. {folio}' if folio is not None else 'unnumbered leaf'
         location = (icon['source_location'] if icon['pdf_page'] is None
                     else f'{page_label} · PDF page {icon["pdf_page"]}')
         fit_pdf(c, f'{m["name"]} · {location}', 'Helvetica', 10, 36, 529, 770)
@@ -1167,7 +1184,7 @@ def icon_proofs(path, m, font):
         face = ImageFont.truetype(str(file), round(font["head"].unitsPerEm*pixel_scale))
         draw.text((mono_x-x0*pixel_scale, 126+y1*pixel_scale), ch, font=face, fill=INK, anchor="ls")
         page_label = (icon['source_location'] if icon['pdf_page'] is None else
-                      f'Printed p. {icon["printed_page"]}' if icon['printed_page'] is not None
+                      f'Printed p. {folio}' if folio is not None
                       else f'PDF page {icon["pdf_page"]} (unnumbered)')
         draw.text((40, 624), f'{page_label} / source detail retained / MIT digital revival', font=label, fill=ACCENT)
         im.save(path / "specimens" / f'{icon["id"]}.png')
@@ -1849,6 +1866,7 @@ def icon_navigation(m, record, taxonomy):
         return (('types' not in rule or kind in rule['types'])
                 and ('sections' not in rule or section_ids.intersection(rule['sections']))
                 and ('icons' not in rule or record['id'] in rule['icons'])
+                and record['id'] not in rule.get('icons_none', ())
                 and ('tags_any' not in rule or tags.intersection(rule['tags_any']))
                 and not tags.intersection(rule.get('tags_none', [])))
     categories = [c for c in taxonomy['categories'] if any(matches(r) for r in c['selectors'])]
@@ -1951,7 +1969,9 @@ def icon_detail(m, r, sections, foundry=None):
         if r['source_location'].rstrip('.') != source_label.rstrip('.'):
             source_page = f'  <p>{html.escape(r["source_location"])}.</p>\n'
     elif r['printed_page'] is None:
-        source_page = f'  <p>Specimen PDF page {r["pdf_page"]} (unnumbered leaf).</p>\n'
+        folio = icon_folio(m, r)
+        caption = f'printed p. {folio}' if folio is not None else 'unnumbered leaf'
+        source_page = f'  <p>Specimen PDF page {r["pdf_page"]} ({caption}).</p>\n'
     source_page += (f'  <p class="source-citation"><a href="{html.escape(source["url"], quote=True)}">'
                     f'{html.escape(source_label)}</a></p>\n')
     if earlier := r.get('catalogue_location'):
