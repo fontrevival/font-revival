@@ -1,5 +1,9 @@
 # Changes
 
+## 1.004
+
+- Restore the open spaces in the racks, the lamp holder fittings and the shadows under the imposing table.
+
 ## 1.003
 
 - Restore the engraved handle and fine shadow lines of Barth’s lead cutter, the full base of the Little Giant and the two rails of the galley rack.

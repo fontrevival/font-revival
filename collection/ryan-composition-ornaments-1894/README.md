@@ -4,7 +4,7 @@ Independent terminals, rosettes, word signs and ornaments used to compose named 
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**32 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**32 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/RyanCompositionOrnaments1894-Regular.otf) · [TTF](fonts/RyanCompositionOrnaments1894-Regular.ttf) · [WOFF2](web/RyanCompositionOrnaments1894-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -125,6 +125,9 @@ The fonts and editable font source data are available under your choice of the [
 - [Latest and Standard Faces in Type, printed p. 222](https://archive.org/details/lateststandardfa00ryan/page/n228/mode/1up) — United States edition, 1894, public domain. Library of Congress copy and scan. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
 - [Latest and Standard Faces in Type, printed p. 110](https://archive.org/details/lateststandardfa00ryan/page/n116/mode/1up) — United States edition, 1894, public domain. Library of Congress copy and scan. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
 - [Latest and Standard Faces in Type, printed p. 125](https://archive.org/details/lateststandardfa00ryan/page/n131/mode/1up) — United States edition, 1894, public domain. Library of Congress copy and scan. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
+- [Abridged Specimen Book of Printing Type from Marder, Luse & Co., Type Founders, Chicago, Ill., 1889. New York Public Library copy, HathiTrust page 47, printed page 41.](https://hdl.handle.net/2027/nyp.33433000824080?urlappend=%3Bseq=47) — Original United States printing published in Chicago in 1889. The printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000824080).
+- [Abridged Specimen Book of Printing Type from Marder, Luse & Co., Type Founders, Chicago, Ill., 1889. New York Public Library copy, HathiTrust page 59, printed page 53.](https://hdl.handle.net/2027/nyp.33433000824080?urlappend=%3Bseq=59) — Original United States printing published in Chicago in 1889. The printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000824080).
+- [Abridged Specimen Book of Printing Type from Marder, Luse & Co., Type Founders, Chicago, Ill., 1889. New York Public Library copy, HathiTrust page 68, printed page 62.](https://hdl.handle.net/2027/nyp.33433000824080?urlappend=%3Bseq=68) — Original United States printing published in Chicago in 1889. The printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000824080).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

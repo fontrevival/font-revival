@@ -4,7 +4,7 @@ Electric, Rule, Nifty and Twinkler ornaments from Ryan’s numbered stock.
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**80 icon(s) · Version 1.002 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**80 icon(s) · Version 1.003 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/RyanElectricAndRuleOrnaments1894-Regular.otf) · [TTF](fonts/RyanElectricAndRuleOrnaments1894-Regular.ttf) · [WOFF2](web/RyanElectricAndRuleOrnaments1894-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -109,6 +109,7 @@ The fonts and editable font source data are available under your choice of the [
 - [John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 376, archive leaf 282](https://archive.org/details/lateststandardfa00ryan/page/n282/mode/1up) — 1894 United States foundry publication in the public domain. Library of Congress copy digitized by Internet Archive. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
 - [John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 377, archive leaf 283](https://archive.org/details/lateststandardfa00ryan/page/n283/mode/1up) — 1894 United States foundry publication in the public domain. Library of Congress copy digitized by Internet Archive. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
 - [American Type Founders, Specimens of Type. Part 28, PDF p. 10, printed folio 617](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-28-ornaments-and-borders-publicdomain.pdf#page=10) — Historical American Type Founders publication in the US public domain. Native leaf from CircuitousRoot’s public-domain scan of the Garland facsimile. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
+- [Abridged Specimen Book of Printing Type from Marder, Luse & Co., Type Founders, Chicago, Ill., 1889. New York Public Library copy, HathiTrust page 77, printed page 71.](https://hdl.handle.net/2027/nyp.33433000824080?urlappend=%3Bseq=77) — Original United States printing published in Chicago in 1889. The printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000824080).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

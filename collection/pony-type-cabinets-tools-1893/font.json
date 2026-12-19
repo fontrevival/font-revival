@@ -4,7 +4,7 @@
   "kind": "icons",
   "name": "Pony Type Cabinets and Tools 1893",
   "style": "Regular",
-  "version": "1.003",
+  "version": "1.006",
   "postscript_name": "PonyTypeCabinetsAndTools1893-Regular",
   "year": 1893,
   "designer": "Historical engravers credited where legible",
@@ -346,6 +346,72 @@
       ],
       "pdf_page": null,
       "printed_page": 91
+    },
+    {
+      "title": "Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n299",
+      "file": "reference/palmer-rey-1887-n0299.jp2",
+      "url": "https://archive.org/details/thirdrevisedspec00palmrich/page/n299/mode/1up",
+      "rights_url": "https://archive.org/details/thirdrevisedspec00palmrich",
+      "rights": "Printed in San Francisco in 1887. The original printing is in the public domain in the United States.",
+      "archive_leaf": 299,
+      "archive_member": "thirdrevisedspec00palmrich_raw_jp2/thirdrevisedspec00palmrich_raw_0299.jp2",
+      "sha256": "cf48f8cc135bcddfbac8f4778111a7c116490079580b45d05ae66b5a08297240",
+      "pixels": [
+        5010,
+        3336
+      ],
+      "pdf_page": 299,
+      "printed_page": 1
+    },
+    {
+      "title": "Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n313",
+      "file": "reference/palmer-rey-1887-n0313.jp2",
+      "url": "https://archive.org/details/thirdrevisedspec00palmrich/page/n313/mode/1up",
+      "rights_url": "https://archive.org/details/thirdrevisedspec00palmrich",
+      "rights": "Printed in San Francisco in 1887. The original printing is in the public domain in the United States.",
+      "archive_leaf": 313,
+      "archive_member": "thirdrevisedspec00palmrich_raw_jp2/thirdrevisedspec00palmrich_raw_0313.jp2",
+      "sha256": "8e593b35facfaef9d17458fc551e6fd7b0a57d335e64c5cec332f759b4fa766e",
+      "pixels": [
+        5010,
+        3336
+      ],
+      "pdf_page": 313,
+      "printed_page": 15
+    },
+    {
+      "title": "The Seventeenth Book of Specimens from the Cincinnati Type Foundry, 1888. New York Public Library copy, HathiTrust page 36, Google PDF page 37, image 273, printed page xxx.",
+      "url": "https://hdl.handle.net/2027/nyp.33433006348324?urlappend=%3Bseq=36",
+      "file": "reference/cincinnati-1888-nypl-037-273.png",
+      "rights": "Original United States printing published in Cincinnati in 1888. The printing is in the public domain.",
+      "rights_url": "https://hdl.handle.net/2027/nyp.33433006348324",
+      "sha256": "b0419a9691718822a0acc92f2df02ecbd9ea2cd3e2b6d8cd3ff0321c913c6650",
+      "pixels": [
+        716,
+        768
+      ],
+      "pdf_page": 37,
+      "hathi_page": 36,
+      "image_object": 273,
+      "source_pdf_sha256": "aaa22dc16066947c5a113c87973515d4eeb6f0cd4386b05d64339d3112647e53",
+      "printed_folio": "xxx"
+    },
+    {
+      "title": "Abridged Specimen Book of Printing Type from Marder, Luse & Co., Type Founders, Chicago, Ill., 1889. New York Public Library copy, HathiTrust page 14, Google PDF page 15, image 131, printed page 8.",
+      "url": "https://hdl.handle.net/2027/nyp.33433000824080?urlappend=%3Bseq=14",
+      "file": "reference/marder-luse-1889-nypl-015-131.png",
+      "rights": "Original United States printing published in Chicago in 1889. The printing is in the public domain.",
+      "rights_url": "https://hdl.handle.net/2027/nyp.33433000824080",
+      "sha256": "9e4a413508ae3bd2fb5370b1d45fc8e7810ee01951d53844a294ea4b1394e8d1",
+      "pixels": [
+        676,
+        976
+      ],
+      "pdf_page": 15,
+      "hathi_page": 14,
+      "image_object": 131,
+      "source_pdf_sha256": "68abdc5ae84129c381382adfdf6371a6a87d484c024cb7fe7ede125bb52da079",
+      "printed_page": 8
     }
   ],
   "icons": [
@@ -506,11 +572,11 @@
       "id": "pony-1893-p407-wood-bodkin-2",
       "name": "Wood-handled bodkin No. 2",
       "specimen_number": "p. 407",
-      "source_label": "Wood-handled bodkin No. 2",
-      "source_index": 1,
-      "printed_page": null,
-      "pdf_page": null,
-      "source_location": "Printed p. 407, Google Books reader selector PA407",
+      "source_label": "No. 2 Wood Handle Bodkin",
+      "source_index": 21,
+      "printed_page": 1,
+      "pdf_page": 299,
+      "source_location": "Palmer & Rey, 1887, archive leaf n299, PDF page 299, printed p. 1, No. 2 Wood Handle Bodkin",
       "codepoint": "E004",
       "glyph": "uniE004",
       "tags": [
@@ -535,7 +601,14 @@
           "role": "tertiary",
           "opacity": 0.25
         }
-      ]
+      ],
+      "catalogue_location": {
+        "source_index": 1,
+        "printed_page": null,
+        "pdf_page": null,
+        "source_label": "Wood-handled bodkin No. 2",
+        "source_location": "Printed p. 407, Google Books reader selector PA407"
+      }
     },
     {
       "id": "pony-1893-p407-spring-bodkin",
@@ -1044,11 +1117,11 @@
       "id": "pony-1893-p412-hardwood-cabinet",
       "name": "Stained hardwood type cabinet with galley top",
       "specimen_number": "p. 412",
-      "source_label": "Stained hardwood type cabinet with galley top",
-      "source_index": 6,
-      "printed_page": null,
-      "pdf_page": null,
-      "source_location": "Printed p. 412, Google Books reader selector PA412",
+      "source_label": "Cabinets, Stained",
+      "source_index": 24,
+      "printed_page": 8,
+      "pdf_page": 15,
+      "source_location": "New York Public Library copy, HathiTrust page 14, Google PDF page 15, image 131, printed page 8, Cabinets, Stained",
       "codepoint": "E013",
       "glyph": "uniE013",
       "tags": [
@@ -1073,17 +1146,24 @@
           "role": "tertiary",
           "opacity": 0.25
         }
-      ]
+      ],
+      "catalogue_location": {
+        "source_index": 6,
+        "printed_page": null,
+        "pdf_page": null,
+        "source_label": "Stained hardwood type cabinet with galley top",
+        "source_location": "Printed p. 412, Google Books reader selector PA412"
+      }
     },
     {
       "id": "pony-1893-p413-combination-cabinet-2",
       "name": "Combination Cabinet No. 2 with two drawer banks",
       "specimen_number": "p. 413",
-      "source_label": "Combination Cabinet No. 2 with two drawer banks",
-      "source_index": 7,
+      "source_label": "Combination Cabinet, No. 2",
+      "source_index": 23,
       "printed_page": null,
-      "pdf_page": null,
-      "source_location": "Printed p. 413, Google Books reader selector PA413",
+      "pdf_page": 37,
+      "source_location": "New York Public Library copy, HathiTrust page 36, Google PDF page 37, image 273, printed page xxx, Combination Cabinet, No. 2",
       "codepoint": "E014",
       "glyph": "uniE014",
       "tags": [
@@ -1108,7 +1188,14 @@
           "role": "tertiary",
           "opacity": 0.25
         }
-      ]
+      ],
+      "catalogue_location": {
+        "source_index": 7,
+        "printed_page": null,
+        "pdf_page": null,
+        "source_label": "Combination Cabinet No. 2 with two drawer banks",
+        "source_location": "Printed p. 413, Google Books reader selector PA413"
+      }
     },
     {
       "id": "pony-1893-p414-polhemus-cabinet-front",
@@ -1441,11 +1528,11 @@
       "id": "pony-1893-p419-wood-type-cabinet",
       "name": "Wood type cabinet with galley top",
       "specimen_number": "p. 419",
-      "source_label": "Wood type cabinet with galley top",
-      "source_index": 13,
-      "printed_page": null,
-      "pdf_page": null,
-      "source_location": "Printed p. 419, Google Books reader selector PA419",
+      "source_label": "New Wood Type Cabinet",
+      "source_index": 22,
+      "printed_page": 15,
+      "pdf_page": 313,
+      "source_location": "Palmer & Rey, 1887, archive leaf n313, PDF page 313, printed p. 15, New Wood Type Cabinet",
       "codepoint": "E01E",
       "glyph": "uniE01E",
       "tags": [
@@ -1470,7 +1557,14 @@
           "role": "tertiary",
           "opacity": 0.25
         }
-      ]
+      ],
+      "catalogue_location": {
+        "source_index": 13,
+        "printed_page": null,
+        "pdf_page": null,
+        "source_label": "Wood type cabinet with galley top",
+        "source_location": "Printed p. 419, Google Books reader selector PA419"
+      }
     },
     {
       "id": "pony-1893-p419-wood-type-case",

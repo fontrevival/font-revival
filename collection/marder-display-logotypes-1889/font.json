@@ -3,15 +3,15 @@
   "id": "marder-display-logotypes-1889",
   "kind": "icons",
   "name": "Marder Display Logotypes 1889",
-  "version": "1.000",
+  "version": "1.001",
   "postscript_name": "MarderDisplayLogotypes1889-Regular",
   "style": "Regular",
   "year": 1889,
   "designer": "Marder, Luse & Co.",
   "foundry": "Marder, Luse & Co., Chicago",
   "description": "Joined words, initials and commercial abbreviations from Critic, Octagon and Spinner Script.",
-  "observed": "Eight independently cast foundry logotypes in the 1889 Marder display specimens. A clearer 1890 Critic impression provides its interlaced CH.",
-  "reconstructed": "Digital tracing and spacing with one private-use codepoint per historical sort.",
+  "observed": "Eight independently cast logotypes in the 1889 display specimens. The interlaced CH and the fine curves in Spinner Script & Co. also appear in the 1890 catalogue.",
+  "reconstructed": "The Spinner Script & Co. combines the uninterrupted curves on page 389 of the 1890 catalogue with the separate stop on page 70 of the 1889 book. The superior th on the 1889 page takes its broken rising join from page 388 of the 1890 book. Each sort keeps its original private-use codepoint and advance.",
   "sample_text": "       ",
   "license": "MIT OR OFL-1.1",
   "copyright": "Copyright (c) 2026 Harold Lehmann",
@@ -71,6 +71,38 @@
         2464,
         4084
       ]
+    },
+    {
+      "title": "Marder, Luse & Co. (1890), Spinner Script, printed p. 389",
+      "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015033790497&seq=397",
+      "rights_url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015033790497",
+      "rights": "Original United States foundry specimen in the public domain by age.",
+      "file": "reference/marder-luse-1890-p389-spinner.png",
+      "printed_page": 389,
+      "pdf_page": 397,
+      "sha256": "ad556120c82a7860e2b277c25e5a8f49bdf0a2099c921ccf545b18b5953091f3",
+      "native_dimensions": [
+        2472,
+        4088
+      ],
+      "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+      "image_object": 5552
+    },
+    {
+      "title": "Marder, Luse & Co. (1890), Spinner Script, printed p. 388",
+      "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015033790497&seq=396",
+      "rights_url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015033790497",
+      "rights": "Original United States foundry specimen in the public domain by age.",
+      "file": "reference/marder-luse-1890-p388-spinner.png",
+      "printed_page": 388,
+      "pdf_page": 396,
+      "sha256": "858b2fbb83919eb0845572ddd7a4bb3a6549e4aebf56f871115060b2dbdb85b5",
+      "native_dimensions": [
+        2472,
+        4088
+      ],
+      "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+      "image_object": 5538
     }
   ],
   "icons": [
@@ -191,12 +223,12 @@
     {
       "id": "marder-luse-1889-p70-spinner-ampco",
       "name": "Spinner Script joined & Co. logotype",
-      "source_index": 2,
+      "source_index": 4,
       "codepoint": "E006",
       "glyph": "uniE006",
-      "printed_page": 70,
-      "pdf_page": 76,
-      "source_location": "32-point figure and logotype line",
+      "printed_page": 389,
+      "pdf_page": 397,
+      "source_location": "32-point Spinner Script in Marder, Luse & Co., with stop from the 1889 figure line on page 70",
       "specimen_number": "& Co.",
       "source_label": "Spinner Script & Co.",
       "recommended_min_px": 54,
@@ -205,7 +237,13 @@
         "letterpress",
         "Spinner Script",
         "Chicago"
-      ]
+      ],
+      "catalogue_location": {
+        "source_index": 2,
+        "pdf_page": 76,
+        "printed_page": 70,
+        "source_location": "32-point figure and logotype line"
+      }
     },
     {
       "id": "marder-luse-1889-p70-spinner-th",
@@ -235,5 +273,6 @@
       "fontTools"
     ],
     "notes": "The serif, linear and looped styles follow the individual parent sorts."
-  }
+  },
+  "proof_specimen_labels": true
 }

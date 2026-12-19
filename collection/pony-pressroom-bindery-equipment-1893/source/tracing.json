@@ -202,40 +202,59 @@
       "notes": "Registered whole catalogue engraving with historical shadows and proportions."
     },
     "": {
+      "file": "reference/palmer-rey-1887-n0331.jp2",
       "box": [
-        230,
-        759,
-        990,
-        1388
+        1176,
+        828,
+        2164,
+        2028
       ],
-      "rotation": 0,
-      "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 979,
-      "bearings": [
-        40,
-        40
+      "threshold": 179,
+      "rotation": 270,
+      "erase": [
+        [
+          164,
+          27,
+          183,
+          47
+        ]
       ],
-      "blur": 0.46,
-      "threshold": 165,
-      "component_min_area": 3,
+      "blur": 0.22,
+      "component_min_area": 5,
+      "alphamax": 0.93,
+      "tolerance": 0.24,
       "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.31,
-      "frame_threshold": 199,
+      "advance_width": 1059,
+      "height": 801.1642135623731,
+      "y_min": 36.25,
+      "bearings": [
+        41.625,
+        42
+      ],
+      "notes": "The taller impression preserves fine highlights in the handle, the screw fittings and the PATENT lettering in the bed.",
+      "frame_threshold": 181,
       "multitone": {
         "thresholds": {
-          "primary": 101,
-          "secondary": 167,
-          "tertiary": 199
+          "primary": 76,
+          "secondary": 133,
+          "tertiary": 181
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/ryan-1894-leaf-333.jp2",
-      "advance_width": 1059,
-      "center": true
+      "monochrome_adaptive_threshold": {
+        "radius": 4.6,
+        "minimum": 113,
+        "maximum": 179,
+        "offset": 7
+      },
+      "post_trace_transform": [
+        0.9974715687649242,
+        0.0017409177095870192,
+        -0.0017409177095870192,
+        0.9974715687649242,
+        0.33896547045867464,
+        0.02442536264015871
+      ]
     },
     "": {
       "file": "reference/pony-1893-p463.jpg",
@@ -683,109 +702,155 @@
       "notes": "Registered whole catalogue engraving with historical shadows and proportions."
     },
     "": {
-      "file": "reference/pony-1893-p480.jpg",
+      "file": "reference/marder-luse-1889-nypl-016-142.png",
       "box": [
-        210,
-        178,
-        643,
-        533
+        0,
+        0,
+        652,
+        548
       ],
+      "threshold": 145,
       "rotation": 0,
       "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1375,
+      "blur": 0.27,
+      "component_min_area": 5,
+      "alphamax": 0.91,
+      "tolerance": 0.23,
+      "fill_holes": 0,
+      "advance_width": 1065,
+      "height": 824.0710477907517,
+      "y_min": 25.194938532959156,
       "bearings": [
-        40,
+        41,
         40
       ],
-      "blur": 0.42,
-      "threshold": 143,
-      "frame_threshold": 206,
-      "component_min_area": 3,
-      "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.39,
+      "notes": "The curved feet and diagonal supports identify the same iron stand. The 1889 impression preserves the small hand roller on the open shelf, the rings on the cylinder and the hatched floor.",
+      "frame_threshold": 200,
       "multitone": {
         "thresholds": {
-          "primary": 61,
-          "secondary": 150,
-          "tertiary": 206
+          "primary": 73,
+          "secondary": 140,
+          "tertiary": 200
         },
         "separation": "native-mask-bands"
       },
-      "notes": "Registered whole catalogue engraving with historical shadows and proportions."
+      "monochrome_adaptive_threshold": {
+        "radius": 5.5,
+        "minimum": 81,
+        "maximum": 200,
+        "offset": 7
+      },
+      "post_trace_transform": [
+        0.9930988782655407,
+        0.02097586095013558,
+        -0.02097586095013558,
+        0.9930988782655407,
+        5.314832069552949,
+        -7.3797140152620955
+      ]
     },
     "": {
-      "file": "reference/pony-1893-p481.png",
+      "file": "reference/palmer-rey-1887-n0306.jp2",
       "box": [
-        60,
-        153,
-        210,
-        326
+        3750,
+        2296,
+        4082,
+        2644
       ],
-      "rotation": 0,
+      "threshold": 170,
+      "rotation": 90,
       "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1375,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.42,
-      "threshold": 157,
-      "frame_threshold": 206,
-      "component_min_area": 3,
+      "blur": 0.21,
+      "component_min_area": 5,
+      "alphamax": 0.93,
+      "tolerance": 0.24,
       "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.29,
+      "advance_width": 823,
+      "height": 814.6679156022493,
+      "y_min": 31,
+      "bearings": [
+        40.1457273355015,
+        43.591276951516306
+      ],
+      "notes": "The single central handle sits above the same bracket. The larger view separates the stripes on the cylinder.",
+      "frame_threshold": 166,
       "multitone": {
         "thresholds": {
-          "primary": 61,
-          "secondary": 150,
-          "tertiary": 206
+          "primary": 70,
+          "secondary": 119,
+          "tertiary": 166
         },
         "separation": "native-mask-bands"
       },
-      "notes": "Registered whole catalogue engraving with historical shadows and proportions."
+      "monochrome_adaptive_threshold": {
+        "radius": 4.6,
+        "minimum": 94,
+        "maximum": 170,
+        "offset": 8
+      },
+      "post_trace_transform": [
+        0.9463912699063797,
+        0.022798757047168605,
+        -0.022798757047168605,
+        0.9463912699063797,
+        7.934103429190088,
+        12.079882729991766
+      ]
     },
     "": {
-      "file": "reference/pony-1893-p481.png",
+      "file": "reference/palmer-rey-1887-n0306.jp2",
       "box": [
-        433,
-        318,
-        686,
-        478
+        3758,
+        1536,
+        4082,
+        2076
       ],
-      "rotation": 0,
-      "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1375,
-      "bearings": [
-        40,
-        40
+      "threshold": 170,
+      "rotation": 90,
+      "erase": [
+        [
+          0,
+          320,
+          336,
+          323
+        ]
       ],
-      "blur": 0.42,
-      "threshold": 157,
-      "frame_threshold": 206,
-      "component_min_area": 3,
+      "blur": 0.21,
+      "component_min_area": 5,
+      "alphamax": 0.93,
+      "tolerance": 0.24,
       "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.29,
+      "advance_width": 1455,
+      "height": 810.1714321655913,
+      "y_min": 31.595589882831568,
+      "bearings": [
+        44,
+        41
+      ],
+      "notes": "The two upright handles and the cap at the left journal match. This larger impression separates the fine parallel lines across the roller.",
+      "frame_threshold": 166,
       "multitone": {
         "thresholds": {
-          "primary": 61,
-          "secondary": 150,
-          "tertiary": 206
+          "primary": 70,
+          "secondary": 119,
+          "tertiary": 166
         },
         "separation": "native-mask-bands"
       },
-      "notes": "Registered whole catalogue engraving with historical shadows and proportions."
+      "monochrome_adaptive_threshold": {
+        "radius": 4.6,
+        "minimum": 94,
+        "maximum": 170,
+        "offset": 8
+      },
+      "post_trace_transform": [
+        1.033835293003396,
+        0.033934578874167655,
+        -0.033934578874167655,
+        1.033835293003396,
+        19.189529464009638,
+        -39.696651569528
+      ]
     },
     "": {
       "file": "reference/pony-1893-p482.png",

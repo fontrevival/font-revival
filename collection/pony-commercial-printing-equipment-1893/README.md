@@ -4,7 +4,7 @@ Engraved price-list tools for the commercial composing, printing and mailing roo
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**48 icon(s) · Version 1.003 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**48 icon(s) · Version 1.004 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/PonyCommercialPrintingEquipment1893-Regular.otf) · [TTF](fonts/PonyCommercialPrintingEquipment1893-Regular.ttf) · [WOFF2](web/PonyCommercialPrintingEquipment1893-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -130,6 +130,9 @@ The fonts and editable font source data are available under your choice of the [
 - [Pacific Coast Blue Book, 1896, p. 81](https://archive.org/details/pacificcoastblue00amerrich/page/n85/mode/1up) — Original United States printing published in 1896, public domain. [Rights basis](https://archive.org/details/pacificcoastblue00amerrich).
 - [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n195](https://archive.org/details/fifteenthbookofs00cincrich/page/n195/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
 - [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n200](https://archive.org/details/fifteenthbookofs00cincrich/page/n200/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
+- [Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n301](https://archive.org/details/thirdrevisedspec00palmrich/page/n301/mode/1up) — Printed in San Francisco in 1887. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/thirdrevisedspec00palmrich).
+- [Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n315](https://archive.org/details/thirdrevisedspec00palmrich/page/n315/mode/1up) — Printed in San Francisco in 1887. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/thirdrevisedspec00palmrich).
+- [Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n318](https://archive.org/details/thirdrevisedspec00palmrich/page/n318/mode/1up) — Printed in San Francisco in 1887. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/thirdrevisedspec00palmrich).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and
@@ -147,6 +150,6 @@ python scripts/fontrevival.py glyph pony-commercial-printing-equipment-1893 uniE
 
 The sprites span numbered SVG files in `web/`. Each icon’s manifest entry and gallery example names the file containing it. Keep all sprite files together when distributing the collection.
 
-## Detailed engravings and font limits
+## Detailed icon fonts
 
-SVG and the editable CFF master retain the full outlines. The OTF, TTF and webfonts use reviewed approximations for outlines exceeding font renderer limits. Their measurements and master fingerprints are recorded in `source/truetype-glyphs/`; see `source/METHOD.md` for display-size review.
+The densest engravings use default OpenType `ccmp` shaping to assemble registered outline pieces. Each icon keeps one character code and its original advance width. This retains fine engraved detail while keeping each piece within renderer limits. Keep OpenType shaping enabled. Software that draws glyphs without shaping uses a simplified compatibility outline; use the SVG for full detail in those applications. The source manifest records each piece and the canonical drawing it belongs to.

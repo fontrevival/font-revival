@@ -672,37 +672,52 @@
       }
     },
     "": {
-      "file": "reference/ryan-1894-leaf-291.jp2",
+      "file": "reference/palmer-rey-1887-n0185.jp2",
       "box": [
-        487,
-        794,
-        661,
-        852
+        1630,
+        1136,
+        1699,
+        1325
       ],
-      "threshold": 189,
-      "frame_threshold": 202,
-      "blur": 0.24,
+      "threshold": 188,
+      "rotation": 270,
+      "erase": [],
+      "blur": 0.21,
       "component_min_area": 3,
+      "alphamax": 0.94,
+      "tolerance": 0.17,
       "fill_holes": 0,
-      "alphamax": 0.82,
-      "tolerance": 0.34,
-      "height": 1580,
-      "max_ink_dimension": 1580,
+      "advance_width": 1716,
+      "height": 509,
       "y_min": 60,
       "bearings": [
-        68,
+        63,
         68
       ],
-      "erase": [],
-      "notes": "Ryan p. 385 No. 6124. Source pixels retained in the archive image.",
+      "notes": "The fine lines of the harness, the open seat and the far side of the body separate from the wheel spokes.",
+      "frame_threshold": 188,
       "multitone": {
         "thresholds": {
-          "primary": 116,
-          "secondary": 167,
-          "tertiary": 202
+          "primary": 110,
+          "secondary": 153,
+          "tertiary": 188
         },
         "separation": "native-mask-bands"
-      }
+      },
+      "monochrome_adaptive_threshold": {
+        "radius": 3.3,
+        "minimum": 124,
+        "maximum": 188,
+        "offset": 2
+      },
+      "post_trace_transform": [
+        1.0115588661773296,
+        0,
+        0,
+        1.0115588661773296,
+        39.509352279201494,
+        -0.5076416578365865
+      ]
     },
     "": {
       "file": "reference/ryan-1894-leaf-291.jp2",
@@ -951,37 +966,59 @@
       }
     },
     "": {
-      "file": "reference/ryan-1894-leaf-291.jp2",
+      "file": "reference/palmer-rey-1887-n0185.jp2",
       "box": [
-        808,
-        955,
-        905,
-        1018
+        1347,
+        2242,
+        1415,
+        2349
       ],
-      "threshold": 190,
-      "frame_threshold": 203,
-      "blur": 0.24,
+      "threshold": 186,
+      "rotation": 270,
+      "erase": [
+        [
+          5,
+          61,
+          12,
+          67
+        ]
+      ],
+      "blur": 0.2,
       "component_min_area": 3,
+      "alphamax": 0.94,
+      "tolerance": 0.17,
       "fill_holes": 0,
-      "alphamax": 0.82,
-      "tolerance": 0.34,
-      "height": 1580,
-      "max_ink_dimension": 1580,
-      "y_min": 60,
+      "advance_width": 1716,
+      "height": 960.7151533041658,
+      "y_min": 65.9706966587455,
       "bearings": [
-        68,
-        68
+        85,
+        80.54680977346266
       ],
-      "erase": [],
-      "notes": "Ryan p. 385 No. 6136. Source pixels retained in the archive image.",
+      "notes": "The three groups of hoops are separate. The fine stave lines and central bung are visible.",
+      "frame_threshold": 186,
       "multitone": {
         "thresholds": {
-          "primary": 124,
-          "secondary": 167,
-          "tertiary": 203
+          "primary": 113,
+          "secondary": 150,
+          "tertiary": 186
         },
         "separation": "native-mask-bands"
-      }
+      },
+      "monochrome_adaptive_threshold": {
+        "radius": 3.2,
+        "minimum": 96,
+        "maximum": 186,
+        "offset": 4
+      },
+      "post_trace_transform": [
+        1.0200774430614097,
+        0,
+        0,
+        1.0200774430614097,
+        0.0033956444697196275,
+        -6.705031745686256
+      ]
     },
     "": {
       "file": "reference/cincinnati-1882-n0139.jp2",
@@ -1194,37 +1231,52 @@
       ]
     },
     "": {
-      "file": "reference/ryan-1894-leaf-291.jp2",
+      "file": "reference/palmer-rey-1887-n0185.jp2",
       "box": [
-        510,
-        1130,
-        691,
-        1193
+        1627,
+        1802,
+        1694,
+        2000
       ],
-      "threshold": 190,
-      "frame_threshold": 203,
-      "blur": 0.24,
-      "component_min_area": 3,
-      "fill_holes": 0,
-      "alphamax": 0.82,
-      "tolerance": 0.34,
-      "height": 1580,
-      "max_ink_dimension": 1580,
-      "y_min": 60,
-      "bearings": [
-        68,
-        68
-      ],
+      "threshold": 188,
+      "rotation": 270,
       "erase": [],
-      "notes": "Ryan p. 385 No. 6145. Source pixels retained in the archive image.",
+      "blur": 0.19,
+      "component_min_area": 3,
+      "alphamax": 0.94,
+      "tolerance": 0.17,
+      "fill_holes": 0,
+      "advance_width": 1716,
+      "height": 501.5405403974795,
+      "y_min": 59.634684900275346,
+      "bearings": [
+        70.47595935880621,
+        67.4684376757034
+      ],
+      "notes": "The harness lies clear of the horse and both sets of spokes show under the side panel. The bars across the wagon bed are distinct.",
+      "frame_threshold": 188,
       "multitone": {
         "thresholds": {
-          "primary": 117,
-          "secondary": 165,
-          "tertiary": 203
+          "primary": 107,
+          "secondary": 152,
+          "tertiary": 188
         },
         "separation": "native-mask-bands"
-      }
+      },
+      "monochrome_adaptive_threshold": {
+        "radius": 3.1,
+        "minimum": 123,
+        "maximum": 188,
+        "offset": 2
+      },
+      "post_trace_transform": [
+        1.0051009109938365,
+        0,
+        0,
+        1.0051009109938365,
+        -4.67669064038364,
+        -1.2656361830312903
+      ]
     },
     "": {
       "file": "reference/ryan-1894-leaf-291.jp2",
@@ -1293,40 +1345,52 @@
       }
     },
     "": {
+      "file": "reference/palmer-rey-1887-n0185.jp2",
       "box": [
-        0,
-        0,
-        143,
-        87
+        1484,
+        1905,
+        1556,
+        2035
       ],
-      "rotation": 0,
+      "threshold": 187,
+      "rotation": 270,
       "erase": [],
-      "height": 920.6290418716709,
-      "y_min": 57.59247829631027,
-      "center_vertical": false,
-      "bearings": [
-        146.44170506120557,
-        0
-      ],
-      "blur": 0.24,
-      "threshold": 175,
-      "component_min_area": 4,
+      "blur": 0.21,
+      "component_min_area": 3,
+      "alphamax": 0.94,
+      "tolerance": 0.17,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 198,
+      "advance_width": 1716,
+      "height": 908.7728599750234,
+      "y_min": 58.22714002497659,
+      "bearings": [
+        153,
+        156.67040289391798
+      ],
+      "notes": "The three masts, stepping down from the tallest mast at the centre, have separate sails and fine rigging. The repeat confirms the water at the keel.",
+      "frame_threshold": 187,
       "multitone": {
         "thresholds": {
-          "primary": 97,
-          "secondary": 151,
-          "tertiary": 198
+          "primary": 114,
+          "secondary": 158,
+          "tertiary": 187
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/newspaper-765-156.png",
-      "advance_width": 1716,
-      "ink_width": 1416.7328485891378,
-      "center": false
+      "monochrome_adaptive_threshold": {
+        "radius": 3.2,
+        "minimum": 120,
+        "maximum": 187,
+        "offset": 2
+      },
+      "post_trace_transform": [
+        0.8122093049386734,
+        0.012237412909147262,
+        -0.012237412909147262,
+        0.8122093049386734,
+        29.41263056882633,
+        88.19540488268666
+      ]
     },
     "": {
       "file": "reference/ryan-1894-leaf-291.jp2",
@@ -1362,37 +1426,52 @@
       }
     },
     "": {
-      "file": "reference/ryan-1894-leaf-291.jp2",
+      "file": "reference/palmer-rey-1887-n0185.jp2",
       "box": [
-        443,
-        1320,
-        628,
-        1382
+        1631,
+        890,
+        1699,
+        1087
       ],
-      "threshold": 189,
-      "frame_threshold": 202,
-      "blur": 0.24,
-      "component_min_area": 3,
-      "fill_holes": 0,
-      "alphamax": 0.82,
-      "tolerance": 0.34,
-      "height": 1580,
-      "max_ink_dimension": 1580,
-      "y_min": 60,
-      "bearings": [
-        68,
-        68
-      ],
+      "threshold": 186,
+      "rotation": 270,
       "erase": [],
-      "notes": "Ryan p. 385 No. 6156. Source pixels retained in the archive image.",
+      "blur": 0.2,
+      "component_min_area": 3,
+      "alphamax": 0.94,
+      "tolerance": 0.17,
+      "fill_holes": 0,
+      "advance_width": 1716,
+      "height": 485.1875227517825,
+      "y_min": 62.697915448200604,
+      "bearings": [
+        86.10174779702517,
+        76.78486771939833
+      ],
+      "notes": "The rectangular panels along the side remain open and the spokes continue across all four wheels. The two long shafts separate to the left.",
+      "frame_threshold": 186,
       "multitone": {
         "thresholds": {
-          "primary": 126,
-          "secondary": 170,
-          "tertiary": 202
+          "primary": 113,
+          "secondary": 151,
+          "tertiary": 186
         },
         "separation": "native-mask-bands"
-      }
+      },
+      "monochrome_adaptive_threshold": {
+        "radius": 3.2,
+        "minimum": 96,
+        "maximum": 186,
+        "offset": 4
+      },
+      "post_trace_transform": [
+        1.010660015526934,
+        -0.009550225604956799,
+        0.009550225604956799,
+        1.010660015526934,
+        -2.1609489947444445,
+        9.802102193360327
+      ]
     },
     "": {
       "file": "reference/ryan-1894-leaf-291.jp2",
@@ -1890,40 +1969,52 @@
       }
     },
     "": {
+      "file": "reference/palmer-rey-1887-n0185.jp2",
       "box": [
-        0,
-        0,
-        137,
-        87
+        1477,
+        2105,
+        1556,
+        2231
       ],
-      "rotation": 0,
+      "threshold": 187,
+      "rotation": 270,
       "erase": [],
-      "height": 947.599353308192,
-      "y_min": 64.59338131394651,
-      "center_vertical": false,
-      "bearings": [
-        53.193566533878155,
-        0
-      ],
-      "blur": 0.24,
-      "threshold": 175,
+      "blur": 0.23,
       "component_min_area": 4,
+      "alphamax": 0.94,
+      "tolerance": 0.17,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 198,
+      "advance_width": 1716,
+      "height": 943.7327984743321,
+      "y_min": 67.64448743136204,
+      "bearings": [
+        64.06028691002794,
+        73.89285980044701
+      ],
+      "notes": "The triangular foresail, two rows of square sails, crossed spars and pennant stand clear of the hull. The Nonpareil repeat confirms the outline.",
+      "frame_threshold": 187,
       "multitone": {
         "thresholds": {
-          "primary": 97,
-          "secondary": 151,
-          "tertiary": 198
+          "primary": 91,
+          "secondary": 142,
+          "tertiary": 187
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/newspaper-765-157.png",
-      "advance_width": 1716,
-      "ink_width": 1595.8754528228862,
-      "center": false
+      "monochrome_adaptive_threshold": {
+        "radius": 3.6,
+        "minimum": 104,
+        "maximum": 187,
+        "offset": 3
+      },
+      "post_trace_transform": [
+        1.0256577779994167,
+        0,
+        0,
+        1.0256577779994167,
+        -6.758952526235248,
+        -16.300780554140715
+      ]
     },
     "": {
       "file": "reference/ryan-1894-leaf-291.jp2",
@@ -2376,37 +2467,52 @@
       ]
     },
     "": {
-      "file": "reference/ryan-1894-leaf-291.jp2",
+      "file": "reference/palmer-rey-1887-n0185.jp2",
       "box": [
-        1885,
-        2248,
-        2014,
-        2348
+        3043,
+        1782,
+        3155,
+        1923
       ],
-      "threshold": 189,
-      "frame_threshold": 202,
-      "blur": 0.24,
-      "component_min_area": 3,
-      "fill_holes": 0,
-      "alphamax": 0.82,
-      "tolerance": 0.34,
-      "height": 1580,
-      "max_ink_dimension": 1580,
-      "y_min": 60,
-      "bearings": [
-        68,
-        68
-      ],
+      "threshold": 186,
+      "rotation": 270,
       "erase": [],
-      "notes": "Ryan p. 385 No. 6214. Source pixels retained in the archive image.",
+      "blur": 0.19,
+      "component_min_area": 3,
+      "alphamax": 0.94,
+      "tolerance": 0.17,
+      "fill_holes": 0,
+      "advance_width": 1716,
+      "height": 1208.3358312044986,
+      "y_min": 68.6641687955014,
+      "bearings": [
+        69.58458745439208,
+        65
+      ],
+      "notes": "A large central flower, two smaller buds and leaves on curling stems replace the earlier solid shapes. The edges of the petals and veins on the leaves are clear.",
+      "frame_threshold": 186,
       "multitone": {
         "thresholds": {
-          "primary": 141,
-          "secondary": 178,
-          "tertiary": 202
+          "primary": 127,
+          "secondary": 160,
+          "tertiary": 186
         },
         "separation": "native-mask-bands"
-      }
+      },
+      "monochrome_adaptive_threshold": {
+        "radius": 3.2,
+        "minimum": 120,
+        "maximum": 186,
+        "offset": 2
+      },
+      "post_trace_transform": [
+        1.0122129121635517,
+        0,
+        0,
+        1.0122129121635517,
+        -0.8852895641590521,
+        -15.595888832855508
+      ]
     },
     "": {
       "file": "reference/ryan-1894-leaf-291.jp2",
@@ -2442,40 +2548,59 @@
       }
     },
     "": {
+      "file": "reference/palmer-rey-1887-n0185.jp2",
       "box": [
-        0,
-        0,
-        163,
-        113
+        2672,
+        1556,
+        2794,
+        1704
       ],
-      "rotation": 0,
-      "erase": [],
-      "height": 1037.565718905613,
-      "y_min": 56.04825351290042,
-      "center_vertical": false,
-      "bearings": [
-        52.52429773898808,
-        0
+      "threshold": 187,
+      "rotation": 270,
+      "erase": [
+        [
+          0,
+          0,
+          148,
+          19
+        ]
       ],
-      "blur": 0.24,
-      "threshold": 175,
+      "blur": 0.23,
       "component_min_area": 4,
+      "alphamax": 0.94,
+      "tolerance": 0.17,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 198,
+      "advance_width": 1716,
+      "height": 1036,
+      "y_min": 58,
+      "bearings": [
+        64.40047915123615,
+        67
+      ],
+      "notes": "Five rectangular blocks rest on a ruled base. Their receding upper edges and the hatching on the ends are visible.",
+      "frame_threshold": 187,
       "multitone": {
         "thresholds": {
-          "primary": 97,
-          "secondary": 151,
-          "tertiary": 198
+          "primary": 127,
+          "secondary": 154,
+          "tertiary": 187
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/newspaper-766-213.png",
-      "advance_width": 1716,
-      "ink_width": 1586.9647831837124,
-      "center": false
+      "monochrome_adaptive_threshold": {
+        "radius": 3.6,
+        "minimum": 104,
+        "maximum": 187,
+        "offset": 3
+      },
+      "post_trace_transform": [
+        1.0179996673367273,
+        -0.004226899322612337,
+        0.004226899322612337,
+        1.0179996673367273,
+        10.534949965367787,
+        -2.7296132719455954
+      ]
     },
     "": {
       "file": "reference/ryan-1894-leaf-291.jp2",
@@ -2605,37 +2730,52 @@
       ]
     },
     "": {
-      "file": "reference/ryan-1894-leaf-291.jp2",
+      "file": "reference/palmer-rey-1887-n0186.jp2",
       "box": [
-        398,
-        2664,
-        512,
-        2781
+        3755,
+        1100,
+        3886,
+        1224
       ],
-      "threshold": 190,
-      "frame_threshold": 203,
-      "blur": 0.24,
-      "component_min_area": 3,
-      "fill_holes": 0,
-      "alphamax": 0.82,
-      "tolerance": 0.34,
-      "height": 1580,
-      "max_ink_dimension": 1580,
-      "y_min": 60,
-      "bearings": [
-        68,
-        68
-      ],
+      "threshold": 186,
+      "rotation": 90,
       "erase": [],
-      "notes": "Ryan p. 385 No. 6224. Source pixels retained in the archive image.",
+      "blur": 0.2,
+      "component_min_area": 3,
+      "alphamax": 0.94,
+      "tolerance": 0.17,
+      "fill_holes": 0,
+      "advance_width": 1651,
+      "height": 1568.9116399254106,
+      "y_min": 57,
+      "bearings": [
+        76.89794116006892,
+        84.96086294370798
+      ],
+      "notes": "Parallel lines follow the curve of the coiled hose. Individual rings, handle and outlet separate on the upright hydrant.",
+      "frame_threshold": 186,
       "multitone": {
         "thresholds": {
-          "primary": 118,
-          "secondary": 172,
-          "tertiary": 203
+          "primary": 113,
+          "secondary": 147,
+          "tertiary": 186
         },
         "separation": "native-mask-bands"
-      }
+      },
+      "monochrome_adaptive_threshold": {
+        "radius": 3.2,
+        "minimum": 96,
+        "maximum": 186,
+        "offset": 4
+      },
+      "post_trace_transform": [
+        1.003376834352157,
+        0.0033518532008432957,
+        -0.0033518532008432957,
+        1.003376834352157,
+        1.264232440135629,
+        -9.340379838827175
+      ]
     },
     "": {
       "file": "reference/ryan-1894-leaf-291.jp2",
@@ -2671,40 +2811,52 @@
       }
     },
     "": {
+      "file": "reference/palmer-rey-1887-n0186.jp2",
       "box": [
-        0,
-        0,
-        215,
-        123
+        2969,
+        1455,
+        3095,
+        1677
       ],
-      "rotation": 0,
+      "threshold": 176,
+      "rotation": 90,
       "erase": [],
-      "height": 894.1156477798373,
-      "y_min": 58.42534102544647,
-      "center_vertical": false,
-      "bearings": [
-        64.00281191600222,
-        0
-      ],
-      "blur": 0.24,
-      "threshold": 175,
-      "component_min_area": 4,
+      "blur": 0.17,
+      "component_min_area": 2,
+      "alphamax": 0.94,
+      "tolerance": 0.17,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 198,
+      "advance_width": 1716,
+      "height": 893.1079216102347,
+      "y_min": 58.84685628530768,
+      "bearings": [
+        68.13082303752839,
+        70.9376187747389
+      ],
+      "notes": "Fine lines shade the neck and cross the water as far as the left edge. The separate wing markings and short tail are clear.",
+      "frame_threshold": 176,
       "multitone": {
         "thresholds": {
-          "primary": 97,
-          "secondary": 151,
-          "tertiary": 198
+          "primary": 85,
+          "secondary": 130,
+          "tertiary": 176
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/newspaper-765-361.png",
-      "advance_width": 1716,
-      "ink_width": 1618.8645255770339,
-      "center": false
+      "monochrome_adaptive_threshold": {
+        "radius": 1.95,
+        "minimum": 84,
+        "maximum": 176,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        0.9828779192740683,
+        0.00992075899871204,
+        -0.00992075899871204,
+        0.9828779192740683,
+        -0.4436150821594538,
+        -5.082925381883683
+      ]
     },
     "": {
       "box": [
@@ -2779,37 +2931,52 @@
       "center": false
     },
     "": {
-      "file": "reference/ryan-1894-leaf-291.jp2",
+      "file": "reference/palmer-rey-1887-n0186.jp2",
       "box": [
-        1082,
-        2869,
-        1221,
-        2983
+        3751,
+        604,
+        3880,
+        759
       ],
-      "threshold": 190,
-      "frame_threshold": 203,
-      "blur": 0.24,
-      "component_min_area": 3,
-      "fill_holes": 0,
-      "alphamax": 0.82,
-      "tolerance": 0.34,
-      "height": 1580,
-      "max_ink_dimension": 1580,
-      "y_min": 60,
-      "bearings": [
-        68,
-        68
-      ],
+      "threshold": 187,
+      "rotation": 90,
       "erase": [],
-      "notes": "Ryan p. 385 No. 6237. Source pixels retained in the archive image.",
+      "blur": 0.23,
+      "component_min_area": 4,
+      "alphamax": 0.94,
+      "tolerance": 0.17,
+      "fill_holes": 0,
+      "advance_width": 1716,
+      "height": 1270.4272730946202,
+      "y_min": 68.3903897865319,
+      "bearings": [
+        70.61456809866526,
+        79
+      ],
+      "notes": "The shaft of the upright hammer reaches the head. The two crossing handles and the stirrup grip remain separate.",
+      "frame_threshold": 187,
       "multitone": {
         "thresholds": {
-          "primary": 91,
-          "secondary": 166,
-          "tertiary": 203
+          "primary": 82,
+          "secondary": 131,
+          "tertiary": 187
         },
         "separation": "native-mask-bands"
-      }
+      },
+      "monochrome_adaptive_threshold": {
+        "radius": 3.6,
+        "minimum": 104,
+        "maximum": 187,
+        "offset": 3
+      },
+      "post_trace_transform": [
+        1.0229941988685187,
+        0,
+        0,
+        1.0229941988685187,
+        -21.454909799501365,
+        -31.377486311614575
+      ]
     },
     "": {
       "file": "reference/ryan-1894-leaf-291.jp2",
@@ -2992,37 +3159,52 @@
       }
     },
     "": {
-      "file": "reference/ryan-1894-leaf-291.jp2",
+      "file": "reference/palmer-rey-1887-n0186.jp2",
       "box": [
-        1264,
-        3076,
-        1390,
-        3209
+        3750,
+        1616,
+        3880,
+        1673
       ],
-      "threshold": 188,
-      "frame_threshold": 201,
-      "blur": 0.24,
-      "component_min_area": 3,
+      "threshold": 183,
+      "rotation": 90,
+      "erase": [],
+      "blur": 0.22,
+      "component_min_area": 4,
+      "alphamax": 0.94,
+      "tolerance": 0.17,
       "fill_holes": 0,
-      "alphamax": 0.82,
-      "tolerance": 0.34,
-      "height": 1580,
-      "max_ink_dimension": 1580,
+      "advance_width": 1597,
+      "height": 1575.1708533324631,
       "y_min": 60,
       "bearings": [
-        68,
-        68
+        69.47321428571428,
+        80.09134563248313
       ],
-      "erase": [],
-      "notes": "Ryan p. 385 No. 6248. Source pixels retained in the archive image.",
+      "notes": "The diagonal cross belt, narrow hat and the separate upright edges of both legs are visible. The feet rest on a narrow base.",
+      "frame_threshold": 183,
       "multitone": {
         "thresholds": {
-          "primary": 94,
-          "secondary": 160,
-          "tertiary": 201
+          "primary": 68,
+          "secondary": 123,
+          "tertiary": 183
         },
         "separation": "native-mask-bands"
-      }
+      },
+      "monochrome_adaptive_threshold": {
+        "radius": 2.6,
+        "minimum": 109,
+        "maximum": 183,
+        "offset": 3
+      },
+      "post_trace_transform": [
+        1.0176749215098702,
+        -0.006801086116517887,
+        0.006801086116517887,
+        1.0176749215098702,
+        437.76173570910146,
+        -16.447991651505276
+      ]
     },
     "": {
       "file": "reference/ryan-1894-leaf-291.jp2",
@@ -3091,37 +3273,52 @@
       }
     },
     "": {
-      "file": "reference/ryan-1894-leaf-291.jp2",
+      "file": "reference/palmer-rey-1887-n0186.jp2",
       "box": [
-        1714,
-        3272,
-        1836,
-        3410
+        1670,
+        1012,
+        1818,
+        1157
       ],
-      "threshold": 185,
-      "frame_threshold": 198,
-      "blur": 0.24,
-      "component_min_area": 3,
-      "fill_holes": 0,
-      "alphamax": 0.82,
-      "tolerance": 0.34,
-      "height": 1580,
-      "max_ink_dimension": 1580,
-      "y_min": 60,
-      "bearings": [
-        68,
-        68
-      ],
+      "threshold": 186,
+      "rotation": 90,
       "erase": [],
-      "notes": "Ryan p. 385 No. 6258. Source pixels retained in the archive image.",
+      "blur": 0.2,
+      "component_min_area": 3,
+      "alphamax": 0.94,
+      "tolerance": 0.17,
+      "fill_holes": 0,
+      "advance_width": 1518,
+      "height": 1564.3275745916096,
+      "y_min": 68.67242540839032,
+      "bearings": [
+        70.74601033725372,
+        77
+      ],
+      "notes": "The roof and upper ledge separate from the four chimney tops. Long fine strokes on the side wall distinguish it from the window rows.",
+      "frame_threshold": 186,
       "multitone": {
         "thresholds": {
-          "primary": 119,
-          "secondary": 171,
-          "tertiary": 198
+          "primary": 111,
+          "secondary": 141,
+          "tertiary": 186
         },
         "separation": "native-mask-bands"
-      }
+      },
+      "monochrome_adaptive_threshold": {
+        "radius": 3.2,
+        "minimum": 96,
+        "maximum": 186,
+        "offset": 4
+      },
+      "post_trace_transform": [
+        0.9411487508158942,
+        0.005037946385751519,
+        -0.005037946385751519,
+        0.9411487508158942,
+        0.18280177248516338,
+        46.573747434830466
+      ]
     },
     "": {
       "box": [
@@ -3382,40 +3579,65 @@
       "center": false
     },
     "": {
+      "file": "reference/palmer-rey-1887-n0186.jp2",
       "box": [
-        0,
-        0,
-        155,
-        139
+        2087,
+        2505,
+        2229,
+        2655
       ],
-      "rotation": 0,
-      "erase": [],
-      "height": 1583.97741275974,
-      "y_min": 62.812927962240785,
-      "center_vertical": false,
-      "bearings": [
-        63.16603866801203,
-        0
+      "threshold": 180,
+      "rotation": 90,
+      "erase": [
+        [
+          0,
+          0,
+          45,
+          43
+        ],
+        [
+          61,
+          25,
+          67,
+          32
+        ]
       ],
-      "blur": 0.24,
-      "threshold": 175,
-      "component_min_area": 4,
+      "blur": 0.2,
+      "component_min_area": 3,
+      "alphamax": 0.94,
+      "tolerance": 0.17,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 198,
+      "advance_width": 1555,
+      "height": 1579.402888144953,
+      "y_min": 60.59711185504683,
+      "bearings": [
+        68.1427723712737,
+        68
+      ],
+      "notes": "The throat and breast are continuous. Fine marks on the wing, the long tail feathers and the two sprigs along the branch survive.",
+      "frame_threshold": 180,
       "multitone": {
         "thresholds": {
-          "primary": 97,
-          "secondary": 151,
-          "tertiary": 198
+          "primary": 80,
+          "secondary": 132,
+          "tertiary": 180
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/newspaper-765-92.png",
-      "advance_width": 1555,
-      "ink_width": 1423.9287889181946,
-      "center": false
+      "monochrome_adaptive_threshold": {
+        "radius": 2.4,
+        "minimum": 93,
+        "maximum": 180,
+        "offset": 4
+      },
+      "post_trace_transform": [
+        0.8999801628322502,
+        0,
+        0,
+        0.8999801628322502,
+        -16.71382560898769,
+        85.30006989065703
+      ]
     },
     "": {
       "box": [

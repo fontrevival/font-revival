@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "collection": "pony-printing-machines-1893",
-  "version": "1.002",
+  "version": "1.003",
   "icons": [
     {
       "id": "pony-1893-p438-regan-engine",
@@ -480,10 +480,10 @@
       "name": "Baltimore Jobber",
       "specimen_number": "Pony p. 468",
       "source_label": "Baltimore Jobber",
-      "source_index": 5,
-      "printed_page": null,
-      "pdf_page": null,
-      "source_location": "Printed p. 468, Google Books reader selector PA468",
+      "source_index": 15,
+      "printed_page": 31,
+      "pdf_page": 329,
+      "source_location": "Palmer & Rey, 1887, archive leaf n329, PDF page 329, printed p. 31, Baltimore Jobber",
       "codepoint": "E00A",
       "glyph": "uniE00A",
       "tags": [
@@ -509,6 +509,13 @@
           "opacity": 0.25
         }
       ],
+      "catalogue_location": {
+        "source_index": 5,
+        "printed_page": null,
+        "pdf_page": null,
+        "source_label": "Baltimore Jobber",
+        "source_location": "Printed p. 468, Google Books reader selector PA468"
+      },
       "advance_width": 938,
       "viewBox": "0 -940 938 1000",
       "aspect_ratio": 0.938,
@@ -754,7 +761,7 @@
       "multitone": {
         "svg": "svg/multitone/pony-1893-p474-babcock-dispatch.svg",
         "png": "png/multitone/pony-1893-p474-babcock-dispatch.png",
-        "sprite": "web/icons-multitone.svg#pony-1893-p474-babcock-dispatch"
+        "sprite": "web/icons-multitone-2.svg#pony-1893-p474-babcock-dispatch"
       }
     },
     {
@@ -800,7 +807,7 @@
       "multitone": {
         "svg": "svg/multitone/pony-1893-p476-babcock-optimus.svg",
         "png": "png/multitone/pony-1893-p476-babcock-optimus.png",
-        "sprite": "web/icons-multitone.svg#pony-1893-p476-babcock-optimus"
+        "sprite": "web/icons-multitone-2.svg#pony-1893-p476-babcock-optimus"
       }
     }
   ]

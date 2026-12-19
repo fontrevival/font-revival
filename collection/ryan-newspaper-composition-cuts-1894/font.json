@@ -4,7 +4,7 @@
   "kind": "icons",
   "name": "Ryan Newspaper Composition Cuts 1894",
   "style": "Regular",
-  "version": "1.000",
+  "version": "1.001",
   "postscript_name": "RyanNewspaperCompositionCuts1894-Regular",
   "year": 1894,
   "designer": "Historical designer where identified",
@@ -30,22 +30,39 @@
         2435,
         4078
       ]
+    },
+    {
+      "title": "Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n185",
+      "file": "reference/palmer-rey-1887-n0185.jp2",
+      "url": "https://archive.org/details/thirdrevisedspec00palmrich/page/n185/mode/1up",
+      "rights_url": "https://archive.org/details/thirdrevisedspec00palmrich",
+      "rights": "Printed in San Francisco in 1887. The original printing is in the public domain in the United States.",
+      "archive_leaf": 185,
+      "archive_member": "thirdrevisedspec00palmrich_raw_jp2/thirdrevisedspec00palmrich_raw_0185.jp2",
+      "sha256": "fcf04952e6de7b31f3e89d50c8491d913177706ed593d869c5423bba0c41ca67",
+      "pixels": [
+        5010,
+        3336
+      ],
+      "pdf_page": 185,
+      "printed_page": 175
     }
   ],
   "icons": [
     {
       "id": "ryan-1894-p25-agate-railway-engine",
-      "name": "Agate No. 11. Left-facing steam locomotive",
+      "name": "Left-facing steam locomotive with trailing smoke",
       "specimen_number": "Agate No. 11 composition",
-      "source_label": "Agate No. 11 composition",
-      "source_index": 0,
-      "printed_page": null,
-      "pdf_page": null,
-      "source_location": "Printed p. 25, Internet Archive leaf 31",
+      "source_label": "Cast News Cuts, Two-Line Agate, No. 25",
+      "source_index": 1,
+      "printed_page": 175,
+      "pdf_page": 185,
+      "source_location": "Palmer & Rey, 1887, archive leaf n185, PDF page 185, printed p. 175, Cast News Cuts, Two-Line Agate, No. 25",
       "tags": [
-        "printing",
-        "typographic ornament",
-        "newspaper"
+        "locomotive",
+        "railway",
+        "train",
+        "steam"
       ],
       "codepoint": "E000",
       "glyph": "uniE000",
@@ -66,21 +83,29 @@
           "role": "tertiary",
           "opacity": 0.25
         }
-      ]
+      ],
+      "catalogue_location": {
+        "source_index": 0,
+        "printed_page": null,
+        "pdf_page": null,
+        "source_label": "Agate No. 11 composition",
+        "source_location": "Printed p. 25, Internet Archive leaf 31"
+      }
     },
     {
       "id": "ryan-1894-p25-agate-passenger-carriage",
-      "name": "Agate No. 11. Clerestory passenger carriage on two four-wheel bogies",
+      "name": "Clerestory passenger carriage on two four-wheel bogies",
       "specimen_number": "Agate No. 11 composition",
-      "source_label": "Agate No. 11 composition",
-      "source_index": 0,
-      "printed_page": null,
-      "pdf_page": null,
-      "source_location": "Printed p. 25, Internet Archive leaf 31",
+      "source_label": "Cast News Cuts, Two-Line Agate, No. 28",
+      "source_index": 1,
+      "printed_page": 175,
+      "pdf_page": 185,
+      "source_location": "Palmer & Rey, 1887, archive leaf n185, PDF page 185, printed p. 175, Cast News Cuts, Two-Line Agate, No. 28",
       "tags": [
-        "printing",
-        "typographic ornament",
-        "newspaper"
+        "railway",
+        "train",
+        "clerestory",
+        "passenger"
       ],
       "codepoint": "E001",
       "glyph": "uniE001",
@@ -101,7 +126,14 @@
           "role": "tertiary",
           "opacity": 0.25
         }
-      ]
+      ],
+      "catalogue_location": {
+        "source_index": 0,
+        "printed_page": null,
+        "pdf_page": null,
+        "source_label": "Agate No. 11 composition",
+        "source_location": "Printed p. 25, Internet Archive leaf 31"
+      }
     }
   ],
   "sample_text": " ",
@@ -126,5 +158,6 @@
       "Pillow"
     ],
     "notes": "The PDF shows each original crop beside the final outline."
-  }
+  },
+  "proof_size_gap": 21
 }

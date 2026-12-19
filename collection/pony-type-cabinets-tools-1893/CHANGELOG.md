@@ -1,5 +1,17 @@
 # Changes
 
+## 1.006
+
+- Restore the side panel and drawer pulls of the stained type cabinet.
+
+## 1.005
+
+- Recover the case partitions and drawer detail of Combination Cabinet No. 2.
+
+## 1.004
+
+- Restore the highlights in the wood-handled bodkin and the drawer fronts and bevelled base of the wood type cabinet.
+
 ## 1.003
 
 - Recover the individual points along the tops of the brass leaders from Cincinnati page 91.

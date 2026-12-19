@@ -219,40 +219,52 @@
       "center": false
     },
     "": {
+      "file": "reference/palmer-rey-1887-n0186.jp2",
       "box": [
-        0,
-        0,
-        430,
-        135
+        1473,
+        1788,
+        1612,
+        2240
       ],
-      "rotation": 0,
+      "threshold": 182,
+      "rotation": 90,
       "erase": [],
-      "height": 351.9969213202905,
-      "y_min": 24.258591416760755,
-      "center_vertical": false,
-      "bearings": [
-        40.92542986779564,
-        0
-      ],
-      "blur": 0.24,
-      "threshold": 175,
-      "component_min_area": 4,
+      "blur": 0.2,
+      "component_min_area": 3,
+      "alphamax": 0.94,
+      "tolerance": 0.17,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 198,
+      "advance_width": 1320,
+      "height": 349,
+      "y_min": 26,
+      "bearings": [
+        40.79860950453864,
+        38.617781333739686
+      ],
+      "notes": "The two sets of spokes, the traces over the harness and the outline of the horse are continuous. The high seat, low open body and line of the shafts agree in the two impressions.",
+      "frame_threshold": 182,
       "multitone": {
         "thresholds": {
-          "primary": 97,
-          "secondary": 151,
-          "tertiary": 198
+          "primary": 69,
+          "secondary": 131,
+          "tertiary": 182
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/newspaper-765-376.png",
-      "advance_width": 1320,
-      "ink_width": 1241.0257636490455,
-      "center": false
+      "monochrome_adaptive_threshold": {
+        "radius": 2.72,
+        "minimum": 97,
+        "maximum": 182,
+        "offset": 3
+      },
+      "post_trace_transform": [
+        1.0181999197457066,
+        0,
+        0,
+        1.0181999197457066,
+        -5.622479892312754,
+        -1.314460217632842
+      ]
     }
   }
 }

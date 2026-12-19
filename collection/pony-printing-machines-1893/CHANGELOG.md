@@ -1,5 +1,9 @@
 # Changes
 
+## 1.003
+
+- Restore the open spokes, platen detail and lettering on the smaller Baltimore Jobber.
+
 ## 1.002
 
 - Retrace 3 established engravings from the clearer 1894 Ryan impressions.

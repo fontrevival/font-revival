@@ -873,26 +873,28 @@
         1997
       ],
       "threshold": 133,
+      "rotation": 0,
+      "erase": [],
       "blur": 0.42,
-      "component_min_area": 18,
-      "fill_holes": 0,
+      "component_min_area": 55,
       "alphamax": 1.04,
       "tolerance": 0.25,
-      "height": 1500,
-      "bearings": [
-        0,
-        0
-      ],
-      "y_min": 0,
+      "fill_holes": 0,
       "advance_width": 1705,
-      "notes": "ATF Collective 1896, printed folio 617, Rule Ornaments No. 20, part 28 PDF page 10",
+      "height": 1579.5288021628908,
+      "y_min": 76.12124899939953,
+      "bearings": [
+        64.80306154330093,
+        65.36977330924924
+      ],
+      "notes": "Three separate arcs form the quarter turn in both printings. Keep the larger 1896 impression and exclude its detached speck beneath the inner arc.",
       "post_trace_transform": [
-        1.0447376535466473,
+        0.9917762216292202,
         0,
         0,
-        1.053546815472003,
-        65.1815812966306,
-        75.87225850280346
+        0.9917762216292202,
+        0.7127895682866665,
+        6.9967418039710765
       ]
     },
     "": {
@@ -1571,19 +1573,29 @@
         841
       ],
       "threshold": 204,
-      "blur": 0.12,
-      "component_min_area": 3,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.2,
+      "component_min_area": 40,
+      "alphamax": 1.14,
+      "tolerance": 0.24,
       "fill_holes": 0,
-      "alphamax": 0.8,
-      "tolerance": 0.29,
-      "height": 1580,
-      "max_ink_dimension": 1580,
-      "y_min": 76,
+      "advance_width": 1710,
+      "height": 215.5173721454198,
+      "y_min": 76.10608607276806,
       "bearings": [
-        65,
+        64.85409820159717,
         65
       ],
-      "notes": "printed p. 377, archive leaf 283, rule-sets, No. 4"
+      "notes": "The short and long wavy rules differ in length. Keep the Ryan length. Remove the small fleck above its left end.",
+      "post_trace_transform": [
+        0.5906363224787182,
+        0,
+        0,
+        0.5906363224787182,
+        26.656476408312074,
+        75.23594243568576
+      ]
     },
     "": {
       "file": "reference/ryan-1894-leaf-283.jp2",
@@ -1593,20 +1605,30 @@
         882,
         1100
       ],
-      "threshold": 205,
-      "blur": 0.12,
-      "component_min_area": 3,
+      "threshold": 207,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.4,
+      "component_min_area": 15,
+      "alphamax": 1.22,
+      "tolerance": 0.14,
       "fill_holes": 0,
-      "alphamax": 0.8,
-      "tolerance": 0.29,
-      "height": 1580,
-      "max_ink_dimension": 1580,
-      "y_min": 76,
+      "advance_width": 1707,
+      "height": 1579.9220993048611,
+      "y_min": 76.07790069513874,
       "bearings": [
-        65,
-        65
+        64.83604831338496,
+        64.7636277293866
       ],
-      "notes": "printed p. 377, archive leaf 283, rule-sets, No. 7"
+      "notes": "The Chicago coil shows a smooth inner turn and the joined double tip along the crown. The softer Ryan print preserves the sweep at the joint. A higher threshold follows the continuous curve of the inner turn.",
+      "post_trace_transform": [
+        0.9945777578544946,
+        0,
+        0,
+        0.9945777578544946,
+        0.18849405284277054,
+        4.8025362723096805
+      ]
     },
     "": {
       "file": "reference/ryan-1894-leaf-283.jp2",
@@ -1678,27 +1700,37 @@
       "notes": "printed p. 377, archive leaf 283, rule-sets, No. 16"
     },
     "": {
-      "file": "reference/ryan-1894-leaf-283.jp2",
+      "file": "reference/marder-luse-1889-hathi-077.png",
       "box": [
-        467,
-        1290,
-        612,
-        1425
+        2698,
+        1733,
+        2940,
+        1976
       ],
-      "threshold": 206,
-      "blur": 0.12,
-      "component_min_area": 3,
+      "threshold": 136,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.58,
+      "component_min_area": 10,
+      "alphamax": 1.14,
+      "tolerance": 0.24,
       "fill_holes": 0,
-      "alphamax": 0.8,
-      "tolerance": 0.29,
-      "height": 1580,
-      "max_ink_dimension": 1580,
-      "y_min": 76,
+      "advance_width": 1710,
+      "height": 1466.3951490300108,
+      "y_min": 76.33333333333333,
       "bearings": [
         65,
-        65
+        64.66504634147441
       ],
-      "notes": "printed p. 377, archive leaf 283, rule-sets, No. 18"
+      "notes": "The larger Chicago print resolves the inner curve and the straight transition to the foot. No detached tick appears beyond the right edge.",
+      "post_trace_transform": [
+        1.0002060835564002,
+        0,
+        0,
+        1.0002060835564002,
+        54.49529246328643,
+        -0.30048461586659414
+      ]
     },
     "": {
       "file": "reference/ryan-1894-leaf-283.jp2",
@@ -1770,27 +1802,37 @@
       "notes": "printed p. 377, archive leaf 283, rule-sets, No. 26"
     },
     "": {
-      "file": "reference/ryan-1894-leaf-283.jp2",
+      "file": "reference/marder-luse-1889-hathi-077.png",
       "box": [
-        541,
-        1923,
-        807,
-        2026
+        1924,
+        2438,
+        2363,
+        2686
       ],
-      "threshold": 205,
-      "blur": 0.12,
-      "component_min_area": 3,
+      "threshold": 136,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.58,
+      "component_min_area": 10,
+      "alphamax": 1.14,
+      "tolerance": 0.24,
       "fill_holes": 0,
-      "alphamax": 0.8,
-      "tolerance": 0.29,
-      "height": 1580,
-      "max_ink_dimension": 1580,
+      "advance_width": 1710,
+      "height": 588.125,
       "y_min": 76,
       "bearings": [
-        65,
-        65
+        65.14329961813839,
+        64.86127211088865
       ],
-      "notes": "printed p. 377, archive leaf 283, rule-sets, No. 28"
+      "notes": "The three distinct Chicago strokes run continuously to the tips. This restores the gap at the bottom of the small curl.",
+      "post_trace_transform": [
+        1.000103185041273,
+        0,
+        0,
+        1.000103185041273,
+        19.468478372018467,
+        0.045519684228906954
+      ]
     },
     "": {
       "file": "reference/ryan-1894-leaf-283.jp2",
@@ -1816,27 +1858,37 @@
       "notes": "printed p. 377, archive leaf 283, rule-sets, No. 30"
     },
     "": {
-      "file": "reference/ryan-1894-leaf-283.jp2",
+      "file": "reference/marder-luse-1889-hathi-077.png",
       "box": [
-        970,
-        1922,
-        1107,
-        2059
+        4304,
+        2438,
+        4552,
+        2686
       ],
-      "threshold": 206,
-      "blur": 0.12,
-      "component_min_area": 3,
+      "threshold": 136,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.58,
+      "component_min_area": 10,
+      "alphamax": 1.14,
+      "tolerance": 0.24,
       "fill_holes": 0,
-      "alphamax": 0.8,
-      "tolerance": 0.29,
-      "height": 1580,
-      "max_ink_dimension": 1580,
-      "y_min": 76,
+      "advance_width": 1703,
+      "height": 1580.3642802965094,
+      "y_min": 76.0043260470092,
       "bearings": [
-        65,
-        65
+        64.90598829195432,
+        64.33377132886926
       ],
-      "notes": "printed p. 377, archive leaf 283, rule-sets, No. 33"
+      "notes": "The Chicago impression has three continuous arcs. The innermost one is broken on the left in the Ryan impression.",
+      "post_trace_transform": [
+        0.9893214773372895,
+        0,
+        0,
+        0.9893214773372895,
+        0.864309368794693,
+        9.176972689370928
+      ]
     },
     "": {
       "file": "reference/ryan-1894-leaf-283.jp2",

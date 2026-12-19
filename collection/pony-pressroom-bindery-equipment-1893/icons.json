@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "collection": "pony-pressroom-bindery-equipment-1893",
-  "version": "1.002",
+  "version": "1.004",
   "icons": [
     {
       "id": "pony-1893-p457-gem-paper-cutter",
@@ -191,11 +191,11 @@
       "id": "pony-1893-p461-paragon-14-paper-cutter",
       "name": "14-inch Paragon paper cutter",
       "specimen_number": "p. 461",
-      "source_label": "Ryan 1894, printed p. 427, archive leaf 333",
-      "source_index": 24,
-      "printed_page": 427,
-      "pdf_page": 333,
-      "source_location": "Printed p. 427, Internet Archive leaf 333",
+      "source_label": "The 14-inch Lever Paragon Cutter",
+      "source_index": 33,
+      "printed_page": 33,
+      "pdf_page": 331,
+      "source_location": "Palmer & Rey, 1887, archive leaf n331, PDF page 331, printed p. 33, The 14-inch Lever Paragon Cutter",
       "codepoint": "E004",
       "glyph": "uniE004",
       "tags": [
@@ -766,7 +766,7 @@
       "multitone": {
         "svg": "svg/multitone/pony-1893-p478-country-prouty-press.svg",
         "png": "png/multitone/pony-1893-p478-country-prouty-press.png",
-        "sprite": "web/icons-multitone.svg#pony-1893-p478-country-prouty-press"
+        "sprite": "web/icons-multitone-2.svg#pony-1893-p478-country-prouty-press"
       }
     },
     {
@@ -812,18 +812,18 @@
       "multitone": {
         "svg": "svg/multitone/pony-1893-p479-printers-cart.svg",
         "png": "png/multitone/pony-1893-p479-printers-cart.png",
-        "sprite": "web/icons-multitone.svg#pony-1893-p479-printers-cart"
+        "sprite": "web/icons-multitone-2.svg#pony-1893-p479-printers-cart"
       }
     },
     {
       "id": "pony-1893-p480-roller-proof-press-stand",
       "name": "Roller proof press with iron stand",
       "specimen_number": "p. 480",
-      "source_label": "Roller proof press with iron stand",
-      "source_index": 11,
-      "printed_page": null,
-      "pdf_page": null,
-      "source_location": "Printed p. 480, Google Books reader selector PA480",
+      "source_label": "Regular Proof Press",
+      "source_index": 34,
+      "printed_page": 9,
+      "pdf_page": 16,
+      "source_location": "New York Public Library copy, HathiTrust page 15, Google PDF page 16, image 142, printed page 9, Regular Proof Press",
       "codepoint": "E011",
       "glyph": "uniE011",
       "tags": [
@@ -849,6 +849,13 @@
           "opacity": 0.25
         }
       ],
+      "catalogue_location": {
+        "source_index": 11,
+        "printed_page": null,
+        "pdf_page": null,
+        "source_label": "Roller proof press with iron stand",
+        "source_location": "Printed p. 480, Google Books reader selector PA480"
+      },
       "advance_width": 1065,
       "viewBox": "0 -940 1065 1000",
       "aspect_ratio": 1.065,
@@ -858,18 +865,18 @@
       "multitone": {
         "svg": "svg/multitone/pony-1893-p480-roller-proof-press-stand.svg",
         "png": "png/multitone/pony-1893-p480-roller-proof-press-stand.png",
-        "sprite": "web/icons-multitone.svg#pony-1893-p480-roller-proof-press-stand"
+        "sprite": "web/icons-multitone-2.svg#pony-1893-p480-roller-proof-press-stand"
       }
     },
     {
       "id": "pony-1893-p481-single-handle-roller",
       "name": "Single-handle proof and hand press roller",
       "specimen_number": "p. 481",
-      "source_label": "Single-handle proof and hand press roller",
-      "source_index": 12,
-      "printed_page": null,
-      "pdf_page": null,
-      "source_location": "Printed p. 481, Google Books reader selector PA481",
+      "source_label": "Hand Rollers, Style B, one handle",
+      "source_index": 32,
+      "printed_page": 8,
+      "pdf_page": 306,
+      "source_location": "Palmer & Rey, 1887, archive leaf n306, PDF page 306, printed p. 8, Hand Rollers, Style B, one handle",
       "codepoint": "E012",
       "glyph": "uniE012",
       "tags": [
@@ -895,6 +902,13 @@
           "opacity": 0.25
         }
       ],
+      "catalogue_location": {
+        "source_index": 12,
+        "printed_page": null,
+        "pdf_page": null,
+        "source_label": "Single-handle proof and hand press roller",
+        "source_location": "Printed p. 481, Google Books reader selector PA481"
+      },
       "advance_width": 823,
       "viewBox": "0 -940 823 1000",
       "aspect_ratio": 0.823,
@@ -904,18 +918,18 @@
       "multitone": {
         "svg": "svg/multitone/pony-1893-p481-single-handle-roller.svg",
         "png": "png/multitone/pony-1893-p481-single-handle-roller.png",
-        "sprite": "web/icons-multitone.svg#pony-1893-p481-single-handle-roller"
+        "sprite": "web/icons-multitone-2.svg#pony-1893-p481-single-handle-roller"
       }
     },
     {
       "id": "pony-1893-p481-double-handle-roller",
       "name": "Double-handle proof and hand press roller",
       "specimen_number": "p. 481",
-      "source_label": "Double-handle proof and hand press roller",
-      "source_index": 12,
-      "printed_page": null,
-      "pdf_page": null,
-      "source_location": "Printed p. 481, Google Books reader selector PA481",
+      "source_label": "Hand Rollers, Style B, two handles",
+      "source_index": 32,
+      "printed_page": 8,
+      "pdf_page": 306,
+      "source_location": "Palmer & Rey, 1887, archive leaf n306, PDF page 306, printed p. 8, Hand Rollers, Style B, two handles",
       "codepoint": "E013",
       "glyph": "uniE013",
       "tags": [
@@ -941,6 +955,13 @@
           "opacity": 0.25
         }
       ],
+      "catalogue_location": {
+        "source_index": 12,
+        "printed_page": null,
+        "pdf_page": null,
+        "source_label": "Double-handle proof and hand press roller",
+        "source_location": "Printed p. 481, Google Books reader selector PA481"
+      },
       "advance_width": 1455,
       "viewBox": "0 -940 1455 1000",
       "aspect_ratio": 1.455,
@@ -950,7 +971,7 @@
       "multitone": {
         "svg": "svg/multitone/pony-1893-p481-double-handle-roller.svg",
         "png": "png/multitone/pony-1893-p481-double-handle-roller.png",
-        "sprite": "web/icons-multitone.svg#pony-1893-p481-double-handle-roller"
+        "sprite": "web/icons-multitone-2.svg#pony-1893-p481-double-handle-roller"
       }
     },
     {
@@ -996,7 +1017,7 @@
       "multitone": {
         "svg": "svg/multitone/pony-1893-p482-roller-supporter.svg",
         "png": "png/multitone/pony-1893-p482-roller-supporter.png",
-        "sprite": "web/icons-multitone.svg#pony-1893-p482-roller-supporter"
+        "sprite": "web/icons-multitone-2.svg#pony-1893-p482-roller-supporter"
       }
     },
     {

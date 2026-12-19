@@ -25,3 +25,9 @@ The print below the bird belongs to the line of type beneath the cut. All the fe
 ## Cincinnati impressions of 1882
 
 Recover the engraved shading of a fraternal emblem, thistle, roast, footwear, two chairs and an obelisk. The 1882 Cincinnati specimen supplies details of the shield on page 118, the thistle and roast on page 123, footwear on page 127, chairs on page 128 and the monument on page 134. The crossed strokes on the low shoe, the carved chair backs and the moulding below the obelisk remain distinct. The revised outlines retain the original advances and character assignments. The records in `cincinnati-impressions.json` preserve the earlier recipes, catalogue numbers, source locations, native crops and observations for each comparison.
+
+## Palmer & Rey comparisons
+
+Restore the fine spokes and harness, sails, flower, bird plumage, tools, hydrant, barrel, soldier and building from the 1887 cast impressions. Compare the outlines and interior strokes in the Cast News Cuts on printed pages 175 and 176 of Palmer & Rey’s 1887 specimen. Read faint lines against the local paper and use separate levels for dark and pale ink. Use the long straight edges where present to correct tilt. Fit each drawing proportionally inside the established bounds.
+
+The comparison inventory in `palmer-rey-1887-comparisons.json` gives the previous recipe and the selected impression for each revised drawing. Earlier assignments and advances stay in place. Native coordinates precede the page turn. The tracing recipe includes any additional turn used to retain the catalogue orientation.

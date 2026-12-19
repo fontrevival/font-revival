@@ -4,7 +4,7 @@ Independently numbered engraved advertising and trade blocks.
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**24 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**24 icon(s) · Version 1.002 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/MacKellarMortisedNoticeCuts1885-Regular.otf) · [TTF](fonts/MacKellarMortisedNoticeCuts1885-Regular.ttf) · [WOFF2](web/MacKellarMortisedNoticeCuts1885-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -117,6 +117,7 @@ The fonts and editable font source data are available under your choice of the [
 - [The Cincinnati Type Foundry Co.’s Specimen and Price-List, 1870. New York Public Library copy, HathiTrust PDF page 235](https://hdl.handle.net/2027/nyp.33433000823397?urlappend=%3Bseq=235) — United States edition published in Cincinnati in 1870. The original printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000823397).
 - [The Cincinnati Type Foundry Co.’s Specimen and Price-List, 1870. New York Public Library copy, HathiTrust PDF page 237](https://hdl.handle.net/2027/nyp.33433000823397?urlappend=%3Bseq=237) — United States edition published in Cincinnati in 1870. The original printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000823397).
 - [The Cincinnati Type Foundry Co.’s Specimen and Price-List, 1870. New York Public Library copy, HathiTrust PDF page 247](https://hdl.handle.net/2027/nyp.33433000823397?urlappend=%3Bseq=247) — United States edition published in Cincinnati in 1870. The original printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000823397).
+- [The Seventeenth Book of Specimens from the Cincinnati Type Foundry, 1888. New York Public Library copy, HathiTrust page 263, Google PDF page 264, image 2241, printed page 39.](https://hdl.handle.net/2027/nyp.33433006348324?urlappend=%3Bseq=263) — Original United States printing published in Cincinnati in 1888. The printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433006348324).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

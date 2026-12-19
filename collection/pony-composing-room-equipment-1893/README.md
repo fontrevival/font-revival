@@ -4,7 +4,7 @@ Type cases, stands, composing tools, press counters and paper drying racks from 
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**32 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**32 icon(s) · Version 1.003 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/PonyComposingRoomEquipment1893-Regular.otf) · [TTF](fonts/PonyComposingRoomEquipment1893-Regular.ttf) · [WOFF2](web/PonyComposingRoomEquipment1893-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -122,6 +122,12 @@ The fonts and editable font source data are available under your choice of the [
 - [Pony Specimen Book and Price List, printed p. 436](https://books.google.com.au/books?id=WQdQAAAAYAAJ&pg=PA436) — United States publication, 1893–1894, public domain. NYPL Robinson-Pforzheimer copy 33433006348530, digitized by Google. [Rights basis](https://catalog.hathitrust.org/Record/008609009).
 - [Pony Specimen Book and Price List, printed p. 437](https://books.google.com.au/books?id=WQdQAAAAYAAJ&pg=PA437) — United States publication, 1893–1894, public domain. NYPL Robinson-Pforzheimer copy 33433006348530, digitized by Google. [Rights basis](https://catalog.hathitrust.org/Record/008609009).
 - [Latest and Standard Faces in Type, printed p. 411](https://archive.org/details/lateststandardfa00ryan/page/n317/mode/1up) — United States edition, 1894, public domain. Library of Congress copy and scan. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
+- [Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n304](https://archive.org/details/thirdrevisedspec00palmrich/page/n304/mode/1up) — Printed in San Francisco in 1887. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/thirdrevisedspec00palmrich).
+- [Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n310](https://archive.org/details/thirdrevisedspec00palmrich/page/n310/mode/1up) — Printed in San Francisco in 1887. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/thirdrevisedspec00palmrich).
+- [Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n312](https://archive.org/details/thirdrevisedspec00palmrich/page/n312/mode/1up) — Printed in San Francisco in 1887. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/thirdrevisedspec00palmrich).
+- [Abridged Specimen Book of Printing Type from Marder, Luse & Co., Type Founders, Chicago, Ill., 1889. New York Public Library copy, HathiTrust page 11, Google PDF page 12, image 91, printed page 5.](https://hdl.handle.net/2027/nyp.33433000824080?urlappend=%3Bseq=11) — Original United States printing published in Chicago in 1889. The printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000824080).
+- [Abridged Specimen Book of Printing Type from Marder, Luse & Co., Type Founders, Chicago, Ill., 1889. New York Public Library copy, HathiTrust page 11, Google PDF page 12, image 89, printed page 5.](https://hdl.handle.net/2027/nyp.33433000824080?urlappend=%3Bseq=11) — Original United States printing published in Chicago in 1889. The printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000824080).
+- [Abridged Specimen Book of Printing Type from Marder, Luse & Co., Type Founders, Chicago, Ill., 1889. New York Public Library copy, HathiTrust page 12, Google PDF page 13, image 105, printed page 6.](https://hdl.handle.net/2027/nyp.33433000824080?urlappend=%3Bseq=12) — Original United States printing published in Chicago in 1889. The printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000824080).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and
@@ -138,3 +144,7 @@ python scripts/fontrevival.py glyph pony-composing-room-equipment-1893 uniE000
 ## Sprite files
 
 The sprites span numbered SVG files in `web/`. Each icon’s manifest entry and gallery example names the file containing it. Keep all sprite files together when distributing the collection.
+
+## Detailed engravings and font limits
+
+SVG and the editable CFF master retain the full outlines. The OTF, TTF and webfonts use reviewed approximations for outlines exceeding font renderer limits. Their measurements and master fingerprints are recorded in `source/truetype-glyphs/`; see `source/METHOD.md` for display-size review.

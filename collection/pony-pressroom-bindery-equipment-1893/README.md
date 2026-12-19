@@ -4,7 +4,7 @@ Engraved paper cutters, illustrated presses, overhead fittings and bindery machi
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**37 icon(s) · Version 1.002 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**37 icon(s) · Version 1.004 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/PonyPressroomAndBinderyEquipment1893-Regular.otf) · [TTF](fonts/PonyPressroomAndBinderyEquipment1893-Regular.ttf) · [WOFF2](web/PonyPressroomAndBinderyEquipment1893-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -136,6 +136,9 @@ The fonts and editable font source data are available under your choice of the [
 - [Latest and Standard Faces in Type, printed p. 454](https://archive.org/details/lateststandardfa00ryan/page/n360/mode/1up) — United States edition, 1894, public domain. Library of Congress copy and scan. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
 - [Latest and Standard Faces in Type, printed p. 455](https://archive.org/details/lateststandardfa00ryan/page/n361/mode/1up) — United States edition, 1894, public domain. Library of Congress copy and scan. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
 - [Pacific Coast Blue Book, 1896, p. 122](https://archive.org/details/pacificcoastblue00amerrich/page/n126/mode/1up) — Original United States printing published in 1896, public domain. [Rights basis](https://archive.org/details/pacificcoastblue00amerrich).
+- [Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n306](https://archive.org/details/thirdrevisedspec00palmrich/page/n306/mode/1up) — Printed in San Francisco in 1887. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/thirdrevisedspec00palmrich).
+- [Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n331](https://archive.org/details/thirdrevisedspec00palmrich/page/n331/mode/1up) — Printed in San Francisco in 1887. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/thirdrevisedspec00palmrich).
+- [Abridged Specimen Book of Printing Type from Marder, Luse & Co., Type Founders, Chicago, Ill., 1889. New York Public Library copy, HathiTrust page 15, Google PDF page 16, image 142, printed page 9.](https://hdl.handle.net/2027/nyp.33433000824080?urlappend=%3Bseq=15) — Original United States printing published in Chicago in 1889. The printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000824080).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and
@@ -153,6 +156,6 @@ python scripts/fontrevival.py glyph pony-pressroom-bindery-equipment-1893 uniE00
 
 The sprites span numbered SVG files in `web/`. Each icon’s manifest entry and gallery example names the file containing it. Keep all sprite files together when distributing the collection.
 
-## Detailed engravings and font limits
+## Detailed icon fonts
 
-SVG and the editable CFF master retain the full outlines. The OTF, TTF and webfonts use reviewed approximations for outlines exceeding font renderer limits. Their measurements and master fingerprints are recorded in `source/truetype-glyphs/`; see `source/METHOD.md` for display-size review.
+The densest engravings use default OpenType `ccmp` shaping to assemble registered outline pieces. Each icon keeps one character code and its original advance width. This retains fine engraved detail while keeping each piece within renderer limits. Keep OpenType shaping enabled. Software that draws glyphs without shaping uses a simplified compatibility outline; use the SVG for full detail in those applications. The source manifest records each piece and the canonical drawing it belongs to.

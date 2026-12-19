@@ -4,7 +4,7 @@
   "kind": "icons",
   "name": "Pony Printing Machines 1893",
   "style": "Regular",
-  "version": "1.002",
+  "version": "1.003",
   "postscript_name": "PonyPrintingMachines1893-Regular",
   "year": 1893,
   "designer": "Historical engravers credited where legible",
@@ -254,6 +254,22 @@
         2398,
         3976
       ]
+    },
+    {
+      "title": "Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n329",
+      "file": "reference/palmer-rey-1887-n0329.jp2",
+      "url": "https://archive.org/details/thirdrevisedspec00palmrich/page/n329/mode/1up",
+      "rights_url": "https://archive.org/details/thirdrevisedspec00palmrich",
+      "rights": "Printed in San Francisco in 1887. The original printing is in the public domain in the United States.",
+      "archive_leaf": 329,
+      "archive_member": "thirdrevisedspec00palmrich_raw_jp2/thirdrevisedspec00palmrich_raw_0329.jp2",
+      "sha256": "ed8d87f96eb95c3e28d2ca2ce8281b0b12129136ef3c0bb4cba6eb13cf11a74d",
+      "pixels": [
+        5010,
+        3336
+      ],
+      "pdf_page": 329,
+      "printed_page": 31
     }
   ],
   "icons": [
@@ -624,10 +640,10 @@
       "name": "Baltimore Jobber",
       "specimen_number": "Pony p. 468",
       "source_label": "Baltimore Jobber",
-      "source_index": 5,
-      "printed_page": null,
-      "pdf_page": null,
-      "source_location": "Printed p. 468, Google Books reader selector PA468",
+      "source_index": 15,
+      "printed_page": 31,
+      "pdf_page": 329,
+      "source_location": "Palmer & Rey, 1887, archive leaf n329, PDF page 329, printed p. 31, Baltimore Jobber",
       "codepoint": "E00A",
       "glyph": "uniE00A",
       "tags": [
@@ -652,7 +668,14 @@
           "role": "tertiary",
           "opacity": 0.25
         }
-      ]
+      ],
+      "catalogue_location": {
+        "source_index": 5,
+        "printed_page": null,
+        "pdf_page": null,
+        "source_label": "Baltimore Jobber",
+        "source_location": "Printed p. 468, Google Books reader selector PA468"
+      }
     },
     {
       "id": "pony-1893-p469-gally-universal",
@@ -894,5 +917,6 @@
     "max_pixels": 515,
     "jpeg_quality": 92
   },
-  "otf_uses_truetype_approximations": true
+  "otf_uses_truetype_approximations": true,
+  "proof_size_gap": 15
 }

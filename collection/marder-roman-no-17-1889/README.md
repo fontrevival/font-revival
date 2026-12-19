@@ -4,7 +4,7 @@ A compact book Roman sold in several original bodies by the Chicago Type Foundry
 
 ![Marder Roman No. 17 1889 specimen](specimens/preview.png)
 
-**1889 · Regular · Version 1.000 · 72 characters · MIT or SIL OFL 1.1**
+**1889 · Regular · Version 1.001 · 72 characters · MIT or SIL OFL 1.1**
 
 [OTF](fonts/MarderRomanNo171889-Regular.otf) · [TTF](fonts/MarderRomanNo171889-Regular.ttf) · [WOFF2](web/MarderRomanNo171889-Regular.woff2) · [PDF specimen](specimens/specimen.pdf) · [Changes](CHANGELOG.md)
 

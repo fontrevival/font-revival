@@ -11,3 +11,9 @@ Refine 8 engravings using clearer Cincinnati impressions from 1870. The 1870 cat
 The right side of the sign in No. 4498 gives its inclination of 16.9 degrees. The figure and its ladder are turned upright before fitting the original frame.
 
 For the more detailed engravings, the OpenType ccmp feature places sections of the full outline together. Only the final section advances. Applications without shaping can use the base outline at the same width.
+
+## The porter in Cincinnati’s 1888 Compact Edition
+
+Restore the face, shirt, striped trousers and ground of the porter with a mortised panel. Cincinnati’s Compact Edition of 1888 prints this cut as No. 881. The two impressions show the same dotted end trim and a small break above it. Keep the open field and printed break. Omit the number, price and Mortised label inside the panel and retain the original width.
+
+The comparison inventory in `cincinnati-1888-comparisons.json` gives the previous recipe and the selected impression for each revised drawing. Earlier assignments and advances stay in place. Native coordinates precede the page turn. The tracing recipe includes any additional turn used to retain the catalogue orientation.

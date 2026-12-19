@@ -4,7 +4,7 @@
   "kind": "icons",
   "name": "Pony Pressroom and Bindery Equipment 1893",
   "style": "Regular",
-  "version": "1.002",
+  "version": "1.004",
   "postscript_name": "PonyPressroomAndBinderyEquipment1893-Regular",
   "year": 1893,
   "designer": "Historical engravers credited where legible",
@@ -525,6 +525,55 @@
         4004
       ],
       "archive_member": "pacificcoastblue00amerrich_jp2/pacificcoastblue00amerrich_0126.jp2"
+    },
+    {
+      "title": "Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n306",
+      "file": "reference/palmer-rey-1887-n0306.jp2",
+      "url": "https://archive.org/details/thirdrevisedspec00palmrich/page/n306/mode/1up",
+      "rights_url": "https://archive.org/details/thirdrevisedspec00palmrich",
+      "rights": "Printed in San Francisco in 1887. The original printing is in the public domain in the United States.",
+      "archive_leaf": 306,
+      "archive_member": "thirdrevisedspec00palmrich_raw_jp2/thirdrevisedspec00palmrich_raw_0306.jp2",
+      "sha256": "b3a1202223f27473b3d9d7cec86ce990529a6a3c51c722846be6b8f34b850f2d",
+      "pixels": [
+        5010,
+        3336
+      ],
+      "pdf_page": 306,
+      "printed_page": 8
+    },
+    {
+      "title": "Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n331",
+      "file": "reference/palmer-rey-1887-n0331.jp2",
+      "url": "https://archive.org/details/thirdrevisedspec00palmrich/page/n331/mode/1up",
+      "rights_url": "https://archive.org/details/thirdrevisedspec00palmrich",
+      "rights": "Printed in San Francisco in 1887. The original printing is in the public domain in the United States.",
+      "archive_leaf": 331,
+      "archive_member": "thirdrevisedspec00palmrich_raw_jp2/thirdrevisedspec00palmrich_raw_0331.jp2",
+      "sha256": "1065471f424527a4f8d87b5ddd00df9d96444d354d822b1d81fdc70883a1db1a",
+      "pixels": [
+        5010,
+        3336
+      ],
+      "pdf_page": 331,
+      "printed_page": 33
+    },
+    {
+      "title": "Abridged Specimen Book of Printing Type from Marder, Luse & Co., Type Founders, Chicago, Ill., 1889. New York Public Library copy, HathiTrust page 15, Google PDF page 16, image 142, printed page 9.",
+      "url": "https://hdl.handle.net/2027/nyp.33433000824080?urlappend=%3Bseq=15",
+      "file": "reference/marder-luse-1889-nypl-016-142.png",
+      "rights": "Original United States printing published in Chicago in 1889. The printing is in the public domain.",
+      "rights_url": "https://hdl.handle.net/2027/nyp.33433000824080",
+      "sha256": "fcb95e69f51823b2bc7e7f6669629edcdc4ef74e2acbb04bdf9838dfa9d23ae6",
+      "pixels": [
+        652,
+        548
+      ],
+      "pdf_page": 16,
+      "hathi_page": 15,
+      "image_object": 142,
+      "source_pdf_sha256": "68abdc5ae84129c381382adfdf6371a6a87d484c024cb7fe7ede125bb52da079",
+      "printed_page": 9
     }
   ],
   "icons": [
@@ -672,11 +721,11 @@
       "id": "pony-1893-p461-paragon-14-paper-cutter",
       "name": "14-inch Paragon paper cutter",
       "specimen_number": "p. 461",
-      "source_label": "Ryan 1894, printed p. 427, archive leaf 333",
-      "source_index": 24,
-      "printed_page": 427,
-      "pdf_page": 333,
-      "source_location": "Printed p. 427, Internet Archive leaf 333",
+      "source_label": "The 14-inch Lever Paragon Cutter",
+      "source_index": 33,
+      "printed_page": 33,
+      "pdf_page": 331,
+      "source_location": "Palmer & Rey, 1887, archive leaf n331, PDF page 331, printed p. 33, The 14-inch Lever Paragon Cutter",
       "codepoint": "E004",
       "glyph": "uniE004",
       "tags": [
@@ -1157,11 +1206,11 @@
       "id": "pony-1893-p480-roller-proof-press-stand",
       "name": "Roller proof press with iron stand",
       "specimen_number": "p. 480",
-      "source_label": "Roller proof press with iron stand",
-      "source_index": 11,
-      "printed_page": null,
-      "pdf_page": null,
-      "source_location": "Printed p. 480, Google Books reader selector PA480",
+      "source_label": "Regular Proof Press",
+      "source_index": 34,
+      "printed_page": 9,
+      "pdf_page": 16,
+      "source_location": "New York Public Library copy, HathiTrust page 15, Google PDF page 16, image 142, printed page 9, Regular Proof Press",
       "codepoint": "E011",
       "glyph": "uniE011",
       "tags": [
@@ -1186,17 +1235,24 @@
           "role": "tertiary",
           "opacity": 0.25
         }
-      ]
+      ],
+      "catalogue_location": {
+        "source_index": 11,
+        "printed_page": null,
+        "pdf_page": null,
+        "source_label": "Roller proof press with iron stand",
+        "source_location": "Printed p. 480, Google Books reader selector PA480"
+      }
     },
     {
       "id": "pony-1893-p481-single-handle-roller",
       "name": "Single-handle proof and hand press roller",
       "specimen_number": "p. 481",
-      "source_label": "Single-handle proof and hand press roller",
-      "source_index": 12,
-      "printed_page": null,
-      "pdf_page": null,
-      "source_location": "Printed p. 481, Google Books reader selector PA481",
+      "source_label": "Hand Rollers, Style B, one handle",
+      "source_index": 32,
+      "printed_page": 8,
+      "pdf_page": 306,
+      "source_location": "Palmer & Rey, 1887, archive leaf n306, PDF page 306, printed p. 8, Hand Rollers, Style B, one handle",
       "codepoint": "E012",
       "glyph": "uniE012",
       "tags": [
@@ -1221,17 +1277,24 @@
           "role": "tertiary",
           "opacity": 0.25
         }
-      ]
+      ],
+      "catalogue_location": {
+        "source_index": 12,
+        "printed_page": null,
+        "pdf_page": null,
+        "source_label": "Single-handle proof and hand press roller",
+        "source_location": "Printed p. 481, Google Books reader selector PA481"
+      }
     },
     {
       "id": "pony-1893-p481-double-handle-roller",
       "name": "Double-handle proof and hand press roller",
       "specimen_number": "p. 481",
-      "source_label": "Double-handle proof and hand press roller",
-      "source_index": 12,
-      "printed_page": null,
-      "pdf_page": null,
-      "source_location": "Printed p. 481, Google Books reader selector PA481",
+      "source_label": "Hand Rollers, Style B, two handles",
+      "source_index": 32,
+      "printed_page": 8,
+      "pdf_page": 306,
+      "source_location": "Palmer & Rey, 1887, archive leaf n306, PDF page 306, printed p. 8, Hand Rollers, Style B, two handles",
       "codepoint": "E013",
       "glyph": "uniE013",
       "tags": [
@@ -1256,7 +1319,14 @@
           "role": "tertiary",
           "opacity": 0.25
         }
-      ]
+      ],
+      "catalogue_location": {
+        "source_index": 12,
+        "printed_page": null,
+        "pdf_page": null,
+        "source_label": "Double-handle proof and hand press roller",
+        "source_location": "Printed p. 481, Google Books reader selector PA481"
+      }
     },
     {
       "id": "pony-1893-p482-roller-supporter",
@@ -1895,5 +1965,6 @@
     ],
     "notes": "Registered tool and composing furniture illustrations, printed pp. 457–492."
   },
-  "otf_uses_truetype_approximations": true
+  "otf_uses_truetype_approximations": true,
+  "proof_size_gap": 13
 }

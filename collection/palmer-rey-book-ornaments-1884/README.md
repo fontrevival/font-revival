@@ -4,7 +4,7 @@ A curled rule and a rosette from the binding, three tiny border terminals and th
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**6 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**6 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/PalmerandReyBookOrnaments1884-Regular.otf) · [TTF](fonts/PalmerandReyBookOrnaments1884-Regular.ttf) · [WOFF2](web/PalmerandReyBookOrnaments1884-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -107,6 +107,7 @@ The fonts and editable font source data are available under your choice of the [
 - [Palmer & Rey, New Specimen Book, 1884, archive leaf n1](https://archive.org/details/newspecimenbook00palmrich/page/n1/mode/1up) — Printed in San Francisco in 1884. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/newspecimenbook00palmrich).
 - [Palmer & Rey, New Specimen Book, 1884, archive leaf n16](https://archive.org/details/newspecimenbook00palmrich/page/n16/mode/1up) — Printed in San Francisco in 1884. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/newspecimenbook00palmrich).
 - [Palmer & Rey, New Specimen Book, 1884, archive leaf n109](https://archive.org/details/newspecimenbook00palmrich/page/n109/mode/1up) — Printed in San Francisco in 1884. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/newspecimenbook00palmrich).
+- [Abridged Specimen Book of Printing Type from Marder, Luse & Co., Type Founders, Chicago, Ill., 1889. New York Public Library copy, HathiTrust page 43, printed page 37.](https://hdl.handle.net/2027/nyp.33433000824080?urlappend=%3Bseq=43) — Original United States printing published in Chicago in 1889. The printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000824080).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

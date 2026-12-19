@@ -1,8 +1,12 @@
 # Changes
 
+## 1.003
+
+- Restore broken hairlines and remove stray ink from six rule ornaments.
+
 ## 1.002
 
-- Use clearer ATF Collective impressions for 7 matching border pieces.
+- Use clearer American Type Founders Company Collective impressions for 7 matching border pieces.
 
 ## 1.001
 

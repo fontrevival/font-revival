@@ -1,10 +1,10 @@
 # Pony Wood Borders 1893
 
-Nine wooden border motifs, two star rules and two plain wood rail layouts from the Pony specimen.
+Nine wooden border motifs, two star rules and two plain wood rail layouts from the Pony specimen. The Palmer & Rey book supplies three corresponding repeats.
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**13 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**13 icon(s) · Version 1.002 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/PonyWoodBorders1893-Regular.otf) · [TTF](fonts/PonyWoodBorders1893-Regular.ttf) · [WOFF2](web/PonyWoodBorders1893-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -100,12 +100,15 @@ The fonts and editable font source data are available under your choice of the [
 
 **Designer:** Unrecorded
 
-**Observed:** The reader plates document numbered printed strips. Measurements identify one complete repeating period of each distinct motif.
+**Observed:** The reader plates document numbered printed strips. Measurements identify one complete repeating period of each distinct motif. Three repeats also surround Holly Wood Type settings in the 1887 Palmer & Rey book.
 
-**Interpreted or new:** The digital repeat cells use a shared height. Measured crop edges and zero horizontal bearings preserve adjoining rules.
+**Interpreted or new:** The digital repeat cells use a shared height. The measured repeat spans the full advance. Straighten detached rails to the bands measured on the aligned scan.
 
 - [Pony Specimen Book and Price List, printed p. 397](https://books.google.com.au/books?id=WQdQAAAAYAAJ&pg=PA397) — United States publication, 1893–1894, public domain. NYPL Robinson-Pforzheimer copy 33433006348530, digitized by Google. [Rights basis](https://catalog.hathitrust.org/Record/008609009).
 - [Pony Specimen Book and Price List, printed p. 398](https://books.google.com.au/books?id=WQdQAAAAYAAJ&pg=PA398) — United States publication, 1893–1894, public domain. NYPL Robinson-Pforzheimer copy 33433006348530, digitized by Google. [Rights basis](https://catalog.hathitrust.org/Record/008609009).
+- [Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n292](https://archive.org/details/thirdrevisedspec00palmrich/page/n292/mode/1up) — Printed in San Francisco in 1887. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/thirdrevisedspec00palmrich).
+- [Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n293](https://archive.org/details/thirdrevisedspec00palmrich/page/n293/mode/1up) — Printed in San Francisco in 1887. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/thirdrevisedspec00palmrich).
+- [Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n294](https://archive.org/details/thirdrevisedspec00palmrich/page/n294/mode/1up) — Printed in San Francisco in 1887. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/thirdrevisedspec00palmrich).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

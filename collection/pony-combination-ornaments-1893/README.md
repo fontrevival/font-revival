@@ -4,7 +4,7 @@ Numbered foliate, geometric and ruled pieces from Combination Series Nos. 2 and 
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**44 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**44 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/PonyCombinationOrnaments1893-Regular.otf) · [TTF](fonts/PonyCombinationOrnaments1893-Regular.ttf) · [WOFF2](web/PonyCombinationOrnaments1893-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -106,6 +106,7 @@ The fonts and editable font source data are available under your choice of the [
 
 - [Pony Specimen Book and Price List (1893–1894), printed p. 330, numbered ornament stock](https://books.google.com.au/books?id=WQdQAAAAYAAJ&focus=viewport&pg=PA330) — Nineteenth-century United States publication in the public domain. New York Public Library copy digitized by Google Books. [Rights basis](https://catalog.hathitrust.org/Record/008609009).
 - [Pony Specimen Book and Price List (1893–1894), printed p. 331, numbered ornament stock](https://books.google.com.au/books?id=WQdQAAAAYAAJ&focus=viewport&pg=PA331) — Nineteenth-century United States publication in the public domain. New York Public Library copy digitized by Google Books. [Rights basis](https://catalog.hathitrust.org/Record/008609009).
+- [Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n202](https://archive.org/details/thirdrevisedspec00palmrich/page/n202/mode/1up) — Printed in San Francisco in 1887. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/thirdrevisedspec00palmrich).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

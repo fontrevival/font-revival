@@ -4,7 +4,7 @@ Illustrated tools, composing furniture and type cabinets from the Pony equipment
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**33 icon(s) · Version 1.003 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**33 icon(s) · Version 1.006 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/PonyTypeCabinetsAndTools1893-Regular.otf) · [TTF](fonts/PonyTypeCabinetsAndTools1893-Regular.ttf) · [WOFF2](web/PonyTypeCabinetsAndTools1893-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -125,6 +125,10 @@ The fonts and editable font source data are available under your choice of the [
 - [Pacific Coast Blue Book, American Type Founders Company, 1896, p. 8](https://archive.org/details/pacificcoastblue00amerrich/page/n12/mode/1up) — Original United States printing published in 1896, public domain. [Rights basis](https://archive.org/details/pacificcoastblue00amerrich).
 - [Pacific Coast Blue Book, p. 16, Labor-Saving Brass Leaders](https://archive.org/details/pacificcoastblue00amerrich/page/n20/mode/1up) — Original United States catalogue published in 1896, public domain. [Rights basis](https://archive.org/details/pacificcoastblue00amerrich).
 - [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n125](https://archive.org/details/fifteenthbookofs00cincrich/page/n125/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
+- [Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n299](https://archive.org/details/thirdrevisedspec00palmrich/page/n299/mode/1up) — Printed in San Francisco in 1887. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/thirdrevisedspec00palmrich).
+- [Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n313](https://archive.org/details/thirdrevisedspec00palmrich/page/n313/mode/1up) — Printed in San Francisco in 1887. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/thirdrevisedspec00palmrich).
+- [The Seventeenth Book of Specimens from the Cincinnati Type Foundry, 1888. New York Public Library copy, HathiTrust page 36, Google PDF page 37, image 273, printed page xxx.](https://hdl.handle.net/2027/nyp.33433006348324?urlappend=%3Bseq=36) — Original United States printing published in Cincinnati in 1888. The printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433006348324).
+- [Abridged Specimen Book of Printing Type from Marder, Luse & Co., Type Founders, Chicago, Ill., 1889. New York Public Library copy, HathiTrust page 14, Google PDF page 15, image 131, printed page 8.](https://hdl.handle.net/2027/nyp.33433000824080?urlappend=%3Bseq=14) — Original United States printing published in Chicago in 1889. The printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000824080).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and
@@ -142,6 +146,6 @@ python scripts/fontrevival.py glyph pony-type-cabinets-tools-1893 uniE000
 
 The sprites span numbered SVG files in `web/`. Each icon’s manifest entry and gallery example names the file containing it. Keep all sprite files together when distributing the collection.
 
-## Detailed engravings and font limits
+## Detailed icon fonts
 
-SVG and the editable CFF master retain the full outlines. The OTF, TTF and webfonts use reviewed approximations for outlines exceeding font renderer limits. Their measurements and master fingerprints are recorded in `source/truetype-glyphs/`; see `source/METHOD.md` for display-size review.
+The densest engravings use default OpenType `ccmp` shaping to assemble registered outline pieces. Each icon keeps one character code and its original advance width. This retains fine engraved detail while keeping each piece within renderer limits. Keep OpenType shaping enabled. Software that draws glyphs without shaping uses a simplified compatibility outline; use the SVG for full detail in those applications. The source manifest records each piece and the canonical drawing it belongs to.

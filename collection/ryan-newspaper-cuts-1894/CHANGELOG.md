@@ -1,5 +1,13 @@
 # Changes
 
+## 1.009
+
+- Correct the description of No. 6279 to “Square piano with a lyre pedal”. Cincinnati Type Foundry’s 1888 specimen shows the same piano among the musical instruments on printed page 34, No. 125. The drawing and spacing are unchanged.
+
+## 1.008
+
+- Restore the fine spokes and harness, sails, flower, bird plumage, tools, hydrant, barrel, soldier and building from the 1887 cast impressions.
+
 ## 1.007
 
 - Recover the engraved shading of a fraternal emblem, thistle, roast, footwear, two chairs and an obelisk.

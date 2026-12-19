@@ -1,5 +1,9 @@
 # Changes
 
+## 1.004
+
+- Restore spokes and harness detail on the open carriage and horse.
+
 ## 1.003
 
 - Refine 2 engravings using clearer Cincinnati impressions from 1882.

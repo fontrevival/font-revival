@@ -4,7 +4,7 @@ Small detached illustrations used in Ryan’s early newspaper page compositions.
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**2 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**2 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/RyanNewspaperCompositionCuts1894-Regular.otf) · [TTF](fonts/RyanNewspaperCompositionCuts1894-Regular.ttf) · [WOFF2](web/RyanNewspaperCompositionCuts1894-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -25,7 +25,7 @@ transparent background. Change `height` to resize it; the proportions are retain
 
 ```html
 <img src="collection/ryan-newspaper-composition-cuts-1894/svg/multitone/ryan-1894-p25-agate-railway-engine.svg"
-     alt="Agate No. 11. Left-facing steam locomotive" height="96">
+     alt="Left-facing steam locomotive with trailing smoke" height="96">
 ```
 
 An `<img>` has its own colour context: page CSS cannot recolour its internal
@@ -53,7 +53,7 @@ and two strengths of red. Each colour and opacity can be changed independently.
     --fr-tertiary-opacity: 0.25;
   }
 </style>
-<svg class="revival-cut" role="img" aria-label="Agate No. 11. Left-facing steam locomotive">
+<svg class="revival-cut" role="img" aria-label="Left-facing steam locomotive with trailing smoke">
   <use href="collection/ryan-newspaper-composition-cuts-1894/web/icons-multitone.svg#ryan-1894-p25-agate-railway-engine"></use>
 </svg>
 ```
@@ -78,7 +78,7 @@ the solid artwork; use the SVG examples above for three-tone artwork.
 <link rel="stylesheet" href="collection/ryan-newspaper-composition-cuts-1894/web/icons.css">
 <span class="fr-icon fr-ryan-1894-p25-agate-railway-engine" aria-hidden="true"
       style="font-size:96px;color:#a5422c"></span>
-<span>Agate No. 11. Left-facing steam locomotive</span>
+<span>Left-facing steam locomotive with trailing smoke</span>
 ```
 
 The example hides a decorative icon from screen readers and supplies visible
@@ -105,6 +105,7 @@ The fonts and editable font source data are available under your choice of the [
 **Interpreted or new:** Outline traces of the native ink preserve cast proportions and ornamental detail. Thresholds and removal of adjacent item numerals are recorded in the source recipes.
 
 - [Latest and Standard Faces in Type, printed p. 25](https://archive.org/details/lateststandardfa00ryan/page/n31/mode/1up) — United States edition, 1894, public domain. Library of Congress copy and scan. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
+- [Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n185](https://archive.org/details/thirdrevisedspec00palmrich/page/n185/mode/1up) — Printed in San Francisco in 1887. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/thirdrevisedspec00palmrich).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

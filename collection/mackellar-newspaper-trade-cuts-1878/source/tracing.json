@@ -1040,38 +1040,59 @@
       ]
     },
     "": {
+      "file": "reference/palmer-rey-1887-n0186.jp2",
       "box": [
-        0,
-        0,
-        382,
-        155
+        960,
+        2206,
+        1119,
+        2641
       ],
-      "rotation": 0,
-      "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1460,
-      "bearings": [
-        40,
-        40
+      "threshold": 176,
+      "rotation": 90,
+      "erase": [
+        [
+          180,
+          3,
+          189,
+          8
+        ]
       ],
-      "blur": 0.24,
-      "threshold": 175,
-      "component_min_area": 3,
-      "fill_holes": 0,
+      "blur": 0.17,
+      "component_min_area": 2,
       "alphamax": 0.94,
-      "tolerance": 0.28,
-      "frame_threshold": 203,
+      "tolerance": 0.17,
+      "fill_holes": 0,
+      "advance_width": 1540,
+      "height": 506.27777777777777,
+      "y_min": 183.72222222222223,
+      "bearings": [
+        41.53182081185472,
+        41.52385869376076
+      ],
+      "notes": "The overlapping fingers, thumbnail, palm line and separate rows of hatching on each sleeve are visible.",
+      "frame_threshold": 176,
       "multitone": {
         "thresholds": {
-          "primary": 92,
-          "secondary": 151,
-          "tertiary": 203
+          "primary": 66,
+          "secondary": 126,
+          "tertiary": 176
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/newspaper-766-290.png"
+      "monochrome_adaptive_threshold": {
+        "radius": 1.95,
+        "minimum": 84,
+        "maximum": 176,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        0.9982917218957563,
+        0,
+        0,
+        0.9982917218957563,
+        -4.584203919081801,
+        1.6059203645613138
+      ]
     }
   }
 }

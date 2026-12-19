@@ -55,6 +55,14 @@ def derive(family, output, potrace):
         if file not in images:
             with Image.open(family/file) as image:
                 images[file]=image.convert("L")
+        # Palmer & Rey repeats have an individually measured quadrilateral
+        # and detached outer rules already defined in the tracing record.
+        if "frame_corners" in entry:
+            trace_data = trace.trace(images[file], entry, potrace)
+            if "post_trace_transform" in entry:
+                trace_data = trace.transform_traced_drawing(trace_data, entry["post_trace_transform"])
+            drawings[ch] = trace_data
+            continue
         historical=images[file].crop(entry["box"])
         if "plain_rail_count" in entry:
             rectified=square_plain_rails(historical,entry["threshold"],entry["plain_rail_count"])

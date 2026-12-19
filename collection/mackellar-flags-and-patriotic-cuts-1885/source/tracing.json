@@ -576,38 +576,52 @@
       "file": "reference/masks/mackellar-1885-p843-patriotic-cut-2286.png"
     },
     "": {
+      "file": "reference/cincinnati-1888-nypl-275-2401.png",
       "box": [
         0,
         0,
-        736,
-        878
+        616,
+        736
       ],
+      "threshold": 145,
       "rotation": 0,
       "erase": [],
-      "height": 790,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1580,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.18,
-      "threshold": 182,
+      "blur": 0.26,
       "component_min_area": 4,
+      "alphamax": 0.91,
+      "tolerance": 0.18,
       "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.23,
-      "frame_threshold": 218,
+      "advance_width": 734,
+      "height": 788.1130149317972,
+      "y_min": 26.731800428464297,
+      "bearings": [
+        40.10047425000841,
+        49.44921875
+      ],
+      "notes": "The two tassels, figure and raised hand match No. 2479. The Cincinnati impression keeps the face, fingers, lettering across the folds and the flag cords visible in one ink.",
+      "frame_threshold": 209,
       "multitone": {
         "thresholds": {
-          "primary": 110,
-          "secondary": 168,
-          "tertiary": 218
+          "primary": 73,
+          "secondary": 142,
+          "tertiary": 209
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/masks/mackellar-1885-p843-patriotic-cut-2479.png"
+      "monochrome_adaptive_threshold": {
+        "radius": 4,
+        "minimum": 86,
+        "maximum": 215,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        0.9899390276497566,
+        0,
+        0,
+        0.9899390276497566,
+        -0.4870258836315884,
+        4.7239698532278
+      ]
     },
     "": {
       "box": [

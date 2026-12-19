@@ -1,5 +1,13 @@
 # Changes
 
+## 1.003
+
+- Recover the open spaces between the supports of the case rack and the divisions in the Yankee job case and German lower case.
+
+## 1.002
+
+- Restore the engraved grain, openings and divisions of two composing sticks and the California job case.
+
 ## 1.001
 
 - Retrace 1 established engravings from the clearer 1894 Ryan impressions.

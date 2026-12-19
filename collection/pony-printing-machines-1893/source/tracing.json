@@ -368,39 +368,77 @@
       "notes": "Registered engraving of Chandler & Price Old Style Gordon."
     },
     "": {
+      "file": "reference/palmer-rey-1887-n0329.jp2",
       "box": [
-        314,
-        764,
-        737,
-        1189
+        3148,
+        2004,
+        4020,
+        2900
       ],
-      "rotation": 0,
-      "erase": [],
-      "height": 850,
-      "y_min": 30,
-      "center_vertical": true,
-      "max_ink_dimension": 1360,
-      "bearings": [
-        40,
-        40
+      "threshold": 179,
+      "rotation": 270,
+      "erase": [
+        [
+          91,
+          94,
+          110,
+          114
+        ],
+        [
+          68,
+          777,
+          87,
+          797
+        ],
+        [
+          46,
+          788,
+          65,
+          808
+        ],
+        [
+          829,
+          531,
+          855,
+          551
+        ]
       ],
-      "blur": 0.42,
-      "threshold": 161,
-      "frame_threshold": 202,
-      "component_min_area": 3,
+      "blur": 0.22,
+      "component_min_area": 5,
+      "alphamax": 0.93,
+      "tolerance": 0.24,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.3,
+      "advance_width": 938,
+      "height": 847.0333719582072,
+      "y_min": 32,
+      "bearings": [
+        41.22735822394267,
+        43
+      ],
+      "notes": "This small cut preserves the open flywheel, the narrow raised table, the foot of the treadle and the lettering on the platen more clearly. The larger Baltimore advertisement shows a different engraving of the same press.",
+      "frame_threshold": 181,
       "multitone": {
         "thresholds": {
-          "primary": 65,
-          "secondary": 151,
-          "tertiary": 202
+          "primary": 76,
+          "secondary": 133,
+          "tertiary": 181
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/pony-1893-p468.jpg",
-      "notes": "Registered engraving of Baltimore Jobber."
+      "monochrome_adaptive_threshold": {
+        "radius": 4.6,
+        "minimum": 113,
+        "maximum": 179,
+        "offset": 7
+      },
+      "post_trace_transform": [
+        0.9693060849553384,
+        0,
+        0,
+        0.9693060849553384,
+        -0.07101614025663139,
+        14.628847923754677
+      ]
     },
     "": {
       "box": [

@@ -134,12 +134,12 @@
       "notes": "Original Octagon setting 18-point BLACK, SMITH & Co.."
     },
     "": {
-      "file": "reference/marder-luse-1889-p70-spinner.png",
+      "file": "reference/marder-luse-1890-p389-spinner.png",
       "box": [
-        3150,
-        4113,
-        3570,
-        4360
+        1590,
+        754,
+        1990,
+        1008
       ],
       "threshold": 156,
       "blur": 0.31,
@@ -153,7 +153,46 @@
         48,
         48
       ],
-      "notes": "Original Spinner Script setting 32-point figure and logotype line."
+      "notes": "Use the second impression for the complete hairlines of the C and the nested o. The detached stop comes from the earlier impression of the same size.",
+      "max_ink_dimension": 862,
+      "advance_width": 958,
+      "center_vertical": true,
+      "center": true,
+      "transfer": {
+        "file": "reference/marder-luse-1889-p70-spinner.png",
+        "original_box": [
+          3150,
+          4113,
+          3570,
+          4360
+        ],
+        "regions": [
+          {
+            "box": [
+              3532,
+              4274,
+              3549,
+              4290
+            ],
+            "target": [
+              1941,
+              914
+            ]
+          },
+          {
+            "box": [
+              3532,
+              4290,
+              3548,
+              4291
+            ],
+            "target": [
+              1941,
+              930
+            ]
+          }
+        ]
+      }
     },
     "": {
       "file": "reference/marder-luse-1889-p70-spinner.png",
@@ -175,7 +214,31 @@
         48,
         48
       ],
-      "notes": "Original Spinner Script setting 18-point job-font figure and logotype line."
+      "notes": "Restore the rising join from the 1890 figure line on page 388. Retain the wider openings in the 1889 original at the same size.",
+      "transfer": {
+        "file": "reference/marder-luse-1890-p388-spinner.png",
+        "source_index": 5,
+        "original_box": [
+          1694,
+          2420,
+          1828,
+          2550
+        ],
+        "regions": [
+          {
+            "box": [
+              1738,
+              2500,
+              1754,
+              2515
+            ],
+            "target": [
+              4023,
+              1926
+            ]
+          }
+        ]
+      }
     }
   },
   "extra_glyphs": {},
