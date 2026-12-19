@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Shell turning a corner: three-tone and monochrome SVGs, icon fonts and HTML examples.">
+  <meta name="theme-color" content="#f4f0e7">
+  <title>Shell turning a corner — Ornaments &amp; cuts — Font Revival</title>
+  <link rel="icon" href="../site/favicon.ico" sizes="16x16 32x32 48x48 64x64">
+  <link rel="icon" href="../site/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../site/icon-fonts/icons.css">
+  <link rel="stylesheet" href="../site/icons.css">
+  <script defer src="../site/icon-detail.js"></script>
+  <style>
+    @font-face{font-family:"erebus-1894";src:url("../collection/erebus-1894/web/Erebus1894-Regular.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"hades-1894";src:url("../collection/hades-1894/web/Hades1894-Regular.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"quaint-gothic-1894";src:url("../collection/quaint-gothic-1894/web/QuaintGothic1894-Regular.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"remington-1888";src:url("../collection/remington-1888/web/Remington1888-Regular.woff2") format("woff2");font-display:swap}
+        :root{--paper:#f4f0e7;--ink:#24251f;--muted:#68675c;--rule:#cbc6b8;--red:#a5422c;--sample-size:56px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.6}a{color:inherit;text-underline-offset:4px}a:hover{color:var(--red)}a:focus-visible,input:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:5px}.wrap{width:min(1200px,calc(100% - 80px));margin:auto}.skip{position:absolute;left:20px;top:-100px;background:var(--paper);padding:12px}.skip:focus{top:12px}header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;padding:24px 0 0;gap:18px 20px}.wordmark{display:inline-flex;align-items:center;gap:12px;white-space:nowrap;font-family:"quaint-gothic-1894",sans-serif;font-size:25px;font-weight:normal;text-decoration:none;letter-spacing:normal}nav{display:flex;gap:26px;font-size:13px}.hero{padding:32px 0 70px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px 40px;align-items:end}.eyebrow{display:grid;grid-column:1 / -1;font-family:"erebus-1894",serif;color:var(--red);font-size:clamp(24px,3vw,36px);letter-spacing:4px;text-transform:uppercase;margin:0}h1{font-family:"oriole-1894",serif;font-weight:normal;font-size:clamp(64px,8.4vw,112px);line-height:1.2;letter-spacing:normal;margin:0;position:relative;height:2.5em}h1 em{color:var(--red);font-weight:normal;font-style:normal}.intro{font-family:"remington-1888",monospace;font-size:19px;max-width:360px;justify-self:end;margin:0 0 6px;color:var(--muted)}.intro a{font-family:Arial,Helvetica,sans-serif;display:inline-block;margin-top:20px;color:var(--ink);font-size:13px}.collection-bar{border-top:1px solid var(--ink);border-bottom:1px solid var(--rule);padding:16px 0;display:flex;align-items:center;justify-content:space-between;gap:20px}.collection-bar h2{font-size:11px;font-weight:normal;letter-spacing:2px;margin:0;text-transform:uppercase}.collection-bar span{color:var(--muted);font-size:12px}.tester{display:flex;gap:32px;align-items:end;padding:28px 0 36px}.text-control{flex:1}.tester label{display:block;font-size:11px;color:var(--muted);margin-bottom:9px}input[type=text]{width:100%;border:0;border-bottom:1px solid var(--rule);border-radius:0;background:transparent;font:16px Arial;color:var(--ink);padding:10px 0}input[type=range]{accent-color:var(--red);width:160px}output{font-variant-numeric:tabular-nums}.font-card{border-top:1px solid var(--rule);padding:32px 0 36px}.card-meta{display:flex;justify-content:space-between;gap:20px;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:1.3px}.font-card h2{font-size:clamp(68px,8vw,104px);font-weight:400;line-height:1.4;margin:22px 0 8px}.description{color:var(--muted);max-width:720px;font-size:14px;margin:0 0 20px}.type-sample{font-size:var(--sample-size);line-height:1.65;padding:6px 0 20px;overflow-wrap:anywhere;min-height:130px}.coverage{font-size:11px;color:var(--muted);letter-spacing:.3px}.downloads{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.downloads a{border:1px solid var(--rule);text-decoration:none;padding:8px 14px;font-size:11px}.downloads a:hover{border-color:var(--red);background:#eee6d9}.mission{border-top:1px solid var(--ink);padding:55px 0 65px;display:grid;grid-template-columns:1fr 1fr;gap:80px;margin-top:25px}.mission h2{font-family:"quaint-gothic-1894",sans-serif;font-size:39px;line-height:1.2;font-weight:normal;letter-spacing:normal;margin:0}.mission p{font-family:"remington-1888",monospace;font-size:14px;color:var(--muted);margin:0 0 18px}.mission a{color:var(--ink)}footer{border-top:1px solid var(--rule);padding:22px 0 35px;display:flex;justify-content:space-between;gap:20px;font-size:11px;color:var(--muted)}.notice{font-size:11px!important}
+    .wordmark-stop{color:var(--red)}
+    .header-ornament{display:block;flex:none;height:40pt;width:auto;pointer-events:none}
+    .header-rule{display:flex;align-items:center;flex:0 0 100%;gap:8px}
+    .header-rule .terminal{height:28pt}
+    .header-rule > span{height:1px;background:var(--ink);flex:1}
+    .tester .field-label{display:flex;align-items:center;gap:9px}
+    .field-manicule{display:block;flex:none;width:30px;height:auto}
+    /* The generator resolves this shared ornament URL for each page's depth. */
+    details > summary{display:flex;align-items:center;gap:8px;list-style:none;cursor:pointer}
+    details > summary::marker{content:""}
+    details > summary::-webkit-details-marker{display:none}
+    details > summary::before{content:"";flex:0 0 18px;width:18px;height:18px;background:url("../collection/boston-ornaments-1889/svg/boston-1889-p258-word-1-3.svg") center / contain no-repeat;transform:rotate(0deg)}
+    details[open] > summary::before{transform:rotate(90deg)}
+    details > summary:focus-visible{outline:3px solid var(--red);outline-offset:5px}
+    .type-source-coverage{max-width:720px;color:var(--muted);font-size:13px}
+    .type-source-coverage summary{color:var(--ink);font-size:12px}
+    .type-source-coverage dl{margin:8px 0 14px 26px}
+    .type-source-coverage dt{font-weight:600}
+    .type-source-coverage dd{margin:2px 0 10px}
+    /* Hades includes its shadow offset; both faces share one origin and wrapping. */
+    .eyebrow > span{grid-area:1 / 1;min-width:0}
+    .eyebrow-shadow{font-family:"hades-1894",serif;color:var(--muted);visibility:hidden;pointer-events:none;user-select:none}
+    .eyebrow.is-layered .eyebrow-shadow{visibility:visible}
+    .eyebrow-face{position:relative}
+    .hero-face{position:absolute;inset:0;display:grid;grid-template-rows:1fr 1fr;opacity:1;transition:opacity 1.4s ease}
+    .hero-face.is-hidden{opacity:0}
+    .hero-line{display:block;width:max-content;max-width:100%;white-space:nowrap;align-self:center}
+    .hero-animation-toggle{border:0;border-bottom:1px solid var(--rule);background:none;padding:0;color:var(--muted);font:11px Arial,Helvetica,sans-serif;cursor:pointer}
+    .hero-animation-control{height:22px;margin-top:12px}
+    @media(max-width:650px){.wrap{width:calc(100% - 40px)}header{padding:20px 0 0;justify-content:center;gap:16px}nav{gap:14px}.hero{grid-template-columns:1fr;padding:28px 0 55px;gap:28px}h1{font-size:clamp(50px,16vw,64px)}.intro{justify-self:start;max-width:440px;font-size:17px}.tester{flex-direction:column;align-items:stretch;gap:20px}.size-control{display:flex;gap:20px;align-items:center}.size-control label{margin:0}.font-card h2{font-size:clamp(32px,8vw,52px);overflow-wrap:anywhere}.mission{grid-template-columns:1fr;gap:24px;padding:40px 0}.mission h2{font-size:34px}.type-sample{font-size:min(var(--sample-size),64px)}footer{flex-direction:column;gap:8px}}
+    @media(max-width:360px){.wordmark{font-size:21px;gap:8px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero-face{transition:none}}
+    .editor-section{margin-bottom:55px}.editor-section .collection-bar a{font-size:12px}.editor-intro{font-family:"remington-1888",monospace;color:var(--muted);font-size:15px;max-width:700px;margin:20px 0}.editor-preview{display:block;width:100%;height:774px;border:1px solid var(--rule);background:var(--paper)}.editor-caption{font-size:11px;color:var(--muted);margin:12px 0}.editor-caption a{white-space:nowrap}
+    @media(max-width:780px){.editor-preview{height:713px}}
+    @media(max-width:480px){.editor-preview{height:660px}.site-header nav{flex-wrap:wrap;justify-content:center;gap:10px 14px}.editor-section .collection-bar{gap:10px}.editor-section .collection-bar a{font-size:10px}.editor-intro{font-size:13px}}
+
+/* This historical cut contains capitals without lowercase aliases. */
+#celtic-no2-1897 h2,#celtic-no2-1897 .type-sample{text-transform:uppercase}
+
+  </style>
+</head>
+<body class="icon-detail-page">
+  <a class="skip" href="#icon">Skip to icon</a>
+  <div class="wrap">
+    <header class="site-header">
+  <a class="wordmark" href="../index.html">
+    <img class="header-ornament ribbon" src="../site/header-ornaments/ribbon-left.svg" width="58" height="53" alt="">
+    <span>Font Revival<span class="wordmark-stop">.</span></span>
+    <img class="header-ornament ribbon" src="../site/header-ornaments/ribbon-right.svg" width="58" height="53" alt="">
+  </a>
+  <nav aria-label="Main"><a href="../index.html#collection">Typefaces</a><a href="../icons.html" aria-current="page">Ornaments &amp; cuts</a><a href="../editor/index.html">Editor ↗</a><a href="https://github.com/fontrevival/font-revival">GitHub ↗</a></nav>
+  <div class="header-rule" aria-hidden="true">
+    <img class="header-ornament terminal" src="../site/header-ornaments/terminal-left.svg" width="91" height="53" alt="">
+    <span></span>
+    <img class="header-ornament terminal" src="../site/header-ornaments/terminal-right.svg" width="91" height="53" alt="">
+  </div>
+</header>
+    <main id="icon">
+      <p class="back-link"><a href="../icons.html#collection">← All ornaments &amp; cuts</a></p>
+      <article class="icon-card" id="palmer-rey-1887-n225-picturesque-34">
+  <p class="card-meta icon-location"><a href="../icons.html?collection=palmer-rey#collection">Palmer &amp; Rey</a><a href="../icons.html?collection=palmer-rey&amp;plate=palmer-rey-picturesque-border-1887#collection">Palmer and Rey Picturesque Border 1887</a><span>Border No. 24, character 34</span></p>
+  <h1>Shell turning a corner</h1>
+  <ul class="tags" aria-label="Themes and search terms"><li>shell</li><li>scroll</li><li>corner</li></ul>
+  <div class="section-links"><a href="../icons.html?section=ornamental-corners#collection">Ornamental corners</a><a href="../icons.html?section=borders-and-frames#collection">Borders and frames</a></div>
+  <p class="source-citation"><a href="https://archive.org/details/thirdrevisedspec00palmrich/page/n225/mode/1up">Picturesque Combination Border No. 24, second section, character 34</a></p>
+  <div class="tester controls">
+    <div class="size-control"><label for="icon-size">ICON SIZE / <output id="size-output" for="icon-size">192</output> PX</label><input id="icon-size" type="range" min="16" max="320" value="192"></div>
+    <div class="colour-control"><label for="icon-color">COLOUR</label><input type="color" id="icon-color" value="#24251f"></div>
+  </div>
+  <div class="renderings" role="group" aria-label="Formats for Shell turning a corner">
+
+    <figure><div class="art"><svg data-icon-format="monochrome" role="img" aria-label="Shell turning a corner" viewBox="0 -1880 1801 2000" style="width:0.900500em;height:1em"><path fill="currentColor" transform="scale(1,-1)" d="M113.796875 1692.953125c-8.84375 -16.09375 -11.9375 -104.140625 -6.96875 -198.09375C113.8125 1399.9375 106.1875 1168.84375 95.109375 982.71875C72.28125 673.46875 76.59375 644.5 124.390625 664c32.859375 13.34375 52.96875 3.546875 53.296875 -28.453125c0.265625 -26 -12.59375 -39.125 -32.6875 -30.34375C98.71875 631.734375 74.09375 497.46875 89.21875 292.625L101.015625 116.734375L248.046875 115.25c81 0.828125 198.09375 -7.96875 260.21875 -20.328125C570.375 85.5625 674.359375 86.640625 736.21875 100.265625L849.953125 127.4375l-143.5625 54.53125c-78.328125 31.1875 -169.5 46.25 -202.390625 36.921875C468.125 205.515625 442.0625 211.25 441.828125 234.25c-0.1875 19 15.734375 26.15625 32.84375 16.328125c52.3125 -31.453125 38.28125 69.40625 -18.1875 113.828125c-26.234375 22.734375 -48.765625 74.5 -49.1875 116.5c-0.421875 40 -14.875 84.84375 -33.984375 94.65625c-55.375 35.421875 -39.125 302.609375 31.296875 456.34375c79.1875 176.828125 253.609375 331.625 426.0625 385.40625c145.53125 46.5 397 1.09375 564.078125 -102.203125c127.796875 -76.6875 277.703125 -358.15625 279.40625 -524.140625c1.3125 -127 -78.765625 -313.828125 -149.5 -340.5625c-71.6875 -29.734375 -206.453125 43.875 -207.1875 114.875c-0.640625 62 67.5625 140.703125 116.640625 132.203125C1515.25 685.328125 1543.96875 711.625 1543.0625 799.609375c-2.265625 221 -206.546875 440.90625 -430.859375 470.59375C733.6875 1318.3125 431.25 970.171875 519.171875 590.0625c28.25 -120.71875 209.21875 -310.859375 323.46875 -335.6875c140.375 -34.5625 234.046875 -3.59375 233.25 74.40625c1.828125 114.03125 63.359375 159.65625 158.8125 115.640625C1306.046875 412.15625 1379.28125 292.90625 1343.65625 256.53125c-5.9375 -7.0625 -90.5625 -42.9375 -188.21875 -76.9375L984.078125 115.828125L1127.3125 94.296875C1208.390625 86.125 1378.453125 80.890625 1502.375 89.15625L1729.28125 100.5l-11.0625 781.921875l-11.046875 781.9375l-120.921875 -8.25c-73.9375 -6.765625 -110.03125 1.859375 -100.265625 24.96875c12.796875 20.125 -40.328125 32.578125 -137.28125 27.578125c-85 -0.875 -394.0625 2.953125 -687.109375 6.9375c-290.046875 3.015625 -537.96875 -5.546875 -547.796875 -22.640625ZM873.28125 1648.765625C860.390625 1638.625 841.390625 1638.4375 828.296875 1648.296875c-10.140625 12.90625 -0.25 23 21.75 23.234375c23 0.234375 33.109375 -9.671875 23.234375 -22.765625ZM1199.234375 1655.125c-9.90625 -9.109375 -38.859375 -13.40625 -61.953125 -3.640625c-26.109375 9.734375 -16.21875 19.828125 19.78125 20.203125c34.96875 3.359375 55.078125 -6.4375 42.171875 -16.5625ZM708.09375 1569.0625c33.578125 -54.65625 -40.78125 -117.421875 -87.25 -72.90625c-39.390625 38.59375 -14.109375 107.859375 34.890625 108.359375c16 0.171875 39.171875 -16.59375 52.359375 -35.453125ZM363.59375 1519.515625c0.265625 -26 -22.5 -48.234375 -48.5 -48.515625c-26 -0.265625 -49.234375 21.5 -49.5 47.5c-0.265625 26 22.5 49.234375 48.5 49.5c26 0.265625 49.234375 -22.484375 49.5 -48.484375ZM917.390625 1542.21875c0.171875 -17 -22.65625 -33.234375 -48.65625 -33.515625c-26 -0.265625 -49.171875 15.5 -49.34375 32.5c-0.1875 19 22.671875 32.234375 48.671875 32.5c26 0.265625 49.125 -12.484375 49.328125 -31.484375ZM1145.375 1544.5625c0.171875 -17 -12.65625 -33.140625 -32.65625 -33.34375c-16 -0.15625 -33.171875 15.65625 -33.34375 32.65625c-0.1875 19 16.671875 32.171875 32.671875 32.34375c20 0.203125 33.140625 -12.65625 33.328125 -31.65625ZM1405.53125 1530.234375c0.28125 -26 -28.5 -48.296875 -64.5 -48.65625c-65 -0.671875 -85.359375 34.109375 -42.75 73.5625c38.546875 43.390625 106.75 24.09375 107.25 -24.90625ZM521.125 1372.125c-5.796875 -20.0625 -25.671875 -33.265625 -41.671875 -33.4375c-15.984375 -0.15625 -36.125 12.640625 -42.328125 32.578125c-7.203125 18.921875 12.640625 35.125 41.640625 35.421875c29 0.296875 49.15625 -15.5 42.359375 -34.5625ZM1570.40625 1349.921875c0.15625 -16 -22.703125 -29.234375 -48.703125 -29.5c-49 -0.5 -65.390625 38.328125 -29.765625 74.703125c25.71875 26.265625 78.03125 -3.203125 78.46875 -45.203125ZM318.109375 1177.015625c-15.71875 -26.15625 -35.71875 -26.359375 -54.921875 -6.5625c-20.203125 18.796875 -23.546875 51.765625 -10.75 71.890625c15.734375 26.171875 35.734375 26.375 54.9375 6.578125c20.1875 -18.796875 23.53125 -51.765625 10.734375 -71.90625ZM1248.90625 910.59375C1251.25 682.609375 1209.765625 633.171875 1156 804.625c-16.578125 55.84375 -50.578125 152.5 -77.1875 211.21875c-36.9375 90.625 -37.140625 110.625 4.59375 137.0625c25.828125 16.265625 68.828125 16.703125 105.03125 -1.921875c45.265625 -25.53125 58.734375 -71.40625 60.46875 -240.390625ZM863.484375 1046.625C889.71875 1023.90625 942.46875 952.4375 982.125 887.84375C1021.765625 826.25 1081.59375 745.859375 1120.9375 713.265625c36.328125 -31.625 65.71875 -70.328125 65.90625 -87.328125c0.5 -49 -87.734375 -26.90625 -150.4375 41.453125C1004 706.0625 912.34375 770.125 836.875 814.34375C696.046875 894.90625 662.234375 972.5625 733.5 1045.296875c48.5 48.5 64.5 48.65625 129.984375 1.328125ZM288.125 981.703125c9.171875 -15.90625 -3.65625 -33.03125 -32.65625 -33.34375c-29 -0.296875 -42.171875 16.578125 -33.34375 32.671875c9.796875 20.09375 25.65625 33.265625 32.65625 33.328125c6 0.0625 23.140625 -12.765625 33.34375 -32.65625ZM1412.90625 814.28125C1390.171875 788.046875 1361.3125 774.75 1345.25 780.578125c-33.234375 22.65625 -1.25 121 47.421875 153.5c51.625 36.53125 65.671875 -64.328125 20.234375 -119.796875ZM166.046875 794.4375C156.375 762.328125 149.1875 781.265625 148.640625 833.265625c-0.5625 55.984375 6.1875 79.0625 16.390625 59.171875c6.25 -22.9375 6.703125 -67.9375 1.015625 -98ZM857.484375 658.546875c91.390625 -38.0625 166.859375 -83.28125 167.03125 -99.28125c0.328125 -32 -227.859375 -15.34375 -364.25 22.25c-59.15625 15.390625 -79.84375 81.1875 -37.25 120.625c31.671875 32.328125 51.703125 29.53125 234.46875 -43.59375ZM274.65625 639.546875c0.09375 -10 -5.84375 -16.0625 -15.84375 -16.15625c-10 -0.109375 -16.0625 5.828125 -16.15625 15.828125c-0.109375 10 5.828125 16.0625 15.828125 16.15625c10 0.109375 16.0625 -5.828125 16.171875 -15.828125ZM335.5625 454.171875c-19.40625 -58.203125 -90.296875 -68.9375 -90.859375 -13.9375c-0.3125 29.984375 21.453125 52.21875 51.453125 52.53125c29 0.296875 45.171875 -15.546875 39.40625 -38.59375ZM961.09375 405.609375c0.40625 -39 -93.21875 -75.96875 -132.484375 -50.375c-59.34375 32.390625 -30.8125 77.6875 51.1875 78.53125c45 0.46875 81.125 -12.15625 81.296875 -28.15625ZM1535.140625 307.515625c33.5625 -55.671875 -40.796875 -117.4375 -87.265625 -72.90625c-39.390625 38.59375 -14.109375 107.859375 34.890625 108.359375c17 0.171875 39.171875 -16.59375 52.375 -35.453125ZM203.40625 273.796875C190.5 264.65625 171.5 264.46875 158.40625 273.328125c-10.125 12.90625 -0.234375 23 22.765625 23.234375c22 0.234375 32.109375 -9.671875 22.234375 -22.765625Z"/></svg></div><figcaption>Monochrome SVG</figcaption></figure>
+    <figure><div class="art" role="img" aria-label="Shell turning a corner"><span class="grid-icon" aria-hidden="true" style="font-family:'browse-palmer-rey-picturesque-border-1887'">&#xE00D;</span></div><figcaption>Monochrome icon font</figcaption></figure>
+  </div>
+  <div class="downloads"><a download href="../collection/palmer-rey-picturesque-border-1887/downloads/palmer-rey-picturesque-border-1887-web.zip">Download web bundle (ZIP)</a><a download href="../collection/palmer-rey-picturesque-border-1887/svg/palmer-rey-1887-n225-picturesque-34.svg">Monochrome SVG</a><a download href="../collection/palmer-rey-picturesque-border-1887/web/icons.svg">Monochrome sprite</a><a download href="../collection/palmer-rey-picturesque-border-1887/fonts/PalmerandReyPicturesqueBorder1887-Regular.otf">OTF</a> <a download href="../collection/palmer-rey-picturesque-border-1887/fonts/PalmerandReyPicturesqueBorder1887-Regular.ttf">TTF</a> <a download href="../collection/palmer-rey-picturesque-border-1887/web/PalmerandReyPicturesqueBorder1887-Regular.woff2">WOFF2</a><a href="../collection/palmer-rey-picturesque-border-1887/specimens/specimen.pdf">Comparison PDF</a><a href="../collection/palmer-rey-picturesque-border-1887/font.json">Source record</a></div>
+  <div class="foundry-links foundry-downloads"><a href="https://github.com/fontrevival/font-revival/releases/latest/download/palmer-rey-icons.zip">Foundry collection ZIP</a> <a href="https://github.com/fontrevival/font-revival/releases/latest/download/palmer-rey-icons.json">Archive manifest</a></div>
+  <details><summary>Use this icon in HTML</summary>
+    <p><a download href="../collection/palmer-rey-picturesque-border-1887/downloads/palmer-rey-picturesque-border-1887-web.zip">Download the web bundle (ZIP)</a>, unzip it, then place the extracted <code>collection</code> folder beside your HTML file. Keep its subfolders together. The examples below will then work as written; adjust the paths if you put the folder elsewhere. The bundle includes the SVGs, PNGs, fonts, CSS, instructions and license notices.</p>
+    <h3>Monochrome image</h3>
+    <p>This displays the monochrome artwork with a transparent background. Set the height; the width follows the original proportions.</p>
+    <pre><code data-example="image">&lt;img src=&quot;collection/palmer-rey-picturesque-border-1887/svg/palmer-rey-1887-n225-picturesque-34.svg&quot;
+     alt=&quot;Shell turning a corner&quot; height=&quot;96&quot;&gt;</code></pre>
+    <p>An image has its own colour context, so page CSS cannot recolour its internal regions. For a decorative image beside a text label, use <code>alt=""</code>.</p>
+    <h3>SVG with your own colours</h3>
+    <p>On an HTTP(S) page, load the sprite from the same site. This complete example uses dark primary ink and two strengths of red. Each region has an independent colour and opacity; set the secondary and tertiary values alike for a two-tone appearance.</p>
+    <pre><code data-example="sprite">&lt;style&gt;
+  .revival-cut {
+    display: inline-block;
+    font-size: 96px;
+    height: 1em;
+    width: 0.900500em;
+    vertical-align: middle;
+    --fr-primary-color: #24251f;
+    --fr-secondary-color: #a5422c;
+    --fr-tertiary-color: #a5422c;
+    --fr-primary-opacity: 1;
+    --fr-secondary-opacity: 0.55;
+    --fr-tertiary-opacity: 0.25;
+  }
+&lt;/style&gt;
+&lt;svg class=&quot;revival-cut&quot; role=&quot;img&quot; aria-label=&quot;Shell turning a corner&quot;&gt;
+  &lt;use href=&quot;collection/palmer-rey-picturesque-border-1887/web/icons.svg#palmer-rey-1887-n225-picturesque-34&quot;&gt;&lt;/use&gt;
+&lt;/svg&gt;</code></pre>
+    <h3>Monochrome icon font</h3>
+    <p>Copy the whole <code>web/</code> folder, including CSS and webfonts. Font size and colour use ordinary CSS. The icon font draws the solid version; use SVG for three-tone artwork.</p>
+    <pre><code data-example="font">&lt;link rel=&quot;stylesheet&quot; href=&quot;collection/palmer-rey-picturesque-border-1887/web/icons.css&quot;&gt;
+&lt;span class=&quot;fr-icon fr-palmer-rey-1887-n225-picturesque-34&quot; aria-hidden=&quot;true&quot;
+      style=&quot;font-size:96px;color:#a5422c&quot;&gt;&lt;/span&gt;
+&lt;span&gt;Shell turning a corner&lt;/span&gt;</code></pre>
+    <p>The decorative font icon is hidden from screen readers and has a visible text label. An icon conveying meaning on its own needs <code>role="img"</code> and an <code>aria-label</code> instead of <code>aria-hidden</code>.</p>
+  </details>
+  <details><summary>Compare with the historical impression</summary><img class="comparison" loading="lazy" src="../collection/palmer-rey-picturesque-border-1887/specimens/palmer-rey-1887-n225-picturesque-34.png" alt="Historical scan beside the three-tone and monochrome vector revivals"></details>
+</article>
+    </main>
+    <footer><span>© 2026 Harold Lehmann</span><span><a href="../LICENSE">Artwork: MIT</a> · <a href="../FONT-LICENSES.txt">Fonts: MIT or SIL OFL 1.1</a> · Made to be shared.</span></footer>
+  </div>
+</body>
+</html>
