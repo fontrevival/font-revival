@@ -4,7 +4,7 @@ Numbered newspaper cuts from the Lindsay Type Foundry’s 1890 specimen.
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**66 icon(s) · Version 1.003 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**66 icon(s) · Version 1.004 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/LindsayCuts1890-Regular.otf) · [TTF](fonts/LindsayCuts1890-Regular.ttf) · [WOFF2](web/LindsayCuts1890-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -115,6 +115,8 @@ The fonts and editable font source data are available under your choice of the [
 - [The Cincinnati Type Foundry Co.’s Specimen and Price-List, 1870. New York Public Library copy, HathiTrust PDF page 221](https://hdl.handle.net/2027/nyp.33433000823397?urlappend=%3Bseq=221) — United States edition published in Cincinnati in 1870. The original printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000823397).
 - [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n139](https://archive.org/details/fifteenthbookofs00cincrich/page/n139/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
 - [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n152](https://archive.org/details/fifteenthbookofs00cincrich/page/n152/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
+- [Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n185](https://archive.org/details/thirdrevisedspec00palmrich/page/n185/mode/1up) — Printed in San Francisco in 1887. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/thirdrevisedspec00palmrich).
+- [Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n186](https://archive.org/details/thirdrevisedspec00palmrich/page/n186/mode/1up) — Printed in San Francisco in 1887. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/thirdrevisedspec00palmrich).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

@@ -1,5 +1,9 @@
 # Changes
 
+## 1.003
+
+- Fit the capital K to REMARKABLE on printed page 112. The curved upper arm ends above the cap line with a blunt vertical edge. The new source is the Cincinnati Type Foundry specimen of 1888. All advances and character assignments are unchanged.
+
 ## 1.002
 
 - Offer fonts and editable font data under the choice MIT or SIL OFL 1.1,

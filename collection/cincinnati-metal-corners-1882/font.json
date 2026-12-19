@@ -4,7 +4,7 @@
   "kind": "icons",
   "name": "Cincinnati Metal Corners 1882",
   "style": "Regular",
-  "version": "1.000",
+  "version": "1.001",
   "year": 1882,
   "postscript_name": "CincinnatiMetalCorners1882-Regular",
   "foundry": "Cincinnati Type Foundry",
@@ -46,6 +46,22 @@
       ],
       "pdf_page": null,
       "printed_page": "83d"
+    },
+    {
+      "title": "Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n219",
+      "file": "reference/palmer-rey-1887-n0219.jp2",
+      "url": "https://archive.org/details/thirdrevisedspec00palmrich/page/n219/mode/1up",
+      "rights_url": "https://archive.org/details/thirdrevisedspec00palmrich",
+      "rights": "Printed in San Francisco in 1887. The original printing is in the public domain in the United States.",
+      "archive_leaf": 219,
+      "archive_member": "thirdrevisedspec00palmrich_raw_jp2/thirdrevisedspec00palmrich_raw_0219.jp2",
+      "sha256": "79036ebf550001877e1225929ec9e60a37b31941db7eca8f5d9b3896aa1b70c1",
+      "pixels": [
+        5010,
+        3336
+      ],
+      "pdf_page": 219,
+      "printed_page": 209
     }
   ],
   "icons": [
@@ -73,7 +89,7 @@
       "id": "cincinnati-1882-n116-metal-corner-131",
       "name": "Crossed diamonds with long trefoil arms",
       "specimen_number": "131",
-      "source_label": "Metal Corners, No. 131, right",
+      "source_label": "Original Borders, upper right inside corner",
       "tags": [
         "frame",
         "corner",
@@ -83,11 +99,18 @@
       ],
       "codepoint": "E001",
       "glyph": "uniE001",
-      "source_index": 0,
-      "printed_page": null,
-      "pdf_page": null,
+      "source_index": 2,
+      "printed_page": 209,
+      "pdf_page": 219,
       "recommended_min_px": 112,
-      "source_location": "Cincinnati Type Foundry, 1882, archive leaf n116, printed p. 83c"
+      "source_location": "Palmer & Rey, 1887, archive leaf n219, PDF page 219, printed p. 209, Original Borders, upper right inside corner",
+      "catalogue_location": {
+        "source_index": 0,
+        "printed_page": null,
+        "pdf_page": null,
+        "source_label": "Metal Corners, No. 131, right",
+        "source_location": "Cincinnati Type Foundry, 1882, archive leaf n116, printed p. 83c"
+      }
     },
     {
       "id": "cincinnati-1882-n116-metal-corner-12",
@@ -1089,5 +1112,6 @@
     ],
     "notes": "The inventory identifies the original impressions by their native coordinates and Internet Archive image numbers. Printed folios include the separate equipment supplement."
   },
-  "proof_specimen_labels": true
+  "proof_specimen_labels": true,
+  "proof_size_gap": 16
 }

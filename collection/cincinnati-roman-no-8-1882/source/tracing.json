@@ -1553,6 +1553,138 @@
         36,
         43
       ]
+    },
+    "ä": {
+      "file": "reference/cincinnati-1888-hathi-133.png",
+      "box": [
+        2451,
+        2121,
+        2485,
+        2180
+      ],
+      "base": "a",
+      "mark": {
+        "box": [
+          2451,
+          2121,
+          2485,
+          2136
+        ],
+        "threshold": 128,
+        "keep_components": 2,
+        "blur": 0.58,
+        "alphamax": 1.1,
+        "tolerance": 0.24,
+        "height": 149,
+        "y_min": 568,
+        "ink_width": 340,
+        "center": true,
+        "advance_width": 471
+      },
+      "dot_boxes": [
+        [
+          2455,
+          2123,
+          2466,
+          2133
+        ],
+        [
+          2470,
+          2124,
+          2480,
+          2134
+        ]
+      ],
+      "scale_from_observed_base": 13.588,
+      "notes": "Long Primer No. 8, 1888, printed page 95. Trace the two marks over a. The earlier body supplies a intact."
+    },
+    "ö": {
+      "file": "reference/cincinnati-1888-hathi-133.png",
+      "box": [
+        2489,
+        2121,
+        2526,
+        2180
+      ],
+      "base": "o",
+      "mark": {
+        "box": [
+          2489,
+          2121,
+          2526,
+          2136
+        ],
+        "threshold": 128,
+        "keep_components": 2,
+        "blur": 0.58,
+        "alphamax": 1.1,
+        "tolerance": 0.24,
+        "height": 140,
+        "y_min": 577,
+        "ink_width": 294,
+        "center": true,
+        "advance_width": 490
+      },
+      "dot_boxes": [
+        [
+          2495,
+          2124,
+          2504,
+          2134
+        ],
+        [
+          2509,
+          2123,
+          2518,
+          2132
+        ]
+      ],
+      "scale_from_observed_base": 12.771,
+      "notes": "Long Primer No. 8, 1888, printed page 95. Trace the two marks over o. The earlier body supplies o intact."
+    },
+    "ü": {
+      "file": "reference/cincinnati-1888-hathi-133.png",
+      "box": [
+        2531,
+        2121,
+        2570,
+        2180
+      ],
+      "base": "u",
+      "mark": {
+        "box": [
+          2531,
+          2121,
+          2570,
+          2136
+        ],
+        "threshold": 128,
+        "keep_components": 2,
+        "blur": 0.58,
+        "alphamax": 1.1,
+        "tolerance": 0.24,
+        "height": 144,
+        "y_min": 573,
+        "ink_width": 327,
+        "center": true,
+        "advance_width": 580
+      },
+      "dot_boxes": [
+        [
+          2537,
+          2123,
+          2548,
+          2134
+        ],
+        [
+          2551,
+          2124,
+          2562,
+          2134
+        ]
+      ],
+      "scale_from_observed_base": 13.086,
+      "notes": "Long Primer No. 8, 1888, printed page 95. Trace the two marks over u. The earlier body supplies u intact."
     }
   },
   "small_capitals": {
@@ -2165,8 +2297,11 @@
     "win_descent": 310,
     "line_gap": 90
   },
-  "review_characters": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,?!",
+  "review_characters": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,?!äöü",
   "review_words": [
+    "ä ö ü   a o u",
+    "März und schöne Bücher",
+    "Dörfer und grüne Gärten",
     "Cincinnati Roman",
     "The mere communications of a knowledge",
     "Books and knowledge."

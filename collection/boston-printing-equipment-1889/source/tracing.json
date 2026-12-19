@@ -1211,36 +1211,65 @@
       "file": "reference/crops/boston-1889-p12-equipment-05.png"
     },
     "": {
+      "file": "reference/palmer-rey-1887-n0305.jp2",
       "box": [
-        0,
-        0,
-        722,
-        306
+        3204,
+        900,
+        3716,
+        1776
       ],
-      "height": 880,
-      "max_ink_dimension": 1300,
-      "y_min": 10,
-      "center_vertical": true,
-      "bearings": [
-        40,
-        40
+      "threshold": 179,
+      "rotation": 270,
+      "erase": [
+        [
+          0,
+          420,
+          24,
+          436
+        ],
+        [
+          0,
+          36,
+          24,
+          52
+        ]
       ],
-      "blur": 0.45,
-      "threshold": 158,
-      "frame_threshold": 208,
-      "component_min_area": 3,
+      "blur": 0.22,
+      "component_min_area": 5,
+      "alphamax": 0.93,
+      "tolerance": 0.24,
       "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.28,
+      "advance_width": 1380,
+      "height": 531.986890232826,
+      "y_min": 183.42264973081038,
+      "bearings": [
+        42,
+        42
+      ],
+      "notes": "The matching cut extends above the Boston crop. The additional top row preserves the full grid and attached boxes.",
+      "frame_threshold": 181,
       "multitone": {
         "thresholds": {
-          "primary": 96,
-          "secondary": 148,
-          "tertiary": 208
+          "primary": 76,
+          "secondary": 133,
+          "tertiary": 181
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/crops/boston-1889-p12-equipment-06.png"
+      "monochrome_adaptive_threshold": {
+        "radius": 4.6,
+        "minimum": 113,
+        "maximum": 179,
+        "offset": 7
+      },
+      "post_trace_transform": [
+        1.0039229631834699,
+        0.0026282702893899376,
+        -0.0026282702893899376,
+        1.0039229631834699,
+        183.34657951337022,
+        -3.276288645977388
+      ]
     },
     "": {
       "box": [
@@ -1275,36 +1304,59 @@
       "file": "reference/crops/boston-1889-p12-equipment-07.png"
     },
     "": {
+      "file": "reference/palmer-rey-1887-n0314.jp2",
       "box": [
-        0,
-        0,
-        881,
-        775
+        3070,
+        652,
+        3954,
+        1704
       ],
-      "height": 880,
-      "max_ink_dimension": 1300,
+      "threshold": 179,
+      "rotation": 90,
+      "erase": [
+        [
+          1020,
+          376,
+          1051,
+          624
+        ]
+      ],
+      "blur": 0.22,
+      "component_min_area": 5,
+      "alphamax": 0.93,
+      "tolerance": 0.24,
+      "fill_holes": 0,
+      "advance_width": 1094,
+      "height": 879.0901699437495,
       "y_min": 10,
-      "center_vertical": true,
       "bearings": [
-        40,
+        41,
         40
       ],
-      "blur": 0.45,
-      "threshold": 174,
-      "frame_threshold": 208,
-      "component_min_area": 3,
-      "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.28,
+      "notes": "The same offset racks stand below the upper cases. The engraved shadow, lettering at the foot and guides inside the frame read clearly in this impression.",
+      "frame_threshold": 181,
       "multitone": {
         "thresholds": {
-          "primary": 96,
-          "secondary": 148,
-          "tertiary": 208
+          "primary": 76,
+          "secondary": 133,
+          "tertiary": 181
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/crops/boston-1889-p13-equipment-01.png"
+      "monochrome_adaptive_threshold": {
+        "radius": 4.6,
+        "minimum": 113,
+        "maximum": 179,
+        "offset": 7
+      },
+      "post_trace_transform": [
+        0.9689166264914951,
+        0.0038895010299367762,
+        -0.0038895010299367762,
+        0.9689166264914951,
+        3.002333941374218,
+        10.56261958508037
+      ]
     },
     "": {
       "box": [
@@ -1339,36 +1391,52 @@
       "file": "reference/crops/boston-1889-p13-equipment-02.png"
     },
     "": {
+      "file": "reference/crops/boston-1889-p13-equipment-03.png",
       "box": [
         0,
         0,
         805,
         746
       ],
-      "height": 880,
-      "max_ink_dimension": 1300,
-      "y_min": 10,
-      "center_vertical": true,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.45,
-      "threshold": 158,
-      "frame_threshold": 208,
-      "component_min_area": 3,
+      "threshold": 145,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.28,
+      "component_min_area": 4,
+      "alphamax": 0.91,
+      "tolerance": 0.23,
       "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.28,
+      "advance_width": 1015,
+      "height": 878,
+      "y_min": 11,
+      "bearings": [
+        41.58578643762691,
+        41
+      ],
+      "notes": "The double slope and projecting racks identify the same stand. The Boston impression retains the credit under the right leg. Local contrast separates the small brackets and the front upright.",
+      "frame_threshold": 214,
       "multitone": {
         "thresholds": {
-          "primary": 96,
-          "secondary": 148,
-          "tertiary": 208
+          "primary": 87,
+          "secondary": 155,
+          "tertiary": 214
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/crops/boston-1889-p13-equipment-03.png"
+      "monochrome_adaptive_threshold": {
+        "radius": 5,
+        "minimum": 66,
+        "maximum": 222,
+        "offset": 8
+      },
+      "post_trace_transform": [
+        0.999715343011671,
+        0,
+        0,
+        0.999715343011671,
+        -0.017486092259957786,
+        0.2530600626245132
+      ]
     },
     "": {
       "box": [
@@ -1628,36 +1696,65 @@
       "file": "reference/crops/boston-1889-p14-equipment-02.png"
     },
     "": {
+      "file": "reference/palmer-rey-1887-n0313.jp2",
       "box": [
-        0,
-        0,
-        958,
-        958
+        1908,
+        1816,
+        3060,
+        2932
       ],
-      "height": 880,
-      "max_ink_dimension": 1300,
-      "y_min": 10,
-      "center_vertical": true,
-      "bearings": [
-        40,
-        40
+      "threshold": 179,
+      "rotation": 270,
+      "erase": [
+        [
+          744,
+          0,
+          1115,
+          24
+        ],
+        [
+          1021,
+          403,
+          1040,
+          423
+        ]
       ],
-      "blur": 0.45,
-      "threshold": 158,
-      "frame_threshold": 208,
-      "component_min_area": 3,
+      "blur": 0.22,
+      "component_min_area": 5,
+      "alphamax": 0.93,
+      "tolerance": 0.24,
       "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.28,
+      "advance_width": 955,
+      "height": 878,
+      "y_min": 11,
+      "bearings": [
+        41,
+        40.63932022500205
+      ],
+      "notes": "The bracket and the two small drawers beneath the lifted case match. The larger impression shows the dark drawer pulls individually.",
+      "frame_threshold": 181,
       "multitone": {
         "thresholds": {
-          "primary": 68,
-          "secondary": 148,
-          "tertiary": 208
+          "primary": 76,
+          "secondary": 133,
+          "tertiary": 181
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/crops/boston-1889-p14-equipment-03.png"
+      "monochrome_adaptive_threshold": {
+        "radius": 4.6,
+        "minimum": 113,
+        "maximum": 179,
+        "offset": 7
+      },
+      "post_trace_transform": [
+        1.000849780639332,
+        0.0031442721767925693,
+        -0.0031442721767925693,
+        1.000849780639332,
+        8.05490525843777,
+        -1.2056902621314975
+      ]
     },
     "": {
       "box": [
@@ -1692,36 +1789,59 @@
       "file": "reference/crops/boston-1889-p14-equipment-04.png"
     },
     "": {
+      "file": "reference/palmer-rey-1887-n0313.jp2",
       "box": [
-        0,
-        0,
-        819,
-        871
+        1912,
+        852,
+        2840,
+        1768
       ],
-      "height": 880,
-      "max_ink_dimension": 1300,
-      "y_min": 10,
-      "center_vertical": true,
-      "bearings": [
-        40,
-        40
+      "threshold": 179,
+      "rotation": 270,
+      "erase": [
+        [
+          0,
+          0,
+          915,
+          24
+        ]
       ],
-      "blur": 0.45,
-      "threshold": 174,
-      "frame_threshold": 208,
-      "component_min_area": 3,
+      "blur": 0.22,
+      "component_min_area": 5,
+      "alphamax": 0.93,
+      "tolerance": 0.24,
       "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.28,
+      "advance_width": 918,
+      "height": 879,
+      "y_min": 10,
+      "bearings": [
+        40.25,
+        40.7783501363906
+      ],
+      "notes": "The open cases and double bank of drawers match the Eagle Cabinet. The stronger printing recovers the drawer fronts on the left and the grain on the side panel.",
+      "frame_threshold": 181,
       "multitone": {
         "thresholds": {
-          "primary": 69,
-          "secondary": 148,
-          "tertiary": 208
+          "primary": 76,
+          "secondary": 133,
+          "tertiary": 181
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/crops/boston-1889-p14-equipment-05.png"
+      "monochrome_adaptive_threshold": {
+        "radius": 4.6,
+        "minimum": 113,
+        "maximum": 179,
+        "offset": 7
+      },
+      "post_trace_transform": [
+        0.9529963189719712,
+        0.0033265978194497465,
+        -0.0033265978194497465,
+        0.9529963189719712,
+        2.3539331926752993,
+        17.848170299253525
+      ]
     },
     "": {
       "box": [
@@ -2190,68 +2310,100 @@
       "file": "reference/crops/boston-1889-p17-equipment-03.png"
     },
     "": {
+      "file": "reference/palmer-rey-1887-n0341.jp2",
       "box": [
-        0,
-        0,
-        745,
-        229
+        2508,
+        956,
+        3020,
+        2800
       ],
-      "height": 880,
-      "max_ink_dimension": 1300,
-      "y_min": 10,
-      "center_vertical": true,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.45,
-      "threshold": 181,
-      "frame_threshold": 208,
-      "component_min_area": 3,
+      "threshold": 179,
+      "rotation": 270,
+      "erase": [],
+      "blur": 0.22,
+      "component_min_area": 5,
+      "alphamax": 0.93,
+      "tolerance": 0.24,
       "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.28,
+      "advance_width": 1380,
+      "height": 355,
+      "y_min": 273,
+      "bearings": [
+        41.34314575050762,
+        41.754535171181715
+      ],
+      "notes": "The notched strip and locking dog recur on the smaller Pica Standard Stick. The larger impression preserves the full scale of figures along its front edge.",
+      "frame_threshold": 181,
       "multitone": {
         "thresholds": {
-          "primary": 96,
-          "secondary": 148,
-          "tertiary": 208
+          "primary": 76,
+          "secondary": 133,
+          "tertiary": 181
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/crops/boston-1889-p17-equipment-04.png"
+      "monochrome_adaptive_threshold": {
+        "radius": 4.6,
+        "minimum": 113,
+        "maximum": 179,
+        "offset": 7
+      },
+      "post_trace_transform": [
+        0.959247277424786,
+        0,
+        0,
+        0.959247277424786,
+        1.054760098666634,
+        17.999383791099604
+      ]
     },
     "": {
+      "file": "reference/crops/boston-1889-p17-equipment-05.png",
       "box": [
         0,
         0,
         762,
         203
       ],
-      "height": 880,
-      "max_ink_dimension": 1300,
-      "y_min": 10,
-      "center_vertical": true,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.45,
-      "threshold": 181,
-      "frame_threshold": 208,
-      "component_min_area": 3,
+      "threshold": 145,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.28,
+      "component_min_area": 4,
+      "alphamax": 0.91,
+      "tolerance": 0.23,
       "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.28,
+      "advance_width": 1380,
+      "height": 313.5,
+      "y_min": 294,
+      "bearings": [
+        40.88974707078916,
+        41.909830056250485
+      ],
+      "notes": "The clamp, knee and stepped end identify the Grover stick. The Boston scan resolves the two arms of the lever. Local contrast recovers the fine bed lines and the lip.",
+      "frame_threshold": 214,
       "multitone": {
         "thresholds": {
-          "primary": 96,
-          "secondary": 148,
-          "tertiary": 208
+          "primary": 87,
+          "secondary": 155,
+          "tertiary": 214
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/crops/boston-1889-p17-equipment-05.png"
+      "monochrome_adaptive_threshold": {
+        "radius": 5,
+        "minimum": 66,
+        "maximum": 222,
+        "offset": 8
+      },
+      "post_trace_transform": [
+        1.0026456722954544,
+        0,
+        0,
+        1.0026456722954544,
+        2.7539053977268395,
+        -1.7804733271590294
+      ]
     },
     "": {
       "box": [
@@ -2286,36 +2438,52 @@
       "file": "reference/crops/boston-1889-p17-equipment-06.png"
     },
     "": {
+      "file": "reference/crops/boston-1889-p17-equipment-07.png",
       "box": [
         0,
         0,
         741,
         197
       ],
-      "height": 880,
-      "max_ink_dimension": 1300,
-      "y_min": 10,
-      "center_vertical": true,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.45,
-      "threshold": 181,
-      "frame_threshold": 208,
-      "component_min_area": 3,
+      "threshold": 145,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.28,
+      "component_min_area": 4,
+      "alphamax": 0.91,
+      "tolerance": 0.23,
       "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.28,
+      "advance_width": 1380,
+      "height": 328.5,
+      "y_min": 286,
+      "bearings": [
+        41,
+        41
+      ],
+      "notes": "A curved spring returns to the adjustable knee. Boston resolves individual lines on the bed of the Albion stick. A local threshold preserves the continuous outer contour and stop.",
+      "frame_threshold": 214,
       "multitone": {
         "thresholds": {
-          "primary": 96,
-          "secondary": 148,
-          "tertiary": 208
+          "primary": 87,
+          "secondary": 155,
+          "tertiary": 214
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/crops/boston-1889-p17-equipment-07.png"
+      "monochrome_adaptive_threshold": {
+        "radius": 5,
+        "minimum": 66,
+        "maximum": 222,
+        "offset": 8
+      },
+      "post_trace_transform": [
+        0.96759941089838,
+        0,
+        0,
+        0.96759941089838,
+        24.77945706014043,
+        8.298969072164937
+      ]
     },
     "": {
       "box": [
@@ -3915,36 +4083,52 @@
       "file": "reference/crops/boston-1889-p24-equipment-06.png"
     },
     "": {
+      "file": "reference/palmer-rey-1887-n0302.jp2",
       "box": [
-        0,
-        0,
-        821,
-        819
+        3058,
+        1668,
+        3978,
+        2632
       ],
-      "height": 880,
-      "max_ink_dimension": 1300,
-      "y_min": 10,
-      "center_vertical": true,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.45,
-      "threshold": 158,
-      "frame_threshold": 208,
-      "component_min_area": 3,
+      "threshold": 170,
+      "rotation": 90,
+      "erase": [],
+      "blur": 0.21,
+      "component_min_area": 5,
+      "alphamax": 0.93,
+      "tolerance": 0.24,
       "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.28,
+      "advance_width": 954,
+      "height": 879,
+      "y_min": 10,
+      "bearings": [
+        41.739870411273934,
+        43
+      ],
+      "notes": "The dark sleeve and the fine ground below the wheels are clearer. The hand and projecting sheet occupy the same positions.",
+      "frame_threshold": 166,
       "multitone": {
         "thresholds": {
-          "primary": 96,
-          "secondary": 148,
-          "tertiary": 208
+          "primary": 70,
+          "secondary": 119,
+          "tertiary": 166
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/crops/boston-1889-p24-equipment-07.png"
+      "monochrome_adaptive_threshold": {
+        "radius": 4.6,
+        "minimum": 94,
+        "maximum": 170,
+        "offset": 8
+      },
+      "post_trace_transform": [
+        0.9551362692363251,
+        0,
+        0,
+        0.9551362692363251,
+        1.6241471033483208,
+        19.76255889119193
+      ]
     },
     "": {
       "box": [
@@ -5393,36 +5577,52 @@
       "file": "reference/crops/boston-1889-p31-equipment-02.png"
     },
     "": {
+      "file": "reference/palmer-rey-1887-n0302.jp2",
       "box": [
-        0,
-        0,
-        808,
-        253
+        2430,
+        616,
+        2778,
+        1572
       ],
-      "height": 880,
-      "max_ink_dimension": 1300,
-      "y_min": 10,
-      "center_vertical": true,
+      "threshold": 179,
+      "rotation": 90,
+      "erase": [],
+      "blur": 0.22,
+      "component_min_area": 5,
+      "alphamax": 0.93,
+      "tolerance": 0.24,
+      "fill_holes": 0,
+      "advance_width": 1380,
+      "height": 387.6568542494924,
+      "y_min": 256,
       "bearings": [
         40,
-        40
+        40.477457514062735
       ],
-      "blur": 0.45,
-      "threshold": 188,
-      "frame_threshold": 208,
-      "component_min_area": 3,
-      "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.28,
+      "notes": "The ten round windows, projecting lever and brass nameplate match. The spring hangs free below the lever in the larger view.",
+      "frame_threshold": 181,
       "multitone": {
         "thresholds": {
-          "primary": 96,
-          "secondary": 148,
-          "tertiary": 208
+          "primary": 76,
+          "secondary": 133,
+          "tertiary": 181
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/crops/boston-1889-p31-equipment-03.png"
+      "monochrome_adaptive_threshold": {
+        "radius": 4.6,
+        "minimum": 113,
+        "maximum": 179,
+        "offset": 7
+      },
+      "post_trace_transform": [
+        1.0406897166777445,
+        0.011806757064626963,
+        -0.011806757064626963,
+        1.0406897166777445,
+        32.597475011229335,
+        -26.835218017011357
+      ]
     },
     "": {
       "box": [
@@ -5565,42 +5765,52 @@
       "file": "reference/crops/boston-1889-p33-equipment-02.png"
     },
     "": {
+      "file": "reference/cincinnati-1888-nypl-029-188.png",
       "box": [
         0,
         0,
-        1740,
-        1151
+        1436,
+        980
       ],
-      "height": 880,
-      "max_ink_dimension": 1300,
-      "y_min": 10,
-      "center_vertical": true,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.45,
-      "threshold": 158,
-      "frame_threshold": 208,
-      "component_min_area": 3,
+      "threshold": 145,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.26,
+      "component_min_area": 4,
+      "alphamax": 0.91,
+      "tolerance": 0.23,
       "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.28,
+      "advance_width": 1380,
+      "height": 857.15625,
+      "y_min": 21.421875,
+      "bearings": [
+        40.88466001718969,
+        41.62194508114203
+      ],
+      "notes": "The same spoked wheel, low open frame and sloping feed board appear on both presses. The Cincinnati picture shows hatching across the board and gear teeth beside the cylinder.",
+      "frame_threshold": 197,
       "multitone": {
         "thresholds": {
-          "primary": 88,
-          "secondary": 148,
-          "tertiary": 208
+          "primary": 76,
+          "secondary": 144,
+          "tertiary": 197
         },
         "separation": "native-mask-bands"
       },
       "monochrome_adaptive_threshold": {
-        "radius": 15,
-        "offset": 17,
-        "minimum": 118,
-        "maximum": 186
+        "radius": 4,
+        "minimum": 70,
+        "maximum": 198,
+        "offset": 7
       },
-      "file": "reference/crops/boston-1889-p34-equipment-01.png"
+      "post_trace_transform": [
+        1.0001823220536756,
+        0,
+        0,
+        1.0001823220536756,
+        21.88180077137565,
+        0.4180462368727831
+      ]
     },
     "": {
       "box": [
@@ -6088,42 +6298,143 @@
       "file": "reference/crops/boston-1889-p39-equipment-02.png"
     },
     "": {
+      "file": "reference/palmer-rey-1887-n0302.jp2",
       "box": [
-        0,
-        0,
-        908,
-        715
+        1490,
+        1620,
+        2314,
+        2668
       ],
-      "height": 880,
-      "max_ink_dimension": 1300,
-      "y_min": 10,
-      "center_vertical": true,
+      "threshold": 179,
+      "rotation": 90,
+      "erase": [
+        [
+          233,
+          123,
+          252,
+          143
+        ],
+        [
+          1004,
+          475,
+          1023,
+          495
+        ],
+        [
+          859,
+          487,
+          878,
+          507
+        ],
+        [
+          705,
+          519,
+          724,
+          539
+        ],
+        [
+          862,
+          595,
+          881,
+          615
+        ],
+        [
+          641,
+          649,
+          660,
+          669
+        ],
+        [
+          1020,
+          792,
+          1039,
+          812
+        ],
+        [
+          965,
+          84,
+          984,
+          104
+        ],
+        [
+          1028,
+          227,
+          1047,
+          247
+        ],
+        [
+          951,
+          406,
+          970,
+          426
+        ],
+        [
+          945,
+          569,
+          964,
+          589
+        ],
+        [
+          828,
+          632,
+          847,
+          652
+        ],
+        [
+          808,
+          651,
+          827,
+          671
+        ],
+        [
+          952,
+          733,
+          971,
+          753
+        ],
+        [
+          949,
+          758,
+          968,
+          778
+        ]
+      ],
+      "blur": 0.22,
+      "component_min_area": 5,
+      "alphamax": 0.93,
+      "tolerance": 0.24,
+      "fill_holes": 0,
+      "advance_width": 1158,
+      "height": 878.0,
+      "y_min": 11,
       "bearings": [
         40,
-        40
+        41.75
       ],
-      "blur": 0.45,
-      "threshold": 158,
-      "frame_threshold": 208,
-      "component_min_area": 3,
-      "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.28,
+      "notes": "The plate, hinges and Peerless lettering match. The stronger impression retains the shading along the plate and the roller.",
+      "frame_threshold": 181,
       "multitone": {
         "thresholds": {
-          "primary": 96,
-          "secondary": 148,
-          "tertiary": 208
+          "primary": 76,
+          "secondary": 133,
+          "tertiary": 181
         },
         "separation": "native-mask-bands"
       },
       "monochrome_adaptive_threshold": {
-        "radius": 15,
-        "offset": 17,
-        "minimum": 118,
-        "maximum": 186
+        "radius": 4.6,
+        "minimum": 113,
+        "maximum": 179,
+        "offset": 7
       },
-      "file": "reference/crops/boston-1889-p39-equipment-03.png"
+      "post_trace_transform": [
+        0.9828050843764109,
+        0,
+        0,
+        0.9828050843764109,
+        0.09055073726483442,
+        1.9944448187904413
+      ]
     },
     "": {
       "box": [
@@ -6158,36 +6469,52 @@
       "file": "reference/crops/boston-1889-p39-equipment-04.png"
     },
     "": {
+      "file": "reference/palmer-rey-1887-n0300.jp2",
       "box": [
-        0,
-        0,
-        788,
-        329
+        1530,
+        660,
+        1910,
+        1600
       ],
-      "height": 880,
-      "max_ink_dimension": 1300,
-      "y_min": 10,
-      "center_vertical": true,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.45,
-      "threshold": 174,
-      "frame_threshold": 208,
-      "component_min_area": 3,
+      "threshold": 179,
+      "rotation": 90,
+      "erase": [],
+      "blur": 0.22,
+      "component_min_area": 5,
+      "alphamax": 0.93,
+      "tolerance": 0.24,
       "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.28,
+      "advance_width": 1380,
+      "height": 526.5377538267962,
+      "y_min": 186.25,
+      "bearings": [
+        42.80384757729337,
+        41
+      ],
+      "notes": "This impression restores the fine shadows under the curled fingers and the W.S. initials below the hand.",
+      "frame_threshold": 181,
       "multitone": {
         "thresholds": {
-          "primary": 94,
-          "secondary": 148,
-          "tertiary": 208
+          "primary": 76,
+          "secondary": 133,
+          "tertiary": 181
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/crops/boston-1889-p40-equipment-01.png"
+      "monochrome_adaptive_threshold": {
+        "radius": 4.6,
+        "minimum": 113,
+        "maximum": 179,
+        "offset": 7
+      },
+      "post_trace_transform": [
+        1.0043107128070554,
+        0,
+        0,
+        1.0043107128070554,
+        7.468483723445388,
+        -2.1664180487917974
+      ]
     },
     "": {
       "box": [
@@ -6222,36 +6549,59 @@
       "file": "reference/crops/boston-1889-p40-equipment-02.png"
     },
     "": {
+      "file": "reference/palmer-rey-1887-n0334.jp2",
       "box": [
-        0,
-        0,
-        1151,
-        476
+        3214,
+        604,
+        3778,
+        1868
       ],
-      "height": 880,
-      "max_ink_dimension": 1300,
-      "y_min": 10,
-      "center_vertical": true,
-      "bearings": [
-        40,
-        40
+      "threshold": 179,
+      "rotation": 90,
+      "erase": [
+        [
+          1116,
+          470,
+          1135,
+          490
+        ]
       ],
-      "blur": 0.45,
-      "threshold": 158,
-      "frame_threshold": 208,
-      "component_min_area": 3,
+      "blur": 0.22,
+      "component_min_area": 5,
+      "alphamax": 0.93,
+      "tolerance": 0.24,
       "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.28,
+      "advance_width": 1380,
+      "height": 533.6568542494924,
+      "y_min": 183.34314575050763,
+      "bearings": [
+        40.78127283247419,
+        41.96982984692522
+      ],
+      "notes": "A sample card with an engraving of the machine’s name lies under the clamp. This stronger impression recovers the lettering and the guide.",
+      "frame_threshold": 181,
       "multitone": {
         "thresholds": {
-          "primary": 80,
-          "secondary": 148,
-          "tertiary": 208
+          "primary": 76,
+          "secondary": 133,
+          "tertiary": 181
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/crops/boston-1889-p40-equipment-03.png"
+      "monochrome_adaptive_threshold": {
+        "radius": 4.6,
+        "minimum": 113,
+        "maximum": 179,
+        "offset": 7
+      },
+      "post_trace_transform": [
+        1.0054768803570278,
+        0,
+        0,
+        1.0054768803570278,
+        20.861034203467398,
+        -2.670077115542597
+      ]
     },
     "": {
       "box": [
@@ -6414,36 +6764,52 @@
       "file": "reference/crops/boston-1889-p41-equipment-04.png"
     },
     "": {
+      "file": "reference/crops/boston-1889-p41-equipment-05.png",
       "box": [
         0,
         0,
         782,
         1035
       ],
-      "height": 880,
-      "max_ink_dimension": 1300,
-      "y_min": 10,
-      "center_vertical": true,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.45,
-      "threshold": 158,
-      "frame_threshold": 208,
-      "component_min_area": 3,
+      "threshold": 145,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.28,
+      "component_min_area": 4,
+      "alphamax": 0.91,
+      "tolerance": 0.23,
       "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.28,
+      "advance_width": 742,
+      "height": 879.0901699437495,
+      "y_min": 10,
+      "bearings": [
+        40.66096582397753,
+        42.625
+      ],
+      "notes": "The shape of the frame and the lettering on the bed confirm the Boss cutter. The Boston scan preserves the long handle tip. Local contrast recovers the foot and the rack.",
+      "frame_threshold": 214,
       "multitone": {
         "thresholds": {
-          "primary": 96,
-          "secondary": 148,
-          "tertiary": 208
+          "primary": 87,
+          "secondary": 155,
+          "tertiary": 214
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/crops/boston-1889-p41-equipment-05.png"
+      "monochrome_adaptive_threshold": {
+        "radius": 5,
+        "minimum": 66,
+        "maximum": 222,
+        "offset": 8
+      },
+      "post_trace_transform": [
+        0.9960307801833131,
+        0,
+        0,
+        0.9960307801833131,
+        -0.8346384688691728,
+        1.7129162856310245
+      ]
     },
     "": {
       "box": [
@@ -6644,36 +7010,59 @@
       "file": "reference/crops/boston-1889-p43-equipment-02.png"
     },
     "": {
+      "file": "reference/palmer-rey-1887-n0330.jp2",
       "box": [
-        0,
-        0,
-        742,
-        961
+        2834,
+        636,
+        3934,
+        1484
       ],
-      "height": 880,
-      "max_ink_dimension": 1300,
-      "y_min": 10,
-      "center_vertical": true,
-      "bearings": [
-        40,
-        40
+      "threshold": 179,
+      "rotation": 90,
+      "erase": [
+        [
+          844,
+          64,
+          847,
+          1076
+        ]
       ],
-      "blur": 0.45,
-      "threshold": 158,
-      "frame_threshold": 208,
-      "component_min_area": 3,
+      "blur": 0.22,
+      "component_min_area": 5,
+      "alphamax": 0.93,
+      "tolerance": 0.24,
       "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.28,
+      "advance_width": 743,
+      "height": 879,
+      "y_min": 11,
+      "bearings": [
+        43.745166004060955,
+        41.11456180001687
+      ],
+      "notes": "The larger impression preserves the lettering on the arch and brings out the lines in the bed and clamp.",
+      "frame_threshold": 181,
       "multitone": {
         "thresholds": {
-          "primary": 96,
-          "secondary": 148,
-          "tertiary": 208
+          "primary": 76,
+          "secondary": 133,
+          "tertiary": 181
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/crops/boston-1889-p43-equipment-03.png"
+      "monochrome_adaptive_threshold": {
+        "radius": 4.6,
+        "minimum": 113,
+        "maximum": 179,
+        "offset": 7
+      },
+      "post_trace_transform": [
+        0.9847035725623686,
+        0.011687245708680814,
+        -0.011687245708680814,
+        0.9847035725623686,
+        5.831503026244036,
+        1.2489707618456123
+      ]
     },
     "": {
       "box": [
@@ -6740,36 +7129,52 @@
       "file": "reference/crops/boston-1889-p44-equipment-01.png"
     },
     "": {
+      "file": "reference/cincinnati-1888-nypl-034-239.png",
       "box": [
         0,
         0,
-        791,
-        808
+        644,
+        676
       ],
-      "height": 880,
-      "max_ink_dimension": 1300,
-      "y_min": 10,
-      "center_vertical": true,
+      "threshold": 145,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.26,
+      "component_min_area": 4,
+      "alphamax": 0.91,
+      "tolerance": 0.23,
+      "fill_holes": 0,
+      "advance_width": 932,
+      "height": 878.5405183549043,
+      "y_min": 10.5,
       "bearings": [
-        40,
+        54.34314575050762,
         40
       ],
-      "blur": 0.45,
-      "threshold": 158,
-      "frame_threshold": 208,
-      "component_min_area": 3,
-      "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.28,
+      "notes": "The top screw and counterweight at the foot of the Sanborn cutter agree. Cincinnati preserves the lever, table surface and hatched sides.",
+      "frame_threshold": 197,
       "multitone": {
         "thresholds": {
-          "primary": 96,
-          "secondary": 148,
-          "tertiary": 208
+          "primary": 76,
+          "secondary": 144,
+          "tertiary": 197
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/crops/boston-1889-p44-equipment-02.png"
+      "monochrome_adaptive_threshold": {
+        "radius": 4,
+        "minimum": 70,
+        "maximum": 198,
+        "offset": 7
+      },
+      "post_trace_transform": [
+        0.9998475080111805,
+        0,
+        0,
+        0.9998475080111805,
+        0.1360228540269759,
+        0.03500308345451231
+      ]
     },
     "": {
       "box": [
@@ -6804,36 +7209,52 @@
       "file": "reference/crops/boston-1889-p44-equipment-03.png"
     },
     "": {
+      "file": "reference/cincinnati-1888-nypl-034-235.png",
       "box": [
         0,
         0,
-        798,
-        556
+        648,
+        456
       ],
-      "height": 880,
-      "max_ink_dimension": 1300,
-      "y_min": 10,
-      "center_vertical": true,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.45,
-      "threshold": 174,
-      "frame_threshold": 208,
-      "component_min_area": 3,
+      "threshold": 145,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.27,
+      "component_min_area": 4,
+      "alphamax": 0.91,
+      "tolerance": 0.23,
       "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.28,
+      "advance_width": 1360,
+      "height": 878.3938769133981,
+      "y_min": 11,
+      "bearings": [
+        42,
+        42
+      ],
+      "notes": "Boston loses the left side of the Clipper casting. The Cincinnati impression preserves the link, its hook and the full rim around the lettering.",
+      "frame_threshold": 203,
       "multitone": {
         "thresholds": {
-          "primary": 96,
-          "secondary": 148,
-          "tertiary": 208
+          "primary": 90,
+          "secondary": 152,
+          "tertiary": 203
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/crops/boston-1889-p44-equipment-04.png"
+      "monochrome_adaptive_threshold": {
+        "radius": 5,
+        "minimum": 88,
+        "maximum": 204,
+        "offset": 5
+      },
+      "post_trace_transform": [
+        1.000448606962868,
+        0,
+        0,
+        1.000448606962868,
+        2.1387621860379795,
+        -0.004934676591517473
+      ]
     },
     "": {
       "box": [
@@ -7028,68 +7449,107 @@
       "file": "reference/crops/boston-1889-p46-equipment-02.png"
     },
     "": {
+      "file": "reference/cincinnati-1888-nypl-035-253.png",
       "box": [
         0,
         0,
-        559,
-        642
+        448,
+        512
       ],
-      "height": 880,
-      "max_ink_dimension": 1300,
-      "y_min": 10,
-      "center_vertical": true,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.45,
-      "threshold": 158,
-      "frame_threshold": 208,
-      "component_min_area": 3,
+      "threshold": 145,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.27,
+      "component_min_area": 4,
+      "alphamax": 0.91,
+      "tolerance": 0.23,
       "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.28,
+      "advance_width": 824,
+      "height": 875.25,
+      "y_min": 13,
+      "bearings": [
+        41.47662318029714,
+        41.111111111111086
+      ],
+      "notes": "The closed padding box shows the shaded upper boards and the rounded edge of the table. The lighter floor lines are also distinct.",
+      "frame_threshold": 203,
       "multitone": {
         "thresholds": {
-          "primary": 83,
-          "secondary": 148,
-          "tertiary": 208
+          "primary": 90,
+          "secondary": 152,
+          "tertiary": 203
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/crops/boston-1889-p46-equipment-03.png"
+      "monochrome_adaptive_threshold": {
+        "radius": 5,
+        "minimum": 88,
+        "maximum": 204,
+        "offset": 5
+      },
+      "post_trace_transform": [
+        0.9787620669420354,
+        0,
+        0,
+        0.9787620669420354,
+        0.8579974022026704,
+        9.856493451987035
+      ]
     },
     "": {
+      "file": "reference/cincinnati-1888-nypl-035-254.png",
       "box": [
         0,
         0,
-        1021,
-        602
+        784,
+        504
       ],
-      "height": 880,
-      "max_ink_dimension": 1300,
-      "y_min": 10,
-      "center_vertical": true,
-      "bearings": [
-        40,
-        40
+      "threshold": 145,
+      "rotation": 0,
+      "erase": [
+        [
+          248,
+          0,
+          520,
+          42
+        ]
       ],
-      "blur": 0.45,
-      "threshold": 158,
-      "frame_threshold": 208,
-      "component_min_area": 3,
+      "blur": 0.27,
+      "component_min_area": 4,
+      "alphamax": 0.91,
+      "tolerance": 0.23,
       "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.28,
+      "advance_width": 1380,
+      "height": 794.0215168482005,
+      "y_min": 50.97848315179952,
+      "bearings": [
+        54.34314575050762,
+        42.5
+      ],
+      "notes": "With the box open, both folded wings and the wet face receiving the glue retain their hatching. Exclude the separate instruction above the illustration.",
+      "frame_threshold": 203,
       "multitone": {
         "thresholds": {
-          "primary": 96,
-          "secondary": 148,
-          "tertiary": 208
+          "primary": 90,
+          "secondary": 152,
+          "tertiary": 203
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/crops/boston-1889-p46-equipment-04.png"
+      "monochrome_adaptive_threshold": {
+        "radius": 5,
+        "minimum": 88,
+        "maximum": 204,
+        "offset": 5
+      },
+      "post_trace_transform": [
+        1.0000270993050384,
+        0,
+        0,
+        1.0000270993050384,
+        18.817437883363027,
+        -0.022898912757455037
+      ]
     },
     "": {
       "box": [
@@ -7194,36 +7654,59 @@
       "file": "reference/crops/boston-1889-p47-equipment-03.png"
     },
     "": {
+      "file": "reference/palmer-rey-1887-n0319.jp2",
       "box": [
-        0,
-        0,
-        1184,
-        526
+        1600,
+        1532,
+        2216,
+        2880
       ],
-      "height": 880,
-      "max_ink_dimension": 1300,
-      "y_min": 10,
-      "center_vertical": true,
-      "bearings": [
-        40,
-        40
+      "threshold": 179,
+      "rotation": 270,
+      "erase": [
+        [
+          961,
+          26,
+          980,
+          46
+        ]
       ],
-      "blur": 0.45,
-      "threshold": 158,
-      "frame_threshold": 208,
-      "component_min_area": 3,
+      "blur": 0.22,
+      "component_min_area": 5,
+      "alphamax": 0.93,
+      "tolerance": 0.24,
       "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.28,
+      "advance_width": 1380,
+      "height": 557.6568542494924,
+      "y_min": 171,
+      "bearings": [
+        42.745166004060955,
+        41.18861169915817
+      ],
+      "notes": "The small handle of the Piner Mustang stands open above the moving plate. The slightly larger impression separates the edges of the folded paper stacks and the ridges on the machine.",
+      "frame_threshold": 181,
       "multitone": {
         "thresholds": {
-          "primary": 90,
-          "secondary": 148,
-          "tertiary": 208
+          "primary": 76,
+          "secondary": 133,
+          "tertiary": 181
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/crops/boston-1889-p48-equipment-01.png"
+      "monochrome_adaptive_threshold": {
+        "radius": 4.6,
+        "minimum": 113,
+        "maximum": 179,
+        "offset": 7
+      },
+      "post_trace_transform": [
+        1.0025300666752073,
+        0,
+        0,
+        1.0025300666752073,
+        3.808939927353208,
+        -1.4351714681356498
+      ]
     }
   }
 }

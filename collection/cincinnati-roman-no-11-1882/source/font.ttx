@@ -68,40 +68,43 @@
     <GlyphID id="62" name="zero"/>
     <GlyphID id="63" name="comma"/>
     <GlyphID id="64" name="question"/>
-    <GlyphID id="65" name="space"/>
-    <GlyphID id="66" name="A.sc"/>
-    <GlyphID id="67" name="B.sc"/>
-    <GlyphID id="68" name="C.sc"/>
-    <GlyphID id="69" name="D.sc"/>
-    <GlyphID id="70" name="E.sc"/>
-    <GlyphID id="71" name="F.sc"/>
-    <GlyphID id="72" name="G.sc"/>
-    <GlyphID id="73" name="H.sc"/>
-    <GlyphID id="74" name="I.sc"/>
-    <GlyphID id="75" name="J.sc"/>
-    <GlyphID id="76" name="K.sc"/>
-    <GlyphID id="77" name="L.sc"/>
-    <GlyphID id="78" name="M.sc"/>
-    <GlyphID id="79" name="N.sc"/>
-    <GlyphID id="80" name="O.sc"/>
-    <GlyphID id="81" name="P.sc"/>
-    <GlyphID id="82" name="Q.sc"/>
-    <GlyphID id="83" name="R.sc"/>
-    <GlyphID id="84" name="S.sc"/>
-    <GlyphID id="85" name="T.sc"/>
-    <GlyphID id="86" name="U.sc"/>
-    <GlyphID id="87" name="V.sc"/>
-    <GlyphID id="88" name="W.sc"/>
-    <GlyphID id="89" name="X.sc"/>
-    <GlyphID id="90" name="Y.sc"/>
-    <GlyphID id="91" name="Z.sc"/>
+    <GlyphID id="65" name="adieresis"/>
+    <GlyphID id="66" name="odieresis"/>
+    <GlyphID id="67" name="udieresis"/>
+    <GlyphID id="68" name="space"/>
+    <GlyphID id="69" name="A.sc"/>
+    <GlyphID id="70" name="B.sc"/>
+    <GlyphID id="71" name="C.sc"/>
+    <GlyphID id="72" name="D.sc"/>
+    <GlyphID id="73" name="E.sc"/>
+    <GlyphID id="74" name="F.sc"/>
+    <GlyphID id="75" name="G.sc"/>
+    <GlyphID id="76" name="H.sc"/>
+    <GlyphID id="77" name="I.sc"/>
+    <GlyphID id="78" name="J.sc"/>
+    <GlyphID id="79" name="K.sc"/>
+    <GlyphID id="80" name="L.sc"/>
+    <GlyphID id="81" name="M.sc"/>
+    <GlyphID id="82" name="N.sc"/>
+    <GlyphID id="83" name="O.sc"/>
+    <GlyphID id="84" name="P.sc"/>
+    <GlyphID id="85" name="Q.sc"/>
+    <GlyphID id="86" name="R.sc"/>
+    <GlyphID id="87" name="S.sc"/>
+    <GlyphID id="88" name="T.sc"/>
+    <GlyphID id="89" name="U.sc"/>
+    <GlyphID id="90" name="V.sc"/>
+    <GlyphID id="91" name="W.sc"/>
+    <GlyphID id="92" name="X.sc"/>
+    <GlyphID id="93" name="Y.sc"/>
+    <GlyphID id="94" name="Z.sc"/>
   </GlyphOrder>
 
   <head>
     <!-- Most of this table will be recalculated by the compiler -->
     <tableVersion value="1.0"/>
-    <fontRevision value="1.0"/>
-    <checkSumAdjustment value="0xfc8786d6"/>
+    <fontRevision value="1.001"/>
+    <checkSumAdjustment value="0x7538707"/>
     <magicNumber value="0x5f0f3cf5"/>
     <flags value="00000000 00000011"/>
     <unitsPerEm value="1000"/>
@@ -110,7 +113,7 @@
     <xMin value="29"/>
     <yMin value="-212"/>
     <xMax value="969"/>
-    <yMax value="716"/>
+    <yMax value="717"/>
     <macStyle value="00000000 00000000"/>
     <lowestRecPPEM value="3"/>
     <fontDirectionHint value="2"/>
@@ -135,19 +138,19 @@
     <reserved2 value="0"/>
     <reserved3 value="0"/>
     <metricDataFormat value="0"/>
-    <numberOfHMetrics value="92"/>
+    <numberOfHMetrics value="95"/>
   </hhea>
 
   <maxp>
     <tableVersion value="0x5000"/>
-    <numGlyphs value="92"/>
+    <numGlyphs value="95"/>
   </maxp>
 
   <OS_2>
     <!-- The fields 'usFirstCharIndex' and 'usLastCharIndex'
          will be recalculated by the compiler -->
     <version value="3"/>
-    <xAvgCharWidth value="555"/>
+    <xAvgCharWidth value="554"/>
     <usWeightClass value="400"/>
     <usWidthClass value="5"/>
     <fsType value="00000000 00000000"/>
@@ -174,14 +177,14 @@
       <bMidline value="0"/>
       <bXHeight value="0"/>
     </panose>
-    <ulUnicodeRange1 value="00000000 00000000 00000000 00000001"/>
+    <ulUnicodeRange1 value="00000000 00000000 00000000 00000011"/>
     <ulUnicodeRange2 value="00000000 00000000 00000000 00000000"/>
     <ulUnicodeRange3 value="00000000 00000000 00000000 00000000"/>
     <ulUnicodeRange4 value="00000000 00000000 00000000 00000000"/>
     <achVendID value="????"/>
     <fsSelection value="00000000 00000000"/>
     <usFirstCharIndex value="32"/>
-    <usLastCharIndex value="122"/>
+    <usLastCharIndex value="252"/>
     <sTypoAscender value="900"/>
     <sTypoDescender value="-285"/>
     <sTypoLineGap value="90"/>
@@ -207,13 +210,13 @@
       Regular
     </namerecord>
     <namerecord nameID="3" platformID="3" platEncID="1" langID="0x409">
-      CincinnatiRomanNo111882-Regular;1.000
+      CincinnatiRomanNo111882-Regular;1.001
     </namerecord>
     <namerecord nameID="4" platformID="3" platEncID="1" langID="0x409">
       Cincinnati Roman No. 11 1882 Regular
     </namerecord>
     <namerecord nameID="5" platformID="3" platEncID="1" langID="0x409">
-      Version 1.000
+      Version 1.001
     </namerecord>
     <namerecord nameID="6" platformID="3" platEncID="1" langID="0x409">
       CincinnatiRomanNo111882-Regular
@@ -461,6 +464,9 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       <map code="0x78" name="x"/><!-- LATIN SMALL LETTER X -->
       <map code="0x79" name="y"/><!-- LATIN SMALL LETTER Y -->
       <map code="0x7a" name="z"/><!-- LATIN SMALL LETTER Z -->
+      <map code="0xe4" name="adieresis"/><!-- LATIN SMALL LETTER A WITH DIAERESIS -->
+      <map code="0xf6" name="odieresis"/><!-- LATIN SMALL LETTER O WITH DIAERESIS -->
+      <map code="0xfc" name="udieresis"/><!-- LATIN SMALL LETTER U WITH DIAERESIS -->
     </cmap_format_4>
     <cmap_format_4 platformID="3" platEncID="1" language="0">
       <map code="0x20" name="space"/><!-- SPACE -->
@@ -528,6 +534,9 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       <map code="0x78" name="x"/><!-- LATIN SMALL LETTER X -->
       <map code="0x79" name="y"/><!-- LATIN SMALL LETTER Y -->
       <map code="0x7a" name="z"/><!-- LATIN SMALL LETTER Z -->
+      <map code="0xe4" name="adieresis"/><!-- LATIN SMALL LETTER A WITH DIAERESIS -->
+      <map code="0xf6" name="odieresis"/><!-- LATIN SMALL LETTER O WITH DIAERESIS -->
+      <map code="0xfc" name="udieresis"/><!-- LATIN SMALL LETTER U WITH DIAERESIS -->
     </cmap_format_4>
   </cmap>
 
@@ -547,7 +556,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <major value="1"/>
     <minor value="0"/>
     <CFFFont name="CincinnatiRomanNo111882-Regular">
-      <version value="1.000"/>
+      <version value="1.001"/>
       <Notice value="Copyright (c) 2026 Harold Lehmann. Historical design: Uncredited in the original foundry catalogue."/>
       <Copyright value="Copyright (c) 2026 Harold Lehmann"/>
       <FullName value="Cincinnati Roman No. 11 1882 Regular"/>
@@ -560,7 +569,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       <PaintType value="0"/>
       <CharstringType value="2"/>
       <FontMatrix value="0.001 0 0 0.001 0 0"/>
-      <FontBBox value="29 -212 969 716"/>
+      <FontBBox value="29 -212 969 717"/>
       <StrokeWidth value="0"/>
       <!-- charset is dumped separately as the 'GlyphOrder' element -->
       <Encoding name="StandardEncoding"/>
@@ -1348,6 +1357,28 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
           52 22 9 -1 -29 vvcurveto
           endchar
         </CharString>
+        <CharString name="adieresis">
+          514 166 478 rmoveto
+          -126 -32 -32 -128 108 -40 rrcurveto
+          42 -15 -54 -27 rlineto
+          -136 -71 67 -201 148 42 30 8 34 20 11 15 19 27 3 0 19 -33 27 -49 79 0 47 49 35 38 8 52 -26 41 -16 25 -3 -5 -25 -82 rrcurveto
+          -12 -4 -10 -10 -10 hhcurveto
+          -11 -2 40 74 7 hvcurveto
+          21 224 -79 94 -171 -44 rrcurveto
+          111 -98 rmoveto
+          10 -35 -7 -17 -37 -32 -64 -53 -5 3 -1 96 rrcurveto
+          84 47 vlineto
+          37 12 -10 -36 8 hvcurveto
+          -10 -181 rmoveto
+          -44 -49 -82 -27 -57 12 111 23 60 vhcurveto
+          52 22 9 -1 -29 vvcurveto
+          -160 494 rmoveto
+          -29 -32 1 -41 29 -26 68 -63 91 89 -56 74 -22 29 -54 0 -28 -30 rrcurveto
+          197 -5 rmoveto
+          -61 -44 25 -56 71 hhcurveto
+          50 23 21 45 72 -87 34 -38 -55 hvcurveto
+          endchar
+        </CharString>
         <CharString name="b">
           536 58 692 rmoveto
           -39 -8 2 -38 41 -11 34 -8 8 -138 -10 -343 rrcurveto
@@ -1602,6 +1633,21 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
           158 84 73 74 -94 vhcurveto
           endchar
         </CharString>
+        <CharString name="odieresis">
+          485 127 425 rmoveto
+          -122 -88 -8 -171 114 -110 100 -95 167 45 58 137 84 203 -221 200 -172 -121 rrcurveto
+          185 -58 rmoveto
+          29 -37 -3 -183 -32 -49 rrcurveto
+          -65 -98 -87 76 154 vvcurveto
+          158 84 73 74 -94 vhcurveto
+          -218 325 rmoveto
+          -62 -32 25 -51 64 hhcurveto
+          66 24 52 57 -42 hvcurveto
+          -25 35 -61 3 -19 -34 rrcurveto
+          195 -4 rmoveto
+          -27 -38 2 -29 33 -22 64 -45 50 30 -7 78 -3 45 -3 3 -44 3 -35 3 -15 -5 -15 -23 rrcurveto
+          endchar
+        </CharString>
         <CharString name="one">
           456 230 646 rmoveto
           -30 -20 -56 -17 -40 -1 -91 -2 -10 -47 89 -9 32 -3 34 -8 8 -9 19 -18 12 -237 -12 -111 rrcurveto
@@ -1752,6 +1798,22 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
           -44 17 -113 -13 -23 vvcurveto
           -7 18 -15 24 -8 vhcurveto
           69 -27 -22 -246 -76 -48 -52 -31 -17 43 -2 173 -1 205 -12 15 -114 -30 rrcurveto
+          endchar
+        </CharString>
+        <CharString name="udieresis">
+          520 58 460 rmoveto
+          -35 -8 -1 -18 26 -50 rrcurveto
+          10 -19 8 -75 -1 -71 -2 -94 7 -45 16 -16 13 -13 17 -22 8 -13 10 -20 20 0 74 13 53 10 56 2 22 -8 89 -34 84 53 -66 50 -18 13 -6 45 -2 130 rrcurveto
+          -2 171 -38 14 rlineto
+          -44 17 -113 -13 -23 vvcurveto
+          -7 18 -15 24 -8 vhcurveto
+          69 -27 -22 -246 -76 -48 -52 -31 -17 43 -2 173 -1 205 -12 15 -114 -30 rrcurveto
+          49 248 rmoveto
+          -19 -32 -1 -51 19 -17 18 -18 51 1 33 18 19 11 -11 72 -22 13 -27 14 -53 1 -7 -12 rrcurveto
+          200 -11 rmoveto
+          -26 -29 -1 -62 25 -9 rrcurveto
+          57 -22 66 26 45 vvcurveto
+          55 -84 35 -37 -39 vhcurveto
           endchar
         </CharString>
         <CharString name="v">
@@ -2006,6 +2068,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <mtx name="Z" width="589" lsb="30"/>
     <mtx name="Z.sc" width="432" lsb="30"/>
     <mtx name="a" width="514" lsb="30"/>
+    <mtx name="adieresis" width="514" lsb="30"/>
     <mtx name="b" width="536" lsb="30"/>
     <mtx name="c" width="469" lsb="30"/>
     <mtx name="comma" width="239" lsb="38"/>
@@ -2025,6 +2088,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <mtx name="n" width="582" lsb="30"/>
     <mtx name="nine" width="471" lsb="30"/>
     <mtx name="o" width="485" lsb="30"/>
+    <mtx name="odieresis" width="485" lsb="30"/>
     <mtx name="one" width="456" lsb="30"/>
     <mtx name="p" width="568" lsb="30"/>
     <mtx name="q" width="537" lsb="30"/>
@@ -2038,6 +2102,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <mtx name="three" width="488" lsb="30"/>
     <mtx name="two" width="488" lsb="30"/>
     <mtx name="u" width="520" lsb="30"/>
+    <mtx name="udieresis" width="520" lsb="30"/>
     <mtx name="v" width="571" lsb="30"/>
     <mtx name="w" width="758" lsb="30"/>
     <mtx name="x" width="572" lsb="30"/>

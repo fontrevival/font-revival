@@ -15,8 +15,7 @@ are excluded; punctuation comes from explicit MIT project drawings.
 Lowercase input aliases the capitals; the consulted page supplies capitals only.
 
 `companions.json` separates inferred letters and figures from observed crops.
-Each companion records its construction. K is reconstructed from its tiny
-impression; the observed larger I establishes the stem and terminal weight. Explicit font-unit paths are sufficient
+Each companion records its construction. Explicit font-unit paths are sufficient
 to repeat preparation without working notebooks. Spacing is new digital work.
 The year in the name dates the specimen rather than a claimed first issue.
 
@@ -46,3 +45,19 @@ Digital advances are retained except where the source-proportioned outline
 needs additional sidebearings, as recorded per glyph. Compare the retained
 source crops with `../specimens/source-review.pdf` and the revision with
 `../specimens/specimen-restoration-review.pdf`.
+
+## Cincinnati Type Foundry, 1888
+
+Fit the capital K to REMARKABLE on printed page 112. The curved upper arm ends above the cap line with a blunt vertical edge.
+
+Cincinnati Type Foundry, Double Great Primer Facade, printed page 112, REMARKABLE. The 125 by 273 pixel impression is fitted to a width of 311 units with the earlier advance. The upright is centred near 80 units. The top arm climbs in a curve to a blunt end above the cap line. The stem is reduced from about 48 units to 41 to agree with I and H. The lower leg follows the printed diagonal through 213 at a height of 227.
+
+The original binary image, caption and body labels are identified in
+`reference/cincinnati-1888.json`. The crop recipe in `tracing.json`
+retains the observed silhouette. The final contours follow the measured
+centre lines, terminal directions and extent of the print. They have
+been redrawn at the weight of the larger display letters in the master.
+The source proof labels these measured drawings as redrawn. The same
+paths appear in `companions.json` for preparation and in `glyphs/` for
+the regular build. The advances and character assignments are unchanged.
+The paired words are in `specimens/cincinnati-1888-review.pdf`.

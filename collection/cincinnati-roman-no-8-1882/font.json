@@ -3,20 +3,20 @@
   "id": "cincinnati-roman-no-8-1882",
   "name": "Cincinnati Roman No. 8 1882",
   "style": "Regular",
-  "version": "1.000",
+  "version": "1.001",
   "postscript_name": "CincinnatiRomanNo81882-Regular",
   "year": 1882,
   "designer": "Uncredited in the original foundry catalogue",
   "foundry": "Cincinnati Type Foundry",
   "description": "A named Cincinnati book Roman with original small capitals and lining figures.",
-  "observed": "Pica No. 8 supplies the lowercase alphabet on printed p. 2. The complete uppercase, small-cap and figure rows are printed at exactly the same body on p. 14. The Roman text on those two pages supplies the observed punctuation.",
-  "reconstructed": "Digital spacing and alignment across the original proof lines. Narrow contacts between abutting letters were separated at the original impressions.",
+  "observed": "Pica No. 8 supplies the lowercase alphabet on printed p. 2. The complete uppercase, small-cap and figure rows are printed at exactly the same body on p. 14. The Roman text on those two pages supplies the observed punctuation. The separate Long Primer No. 8 table headed With German Accents on printed page 95 in the Cincinnati Type Foundry specimen of 1888 supplies ä, ö and ü.",
+  "reconstructed": "Digital spacing and alignment across the original proof lines. Narrow contacts between abutting letters were separated at the original impressions. The 1888 image loses the fine joins in the lowercase bases. Each printed pair of dots is aligned over the complete corresponding letter from the earlier setting.",
   "license": "MIT OR OFL-1.1",
   "copyright": "Copyright (c) 2026 Harold Lehmann",
   "sample_text": "Cincinnati Roman",
   "character_style": "mixed-case",
-  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,?!",
-  "character_set_notes": "A–Z, a–z, ten lining figures and four observed punctuation marks. OpenType features use the independently printed small capitals.",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,?!äöü",
+  "character_set_notes": "A–Z, a–z, ten lining figures and four observed punctuation marks. OpenType features use the independently printed small capitals. The lowercase ä, ö and ü are precomposed. The small capitals retain their original coverage.",
   "sources": [
     {
       "title": "Cincinnati Type Foundry, Fifteenth Book of Specimens (1882), printed p. 2, Pica No. 8",
@@ -45,6 +45,23 @@
       "url": "https://archive.org/details/fifteenthbookofs00cincrich/page/n44/mode/1up",
       "rights_url": "https://archive.org/metadata/fifteenthbookofs00cincrich",
       "rights": "Original 1882 Cincinnati publication, public domain by age. Bancroft Library copy and unaltered Internet Archive JP2."
+    },
+    {
+      "title": "The Seventeenth Book of Specimens from the Cincinnati Type Foundry, 1888. New York Public Library copy, HathiTrust page 133, printed page 95.",
+      "url": "https://hdl.handle.net/2027/nyp.33433006348324?urlappend=%3Bseq=133",
+      "file": "reference/cincinnati-1888-hathi-133.png",
+      "rights": "Original United States printing published in Cincinnati in 1888. The printing is in the public domain.",
+      "rights_url": "https://hdl.handle.net/2027/nyp.33433006348324",
+      "sha256": "41c54ffed8220eae53ca13172ccb7c3f5992134fa063e59a19e0388435cf8eb7",
+      "pixels": [
+        4026,
+        6436
+      ],
+      "pdf_page": 133,
+      "hathi_page": 133,
+      "image_object": 1856,
+      "source_pdf_sha256": "59acbb7032ddc8e0a7dcba0326b1de7ab62c664008ab57a499d17cd200161bb5",
+      "printed_page": 95
     }
   ],
   "revival": {

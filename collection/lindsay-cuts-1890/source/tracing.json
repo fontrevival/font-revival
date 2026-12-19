@@ -927,43 +927,52 @@
       }
     },
     "": {
-      "blur": 0.35,
-      "fill_holes": 0,
-      "component_min_area": 2,
-      "tolerance": 0.15,
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
-      ],
+      "file": "reference/palmer-rey-1887-n0185.jp2",
       "box": [
-        1132,
-        2049,
-        1270,
-        2160
+        3721,
+        2453,
+        3843,
+        2585
       ],
+      "threshold": 186,
       "rotation": 270,
-      "threshold": 124,
-      "monochrome_adaptive_threshold": {
-        "radius": 7,
-        "offset": 6,
-        "minimum": 110,
-        "maximum": 227
-      },
-      "file": "reference/lindsay-leaf-207.jp2",
-      "notes": "The engraved outlines and internal details differ from the closest existing designs.",
-      "frame_threshold": 218,
+      "erase": [],
+      "blur": 0.2,
+      "component_min_area": 3,
+      "alphamax": 0.94,
+      "tolerance": 0.17,
+      "fill_holes": 0,
+      "advance_width": 1928,
+      "height": 1738,
+      "y_min": 33,
+      "bearings": [
+        79.60627308408486,
+        63.24938795913795
+      ],
+      "notes": "The tips and sides of all ten fingers are intact. The curved line across the palm and the three seams on the back of the other glove are distinct.",
+      "frame_threshold": 186,
       "multitone": {
-        "separation": "native-mask-bands",
         "thresholds": {
-          "primary": 154,
-          "secondary": 191,
-          "tertiary": 218
-        }
-      }
+          "primary": 103,
+          "secondary": 151,
+          "tertiary": 186
+        },
+        "separation": "native-mask-bands"
+      },
+      "monochrome_adaptive_threshold": {
+        "radius": 3.2,
+        "minimum": 96,
+        "maximum": 186,
+        "offset": 4
+      },
+      "post_trace_transform": [
+        0.9982632959355667,
+        0,
+        0,
+        0.9982632959355667,
+        -14.979174205810068,
+        -3.549592325550975
+      ]
     },
     "": {
       "blur": 0.35,
@@ -1348,43 +1357,52 @@
       "center": false
     },
     "": {
-      "blur": 0.35,
-      "fill_holes": 0,
-      "component_min_area": 2,
-      "tolerance": 0.15,
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
-      ],
+      "file": "reference/palmer-rey-1887-n0186.jp2",
       "box": [
-        1349,
-        1738,
-        1504,
-        1887
+        3163,
+        829,
+        3297,
+        997
       ],
-      "rotation": 270,
-      "threshold": 124,
-      "monochrome_adaptive_threshold": {
-        "radius": 7,
-        "offset": 6,
-        "minimum": 110,
-        "maximum": 227
-      },
-      "file": "reference/lindsay-leaf-207.jp2",
-      "notes": "The engraved outlines and internal details differ from the closest existing designs.",
-      "frame_threshold": 218,
+      "threshold": 185,
+      "rotation": 90,
+      "erase": [],
+      "blur": 0.22,
+      "component_min_area": 3,
+      "alphamax": 0.94,
+      "tolerance": 0.17,
+      "fill_holes": 0,
+      "advance_width": 1928,
+      "height": 1420,
+      "y_min": 189,
+      "bearings": [
+        65,
+        71.25085284555644
+      ],
+      "notes": "The ruled top, mouldings of the central support and the ruled shadow under both feet can be followed across the table.",
+      "frame_threshold": 185,
       "multitone": {
-        "separation": "native-mask-bands",
         "thresholds": {
-          "primary": 135,
-          "secondary": 181,
-          "tertiary": 218
-        }
-      }
+          "primary": 106,
+          "secondary": 149,
+          "tertiary": 185
+        },
+        "separation": "native-mask-bands"
+      },
+      "monochrome_adaptive_threshold": {
+        "radius": 3,
+        "minimum": 102,
+        "maximum": 185,
+        "offset": 3
+      },
+      "post_trace_transform": [
+        0.9777683151380123,
+        -0.005860286320758648,
+        0.005860286320758648,
+        0.9777683151380123,
+        -1.6727744981759542,
+        31.371121024920626
+      ]
     },
     "": {
       "blur": 0.35,
@@ -1721,79 +1739,107 @@
       }
     },
     "": {
-      "blur": 0.35,
-      "fill_holes": 0,
-      "component_min_area": 2,
-      "tolerance": 0.15,
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
-      "bearings": [
-        64,
-        64
-      ],
+      "file": "reference/palmer-rey-1887-n0185.jp2",
       "box": [
-        2242,
-        2389,
-        2375,
-        2679
+        4105,
+        2045,
+        4228,
+        2378
       ],
+      "threshold": 182,
       "rotation": 270,
-      "threshold": 124,
-      "monochrome_adaptive_threshold": {
-        "radius": 7,
-        "offset": 6,
-        "minimum": 110,
-        "maximum": 227
-      },
-      "file": "reference/lindsay-leaf-207.jp2",
-      "notes": "The engraved outlines and internal details differ from the closest existing designs.",
-      "frame_threshold": 209,
-      "multitone": {
-        "separation": "native-mask-bands",
-        "thresholds": {
-          "primary": 149,
-          "secondary": 184,
-          "tertiary": 209
-        }
-      }
-    },
-    "": {
-      "box": [
-        0,
-        0,
-        250,
-        135
+      "erase": [
+        [
+          63,
+          19,
+          72,
+          24
+        ]
       ],
-      "rotation": 0,
-      "erase": [],
-      "height": 898.3004613460816,
-      "y_min": 455.0692725251842,
-      "center_vertical": false,
-      "bearings": [
-        70.23725965748739,
-        0
-      ],
-      "blur": 0.24,
-      "threshold": 175,
-      "component_min_area": 4,
+      "blur": 0.16,
+      "component_min_area": 3,
+      "alphamax": 0.94,
+      "tolerance": 0.17,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 198,
+      "advance_width": 1928,
+      "height": 593.5229518,
+      "y_min": 603.2952300181818,
+      "bearings": [
+        70,
+        70
+      ],
+      "notes": "The strokes of the wooden body lie between the two long straight edges. The outline of the handle and the projecting blade show above it.",
+      "frame_threshold": 182,
       "multitone": {
         "thresholds": {
-          "primary": 97,
-          "secondary": 151,
-          "tertiary": 198
+          "primary": 111,
+          "secondary": 154,
+          "tertiary": 182
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/newspaper-766-190.png",
+      "monochrome_adaptive_threshold": {
+        "radius": 2.1,
+        "minimum": 89,
+        "maximum": 182,
+        "offset": 5
+      },
+      "post_trace_transform": [
+        1.0074802463815746,
+        -0.002591864348083323,
+        0.002591864348083323,
+        1.0074802463815746,
+        -7.765138842422289,
+        -7.714603488915941
+      ]
+    },
+    "": {
+      "file": "reference/palmer-rey-1887-n0186.jp2",
+      "box": [
+        1478,
+        982,
+        1613,
+        1231
+      ],
+      "threshold": 176,
+      "rotation": 90,
+      "erase": [],
+      "blur": 0.17,
+      "component_min_area": 2,
+      "alphamax": 0.94,
+      "tolerance": 0.17,
+      "fill_holes": 0,
       "advance_width": 1928,
-      "ink_width": 1795.4050954908735,
-      "center": false
+      "height": 898.0901699437495,
+      "y_min": 454,
+      "bearings": [
+        70.7659134572853,
+        74.23440469368484
+      ],
+      "notes": "The light strokes across the horn, the shoulder of the anvil and the ground under the foot are continuous in the larger impression.",
+      "frame_threshold": 176,
+      "multitone": {
+        "thresholds": {
+          "primary": 88,
+          "secondary": 126,
+          "tertiary": 176
+        },
+        "separation": "native-mask-bands"
+      },
+      "monochrome_adaptive_threshold": {
+        "radius": 1.95,
+        "minimum": 84,
+        "maximum": 176,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        1.0125912329108515,
+        0.0017938162843291869,
+        -0.0017938162843291869,
+        1.0125912329108515,
+        -1.8900265062858352,
+        -13.374736541890911
+      ]
     },
     "": {
       "file": "reference/cincinnati-1882-n0139.jp2",
@@ -2094,76 +2140,100 @@
       }
     },
     "": {
+      "file": "reference/palmer-rey-1887-n0186.jp2",
       "box": [
-        0,
-        0,
-        212,
-        131
+        2567,
+        977,
+        2698,
+        1202
       ],
-      "rotation": 0,
+      "threshold": 186,
+      "rotation": 90,
       "erase": [],
-      "height": 936.5712295595265,
-      "y_min": 434.2490734369081,
-      "center_vertical": false,
-      "bearings": [
-        74.76037307935812,
-        0
-      ],
-      "blur": 0.24,
-      "threshold": 175,
-      "component_min_area": 4,
+      "blur": 0.2,
+      "component_min_area": 3,
+      "alphamax": 0.94,
+      "tolerance": 0.17,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 198,
+      "advance_width": 1928,
+      "height": 932.7596679918781,
+      "y_min": 434.75,
+      "bearings": [
+        76.25456649483776,
+        72
+      ],
+      "notes": "The wheel spokes separate, the side panel shows its stipple, and the two parallel shafts project beyond the crosspieces.",
+      "frame_threshold": 186,
       "multitone": {
         "thresholds": {
-          "primary": 97,
-          "secondary": 151,
-          "tertiary": 198
+          "primary": 99,
+          "secondary": 142,
+          "tertiary": 186
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/newspaper-765-273.png",
-      "advance_width": 1928,
-      "ink_width": 1779.951161021147,
-      "center": false
+      "monochrome_adaptive_threshold": {
+        "radius": 3.2,
+        "minimum": 96,
+        "maximum": 186,
+        "offset": 4
+      },
+      "post_trace_transform": [
+        1.0200777563045522,
+        0,
+        0,
+        1.0200777563045522,
+        23.26251169498221,
+        -19.184601555525774
+      ]
     },
     "": {
+      "file": "reference/palmer-rey-1887-n0185.jp2",
       "box": [
-        0,
-        0,
-        163,
-        107
+        3720,
+        2055,
+        3839,
+        2211
       ],
-      "rotation": 0,
+      "threshold": 176,
+      "rotation": 270,
       "erase": [],
-      "height": 1353.2971128826039,
-      "y_min": 214.39089439623447,
-      "center_vertical": false,
-      "bearings": [
-        58.89622942326367,
-        0
-      ],
-      "blur": 0.24,
-      "threshold": 175,
-      "component_min_area": 4,
+      "blur": 0.17,
+      "component_min_area": 2,
+      "alphamax": 0.94,
+      "tolerance": 0.17,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 198,
+      "advance_width": 1928,
+      "height": 1325.809406060569,
+      "y_min": 230,
+      "bearings": [
+        66,
+        76
+      ],
+      "notes": "The parallel strokes inside the brim and across the crown sit behind the ornament on the right. Both ribbons curl below the hat.",
+      "frame_threshold": 176,
       "multitone": {
         "thresholds": {
-          "primary": 97,
-          "secondary": 151,
-          "tertiary": 198
+          "primary": 70,
+          "secondary": 131,
+          "tertiary": 176
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/newspaper-766-396.png",
-      "advance_width": 1928,
-      "ink_width": 1792.7496241520064,
-      "center": false
+      "monochrome_adaptive_threshold": {
+        "radius": 1.95,
+        "minimum": 84,
+        "maximum": 176,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        1.0061971830985916,
+        0,
+        0,
+        1.0061971830985916,
+        -13.489577464788795,
+        -0.046350744267215305
+      ]
     },
     "": {
       "blur": 0.35,

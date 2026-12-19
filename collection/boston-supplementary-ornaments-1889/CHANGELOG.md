@@ -1,5 +1,13 @@
 # Changes
 
+## 1.007
+
+- Recover ring, spiral and twig details in Nonpareil Borders Nos. 238, 239 and 240.
+
+## 1.006
+
+- Restore the striped centres, small rings and enclosing outlines of five Cincinnati card ornaments. Restore the fine spirals, open stars and striped canopy in fourteen Typographic Charms. Recover the hatching and small dots in four borders.
+
 ## 1.005
 
 - Restore the small rings, open squares, spiral rule and hatched leaves of six Cincinnati card ornaments.

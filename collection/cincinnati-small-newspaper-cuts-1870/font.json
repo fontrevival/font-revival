@@ -4,7 +4,7 @@
   "kind": "icons",
   "name": "Cincinnati Small Newspaper Cuts 1870",
   "style": "Regular",
-  "version": "1.000",
+  "version": "1.002",
   "year": 1870,
   "postscript_name": "CincinnatiSmallNewspaperCuts1870-Regular",
   "foundry": "Cincinnati Type Foundry",
@@ -73,6 +73,39 @@
       ],
       "pdf_page": null,
       "printed_page": 118
+    },
+    {
+      "title": "Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n186",
+      "file": "reference/palmer-rey-1887-n0186.jp2",
+      "url": "https://archive.org/details/thirdrevisedspec00palmrich/page/n186/mode/1up",
+      "rights_url": "https://archive.org/details/thirdrevisedspec00palmrich",
+      "rights": "Printed in San Francisco in 1887. The original printing is in the public domain in the United States.",
+      "archive_leaf": 186,
+      "archive_member": "thirdrevisedspec00palmrich_raw_jp2/thirdrevisedspec00palmrich_raw_0186.jp2",
+      "sha256": "5d6702ea6eb3dc8c4c08ef8b7c57b36a5ec41d4cdf1a5b032002976ce05e0000",
+      "pixels": [
+        5010,
+        3336
+      ],
+      "pdf_page": 186,
+      "printed_page": 176
+    },
+    {
+      "title": "The Seventeenth Book of Specimens from the Cincinnati Type Foundry, 1888. New York Public Library copy, HathiTrust page 264, printed page 40.",
+      "url": "https://hdl.handle.net/2027/nyp.33433006348324?urlappend=%3Bseq=264",
+      "file": "reference/cincinnati-1888-hathi-264.png",
+      "rights": "Original United States printing published in Cincinnati in 1888. The printing is in the public domain.",
+      "rights_url": "https://hdl.handle.net/2027/nyp.33433006348324",
+      "sha256": "b055a8fe0c60ac8da4317093084f04bf09871c9adf23694a0b78a5e1b51fdfe0",
+      "pixels": [
+        2054,
+        3226
+      ],
+      "pdf_page": 264,
+      "hathi_page": 264,
+      "image_object": 3690,
+      "source_pdf_sha256": "59acbb7032ddc8e0a7dcba0326b1de7ab62c664008ab57a499d17cd200161bb5",
+      "printed_page": 40
     }
   ],
   "icons": [
@@ -484,23 +517,32 @@
       "id": "cincinnati-1870-p219-cut-4081",
       "name": "Footed pitcher with loop handle and fluted belly",
       "specimen_number": "4081",
-      "source_label": "Newspaper Cuts, Price A, No. 4081",
+      "source_label": "Cut Department, No. 82",
       "tags": [
         "pitcher",
-        "jug"
+        "jug",
+        "flutes",
+        "handle"
       ],
       "codepoint": "E00A",
       "glyph": "uniE00A",
-      "source_index": 0,
-      "printed_page": null,
-      "pdf_page": 219,
-      "recommended_min_px": 126
+      "source_index": 5,
+      "printed_page": 40,
+      "pdf_page": 264,
+      "recommended_min_px": 126,
+      "catalogue_location": {
+        "source_index": 0,
+        "printed_page": null,
+        "pdf_page": 219,
+        "source_label": "Newspaper Cuts, Price A, No. 4081"
+      },
+      "source_location": "New York Public Library copy, HathiTrust page 264, printed page 40, Cut Department, No. 82"
     },
     {
       "id": "cincinnati-1870-p219-cut-4089",
       "name": "Rose and bud on a short leafy stem",
       "specimen_number": "4089",
-      "source_label": "Newspaper Cuts, Price A, No. 4089",
+      "source_label": "Cast News Cuts, Two-Line Small Pica, No. 420",
       "tags": [
         "rose",
         "flower",
@@ -508,10 +550,17 @@
       ],
       "codepoint": "E00B",
       "glyph": "uniE00B",
-      "source_index": 0,
-      "printed_page": null,
-      "pdf_page": 219,
-      "recommended_min_px": 126
+      "source_index": 4,
+      "printed_page": 176,
+      "pdf_page": 186,
+      "recommended_min_px": 126,
+      "catalogue_location": {
+        "source_index": 0,
+        "printed_page": null,
+        "pdf_page": 219,
+        "source_label": "Newspaper Cuts, Price A, No. 4089"
+      },
+      "source_location": "Palmer & Rey, 1887, archive leaf n186, PDF page 186, printed p. 176, Cast News Cuts, Two-Line Small Pica, No. 420"
     },
     {
       "id": "cincinnati-1870-p219-cut-4092",
@@ -1368,5 +1417,6 @@
       "Pillow"
     ],
     "notes": "The inventory identifies original impressions and their native coordinates. PDF references count from the first scan of the HathiTrust copy."
-  }
+  },
+  "proof_size_gap": 16
 }

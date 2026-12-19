@@ -1,5 +1,9 @@
 # Changes
 
+## 1.004
+
+- Separate the fingers and seams of the gloves, the brim and ribbons of the hat, the spokes of the handcart and the fine strokes on the furniture and tools.
+
 ## 1.003
 
 - Refine 11 engravings using clearer Cincinnati impressions from 1882. Identify No. 95 as a tufted sofa from the seat, legs and upholstered arms.

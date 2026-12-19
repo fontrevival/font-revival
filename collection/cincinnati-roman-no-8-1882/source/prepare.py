@@ -22,7 +22,18 @@ def main():
     for file in files:
         with Image.open(family/file) as native:
             images[file]=native.convert("L")
-    regular={letter:trace(images[entry["file"]],entry,args.potrace) for letter,entry in recipe["glyphs"].items()}
+    regular={letter:trace(images[entry["file"]],entry,args.potrace)
+             for letter,entry in recipe["glyphs"].items() if "mark" not in entry}
+    # In the German setting each base letter loses fine joins in the scan.
+    # Retain the earlier complete impression and add its own pair of dots.
+    for letter,entry in recipe["glyphs"].items():
+        if "mark" not in entry:
+            continue
+        dots=trace(images[entry["file"]],entry["mark"],args.potrace)
+        base=regular[entry["base"]]
+        if dots["advance_width"]!=base["advance_width"] or dots["path"].count("M")!=2:
+            raise ValueError("Check the accent trace and advance for "+letter)
+        regular[letter]=dict(base,path=base["path"]+dots["path"])
     small={name:trace(images[entry["file"]],entry,args.potrace) for name,entry in recipe["small_capitals"].items()}
     regular.update(companions["glyphs"])
     small.update({name:trace(images[entry["file"]],entry,args.potrace) for name,entry in recipe["extra_glyphs"].items()})

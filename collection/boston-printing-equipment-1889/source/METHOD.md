@@ -48,3 +48,15 @@ is enabled.
 Recover the fine dividers and front rails of thirteen cases, a galley-top cabinet, the Universal rule shaper and the Cincinnati Army press from the 1882 impressions. The Fifteenth Book shows the Army press on xxiii and 8a, the rule shaper on 9a, the cases on 15a and the cabinet on 16a. Separate readings of the top and bottom rails support the small rotations of the cases. The interrupted top edge of the lead case makes its lower rail the better guide. The oblique sides retain the perspective of the original engravings. The revised outlines retain the original advances and character assignments. The records in `cincinnati-impressions.json` preserve the earlier recipes, catalogue numbers, source locations, native crops and observations for each comparison.
 
 For the more detailed engravings, the OpenType ccmp feature places sections of the full outline together. Only the final section advances. Applications without shaping can use the base outline at the same width.
+
+## Palmer & Rey comparisons
+
+Restore the full annex type case, finer tool lettering and details of the cabinets, stand, roller, fountain, mailer and cutters from the Palmer & Rey price list of 1887. The annex case shows an additional tier above the edge of the earlier crop. The larger Pica standard stick preserves the scale on the near edge. Compare the horizontal compartments, pulls, body lettering, screw heads and ground lines in the surviving impressions. Read the fine and dark strokes at local thresholds. Fit the drawings proportionally to their established frames after any correction measured on straight members.
+
+The comparison inventory in `palmer-rey-1887-comparisons.json` gives the previous recipe and the selected impression for each revised drawing. Earlier assignments and advances stay in place. Native coordinates precede the page turn. The tracing recipe includes any additional turn used to retain the catalogue orientation.
+
+## Cincinnati machinery in the 1888 Compact Edition
+
+Recover the feed board, cutter frames, composing sticks, padding boxes and galley rack in the printing equipment plate. Compare the surviving impressions in Cincinnati’s Compact Edition of 1888. Use its Country Cylinder and Clipper views, Sanborn cutter and two padding boxes. The Boston scan has the full Boss handle, finer shading on the two composing sticks and the credit beneath the Autocrat stand. Keep the existing Boston crops for those four and trace the details at local thresholds. The comparison inventory records the locations of both printings.
+
+The comparison inventory in `cincinnati-1888-comparisons.json` gives the previous recipe and the selected impression for each revised drawing. Earlier assignments and advances stay in place. Native coordinates precede the page turn. The tracing recipe includes any additional turn used to retain the catalogue orientation.
