@@ -11,3 +11,19 @@ From the repository root, run the following with the production dependencies ava
     PYTHONPATH=scripts python collection/palmer-rey-scotch-roman-no-17-1884/source/prepare.py --output /tmp/scotch-roman.otf --potrace potrace
 
 This assembles the traced drawings and the substitutions from features.fea. The editable production master is source/font.ttx.
+
+### Lowercase o and g
+
+The Pica paragraph on leaf n22 has several impressions of each letter.
+For **o**, use the fifth line, in “a man who believes”. The left edge rounds
+more evenly than in “should” on the second line. For **g**, use the fourth
+line, in “a disgrace to the map”. Both counters survive at the same threshold.
+The corresponding settings on page 39 of the 1887 book confirm the shape of
+the ear and the low, wide loop.
+
+The crop records use a threshold of 220 for these two impressions. The
+production build applies the Bézier refinements in `source/glyphs/o.json`
+and `source/glyphs/g.json` over the master. They smooth the fine strokes
+around the counters and keep the original sidebearings. The 48-unit crown
+and foot of **o** and the 46-unit strokes around the upper counter of **g**
+are optical adjustments for small sizes. See the [comparison proof](../specimens/og-review.pdf).

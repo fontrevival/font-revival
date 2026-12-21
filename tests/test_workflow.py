@@ -191,14 +191,45 @@ class WorkflowTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'character_set_notes'):
             revival.metadata(self.family)
 
-    def test_capitals_only_gallery_heading_respects_coverage_and_explicit_title_style(self):
-        face = dict(name="Scroll Initials", character_style="capitals-only")
-        capitals = set(range(ord("A"), ord("Z") + 1))
-        self.assertEqual(revival.gallery_title_style(face, {}, capitals), "neutral")
-        self.assertEqual(revival.gallery_title_style(face, {"gallery_title": "capitals"}, capitals),
-                         "capitals")
-        self.assertIsNone(revival.gallery_title_style(face, {}, set(range(128))))
-        self.assertIsNone(revival.gallery_title_style({"name": "Roman"}, {}, capitals))
+    def test_gallery_titles_require_coverage_for_the_whole_name(self):
+        def title(name, chars, **profile):
+            m = dict(name=name, year=1892, foundry="American Type Founders Company")
+            return revival.gallery_title(m, profile, set(map(ord, chars)))
+
+        capitals = " ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+        roman = capitals + capitals.lower()
+        self.assertEqual(title("Scroll Initials", capitals), ("Scroll Initials", False))
+        self.assertEqual(title("Scroll Initials", capitals, gallery_title="capitals"),
+                         ("SCROLL INITIALS", True))
+        self.assertEqual(title("Scroll Initials", roman), ("Scroll Initials", True))
+        self.assertEqual(title("Roman", roman, gallery_title="neutral"), ("Roman", False))
+        self.assertEqual(title("American Type Founders Company Roman 1892", capitals + "0"),
+                         ("ROMAN", True))
+        self.assertEqual(title("Map Type 1892", roman), ("Map Type", True))
+        self.assertEqual(title("Roman No. 2 1892", roman + "2"), ("Roman No 2", True))
+        self.assertEqual(title("Roman No. 2 1892", roman + ".2"), ("Roman No. 2", True))
+        self.assertEqual(title("Roman No. 2 1892", roman + "."), ("Roman No. 2", False))
+        self.assertEqual(title("A & B", roman, gallery_title="capitals"), ("A & B", False))
+        self.assertEqual(title("Figures", " 0123456789"), ("Figures", False))
+
+    def test_gallery_title_size_uses_visible_capitals_and_preserves_full_name(self):
+        with TTFont(self.family / "fonts/Johnson1892-Regular.otf") as font:
+            scale = revival.gallery_title_scale(font, "Johnson")
+            initial = font["CFF "].cff.topDictIndex[0].CharStrings[font.getBestCmap()[ord("J")]]
+            _, bottom, _, top = initial.calcBounds(font.getGlyphSet())
+            height = (top - bottom) / font["head"].unitsPerEm
+            self.assertAlmostEqual(scale * height, 0.7, places=3)
+            self.assertEqual(revival.gallery_title_scale(font, "1892"), 1)
+
+        page = revival.catalog_outputs()["index.html"]
+        self.assertIn('<h2 aria-label="Johnson 1892"', page)
+        self.assertIn('>Johnson</h2>', page)
+        self.assertIn('--title-scale:', page)
+        revival.write_json(self.family / "source/proof.json", {"gallery_title": "neutral"})
+        page = revival.catalog_outputs()["index.html"]
+        self.assertIn("Name set in Scotch Roman No. 17", page)
+        self.assertIn('<h2 aria-label="Johnson 1892">Johnson</h2>', page)
+        self.assertIn('class="type-sample" style="font-family:\'johnson-1892\',serif"', page)
 
     def test_capitals_without_lowercase_aliases_keep_full_specimen_title(self):
         from fontTools import subset

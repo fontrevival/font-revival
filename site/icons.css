@@ -1,3 +1,45 @@
+@import url("controls.css");
+/* The typeface index already declares these webfonts in its generated styles. */
+@font-face {
+  font-family: "palmer-rey-scotch-roman-no-17-1884";
+  src: url("../collection/palmer-rey-scotch-roman-no-17-1884/web/PalmerReyScotchRomanNo171884-Regular.woff2") format("woff2");
+  font-display: swap;
+}
+@font-face {
+  font-family: "modern-antique-1889";
+  src: url("../collection/modern-antique-1889/web/ModernAntique1889-Regular.woff2") format("woff2");
+  font-display: swap;
+}
+@font-face {
+  font-family: "nero-1888";
+  src: url("../collection/nero-1888/web/Nero1888-Regular.woff2") format("woff2");
+  font-display: swap;
+}
+@font-face {
+  font-family: "latin-antique-1889";
+  src: url("../collection/latin-antique-1889/web/LatinAntique1889-Regular.woff2") format("woff2");
+  font-display: swap;
+}
+@font-face {
+  font-family: "de-vinne-1897";
+  src: url("../collection/de-vinne-1897/web/DeVinne-Regular.woff2") format("woff2");
+  font-display: swap;
+}
+@font-face {
+  font-family: "doric-1889";
+  src: url("../collection/doric-1889/web/Doric1889-Regular.woff2") format("woff2");
+  font-display: swap;
+}
+@font-face {
+  font-family: "light-face-geometric-1881";
+  src: url("../collection/light-face-geometric-1881/web/LightFaceGeometric1881-Regular.woff2") format("woff2");
+  font-display: swap;
+}
+@font-face {
+  font-family: "boston-map-type-1889";
+  src: url("../collection/boston-map-type-1889/web/BostonMapType1889-Regular.woff2") format("woff2");
+  font-display: swap;
+}
 :root{--icon-size:80px;--icon-color:var(--ink)}
 .foundry-directory{border-top:1px solid var(--ink);margin-bottom:30px;padding:16px 0 0}
 .foundry-directory>summary{font-size:13px;letter-spacing:1.5px;text-transform:uppercase}

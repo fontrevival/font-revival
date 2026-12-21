@@ -1776,14 +1776,41 @@ def gallery_credits(m):
     return display
 
 
-def gallery_title_style(m, profile, cmap):
-    """Avoid mixing ornamental capitals with fallback letters in a family name."""
-    if "gallery_title" in profile:
-        return profile["gallery_title"]
-    if m.get("character_style") == "capitals-only" and any(
-            c.isalpha() and ord(c) not in cmap for c in m["name"]):
-        return "neutral"
-    return None
+def gallery_title(m, profile, cmap):
+    """Return the display name and whether this face can set the entire line."""
+    # The credit immediately above the title already gives the year and foundry.
+    name = m["name"].removesuffix(f' {m["year"]}')
+    company = "American Type Founders Company"
+    if company in m["foundry"]:
+        name = name.removeprefix(company + " ")
+
+    style = profile.get("gallery_title")
+    if style == "neutral":
+        return name, False
+
+    # Several Roman series have figures but no full stop.
+    label = name if ord(".") in cmap else name.replace("No. ", "No ")
+    if style != "capitals" and all(ord(char) in cmap for char in label):
+        return label, True
+    # An alphabet of standalone initials is seldom legible as a line of type.
+    initials = all(chr(code).isupper() or chr(code).isspace() for code in cmap)
+    if (style == "capitals" or not initials) and all(ord(char) in cmap for char in label.upper()):
+        return label.upper(), True
+    return name, False
+
+
+def gallery_title_scale(font, title):
+    """Match visible capitals across revivals with different em sizes and metrics."""
+    glyphs, cmap = font.getGlyphSet(), font.getBestCmap()
+    heights = []
+    for char in sorted(set(title)):
+        if char.isupper():
+            pen = BoundsPen(glyphs)
+            glyphs[cmap[ord(char)]].draw(pen)
+            if pen.bounds:
+                heights.append(pen.bounds[3] - pen.bounds[1])
+    cap_height = median(heights) if heights else 0
+    return round(0.7 * font["head"].unitsPerEm / cap_height, 4) if cap_height else 1
 
 
 def iter_catalog_outputs(*, source_exists=Path.is_file):
@@ -1800,23 +1827,24 @@ def iter_catalog_outputs(*, source_exists=Path.is_file):
                 icon_collections.append((m, m["icons"]))
                 continue
             profile = proof_profile(path)
-            title_style = gallery_title_style(m, profile, font.getBestCmap())
+            title, native = gallery_title(m, profile, font.getBestCmap())
+            title_style = ""
+            title_credit = ""
+            if native:
+                scale = gallery_title_scale(font, title)
+                title_style = f' style="font-family:\'{m["id"]}\',serif;--title-scale:{scale}"'
+            else:
+                title_credit = '<span class="title-credit">Name set in Scotch Roman No. 17</span>'
         entries.append(m)
         e = {key: html.escape(str(value), quote=True) for key, value in m.items() if isinstance(value, (str, int))}
         base = f'collection/{m["id"]}'
         styles.append(f'@font-face{{font-family:"{m["id"]}";src:url("{base}/web/{m["postscript_name"]}.woff2") format("woff2");font-display:swap}}')
         links = " ".join(f'<a download href="{base}/{folder}/{m["postscript_name"]}.{ext}">{ext.upper()} <span aria-hidden="true">↗</span></a>'
                          for folder, ext in [("fonts", "otf"), ("fonts", "ttf"), ("web", "woff2")])
-        heading = e["name"]
-        heading_face = f"'{m['id']}',serif"
         sample_direction = ' dir="auto"' if profile.get("specimen_direction") == "rtl" else ""
-        if title_style == "neutral":
-            heading_face = "Arial,Helvetica,sans-serif"
-        elif title_style == "capitals":
-            heading = html.escape(m["name"].upper())
         cards.append(f'''<article class="font-card" id="{m["id"]}">
-  <div class="card-meta"><span>{e["year"]} / {e["foundry"]}</span><span>{len(entries):02d}</span></div>
-  <h2 style="font-family:{heading_face}">{heading}</h2>
+  <div class="card-meta"><span>{e["year"]} / {e["foundry"]}</span>{title_credit}<span>{len(entries):02d}</span></div>
+  <h2 aria-label="{e["name"]}"{title_style}>{html.escape(title)}</h2>
   <p class="description">{e["description"]}</p>
   <div class="type-sample"{sample_direction} style="font-family:'{m["id"]}',serif" data-default="{e["sample_text"]}">{e["sample_text"]}</div>
   <p class="coverage">{m["characters"]} characters{ ' · Capitals only' if m.get('character_style') == 'capitals-only' else ''} · Regular · v{e["version"]}</p>

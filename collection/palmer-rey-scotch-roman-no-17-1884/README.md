@@ -4,7 +4,7 @@ A Scotch Roman with fine serifs, a looped curl on the tail of Q and a separate s
 
 ![Palmer and Rey Scotch Roman No. 17 1884 specimen](specimens/preview.png)
 
-**1884 · Regular · Version 1.000 · 73 characters · MIT or SIL OFL 1.1**
+**1884 · Regular · Version 1.001 · 73 characters · MIT or SIL OFL 1.1**
 
 [OTF](fonts/PalmerReyScotchRomanNo171884-Regular.otf) · [TTF](fonts/PalmerReyScotchRomanNo171884-Regular.ttf) · [WOFF2](web/PalmerReyScotchRomanNo171884-Regular.woff2) · [PDF specimen](specimens/specimen.pdf) · [Changes](CHANGELOG.md)
 
@@ -19,9 +19,9 @@ and use `font-family: "Palmer and Rey Scotch Roman No. 17 1884"`. Designed for d
 
 **Foundry:** Palmer & Rey
 
-**Observed:** The 1884 Scotch Romans sheet prints two sizes of No. 17. The Pica setting includes a paragraph beginning with The Republicans, two alphabets of capitals and a line of figures with currency signs. The corresponding Pica setting appears under Series 10 on page 39 of the 1887 book.
+**Observed:** The 1884 Scotch Romans sheet prints two sizes of No. 17. The Pica setting includes a paragraph beginning with The Republicans, two alphabets of capitals and a line of figures with currency signs. The corresponding Pica setting appears under Series 10 on page 39 of the 1887 book. The lowercase o and g follow the Pica impressions in “who” and “disgrace” on the 1884 sheet.
 
-**Reconstructed:** Pica establishes the proportions of the case. Small Pica contributes j, q, x and the ampersand. The exclamation point, question mark and colon come from Long Primer No. 17. The supporting sizes share the principal baselines. Spacing and vertical metrics are editorial.
+**Reconstructed:** Pica establishes the proportions of the case. Small Pica contributes j, q, x and the ampersand. The exclamation point, question mark and colon come from Long Primer No. 17. The supporting sizes share the principal baselines. Spacing and vertical metrics are editorial. The fine curves of o and g are optically strengthened for small sizes.
 
 ## Sources
 

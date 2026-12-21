@@ -9,6 +9,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 from fontTools.pens.boundsPen import BoundsPen
+from fontTools.pens.recordingPen import replayRecording
 from fontTools.ttLib import TTFont
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -24,7 +25,8 @@ def master(family):
 
 class RevisionTests(unittest.TestCase):
     def test_revisions_preserve_coverage_advances_and_layout_in_every_format(self):
-        for slug, name in [('nero-1888', 'Nero1888'), ('johnson-1892', 'Johnson1892')]:
+        for slug, name in [('nero-1888', 'Nero1888'), ('johnson-1892', 'Johnson1892'),
+                           ('palmer-rey-scotch-roman-no-17-1884', 'PalmerReyScotchRomanNo171884')]:
             family = ROOT / 'collection' / slug
             with master(family) as before:
                 for folder, ext in [('fonts', 'otf'), ('fonts', 'ttf'), ('web', 'woff'), ('web', 'woff2')]:
@@ -36,6 +38,27 @@ class RevisionTests(unittest.TestCase):
                             self.assertEqual(tag in before, tag in after)
                             if tag in before:
                                 self.assertEqual(before[tag].compile(before), after[tag].compile(after))
+
+    def test_scotch_roman_counters_keep_their_fine_strokes(self):
+        family = ROOT / 'collection/palmer-rey-scotch-roman-no-17-1884'
+        for ext in ('otf', 'ttf', 'woff', 'woff2'):
+            folder = 'web' if ext.startswith('woff') else 'fonts'
+            with TTFont(family / folder / f'PalmerReyScotchRomanNo171884-Regular.{ext}') as font:
+                glyphs = font.getGlyphSet()
+                for name, count in [('o', 2), ('g', 3)]:
+                    with self.subTest(glyph=name, format=ext):
+                        contours = revisions.contours(glyphs[name])
+                        self.assertEqual(len(contours), count)
+                        bounds = []
+                        for contour in contours:
+                            pen = BoundsPen(glyphs)
+                            replayRecording(contour, pen)
+                            bounds.append(pen.bounds)
+                        # The outer curve must carry ink over the highest opening
+                        # and under the lowest one, including after TTF rounding.
+                        outer, *holes = bounds
+                        self.assertGreaterEqual(outer[3] - max(b[3] for b in holes), 45)
+                        self.assertGreaterEqual(min(b[1] for b in holes) - outer[1], 45)
 
     def test_c_accents_share_revised_body_and_keep_their_original_marks(self):
         family = ROOT / 'collection/nero-1888'

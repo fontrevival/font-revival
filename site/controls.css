@@ -1,0 +1,147 @@
+/* Scotch Roman has equal-width figures. Modern Antique supplies keyboard
+   punctuation, with Nero for the middle dot, copyright and accented letters. */
+:root {
+  --control-face: "palmer-rey-scotch-roman-no-17-1884", "modern-antique-1889", "nero-1888", Georgia, serif;
+  --navigation-face: "latin-antique-1889", var(--control-face);
+  --heading-face: "de-vinne-1897", var(--control-face);
+  --action-face: "doric-1889", var(--control-face);
+  --room-face: "light-face-geometric-1881", var(--control-face);
+  --label-face: "boston-map-type-1889", var(--control-face);
+}
+html body, .wrap input:is([type=text], [type=search]), .wrap .tile-name {
+  font-family: var(--control-face);
+}
+.wrap :is(pre,code) {font-family: "remington-1888", var(--control-face)}
+.wrap :is(.description, .foundry-card p, .icon-card p) {font-size: 16px}
+.wrap :is(.filters, .type-source-coverage, .icon-card figcaption) {font-size: 14px}
+.wrap :is(.coverage, footer, .count, .collection-bar > span, .filter-option small, .tags, .editor-caption) {
+  font-size: 13px;
+}
+.site-header nav {
+  align-items: center;
+  gap: 10px clamp(18px, 2.2vw, 34px);
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.site-header nav a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font: 18px/1.3 var(--navigation-face);
+  padding: 6px 0;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+}
+.site-header nav a:is([aria-current],:hover,:focus-visible) {
+  color: var(--red);
+  border-color: currentColor;
+}
+/* Share the same navigation cuts on the gallery and individual specimen pages. */
+.site-header nav a[href$="index.html#collection"] {
+  --cut: url("../collection/baltimore-initials-1832/svg/boston-1832-p135-petal-a.svg");
+}
+.site-header nav a[href$="icons.html"] {
+  --cut: url("../collection/gpo-cuts-1904/svg/gpo-1904-art-border-tint.svg");
+}
+.site-header nav a[href$="editor/index.html"] {
+  --cut: url("../collection/boston-cuts-1832/svg/boston-1832-p347-500-008.svg");
+}
+.site-header nav a[href^="https://github.com/"] {
+  --cut: url("../collection/american-type-founders-company-collective-mackellar-border-93-1896/svg/american-type-founders-company-collective-1896-p659-border93-39.svg");
+}
+.site-header nav a::before {
+  content: "";
+  flex: none;
+  width: 28px;
+  height: 28px;
+  background: var(--cut) center / contain no-repeat;
+}
+/* Allow for the extra space above and below the narrow crescent. */
+.site-header nav a[href^="https://github.com/"]::before {background-size:auto 120%;background-position:50% 40%}
+.wrap .collection-bar h2, .wrap .foundry-directory > summary {
+  font: 21px/1.4 var(--room-face);
+  letter-spacing: .06em;
+  -webkit-text-stroke: .3px;
+  color: var(--ink);
+}
+.wrap .collection-bar {flex-wrap:wrap}
+.wrap .foundry-directory > summary > span {-webkit-text-stroke:0}
+/* Map Type has square advances and no figures. Keep numeric output in Doric. */
+.wrap .tester label, .wrap .filters :is(legend,summary) {
+  font: 16px/1.4 var(--label-face);
+  letter-spacing: -.19em;
+  color: var(--ink);
+}
+.wrap .tester output, .wrap .foundry-directory > summary > span {
+  font: 14px/1.4 var(--action-face);
+  letter-spacing: normal;
+  color: var(--red);
+}
+.wrap .filters summary {font-size:14px}
+.wrap .card-meta {
+  font: 13px/1.5 var(--control-face);
+  letter-spacing: .6px;
+}
+.font-card .card-meta {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: 6px 22px;
+}
+.font-card .card-meta > :last-child {grid-column: 3;grid-row: 1}
+.card-meta .title-credit {text-transform: none;letter-spacing: normal;font-size: 14px}
+/* Match capitals to 0.70 em while keeping a common line box across the catalogue. */
+.wrap .font-card h2 {
+  --title-size: clamp(1.5rem, 7.5vw, 5.5rem);
+  font-family: var(--control-face);
+  font-size: calc(var(--title-size) * var(--title-scale, 1));
+  line-height: calc(var(--title-size) * 1.25);
+  margin: 16px 0 12px;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+.wrap .foundry-links a, .wrap .back-link a, .wrap .downloads a,
+.wrap .type-source-coverage summary, .wrap .icon-card summary,
+.wrap .show-more, .wrap .hero-animation-toggle, .wrap .filter-heading button {
+  font: 15px/1.4 var(--control-face);
+}
+.wrap .intro a {font: 17px/1.4 var(--heading-face)}
+.wrap .downloads a {display:inline-flex;align-items:center;gap:6px}
+.wrap .downloads a[download] {font:14px/1.6 var(--action-face)}
+.wrap .filter-heading h3 {font:19px/1.3 var(--heading-face)}
+.wrap .foundry-card h3 {font:22px/1.3 var(--heading-face)}
+.wrap .editor-section .collection-bar a {display:inline-flex;align-items:center;gap:8px;font:16px/1.4 var(--heading-face)}
+.editor-section .collection-bar a::before {
+  content: "";
+  width: 30px;
+  height: 24px;
+  background: url("../collection/american-type-founders-company-newspaper-cuts-1896/svg/american-type-founders-company-1896-p713-newspaper-225.svg") center / contain no-repeat;
+}
+@media(max-width: 1024px) {
+  .site-header {justify-content: center}
+  .site-header nav {flex-basis: 100%}
+}
+@media(max-width: 700px) {
+  .site-header nav {gap: 8px 18px}
+  .site-header nav a {font-size: 16px;gap: 5px}
+  .site-header nav a::before {width: 24px;height: 24px}
+}
+@media(max-width: 650px) {
+  .font-card .card-meta {grid-template-columns: 1fr auto}
+  .font-card .card-meta > :last-child {grid-column: 2}
+  .card-meta .title-credit {grid-row: 2;grid-column: 1 / -1}
+  .wrap .collection-bar {flex-wrap:wrap;gap:8px 14px}
+  .wrap .collection-bar h2, .wrap .foundry-directory > summary {font-size:18px}
+  .wrap .tester label {font-size:14px}
+  .wrap .editor-section .collection-bar a {font-size:15px}
+  .wrap .tester .size-control {flex-wrap:wrap;gap:10px 18px}
+  .wrap .tester input[type=range] {flex:1;min-width:90px}
+}
+@media(max-width: 580px) {
+  .site-header nav {display:grid;grid-template-columns:auto auto;gap:4px 22px;flex-basis:auto}
+  .site-header nav a {justify-self:start;font-size:15px}
+}
+@media(max-width: 480px) {
+  .wrap .foundry-directory > summary {font-size:16px}
+  .wrap .editor-section .collection-bar {flex-direction:column;align-items:start}
+  .wrap .card-meta {letter-spacing:.5px}
+}
