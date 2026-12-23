@@ -2,7 +2,7 @@
   "schema_version": 1,
   "kind": "icons",
   "id": "mackellar-combination-borders-69-71-1878",
-  "version": "1.000",
+  "version": "1.001",
   "name": "MacKellar Combination Borders 69-71 1878",
   "style": "Regular",
   "year": 1878,
@@ -13,7 +13,7 @@
   "copyright": "Copyright (c) 2026 Harold Lehmann",
   "description": "Numbered ornamental leaves, pictures, chromatic inserts and engraved floral ribbons from Series 69 to 71.",
   "observed": "The 1878 and 1885 original impressions show the same three plates. The 1878 impression of Series 70 preserves the foundry’s red chromatic overlay.",
-  "reconstructed": "The clearest native outlines preserve the engraved detail. The inventory cross-references related dimensions, reflections and prior stock.",
+  "reconstructed": "The clearest native outlines preserve the engraved detail. The inventory cross-references related dimensions, reflections and prior stock. The revised strokes in ribbon-border.json follow the MacKellar impressions and the 1890 Chicago setting. Thin engraved lines and intervals are restored from the clearer repetitions.",
   "sources": [
     {
       "title": "MacKellar, Smiths & Jordan, 1878, p. 644, numbered combination borders.",
@@ -98,6 +98,23 @@
         2780,
         3802
       ]
+    },
+    {
+      "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 460, printed page 450.",
+      "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=460",
+      "file": "reference/marder-luse-1890-hathi-460.png",
+      "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+      "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+      "sha256": "388e531db5c30d0416dee54fd153e5f462cc47948ff92b09d46b7958e5bbc64c",
+      "pixels": [
+        2464,
+        4084
+      ],
+      "pdf_page": 460,
+      "hathi_page": 460,
+      "image_object": 6434,
+      "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+      "printed_page": 450
     }
   ],
   "icons": [
@@ -1213,7 +1230,7 @@
     },
     {
       "id": "mackellar-1878-border-71-no-31",
-      "name": "Square corner with a large open centre and plaid ribbon",
+      "name": "Square ribbon corner with two diagonal scrolls",
       "specimen_number": "Series 71, No. 31",
       "codepoint": "E03A",
       "glyph": "uniE03A",
@@ -1225,7 +1242,10 @@
       "tags": [
         "letterpress",
         "ornament",
-        "border"
+        "border",
+        "ribbon",
+        "scroll",
+        "corner"
       ],
       "recommended_min_px": 40
     },

@@ -4,7 +4,7 @@ Central, Stellar, Ipsen, Nonpareil, Pica, Penstroke and other independently reco
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**161 icon(s) · Version 1.006 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**161 icon(s) · Version 1.008 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/RyanPrintersBorders1894-Regular.otf) · [TTF](fonts/RyanPrintersBorders1894-Regular.ttf) · [WOFF2](web/RyanPrintersBorders1894-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -102,7 +102,7 @@ The fonts and editable font source data are available under your choice of the [
 
 **Observed:** Native stock impressions and folio-level source decisions are retained with the family.
 
-**Interpreted or new:** The original edges were traced in one ink plane. Repeat positions, alternate witnesses and the original stock numbers are recorded in the inventory.
+**Interpreted or new:** The original edges were traced in one ink plane. Repeat positions, alternate witnesses and the original stock numbers are recorded in the inventory. Redraw five repeating waves and three corners from the numbered Chicago borders. Make the five wave strips meet at their ends. Stroke widths follow the long runs of the same sorts. Restore the single piece, four-unit strip and corner of Nonpareil No. 29. Identify the short piece by its two leaves and round beads. Fine rules and small openings follow the clearer impressions. Stroke weights are approximate.
 
 - [John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 358, archive leaf 264](https://archive.org/details/lateststandardfa00ryan/page/n264/mode/1up) — 1894 United States foundry publication in the public domain. Library of Congress copy digitized by Internet Archive. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
 - [John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 359, archive leaf 265](https://archive.org/details/lateststandardfa00ryan/page/n265/mode/1up) — 1894 United States foundry publication in the public domain. Library of Congress copy digitized by Internet Archive. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
@@ -125,6 +125,12 @@ The fonts and editable font source data are available under your choice of the [
 - [Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n224](https://archive.org/details/thirdrevisedspec00palmrich/page/n224/mode/1up) — Printed in San Francisco in 1887. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/thirdrevisedspec00palmrich).
 - [Abridged Specimen Book of Printing Type from Marder, Luse & Co., Type Founders, Chicago, Ill., 1889. New York Public Library copy, HathiTrust page 79, printed page 73.](https://hdl.handle.net/2027/nyp.33433000824080?urlappend=%3Bseq=79) — Original United States printing published in Chicago in 1889. The printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000824080).
 - [Abridged Specimen Book of Printing Type from Marder, Luse & Co., Type Founders, Chicago, Ill., 1889. New York Public Library copy, HathiTrust page 80, printed page 74.](https://hdl.handle.net/2027/nyp.33433000824080?urlappend=%3Bseq=80) — Original United States printing published in Chicago in 1889. The printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000824080).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 432, printed page 424.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=432) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 434, printed page 424.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=434) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 433, printed page 425.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=433) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 435, printed page 425.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=435) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 438, printed page 428.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=438) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 439, printed page 429.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=439) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

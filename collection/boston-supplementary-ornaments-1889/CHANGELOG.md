@@ -1,5 +1,13 @@
 # Changes
 
+## 1.009
+
+- Join the broken scallop and the inner hairline of a cusp. Square the stepped and hooked frets and distinguish the open and solid centres of their corners.
+
+## 1.008
+
+- Distinguish open, half-shaded and solid lozenges, restore the fine ring links and locate the detached shaded piece in the Boston specimen.
+
 ## 1.007
 
 - Recover ring, spiral and twig details in Nonpareil Borders Nos. 238, 239 and 240.

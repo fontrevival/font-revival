@@ -1,5 +1,13 @@
 # Changes
 
+## 1.008
+
+- Restore the single piece, four-unit strip and corner of Nonpareil No. 29. Identify the short piece by its two leaves and round beads.
+
+## 1.007
+
+- Redraw five repeating waves and three corners from the numbered Chicago borders. Make the five wave strips meet at their ends.
+
 ## 1.006
 
 - Recover the scalloped turn, the narrow shaded corner and the open Greek key.

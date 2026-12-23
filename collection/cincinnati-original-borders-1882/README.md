@@ -4,7 +4,7 @@ Turns, ends and repeats from the Original Borders, including waves, toothed rule
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**21 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**21 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/CincinnatiOriginalBorders1882-Regular.otf) · [TTF](fonts/CincinnatiOriginalBorders1882-Regular.ttf) · [WOFF2](web/CincinnatiOriginalBorders1882-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -102,12 +102,14 @@ The fonts and editable font source data are available under your choice of the [
 
 **Observed:** The Cincinnati Type Foundry groups the borders on pages 80, 81 and 83a by body size and number. A change in the number of parallel lines, the ornament at the bend or the pattern of the comb can distinguish two similar corners.
 
-**Interpreted or new:** The drawings preserve the proportions of the printed pieces. Measured tilt is corrected after tracing. The three Pica corners use the clearer 1896 setting of the same designs.
+**Interpreted or new:** The drawings preserve the proportions of the printed pieces. Measured tilt is corrected after tracing. The three Pica corners use the clearer 1896 setting of the same designs. Restore the tight rounded turn and eleven even half waves on both arms of Half Nonpareil No. 7. Stroke widths follow the long runs of the same sorts.
 
 - [American Type Founders Company, Specimens of Type, 1896. Part 29, PDF p. 9, printed folio 688](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-29-ornaments-and-borders-publicdomain.pdf#page=9) — Historical American Type Founders publication in the US public domain. Native leaf from CircuitousRoot’s public-domain scan of the Garland facsimile. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
 - [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n110](https://archive.org/details/fifteenthbookofs00cincrich/page/n110/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
 - [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n111](https://archive.org/details/fifteenthbookofs00cincrich/page/n111/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
 - [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n114](https://archive.org/details/fifteenthbookofs00cincrich/page/n114/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 432, printed page 424.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=432) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 434, printed page 424.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=434) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

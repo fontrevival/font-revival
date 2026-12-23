@@ -4,7 +4,7 @@ Hanging banners, finials, tassels and curved border ornaments for display work.
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**22 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**22 icon(s) · Version 1.002 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/PalmerandReyBannerOrnaments1887-Regular.otf) · [TTF](fonts/PalmerandReyBannerOrnaments1887-Regular.ttf) · [WOFF2](web/PalmerandReyBannerOrnaments1887-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -102,10 +102,12 @@ The fonts and editable font source data are available under your choice of the [
 
 **Observed:** The Banner Border shows loose pieces alongside a group of three hanging banners. A separate setting uses a cross, cords and a pole around Types. Combination Border No. 89 combines loops and curves with straight rules above a card specimen.
 
-**Interpreted or new:** Select the clearer positions on the hanging cord and on the pole above Types. Separate the neighbouring numbers. Adjust local thresholds at pale edges of the petals, leaves, finials and tassels. Keep the light engraving and hatching in the scrolls and loops. The short rope ends permit the adjacent pieces to meet.
+**Interpreted or new:** Select the clearer positions on the hanging cord and on the pole above Types. Separate the neighbouring numbers. Adjust local thresholds at pale edges of the petals, leaves, finials and tassels. Keep the light engraving and hatching in the scrolls and loops. The short rope ends permit the adjacent pieces to meet. Compare the Chicago settings on pages 446 and 447 for the small cord links, the two weights of wavy line and the pole ornaments. Some hatching and the widths of the finer strokes are approximate.
 
 - [Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n223](https://archive.org/details/thirdrevisedspec00palmrich/page/n223/mode/1up) — Printed in San Francisco in 1887. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/thirdrevisedspec00palmrich).
 - [Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n226](https://archive.org/details/thirdrevisedspec00palmrich/page/n226/mode/1up) — Printed in San Francisco in 1887. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/thirdrevisedspec00palmrich).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 457, printed page 447.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=457) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 456, printed page 446.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=456) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

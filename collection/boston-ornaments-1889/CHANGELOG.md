@@ -1,5 +1,9 @@
 # Changes
 
+## 1.015
+
+- Restore the two curls, open diamonds and inner lines of the right corner of No. 78 in single ink and in the three tone layers.
+
 ## 1.014
 
 - Restore the shafts and highlights of seven pin pieces and open the engraved shading in ten fastener heads. Correct the tiny horizontal screw to No. 2.

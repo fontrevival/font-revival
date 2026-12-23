@@ -4,7 +4,7 @@ Numbered ornamental medallions, chromatic stock, drapery, rope, meander and elli
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**101 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**101 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/MacKellarCombinationBorders77to861878-Regular.otf) · [TTF](fonts/MacKellarCombinationBorders77to861878-Regular.ttf) · [WOFF2](web/MacKellarCombinationBorders77to861878-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -102,7 +102,7 @@ The fonts and editable font source data are available under your choice of the [
 
 **Observed:** Matched original numbered charts on pp. 651–655 of the 1878 and 1885 Eleventh Book of Specimens. The stock inventory records duplicate orientations, casting sizes and chromatic roles.
 
-**Interpreted or new:** The clearest native outlines preserve the engraved detail. The inventory cross-references related dimensions, reflections and prior stock.
+**Interpreted or new:** The clearest native outlines preserve the engraved detail. The inventory cross-references related dimensions, reflections and prior stock. The revised strokes in rope-border.json follow the MacKellar impressions and the 1890 Chicago setting. Thin engraved lines and intervals are restored from the clearer repetitions.
 
 - [MacKellar, Smiths & Jordan, 1878, p. 651, numbered combination borders.](https://archive.org/details/eleventhbookofsp00mack/page/n607/mode/1up) — United States original published in 1878, public domain. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
 - [MacKellar, Smiths & Jordan, 1885, p. 651, numbered combination borders.](https://archive.org/details/cu31924032183760/page/n757/mode/1up) — United States original published in 1885, public domain. [Rights basis](https://archive.org/details/cu31924032183760).
@@ -114,6 +114,7 @@ The fonts and editable font source data are available under your choice of the [
 - [MacKellar, Smiths & Jordan, 1885, p. 654, numbered combination borders.](https://archive.org/details/cu31924032183760/page/n763/mode/1up) — United States original published in 1885, public domain. [Rights basis](https://archive.org/details/cu31924032183760).
 - [MacKellar, Smiths & Jordan, 1878, p. 655, numbered combination borders.](https://archive.org/details/eleventhbookofsp00mack/page/n615/mode/1up) — United States original published in 1878, public domain. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
 - [MacKellar, Smiths & Jordan, 1885, p. 655, numbered combination borders.](https://archive.org/details/cu31924032183760/page/n765/mode/1up) — United States original published in 1885, public domain. [Rights basis](https://archive.org/details/cu31924032183760).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 461, printed page 451.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=461) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

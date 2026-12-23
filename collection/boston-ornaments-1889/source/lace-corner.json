@@ -1,0 +1,90 @@
+{
+  "id": "boston-1889-p269-corner-78-right",
+  "catalogue": {
+    "source_index": 6,
+    "printed_page": 269,
+    "pdf_page": 277
+  },
+  "previous_recipe": {
+    "file": "reference/boston-269.jp2",
+    "box": [
+      352,
+      1552,
+      537,
+      1744
+    ],
+    "height": 1800,
+    "max_ink_dimension": 1800,
+    "center_vertical": true,
+    "y_min": 0,
+    "bearings": [
+      64,
+      64
+    ],
+    "paper_normalization_radius": 12,
+    "threshold": 230,
+    "frame_threshold": 230,
+    "blur": 0.3,
+    "component_min_area": 2,
+    "fill_holes": 0,
+    "tolerance": 0.15,
+    "notes": "Native scan crop measured against the page grid; catalogue label excluded. Observed orientation retained. Reviewed native contact sheets; recorded masks exclude nested neighbours and catalogue labels without changing ornamental linework. Retain pale hairlines in the monochrome edition at the reviewed lightest-ink threshold.",
+    "multitone": {
+      "thresholds": {
+        "primary": 180,
+        "secondary": 215,
+        "tertiary": 230
+      },
+      "notes": "Three disjoint regions interpret scan ink strengths after local paper correction; the printed page does not establish separately coloured inks."
+    },
+    "erase": [
+      [
+        0,
+        181,
+        90,
+        192
+      ]
+    ]
+  },
+  "companion": "boston-1889-p269-corner-78-left",
+  "note": "Read the three open diamonds and the interlaced rules from MacKellar No. 202. Reflect all four paths in the same vertical axis to follow the right print of Boston No. 78. Scale together to the original ink width.",
+  "reference_source_index": 25,
+  "applied_transform": [
+    -0.9883333333333333,
+    0.0,
+    0.0,
+    0.9880356993644344,
+    1906.2533333333333,
+    10.992041389592664
+  ],
+  "check": {
+    "source": {
+      "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 462, printed page 452.",
+      "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=462",
+      "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+      "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+      "sha256": "aea6dee7313d3c964eb8b3e47a4c4cae052e0344ecde9baf9bbb5232bd3f6cc9",
+      "pixels": [
+        2456,
+        4086
+      ],
+      "pdf_page": 462,
+      "hathi_page": 462,
+      "image_object": 6462,
+      "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+      "printed_page": 452
+    },
+    "loose": [
+      1222,
+      3179,
+      1500,
+      3456
+    ],
+    "right_setting": [
+      1950,
+      2037,
+      2260,
+      2332
+    ]
+  }
+}

@@ -42,7 +42,8 @@
         0.999592573,
         26.267001298,
         -40.163990126
-      ]
+      ],
+      "notes": "Compare banner-details.json and the glyph drawing."
     },
     "": {
       "file": "reference/palmer-rey-1887-n0223.jp2",
@@ -75,7 +76,8 @@
         0.999592573,
         26.173053502,
         -33.582372787
-      ]
+      ],
+      "notes": "Compare banner-details.json and the glyph drawing."
     },
     "": {
       "file": "reference/palmer-rey-1887-n0223.jp2",
@@ -108,7 +110,8 @@
         0.999592573,
         25.846333265,
         -10.6936232
-      ]
+      ],
+      "notes": "Compare banner-details.json and the glyph drawing."
     },
     "": {
       "file": "reference/palmer-rey-1887-n0223.jp2",
@@ -174,7 +177,8 @@
         0.999857021,
         15.421750451,
         -23.883077502
-      ]
+      ],
+      "notes": "Compare banner-details.json and the glyph drawing."
     },
     "": {
       "file": "reference/palmer-rey-1887-n0223.jp2",
@@ -207,7 +211,8 @@
         0.999592573,
         25.808967951,
         -8.075954569
-      ]
+      ],
+      "notes": "Compare banner-details.json and the glyph drawing."
     },
     "": {
       "file": "reference/palmer-rey-1887-n0223.jp2",
@@ -240,7 +245,8 @@
         0.999592573,
         25.819757935,
         -8.83185888
-      ]
+      ],
+      "notes": "Compare banner-details.json and the glyph drawing."
     },
     "": {
       "file": "reference/palmer-rey-1887-n0223.jp2",
@@ -345,7 +351,8 @@
         0.999592573,
         25.933985964,
         -16.83423048
-      ]
+      ],
+      "notes": "Compare banner-details.json and the glyph drawing."
     },
     "": {
       "file": "reference/palmer-rey-1887-n0223.jp2",
@@ -390,45 +397,96 @@
       ]
     },
     "": {
-      "file": "reference/palmer-rey-1887-n0223.jp2",
+      "file": "reference/marder-luse-1890-hathi-457.png",
       "box": [
-        3188,
-        1600,
-        3372,
-        1680
+        594,
+        1091,
+        651,
+        1225
       ],
-      "rotation": 270,
-      "erase": [],
-      "threshold": 161,
-      "blur": 0.27,
-      "component_min_area": 4,
+      "threshold": 149,
+      "rotation": 0,
+      "erase": [
+        [
+          30,
+          0,
+          52,
+          1
+        ]
+      ],
+      "blur": 0.12,
+      "component_min_area": 2,
+      "alphamax": 0.94,
+      "tolerance": 0.16,
       "fill_holes": 0,
-      "alphamax": 0.92,
-      "tolerance": 0.12,
-      "height": 1640,
-      "y_min": 80,
-      "center_vertical": true,
-      "max_ink_dimension": 2680,
+      "advance_width": 846,
+      "height": 1640.4127533877388,
+      "y_min": 71.0170109079081,
       "bearings": [
-        80,
-        80
+        104.65164603771362,
+        101.8447217767573
       ],
-      "frame_threshold": 175,
+      "notes": "The two studs are open. The six hanging cords end in separate round loops.",
+      "frame_threshold": 191,
       "multitone": {
         "thresholds": {
-          "primary": 82,
-          "secondary": 126,
-          "tertiary": 175
+          "primary": 73,
+          "secondary": 132,
+          "tertiary": 191
         },
         "separation": "native-mask-bands"
       },
+      "monochrome_threshold_regions": [
+        {
+          "points_fraction": [
+            [
+              0,
+              0.055
+            ],
+            [
+              1,
+              0.055
+            ],
+            [
+              1,
+              0.17
+            ],
+            [
+              0,
+              0.17
+            ]
+          ],
+          "threshold": 136
+        },
+        {
+          "points_fraction": [
+            [
+              0.38,
+              0.015
+            ],
+            [
+              0.56,
+              0.015
+            ],
+            [
+              0.56,
+              0.032
+            ],
+            [
+              0.38,
+              0.032
+            ]
+          ],
+          "threshold": 220
+        }
+      ],
       "post_trace_transform": [
-        0.999592573,
-        0.028542728,
-        -0.028542728,
-        0.999592573,
-        25.861406846,
-        -11.7496197
+        0.989943357913199,
+        0,
+        0,
+        0.989943357913199,
+        -4.242123332738288,
+        16.588375447310682
       ]
     },
     "": {
@@ -527,7 +585,8 @@
         0.999592573,
         26.050297549,
         -24.982567995
-      ]
+      ],
+      "notes": "Compare banner-details.json and the glyph drawing."
     },
     "": {
       "file": "reference/palmer-rey-1887-n0223.jp2",
@@ -788,92 +847,49 @@
         0.999592573,
         26.061755073,
         -25.785237515
-      ]
+      ],
+      "notes": "Compare banner-details.json and the glyph drawing."
     },
     "": {
-      "file": "reference/palmer-rey-1887-n0223.jp2",
+      "file": "reference/marder-luse-1890-hathi-457.png",
       "box": [
-        3199,
-        1424,
-        3384,
-        1572
+        773,
+        839,
+        880,
+        977
       ],
-      "rotation": 270,
+      "threshold": 131,
+      "rotation": 0,
       "erase": [],
-      "threshold": 172,
-      "blur": 0.27,
-      "component_min_area": 4,
+      "blur": 0.12,
+      "component_min_area": 5,
+      "alphamax": 0.94,
+      "tolerance": 0.16,
       "fill_holes": 0,
-      "alphamax": 0.72,
-      "tolerance": 0.12,
-      "height": 1640,
-      "y_min": 80,
-      "center_vertical": true,
-      "max_ink_dimension": 2680,
+      "advance_width": 1425,
+      "height": 1641.8004264648403,
+      "y_min": 79.05466565566587,
       "bearings": [
-        80,
-        80
+        90.13526432700279,
+        72.921875
       ],
-      "frame_threshold": 175,
+      "notes": "Open the light arcs inside each scroll and the small gap at the end of each hanging stem.",
+      "frame_threshold": 191,
       "multitone": {
         "thresholds": {
-          "primary": 82,
-          "secondary": 126,
-          "tertiary": 175
+          "primary": 73,
+          "secondary": 132,
+          "tertiary": 191
         },
         "separation": "native-mask-bands"
       },
-      "monochrome_threshold_regions": [
-        {
-          "points_fraction": [
-            [
-              0.78,
-              1
-            ],
-            [
-              0.78,
-              0.0
-            ],
-            [
-              1.0,
-              0.0
-            ],
-            [
-              1.0,
-              1
-            ]
-          ],
-          "threshold": 188
-        },
-        {
-          "points_fraction": [
-            [
-              0.34,
-              1
-            ],
-            [
-              0.34,
-              0.67
-            ],
-            [
-              0.74,
-              0.67
-            ],
-            [
-              0.74,
-              1
-            ]
-          ],
-          "threshold": 179
-        }
-      ],
       "post_trace_transform": [
-        0.999592573,
-        0.028542728,
-        -0.028542728,
-        0.999592573,
-        25.979824375,
-        -20.045491376
+        1.0140830305527118,
+        0,
+        0,
+        1.0140830305527118,
+        -6.641369981144749,
+        -13.22689012463104
       ]
     },
     "": {
@@ -910,35 +926,35 @@
       ]
     },
     "": {
-      "file": "reference/palmer-rey-1887-n0223.jp2",
+      "file": "reference/marder-luse-1890-hathi-457.png",
       "box": [
-        3204,
-        1276,
-        3388,
-        1396
+        653,
+        1091,
+        734,
+        1229
       ],
-      "rotation": 270,
+      "threshold": 169,
+      "rotation": 0,
       "erase": [],
-      "threshold": 173,
-      "blur": 0.27,
-      "component_min_area": 4,
+      "blur": 0.12,
+      "component_min_area": 2,
+      "alphamax": 0.94,
+      "tolerance": 0.16,
       "fill_holes": 0,
-      "alphamax": 0.92,
-      "tolerance": 0.12,
-      "height": 1640,
-      "y_min": 80,
-      "center_vertical": true,
-      "max_ink_dimension": 2680,
+      "advance_width": 1141,
+      "height": 1650.4387933854316,
+      "y_min": 82.0439858010703,
       "bearings": [
-        80,
-        80
+        97.90007329561253,
+        92.39494703241826
       ],
-      "frame_threshold": 175,
+      "notes": "Follow the long outer edge and its short return at the tip. Retain the row of short dashes in the upper arc and the small dots in the lower one.",
+      "frame_threshold": 191,
       "multitone": {
         "thresholds": {
-          "primary": 82,
-          "secondary": 126,
-          "tertiary": 175
+          "primary": 73,
+          "secondary": 132,
+          "tertiary": 191
         },
         "separation": "native-mask-bands"
       },
@@ -946,20 +962,41 @@
         {
           "points_fraction": [
             [
-              0.0,
-              0.98
+              0,
+              0.71
             ],
             [
-              0.0,
-              0.25
+              0.264,
+              0.71
             ],
             [
-              0.25,
-              0.25
+              0.264,
+              1
             ],
             [
-              0.25,
-              0.98
+              0,
+              1
+            ]
+          ],
+          "threshold": 213
+        },
+        {
+          "points_fraction": [
+            [
+              0.4,
+              0.8
+            ],
+            [
+              1,
+              0.8
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0.4,
+              1
             ]
           ],
           "threshold": 181
@@ -967,118 +1004,165 @@
         {
           "points_fraction": [
             [
-              0.25,
-              1.0
+              0.77,
+              0
             ],
             [
-              0.25,
-              0.6
+              1,
+              0
             ],
             [
-              0.5,
-              0.6
+              1,
+              0.12
             ],
             [
-              0.5,
-              1.0
+              0.77,
+              0.12
             ]
           ],
-          "threshold": 187
+          "threshold": 133
         },
         {
           "points_fraction": [
             [
-              0.73,
-              1.0
+              0.04,
+              0.11
             ],
             [
-              0.73,
-              0.19
+              0.52,
+              0.11
             ],
             [
-              0.99,
-              0.19
+              0.52,
+              0.242
             ],
             [
-              0.99,
-              1.0
+              0.04,
+              0.242
             ]
           ],
-          "threshold": 181
+          "threshold": 193
+        },
+        {
+          "points_fraction": [
+            [
+              0.3,
+              0.248
+            ],
+            [
+              0.379,
+              0.248
+            ],
+            [
+              0.379,
+              0.272
+            ],
+            [
+              0.3,
+              0.272
+            ]
+          ],
+          "threshold": 233
+        },
+        {
+          "points_fraction": [
+            [
+              0.31,
+              0.279
+            ],
+            [
+              0.35,
+              0.279
+            ],
+            [
+              0.35,
+              0.322
+            ],
+            [
+              0.31,
+              0.322
+            ]
+          ],
+          "threshold": 211
+        },
+        {
+          "points_fraction": [
+            [
+              0.24,
+              0.328
+            ],
+            [
+              0.33,
+              0.328
+            ],
+            [
+              0.33,
+              0.46
+            ],
+            [
+              0.24,
+              0.46
+            ]
+          ],
+          "threshold": 176
         }
       ],
       "post_trace_transform": [
-        0.999592573,
-        0.028542728,
-        -0.028542728,
-        0.999592573,
-        25.92341257,
-        -16.093499633
+        1.0115292194122711,
+        0,
+        0,
+        1.0115292194122711,
+        7.301964870431448,
+        -13.039760823683196
       ]
     },
     "": {
-      "file": "reference/palmer-rey-1887-n0223.jp2",
+      "file": "reference/marder-luse-1890-hathi-457.png",
       "box": [
-        3096,
-        2156,
-        3372,
-        2240
+        823,
+        1022,
+        880,
+        1229
       ],
-      "rotation": 270,
-      "erase": [],
-      "threshold": 168,
-      "blur": 0.27,
-      "component_min_area": 6,
+      "threshold": 117,
+      "rotation": 0,
+      "erase": [
+        [
+          8,
+          1,
+          19,
+          8
+        ]
+      ],
+      "blur": 0.12,
+      "component_min_area": 2,
+      "alphamax": 0.94,
+      "tolerance": 0.16,
       "fill_holes": 0,
-      "alphamax": 0.72,
-      "tolerance": 0.12,
-      "height": 1640,
-      "y_min": 80,
-      "center_vertical": true,
-      "max_ink_dimension": 2680,
+      "advance_width": 582,
+      "height": 1645.34375,
+      "y_min": 80.203125,
       "bearings": [
-        80,
-        80
+        67.15625,
+        88.859375
       ],
-      "frame_threshold": 175,
+      "notes": "The small teardrop above the scalloped mount remains open. Keep both arcs on the mount and the fine line on the stem of the tassel.",
+      "frame_threshold": 191,
       "multitone": {
         "thresholds": {
-          "primary": 82,
-          "secondary": 126,
-          "tertiary": 175
+          "primary": 73,
+          "secondary": 132,
+          "tertiary": 191
         },
         "separation": "native-mask-bands"
       },
-      "monochrome_threshold_regions": [
-        {
-          "points_fraction": [
-            [
-              0.0,
-              1
-            ],
-            [
-              0.0,
-              0.07
-            ],
-            [
-              0.19,
-              0.07
-            ],
-            [
-              0.19,
-              1
-            ]
-          ],
-          "threshold": 175
-        }
-      ],
       "post_trace_transform": [
-        0.999592573,
-        0.028542728,
-        -0.028542728,
-        0.999592573,
-        25.807759912,
-        -7.991324061
+        1.0078749086928545,
+        0,
+        0,
+        1.0078749086928545,
+        1.4008752424060162,
+        -4.97434322563106
       ]
     },
     "": {

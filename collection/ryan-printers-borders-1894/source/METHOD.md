@@ -25,3 +25,62 @@ The comparison inventory in `palmer-rey-1887-comparisons.json` gives the previou
 Recover the scalloped turn, the narrow shaded corner and the open Greek key. The loose pieces on printed page 73 show the complete arc of Half Nonpareil Border No. 55 and its junction at the tip. The corner of No. 64 preserves all four notches on each arm. On printed page 74, Nonpareil Border No. 122 has the same open key as the smaller No. 86. It separates the straight flanks and keeps the horizontal ends square.
 
 The comparison inventory in `marder-luse-1889-comparisons.json` gives the previous recipe and the selected impression for each revised drawing. Earlier assignments and advances stay in place. Native coordinates precede the page turn. The tracing recipe includes any additional turn used to retain the catalogue orientation.
+
+## Half Nonpareil waves
+
+The two short waves share a 25-pixel period. No. 57 is deeper than
+No. 62. The three long waves measure 50 pixels per period and about
+six pixels from centre to crest. No. 58 is fine, No. 65 medium and
+No. 87 heavy. Keep the light corner with the light row. The longer
+corners appear in the Ryan book facing the other way.
+
+The five strips each fill one advance. Start and end at the same
+height with level tangents. Set another copy directly beside the
+first. The corners are separate illustrations drawn to fit their
+original frames. Match the scale of their waves when combining them
+with the strips.
+
+For a raster line, align copies to whole pixels. Some text renderers
+round the origin of each character independently and can leave a faint
+one-pixel seam. In a vector layout the periods meet exactly. For raster
+output, render a line at 1,024 pixels per em before reducing it as one
+image. At that scale each of these five periods has a whole-pixel width.
+
+In the 1890 Chicago specimen use the detached turns for the corner
+profiles. Check both full edges of the frame for each period and
+amplitude. Remove the small slope of the scan before fitting a wave
+to the middle of the stroke. Divide the ink area by the fitted centre
+line length to estimate the line weight. Repeated scans show the same
+impression. The narrow gaps and weights are approximate.
+
+The measurements, crops and transforms are in `chicago-waves.json`.
+The angles in degrees increase clockwise. The deviation is the root
+mean square distance from the fitted wave along the vertical axis.
+For each half wave draw a cubic from one extremum to the next with
+horizontal handles of 36.5 percent of its length. At the turn place
+a quarter circle between two such runs. Expand the centre line by
+half the recorded width on either side. The editable final outlines
+are in `source/glyphs`.
+
+## Leaves and beads in Nonpareil No. 29
+
+The single square above the Ryan caption for No. 29 has a straight
+stem. Compare Chicago page 429 in the 1890 guide. In this setting
+characters 13, 14 and 15 are the corner, the short section and a
+strip four times as long. The separate No. 14 has a pair of beads
+at the right, one on each side of the stem. In the Palmer & Rey
+assortment on page 215, the character numbered 14 repeats the
+curved stem of No. 17. Keep the two forms distinct.
+
+Use the slender outer rules and small dots of the paler settings.
+Rotate the detached Chicago corner clockwise to compare the two
+round beads at the foot. Keep the opening around the right angle
+and the two large dots separate. For a repeated line, use copies
+of the same sort with no added tracking. To combine the short
+and long pieces, set the short one at a quarter of the point size
+of the long one and align the central stems.
+
+The source boxes and transforms are in `chicago-border-comparisons.json`.
+The outlines are in `source/glyphs`. Place repeated copies side by side
+with no extra tracking. For raster output, set the line at 1,024 pixels
+per em and reduce it as a unit to avoid fractional rounding at joins.

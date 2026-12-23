@@ -4,7 +4,7 @@ Numbered ornamental leaves, pictures, chromatic inserts and engraved floral ribb
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**81 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**81 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/MacKellarCombinationBorders69to711878-Regular.otf) · [TTF](fonts/MacKellarCombinationBorders69to711878-Regular.ttf) · [WOFF2](web/MacKellarCombinationBorders69to711878-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -102,7 +102,7 @@ The fonts and editable font source data are available under your choice of the [
 
 **Observed:** The 1878 and 1885 original impressions show the same three plates. The 1878 impression of Series 70 preserves the foundry’s red chromatic overlay.
 
-**Interpreted or new:** The clearest native outlines preserve the engraved detail. The inventory cross-references related dimensions, reflections and prior stock.
+**Interpreted or new:** The clearest native outlines preserve the engraved detail. The inventory cross-references related dimensions, reflections and prior stock. The revised strokes in ribbon-border.json follow the MacKellar impressions and the 1890 Chicago setting. Thin engraved lines and intervals are restored from the clearer repetitions.
 
 - [MacKellar, Smiths & Jordan, 1878, p. 644, numbered combination borders.](https://archive.org/details/eleventhbookofsp00mack/page/n593/mode/1up) — United States original published in 1878, public domain. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
 - [MacKellar, Smiths & Jordan, 1885, p. 644, numbered combination borders.](https://archive.org/details/cu31924032183760/page/n743/mode/1up) — United States original published in 1885, public domain. [Rights basis](https://archive.org/details/cu31924032183760).
@@ -110,6 +110,7 @@ The fonts and editable font source data are available under your choice of the [
 - [MacKellar, Smiths & Jordan, 1885, p. 645, numbered combination borders.](https://archive.org/details/cu31924032183760/page/n745/mode/1up) — United States original published in 1885, public domain. [Rights basis](https://archive.org/details/cu31924032183760).
 - [MacKellar, Smiths & Jordan, 1878, p. 646, numbered combination borders.](https://archive.org/details/eleventhbookofsp00mack/page/n597/mode/1up) — United States original published in 1878, public domain. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
 - [MacKellar, Smiths & Jordan, 1885, p. 646, numbered combination borders.](https://archive.org/details/cu31924032183760/page/n747/mode/1up) — United States original published in 1885, public domain. [Rights basis](https://archive.org/details/cu31924032183760).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 460, printed page 450.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=460) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

@@ -14422,45 +14422,49 @@
       ]
     },
     "": {
-      "file": "reference/boston-269.jp2",
       "box": [
-        352,
-        1552,
-        537,
-        1744
+        1176,
+        1288,
+        1391,
+        1470
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "rotation": 0,
+      "erase": [],
+      "height": 1791.9010788107712,
+      "y_min": 4.0,
+      "center_vertical": false,
       "bearings": [
-        64,
-        64
+        63.64624040177233,
+        0
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 230,
-      "frame_threshold": 230,
-      "blur": 0.3,
+      "blur": 0.1,
+      "threshold": 147,
       "component_min_area": 2,
       "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Native scan crop measured against the page grid; catalogue label excluded. Observed orientation retained. Reviewed native contact sheets; recorded masks exclude nested neighbours and catalogue labels without changing ornamental linework. Retain pale hairlines in the monochrome edition at the reviewed lightest-ink threshold.",
+      "alphamax": 0.86,
+      "tolerance": 0.17,
+      "frame_threshold": 217,
       "multitone": {
         "thresholds": {
-          "primary": 180,
-          "secondary": 215,
-          "tertiary": 230
+          "primary": 57,
+          "secondary": 105,
+          "tertiary": 217
         },
-        "notes": "Three disjoint regions interpret scan ink strengths after local paper correction; the printed page does not establish separately coloured inks."
+        "separation": "native-mask-bands"
       },
-      "erase": [
-        [
-          0,
-          181,
-          90,
-          192
-        ]
-      ]
+      "file": "reference/msj-1885-p593-leaf-0661.jp2",
+      "advance_width": 1907,
+      "ink_width": 1800.353759598228,
+      "center": false,
+      "post_trace_transform": [
+        -0.9883333333333333,
+        0.0,
+        0.0,
+        0.9880356993644344,
+        1906.2533333333333,
+        10.992041389592664
+      ],
+      "notes": "Read the three open diamonds and the interlaced rules from MacKellar No. 202. Reflect all four paths in the same vertical axis to follow the right print of Boston No. 78. Scale together to the original ink width."
     },
     "": {
       "blur": 0.22,

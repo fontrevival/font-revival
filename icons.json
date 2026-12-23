@@ -842,17 +842,21 @@
       "id": "marder-luse",
       "name": "Marder, Luse & Co.",
       "description": "Chicago foundry stock from Marder, Luse & Co. and its identified American Type Founders Company reissues.",
-      "icon_count": 375,
+      "icon_count": 406,
       "plates": [
         "american-type-founders-company-hiawatha-ornaments-1896",
         "marder-body-logotypes-1889",
         "marder-display-logotypes-1889",
+        "marder-luse-banner-border-1890",
         "marder-luse-banquet-initials-1890",
+        "marder-luse-border-pieces-1890",
         "marder-luse-claytonian-ornaments-1890",
         "marder-luse-combination-borders-1889",
+        "marder-luse-combination-borders-1890",
         "marder-luse-composing-room-1890",
         "marder-luse-display-logotypes-1890",
         "marder-luse-display-ornaments-1889",
+        "marder-luse-floral-borders-1890",
         "marder-luse-jobbing-ornaments-1890",
         "marder-luse-letterhead-cuts-1889",
         "marder-luse-letterhead-ornaments-1889",
@@ -210732,7 +210736,7 @@
       "kind": "icons",
       "name": "Boston Ornaments 1889",
       "style": "Regular",
-      "version": "1.014",
+      "version": "1.015",
       "postscript_name": "BostonOrnaments1889-Regular",
       "year": 1889,
       "designer": "Individual designers and engravers unidentified",
@@ -210742,7 +210746,7 @@
       "copyright": "Copyright (c) 2026 Harold Lehmann",
       "sample_text": "",
       "observed": "Individually catalogued historical impressions from the 1889 Boston specimen; see each icon and source/inventory.json for subjects, pages, specimen numbers, crop evidence and review status.",
-      "reconstructed": "No new pictorial content. Thresholding, documented crop cleanup, cubic curve fitting and font-unit rounding interpret the scanned impressions. Names, search tags, Private Use assignments, scale and bearings are new project work. Paper, catalogue numbers and prices are excluded. Multi-tone companions separate observed ink strengths into three disjoint vector regions at default opacities 1, 0.55 and 0.25; these are modern interpretations, not evidence of separately printed inks. The monochrome fastener outlines use fitted circles and straight edges. Their fine gaps are approximate.",
+      "reconstructed": "No new pictorial content. Thresholding, documented crop cleanup, cubic curve fitting and font-unit rounding interpret the scanned impressions. Names, search tags, Private Use assignments, scale and bearings are new project work. Paper, catalogue numbers and prices are excluded. Multi-tone companions separate observed ink strengths into three disjoint vector regions at default opacities 1, 0.55 and 0.25; these are modern interpretations, not evidence of separately printed inks. The monochrome fastener outlines use fitted circles and straight edges. Their fine gaps are approximate. The right corner of No. 78 reflects the stronger MacKellar impression of the left corner. The two Boston prints establish the orientation of each piece.",
       "sources": [
         {
           "title": "Specimen book from the Boston type foundry (1889), printed p. 258; PDF page 266, Internet Archive leaf 266",
@@ -226345,8 +226349,8 @@
           "id": "boston-1889-p269-corner-78-right",
           "name": "Dotted lace leaf, right corner",
           "specimen_number": "corner-78-right",
-          "printed_page": 269,
-          "pdf_page": 277,
+          "printed_page": null,
+          "pdf_page": null,
           "tags": [
             "corner",
             "frame",
@@ -226358,7 +226362,7 @@
           ],
           "codepoint": "E1A5",
           "glyph": "uniE1A5",
-          "source_index": 6,
+          "source_index": 25,
           "recommended_min_px": 64,
           "multitone_layers": [
             {
@@ -226376,7 +226380,14 @@
               "role": "tertiary",
               "opacity": 0.25
             }
-          ]
+          ],
+          "catalogue_location": {
+            "source_index": 6,
+            "printed_page": 269,
+            "pdf_page": 277
+          },
+          "source_label": "MacKellar p. 593, Corner No. 202, reflected for the right corner",
+          "source_location": "1885 revised MacKellar specimen, printed p. 593, Cornell archive leaf n661"
         },
         {
           "id": "boston-1889-p269-corner-77-left",
@@ -245272,7 +245283,7 @@
       "kind": "icons",
       "name": "Boston Supplementary Ornaments 1889",
       "style": "Regular",
-      "version": "1.007",
+      "version": "1.009",
       "postscript_name": "BostonSupplementaryOrnaments1889-Regular",
       "year": 1889,
       "designer": "Individual engravers unidentified in the specimen",
@@ -245282,7 +245293,7 @@
       "copyright": "Copyright (c) 2026 Harold Lehmann",
       "sample_text": "",
       "observed": "230 distinct complete ornaments selected from printed pages 287–295. Independent pieces, repeat cells and arranged specimens carry precise source locators.",
-      "reconstructed": "No new decorative content. Exact crops, local paper and contrast correction, Potrace outlines and measured rigid rotation preserve the historical proportions. Modern advances and Private Use codes provide digital delivery. Three-tone artwork uses separations of the observed ink strength.",
+      "reconstructed": "No new decorative content. Exact crops, local paper and contrast correction, Potrace outlines and measured rigid rotation preserve the historical proportions. Modern advances and Private Use codes provide digital delivery. Three-tone artwork uses separations of the observed ink strength. Distinguish open, half-shaded and solid lozenges, restore the fine ring links and locate the detached shaded piece in the Boston specimen. The widths of the hairlines and small counters are approximate. Join the broken scallop and the inner hairline of a cusp. Square the stepped and hooked frets and distinguish the open and solid centres of their corners. Fine rules and small openings follow the clearer impressions. Stroke weights are approximate.",
       "revival": {
         "author": "Harold Lehmann",
         "tools": [
@@ -245915,6 +245926,108 @@
           "image_object": 2430,
           "source_pdf_sha256": "59acbb7032ddc8e0a7dcba0326b1de7ab62c664008ab57a499d17cd200161bb5",
           "printed_page": 136
+        },
+        {
+          "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 436, printed page 426.",
+          "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=436",
+          "file": "reference/marder-luse-1890-hathi-436.png",
+          "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+          "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+          "sha256": "8b27414fed6e6eb9b6c74741a306f066ecd8f5a896b7a2447682c05d5364c5ed",
+          "pixels": [
+            2472,
+            4088
+          ],
+          "pdf_page": 436,
+          "hathi_page": 436,
+          "image_object": 6098,
+          "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+          "printed_page": 426
+        },
+        {
+          "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 432, printed page 424.",
+          "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=432",
+          "file": "reference/marder-luse-1890-hathi-432.png",
+          "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+          "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+          "sha256": "68851fbeb9cffc5918b5a5b5ae2511aaa1fb1cd5752b185dd0955d099a8c24d3",
+          "pixels": [
+            2472,
+            4088
+          ],
+          "pdf_page": 432,
+          "hathi_page": 432,
+          "image_object": 6042,
+          "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+          "printed_page": 424
+        },
+        {
+          "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 437, printed page 427.",
+          "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=437",
+          "file": "reference/marder-luse-1890-hathi-437.png",
+          "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+          "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+          "sha256": "98ccef2bb4591f0de3388dbdb73d51f3035b8edc97d366e3e5541cde25efcc13",
+          "pixels": [
+            2472,
+            4088
+          ],
+          "pdf_page": 437,
+          "hathi_page": 437,
+          "image_object": 6112,
+          "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+          "printed_page": 427
+        },
+        {
+          "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 440, printed page 430.",
+          "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=440",
+          "file": "reference/marder-luse-1890-hathi-440.png",
+          "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+          "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+          "sha256": "8609ac52ac6e9c8dde5b318a12fc49b33a56517e73e626f418ab3e99be0a4f50",
+          "pixels": [
+            2472,
+            4088
+          ],
+          "pdf_page": 440,
+          "hathi_page": 440,
+          "image_object": 6154,
+          "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+          "printed_page": 430
+        },
+        {
+          "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 441, printed page 431.",
+          "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=441",
+          "file": "reference/marder-luse-1890-hathi-441.png",
+          "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+          "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+          "sha256": "808383575a4e5f9936ec534c66fd436fe4bbe03641f02714ef3a4ae084677373",
+          "pixels": [
+            2472,
+            4088
+          ],
+          "pdf_page": 441,
+          "hathi_page": 441,
+          "image_object": 6168,
+          "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+          "printed_page": 431
+        },
+        {
+          "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 442, printed page 432.",
+          "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=442",
+          "file": "reference/marder-luse-1890-hathi-442.png",
+          "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+          "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+          "sha256": "cf3c704ed708813aac4065cf75433ae0f87525b6df635e5724ef763adcc131b8",
+          "pixels": [
+            2472,
+            4088
+          ],
+          "pdf_page": 442,
+          "hathi_page": 442,
+          "image_object": 6182,
+          "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+          "printed_page": 432
         }
       ],
       "icons": [
@@ -246459,7 +246572,7 @@
         },
         {
           "id": "boston-1889-p288-nonp-201-repeat",
-          "name": "Double scalloped hairline with curled flower corner · repeat",
+          "name": "Two scallops meeting at a point",
           "specimen_number": "Nonpareil Border No. 201, repeat",
           "source_label": "Cincinnati Type Foundry · Nonpareil Border No. 201, repeat",
           "printed_page": 288,
@@ -246646,7 +246759,7 @@
         },
         {
           "id": "boston-1889-p288-nonp-205-corner",
-          "name": "Reverse black cusp border · corner",
+          "name": "Plain corner with a double inward cusp",
           "specimen_number": "Nonpareil Border No. 205, corner",
           "source_label": "Cincinnati Type Foundry · Nonpareil Border No. 205, corner",
           "printed_page": 288,
@@ -246729,7 +246842,7 @@
         },
         {
           "id": "boston-1889-p288-nonp-212-corner",
-          "name": "Square wave border · corner",
+          "name": "Square waves at an open corner",
           "specimen_number": "Nonpareil Border No. 212, corner",
           "source_label": "Cincinnati Type Foundry · Nonpareil Border No. 212, corner",
           "printed_page": 288,
@@ -246749,7 +246862,7 @@
         },
         {
           "id": "boston-1889-p288-nonp-212-repeat",
-          "name": "Square wave border · repeat",
+          "name": "Square step between short rules",
           "specimen_number": "Nonpareil Border No. 212, repeat",
           "source_label": "Cincinnati Type Foundry · Nonpareil Border No. 212, repeat",
           "printed_page": 288,
@@ -247068,7 +247181,7 @@
         },
         {
           "id": "boston-1889-p289-nonp-225-corner",
-          "name": "Compact interlocked spiral border · corner",
+          "name": "Hooked fret around an open square",
           "specimen_number": "Nonpareil Border No. 225, corner",
           "source_label": "Cincinnati Type Foundry · Nonpareil Border No. 225, corner",
           "printed_page": 289,
@@ -247078,7 +247191,7 @@
             "ornament",
             "border",
             "corner",
-            "spiral",
+            "fret",
             "geometric",
             "cincinnati"
           ],
@@ -247088,7 +247201,7 @@
         },
         {
           "id": "boston-1889-p289-nonp-225-repeat",
-          "name": "Compact interlocked spiral border · repeat",
+          "name": "Hooked fret with a central opening",
           "specimen_number": "Nonpareil Border No. 225, repeat",
           "source_label": "Cincinnati Type Foundry · Nonpareil Border No. 225, repeat",
           "printed_page": 289,
@@ -247098,7 +247211,7 @@
             "ornament",
             "border",
             "repeat",
-            "spiral",
+            "fret",
             "geometric",
             "cincinnati"
           ],
@@ -247108,7 +247221,7 @@
         },
         {
           "id": "boston-1889-p289-nonp-226-corner",
-          "name": "Long squared fret border · corner",
+          "name": "Long fret with a solid square at the turn",
           "specimen_number": "Nonpareil Border No. 226, corner",
           "source_label": "Cincinnati Type Foundry · Nonpareil Border No. 226, corner",
           "printed_page": 289,
@@ -247128,7 +247241,7 @@
         },
         {
           "id": "boston-1889-p289-nonp-226-repeat",
-          "name": "Long squared fret border · repeat",
+          "name": "Long fret with a central upright",
           "specimen_number": "Nonpareil Border No. 226, repeat",
           "source_label": "Cincinnati Type Foundry · Nonpareil Border No. 226, repeat",
           "printed_page": 289,
@@ -247552,7 +247665,7 @@
         },
         {
           "id": "boston-1889-p290-half-12-repeat",
-          "name": "Fine outlined diamond and bead border · repeat",
+          "name": "Hollow lozenge with short points",
           "specimen_number": "Half-Nonpareil Border No. 12, repeat",
           "source_label": "Cincinnati Type Foundry · Half-Nonpareil Border No. 12, repeat",
           "printed_page": 290,
@@ -247597,7 +247710,7 @@
         },
         {
           "id": "boston-1889-p290-half-15-repeat",
-          "name": "Fine pointed lozenge border · repeat",
+          "name": "Pointed lozenge with the lower half shaded",
           "specimen_number": "Half-Nonpareil Border No. 15, repeat",
           "source_label": "Cincinnati Type Foundry · Half-Nonpareil Border No. 15, repeat",
           "printed_page": 290,
@@ -247616,7 +247729,7 @@
         },
         {
           "id": "boston-1889-p290-half-16-corner",
-          "name": "Solid lozenge, bead and ray corner",
+          "name": "Solid lozenges and beads at the turn",
           "specimen_number": "Half-Nonpareil Border No. 16, corner",
           "source_label": "Cincinnati Type Foundry · Half-Nonpareil Border No. 16, corner",
           "printed_page": 290,
@@ -247636,7 +247749,7 @@
         },
         {
           "id": "boston-1889-p290-half-16-repeat",
-          "name": "Solid lozenge and bead border · repeat",
+          "name": "Solid lozenge with tapered ends",
           "specimen_number": "Half-Nonpareil Border No. 16, repeat",
           "source_label": "Cincinnati Type Foundry · Half-Nonpareil Border No. 16, repeat",
           "printed_page": 290,
@@ -247795,7 +247908,7 @@
         },
         {
           "id": "boston-1889-p290-half-9-corner",
-          "name": "Corner from slender rules with ring nodes",
+          "name": "Open rings on a fine right angle",
           "specimen_number": "Half-Nonpareil Border No. 9, corner",
           "source_label": "Cincinnati Type Foundry · Half-Nonpareil Border No. 9, corner",
           "printed_page": 290,
@@ -247815,7 +247928,7 @@
         },
         {
           "id": "boston-1889-p290-half-9-repeat",
-          "name": "Fine hairline with ring nodes · repeat",
+          "name": "Open ring on a fine rule",
           "specimen_number": "Half-Nonpareil Border No. 9, repeat",
           "source_label": "Cincinnati Type Foundry · Half-Nonpareil Border No. 9, repeat",
           "printed_page": 290,
@@ -367125,7 +367238,7 @@
       "kind": "icons",
       "name": "Cincinnati Original Borders 1882",
       "style": "Regular",
-      "version": "1.000",
+      "version": "1.001",
       "year": 1882,
       "postscript_name": "CincinnatiOriginalBorders1882-Regular",
       "foundry": "Cincinnati Type Foundry",
@@ -367134,7 +367247,7 @@
       "copyright": "Copyright (c) 2026 Harold Lehmann",
       "description": "Turns, ends and repeats from the Original Borders, including waves, toothed rules, interlaced frets and a daisy in a square.",
       "observed": "The Cincinnati Type Foundry groups the borders on pages 80, 81 and 83a by body size and number. A change in the number of parallel lines, the ornament at the bend or the pattern of the comb can distinguish two similar corners.",
-      "reconstructed": "The drawings preserve the proportions of the printed pieces. Measured tilt is corrected after tracing. The three Pica corners use the clearer 1896 setting of the same designs.",
+      "reconstructed": "The drawings preserve the proportions of the printed pieces. Measured tilt is corrected after tracing. The three Pica corners use the clearer 1896 setting of the same designs. Restore the tight rounded turn and eleven even half waves on both arms of Half Nonpareil No. 7. Stroke widths follow the long runs of the same sorts.",
       "sources": [
         {
           "title": "American Type Founders Company, Specimens of Type, 1896. Part 29, PDF p. 9, printed folio 688",
@@ -367198,6 +367311,40 @@
           ],
           "pdf_page": null,
           "printed_page": "83a"
+        },
+        {
+          "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 432, printed page 424.",
+          "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=432",
+          "file": "reference/marder-luse-1890-hathi-432.png",
+          "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+          "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+          "sha256": "68851fbeb9cffc5918b5a5b5ae2511aaa1fb1cd5752b185dd0955d099a8c24d3",
+          "pixels": [
+            2472,
+            4088
+          ],
+          "pdf_page": 432,
+          "hathi_page": 432,
+          "image_object": 6042,
+          "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+          "printed_page": 424
+        },
+        {
+          "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 434, printed page 424.",
+          "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=434",
+          "file": "reference/marder-luse-1890-hathi-434.png",
+          "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+          "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+          "sha256": "db0904a3107830d25b50fc5814b71094cb2de8f2661854f025a66c80a69927ac",
+          "pixels": [
+            2472,
+            4088
+          ],
+          "pdf_page": 434,
+          "hathi_page": 434,
+          "image_object": 6070,
+          "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+          "printed_page": 424
         }
       ],
       "icons": [
@@ -367633,7 +367780,7 @@
       "web_bundle_parts": [
         {
           "file": "cincinnati-original-borders-1882-web.zip",
-          "bytes": 154514
+          "bytes": 157282
         }
       ]
     },
@@ -451268,7 +451415,7 @@
       "schema_version": 1,
       "kind": "icons",
       "id": "mackellar-combination-borders-46-49-1878",
-      "version": "1.001",
+      "version": "1.002",
       "name": "MacKellar Combination Borders 46-49 1878",
       "style": "Regular",
       "year": 1878,
@@ -451279,7 +451426,7 @@
       "copyright": "Copyright (c) 2026 Harold Lehmann",
       "description": "Individually numbered Minionette combination border components from Series 46 through 49.",
       "observed": "The four complete numbered charts agree on printed p. 630 in the original 1878 and 1885 editions. Individual captions and larger settings establish the stock relationships.",
-      "reconstructed": "The 1878 and 1885 specimens show the catalogue numbers and direction of the pieces. Four counterparts in the 1882 Cincinnati Type Foundry book supply sharper impressions. Series 47 No. 1 uses the opposite hand reflected to follow the MacKellar setting.",
+      "reconstructed": "The 1878 and 1885 specimens show the catalogue numbers and direction of the pieces. Four counterparts in the 1882 Cincinnati Type Foundry book supply sharper impressions. Series 47 No. 1 uses the opposite hand reflected to follow the MacKellar setting. The revised strokes in rule-scrolls.json follow the MacKellar impressions and the 1890 Chicago setting. Thin engraved lines and intervals are restored from the clearer repetitions.",
       "sources": [
         {
           "title": "MacKellar, Smiths & Jordan, 1878, p. 630, numbered combination borders.",
@@ -451340,6 +451487,40 @@
           ],
           "pdf_page": null,
           "printed_page": 77
+        },
+        {
+          "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 462, printed page 452.",
+          "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=462",
+          "file": "reference/marder-luse-1890-hathi-462.png",
+          "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+          "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+          "sha256": "aea6dee7313d3c964eb8b3e47a4c4cae052e0344ecde9baf9bbb5232bd3f6cc9",
+          "pixels": [
+            2456,
+            4086
+          ],
+          "pdf_page": 462,
+          "hathi_page": 462,
+          "image_object": 6462,
+          "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+          "printed_page": 452
+        },
+        {
+          "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 463, printed page 453.",
+          "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=463",
+          "file": "reference/marder-luse-1890-hathi-463.png",
+          "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+          "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+          "sha256": "2e8fc46d2ba222e76859898b24ee9842e5d8ea925133471d1861264cd24871d8",
+          "pixels": [
+            2456,
+            4086
+          ],
+          "pdf_page": 463,
+          "hathi_page": 463,
+          "image_object": 6476,
+          "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+          "printed_page": 453
         }
       ],
       "icons": [
@@ -453417,7 +453598,7 @@
       "schema_version": 1,
       "kind": "icons",
       "id": "mackellar-combination-borders-59-61-1878",
-      "version": "1.000",
+      "version": "1.001",
       "name": "MacKellar Combination Borders 59-61 1878",
       "style": "Regular",
       "year": 1878,
@@ -453428,7 +453609,7 @@
       "copyright": "Copyright (c) 2026 Harold Lehmann",
       "description": "Individually numbered fine engraved foliate border stock from Series 59 through 61.",
       "observed": "The two original editions agree on the stock on printed pp. 637 and 638. The Series 61 specimen identifies working combinations with Series 34, 35 and 43.",
-      "reconstructed": "The clearest native outlines preserve the engraved detail. The inventory cross-references related dimensions, reflections and prior stock.",
+      "reconstructed": "The clearest native outlines preserve the engraved detail. The inventory cross-references related dimensions, reflections and prior stock. The revised strokes in curled-ends.json follow the MacKellar impressions and the 1890 Chicago setting. Thin engraved lines and intervals are restored from the clearer repetitions.",
       "sources": [
         {
           "title": "MacKellar, Smiths & Jordan, 1878, p. 637, numbered combination borders.",
@@ -453485,6 +453666,40 @@
             2780,
             3802
           ]
+        },
+        {
+          "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 462, printed page 452.",
+          "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=462",
+          "file": "reference/marder-luse-1890-hathi-462.png",
+          "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+          "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+          "sha256": "aea6dee7313d3c964eb8b3e47a4c4cae052e0344ecde9baf9bbb5232bd3f6cc9",
+          "pixels": [
+            2456,
+            4086
+          ],
+          "pdf_page": 462,
+          "hathi_page": 462,
+          "image_object": 6462,
+          "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+          "printed_page": 452
+        },
+        {
+          "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 463, printed page 453.",
+          "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=463",
+          "file": "reference/marder-luse-1890-hathi-463.png",
+          "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+          "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+          "sha256": "2e8fc46d2ba222e76859898b24ee9842e5d8ea925133471d1861264cd24871d8",
+          "pixels": [
+            2456,
+            4086
+          ],
+          "pdf_page": 463,
+          "hathi_page": 463,
+          "image_object": 6476,
+          "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+          "printed_page": 453
         }
       ],
       "icons": [
@@ -456763,7 +456978,7 @@
       "schema_version": 1,
       "kind": "icons",
       "id": "mackellar-combination-borders-69-71-1878",
-      "version": "1.000",
+      "version": "1.001",
       "name": "MacKellar Combination Borders 69-71 1878",
       "style": "Regular",
       "year": 1878,
@@ -456774,7 +456989,7 @@
       "copyright": "Copyright (c) 2026 Harold Lehmann",
       "description": "Numbered ornamental leaves, pictures, chromatic inserts and engraved floral ribbons from Series 69 to 71.",
       "observed": "The 1878 and 1885 original impressions show the same three plates. The 1878 impression of Series 70 preserves the foundry’s red chromatic overlay.",
-      "reconstructed": "The clearest native outlines preserve the engraved detail. The inventory cross-references related dimensions, reflections and prior stock.",
+      "reconstructed": "The clearest native outlines preserve the engraved detail. The inventory cross-references related dimensions, reflections and prior stock. The revised strokes in ribbon-border.json follow the MacKellar impressions and the 1890 Chicago setting. Thin engraved lines and intervals are restored from the clearer repetitions.",
       "sources": [
         {
           "title": "MacKellar, Smiths & Jordan, 1878, p. 644, numbered combination borders.",
@@ -456859,6 +457074,23 @@
             2780,
             3802
           ]
+        },
+        {
+          "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 460, printed page 450.",
+          "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=460",
+          "file": "reference/marder-luse-1890-hathi-460.png",
+          "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+          "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+          "sha256": "388e531db5c30d0416dee54fd153e5f462cc47948ff92b09d46b7958e5bbc64c",
+          "pixels": [
+            2464,
+            4084
+          ],
+          "pdf_page": 460,
+          "hathi_page": 460,
+          "image_object": 6434,
+          "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+          "printed_page": 450
         }
       ],
       "icons": [
@@ -457974,7 +458206,7 @@
         },
         {
           "id": "mackellar-1878-border-71-no-31",
-          "name": "Square corner with a large open centre and plaid ribbon",
+          "name": "Square ribbon corner with two diagonal scrolls",
           "specimen_number": "Series 71, No. 31",
           "codepoint": "E03A",
           "glyph": "uniE03A",
@@ -457986,7 +458218,10 @@
           "tags": [
             "letterpress",
             "ornament",
-            "border"
+            "border",
+            "ribbon",
+            "scroll",
+            "corner"
           ],
           "recommended_min_px": 40
         },
@@ -460716,7 +460951,7 @@
       "schema_version": 1,
       "kind": "icons",
       "id": "mackellar-combination-borders-77-86-1878",
-      "version": "1.000",
+      "version": "1.001",
       "name": "MacKellar Combination Borders 77-86 1878",
       "style": "Regular",
       "year": 1878,
@@ -460727,7 +460962,7 @@
       "copyright": "Copyright (c) 2026 Harold Lehmann",
       "description": "Numbered ornamental medallions, chromatic stock, drapery, rope, meander and elliptical border castings.",
       "observed": "Matched original numbered charts on pp. 651–655 of the 1878 and 1885 Eleventh Book of Specimens. The stock inventory records duplicate orientations, casting sizes and chromatic roles.",
-      "reconstructed": "The clearest native outlines preserve the engraved detail. The inventory cross-references related dimensions, reflections and prior stock.",
+      "reconstructed": "The clearest native outlines preserve the engraved detail. The inventory cross-references related dimensions, reflections and prior stock. The revised strokes in rope-border.json follow the MacKellar impressions and the 1890 Chicago setting. Thin engraved lines and intervals are restored from the clearer repetitions.",
       "sources": [
         {
           "title": "MacKellar, Smiths & Jordan, 1878, p. 651, numbered combination borders.",
@@ -460868,6 +461103,23 @@
             2780,
             3802
           ]
+        },
+        {
+          "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 461, printed page 451.",
+          "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=461",
+          "file": "reference/marder-luse-1890-hathi-461.png",
+          "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+          "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+          "sha256": "98892eb0a19c61e74b867c3943a7d2cb91ddb31ca7fe339379265d905eb83d70",
+          "pixels": [
+            1236,
+            2044
+          ],
+          "pdf_page": 461,
+          "hathi_page": 461,
+          "image_object": 6448,
+          "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+          "printed_page": 451
         }
       ],
       "icons": [
@@ -503267,6 +503519,188 @@
     },
     {
       "schema_version": 1,
+      "id": "marder-luse-banner-border-1890",
+      "kind": "icons",
+      "name": "Marder Luse Banner Border 1890",
+      "style": "Regular",
+      "version": "1.000",
+      "year": 1890,
+      "postscript_name": "MarderLuseBannerBorder1890-Regular",
+      "foundry": "Marder, Luse & Co., Chicago",
+      "designer": "Historical engravers uncredited",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "description": "The tassel, short twist, fringe, pole end, centre ornament and price flourish of the Banner Border on page 446.",
+      "observed": "The hanging cords and the turns of fringe differ from the second Banner Border on page 447. The first set has solid studs and four scalloped cords per length. The two pole ends have pointed tips.",
+      "reconstructed": "Compare the assembled settings with the separate characters. Fit one hand of each pair. The smaller turns of cord, the shading on the crest and the hatching on the tassel are approximate. Use the clearer half of each scroll for its reflection.",
+      "sources": [
+        {
+          "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 456, printed page 446.",
+          "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=456",
+          "file": "reference/marder-luse-1890-hathi-456.png",
+          "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+          "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+          "sha256": "3ddac812d5630b7455108d276acc0040598afc9e6c106cc92275debd496c28d3",
+          "pixels": [
+            2472,
+            4088
+          ],
+          "pdf_page": 456,
+          "hathi_page": 456,
+          "image_object": 6378,
+          "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+          "printed_page": 446
+        }
+      ],
+      "icons": [
+        {
+          "id": "marder-luse-1890-p456-banner-14",
+          "name": "Hanging tassel with a flat lower edge",
+          "specimen_number": "Banner Border, character 14",
+          "source_label": "Banner Border, character 14",
+          "tags": [
+            "banner",
+            "cord",
+            "tassel",
+            "fringe"
+          ],
+          "codepoint": "E000",
+          "glyph": "uniE000",
+          "source_index": 0,
+          "printed_page": 446,
+          "pdf_page": 456,
+          "recommended_min_px": 76,
+          "source_location": "University of Michigan copy, HathiTrust page 456, printed page 446"
+        },
+        {
+          "id": "marder-luse-1890-p456-banner-15",
+          "name": "Short twist beside a straight cord",
+          "specimen_number": "Banner Border, character 15",
+          "source_label": "Banner Border, character 15",
+          "tags": [
+            "banner",
+            "cord",
+            "twist"
+          ],
+          "codepoint": "E001",
+          "glyph": "uniE001",
+          "source_index": 0,
+          "printed_page": 446,
+          "pdf_page": 456,
+          "recommended_min_px": 76,
+          "source_location": "University of Michigan copy, HathiTrust page 456, printed page 446"
+        },
+        {
+          "id": "marder-luse-1890-p456-banner-16",
+          "name": "Four scalloped cords below two studs",
+          "specimen_number": "Banner Border, character 16",
+          "source_label": "Banner Border, character 16",
+          "tags": [
+            "banner",
+            "fringe",
+            "scallops",
+            "cords"
+          ],
+          "codepoint": "E002",
+          "glyph": "uniE002",
+          "source_index": 0,
+          "printed_page": 446,
+          "pdf_page": 456,
+          "recommended_min_px": 76,
+          "source_location": "University of Michigan copy, HathiTrust page 456, printed page 446"
+        },
+        {
+          "id": "marder-luse-1890-p456-banner-20",
+          "name": "Flared pole end with two cords",
+          "specimen_number": "Banner Border, character 20",
+          "source_label": "Banner Border, character 20",
+          "tags": [
+            "banner",
+            "cords",
+            "pole",
+            "finial"
+          ],
+          "codepoint": "E003",
+          "glyph": "uniE003",
+          "source_index": 0,
+          "printed_page": 446,
+          "pdf_page": 456,
+          "recommended_min_px": 119,
+          "source_location": "University of Michigan copy, HathiTrust page 456, printed page 446"
+        },
+        {
+          "id": "marder-luse-1890-p456-banner-22",
+          "name": "Crest with shaded scrolls and a central ring",
+          "specimen_number": "Banner Border, character 22",
+          "source_label": "Banner Border, character 22",
+          "tags": [
+            "banner",
+            "crest",
+            "scrolls",
+            "ring"
+          ],
+          "codepoint": "E004",
+          "glyph": "uniE004",
+          "source_index": 0,
+          "printed_page": 446,
+          "pdf_page": 456,
+          "recommended_min_px": 119,
+          "source_location": "University of Michigan copy, HathiTrust page 456, printed page 446"
+        },
+        {
+          "id": "marder-luse-1890-p456-banner-price",
+          "name": "Four rising waves against a sloping stroke",
+          "specimen_number": "Banner Border, ornament beside the price",
+          "source_label": "Banner Border, ornament beside the price",
+          "tags": [
+            "flourish",
+            "wave",
+            "price",
+            "terminal"
+          ],
+          "codepoint": "E005",
+          "glyph": "uniE005",
+          "source_index": 0,
+          "printed_page": 446,
+          "pdf_page": 456,
+          "recommended_min_px": 76,
+          "source_location": "University of Michigan copy, HathiTrust page 456, printed page 446"
+        }
+      ],
+      "sample_text": "     ",
+      "font_export_glyphs": "encoded",
+      "cff_charstring_chunk_bytes": 48000,
+      "compact_svg_paths": true,
+      "sprite_max_bytes": 8000000,
+      "web_bundle_max_bytes": 95000000,
+      "proof_source_image": {
+        "max_pixels": 800,
+        "jpeg_quality": 91
+      },
+      "proof_tone_image": {
+        "max_pixels": 490,
+        "jpeg_quality": 91
+      },
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "FontTools",
+          "skia-pathops"
+        ],
+        "notes": "Page numbers count from the first image of the University of Michigan copy. The inventory pairs printed folios with scan numbers, PDF image objects and native coordinates."
+      },
+      "proof_specimen_labels": true,
+      "characters": 7,
+      "glyphs": 8,
+      "web_bundle_parts": [
+        {
+          "file": "marder-luse-banner-border-1890-web.zip",
+          "bytes": 77909
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
       "id": "marder-luse-banquet-initials-1890",
       "kind": "icons",
       "name": "Marder Luse Banquet Initials 1890",
@@ -503636,6 +504070,201 @@
       "sample_text": "            ",
       "characters": 14,
       "glyphs": 15
+    },
+    {
+      "schema_version": 1,
+      "id": "marder-luse-border-pieces-1890",
+      "kind": "icons",
+      "name": "Marder Luse Border Pieces 1890",
+      "style": "Regular",
+      "version": "1.000",
+      "year": 1890,
+      "postscript_name": "MarderLuseBorderPieces1890-Regular",
+      "foundry": "Marder, Luse & Co., Chicago",
+      "designer": "Historical engravers uncredited",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "description": "Three loose pieces of type border from the Chicago specimen, a wave, a square floral stop and a folded scroll.",
+      "observed": "The thin corner of No. 58 has the same pitch as No. 65 but a finer stroke. The flower and scroll appear as individual sorts in Nos. 128 and 140. The 1889 abridgement also lists all three.",
+      "reconstructed": "Fit the corner to the long printed waves. Square the lines around the flower. Compare the scroll with its impressions in the frame. Widths of the fine openings and the taper of the inner curls are approximate.",
+      "sources": [
+        {
+          "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 432, printed page 424.",
+          "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=432",
+          "file": "reference/marder-luse-1890-hathi-432.png",
+          "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+          "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+          "sha256": "68851fbeb9cffc5918b5a5b5ae2511aaa1fb1cd5752b185dd0955d099a8c24d3",
+          "pixels": [
+            2472,
+            4088
+          ],
+          "pdf_page": 432,
+          "hathi_page": 432,
+          "image_object": 6042,
+          "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+          "printed_page": 424
+        },
+        {
+          "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 448, printed page 438.",
+          "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=448",
+          "file": "reference/marder-luse-1890-hathi-448.png",
+          "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+          "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+          "sha256": "6421b4628b62a8411bba4aaaae8c69891cd648bc3a7e9609f112a92c904ba184",
+          "pixels": [
+            2464,
+            4084
+          ],
+          "pdf_page": 448,
+          "hathi_page": 448,
+          "image_object": 6266,
+          "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+          "printed_page": 438
+        },
+        {
+          "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 452, printed page 442.",
+          "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=452",
+          "file": "reference/marder-luse-1890-hathi-452.png",
+          "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+          "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+          "sha256": "3d792b1e7b63eefc23da412d32687ace3f588a69f9f3be8fa2f662b39e32e9bd",
+          "pixels": [
+            2464,
+            4084
+          ],
+          "pdf_page": 452,
+          "hathi_page": 452,
+          "image_object": 6322,
+          "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+          "printed_page": 442
+        },
+        {
+          "title": "Abridged Specimen Book of Printing Type from Marder, Luse & Co., Type Founders, Chicago, Ill., 1889. New York Public Library copy, HathiTrust page 79, printed page 73.",
+          "url": "https://hdl.handle.net/2027/nyp.33433000824080?urlappend=%3Bseq=79",
+          "file": "reference/marder-luse-1889-hathi-079.png",
+          "rights": "Original United States printing published in Chicago in 1889. The printing is in the public domain.",
+          "rights_url": "https://hdl.handle.net/2027/nyp.33433000824080",
+          "sha256": "42baf6e80443489be26573635612cf26a1286f3d22baaca71b277286145a7f17",
+          "pixels": [
+            4968,
+            6814
+          ],
+          "pdf_page": 79,
+          "hathi_page": 79,
+          "image_object": 1100,
+          "source_pdf_sha256": "6de15b9425fe4385c3eadc631d03081ce0954392a42e91327367f0a030539ffc",
+          "printed_page": 73
+        },
+        {
+          "title": "Abridged Specimen Book of Printing Type from Marder, Luse & Co., Type Founders, Chicago, Ill., 1889. New York Public Library copy, HathiTrust page 81, printed page 75.",
+          "url": "https://hdl.handle.net/2027/nyp.33433000824080?urlappend=%3Bseq=81",
+          "file": "reference/marder-luse-1889-hathi-081.png",
+          "rights": "Original United States printing published in Chicago in 1889. The printing is in the public domain.",
+          "rights_url": "https://hdl.handle.net/2027/nyp.33433000824080",
+          "sha256": "4990575cdd799d7938c04cb54f97200551079dd88ee2295032438dfa16844252",
+          "pixels": [
+            4968,
+            6814
+          ],
+          "pdf_page": 81,
+          "hathi_page": 81,
+          "image_object": 1128,
+          "source_pdf_sha256": "6de15b9425fe4385c3eadc631d03081ce0954392a42e91327367f0a030539ffc",
+          "printed_page": 75
+        }
+      ],
+      "icons": [
+        {
+          "id": "marder-luse-1890-p432-border-58-c",
+          "name": "Fine wave turning through a right angle",
+          "specimen_number": "Half Nonpareil Border No. 58, corner",
+          "source_label": "Half Nonpareil Border No. 58, corner",
+          "tags": [
+            "border",
+            "wave",
+            "corner",
+            "undulating"
+          ],
+          "codepoint": "E000",
+          "glyph": "uniE000",
+          "source_index": 0,
+          "printed_page": 424,
+          "pdf_page": 432,
+          "recommended_min_px": 64,
+          "source_location": "University of Michigan copy, HathiTrust page 432, printed page 424"
+        },
+        {
+          "id": "marder-luse-1890-p448-border-128-s",
+          "name": "Flower in a square with an L-shaped rule and an upright",
+          "specimen_number": "Pica Border No. 128, short terminal",
+          "source_label": "Pica Border No. 128, short terminal",
+          "tags": [
+            "border",
+            "square",
+            "flower",
+            "fret",
+            "terminal"
+          ],
+          "codepoint": "E001",
+          "glyph": "uniE001",
+          "source_index": 1,
+          "printed_page": 438,
+          "pdf_page": 448,
+          "recommended_min_px": 92,
+          "source_location": "University of Michigan copy, HathiTrust page 448, printed page 438"
+        },
+        {
+          "id": "marder-luse-1890-p452-border-140-u3",
+          "name": "Scroll with a waved foot and a folded right end",
+          "specimen_number": "Pica Border No. 140, character 3",
+          "source_label": "Pica Border No. 140, character 3",
+          "tags": [
+            "border",
+            "folded",
+            "wave",
+            "scrollwork"
+          ],
+          "codepoint": "E002",
+          "glyph": "uniE002",
+          "source_index": 2,
+          "printed_page": 442,
+          "pdf_page": 452,
+          "recommended_min_px": 92,
+          "source_location": "University of Michigan copy, HathiTrust page 452, printed page 442"
+        }
+      ],
+      "sample_text": "  ",
+      "font_export_glyphs": "encoded",
+      "cff_charstring_chunk_bytes": 48000,
+      "compact_svg_paths": true,
+      "sprite_max_bytes": 8000000,
+      "web_bundle_max_bytes": 95000000,
+      "proof_source_image": {
+        "max_pixels": 800,
+        "jpeg_quality": 91
+      },
+      "proof_tone_image": {
+        "max_pixels": 490,
+        "jpeg_quality": 91
+      },
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "FontTools",
+          "skia-pathops"
+        ],
+        "notes": "Page numbers count from the first image of the University of Michigan copy. The inventory pairs printed folios with scan numbers, PDF image objects and native coordinates."
+      },
+      "proof_specimen_labels": true,
+      "characters": 4,
+      "glyphs": 5,
+      "web_bundle_parts": [
+        {
+          "file": "marder-luse-border-pieces-1890-web.zip",
+          "bytes": 35922
+        }
+      ]
     },
     {
       "schema_version": 1,
@@ -504480,6 +505109,212 @@
         {
           "file": "marder-luse-combination-borders-1889-web.zip",
           "bytes": 169018
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "marder-luse-combination-borders-1890",
+      "kind": "icons",
+      "name": "Marder Luse Combination Borders 1890",
+      "style": "Regular",
+      "version": "1.000",
+      "year": 1890,
+      "postscript_name": "MarderLuseCombinationBorders1890-Regular",
+      "foundry": "Marder, Luse & Co., Chicago",
+      "designer": "Historical engravers uncredited",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "description": "Corners and repeating tiles from the Great Primer and Double Pica combination borders on page 440 and the pointed arch of No. 12 on page 453.",
+      "observed": "No. 91 uses a single square on all three sides of its setting. Nos. 22 and 23 each pair a corner with a different repeat. The fan in No. 22 is half as wide again as its corner. In No. 12 the two rising stems of character 5 meet in a point, visible in the loose sort and in all four directions around the frame.",
+      "reconstructed": "Fit the rays, pointed leaves, hatching and dots to repeated impressions in the three settings. Align the end rules of adjoining tiles. Fine tapers, the shadings between rays and the spacing of the engraved lines are approximate. Use the 28 repetitions around the frame to follow the turns of the pointed arch. Centre the diamond above its rule.",
+      "sources": [
+        {
+          "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 450, printed page 440.",
+          "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=450",
+          "file": "reference/marder-luse-1890-hathi-450.png",
+          "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+          "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+          "sha256": "586e680bc7b9a049ec708775969cc2d674dac57d786a441a53357a161a5fa26a",
+          "pixels": [
+            1236,
+            2044
+          ],
+          "pdf_page": 450,
+          "hathi_page": 450,
+          "image_object": 6294,
+          "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+          "printed_page": 440
+        },
+        {
+          "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 463, printed page 453.",
+          "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=463",
+          "file": "reference/marder-luse-1890-hathi-463.png",
+          "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+          "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+          "sha256": "2e8fc46d2ba222e76859898b24ee9842e5d8ea925133471d1861264cd24871d8",
+          "pixels": [
+            2456,
+            4086
+          ],
+          "pdf_page": 463,
+          "hathi_page": 463,
+          "image_object": 6476,
+          "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+          "printed_page": 453
+        }
+      ],
+      "icons": [
+        {
+          "id": "marder-luse-1890-p450-combination-91-repeat",
+          "name": "Twelve slanting rays in a square",
+          "specimen_number": "Great Primer Combination Border No. 91, repeat",
+          "source_label": "Great Primer Combination Border No. 91, repeat",
+          "tags": [
+            "border",
+            "rays",
+            "tile",
+            "repeat",
+            "starburst"
+          ],
+          "codepoint": "E000",
+          "glyph": "uniE000",
+          "source_index": 0,
+          "printed_page": 440,
+          "pdf_page": 450,
+          "recommended_min_px": 48,
+          "source_location": "University of Michigan copy, HathiTrust page 450, printed page 440"
+        },
+        {
+          "id": "marder-luse-1890-p450-combination-22-corner",
+          "name": "Eight-pointed star with a scalloped rim",
+          "specimen_number": "Double Pica Combination Border No. 22, corner",
+          "source_label": "Double Pica Combination Border No. 22, corner",
+          "tags": [
+            "border",
+            "star",
+            "corner",
+            "rosette",
+            "circle"
+          ],
+          "codepoint": "E001",
+          "glyph": "uniE001",
+          "source_index": 0,
+          "printed_page": 440,
+          "pdf_page": 450,
+          "recommended_min_px": 116,
+          "source_location": "University of Michigan copy, HathiTrust page 450, printed page 440"
+        },
+        {
+          "id": "marder-luse-1890-p450-combination-22-repeat",
+          "name": "Dotted fan between two half wheels",
+          "specimen_number": "Double Pica Combination Border No. 22, repeat",
+          "source_label": "Double Pica Combination Border No. 22, repeat",
+          "tags": [
+            "border",
+            "fan",
+            "scallops",
+            "spokes",
+            "repeat"
+          ],
+          "codepoint": "E002",
+          "glyph": "uniE002",
+          "source_index": 0,
+          "printed_page": 440,
+          "pdf_page": 450,
+          "recommended_min_px": 116,
+          "source_location": "University of Michigan copy, HathiTrust page 450, printed page 440"
+        },
+        {
+          "id": "marder-luse-1890-p450-combination-23-corner",
+          "name": "Four barbs in a circle and striped diamond frame",
+          "specimen_number": "Double Pica Combination Border No. 23, corner",
+          "source_label": "Double Pica Combination Border No. 23, corner",
+          "tags": [
+            "border",
+            "barbs",
+            "corner",
+            "circle",
+            "diamond"
+          ],
+          "codepoint": "E003",
+          "glyph": "uniE003",
+          "source_index": 0,
+          "printed_page": 440,
+          "pdf_page": 450,
+          "recommended_min_px": 116,
+          "source_location": "University of Michigan copy, HathiTrust page 450, printed page 440"
+        },
+        {
+          "id": "marder-luse-1890-p450-combination-23-repeat",
+          "name": "Four outward points inside an almond",
+          "specimen_number": "Double Pica Combination Border No. 23, repeat",
+          "source_label": "Double Pica Combination Border No. 23, repeat",
+          "tags": [
+            "border",
+            "almond",
+            "repeat",
+            "star"
+          ],
+          "codepoint": "E004",
+          "glyph": "uniE004",
+          "source_index": 0,
+          "printed_page": 440,
+          "pdf_page": 450,
+          "recommended_min_px": 116,
+          "source_location": "University of Michigan copy, HathiTrust page 450, printed page 440"
+        },
+        {
+          "id": "marder-luse-1890-p463-combination-12-5",
+          "name": "Pointed arch with two scrolls and an open diamond",
+          "specimen_number": "Combination Border No. 12, character 5",
+          "source_label": "Combination Border No. 12, character 5",
+          "tags": [
+            "border",
+            "pointed arch",
+            "curls",
+            "scroll",
+            "diamond",
+            "repeat"
+          ],
+          "codepoint": "E005",
+          "glyph": "uniE005",
+          "source_index": 1,
+          "printed_page": 453,
+          "pdf_page": 463,
+          "recommended_min_px": 80,
+          "source_location": "University of Michigan copy, HathiTrust page 463, printed page 453"
+        }
+      ],
+      "sample_text": "     ",
+      "font_export_glyphs": "encoded",
+      "cff_charstring_chunk_bytes": 48000,
+      "compact_svg_paths": true,
+      "sprite_max_bytes": 8000000,
+      "web_bundle_max_bytes": 95000000,
+      "proof_source_image": {
+        "max_pixels": 800,
+        "jpeg_quality": 91
+      },
+      "proof_tone_image": {
+        "max_pixels": 490,
+        "jpeg_quality": 91
+      },
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "FontTools",
+          "skia-pathops"
+        ],
+        "notes": "Page numbers count from the first image of the University of Michigan copy. The inventory pairs printed folios with scan numbers, PDF image objects and native coordinates."
+      },
+      "proof_specimen_labels": true,
+      "characters": 7,
+      "glyphs": 8,
+      "web_bundle_parts": [
+        {
+          "file": "marder-luse-combination-borders-1890-web.zip",
+          "bytes": 86806
         }
       ]
     },
@@ -507224,6 +508059,396 @@
         {
           "file": "marder-luse-display-ornaments-1889-web.zip",
           "bytes": 130785
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "marder-luse-floral-borders-1890",
+      "kind": "icons",
+      "name": "Marder Luse Floral Borders 1890",
+      "style": "Regular",
+      "version": "1.000",
+      "year": 1890,
+      "postscript_name": "MarderLuseFloralBorders1890-Regular",
+      "foundry": "Marder, Luse & Co., Chicago",
+      "designer": "Historical engravers uncredited",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "description": "Eight sprigs, six corners and two joining pieces from the pica borders on printed page 444.",
+      "observed": "Nos. 147–154 show both hands of each sprig below the assembled border. No. 149 has barbs and a short lozenge link. The last four frames share two bead-tipped corners.",
+      "reconstructed": "Compare the loose sorts with the frames to draw one hand of each design. Fit the rule axes and the return at each corner. The small leaves, dotted petals and turns of the tendrils are interpreted from the printed shapes.",
+      "sources": [
+        {
+          "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 454, printed page 444.",
+          "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=454",
+          "file": "reference/marder-luse-1890-hathi-454.png",
+          "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+          "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+          "sha256": "d80b54d11911d9c649a116119621785658fb3d74309a26d3708e133047a0802a",
+          "pixels": [
+            2464,
+            4084
+          ],
+          "pdf_page": 454,
+          "hathi_page": 454,
+          "image_object": 6350,
+          "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+          "printed_page": 444
+        }
+      ],
+      "icons": [
+        {
+          "id": "marder-luse-1890-p454-pica-147-1",
+          "name": "Three-lobed leaf with two buds",
+          "specimen_number": "Pica Border No. 147, character 1",
+          "source_label": "Pica Border No. 147, character 1",
+          "tags": [
+            "border",
+            "sprig",
+            "buds",
+            "leaf",
+            "twig"
+          ],
+          "codepoint": "E000",
+          "glyph": "uniE000",
+          "source_index": 0,
+          "printed_page": 444,
+          "pdf_page": 454,
+          "recommended_min_px": 76,
+          "source_location": "University of Michigan copy, HathiTrust page 454, printed page 444"
+        },
+        {
+          "id": "marder-luse-1890-p454-pica-147-3",
+          "name": "Bud and two curled shoots at a corner",
+          "specimen_number": "Pica Border No. 147, character 3",
+          "source_label": "Pica Border No. 147, character 3",
+          "tags": [
+            "border",
+            "corner",
+            "buds",
+            "leaf",
+            "hook"
+          ],
+          "codepoint": "E001",
+          "glyph": "uniE001",
+          "source_index": 0,
+          "printed_page": 444,
+          "pdf_page": 454,
+          "recommended_min_px": 76,
+          "source_location": "University of Michigan copy, HathiTrust page 454, printed page 444"
+        },
+        {
+          "id": "marder-luse-1890-p454-pica-148-1",
+          "name": "Pointed leaf above a pendant flower",
+          "specimen_number": "Pica Border No. 148, character 1",
+          "source_label": "Pica Border No. 148, character 1",
+          "tags": [
+            "border",
+            "sprig",
+            "ivy",
+            "leaf",
+            "flower",
+            "rosette",
+            "dots"
+          ],
+          "codepoint": "E002",
+          "glyph": "uniE002",
+          "source_index": 0,
+          "printed_page": 444,
+          "pdf_page": 454,
+          "recommended_min_px": 76,
+          "source_location": "University of Michigan copy, HathiTrust page 454, printed page 444"
+        },
+        {
+          "id": "marder-luse-1890-p454-pica-148-3",
+          "name": "Pointed leaf and half a dotted flower",
+          "specimen_number": "Pica Border No. 148, character 3",
+          "source_label": "Pica Border No. 148, character 3",
+          "tags": [
+            "border",
+            "corner",
+            "ivy",
+            "leaf",
+            "dots"
+          ],
+          "codepoint": "E003",
+          "glyph": "uniE003",
+          "source_index": 0,
+          "printed_page": 444,
+          "pdf_page": 454,
+          "recommended_min_px": 76,
+          "source_location": "University of Michigan copy, HathiTrust page 454, printed page 444"
+        },
+        {
+          "id": "marder-luse-1890-p454-pica-149-1",
+          "name": "Cluster of leaves on a barbed stem",
+          "specimen_number": "Pica Border No. 149, character 1",
+          "source_label": "Pica Border No. 149, character 1",
+          "tags": [
+            "border",
+            "sprig",
+            "leaf",
+            "barbs"
+          ],
+          "codepoint": "E004",
+          "glyph": "uniE004",
+          "source_index": 0,
+          "printed_page": 444,
+          "pdf_page": 454,
+          "recommended_min_px": 76,
+          "source_location": "University of Michigan copy, HathiTrust page 454, printed page 444"
+        },
+        {
+          "id": "marder-luse-1890-p454-pica-149-3",
+          "name": "Leaf and bells on crossed barbed stems",
+          "specimen_number": "Pica Border No. 149, character 3",
+          "source_label": "Pica Border No. 149, character 3",
+          "tags": [
+            "border",
+            "corner",
+            "leaf",
+            "barbs",
+            "bells"
+          ],
+          "codepoint": "E005",
+          "glyph": "uniE005",
+          "source_index": 0,
+          "printed_page": 444,
+          "pdf_page": 454,
+          "recommended_min_px": 76,
+          "source_location": "University of Michigan copy, HathiTrust page 454, printed page 444"
+        },
+        {
+          "id": "marder-luse-1890-p454-pica-149-4",
+          "name": "Rule with four barbs",
+          "specimen_number": "Pica Border No. 149, character 4",
+          "source_label": "Pica Border No. 149, character 4",
+          "tags": [
+            "border",
+            "rule",
+            "barbs",
+            "repeat"
+          ],
+          "codepoint": "E006",
+          "glyph": "uniE006",
+          "source_index": 0,
+          "printed_page": 444,
+          "pdf_page": 454,
+          "recommended_min_px": 76,
+          "source_location": "University of Michigan copy, HathiTrust page 454, printed page 444"
+        },
+        {
+          "id": "marder-luse-1890-p454-pica-149-5",
+          "name": "Rule with a slanting lozenge",
+          "specimen_number": "Pica Border No. 149, character 5",
+          "source_label": "Pica Border No. 149, character 5",
+          "tags": [
+            "border",
+            "rule",
+            "lozenge",
+            "repeat",
+            "diamond"
+          ],
+          "codepoint": "E007",
+          "glyph": "uniE007",
+          "source_index": 0,
+          "printed_page": 444,
+          "pdf_page": 454,
+          "recommended_min_px": 76,
+          "source_location": "University of Michigan copy, HathiTrust page 454, printed page 444"
+        },
+        {
+          "id": "marder-luse-1890-p454-pica-150-1",
+          "name": "Spray of bells with one long leaf",
+          "specimen_number": "Pica Border No. 150, character 1",
+          "source_label": "Pica Border No. 150, character 1",
+          "tags": [
+            "border",
+            "sprig",
+            "spray",
+            "buds",
+            "leaf"
+          ],
+          "codepoint": "E008",
+          "glyph": "uniE008",
+          "source_index": 0,
+          "printed_page": 444,
+          "pdf_page": 454,
+          "recommended_min_px": 76,
+          "source_location": "University of Michigan copy, HathiTrust page 454, printed page 444"
+        },
+        {
+          "id": "marder-luse-1890-p454-pica-150-3",
+          "name": "Flowering stem between two lance-shaped leaves",
+          "specimen_number": "Pica Border No. 150, character 3",
+          "source_label": "Pica Border No. 150, character 3",
+          "tags": [
+            "border",
+            "corner",
+            "leaf",
+            "buds"
+          ],
+          "codepoint": "E009",
+          "glyph": "uniE009",
+          "source_index": 0,
+          "printed_page": 444,
+          "pdf_page": 454,
+          "recommended_min_px": 76,
+          "source_location": "University of Michigan copy, HathiTrust page 454, printed page 444"
+        },
+        {
+          "id": "marder-luse-1890-p454-pica-151-1",
+          "name": "Fern with a trailing tendril",
+          "specimen_number": "Pica Border No. 151, character 1",
+          "source_label": "Pica Border No. 151, character 1",
+          "tags": [
+            "border",
+            "sprig",
+            "fern",
+            "curl",
+            "tendril",
+            "leaf"
+          ],
+          "codepoint": "E00A",
+          "glyph": "uniE00A",
+          "source_index": 0,
+          "printed_page": 444,
+          "pdf_page": 454,
+          "recommended_min_px": 76,
+          "source_location": "University of Michigan copy, HathiTrust page 454, printed page 444"
+        },
+        {
+          "id": "marder-luse-1890-p454-pica-151-3",
+          "name": "Coiled tendril between two beads",
+          "specimen_number": "Pica Border No. 151, character 3",
+          "source_label": "Pica Border No. 151, character 3",
+          "tags": [
+            "border",
+            "corner",
+            "coil",
+            "tendril",
+            "beads"
+          ],
+          "codepoint": "E00B",
+          "glyph": "uniE00B",
+          "source_index": 0,
+          "printed_page": 444,
+          "pdf_page": 454,
+          "recommended_min_px": 76,
+          "source_location": "University of Michigan copy, HathiTrust page 454, printed page 444"
+        },
+        {
+          "id": "marder-luse-1890-p454-pica-152-1",
+          "name": "Crowned bud above a forked stem",
+          "specimen_number": "Pica Border No. 152, character 1",
+          "source_label": "Pica Border No. 152, character 1",
+          "tags": [
+            "border",
+            "sprig",
+            "bud",
+            "leaf",
+            "branch"
+          ],
+          "codepoint": "E00C",
+          "glyph": "uniE00C",
+          "source_index": 0,
+          "printed_page": 444,
+          "pdf_page": 454,
+          "recommended_min_px": 76,
+          "source_location": "University of Michigan copy, HathiTrust page 454, printed page 444"
+        },
+        {
+          "id": "marder-luse-1890-p454-pica-152-3",
+          "name": "Crowned bud between two beads",
+          "specimen_number": "Pica Border No. 152, character 3",
+          "source_label": "Pica Border No. 152, character 3",
+          "tags": [
+            "border",
+            "corner",
+            "flower",
+            "bud",
+            "taper",
+            "beads"
+          ],
+          "codepoint": "E00D",
+          "glyph": "uniE00D",
+          "source_index": 0,
+          "printed_page": 444,
+          "pdf_page": 454,
+          "recommended_min_px": 76,
+          "source_location": "University of Michigan copy, HathiTrust page 454, printed page 444"
+        },
+        {
+          "id": "marder-luse-1890-p454-pica-153-1",
+          "name": "Arch of berries with three leaves",
+          "specimen_number": "Pica Border No. 153, character 1",
+          "source_label": "Pica Border No. 153, character 1",
+          "tags": [
+            "border",
+            "sprig",
+            "berries",
+            "leaf",
+            "spray"
+          ],
+          "codepoint": "E00E",
+          "glyph": "uniE00E",
+          "source_index": 0,
+          "printed_page": 444,
+          "pdf_page": 454,
+          "recommended_min_px": 76,
+          "source_location": "University of Michigan copy, HathiTrust page 454, printed page 444"
+        },
+        {
+          "id": "marder-luse-1890-p454-pica-154-1",
+          "name": "Crowned bud with a second leafy branch",
+          "specimen_number": "Pica Border No. 154, character 1",
+          "source_label": "Pica Border No. 154, character 1",
+          "tags": [
+            "border",
+            "sprig",
+            "bud",
+            "spray",
+            "leaf"
+          ],
+          "codepoint": "E00F",
+          "glyph": "uniE00F",
+          "source_index": 0,
+          "printed_page": 444,
+          "pdf_page": 454,
+          "recommended_min_px": 76,
+          "source_location": "University of Michigan copy, HathiTrust page 454, printed page 444"
+        }
+      ],
+      "sample_text": "               ",
+      "font_export_glyphs": "encoded",
+      "cff_charstring_chunk_bytes": 48000,
+      "compact_svg_paths": true,
+      "sprite_max_bytes": 8000000,
+      "web_bundle_max_bytes": 95000000,
+      "proof_source_image": {
+        "max_pixels": 800,
+        "jpeg_quality": 91
+      },
+      "proof_tone_image": {
+        "max_pixels": 490,
+        "jpeg_quality": 91
+      },
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "FontTools",
+          "skia-pathops"
+        ],
+        "notes": "Page numbers count from the first image of the University of Michigan copy. The inventory pairs printed folios with scan numbers, PDF image objects and native coordinates."
+      },
+      "proof_specimen_labels": true,
+      "characters": 17,
+      "glyphs": 18,
+      "web_bundle_parts": [
+        {
+          "file": "marder-luse-floral-borders-1890-web.zip",
+          "bytes": 82508
         }
       ]
     },
@@ -515844,7 +517069,7 @@
       "kind": "icons",
       "name": "Palmer and Rey Banner Ornaments 1887",
       "style": "Regular",
-      "version": "1.000",
+      "version": "1.002",
       "year": 1887,
       "postscript_name": "PalmerandReyBannerOrnaments1887-Regular",
       "foundry": "Palmer & Rey",
@@ -515853,7 +517078,7 @@
       "copyright": "Copyright (c) 2026 Harold Lehmann",
       "description": "Hanging banners, finials, tassels and curved border ornaments for display work.",
       "observed": "The Banner Border shows loose pieces alongside a group of three hanging banners. A separate setting uses a cross, cords and a pole around Types. Combination Border No. 89 combines loops and curves with straight rules above a card specimen.",
-      "reconstructed": "Select the clearer positions on the hanging cord and on the pole above Types. Separate the neighbouring numbers. Adjust local thresholds at pale edges of the petals, leaves, finials and tassels. Keep the light engraving and hatching in the scrolls and loops. The short rope ends permit the adjacent pieces to meet.",
+      "reconstructed": "Select the clearer positions on the hanging cord and on the pole above Types. Separate the neighbouring numbers. Adjust local thresholds at pale edges of the petals, leaves, finials and tassels. Keep the light engraving and hatching in the scrolls and loops. The short rope ends permit the adjacent pieces to meet. Compare the Chicago settings on pages 446 and 447 for the small cord links, the two weights of wavy line and the pole ornaments. Some hatching and the widths of the finer strokes are approximate.",
       "sources": [
         {
           "title": "Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n223",
@@ -515886,6 +517111,40 @@
           ],
           "pdf_page": 226,
           "printed_page": 216
+        },
+        {
+          "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 457, printed page 447.",
+          "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=457",
+          "file": "reference/marder-luse-1890-hathi-457.png",
+          "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+          "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+          "sha256": "2c3980255aee8524f6d883ff8447fa4a93dcf7ffba3de610f5dcbeb3eb7d6f72",
+          "pixels": [
+            1236,
+            2044
+          ],
+          "pdf_page": 457,
+          "hathi_page": 457,
+          "image_object": 6392,
+          "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+          "printed_page": 447
+        },
+        {
+          "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 456, printed page 446.",
+          "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=456",
+          "file": "reference/marder-luse-1890-hathi-456.png",
+          "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+          "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+          "sha256": "3ddac812d5630b7455108d276acc0040598afc9e6c106cc92275debd496c28d3",
+          "pixels": [
+            2472,
+            4088
+          ],
+          "pdf_page": 456,
+          "hathi_page": 456,
+          "image_object": 6378,
+          "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+          "printed_page": 446
         }
       ],
       "icons": [
@@ -516073,7 +517332,7 @@
           "id": "palmer-rey-1887-n223-banner-2-17",
           "name": "Fringed banner edge with a pair of studs",
           "specimen_number": "Banner Border No. 2, character 17",
-          "source_label": "Banner Border No. 2, character 17",
+          "source_label": "Banner Border No. 2, character 17½",
           "tags": [
             "fringe",
             "cord",
@@ -516082,11 +517341,11 @@
           ],
           "codepoint": "E009",
           "glyph": "uniE009",
-          "source_index": 0,
-          "printed_page": 213,
-          "pdf_page": 223,
+          "source_index": 2,
+          "printed_page": 447,
+          "pdf_page": 457,
           "recommended_min_px": 88,
-          "source_location": "Palmer & Rey, 1887, archive leaf n223, PDF page 223, printed p. 213",
+          "source_location": "University of Michigan copy, HathiTrust page 457, printed page 447, Banner Border No. 2, character 17½",
           "multitone_layers": [
             {
               "glyph": "uniE009.primary",
@@ -516103,7 +517362,14 @@
               "role": "tertiary",
               "opacity": 0.25
             }
-          ]
+          ],
+          "catalogue_location": {
+            "source_index": 0,
+            "printed_page": 213,
+            "pdf_page": 223,
+            "source_label": "Banner Border No. 2, character 17",
+            "source_location": "Palmer & Rey, 1887, archive leaf n223, PDF page 223, printed p. 213"
+          }
         },
         {
           "id": "palmer-rey-1887-n223-banner-2-18",
@@ -516243,11 +517509,11 @@
           ],
           "codepoint": "E00F",
           "glyph": "uniE00F",
-          "source_index": 0,
-          "printed_page": 213,
-          "pdf_page": 223,
+          "source_index": 2,
+          "printed_page": 447,
+          "pdf_page": 457,
           "recommended_min_px": 88,
-          "source_location": "Palmer & Rey, 1887, archive leaf n223, PDF page 223, printed p. 213",
+          "source_location": "University of Michigan copy, HathiTrust page 457, printed page 447, Banner Border No. 2, character 24½",
           "multitone_layers": [
             {
               "glyph": "uniE00F.primary",
@@ -516264,7 +517530,14 @@
               "role": "tertiary",
               "opacity": 0.25
             }
-          ]
+          ],
+          "catalogue_location": {
+            "source_index": 0,
+            "printed_page": 213,
+            "pdf_page": 223,
+            "source_label": "Banner Border No. 2, character 24½",
+            "source_location": "Palmer & Rey, 1887, archive leaf n223, PDF page 223, printed p. 213"
+          }
         },
         {
           "id": "palmer-rey-1887-n223-banner-2-25",
@@ -516288,7 +517561,7 @@
           "id": "palmer-rey-1887-n223-banner-2-27-half",
           "name": "Dotted scroll with a small turned leaf",
           "specimen_number": "Banner Border No. 2, character 27½",
-          "source_label": "Banner Border No. 2, character 27½",
+          "source_label": "Banner Border No. 2, character 27",
           "tags": [
             "scroll",
             "leaf",
@@ -516296,11 +517569,11 @@
           ],
           "codepoint": "E011",
           "glyph": "uniE011",
-          "source_index": 0,
-          "printed_page": 213,
-          "pdf_page": 223,
+          "source_index": 2,
+          "printed_page": 447,
+          "pdf_page": 457,
           "recommended_min_px": 88,
-          "source_location": "Palmer & Rey, 1887, archive leaf n223, PDF page 223, printed p. 213",
+          "source_location": "University of Michigan copy, HathiTrust page 457, printed page 447, Banner Border No. 2, character 27",
           "multitone_layers": [
             {
               "glyph": "uniE011.primary",
@@ -516317,7 +517590,14 @@
               "role": "tertiary",
               "opacity": 0.25
             }
-          ]
+          ],
+          "catalogue_location": {
+            "source_index": 0,
+            "printed_page": 213,
+            "pdf_page": 223,
+            "source_label": "Banner Border No. 2, character 27½",
+            "source_location": "Palmer & Rey, 1887, archive leaf n223, PDF page 223, printed p. 213"
+          }
         },
         {
           "id": "palmer-rey-1887-n223-banner-2-28",
@@ -516331,11 +517611,11 @@
           ],
           "codepoint": "E012",
           "glyph": "uniE012",
-          "source_index": 0,
-          "printed_page": 213,
-          "pdf_page": 223,
+          "source_index": 2,
+          "printed_page": 447,
+          "pdf_page": 457,
           "recommended_min_px": 88,
-          "source_location": "Palmer & Rey, 1887, archive leaf n223, PDF page 223, printed p. 213",
+          "source_location": "University of Michigan copy, HathiTrust page 457, printed page 447, Banner Border No. 2, character 28",
           "multitone_layers": [
             {
               "glyph": "uniE012.primary",
@@ -516352,7 +517632,14 @@
               "role": "tertiary",
               "opacity": 0.25
             }
-          ]
+          ],
+          "catalogue_location": {
+            "source_index": 0,
+            "printed_page": 213,
+            "pdf_page": 223,
+            "source_label": "Banner Border No. 2, character 28",
+            "source_location": "Palmer & Rey, 1887, archive leaf n223, PDF page 223, printed p. 213"
+          }
         },
         {
           "id": "palmer-rey-1887-n226-border-89-8",
@@ -516433,12 +517720,13 @@
         "notes": "The inventory identifies each original colour scan by archive member and checksum. Crops use native pixel coordinates before the quarter turn that sets the leaf upright. PDF pages count from the first scan, including the cover."
       },
       "proof_specimen_labels": true,
+      "proof_size_gap": 16,
       "characters": 23,
       "glyphs": 24,
       "web_bundle_parts": [
         {
           "file": "palmer-rey-banner-ornaments-1887-web.zip",
-          "bytes": 1128294
+          "bytes": 1255127
         }
       ]
     },
@@ -591011,7 +592299,7 @@
       "kind": "icons",
       "name": "Ryan Printers Borders 1894",
       "style": "Regular",
-      "version": "1.006",
+      "version": "1.008",
       "year": 1894,
       "postscript_name": "RyanPrintersBorders1894-Regular",
       "designer": "Historical designers uncredited",
@@ -591021,7 +592309,7 @@
       "description": "Central, Stellar, Ipsen, Nonpareil, Pica, Penstroke and other independently recoverable ornament stock.",
       "sample_text": "                               ",
       "observed": "Native stock impressions and folio-level source decisions are retained with the family.",
-      "reconstructed": "The original edges were traced in one ink plane. Repeat positions, alternate witnesses and the original stock numbers are recorded in the inventory.",
+      "reconstructed": "The original edges were traced in one ink plane. Repeat positions, alternate witnesses and the original stock numbers are recorded in the inventory. Redraw five repeating waves and three corners from the numbered Chicago borders. Make the five wave strips meet at their ends. Stroke widths follow the long runs of the same sorts. Restore the single piece, four-unit strip and corner of Nonpareil No. 29. Identify the short piece by its two leaves and round beads. Fine rules and small openings follow the clearer impressions. Stroke weights are approximate.",
       "icons": [
         {
           "id": "ryan-1894-p358-twelve-point-58-repeat",
@@ -593033,7 +594321,7 @@
         },
         {
           "id": "ryan-1894-p367-nonpareil-29-corner-a",
-          "name": "Chain of divided cross blocks corner a",
+          "name": "Two leaves and paired beads on a straight stem",
           "specimen_number": "nonpareil, No. 29 (corner a)",
           "codepoint": "E90D",
           "glyph": "uniE90D",
@@ -593045,7 +594333,9 @@
           "tags": [
             "border",
             "nonpareil",
-            "corner"
+            "repeat",
+            "leaf",
+            "bead"
           ]
         },
         {
@@ -594413,6 +595703,108 @@
           "image_object": 1114,
           "source_pdf_sha256": "6de15b9425fe4385c3eadc631d03081ce0954392a42e91327367f0a030539ffc",
           "printed_page": 74
+        },
+        {
+          "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 432, printed page 424.",
+          "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=432",
+          "file": "reference/marder-luse-1890-hathi-432.png",
+          "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+          "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+          "sha256": "68851fbeb9cffc5918b5a5b5ae2511aaa1fb1cd5752b185dd0955d099a8c24d3",
+          "pixels": [
+            2472,
+            4088
+          ],
+          "pdf_page": 432,
+          "hathi_page": 432,
+          "image_object": 6042,
+          "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+          "printed_page": 424
+        },
+        {
+          "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 434, printed page 424.",
+          "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=434",
+          "file": "reference/marder-luse-1890-hathi-434.png",
+          "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+          "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+          "sha256": "db0904a3107830d25b50fc5814b71094cb2de8f2661854f025a66c80a69927ac",
+          "pixels": [
+            2472,
+            4088
+          ],
+          "pdf_page": 434,
+          "hathi_page": 434,
+          "image_object": 6070,
+          "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+          "printed_page": 424
+        },
+        {
+          "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 433, printed page 425.",
+          "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=433",
+          "file": "reference/marder-luse-1890-hathi-433.png",
+          "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+          "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+          "sha256": "7ece01fb784b127988daa3d8eed5e19c3a30725e5f3dfc6640c9d538597d2ed6",
+          "pixels": [
+            2472,
+            4088
+          ],
+          "pdf_page": 433,
+          "hathi_page": 433,
+          "image_object": 6056,
+          "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+          "printed_page": 425
+        },
+        {
+          "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 435, printed page 425.",
+          "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=435",
+          "file": "reference/marder-luse-1890-hathi-435.png",
+          "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+          "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+          "sha256": "5381e229bb6f973e60a08e4d99f1eef5552fc823521ce81db3371eccd850e1dd",
+          "pixels": [
+            2472,
+            4088
+          ],
+          "pdf_page": 435,
+          "hathi_page": 435,
+          "image_object": 6084,
+          "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+          "printed_page": 425
+        },
+        {
+          "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 438, printed page 428.",
+          "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=438",
+          "file": "reference/marder-luse-1890-hathi-438.png",
+          "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+          "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+          "sha256": "865ebb5ec0ba3134ef0eadf3e00b9a9e8a76a918855d1cd5d0b2fbb406058e4a",
+          "pixels": [
+            2464,
+            4084
+          ],
+          "pdf_page": 438,
+          "hathi_page": 438,
+          "image_object": 6126,
+          "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+          "printed_page": 428
+        },
+        {
+          "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 439, printed page 429.",
+          "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=439",
+          "file": "reference/marder-luse-1890-hathi-439.png",
+          "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+          "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+          "sha256": "a5e45896f149afc1de75aecbba1c40f140d5f05e4e9a1201b7a9cd74554f3187",
+          "pixels": [
+            2472,
+            4088
+          ],
+          "pdf_page": 439,
+          "hathi_page": 439,
+          "image_object": 6140,
+          "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+          "printed_page": 429
         }
       ],
       "proof_specimen_labels": true,
@@ -996725,8 +998117,8 @@
       "id": "boston-1889-p269-corner-78-right",
       "name": "Dotted lace leaf, right corner",
       "specimen_number": "corner-78-right",
-      "printed_page": 269,
-      "pdf_page": 277,
+      "printed_page": null,
+      "pdf_page": null,
       "tags": [
         "corner",
         "frame",
@@ -996738,7 +998130,7 @@
       ],
       "codepoint": "E1A5",
       "glyph": "uniE1A5",
-      "source_index": 6,
+      "source_index": 25,
       "recommended_min_px": 64,
       "multitone_layers": [
         {
@@ -996757,6 +998149,13 @@
           "opacity": 0.25
         }
       ],
+      "catalogue_location": {
+        "source_index": 6,
+        "printed_page": 269,
+        "pdf_page": 277
+      },
+      "source_label": "MacKellar p. 593, Corner No. 202, reflected for the right corner",
+      "source_location": "1885 revised MacKellar specimen, printed p. 593, Cornell archive leaf n661",
       "advance_width": 1907,
       "viewBox": "0 -1900 1907 2048",
       "aspect_ratio": 0.93115234375,
@@ -996788,11 +998187,18 @@
       "sprite": "collection/boston-ornaments-1889/web/icons.svg#boston-1889-p269-corner-78-right",
       "css_class": "fr-icon fr-boston-1889-p269-corner-78-right",
       "source": {
-        "title": "Specimen book from the Boston type foundry (1889), printed p. 269; PDF page 277, Internet Archive leaf 277",
-        "url": "https://archive.org/details/specimenbookfrom00unse/page/269/mode/1up",
-        "file": "reference/boston-269.jp2",
-        "rights": "1889 US publication; public domain in the United States under the maximum 95-year term. Library of Congress scan hosted by Internet Archive; its recorded assessment says the Library is unaware of copyright restrictions. Metadata and page map are retained locally. No modern redraw was used.",
-        "rights_url": "https://www.copyright.gov/circs/circ15a.pdf"
+        "title": "MacKellar, Smiths & Jordan, Eleventh Book of Specimens, 1885, p. 593. Corners.",
+        "url": "https://archive.org/details/cu31924032183760/page/n661/mode/1up",
+        "rights_url": "https://archive.org/details/cu31924032183760",
+        "rights": "Original United States printing published in 1885, public domain.",
+        "printed_page": 593,
+        "archive_leaf": 661,
+        "file": "reference/msj-1885-p593-leaf-0661.jp2",
+        "sha256": "c8f2612071703825b97edffc419fe65ddbad97383274aa8bf3d021b9af4ce1d3",
+        "pixels": [
+          2780,
+          3802
+        ]
       }
     },
     {
@@ -1032276,7 +1033682,7 @@
     },
     {
       "id": "boston-1889-p288-nonp-201-repeat",
-      "name": "Double scalloped hairline with curled flower corner · repeat",
+      "name": "Two scallops meeting at a point",
       "specimen_number": "Nonpareil Border No. 201, repeat",
       "source_label": "Cincinnati Type Foundry · Nonpareil Border No. 201, repeat",
       "printed_page": 288,
@@ -1032650,7 +1034056,7 @@
     },
     {
       "id": "boston-1889-p288-nonp-205-corner",
-      "name": "Reverse black cusp border · corner",
+      "name": "Plain corner with a double inward cusp",
       "specimen_number": "Nonpareil Border No. 205, corner",
       "source_label": "Cincinnati Type Foundry · Nonpareil Border No. 205, corner",
       "printed_page": 288,
@@ -1032812,7 +1034218,7 @@
     },
     {
       "id": "boston-1889-p288-nonp-212-corner",
-      "name": "Square wave border · corner",
+      "name": "Square waves at an open corner",
       "specimen_number": "Nonpareil Border No. 212, corner",
       "source_label": "Cincinnati Type Foundry · Nonpareil Border No. 212, corner",
       "printed_page": 288,
@@ -1032854,7 +1034260,7 @@
     },
     {
       "id": "boston-1889-p288-nonp-212-repeat",
-      "name": "Square wave border · repeat",
+      "name": "Square step between short rules",
       "specimen_number": "Nonpareil Border No. 212, repeat",
       "source_label": "Cincinnati Type Foundry · Nonpareil Border No. 212, repeat",
       "printed_page": 288,
@@ -1033517,7 +1034923,7 @@
     },
     {
       "id": "boston-1889-p289-nonp-225-corner",
-      "name": "Compact interlocked spiral border · corner",
+      "name": "Hooked fret around an open square",
       "specimen_number": "Nonpareil Border No. 225, corner",
       "source_label": "Cincinnati Type Foundry · Nonpareil Border No. 225, corner",
       "printed_page": 289,
@@ -1033527,7 +1034933,7 @@
         "ornament",
         "border",
         "corner",
-        "spiral",
+        "fret",
         "geometric",
         "cincinnati"
       ],
@@ -1033559,7 +1034965,7 @@
     },
     {
       "id": "boston-1889-p289-nonp-225-repeat",
-      "name": "Compact interlocked spiral border · repeat",
+      "name": "Hooked fret with a central opening",
       "specimen_number": "Nonpareil Border No. 225, repeat",
       "source_label": "Cincinnati Type Foundry · Nonpareil Border No. 225, repeat",
       "printed_page": 289,
@@ -1033569,7 +1034975,7 @@
         "ornament",
         "border",
         "repeat",
-        "spiral",
+        "fret",
         "geometric",
         "cincinnati"
       ],
@@ -1033600,7 +1035006,7 @@
     },
     {
       "id": "boston-1889-p289-nonp-226-corner",
-      "name": "Long squared fret border · corner",
+      "name": "Long fret with a solid square at the turn",
       "specimen_number": "Nonpareil Border No. 226, corner",
       "source_label": "Cincinnati Type Foundry · Nonpareil Border No. 226, corner",
       "printed_page": 289,
@@ -1033642,7 +1035048,7 @@
     },
     {
       "id": "boston-1889-p289-nonp-226-repeat",
-      "name": "Long squared fret border · repeat",
+      "name": "Long fret with a central upright",
       "specimen_number": "Nonpareil Border No. 226, repeat",
       "source_label": "Cincinnati Type Foundry · Nonpareil Border No. 226, repeat",
       "printed_page": 289,
@@ -1034501,7 +1035907,7 @@
     },
     {
       "id": "boston-1889-p290-half-12-repeat",
-      "name": "Fine outlined diamond and bead border · repeat",
+      "name": "Hollow lozenge with short points",
       "specimen_number": "Half-Nonpareil Border No. 12, repeat",
       "source_label": "Cincinnati Type Foundry · Half-Nonpareil Border No. 12, repeat",
       "printed_page": 290,
@@ -1034597,7 +1036003,7 @@
     },
     {
       "id": "boston-1889-p290-half-15-repeat",
-      "name": "Fine pointed lozenge border · repeat",
+      "name": "Pointed lozenge with the lower half shaded",
       "specimen_number": "Half-Nonpareil Border No. 15, repeat",
       "source_label": "Cincinnati Type Foundry · Half-Nonpareil Border No. 15, repeat",
       "printed_page": 290,
@@ -1034637,7 +1036043,7 @@
     },
     {
       "id": "boston-1889-p290-half-16-corner",
-      "name": "Solid lozenge, bead and ray corner",
+      "name": "Solid lozenges and beads at the turn",
       "specimen_number": "Half-Nonpareil Border No. 16, corner",
       "source_label": "Cincinnati Type Foundry · Half-Nonpareil Border No. 16, corner",
       "printed_page": 290,
@@ -1034679,7 +1036085,7 @@
     },
     {
       "id": "boston-1889-p290-half-16-repeat",
-      "name": "Solid lozenge and bead border · repeat",
+      "name": "Solid lozenge with tapered ends",
       "specimen_number": "Half-Nonpareil Border No. 16, repeat",
       "source_label": "Cincinnati Type Foundry · Half-Nonpareil Border No. 16, repeat",
       "printed_page": 290,
@@ -1035017,7 +1036423,7 @@
     },
     {
       "id": "boston-1889-p290-half-9-corner",
-      "name": "Corner from slender rules with ring nodes",
+      "name": "Open rings on a fine right angle",
       "specimen_number": "Half-Nonpareil Border No. 9, corner",
       "source_label": "Cincinnati Type Foundry · Half-Nonpareil Border No. 9, corner",
       "printed_page": 290,
@@ -1035059,7 +1036465,7 @@
     },
     {
       "id": "boston-1889-p290-half-9-repeat",
-      "name": "Fine hairline with ring nodes · repeat",
+      "name": "Open ring on a fine rule",
       "specimen_number": "Half-Nonpareil Border No. 9, repeat",
       "source_label": "Cincinnati Type Foundry · Half-Nonpareil Border No. 9, repeat",
       "printed_page": 290,
@@ -1415785,7 +1417191,7 @@
     },
     {
       "id": "mackellar-1878-border-71-no-31",
-      "name": "Square corner with a large open centre and plaid ribbon",
+      "name": "Square ribbon corner with two diagonal scrolls",
       "specimen_number": "Series 71, No. 31",
       "codepoint": "E03A",
       "glyph": "uniE03A",
@@ -1415797,7 +1417203,10 @@
       "tags": [
         "letterpress",
         "ornament",
-        "border"
+        "border",
+        "ribbon",
+        "scroll",
+        "corner"
       ],
       "recommended_min_px": 40,
       "advance_width": 1537,
@@ -1415808,7 +1417217,9 @@
       "type": "ornaments",
       "sections": [
         "combination-ornaments",
+        "ornamental-corners",
         "borders-and-frames",
+        "banners-and-scrolls",
         "decorative-ornaments"
       ],
       "page": "icons/mackellar-1878-border-71-no-31.html",
@@ -1496323,6 +1497734,305 @@
       }
     },
     {
+      "id": "marder-luse-1890-p456-banner-14",
+      "name": "Hanging tassel with a flat lower edge",
+      "specimen_number": "Banner Border, character 14",
+      "source_label": "Banner Border, character 14",
+      "tags": [
+        "banner",
+        "cord",
+        "tassel",
+        "fringe"
+      ],
+      "codepoint": "E000",
+      "glyph": "uniE000",
+      "source_index": 0,
+      "printed_page": 446,
+      "pdf_page": 456,
+      "recommended_min_px": 76,
+      "source_location": "University of Michigan copy, HathiTrust page 456, printed page 446",
+      "advance_width": 731,
+      "viewBox": "0 -1820 731 2048",
+      "aspect_ratio": 0.35693359375,
+      "collection": "marder-luse",
+      "plate": "marder-luse-banner-border-1890",
+      "type": "ornaments",
+      "sections": [
+        "borders-and-frames",
+        "banners-and-scrolls"
+      ],
+      "page": "icons/marder-luse-1890-p456-banner-14.html",
+      "svg": "collection/marder-luse-banner-border-1890/svg/marder-luse-1890-p456-banner-14.svg",
+      "sprite": "collection/marder-luse-banner-border-1890/web/icons.svg#marder-luse-1890-p456-banner-14",
+      "css_class": "fr-icon fr-marder-luse-1890-p456-banner-14",
+      "source": {
+        "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 456, printed page 446.",
+        "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=456",
+        "file": "reference/marder-luse-1890-hathi-456.png",
+        "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+        "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+        "sha256": "3ddac812d5630b7455108d276acc0040598afc9e6c106cc92275debd496c28d3",
+        "pixels": [
+          2472,
+          4088
+        ],
+        "pdf_page": 456,
+        "hathi_page": 456,
+        "image_object": 6378,
+        "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+        "printed_page": 446
+      }
+    },
+    {
+      "id": "marder-luse-1890-p456-banner-15",
+      "name": "Short twist beside a straight cord",
+      "specimen_number": "Banner Border, character 15",
+      "source_label": "Banner Border, character 15",
+      "tags": [
+        "banner",
+        "cord",
+        "twist"
+      ],
+      "codepoint": "E001",
+      "glyph": "uniE001",
+      "source_index": 0,
+      "printed_page": 446,
+      "pdf_page": 456,
+      "recommended_min_px": 76,
+      "source_location": "University of Michigan copy, HathiTrust page 456, printed page 446",
+      "advance_width": 623,
+      "viewBox": "0 -1820 623 2048",
+      "aspect_ratio": 0.30419921875,
+      "collection": "marder-luse",
+      "plate": "marder-luse-banner-border-1890",
+      "type": "ornaments",
+      "sections": [
+        "borders-and-frames",
+        "banners-and-scrolls"
+      ],
+      "page": "icons/marder-luse-1890-p456-banner-15.html",
+      "svg": "collection/marder-luse-banner-border-1890/svg/marder-luse-1890-p456-banner-15.svg",
+      "sprite": "collection/marder-luse-banner-border-1890/web/icons.svg#marder-luse-1890-p456-banner-15",
+      "css_class": "fr-icon fr-marder-luse-1890-p456-banner-15",
+      "source": {
+        "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 456, printed page 446.",
+        "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=456",
+        "file": "reference/marder-luse-1890-hathi-456.png",
+        "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+        "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+        "sha256": "3ddac812d5630b7455108d276acc0040598afc9e6c106cc92275debd496c28d3",
+        "pixels": [
+          2472,
+          4088
+        ],
+        "pdf_page": 456,
+        "hathi_page": 456,
+        "image_object": 6378,
+        "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+        "printed_page": 446
+      }
+    },
+    {
+      "id": "marder-luse-1890-p456-banner-16",
+      "name": "Four scalloped cords below two studs",
+      "specimen_number": "Banner Border, character 16",
+      "source_label": "Banner Border, character 16",
+      "tags": [
+        "banner",
+        "fringe",
+        "scallops",
+        "cords"
+      ],
+      "codepoint": "E002",
+      "glyph": "uniE002",
+      "source_index": 0,
+      "printed_page": 446,
+      "pdf_page": 456,
+      "recommended_min_px": 76,
+      "source_location": "University of Michigan copy, HathiTrust page 456, printed page 446",
+      "advance_width": 833,
+      "viewBox": "0 -1820 833 2048",
+      "aspect_ratio": 0.40673828125,
+      "collection": "marder-luse",
+      "plate": "marder-luse-banner-border-1890",
+      "type": "ornaments",
+      "sections": [
+        "borders-and-frames",
+        "banners-and-scrolls"
+      ],
+      "page": "icons/marder-luse-1890-p456-banner-16.html",
+      "svg": "collection/marder-luse-banner-border-1890/svg/marder-luse-1890-p456-banner-16.svg",
+      "sprite": "collection/marder-luse-banner-border-1890/web/icons.svg#marder-luse-1890-p456-banner-16",
+      "css_class": "fr-icon fr-marder-luse-1890-p456-banner-16",
+      "source": {
+        "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 456, printed page 446.",
+        "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=456",
+        "file": "reference/marder-luse-1890-hathi-456.png",
+        "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+        "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+        "sha256": "3ddac812d5630b7455108d276acc0040598afc9e6c106cc92275debd496c28d3",
+        "pixels": [
+          2472,
+          4088
+        ],
+        "pdf_page": 456,
+        "hathi_page": 456,
+        "image_object": 6378,
+        "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+        "printed_page": 446
+      }
+    },
+    {
+      "id": "marder-luse-1890-p456-banner-20",
+      "name": "Flared pole end with two cords",
+      "specimen_number": "Banner Border, character 20",
+      "source_label": "Banner Border, character 20",
+      "tags": [
+        "banner",
+        "cords",
+        "pole",
+        "finial"
+      ],
+      "codepoint": "E003",
+      "glyph": "uniE003",
+      "source_index": 0,
+      "printed_page": 446,
+      "pdf_page": 456,
+      "recommended_min_px": 119,
+      "source_location": "University of Michigan copy, HathiTrust page 456, printed page 446",
+      "advance_width": 1880,
+      "viewBox": "0 -1820 1880 2048",
+      "aspect_ratio": 0.91796875,
+      "collection": "marder-luse",
+      "plate": "marder-luse-banner-border-1890",
+      "type": "ornaments",
+      "sections": [
+        "borders-and-frames",
+        "banners-and-scrolls"
+      ],
+      "page": "icons/marder-luse-1890-p456-banner-20.html",
+      "svg": "collection/marder-luse-banner-border-1890/svg/marder-luse-1890-p456-banner-20.svg",
+      "sprite": "collection/marder-luse-banner-border-1890/web/icons.svg#marder-luse-1890-p456-banner-20",
+      "css_class": "fr-icon fr-marder-luse-1890-p456-banner-20",
+      "source": {
+        "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 456, printed page 446.",
+        "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=456",
+        "file": "reference/marder-luse-1890-hathi-456.png",
+        "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+        "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+        "sha256": "3ddac812d5630b7455108d276acc0040598afc9e6c106cc92275debd496c28d3",
+        "pixels": [
+          2472,
+          4088
+        ],
+        "pdf_page": 456,
+        "hathi_page": 456,
+        "image_object": 6378,
+        "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+        "printed_page": 446
+      }
+    },
+    {
+      "id": "marder-luse-1890-p456-banner-22",
+      "name": "Crest with shaded scrolls and a central ring",
+      "specimen_number": "Banner Border, character 22",
+      "source_label": "Banner Border, character 22",
+      "tags": [
+        "banner",
+        "crest",
+        "scrolls",
+        "ring"
+      ],
+      "codepoint": "E004",
+      "glyph": "uniE004",
+      "source_index": 0,
+      "printed_page": 446,
+      "pdf_page": 456,
+      "recommended_min_px": 119,
+      "source_location": "University of Michigan copy, HathiTrust page 456, printed page 446",
+      "advance_width": 1880,
+      "viewBox": "0 -1820 1880 2048",
+      "aspect_ratio": 0.91796875,
+      "collection": "marder-luse",
+      "plate": "marder-luse-banner-border-1890",
+      "type": "ornaments",
+      "sections": [
+        "borders-and-frames",
+        "banners-and-scrolls"
+      ],
+      "page": "icons/marder-luse-1890-p456-banner-22.html",
+      "svg": "collection/marder-luse-banner-border-1890/svg/marder-luse-1890-p456-banner-22.svg",
+      "sprite": "collection/marder-luse-banner-border-1890/web/icons.svg#marder-luse-1890-p456-banner-22",
+      "css_class": "fr-icon fr-marder-luse-1890-p456-banner-22",
+      "source": {
+        "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 456, printed page 446.",
+        "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=456",
+        "file": "reference/marder-luse-1890-hathi-456.png",
+        "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+        "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+        "sha256": "3ddac812d5630b7455108d276acc0040598afc9e6c106cc92275debd496c28d3",
+        "pixels": [
+          2472,
+          4088
+        ],
+        "pdf_page": 456,
+        "hathi_page": 456,
+        "image_object": 6378,
+        "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+        "printed_page": 446
+      }
+    },
+    {
+      "id": "marder-luse-1890-p456-banner-price",
+      "name": "Four rising waves against a sloping stroke",
+      "specimen_number": "Banner Border, ornament beside the price",
+      "source_label": "Banner Border, ornament beside the price",
+      "tags": [
+        "flourish",
+        "wave",
+        "price",
+        "terminal"
+      ],
+      "codepoint": "E005",
+      "glyph": "uniE005",
+      "source_index": 0,
+      "printed_page": 446,
+      "pdf_page": 456,
+      "recommended_min_px": 76,
+      "source_location": "University of Michigan copy, HathiTrust page 456, printed page 446",
+      "advance_width": 1880,
+      "viewBox": "0 -1820 1880 2048",
+      "aspect_ratio": 0.91796875,
+      "collection": "marder-luse",
+      "plate": "marder-luse-banner-border-1890",
+      "type": "ornaments",
+      "sections": [
+        "ornamental-metal-dashes",
+        "ornamental-flourishes"
+      ],
+      "page": "icons/marder-luse-1890-p456-banner-price.html",
+      "svg": "collection/marder-luse-banner-border-1890/svg/marder-luse-1890-p456-banner-price.svg",
+      "sprite": "collection/marder-luse-banner-border-1890/web/icons.svg#marder-luse-1890-p456-banner-price",
+      "css_class": "fr-icon fr-marder-luse-1890-p456-banner-price",
+      "source": {
+        "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 456, printed page 446.",
+        "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=456",
+        "file": "reference/marder-luse-1890-hathi-456.png",
+        "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+        "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+        "sha256": "3ddac812d5630b7455108d276acc0040598afc9e6c106cc92275debd496c28d3",
+        "pixels": [
+          2472,
+          4088
+        ],
+        "pdf_page": 456,
+        "hathi_page": 456,
+        "image_object": 6378,
+        "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+        "printed_page": 446
+      }
+    },
+    {
       "id": "marder-luse-banquet-initial-a",
       "name": "Initial A with a sloping crossbar and a curled foot",
       "specimen_number": "Banquet, Ornamental Caps, A",
@@ -1496948,6 +1498658,155 @@
         "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n367/mode/1up",
         "rights_url": "https://archive.org/details/pacificcoastblue00amerrich",
         "rights": "Original United States printing published in 1896, public domain by age."
+      }
+    },
+    {
+      "id": "marder-luse-1890-p432-border-58-c",
+      "name": "Fine wave turning through a right angle",
+      "specimen_number": "Half Nonpareil Border No. 58, corner",
+      "source_label": "Half Nonpareil Border No. 58, corner",
+      "tags": [
+        "border",
+        "wave",
+        "corner",
+        "undulating"
+      ],
+      "codepoint": "E000",
+      "glyph": "uniE000",
+      "source_index": 0,
+      "printed_page": 424,
+      "pdf_page": 432,
+      "recommended_min_px": 64,
+      "source_location": "University of Michigan copy, HathiTrust page 432, printed page 424",
+      "advance_width": 1740,
+      "viewBox": "0 -1820 1740 2048",
+      "aspect_ratio": 0.849609375,
+      "collection": "marder-luse",
+      "plate": "marder-luse-border-pieces-1890",
+      "type": "ornaments",
+      "sections": [
+        "ornamental-corners",
+        "borders-and-frames"
+      ],
+      "page": "icons/marder-luse-1890-p432-border-58-c.html",
+      "svg": "collection/marder-luse-border-pieces-1890/svg/marder-luse-1890-p432-border-58-c.svg",
+      "sprite": "collection/marder-luse-border-pieces-1890/web/icons.svg#marder-luse-1890-p432-border-58-c",
+      "css_class": "fr-icon fr-marder-luse-1890-p432-border-58-c",
+      "source": {
+        "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 432, printed page 424.",
+        "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=432",
+        "file": "reference/marder-luse-1890-hathi-432.png",
+        "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+        "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+        "sha256": "68851fbeb9cffc5918b5a5b5ae2511aaa1fb1cd5752b185dd0955d099a8c24d3",
+        "pixels": [
+          2472,
+          4088
+        ],
+        "pdf_page": 432,
+        "hathi_page": 432,
+        "image_object": 6042,
+        "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+        "printed_page": 424
+      }
+    },
+    {
+      "id": "marder-luse-1890-p448-border-128-s",
+      "name": "Flower in a square with an L-shaped rule and an upright",
+      "specimen_number": "Pica Border No. 128, short terminal",
+      "source_label": "Pica Border No. 128, short terminal",
+      "tags": [
+        "border",
+        "square",
+        "flower",
+        "fret",
+        "terminal"
+      ],
+      "codepoint": "E001",
+      "glyph": "uniE001",
+      "source_index": 1,
+      "printed_page": 438,
+      "pdf_page": 448,
+      "recommended_min_px": 92,
+      "source_location": "University of Michigan copy, HathiTrust page 448, printed page 438",
+      "advance_width": 1724,
+      "viewBox": "0 -1820 1724 2048",
+      "aspect_ratio": 0.841796875,
+      "collection": "marder-luse",
+      "plate": "marder-luse-border-pieces-1890",
+      "type": "ornaments",
+      "sections": [
+        "borders-and-frames"
+      ],
+      "page": "icons/marder-luse-1890-p448-border-128-s.html",
+      "svg": "collection/marder-luse-border-pieces-1890/svg/marder-luse-1890-p448-border-128-s.svg",
+      "sprite": "collection/marder-luse-border-pieces-1890/web/icons.svg#marder-luse-1890-p448-border-128-s",
+      "css_class": "fr-icon fr-marder-luse-1890-p448-border-128-s",
+      "source": {
+        "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 448, printed page 438.",
+        "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=448",
+        "file": "reference/marder-luse-1890-hathi-448.png",
+        "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+        "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+        "sha256": "6421b4628b62a8411bba4aaaae8c69891cd648bc3a7e9609f112a92c904ba184",
+        "pixels": [
+          2464,
+          4084
+        ],
+        "pdf_page": 448,
+        "hathi_page": 448,
+        "image_object": 6266,
+        "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+        "printed_page": 438
+      }
+    },
+    {
+      "id": "marder-luse-1890-p452-border-140-u3",
+      "name": "Scroll with a waved foot and a folded right end",
+      "specimen_number": "Pica Border No. 140, character 3",
+      "source_label": "Pica Border No. 140, character 3",
+      "tags": [
+        "border",
+        "folded",
+        "wave",
+        "scrollwork"
+      ],
+      "codepoint": "E002",
+      "glyph": "uniE002",
+      "source_index": 2,
+      "printed_page": 442,
+      "pdf_page": 452,
+      "recommended_min_px": 92,
+      "source_location": "University of Michigan copy, HathiTrust page 452, printed page 442",
+      "advance_width": 1840,
+      "viewBox": "0 -1820 1840 2048",
+      "aspect_ratio": 0.8984375,
+      "collection": "marder-luse",
+      "plate": "marder-luse-border-pieces-1890",
+      "type": "ornaments",
+      "sections": [
+        "borders-and-frames"
+      ],
+      "page": "icons/marder-luse-1890-p452-border-140-u3.html",
+      "svg": "collection/marder-luse-border-pieces-1890/svg/marder-luse-1890-p452-border-140-u3.svg",
+      "sprite": "collection/marder-luse-border-pieces-1890/web/icons.svg#marder-luse-1890-p452-border-140-u3",
+      "css_class": "fr-icon fr-marder-luse-1890-p452-border-140-u3",
+      "source": {
+        "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 452, printed page 442.",
+        "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=452",
+        "file": "reference/marder-luse-1890-hathi-452.png",
+        "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+        "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+        "sha256": "3d792b1e7b63eefc23da412d32687ace3f588a69f9f3be8fa2f662b39e32e9bd",
+        "pixels": [
+          2464,
+          4084
+        ],
+        "pdf_page": 452,
+        "hathi_page": 452,
+        "image_object": 6322,
+        "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+        "printed_page": 442
       }
     },
     {
@@ -1498659,6 +1500518,309 @@
         "image_object": 1128,
         "source_pdf_sha256": "6de15b9425fe4385c3eadc631d03081ce0954392a42e91327367f0a030539ffc",
         "printed_page": 75
+      }
+    },
+    {
+      "id": "marder-luse-1890-p450-combination-91-repeat",
+      "name": "Twelve slanting rays in a square",
+      "specimen_number": "Great Primer Combination Border No. 91, repeat",
+      "source_label": "Great Primer Combination Border No. 91, repeat",
+      "tags": [
+        "border",
+        "rays",
+        "tile",
+        "repeat",
+        "starburst"
+      ],
+      "codepoint": "E000",
+      "glyph": "uniE000",
+      "source_index": 0,
+      "printed_page": 440,
+      "pdf_page": 450,
+      "recommended_min_px": 48,
+      "source_location": "University of Michigan copy, HathiTrust page 450, printed page 440",
+      "advance_width": 1600,
+      "viewBox": "0 -1820 1600 2048",
+      "aspect_ratio": 0.78125,
+      "collection": "marder-luse",
+      "plate": "marder-luse-combination-borders-1890",
+      "type": "ornaments",
+      "sections": [
+        "borders-and-frames"
+      ],
+      "page": "icons/marder-luse-1890-p450-combination-91-repeat.html",
+      "svg": "collection/marder-luse-combination-borders-1890/svg/marder-luse-1890-p450-combination-91-repeat.svg",
+      "sprite": "collection/marder-luse-combination-borders-1890/web/icons.svg#marder-luse-1890-p450-combination-91-repeat",
+      "css_class": "fr-icon fr-marder-luse-1890-p450-combination-91-repeat",
+      "source": {
+        "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 450, printed page 440.",
+        "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=450",
+        "file": "reference/marder-luse-1890-hathi-450.png",
+        "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+        "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+        "sha256": "586e680bc7b9a049ec708775969cc2d674dac57d786a441a53357a161a5fa26a",
+        "pixels": [
+          1236,
+          2044
+        ],
+        "pdf_page": 450,
+        "hathi_page": 450,
+        "image_object": 6294,
+        "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+        "printed_page": 440
+      }
+    },
+    {
+      "id": "marder-luse-1890-p450-combination-22-corner",
+      "name": "Eight-pointed star with a scalloped rim",
+      "specimen_number": "Double Pica Combination Border No. 22, corner",
+      "source_label": "Double Pica Combination Border No. 22, corner",
+      "tags": [
+        "border",
+        "star",
+        "corner",
+        "rosette",
+        "circle"
+      ],
+      "codepoint": "E001",
+      "glyph": "uniE001",
+      "source_index": 0,
+      "printed_page": 440,
+      "pdf_page": 450,
+      "recommended_min_px": 116,
+      "source_location": "University of Michigan copy, HathiTrust page 450, printed page 440",
+      "advance_width": 1600,
+      "viewBox": "0 -1820 1600 2048",
+      "aspect_ratio": 0.78125,
+      "collection": "marder-luse",
+      "plate": "marder-luse-combination-borders-1890",
+      "type": "ornaments",
+      "sections": [
+        "ornamental-corners",
+        "borders-and-frames"
+      ],
+      "page": "icons/marder-luse-1890-p450-combination-22-corner.html",
+      "svg": "collection/marder-luse-combination-borders-1890/svg/marder-luse-1890-p450-combination-22-corner.svg",
+      "sprite": "collection/marder-luse-combination-borders-1890/web/icons.svg#marder-luse-1890-p450-combination-22-corner",
+      "css_class": "fr-icon fr-marder-luse-1890-p450-combination-22-corner",
+      "source": {
+        "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 450, printed page 440.",
+        "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=450",
+        "file": "reference/marder-luse-1890-hathi-450.png",
+        "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+        "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+        "sha256": "586e680bc7b9a049ec708775969cc2d674dac57d786a441a53357a161a5fa26a",
+        "pixels": [
+          1236,
+          2044
+        ],
+        "pdf_page": 450,
+        "hathi_page": 450,
+        "image_object": 6294,
+        "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+        "printed_page": 440
+      }
+    },
+    {
+      "id": "marder-luse-1890-p450-combination-22-repeat",
+      "name": "Dotted fan between two half wheels",
+      "specimen_number": "Double Pica Combination Border No. 22, repeat",
+      "source_label": "Double Pica Combination Border No. 22, repeat",
+      "tags": [
+        "border",
+        "fan",
+        "scallops",
+        "spokes",
+        "repeat"
+      ],
+      "codepoint": "E002",
+      "glyph": "uniE002",
+      "source_index": 0,
+      "printed_page": 440,
+      "pdf_page": 450,
+      "recommended_min_px": 116,
+      "source_location": "University of Michigan copy, HathiTrust page 450, printed page 440",
+      "advance_width": 2400,
+      "viewBox": "0 -1820 2400 2048",
+      "aspect_ratio": 1.171875,
+      "collection": "marder-luse",
+      "plate": "marder-luse-combination-borders-1890",
+      "type": "ornaments",
+      "sections": [
+        "borders-and-frames"
+      ],
+      "page": "icons/marder-luse-1890-p450-combination-22-repeat.html",
+      "svg": "collection/marder-luse-combination-borders-1890/svg/marder-luse-1890-p450-combination-22-repeat.svg",
+      "sprite": "collection/marder-luse-combination-borders-1890/web/icons.svg#marder-luse-1890-p450-combination-22-repeat",
+      "css_class": "fr-icon fr-marder-luse-1890-p450-combination-22-repeat",
+      "source": {
+        "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 450, printed page 440.",
+        "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=450",
+        "file": "reference/marder-luse-1890-hathi-450.png",
+        "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+        "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+        "sha256": "586e680bc7b9a049ec708775969cc2d674dac57d786a441a53357a161a5fa26a",
+        "pixels": [
+          1236,
+          2044
+        ],
+        "pdf_page": 450,
+        "hathi_page": 450,
+        "image_object": 6294,
+        "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+        "printed_page": 440
+      }
+    },
+    {
+      "id": "marder-luse-1890-p450-combination-23-corner",
+      "name": "Four barbs in a circle and striped diamond frame",
+      "specimen_number": "Double Pica Combination Border No. 23, corner",
+      "source_label": "Double Pica Combination Border No. 23, corner",
+      "tags": [
+        "border",
+        "barbs",
+        "corner",
+        "circle",
+        "diamond"
+      ],
+      "codepoint": "E003",
+      "glyph": "uniE003",
+      "source_index": 0,
+      "printed_page": 440,
+      "pdf_page": 450,
+      "recommended_min_px": 116,
+      "source_location": "University of Michigan copy, HathiTrust page 450, printed page 440",
+      "advance_width": 1600,
+      "viewBox": "0 -1820 1600 2048",
+      "aspect_ratio": 0.78125,
+      "collection": "marder-luse",
+      "plate": "marder-luse-combination-borders-1890",
+      "type": "ornaments",
+      "sections": [
+        "ornamental-corners",
+        "borders-and-frames"
+      ],
+      "page": "icons/marder-luse-1890-p450-combination-23-corner.html",
+      "svg": "collection/marder-luse-combination-borders-1890/svg/marder-luse-1890-p450-combination-23-corner.svg",
+      "sprite": "collection/marder-luse-combination-borders-1890/web/icons.svg#marder-luse-1890-p450-combination-23-corner",
+      "css_class": "fr-icon fr-marder-luse-1890-p450-combination-23-corner",
+      "source": {
+        "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 450, printed page 440.",
+        "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=450",
+        "file": "reference/marder-luse-1890-hathi-450.png",
+        "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+        "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+        "sha256": "586e680bc7b9a049ec708775969cc2d674dac57d786a441a53357a161a5fa26a",
+        "pixels": [
+          1236,
+          2044
+        ],
+        "pdf_page": 450,
+        "hathi_page": 450,
+        "image_object": 6294,
+        "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+        "printed_page": 440
+      }
+    },
+    {
+      "id": "marder-luse-1890-p450-combination-23-repeat",
+      "name": "Four outward points inside an almond",
+      "specimen_number": "Double Pica Combination Border No. 23, repeat",
+      "source_label": "Double Pica Combination Border No. 23, repeat",
+      "tags": [
+        "border",
+        "almond",
+        "repeat",
+        "star"
+      ],
+      "codepoint": "E004",
+      "glyph": "uniE004",
+      "source_index": 0,
+      "printed_page": 440,
+      "pdf_page": 450,
+      "recommended_min_px": 116,
+      "source_location": "University of Michigan copy, HathiTrust page 450, printed page 440",
+      "advance_width": 1600,
+      "viewBox": "0 -1820 1600 2048",
+      "aspect_ratio": 0.78125,
+      "collection": "marder-luse",
+      "plate": "marder-luse-combination-borders-1890",
+      "type": "ornaments",
+      "sections": [
+        "borders-and-frames"
+      ],
+      "page": "icons/marder-luse-1890-p450-combination-23-repeat.html",
+      "svg": "collection/marder-luse-combination-borders-1890/svg/marder-luse-1890-p450-combination-23-repeat.svg",
+      "sprite": "collection/marder-luse-combination-borders-1890/web/icons.svg#marder-luse-1890-p450-combination-23-repeat",
+      "css_class": "fr-icon fr-marder-luse-1890-p450-combination-23-repeat",
+      "source": {
+        "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 450, printed page 440.",
+        "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=450",
+        "file": "reference/marder-luse-1890-hathi-450.png",
+        "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+        "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+        "sha256": "586e680bc7b9a049ec708775969cc2d674dac57d786a441a53357a161a5fa26a",
+        "pixels": [
+          1236,
+          2044
+        ],
+        "pdf_page": 450,
+        "hathi_page": 450,
+        "image_object": 6294,
+        "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+        "printed_page": 440
+      }
+    },
+    {
+      "id": "marder-luse-1890-p463-combination-12-5",
+      "name": "Pointed arch with two scrolls and an open diamond",
+      "specimen_number": "Combination Border No. 12, character 5",
+      "source_label": "Combination Border No. 12, character 5",
+      "tags": [
+        "border",
+        "pointed arch",
+        "curls",
+        "scroll",
+        "diamond",
+        "repeat"
+      ],
+      "codepoint": "E005",
+      "glyph": "uniE005",
+      "source_index": 1,
+      "printed_page": 453,
+      "pdf_page": 463,
+      "recommended_min_px": 80,
+      "source_location": "University of Michigan copy, HathiTrust page 463, printed page 453",
+      "advance_width": 1600,
+      "viewBox": "0 -1820 1600 2048",
+      "aspect_ratio": 0.78125,
+      "collection": "marder-luse",
+      "plate": "marder-luse-combination-borders-1890",
+      "type": "ornaments",
+      "sections": [
+        "borders-and-frames",
+        "banners-and-scrolls"
+      ],
+      "page": "icons/marder-luse-1890-p463-combination-12-5.html",
+      "svg": "collection/marder-luse-combination-borders-1890/svg/marder-luse-1890-p463-combination-12-5.svg",
+      "sprite": "collection/marder-luse-combination-borders-1890/web/icons.svg#marder-luse-1890-p463-combination-12-5",
+      "css_class": "fr-icon fr-marder-luse-1890-p463-combination-12-5",
+      "source": {
+        "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 463, printed page 453.",
+        "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=463",
+        "file": "reference/marder-luse-1890-hathi-463.png",
+        "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+        "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+        "sha256": "2e8fc46d2ba222e76859898b24ee9842e5d8ea925133471d1861264cd24871d8",
+        "pixels": [
+          2456,
+          4086
+        ],
+        "pdf_page": 463,
+        "hathi_page": 463,
+        "image_object": 6476,
+        "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+        "printed_page": 453
       }
     },
     {
@@ -1502798,6 +1504960,827 @@
         "image_object": 834,
         "source_pdf_sha256": "6de15b9425fe4385c3eadc631d03081ce0954392a42e91327367f0a030539ffc",
         "printed_page": 54
+      }
+    },
+    {
+      "id": "marder-luse-1890-p454-pica-147-1",
+      "name": "Three-lobed leaf with two buds",
+      "specimen_number": "Pica Border No. 147, character 1",
+      "source_label": "Pica Border No. 147, character 1",
+      "tags": [
+        "border",
+        "sprig",
+        "buds",
+        "leaf",
+        "twig"
+      ],
+      "codepoint": "E000",
+      "glyph": "uniE000",
+      "source_index": 0,
+      "printed_page": 444,
+      "pdf_page": 454,
+      "recommended_min_px": 76,
+      "source_location": "University of Michigan copy, HathiTrust page 454, printed page 444",
+      "advance_width": 2400,
+      "viewBox": "0 -1820 2400 2048",
+      "aspect_ratio": 1.171875,
+      "collection": "marder-luse",
+      "plate": "marder-luse-floral-borders-1890",
+      "type": "ornaments",
+      "sections": [
+        "borders-and-frames",
+        "flowers-and-trees"
+      ],
+      "page": "icons/marder-luse-1890-p454-pica-147-1.html",
+      "svg": "collection/marder-luse-floral-borders-1890/svg/marder-luse-1890-p454-pica-147-1.svg",
+      "sprite": "collection/marder-luse-floral-borders-1890/web/icons.svg#marder-luse-1890-p454-pica-147-1",
+      "css_class": "fr-icon fr-marder-luse-1890-p454-pica-147-1",
+      "source": {
+        "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 454, printed page 444.",
+        "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=454",
+        "file": "reference/marder-luse-1890-hathi-454.png",
+        "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+        "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+        "sha256": "d80b54d11911d9c649a116119621785658fb3d74309a26d3708e133047a0802a",
+        "pixels": [
+          2464,
+          4084
+        ],
+        "pdf_page": 454,
+        "hathi_page": 454,
+        "image_object": 6350,
+        "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+        "printed_page": 444
+      }
+    },
+    {
+      "id": "marder-luse-1890-p454-pica-147-3",
+      "name": "Bud and two curled shoots at a corner",
+      "specimen_number": "Pica Border No. 147, character 3",
+      "source_label": "Pica Border No. 147, character 3",
+      "tags": [
+        "border",
+        "corner",
+        "buds",
+        "leaf",
+        "hook"
+      ],
+      "codepoint": "E001",
+      "glyph": "uniE001",
+      "source_index": 0,
+      "printed_page": 444,
+      "pdf_page": 454,
+      "recommended_min_px": 76,
+      "source_location": "University of Michigan copy, HathiTrust page 454, printed page 444",
+      "advance_width": 1600,
+      "viewBox": "0 -1820 1600 2048",
+      "aspect_ratio": 0.78125,
+      "collection": "marder-luse",
+      "plate": "marder-luse-floral-borders-1890",
+      "type": "ornaments",
+      "sections": [
+        "ornamental-corners",
+        "borders-and-frames",
+        "flowers-and-trees"
+      ],
+      "page": "icons/marder-luse-1890-p454-pica-147-3.html",
+      "svg": "collection/marder-luse-floral-borders-1890/svg/marder-luse-1890-p454-pica-147-3.svg",
+      "sprite": "collection/marder-luse-floral-borders-1890/web/icons.svg#marder-luse-1890-p454-pica-147-3",
+      "css_class": "fr-icon fr-marder-luse-1890-p454-pica-147-3",
+      "source": {
+        "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 454, printed page 444.",
+        "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=454",
+        "file": "reference/marder-luse-1890-hathi-454.png",
+        "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+        "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+        "sha256": "d80b54d11911d9c649a116119621785658fb3d74309a26d3708e133047a0802a",
+        "pixels": [
+          2464,
+          4084
+        ],
+        "pdf_page": 454,
+        "hathi_page": 454,
+        "image_object": 6350,
+        "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+        "printed_page": 444
+      }
+    },
+    {
+      "id": "marder-luse-1890-p454-pica-148-1",
+      "name": "Pointed leaf above a pendant flower",
+      "specimen_number": "Pica Border No. 148, character 1",
+      "source_label": "Pica Border No. 148, character 1",
+      "tags": [
+        "border",
+        "sprig",
+        "ivy",
+        "leaf",
+        "flower",
+        "rosette",
+        "dots"
+      ],
+      "codepoint": "E002",
+      "glyph": "uniE002",
+      "source_index": 0,
+      "printed_page": 444,
+      "pdf_page": 454,
+      "recommended_min_px": 76,
+      "source_location": "University of Michigan copy, HathiTrust page 454, printed page 444",
+      "advance_width": 2400,
+      "viewBox": "0 -1820 2400 2048",
+      "aspect_ratio": 1.171875,
+      "collection": "marder-luse",
+      "plate": "marder-luse-floral-borders-1890",
+      "type": "ornaments",
+      "sections": [
+        "borders-and-frames",
+        "flowers-and-trees"
+      ],
+      "page": "icons/marder-luse-1890-p454-pica-148-1.html",
+      "svg": "collection/marder-luse-floral-borders-1890/svg/marder-luse-1890-p454-pica-148-1.svg",
+      "sprite": "collection/marder-luse-floral-borders-1890/web/icons.svg#marder-luse-1890-p454-pica-148-1",
+      "css_class": "fr-icon fr-marder-luse-1890-p454-pica-148-1",
+      "source": {
+        "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 454, printed page 444.",
+        "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=454",
+        "file": "reference/marder-luse-1890-hathi-454.png",
+        "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+        "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+        "sha256": "d80b54d11911d9c649a116119621785658fb3d74309a26d3708e133047a0802a",
+        "pixels": [
+          2464,
+          4084
+        ],
+        "pdf_page": 454,
+        "hathi_page": 454,
+        "image_object": 6350,
+        "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+        "printed_page": 444
+      }
+    },
+    {
+      "id": "marder-luse-1890-p454-pica-148-3",
+      "name": "Pointed leaf and half a dotted flower",
+      "specimen_number": "Pica Border No. 148, character 3",
+      "source_label": "Pica Border No. 148, character 3",
+      "tags": [
+        "border",
+        "corner",
+        "ivy",
+        "leaf",
+        "dots"
+      ],
+      "codepoint": "E003",
+      "glyph": "uniE003",
+      "source_index": 0,
+      "printed_page": 444,
+      "pdf_page": 454,
+      "recommended_min_px": 76,
+      "source_location": "University of Michigan copy, HathiTrust page 454, printed page 444",
+      "advance_width": 1600,
+      "viewBox": "0 -1820 1600 2048",
+      "aspect_ratio": 0.78125,
+      "collection": "marder-luse",
+      "plate": "marder-luse-floral-borders-1890",
+      "type": "ornaments",
+      "sections": [
+        "ornamental-corners",
+        "borders-and-frames",
+        "flowers-and-trees"
+      ],
+      "page": "icons/marder-luse-1890-p454-pica-148-3.html",
+      "svg": "collection/marder-luse-floral-borders-1890/svg/marder-luse-1890-p454-pica-148-3.svg",
+      "sprite": "collection/marder-luse-floral-borders-1890/web/icons.svg#marder-luse-1890-p454-pica-148-3",
+      "css_class": "fr-icon fr-marder-luse-1890-p454-pica-148-3",
+      "source": {
+        "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 454, printed page 444.",
+        "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=454",
+        "file": "reference/marder-luse-1890-hathi-454.png",
+        "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+        "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+        "sha256": "d80b54d11911d9c649a116119621785658fb3d74309a26d3708e133047a0802a",
+        "pixels": [
+          2464,
+          4084
+        ],
+        "pdf_page": 454,
+        "hathi_page": 454,
+        "image_object": 6350,
+        "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+        "printed_page": 444
+      }
+    },
+    {
+      "id": "marder-luse-1890-p454-pica-149-1",
+      "name": "Cluster of leaves on a barbed stem",
+      "specimen_number": "Pica Border No. 149, character 1",
+      "source_label": "Pica Border No. 149, character 1",
+      "tags": [
+        "border",
+        "sprig",
+        "leaf",
+        "barbs"
+      ],
+      "codepoint": "E004",
+      "glyph": "uniE004",
+      "source_index": 0,
+      "printed_page": 444,
+      "pdf_page": 454,
+      "recommended_min_px": 76,
+      "source_location": "University of Michigan copy, HathiTrust page 454, printed page 444",
+      "advance_width": 2400,
+      "viewBox": "0 -1820 2400 2048",
+      "aspect_ratio": 1.171875,
+      "collection": "marder-luse",
+      "plate": "marder-luse-floral-borders-1890",
+      "type": "ornaments",
+      "sections": [
+        "borders-and-frames",
+        "flowers-and-trees"
+      ],
+      "page": "icons/marder-luse-1890-p454-pica-149-1.html",
+      "svg": "collection/marder-luse-floral-borders-1890/svg/marder-luse-1890-p454-pica-149-1.svg",
+      "sprite": "collection/marder-luse-floral-borders-1890/web/icons.svg#marder-luse-1890-p454-pica-149-1",
+      "css_class": "fr-icon fr-marder-luse-1890-p454-pica-149-1",
+      "source": {
+        "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 454, printed page 444.",
+        "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=454",
+        "file": "reference/marder-luse-1890-hathi-454.png",
+        "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+        "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+        "sha256": "d80b54d11911d9c649a116119621785658fb3d74309a26d3708e133047a0802a",
+        "pixels": [
+          2464,
+          4084
+        ],
+        "pdf_page": 454,
+        "hathi_page": 454,
+        "image_object": 6350,
+        "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+        "printed_page": 444
+      }
+    },
+    {
+      "id": "marder-luse-1890-p454-pica-149-3",
+      "name": "Leaf and bells on crossed barbed stems",
+      "specimen_number": "Pica Border No. 149, character 3",
+      "source_label": "Pica Border No. 149, character 3",
+      "tags": [
+        "border",
+        "corner",
+        "leaf",
+        "barbs",
+        "bells"
+      ],
+      "codepoint": "E005",
+      "glyph": "uniE005",
+      "source_index": 0,
+      "printed_page": 444,
+      "pdf_page": 454,
+      "recommended_min_px": 76,
+      "source_location": "University of Michigan copy, HathiTrust page 454, printed page 444",
+      "advance_width": 1600,
+      "viewBox": "0 -1820 1600 2048",
+      "aspect_ratio": 0.78125,
+      "collection": "marder-luse",
+      "plate": "marder-luse-floral-borders-1890",
+      "type": "ornaments",
+      "sections": [
+        "ornamental-corners",
+        "borders-and-frames",
+        "flowers-and-trees"
+      ],
+      "page": "icons/marder-luse-1890-p454-pica-149-3.html",
+      "svg": "collection/marder-luse-floral-borders-1890/svg/marder-luse-1890-p454-pica-149-3.svg",
+      "sprite": "collection/marder-luse-floral-borders-1890/web/icons.svg#marder-luse-1890-p454-pica-149-3",
+      "css_class": "fr-icon fr-marder-luse-1890-p454-pica-149-3",
+      "source": {
+        "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 454, printed page 444.",
+        "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=454",
+        "file": "reference/marder-luse-1890-hathi-454.png",
+        "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+        "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+        "sha256": "d80b54d11911d9c649a116119621785658fb3d74309a26d3708e133047a0802a",
+        "pixels": [
+          2464,
+          4084
+        ],
+        "pdf_page": 454,
+        "hathi_page": 454,
+        "image_object": 6350,
+        "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+        "printed_page": 444
+      }
+    },
+    {
+      "id": "marder-luse-1890-p454-pica-149-4",
+      "name": "Rule with four barbs",
+      "specimen_number": "Pica Border No. 149, character 4",
+      "source_label": "Pica Border No. 149, character 4",
+      "tags": [
+        "border",
+        "rule",
+        "barbs",
+        "repeat"
+      ],
+      "codepoint": "E006",
+      "glyph": "uniE006",
+      "source_index": 0,
+      "printed_page": 444,
+      "pdf_page": 454,
+      "recommended_min_px": 76,
+      "source_location": "University of Michigan copy, HathiTrust page 454, printed page 444",
+      "advance_width": 2400,
+      "viewBox": "0 -1820 2400 2048",
+      "aspect_ratio": 1.171875,
+      "collection": "marder-luse",
+      "plate": "marder-luse-floral-borders-1890",
+      "type": "ornaments",
+      "sections": [
+        "ornamental-metal-dashes",
+        "borders-and-frames"
+      ],
+      "page": "icons/marder-luse-1890-p454-pica-149-4.html",
+      "svg": "collection/marder-luse-floral-borders-1890/svg/marder-luse-1890-p454-pica-149-4.svg",
+      "sprite": "collection/marder-luse-floral-borders-1890/web/icons.svg#marder-luse-1890-p454-pica-149-4",
+      "css_class": "fr-icon fr-marder-luse-1890-p454-pica-149-4",
+      "source": {
+        "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 454, printed page 444.",
+        "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=454",
+        "file": "reference/marder-luse-1890-hathi-454.png",
+        "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+        "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+        "sha256": "d80b54d11911d9c649a116119621785658fb3d74309a26d3708e133047a0802a",
+        "pixels": [
+          2464,
+          4084
+        ],
+        "pdf_page": 454,
+        "hathi_page": 454,
+        "image_object": 6350,
+        "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+        "printed_page": 444
+      }
+    },
+    {
+      "id": "marder-luse-1890-p454-pica-149-5",
+      "name": "Rule with a slanting lozenge",
+      "specimen_number": "Pica Border No. 149, character 5",
+      "source_label": "Pica Border No. 149, character 5",
+      "tags": [
+        "border",
+        "rule",
+        "lozenge",
+        "repeat",
+        "diamond"
+      ],
+      "codepoint": "E007",
+      "glyph": "uniE007",
+      "source_index": 0,
+      "printed_page": 444,
+      "pdf_page": 454,
+      "recommended_min_px": 76,
+      "source_location": "University of Michigan copy, HathiTrust page 454, printed page 444",
+      "advance_width": 800,
+      "viewBox": "0 -1820 800 2048",
+      "aspect_ratio": 0.390625,
+      "collection": "marder-luse",
+      "plate": "marder-luse-floral-borders-1890",
+      "type": "ornaments",
+      "sections": [
+        "ornamental-metal-dashes",
+        "borders-and-frames"
+      ],
+      "page": "icons/marder-luse-1890-p454-pica-149-5.html",
+      "svg": "collection/marder-luse-floral-borders-1890/svg/marder-luse-1890-p454-pica-149-5.svg",
+      "sprite": "collection/marder-luse-floral-borders-1890/web/icons.svg#marder-luse-1890-p454-pica-149-5",
+      "css_class": "fr-icon fr-marder-luse-1890-p454-pica-149-5",
+      "source": {
+        "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 454, printed page 444.",
+        "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=454",
+        "file": "reference/marder-luse-1890-hathi-454.png",
+        "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+        "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+        "sha256": "d80b54d11911d9c649a116119621785658fb3d74309a26d3708e133047a0802a",
+        "pixels": [
+          2464,
+          4084
+        ],
+        "pdf_page": 454,
+        "hathi_page": 454,
+        "image_object": 6350,
+        "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+        "printed_page": 444
+      }
+    },
+    {
+      "id": "marder-luse-1890-p454-pica-150-1",
+      "name": "Spray of bells with one long leaf",
+      "specimen_number": "Pica Border No. 150, character 1",
+      "source_label": "Pica Border No. 150, character 1",
+      "tags": [
+        "border",
+        "sprig",
+        "spray",
+        "buds",
+        "leaf"
+      ],
+      "codepoint": "E008",
+      "glyph": "uniE008",
+      "source_index": 0,
+      "printed_page": 444,
+      "pdf_page": 454,
+      "recommended_min_px": 76,
+      "source_location": "University of Michigan copy, HathiTrust page 454, printed page 444",
+      "advance_width": 2400,
+      "viewBox": "0 -1820 2400 2048",
+      "aspect_ratio": 1.171875,
+      "collection": "marder-luse",
+      "plate": "marder-luse-floral-borders-1890",
+      "type": "ornaments",
+      "sections": [
+        "borders-and-frames",
+        "flowers-and-trees"
+      ],
+      "page": "icons/marder-luse-1890-p454-pica-150-1.html",
+      "svg": "collection/marder-luse-floral-borders-1890/svg/marder-luse-1890-p454-pica-150-1.svg",
+      "sprite": "collection/marder-luse-floral-borders-1890/web/icons.svg#marder-luse-1890-p454-pica-150-1",
+      "css_class": "fr-icon fr-marder-luse-1890-p454-pica-150-1",
+      "source": {
+        "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 454, printed page 444.",
+        "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=454",
+        "file": "reference/marder-luse-1890-hathi-454.png",
+        "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+        "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+        "sha256": "d80b54d11911d9c649a116119621785658fb3d74309a26d3708e133047a0802a",
+        "pixels": [
+          2464,
+          4084
+        ],
+        "pdf_page": 454,
+        "hathi_page": 454,
+        "image_object": 6350,
+        "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+        "printed_page": 444
+      }
+    },
+    {
+      "id": "marder-luse-1890-p454-pica-150-3",
+      "name": "Flowering stem between two lance-shaped leaves",
+      "specimen_number": "Pica Border No. 150, character 3",
+      "source_label": "Pica Border No. 150, character 3",
+      "tags": [
+        "border",
+        "corner",
+        "leaf",
+        "buds"
+      ],
+      "codepoint": "E009",
+      "glyph": "uniE009",
+      "source_index": 0,
+      "printed_page": 444,
+      "pdf_page": 454,
+      "recommended_min_px": 76,
+      "source_location": "University of Michigan copy, HathiTrust page 454, printed page 444",
+      "advance_width": 1600,
+      "viewBox": "0 -1820 1600 2048",
+      "aspect_ratio": 0.78125,
+      "collection": "marder-luse",
+      "plate": "marder-luse-floral-borders-1890",
+      "type": "ornaments",
+      "sections": [
+        "ornamental-corners",
+        "borders-and-frames",
+        "flowers-and-trees"
+      ],
+      "page": "icons/marder-luse-1890-p454-pica-150-3.html",
+      "svg": "collection/marder-luse-floral-borders-1890/svg/marder-luse-1890-p454-pica-150-3.svg",
+      "sprite": "collection/marder-luse-floral-borders-1890/web/icons.svg#marder-luse-1890-p454-pica-150-3",
+      "css_class": "fr-icon fr-marder-luse-1890-p454-pica-150-3",
+      "source": {
+        "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 454, printed page 444.",
+        "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=454",
+        "file": "reference/marder-luse-1890-hathi-454.png",
+        "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+        "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+        "sha256": "d80b54d11911d9c649a116119621785658fb3d74309a26d3708e133047a0802a",
+        "pixels": [
+          2464,
+          4084
+        ],
+        "pdf_page": 454,
+        "hathi_page": 454,
+        "image_object": 6350,
+        "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+        "printed_page": 444
+      }
+    },
+    {
+      "id": "marder-luse-1890-p454-pica-151-1",
+      "name": "Fern with a trailing tendril",
+      "specimen_number": "Pica Border No. 151, character 1",
+      "source_label": "Pica Border No. 151, character 1",
+      "tags": [
+        "border",
+        "sprig",
+        "fern",
+        "curl",
+        "tendril",
+        "leaf"
+      ],
+      "codepoint": "E00A",
+      "glyph": "uniE00A",
+      "source_index": 0,
+      "printed_page": 444,
+      "pdf_page": 454,
+      "recommended_min_px": 76,
+      "source_location": "University of Michigan copy, HathiTrust page 454, printed page 444",
+      "advance_width": 2400,
+      "viewBox": "0 -1820 2400 2048",
+      "aspect_ratio": 1.171875,
+      "collection": "marder-luse",
+      "plate": "marder-luse-floral-borders-1890",
+      "type": "ornaments",
+      "sections": [
+        "borders-and-frames",
+        "flowers-and-trees"
+      ],
+      "page": "icons/marder-luse-1890-p454-pica-151-1.html",
+      "svg": "collection/marder-luse-floral-borders-1890/svg/marder-luse-1890-p454-pica-151-1.svg",
+      "sprite": "collection/marder-luse-floral-borders-1890/web/icons.svg#marder-luse-1890-p454-pica-151-1",
+      "css_class": "fr-icon fr-marder-luse-1890-p454-pica-151-1",
+      "source": {
+        "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 454, printed page 444.",
+        "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=454",
+        "file": "reference/marder-luse-1890-hathi-454.png",
+        "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+        "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+        "sha256": "d80b54d11911d9c649a116119621785658fb3d74309a26d3708e133047a0802a",
+        "pixels": [
+          2464,
+          4084
+        ],
+        "pdf_page": 454,
+        "hathi_page": 454,
+        "image_object": 6350,
+        "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+        "printed_page": 444
+      }
+    },
+    {
+      "id": "marder-luse-1890-p454-pica-151-3",
+      "name": "Coiled tendril between two beads",
+      "specimen_number": "Pica Border No. 151, character 3",
+      "source_label": "Pica Border No. 151, character 3",
+      "tags": [
+        "border",
+        "corner",
+        "coil",
+        "tendril",
+        "beads"
+      ],
+      "codepoint": "E00B",
+      "glyph": "uniE00B",
+      "source_index": 0,
+      "printed_page": 444,
+      "pdf_page": 454,
+      "recommended_min_px": 76,
+      "source_location": "University of Michigan copy, HathiTrust page 454, printed page 444",
+      "advance_width": 1600,
+      "viewBox": "0 -1820 1600 2048",
+      "aspect_ratio": 0.78125,
+      "collection": "marder-luse",
+      "plate": "marder-luse-floral-borders-1890",
+      "type": "ornaments",
+      "sections": [
+        "ornamental-corners",
+        "borders-and-frames"
+      ],
+      "page": "icons/marder-luse-1890-p454-pica-151-3.html",
+      "svg": "collection/marder-luse-floral-borders-1890/svg/marder-luse-1890-p454-pica-151-3.svg",
+      "sprite": "collection/marder-luse-floral-borders-1890/web/icons.svg#marder-luse-1890-p454-pica-151-3",
+      "css_class": "fr-icon fr-marder-luse-1890-p454-pica-151-3",
+      "source": {
+        "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 454, printed page 444.",
+        "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=454",
+        "file": "reference/marder-luse-1890-hathi-454.png",
+        "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+        "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+        "sha256": "d80b54d11911d9c649a116119621785658fb3d74309a26d3708e133047a0802a",
+        "pixels": [
+          2464,
+          4084
+        ],
+        "pdf_page": 454,
+        "hathi_page": 454,
+        "image_object": 6350,
+        "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+        "printed_page": 444
+      }
+    },
+    {
+      "id": "marder-luse-1890-p454-pica-152-1",
+      "name": "Crowned bud above a forked stem",
+      "specimen_number": "Pica Border No. 152, character 1",
+      "source_label": "Pica Border No. 152, character 1",
+      "tags": [
+        "border",
+        "sprig",
+        "bud",
+        "leaf",
+        "branch"
+      ],
+      "codepoint": "E00C",
+      "glyph": "uniE00C",
+      "source_index": 0,
+      "printed_page": 444,
+      "pdf_page": 454,
+      "recommended_min_px": 76,
+      "source_location": "University of Michigan copy, HathiTrust page 454, printed page 444",
+      "advance_width": 2400,
+      "viewBox": "0 -1820 2400 2048",
+      "aspect_ratio": 1.171875,
+      "collection": "marder-luse",
+      "plate": "marder-luse-floral-borders-1890",
+      "type": "ornaments",
+      "sections": [
+        "borders-and-frames",
+        "flowers-and-trees"
+      ],
+      "page": "icons/marder-luse-1890-p454-pica-152-1.html",
+      "svg": "collection/marder-luse-floral-borders-1890/svg/marder-luse-1890-p454-pica-152-1.svg",
+      "sprite": "collection/marder-luse-floral-borders-1890/web/icons.svg#marder-luse-1890-p454-pica-152-1",
+      "css_class": "fr-icon fr-marder-luse-1890-p454-pica-152-1",
+      "source": {
+        "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 454, printed page 444.",
+        "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=454",
+        "file": "reference/marder-luse-1890-hathi-454.png",
+        "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+        "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+        "sha256": "d80b54d11911d9c649a116119621785658fb3d74309a26d3708e133047a0802a",
+        "pixels": [
+          2464,
+          4084
+        ],
+        "pdf_page": 454,
+        "hathi_page": 454,
+        "image_object": 6350,
+        "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+        "printed_page": 444
+      }
+    },
+    {
+      "id": "marder-luse-1890-p454-pica-152-3",
+      "name": "Crowned bud between two beads",
+      "specimen_number": "Pica Border No. 152, character 3",
+      "source_label": "Pica Border No. 152, character 3",
+      "tags": [
+        "border",
+        "corner",
+        "flower",
+        "bud",
+        "taper",
+        "beads"
+      ],
+      "codepoint": "E00D",
+      "glyph": "uniE00D",
+      "source_index": 0,
+      "printed_page": 444,
+      "pdf_page": 454,
+      "recommended_min_px": 76,
+      "source_location": "University of Michigan copy, HathiTrust page 454, printed page 444",
+      "advance_width": 1600,
+      "viewBox": "0 -1820 1600 2048",
+      "aspect_ratio": 0.78125,
+      "collection": "marder-luse",
+      "plate": "marder-luse-floral-borders-1890",
+      "type": "ornaments",
+      "sections": [
+        "ornamental-corners",
+        "borders-and-frames"
+      ],
+      "page": "icons/marder-luse-1890-p454-pica-152-3.html",
+      "svg": "collection/marder-luse-floral-borders-1890/svg/marder-luse-1890-p454-pica-152-3.svg",
+      "sprite": "collection/marder-luse-floral-borders-1890/web/icons.svg#marder-luse-1890-p454-pica-152-3",
+      "css_class": "fr-icon fr-marder-luse-1890-p454-pica-152-3",
+      "source": {
+        "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 454, printed page 444.",
+        "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=454",
+        "file": "reference/marder-luse-1890-hathi-454.png",
+        "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+        "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+        "sha256": "d80b54d11911d9c649a116119621785658fb3d74309a26d3708e133047a0802a",
+        "pixels": [
+          2464,
+          4084
+        ],
+        "pdf_page": 454,
+        "hathi_page": 454,
+        "image_object": 6350,
+        "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+        "printed_page": 444
+      }
+    },
+    {
+      "id": "marder-luse-1890-p454-pica-153-1",
+      "name": "Arch of berries with three leaves",
+      "specimen_number": "Pica Border No. 153, character 1",
+      "source_label": "Pica Border No. 153, character 1",
+      "tags": [
+        "border",
+        "sprig",
+        "berries",
+        "leaf",
+        "spray"
+      ],
+      "codepoint": "E00E",
+      "glyph": "uniE00E",
+      "source_index": 0,
+      "printed_page": 444,
+      "pdf_page": 454,
+      "recommended_min_px": 76,
+      "source_location": "University of Michigan copy, HathiTrust page 454, printed page 444",
+      "advance_width": 2400,
+      "viewBox": "0 -1820 2400 2048",
+      "aspect_ratio": 1.171875,
+      "collection": "marder-luse",
+      "plate": "marder-luse-floral-borders-1890",
+      "type": "ornaments",
+      "sections": [
+        "borders-and-frames",
+        "flowers-and-trees"
+      ],
+      "page": "icons/marder-luse-1890-p454-pica-153-1.html",
+      "svg": "collection/marder-luse-floral-borders-1890/svg/marder-luse-1890-p454-pica-153-1.svg",
+      "sprite": "collection/marder-luse-floral-borders-1890/web/icons.svg#marder-luse-1890-p454-pica-153-1",
+      "css_class": "fr-icon fr-marder-luse-1890-p454-pica-153-1",
+      "source": {
+        "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 454, printed page 444.",
+        "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=454",
+        "file": "reference/marder-luse-1890-hathi-454.png",
+        "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+        "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+        "sha256": "d80b54d11911d9c649a116119621785658fb3d74309a26d3708e133047a0802a",
+        "pixels": [
+          2464,
+          4084
+        ],
+        "pdf_page": 454,
+        "hathi_page": 454,
+        "image_object": 6350,
+        "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+        "printed_page": 444
+      }
+    },
+    {
+      "id": "marder-luse-1890-p454-pica-154-1",
+      "name": "Crowned bud with a second leafy branch",
+      "specimen_number": "Pica Border No. 154, character 1",
+      "source_label": "Pica Border No. 154, character 1",
+      "tags": [
+        "border",
+        "sprig",
+        "bud",
+        "spray",
+        "leaf"
+      ],
+      "codepoint": "E00F",
+      "glyph": "uniE00F",
+      "source_index": 0,
+      "printed_page": 444,
+      "pdf_page": 454,
+      "recommended_min_px": 76,
+      "source_location": "University of Michigan copy, HathiTrust page 454, printed page 444",
+      "advance_width": 2400,
+      "viewBox": "0 -1820 2400 2048",
+      "aspect_ratio": 1.171875,
+      "collection": "marder-luse",
+      "plate": "marder-luse-floral-borders-1890",
+      "type": "ornaments",
+      "sections": [
+        "borders-and-frames",
+        "flowers-and-trees"
+      ],
+      "page": "icons/marder-luse-1890-p454-pica-154-1.html",
+      "svg": "collection/marder-luse-floral-borders-1890/svg/marder-luse-1890-p454-pica-154-1.svg",
+      "sprite": "collection/marder-luse-floral-borders-1890/web/icons.svg#marder-luse-1890-p454-pica-154-1",
+      "css_class": "fr-icon fr-marder-luse-1890-p454-pica-154-1",
+      "source": {
+        "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 454, printed page 444.",
+        "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=454",
+        "file": "reference/marder-luse-1890-hathi-454.png",
+        "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+        "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+        "sha256": "d80b54d11911d9c649a116119621785658fb3d74309a26d3708e133047a0802a",
+        "pixels": [
+          2464,
+          4084
+        ],
+        "pdf_page": 454,
+        "hathi_page": 454,
+        "image_object": 6350,
+        "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+        "printed_page": 444
       }
     },
     {
@@ -1516780,7 +1519763,7 @@
       "id": "palmer-rey-1887-n223-banner-2-17",
       "name": "Fringed banner edge with a pair of studs",
       "specimen_number": "Banner Border No. 2, character 17",
-      "source_label": "Banner Border No. 2, character 17",
+      "source_label": "Banner Border No. 2, character 17½",
       "tags": [
         "fringe",
         "cord",
@@ -1516789,11 +1519772,11 @@
       ],
       "codepoint": "E009",
       "glyph": "uniE009",
-      "source_index": 0,
-      "printed_page": 213,
-      "pdf_page": 223,
+      "source_index": 2,
+      "printed_page": 447,
+      "pdf_page": 457,
       "recommended_min_px": 88,
-      "source_location": "Palmer & Rey, 1887, archive leaf n223, PDF page 223, printed p. 213",
+      "source_location": "University of Michigan copy, HathiTrust page 457, printed page 447, Banner Border No. 2, character 17½",
       "multitone_layers": [
         {
           "glyph": "uniE009.primary",
@@ -1516811,6 +1519794,13 @@
           "opacity": 0.25
         }
       ],
+      "catalogue_location": {
+        "source_index": 0,
+        "printed_page": 213,
+        "pdf_page": 223,
+        "source_label": "Banner Border No. 2, character 17",
+        "source_location": "Palmer & Rey, 1887, archive leaf n223, PDF page 223, printed p. 213"
+      },
       "advance_width": 846,
       "viewBox": "0 -1880 846 2000",
       "aspect_ratio": 0.423,
@@ -1516831,20 +1519821,21 @@
       "sprite": "collection/palmer-rey-banner-ornaments-1887/web/icons.svg#palmer-rey-1887-n223-banner-2-17",
       "css_class": "fr-icon fr-palmer-rey-1887-n223-banner-2-17",
       "source": {
-        "title": "Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n223",
-        "file": "reference/palmer-rey-1887-n0223.jp2",
-        "url": "https://archive.org/details/thirdrevisedspec00palmrich/page/n223/mode/1up",
-        "rights_url": "https://archive.org/details/thirdrevisedspec00palmrich",
-        "rights": "Printed in San Francisco in 1887. The original printing is in the public domain in the United States.",
-        "archive_leaf": 223,
-        "archive_member": "thirdrevisedspec00palmrich_raw_jp2/thirdrevisedspec00palmrich_raw_0223.jp2",
-        "sha256": "059a1886d405f65acce83049b51efa9f1f8bda05d34758db108813fdbbc6b253",
+        "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 457, printed page 447.",
+        "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=457",
+        "file": "reference/marder-luse-1890-hathi-457.png",
+        "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+        "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+        "sha256": "2c3980255aee8524f6d883ff8447fa4a93dcf7ffba3de610f5dcbeb3eb7d6f72",
         "pixels": [
-          5010,
-          3336
+          1236,
+          2044
         ],
-        "pdf_page": 223,
-        "printed_page": 213
+        "pdf_page": 457,
+        "hathi_page": 457,
+        "image_object": 6392,
+        "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+        "printed_page": 447
       }
     },
     {
@@ -1517145,11 +1520136,11 @@
       ],
       "codepoint": "E00F",
       "glyph": "uniE00F",
-      "source_index": 0,
-      "printed_page": 213,
-      "pdf_page": 223,
+      "source_index": 2,
+      "printed_page": 447,
+      "pdf_page": 457,
       "recommended_min_px": 88,
-      "source_location": "Palmer & Rey, 1887, archive leaf n223, PDF page 223, printed p. 213",
+      "source_location": "University of Michigan copy, HathiTrust page 457, printed page 447, Banner Border No. 2, character 24½",
       "multitone_layers": [
         {
           "glyph": "uniE00F.primary",
@@ -1517167,6 +1520158,13 @@
           "opacity": 0.25
         }
       ],
+      "catalogue_location": {
+        "source_index": 0,
+        "printed_page": 213,
+        "pdf_page": 223,
+        "source_label": "Banner Border No. 2, character 24½",
+        "source_location": "Palmer & Rey, 1887, archive leaf n223, PDF page 223, printed p. 213"
+      },
       "advance_width": 1425,
       "viewBox": "0 -1880 1425 2000",
       "aspect_ratio": 0.7125,
@@ -1517187,20 +1520185,21 @@
       "sprite": "collection/palmer-rey-banner-ornaments-1887/web/icons.svg#palmer-rey-1887-n223-banner-2-24-half",
       "css_class": "fr-icon fr-palmer-rey-1887-n223-banner-2-24-half",
       "source": {
-        "title": "Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n223",
-        "file": "reference/palmer-rey-1887-n0223.jp2",
-        "url": "https://archive.org/details/thirdrevisedspec00palmrich/page/n223/mode/1up",
-        "rights_url": "https://archive.org/details/thirdrevisedspec00palmrich",
-        "rights": "Printed in San Francisco in 1887. The original printing is in the public domain in the United States.",
-        "archive_leaf": 223,
-        "archive_member": "thirdrevisedspec00palmrich_raw_jp2/thirdrevisedspec00palmrich_raw_0223.jp2",
-        "sha256": "059a1886d405f65acce83049b51efa9f1f8bda05d34758db108813fdbbc6b253",
+        "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 457, printed page 447.",
+        "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=457",
+        "file": "reference/marder-luse-1890-hathi-457.png",
+        "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+        "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+        "sha256": "2c3980255aee8524f6d883ff8447fa4a93dcf7ffba3de610f5dcbeb3eb7d6f72",
         "pixels": [
-          5010,
-          3336
+          1236,
+          2044
         ],
-        "pdf_page": 223,
-        "printed_page": 213
+        "pdf_page": 457,
+        "hathi_page": 457,
+        "image_object": 6392,
+        "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+        "printed_page": 447
       }
     },
     {
@@ -1517254,7 +1520253,7 @@
       "id": "palmer-rey-1887-n223-banner-2-27-half",
       "name": "Dotted scroll with a small turned leaf",
       "specimen_number": "Banner Border No. 2, character 27½",
-      "source_label": "Banner Border No. 2, character 27½",
+      "source_label": "Banner Border No. 2, character 27",
       "tags": [
         "scroll",
         "leaf",
@@ -1517262,11 +1520261,11 @@
       ],
       "codepoint": "E011",
       "glyph": "uniE011",
-      "source_index": 0,
-      "printed_page": 213,
-      "pdf_page": 223,
+      "source_index": 2,
+      "printed_page": 447,
+      "pdf_page": 457,
       "recommended_min_px": 88,
-      "source_location": "Palmer & Rey, 1887, archive leaf n223, PDF page 223, printed p. 213",
+      "source_location": "University of Michigan copy, HathiTrust page 457, printed page 447, Banner Border No. 2, character 27",
       "multitone_layers": [
         {
           "glyph": "uniE011.primary",
@@ -1517284,6 +1520283,13 @@
           "opacity": 0.25
         }
       ],
+      "catalogue_location": {
+        "source_index": 0,
+        "printed_page": 213,
+        "pdf_page": 223,
+        "source_label": "Banner Border No. 2, character 27½",
+        "source_location": "Palmer & Rey, 1887, archive leaf n223, PDF page 223, printed p. 213"
+      },
       "advance_width": 1141,
       "viewBox": "0 -1880 1141 2000",
       "aspect_ratio": 0.5705,
@@ -1517305,20 +1520311,21 @@
       "sprite": "collection/palmer-rey-banner-ornaments-1887/web/icons.svg#palmer-rey-1887-n223-banner-2-27-half",
       "css_class": "fr-icon fr-palmer-rey-1887-n223-banner-2-27-half",
       "source": {
-        "title": "Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n223",
-        "file": "reference/palmer-rey-1887-n0223.jp2",
-        "url": "https://archive.org/details/thirdrevisedspec00palmrich/page/n223/mode/1up",
-        "rights_url": "https://archive.org/details/thirdrevisedspec00palmrich",
-        "rights": "Printed in San Francisco in 1887. The original printing is in the public domain in the United States.",
-        "archive_leaf": 223,
-        "archive_member": "thirdrevisedspec00palmrich_raw_jp2/thirdrevisedspec00palmrich_raw_0223.jp2",
-        "sha256": "059a1886d405f65acce83049b51efa9f1f8bda05d34758db108813fdbbc6b253",
+        "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 457, printed page 447.",
+        "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=457",
+        "file": "reference/marder-luse-1890-hathi-457.png",
+        "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+        "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+        "sha256": "2c3980255aee8524f6d883ff8447fa4a93dcf7ffba3de610f5dcbeb3eb7d6f72",
         "pixels": [
-          5010,
-          3336
+          1236,
+          2044
         ],
-        "pdf_page": 223,
-        "printed_page": 213
+        "pdf_page": 457,
+        "hathi_page": 457,
+        "image_object": 6392,
+        "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+        "printed_page": 447
       }
     },
     {
@@ -1517333,11 +1520340,11 @@
       ],
       "codepoint": "E012",
       "glyph": "uniE012",
-      "source_index": 0,
-      "printed_page": 213,
-      "pdf_page": 223,
+      "source_index": 2,
+      "printed_page": 447,
+      "pdf_page": 457,
       "recommended_min_px": 88,
-      "source_location": "Palmer & Rey, 1887, archive leaf n223, PDF page 223, printed p. 213",
+      "source_location": "University of Michigan copy, HathiTrust page 457, printed page 447, Banner Border No. 2, character 28",
       "multitone_layers": [
         {
           "glyph": "uniE012.primary",
@@ -1517355,6 +1520362,13 @@
           "opacity": 0.25
         }
       ],
+      "catalogue_location": {
+        "source_index": 0,
+        "printed_page": 213,
+        "pdf_page": 223,
+        "source_label": "Banner Border No. 2, character 28",
+        "source_location": "Palmer & Rey, 1887, archive leaf n223, PDF page 223, printed p. 213"
+      },
       "advance_width": 582,
       "viewBox": "0 -1880 582 2000",
       "aspect_ratio": 0.291,
@@ -1517375,20 +1520389,21 @@
       "sprite": "collection/palmer-rey-banner-ornaments-1887/web/icons.svg#palmer-rey-1887-n223-banner-2-28",
       "css_class": "fr-icon fr-palmer-rey-1887-n223-banner-2-28",
       "source": {
-        "title": "Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n223",
-        "file": "reference/palmer-rey-1887-n0223.jp2",
-        "url": "https://archive.org/details/thirdrevisedspec00palmrich/page/n223/mode/1up",
-        "rights_url": "https://archive.org/details/thirdrevisedspec00palmrich",
-        "rights": "Printed in San Francisco in 1887. The original printing is in the public domain in the United States.",
-        "archive_leaf": 223,
-        "archive_member": "thirdrevisedspec00palmrich_raw_jp2/thirdrevisedspec00palmrich_raw_0223.jp2",
-        "sha256": "059a1886d405f65acce83049b51efa9f1f8bda05d34758db108813fdbbc6b253",
+        "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 457, printed page 447.",
+        "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=457",
+        "file": "reference/marder-luse-1890-hathi-457.png",
+        "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+        "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+        "sha256": "2c3980255aee8524f6d883ff8447fa4a93dcf7ffba3de610f5dcbeb3eb7d6f72",
         "pixels": [
-          5010,
-          3336
+          1236,
+          2044
         ],
-        "pdf_page": 223,
-        "printed_page": 213
+        "pdf_page": 457,
+        "hathi_page": 457,
+        "image_object": 6392,
+        "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+        "printed_page": 447
       }
     },
     {
@@ -1650841,7 +1653856,7 @@
     },
     {
       "id": "ryan-1894-p367-nonpareil-29-corner-a",
-      "name": "Chain of divided cross blocks corner a",
+      "name": "Two leaves and paired beads on a straight stem",
       "specimen_number": "nonpareil, No. 29 (corner a)",
       "codepoint": "E90D",
       "glyph": "uniE90D",
@@ -1650853,7 +1653868,9 @@
       "tags": [
         "border",
         "nonpareil",
-        "corner"
+        "repeat",
+        "leaf",
+        "bead"
       ],
       "advance_width": 1710,
       "viewBox": "0 -1820 1710 2048",
@@ -1650862,8 +1653879,8 @@
       "plate": "ryan-printers-borders-1894",
       "type": "ornaments",
       "sections": [
-        "ornamental-corners",
-        "borders-and-frames"
+        "borders-and-frames",
+        "flowers-and-trees"
       ],
       "page": "icons/ryan-1894-p367-nonpareil-29-corner-a.html",
       "svg": "collection/ryan-printers-borders-1894/svg/ryan-1894-p367-nonpareil-29-corner-a.svg",

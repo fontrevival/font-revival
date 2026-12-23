@@ -114,3 +114,19 @@ head round. Some small gaps run together in the lower half. Their
 widths follow the spacing of the clearer lines above. The editable
 monochrome paths are in `source/glyphs`. The three tone layers
 preserve the original scan densities.
+
+## Dotted lace leaf, right corner
+
+The two impressions of No. 78 on Boston page 269 show opposite hands.
+The heavy rule, three small diamonds and thin outer curve meet at the
+same points as on MacKellar page 593, No. 202. The Chicago specimen of
+1890, printed page 452, shows the corner loose as character 5 of
+Combination Border No. 9. The upper right of its frame confirms where
+the second rule meets the curl. The lighter MacKellar print preserves
+the tiny white lines in both leaves.
+
+Reflect the MacKellar impression about the vertical axis and fit it
+to the width of the Boston right corner. Keep the original advance,
+centre line and sidebearings. Apply the same transform to all three
+ink densities. The original Boston crop and the two Chicago positions
+are recorded in `lace-corner.json`.

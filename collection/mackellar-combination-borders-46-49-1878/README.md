@@ -4,7 +4,7 @@ Individually numbered Minionette combination border components from Series 46 th
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**21 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**21 icon(s) · Version 1.002 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/MacKellarCombinationBorders46to491878-Regular.otf) · [TTF](fonts/MacKellarCombinationBorders46to491878-Regular.ttf) · [WOFF2](web/MacKellarCombinationBorders46to491878-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -102,12 +102,14 @@ The fonts and editable font source data are available under your choice of the [
 
 **Observed:** The four complete numbered charts agree on printed p. 630 in the original 1878 and 1885 editions. Individual captions and larger settings establish the stock relationships.
 
-**Interpreted or new:** The 1878 and 1885 specimens show the catalogue numbers and direction of the pieces. Four counterparts in the 1882 Cincinnati Type Foundry book supply sharper impressions. Series 47 No. 1 uses the opposite hand reflected to follow the MacKellar setting.
+**Interpreted or new:** The 1878 and 1885 specimens show the catalogue numbers and direction of the pieces. Four counterparts in the 1882 Cincinnati Type Foundry book supply sharper impressions. Series 47 No. 1 uses the opposite hand reflected to follow the MacKellar setting. The revised strokes in rule-scrolls.json follow the MacKellar impressions and the 1890 Chicago setting. Thin engraved lines and intervals are restored from the clearer repetitions.
 
 - [MacKellar, Smiths & Jordan, 1878, p. 630, numbered combination borders.](https://archive.org/details/eleventhbookofsp00mack/page/n569/mode/1up) — United States original published in 1878, public domain. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
 - [MacKellar, Smiths & Jordan, 1885, p. 630, numbered combination borders.](https://archive.org/details/cu31924032183760/page/n719/mode/1up) — United States original published in 1885, public domain. [Rights basis](https://archive.org/details/cu31924032183760).
 - [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n106](https://archive.org/details/fifteenthbookofs00cincrich/page/n106/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
 - [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n107](https://archive.org/details/fifteenthbookofs00cincrich/page/n107/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 462, printed page 452.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=462) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 463, printed page 453.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=463) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

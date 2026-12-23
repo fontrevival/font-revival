@@ -4,7 +4,7 @@
   "kind": "icons",
   "name": "Boston Ornaments 1889",
   "style": "Regular",
-  "version": "1.014",
+  "version": "1.015",
   "postscript_name": "BostonOrnaments1889-Regular",
   "year": 1889,
   "designer": "Individual designers and engravers unidentified",
@@ -14,7 +14,7 @@
   "copyright": "Copyright (c) 2026 Harold Lehmann",
   "sample_text": "",
   "observed": "Individually catalogued historical impressions from the 1889 Boston specimen; see each icon and source/inventory.json for subjects, pages, specimen numbers, crop evidence and review status.",
-  "reconstructed": "No new pictorial content. Thresholding, documented crop cleanup, cubic curve fitting and font-unit rounding interpret the scanned impressions. Names, search tags, Private Use assignments, scale and bearings are new project work. Paper, catalogue numbers and prices are excluded. Multi-tone companions separate observed ink strengths into three disjoint vector regions at default opacities 1, 0.55 and 0.25; these are modern interpretations, not evidence of separately printed inks. The monochrome fastener outlines use fitted circles and straight edges. Their fine gaps are approximate.",
+  "reconstructed": "No new pictorial content. Thresholding, documented crop cleanup, cubic curve fitting and font-unit rounding interpret the scanned impressions. Names, search tags, Private Use assignments, scale and bearings are new project work. Paper, catalogue numbers and prices are excluded. Multi-tone companions separate observed ink strengths into three disjoint vector regions at default opacities 1, 0.55 and 0.25; these are modern interpretations, not evidence of separately printed inks. The monochrome fastener outlines use fitted circles and straight edges. Their fine gaps are approximate. The right corner of No. 78 reflects the stronger MacKellar impression of the left corner. The two Boston prints establish the orientation of each piece.",
   "sources": [
     {
       "title": "Specimen book from the Boston type foundry (1889), printed p. 258; PDF page 266, Internet Archive leaf 266",
@@ -15617,8 +15617,8 @@
       "id": "boston-1889-p269-corner-78-right",
       "name": "Dotted lace leaf, right corner",
       "specimen_number": "corner-78-right",
-      "printed_page": 269,
-      "pdf_page": 277,
+      "printed_page": null,
+      "pdf_page": null,
       "tags": [
         "corner",
         "frame",
@@ -15630,7 +15630,7 @@
       ],
       "codepoint": "E1A5",
       "glyph": "uniE1A5",
-      "source_index": 6,
+      "source_index": 25,
       "recommended_min_px": 64,
       "multitone_layers": [
         {
@@ -15648,7 +15648,14 @@
           "role": "tertiary",
           "opacity": 0.25
         }
-      ]
+      ],
+      "catalogue_location": {
+        "source_index": 6,
+        "printed_page": 269,
+        "pdf_page": 277
+      },
+      "source_label": "MacKellar p. 593, Corner No. 202, reflected for the right corner",
+      "source_location": "1885 revised MacKellar specimen, printed p. 593, Cornell archive leaf n661"
     },
     {
       "id": "boston-1889-p269-corner-77-left",

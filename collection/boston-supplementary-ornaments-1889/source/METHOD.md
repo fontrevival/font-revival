@@ -43,3 +43,53 @@ The comparison inventory in `palmer-rey-1887-comparisons.json` gives the previou
 Recover ring, spiral and twig details in Nonpareil Borders Nos. 238, 239 and 240. The Nonpareil Borders on printed page 136 of the Cincinnati Type Foundry’s 1888 Compact Edition include loose pieces and assemblies. The two printed outward turns and their repeats are compared separately from inward-facing settings. Each selected drawing fits within the earlier frame and retains its advance.
 
 The comparison inventory in `cincinnati-1888-comparisons.json` gives the previous recipe and the selected impression for each revised drawing. Earlier assignments and advances stay in place. Native coordinates precede the page turn. The tracing recipe includes any additional turn used to retain the catalogue orientation.
+
+## Half Nonpareil lozenges and rings
+
+The loose pieces and corners on Boston page 290 have counterparts
+in the 1890 Chicago book. Boston No. 12 and Chicago No. 74 have an
+open lozenge. No. 15 in Boston corresponds to No. 61 in Chicago.
+On the top arm the ink fills the lower half. On the left arm it
+fills the right half. In Boston the detached shaded piece sits to
+the right of a ring on a short rule. The clearer Boston impression
+shows where to open the small counters in the heavier Chicago print.
+Boston No. 16 and Chicago No. 82 have solid lozenges and beads.
+
+Measure the spaces between the centres along each arm. In Chicago
+the centres lie about 50 pixels apart. The ring on the top arm
+precedes the lozenge. On the left arm it follows the lozenge.
+The plain rings of Boston No. 9 and Chicago No. 72 have a longer
+connecting line. Use the repeated impressions to square the turns
+and estimate the fine strokes at the joins. Keep each drawing at
+its established advance. Scale separate pieces to the same rule
+weight when setting a border.
+
+The source boxes and transforms are in `chicago-lozenges.json`.
+The editable outlines in `source/glyphs` give the final contours.
+
+## Scallops, square steps and hooked frets
+
+The loose pieces on Boston pages 288 and 289 show the fine lines
+of the corners. Compare the longer runs on pages 430 to 432 of
+the 1890 Chicago guide. Use the centres of parallel strokes to
+square the turns. Keep the orientation of the Boston examples.
+
+The double scallop of Chicago No. 93 has a heavy outer curve and
+a fine inner one. The unadorned turn of No. 109 has two continuous
+inward cusps. Use the loose piece on the right for the plain corner.
+The other corner carries an extra point.
+
+Measure a step of No. 98 between successive crests. Two such
+steps fit in the short Chicago sample. The long fret of No. 103
+has a fine line across its top, and a small dark square at the
+corner. The shorter hooks of No. 121 turn around a double square.
+The middle of that square remains open.
+
+Each repeat fills its advance. The corners retain separate frames.
+Scale the corner and the repeat to the same stroke weight before
+assembling a turn.
+
+The source boxes and transforms are in `chicago-border-comparisons.json`.
+The outlines are in `source/glyphs`. Place repeated copies side by side
+with no extra tracking. For raster output, set the line at 1,024 pixels
+per em and reduce it as a unit to avoid fractional rounding at joins.
