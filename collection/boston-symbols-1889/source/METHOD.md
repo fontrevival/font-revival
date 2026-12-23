@@ -66,3 +66,7 @@ bowl requires threshold 225; the lower-threshold trial drops its hairline.
 [The source comparison](../specimens/gpo-pound-witness-review.pdf) retains both
 historical impressions and monochrome/tonal interpretations. The GPO medical
 legend also identifies the seven-point open barred round form as a scruple.
+
+## Solid circles
+
+On page 255 the small solid circles in each row have continuous interiors. The monochrome threshold left an eight-pixel opening in the seven-point impression and a two-pixel opening in the nine-point one. Close those enclosed patches at the source scale. Neither change reaches the circumference. The same prints have continuous centres at all three thresholds used for the tonal drawings.

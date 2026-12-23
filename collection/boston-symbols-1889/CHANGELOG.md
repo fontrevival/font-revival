@@ -1,5 +1,9 @@
 # Changes
 
+## 1.003
+
+- Close the pinholes inside the seven-point and nine-point solid circles on the symbol plate.
+
 ## 1.002
 
 - Improve the large pound-weight ligature from a matching GPO commercial witness

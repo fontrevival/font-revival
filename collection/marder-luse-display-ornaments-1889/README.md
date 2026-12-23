@@ -4,7 +4,7 @@ Word dividers, joined words and abbreviations, script endings and a pointed flow
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**23 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**23 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/MarderLuseDisplayOrnaments1889-Regular.otf) · [TTF](fonts/MarderLuseDisplayOrnaments1889-Regular.ttf) · [WOFF2](web/MarderLuseDisplayOrnaments1889-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -116,6 +116,7 @@ The fonts and editable font source data are available under your choice of the [
 - [Abridged Specimen Book of Printing Type from Marder, Luse & Co., Type Founders, Chicago, Ill., 1889. New York Public Library copy, HathiTrust page 42, Google PDF page 43, image 317, printed page 36.](https://hdl.handle.net/2027/nyp.33433000824080?urlappend=%3Bseq=42) — Original United States printing published in Chicago in 1889. The printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000824080).
 - [Abridged Specimen Book of Printing Type from Marder, Luse & Co., Type Founders, Chicago, Ill., 1889. New York Public Library copy, HathiTrust page 43, Google PDF page 44, image 325, printed page 37.](https://hdl.handle.net/2027/nyp.33433000824080?urlappend=%3Bseq=43) — Original United States printing published in Chicago in 1889. The printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000824080).
 - [Abridged Specimen Book of Printing Type from Marder, Luse & Co., Type Founders, Chicago, Ill., 1889. New York Public Library copy, HathiTrust page 69, Google PDF page 70, image 503, printed page 63.](https://hdl.handle.net/2027/nyp.33433000824080?urlappend=%3Bseq=69) — Original United States printing published in Chicago in 1889. The printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000824080).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 293, printed page 285.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=293) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

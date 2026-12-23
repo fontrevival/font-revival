@@ -4,7 +4,7 @@ Joined words, initials and commercial abbreviations from Critic, Octagon and Spi
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**8 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**8 icon(s) · Version 1.002 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/MarderDisplayLogotypes1889-Regular.otf) · [TTF](fonts/MarderDisplayLogotypes1889-Regular.ttf) · [WOFF2](web/MarderDisplayLogotypes1889-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -102,7 +102,7 @@ The fonts and editable font source data are available under your choice of the [
 
 **Observed:** Eight independently cast logotypes in the 1889 display specimens. The interlaced CH and the fine curves in Spinner Script & Co. also appear in the 1890 catalogue.
 
-**Interpreted or new:** The Spinner Script & Co. combines the uninterrupted curves on page 389 of the 1890 catalogue with the separate stop on page 70 of the 1889 book. The superior th on the 1889 page takes its broken rising join from page 388 of the 1890 book. Each sort keeps its original private-use codepoint and advance.
+**Interpreted or new:** The Spinner Script & Co. combines the uninterrupted curves on page 389 of the 1890 catalogue with the separate stop on page 70 of the 1889 book. The superior th on the 1889 page takes its broken rising join from page 388 of the 1890 book. Each sort keeps its original private-use codepoint and advance. Fit straight segments to the Octagon logotypes, preserving the inclination of the stems and the separate stop.
 
 - [Marder, Luse & Co. (1889), Critic, printed p. 47](https://babel.hathitrust.org/cgi/pt?id=nyp.33433000824080&seq=53) — Original United States foundry specimen in the public domain by age. [Rights basis](https://babel.hathitrust.org/cgi/pt?id=nyp.33433000824080).
 - [Marder, Luse & Co. (1889), Octagon, printed p. 51](https://babel.hathitrust.org/cgi/pt?id=nyp.33433000824080&seq=57) — Original United States foundry specimen in the public domain by age. [Rights basis](https://babel.hathitrust.org/cgi/pt?id=nyp.33433000824080).
@@ -110,6 +110,7 @@ The fonts and editable font source data are available under your choice of the [
 - [Marder, Luse & Co. (1890), Critic, printed p. 357](https://babel.hathitrust.org/cgi/pt?id=mdp.39015033790497&seq=365) — Original United States foundry specimen in the public domain by age. [Rights basis](https://babel.hathitrust.org/cgi/pt?id=mdp.39015033790497).
 - [Marder, Luse & Co. (1890), Spinner Script, printed p. 389](https://babel.hathitrust.org/cgi/pt?id=mdp.39015033790497&seq=397) — Original United States foundry specimen in the public domain by age. [Rights basis](https://babel.hathitrust.org/cgi/pt?id=mdp.39015033790497).
 - [Marder, Luse & Co. (1890), Spinner Script, printed p. 388](https://babel.hathitrust.org/cgi/pt?id=mdp.39015033790497&seq=396) — Original United States foundry specimen in the public domain by age. [Rights basis](https://babel.hathitrust.org/cgi/pt?id=mdp.39015033790497).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 362, printed page 354.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=362) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Initial C with a pair of angled points: three-tone and monochrome SVGs, icon fonts and HTML examples.">
+  <meta name="theme-color" content="#f4f0e7">
+  <title>Initial C with a pair of angled points — Ornaments &amp; cuts — Font Revival</title>
+  <link rel="icon" href="../site/favicon.ico" sizes="16x16 32x32 48x48 64x64">
+  <link rel="icon" href="../site/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../site/icon-fonts/icons.css">
+  <link rel="stylesheet" href="../site/icons.css">
+  <script defer src="../site/icon-detail.js"></script>
+  <style>
+    @font-face{font-family:"erebus-1894";src:url("../collection/erebus-1894/web/Erebus1894-Regular.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"hades-1894";src:url("../collection/hades-1894/web/Hades1894-Regular.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"quaint-gothic-1894";src:url("../collection/quaint-gothic-1894/web/QuaintGothic1894-Regular.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"remington-1888";src:url("../collection/remington-1888/web/Remington1888-Regular.woff2") format("woff2");font-display:swap}
+        :root{--paper:#f4f0e7;--ink:#24251f;--muted:#68675c;--rule:#cbc6b8;--red:#a5422c;--sample-size:56px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.6}a{color:inherit;text-underline-offset:4px}a:hover{color:var(--red)}a:focus-visible,input:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:5px}.wrap{width:min(1200px,calc(100% - 80px));margin:auto}.skip{position:absolute;left:20px;top:-100px;background:var(--paper);padding:12px}.skip:focus{top:12px}header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;padding:24px 0 0;gap:18px 20px}.wordmark{display:inline-flex;align-items:center;gap:12px;white-space:nowrap;font-family:"quaint-gothic-1894",sans-serif;font-size:25px;font-weight:normal;text-decoration:none;letter-spacing:normal}nav{display:flex;gap:26px;font-size:13px}.hero{padding:32px 0 70px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px 40px;align-items:end}.eyebrow{display:grid;grid-column:1 / -1;font-family:"erebus-1894",serif;color:var(--red);font-size:clamp(24px,3vw,36px);letter-spacing:4px;text-transform:uppercase;margin:0}h1{font-family:"oriole-1894",serif;font-weight:normal;font-size:clamp(64px,8.4vw,112px);line-height:1.2;letter-spacing:normal;margin:0;position:relative;height:2.5em}h1 em{color:var(--red);font-weight:normal;font-style:normal}.intro{font-family:"remington-1888",monospace;font-size:19px;max-width:360px;justify-self:end;margin:0 0 6px;color:var(--muted)}.intro a{font-family:Arial,Helvetica,sans-serif;display:inline-block;margin-top:20px;color:var(--ink);font-size:13px}.collection-bar{border-top:1px solid var(--ink);border-bottom:1px solid var(--rule);padding:16px 0;display:flex;align-items:center;justify-content:space-between;gap:20px}.collection-bar h2{font-size:11px;font-weight:normal;letter-spacing:2px;margin:0;text-transform:uppercase}.collection-bar span{color:var(--muted);font-size:12px}.tester{display:flex;gap:32px;align-items:end;padding:28px 0 36px}.text-control{flex:1}.tester label{display:block;font-size:11px;color:var(--muted);margin-bottom:9px}input[type=text]{width:100%;border:0;border-bottom:1px solid var(--rule);border-radius:0;background:transparent;font:16px Arial;color:var(--ink);padding:10px 0}input[type=range]{accent-color:var(--red);width:160px}output{font-variant-numeric:tabular-nums}.font-card{border-top:1px solid var(--rule);padding:32px 0 36px}.card-meta{display:flex;justify-content:space-between;gap:20px;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:1.3px}.font-card h2{font-size:clamp(68px,8vw,104px);font-weight:400;line-height:1.4;margin:22px 0 8px}.description{color:var(--muted);max-width:720px;font-size:14px;margin:0 0 20px}.type-sample{font-size:var(--sample-size);line-height:1.65;padding:6px 0 20px;overflow-wrap:anywhere;min-height:130px}.coverage{font-size:11px;color:var(--muted);letter-spacing:.3px}.downloads{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.downloads a{border:1px solid var(--rule);text-decoration:none;padding:8px 14px;font-size:11px}.downloads a:hover{border-color:var(--red);background:#eee6d9}.mission{border-top:1px solid var(--ink);padding:55px 0 65px;display:grid;grid-template-columns:1fr 1fr;gap:80px;margin-top:25px}.mission h2{font-family:"quaint-gothic-1894",sans-serif;font-size:39px;line-height:1.2;font-weight:normal;letter-spacing:normal;margin:0}.mission p{font-family:"remington-1888",monospace;font-size:14px;color:var(--muted);margin:0 0 18px}.mission a{color:var(--ink)}footer{border-top:1px solid var(--rule);padding:22px 0 35px;display:flex;justify-content:space-between;gap:20px;font-size:11px;color:var(--muted)}.notice{font-size:11px!important}
+    .wordmark-stop{color:var(--red)}
+    .header-ornament{display:block;flex:none;height:40pt;width:auto;pointer-events:none}
+    .header-rule{display:flex;align-items:center;flex:0 0 100%;gap:8px}
+    .header-rule .terminal{height:28pt}
+    .header-rule > span{height:1px;background:var(--ink);flex:1}
+    .tester .field-label{display:flex;align-items:center;gap:9px}
+    .field-manicule{display:block;flex:none;width:30px;height:auto}
+    /* The generator resolves this shared ornament URL for each page's depth. */
+    details > summary{display:flex;align-items:center;gap:8px;list-style:none;cursor:pointer}
+    details > summary::marker{content:""}
+    details > summary::-webkit-details-marker{display:none}
+    details > summary::before{content:"";flex:0 0 18px;width:18px;height:18px;background:url("../collection/boston-ornaments-1889/svg/boston-1889-p258-word-1-3.svg") center / contain no-repeat;transform:rotate(0deg)}
+    details[open] > summary::before{transform:rotate(90deg)}
+    details > summary:focus-visible{outline:3px solid var(--red);outline-offset:5px}
+    .type-source-coverage{max-width:720px;color:var(--muted);font-size:13px}
+    .type-source-coverage summary{color:var(--ink);font-size:12px}
+    .type-source-coverage dl{margin:8px 0 14px 26px}
+    .type-source-coverage dt{font-weight:600}
+    .type-source-coverage dd{margin:2px 0 10px}
+    /* Hades includes its shadow offset; both faces share one origin and wrapping. */
+    .eyebrow > span{grid-area:1 / 1;min-width:0}
+    .eyebrow-shadow{font-family:"hades-1894",serif;color:var(--muted);visibility:hidden;pointer-events:none;user-select:none}
+    .eyebrow.is-layered .eyebrow-shadow{visibility:visible}
+    .eyebrow-face{position:relative}
+    .hero-face{position:absolute;inset:0;display:grid;grid-template-rows:1fr 1fr;opacity:1;transition:opacity 1.4s ease}
+    .hero-face.is-hidden{opacity:0}
+    .hero-line{display:block;width:max-content;max-width:100%;white-space:nowrap;align-self:center}
+    .hero-animation-toggle{border:0;border-bottom:1px solid var(--rule);background:none;padding:0;color:var(--muted);font:11px Arial,Helvetica,sans-serif;cursor:pointer}
+    .hero-animation-control{height:22px;margin-top:12px}
+    @media(max-width:650px){.wrap{width:calc(100% - 40px)}header{padding:20px 0 0;justify-content:center;gap:16px}nav{gap:14px}.hero{grid-template-columns:1fr;padding:28px 0 55px;gap:28px}h1{font-size:clamp(50px,16vw,64px)}.intro{justify-self:start;max-width:440px;font-size:17px}.tester{flex-direction:column;align-items:stretch;gap:20px}.size-control{display:flex;gap:20px;align-items:center}.size-control label{margin:0}.font-card h2{font-size:clamp(32px,8vw,52px);overflow-wrap:anywhere}.mission{grid-template-columns:1fr;gap:24px;padding:40px 0}.mission h2{font-size:34px}.type-sample{font-size:min(var(--sample-size),64px)}footer{flex-direction:column;gap:8px}}
+    @media(max-width:360px){.wordmark{font-size:21px;gap:8px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero-face{transition:none}}
+    .editor-section{margin-bottom:55px}.editor-section .collection-bar a{font-size:12px}.editor-intro{font-family:"remington-1888",monospace;color:var(--muted);font-size:15px;max-width:700px;margin:20px 0}.editor-preview{display:block;width:100%;height:774px;border:1px solid var(--rule);background:var(--paper)}.editor-caption{font-size:11px;color:var(--muted);margin:12px 0}.editor-caption a{white-space:nowrap}
+    @media(max-width:780px){.editor-preview{height:713px}}
+    @media(max-width:480px){.editor-preview{height:660px}.site-header nav{flex-wrap:wrap;justify-content:center;gap:10px 14px}.editor-section .collection-bar{gap:10px}.editor-section .collection-bar a{font-size:10px}.editor-intro{font-size:13px}}
+
+/* This historical cut contains capitals without lowercase aliases. */
+#celtic-no2-1897 h2,#celtic-no2-1897 .type-sample{text-transform:uppercase}
+
+  </style>
+</head>
+<body class="icon-detail-page">
+  <a class="skip" href="#icon">Skip to icon</a>
+  <div class="wrap">
+    <header class="site-header">
+  <a class="wordmark" href="../index.html">
+    <img class="header-ornament ribbon" src="../site/header-ornaments/ribbon-left.svg" width="58" height="53" alt="">
+    <span>Font Revival<span class="wordmark-stop">.</span></span>
+    <img class="header-ornament ribbon" src="../site/header-ornaments/ribbon-right.svg" width="58" height="53" alt="">
+  </a>
+  <nav aria-label="Main"><a href="../index.html#collection">Typefaces</a><a href="../icons.html" aria-current="page">Ornaments &amp; cuts</a><a href="../editor/index.html">Editor ↗</a><a href="https://github.com/fontrevival/font-revival">GitHub ↗</a></nav>
+  <div class="header-rule" aria-hidden="true">
+    <img class="header-ornament terminal" src="../site/header-ornaments/terminal-left.svg" width="91" height="53" alt="">
+    <span></span>
+    <img class="header-ornament terminal" src="../site/header-ornaments/terminal-right.svg" width="91" height="53" alt="">
+  </div>
+</header>
+    <main id="icon">
+      <p class="back-link"><a href="../icons.html#collection">← All ornaments &amp; cuts</a></p>
+      <article class="icon-card" id="marder-luse-monastic-initial-c">
+  <p class="card-meta icon-location"><a href="../icons.html?collection=marder-luse#collection">Marder, Luse &amp; Co.</a><a href="../icons.html?collection=marder-luse&amp;plate=marder-luse-monastic-initials-1890#collection">Marder Luse Monastic Initials 1890</a><span>Monastic Shaded Initials, C</span></p>
+  <h1>Initial C with a pair of angled points</h1>
+  <ul class="tags" aria-label="Themes and search terms"><li>initial</li><li>ornamental initial</li><li>hanging</li><li>Monastic Shaded</li><li>C</li></ul>
+  <div class="section-links"><a href="../icons.html?section=art-initials#collection">Decorated letters and figures</a></div>
+  <p class="source-citation"><a href="https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=380">Monastic Shaded Initials, C (22 point)</a></p>
+  <div class="tester controls">
+    <div class="size-control"><label for="icon-size">ICON SIZE / <output id="size-output" for="icon-size">192</output> PX</label><input id="icon-size" type="range" min="16" max="320" value="192"></div>
+    <div class="colour-control"><label for="icon-color">COLOUR</label><input type="color" id="icon-color" value="#24251f"></div>
+  </div>
+  <div class="renderings" role="group" aria-label="Formats for Initial C with a pair of angled points">
+
+    <figure><div class="art"><svg data-icon-format="monochrome" role="img" aria-label="Initial C with a pair of angled points" viewBox="0 -1820 1155 2048" style="width:0.563965em;height:1em"><path fill="currentColor" transform="scale(1,-1)" d="M794.9915618896484 1550.0006256103516 839.9909973144531 1600.0 944.9896850585938 1295.0038146972656 924.9899291992188 1290.0038757324219C901.8990173339844 1326.677719116211 875.9483337402344 1359.66162109375 848.3158569335938 1388.028305053711C847.6653289794922 1386.8106231689453 846.8252868652344 1385.6672058105469 845.7957458496094 1384.5980682373047C842.922607421875 1381.6144561767578 839.4153747558594 1380.0835876464844 835.2740325927734 1380.0054473876953C831.1326904296875 1379.9273071289062 827.5701904296875 1381.3247985839844 824.5865173339844 1384.1979064941406C791.7070922851562 1415.8595733642578 756.1954193115234 1436.5978088378906 718.0514984130859 1446.4126281738281C679.0703887939453 1456.442855834961 643.457763671875 1453.1902465820312 611.213623046875 1436.654800415039C575.15966796875 1418.1655883789062 546.7781524658203 1384.516342163086 526.0690765380859 1335.7070770263672C502.0199432373047 1279.025650024414 489.99537658691406 1205.4586486816406 489.99537658691406 1115.006088256836C489.99537658691406 948.8866424560547 523.6873779296875 828.9261627197266 591.0713806152344 755.1246490478516C593.8642578125 752.0658111572266 595.1666564941406 748.4674835205078 594.9785614013672 744.3296813964844C594.7904663085938 740.1918792724609 593.1669921875 736.7265319824219 590.1081237792969 733.9336547851562C587.0492553710938 731.1407775878906 583.450927734375 729.83837890625 579.3131256103516 730.0264739990234C575.1753234863281 730.2145690917969 571.7099761962891 731.8380126953125 568.9170989990234 734.8968048095703C496.3028564453125 814.4267120361328 459.9957275390625 941.1298217773438 459.9957275390625 1115.0061340332031C459.9957275390625 1209.5260314941406 472.8146057128906 1286.9988098144531 498.4523620605469 1347.4244689941406C521.9937896728516 1402.9093170166016 555.0177612304688 1441.5508422851562 597.5242767333984 1463.3490447998047C636.5248718261719 1483.349349975586 679.1925201416016 1487.3883209228516 725.5272064208984 1475.4659423828125C729.0532684326172 1474.5586547851562 732.5573883056641 1473.5709838867188 736.0395812988281 1472.502914428711C583.6504669189453 1548.5696105957031 426.89361572265625 1474.8749237060547 419.99623107910156 1130.0059509277344C409.99635314941406 615.0123901367188 649.9933624267578 700.0113220214844 794.9915466308594 820.0098266601562L954.9895477294922 990.0077056884766L979.9892425537109 975.0078887939453L884.9904327392578 655.0118865966797L870.657958984375 675.7143707275391C771.8986358642578 592.7414703369141 648.2654876708984 580.1056671142578 499.7585144042969 637.8069763183594C494.0131378173828 369.9022521972656 383.6898193359375 158.2548370361328 168.78855895996094 2.8647308349609375C165.43202209472656 0.4376983642578125 161.70895385742188 -0.447174072265625 157.61935424804688 0.210113525390625C153.52975463867188 0.867401123046875 150.2714385986328 2.8743133544921875 147.8444061279297 6.2308502197265625C145.41737365722656 9.587387084960938 144.53248596191406 13.310455322265625 145.1897430419922 17.400070190429688C145.8470001220703 21.48968505859375 147.85389709472656 24.748001098632812 151.21043395996094 27.175033569335938C363.73390197753906 180.84580993652344 469.9956359863281 391.7914123535156 469.9956359863281 660.0118408203125C469.9956359863281 662.0509948730469 470.3948516845703 664.0087432861328 471.1932830810547 665.8850860595703C472.81512451171875 669.6964874267578 475.54698181152344 672.3762969970703 479.38885498046875 673.9245147705078C483.23072814941406 675.4727325439453 487.0573425292969 675.4358978271484 490.86871337890625 673.8140106201172C638.2817535400391 611.0850524902344 759.1584167480469 619.9803771972656 853.4986877441406 700.5L839.9910125732422 720.0110931396484C719.9925079345703 630.0122222900391 583.3275451660156 643.3453826904297 429.9961242675781 760.0105895996094V655.0119018554688C429.9961242675781 391.6818542480469 329.99737548828125 186.68441772460938 129.9998779296875 40.01957702636719L120.0 75.01913452148438C263.33154296875 205.01751708984375 334.997314453125 395.01513671875 334.997314453125 645.0120086669922C334.997314453125 710.2837219238281 328.87774658203125 784.1229095458984 322.48802185058594 861.2216339111328C299.9993133544922 1132.5714721679688 274.164306640625 1444.2977752685547 499.9952697753906 1565.0005340576172C573.3276824951172 1605.0000305175781 671.6597900390625 1600.0000915527344 794.9915771484375 1550.000717163086ZM1034.5524139404297 956.4170532226562 944.5535430908203 591.4216156005859C943.5618896484375 587.4000091552734 941.2935943603516 584.3179321289062 937.7486724853516 582.1753997802734C934.2037506103516 580.0328674316406 930.4204711914062 579.4574127197266 926.3988342285156 580.4490509033203C922.377197265625 581.4406890869141 919.2951202392578 583.7089691162109 917.152587890625 587.2538909912109C915.0100555419922 590.7988128662109 914.4346160888672 594.5820770263672 915.42626953125 598.6036834716797L1005.4251403808594 963.59912109375C1006.4167022705078 967.6207733154297 1008.6849365234375 970.7028656005859 1012.2298583984375 972.8453826904297C1015.7747802734375 974.9878997802734 1019.5580749511719 975.5633392333984 1023.5797271728516 974.5717010498047C1027.6013793945312 973.5800628662109 1030.6834716796875 971.3117828369141 1032.8260040283203 967.7668762207031C1034.9685363769531 964.2219696044922 1035.5440063476562 960.4386901855469 1034.5523986816406 956.4170379638672ZM918.8986358642578 1545.6177062988281 1023.8973236083984 1285.6209564208984C1025.4483642578125 1281.780258178711 1025.4143676757812 1277.9536437988281 1023.7953338623047 1274.141098022461C1022.1763000488281 1270.3285522460938 1019.4464263916016 1267.646743774414 1015.605712890625 1266.095687866211C1011.7649993896484 1264.5446319580078 1007.9383697509766 1264.57861328125 1004.1258239746094 1266.1976470947266C1000.3132781982422 1267.8166809082031 997.6314849853516 1270.5465393066406 996.0804443359375 1274.3872375488281L891.0817565917969 1534.3839874267578C889.5306701660156 1538.2247009277344 889.5646514892578 1542.0513305664062 891.1836853027344 1545.8638916015625C892.8027191162109 1549.6764526367188 895.5325927734375 1552.3582611083984 899.3733062744141 1553.9093170166016C903.2140197753906 1555.4603729248047 907.0406494140625 1555.4263916015625 910.8531951904297 1553.807357788086C914.6657409667969 1552.1883239746094 917.3475494384766 1549.4584503173828 918.8986358642578 1545.6177368164062Z"/></svg></div><figcaption>Monochrome SVG</figcaption></figure>
+    <figure><div class="art" role="img" aria-label="Initial C with a pair of angled points"><span class="grid-icon" aria-hidden="true" style="font-family:'browse-marder-luse-monastic-initials-1890'">&#xE001;</span></div><figcaption>Monochrome icon font</figcaption></figure>
+  </div>
+  <div class="downloads"><a download href="../collection/marder-luse-monastic-initials-1890/downloads/marder-luse-monastic-initials-1890-web.zip">Download web bundle (ZIP)</a><a download href="../collection/marder-luse-monastic-initials-1890/svg/marder-luse-monastic-initial-c.svg">Monochrome SVG</a><a download href="../collection/marder-luse-monastic-initials-1890/web/icons.svg">Monochrome sprite</a><a download href="../collection/marder-luse-monastic-initials-1890/fonts/MarderLuseMonasticInitials1890-Regular.otf">OTF</a> <a download href="../collection/marder-luse-monastic-initials-1890/fonts/MarderLuseMonasticInitials1890-Regular.ttf">TTF</a> <a download href="../collection/marder-luse-monastic-initials-1890/web/MarderLuseMonasticInitials1890-Regular.woff2">WOFF2</a><a href="../collection/marder-luse-monastic-initials-1890/specimens/specimen.pdf">Comparison PDF</a><a href="../collection/marder-luse-monastic-initials-1890/font.json">Source record</a></div>
+  <div class="foundry-links foundry-downloads"><a href="https://github.com/fontrevival/font-revival/releases/latest/download/marder-luse-icons.zip">Foundry collection ZIP</a> <a href="https://github.com/fontrevival/font-revival/releases/latest/download/marder-luse-icons.json">Archive manifest</a></div>
+  <details><summary>Use this icon in HTML</summary>
+    <p><a download href="../collection/marder-luse-monastic-initials-1890/downloads/marder-luse-monastic-initials-1890-web.zip">Download the web bundle (ZIP)</a>, unzip it, then place the extracted <code>collection</code> folder beside your HTML file. Keep its subfolders together. The examples below will then work as written; adjust the paths if you put the folder elsewhere. The bundle includes the SVGs, PNGs, fonts, CSS, instructions and license notices.</p>
+    <h3>Monochrome image</h3>
+    <p>This displays the monochrome artwork with a transparent background. Set the height; the width follows the original proportions.</p>
+    <pre><code data-example="image">&lt;img src=&quot;collection/marder-luse-monastic-initials-1890/svg/marder-luse-monastic-initial-c.svg&quot;
+     alt=&quot;Initial C with a pair of angled points&quot; height=&quot;96&quot;&gt;</code></pre>
+    <p>An image has its own colour context, so page CSS cannot recolour its internal regions. For a decorative image beside a text label, use <code>alt=""</code>.</p>
+    <h3>SVG with your own colours</h3>
+    <p>On an HTTP(S) page, load the sprite from the same site. This complete example uses dark primary ink and two strengths of red. Each region has an independent colour and opacity; set the secondary and tertiary values alike for a two-tone appearance.</p>
+    <pre><code data-example="sprite">&lt;style&gt;
+  .revival-cut {
+    display: inline-block;
+    font-size: 96px;
+    height: 1em;
+    width: 0.563965em;
+    vertical-align: middle;
+    --fr-primary-color: #24251f;
+    --fr-secondary-color: #a5422c;
+    --fr-tertiary-color: #a5422c;
+    --fr-primary-opacity: 1;
+    --fr-secondary-opacity: 0.55;
+    --fr-tertiary-opacity: 0.25;
+  }
+&lt;/style&gt;
+&lt;svg class=&quot;revival-cut&quot; role=&quot;img&quot; aria-label=&quot;Initial C with a pair of angled points&quot;&gt;
+  &lt;use href=&quot;collection/marder-luse-monastic-initials-1890/web/icons.svg#marder-luse-monastic-initial-c&quot;&gt;&lt;/use&gt;
+&lt;/svg&gt;</code></pre>
+    <h3>Monochrome icon font</h3>
+    <p>Copy the whole <code>web/</code> folder, including CSS and webfonts. Font size and colour use ordinary CSS. The icon font draws the solid version; use SVG for three-tone artwork.</p>
+    <pre><code data-example="font">&lt;link rel=&quot;stylesheet&quot; href=&quot;collection/marder-luse-monastic-initials-1890/web/icons.css&quot;&gt;
+&lt;span class=&quot;fr-icon fr-marder-luse-monastic-initial-c&quot; aria-hidden=&quot;true&quot;
+      style=&quot;font-size:96px;color:#a5422c&quot;&gt;&lt;/span&gt;
+&lt;span&gt;Initial C with a pair of angled points&lt;/span&gt;</code></pre>
+    <p>The decorative font icon is hidden from screen readers and has a visible text label. An icon conveying meaning on its own needs <code>role="img"</code> and an <code>aria-label</code> instead of <code>aria-hidden</code>.</p>
+  </details>
+  <details><summary>Compare with the historical impression</summary><img class="comparison" loading="lazy" src="../collection/marder-luse-monastic-initials-1890/specimens/marder-luse-monastic-initial-c.png" alt="Historical scan beside the three-tone and monochrome vector revivals"></details>
+</article>
+    </main>
+    <footer><span>© 2026 Harold Lehmann</span><span><a href="../LICENSE">Artwork: MIT</a> · <a href="../FONT-LICENSES.txt">Fonts: MIT or SIL OFL 1.1</a> · Made to be shared.</span></footer>
+  </div>
+</body>
+</html>

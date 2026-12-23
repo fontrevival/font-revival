@@ -1,5 +1,9 @@
 # Changes
 
+## 1.002
+
+- Restore the fine strokes and the open loop of the Normandy arch.
+
 ## 1.001
 
 - Restore the fine rays of the Program star and the opening at its centre.

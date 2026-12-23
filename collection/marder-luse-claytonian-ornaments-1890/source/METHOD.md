@@ -1,0 +1,9 @@
+# Marder Luse Claytonian Ornaments 1890
+
+The drawing of Claytonian in [Carl Müller’s United States design patent 12,497](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D012497), granted on 27 September 1881, identifies the lettered ornaments and several numbered pieces. The letters A to H and the figures above or below the designs identify separate printing sorts. The specimen prints H before G.
+
+Compare the independent impressions and the word settings at all four sizes. Take each design once, using the hand and size with the clearest engraving. The inventory gives additional locations in native page coordinates. In a setting, the box may include the adjoining type. The two short rule ends and the spiral hairlines on page 411 have counterparts in the Palmer & Rey and Boston collections.
+
+Follow the largest loose examples for A to F and H. Restore the interrupted outer lines and hatching between surviving points of ink. Several hatch lines stop short of the outline. Follow the position and spacing of the white channels in the opposite half of the impression to open the blocked shading of H and the two outer rolls of G. For G, turn the left end of MINDS through a quarter turn counterclockwise and remove the small trace of the M at its upper edge. Keep the separate diamond, the hanging bead and the two short side stems.
+
+Use the bottom three rows of the numbered plate for the larger rolled leaves. Follow the short left return of No. 34 and the long descending tails of No. 51 separately. Match the two sides of Nos. 42, 43 and 44 by reflection about a vertical axis to measure small rotations. Fit the upright edge of No. 50, the horizontal hatch lines of No. 45 and the vertical hatching of No. 52. Apply one rotation to each whole outline. The tracing recipe gives the crop, local repairs and any final rotation. Retain the printed differences between the two sides.

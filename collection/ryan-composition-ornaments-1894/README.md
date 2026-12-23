@@ -4,7 +4,7 @@ Independent terminals, rosettes, word signs and ornaments used to compose named 
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**32 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**32 icon(s) · Version 1.002 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/RyanCompositionOrnaments1894-Regular.otf) · [TTF](fonts/RyanCompositionOrnaments1894-Regular.ttf) · [WOFF2](web/RyanCompositionOrnaments1894-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -128,6 +128,8 @@ The fonts and editable font source data are available under your choice of the [
 - [Abridged Specimen Book of Printing Type from Marder, Luse & Co., Type Founders, Chicago, Ill., 1889. New York Public Library copy, HathiTrust page 47, printed page 41.](https://hdl.handle.net/2027/nyp.33433000824080?urlappend=%3Bseq=47) — Original United States printing published in Chicago in 1889. The printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000824080).
 - [Abridged Specimen Book of Printing Type from Marder, Luse & Co., Type Founders, Chicago, Ill., 1889. New York Public Library copy, HathiTrust page 59, printed page 53.](https://hdl.handle.net/2027/nyp.33433000824080?urlappend=%3Bseq=59) — Original United States printing published in Chicago in 1889. The printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000824080).
 - [Abridged Specimen Book of Printing Type from Marder, Luse & Co., Type Founders, Chicago, Ill., 1889. New York Public Library copy, HathiTrust page 68, printed page 62.](https://hdl.handle.net/2027/nyp.33433000824080?urlappend=%3Bseq=68) — Original United States printing published in Chicago in 1889. The printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000824080).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 345, printed page 337.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=345) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 347, printed page 339.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=347) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

@@ -4,7 +4,7 @@
   "kind": "icons",
   "name": "Marder Luse Display Ornaments 1889",
   "style": "Regular",
-  "version": "1.000",
+  "version": "1.001",
   "year": 1889,
   "postscript_name": "MarderLuseDisplayOrnaments1889-Regular",
   "foundry": "Marder, Luse & Co., Chicago",
@@ -218,6 +218,23 @@
       "image_object": 503,
       "source_pdf_sha256": "68abdc5ae84129c381382adfdf6371a6a87d484c024cb7fe7ede125bb52da079",
       "printed_page": 63
+    },
+    {
+      "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 293, printed page 285.",
+      "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=293",
+      "file": "reference/marder-luse-1890-hathi-293.png",
+      "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+      "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+      "sha256": "74bbcb2c4b0d4c76dc4ff30a54676ba4b18e65792391e7e8eab2468977f15d56",
+      "pixels": [
+        2480,
+        4084
+      ],
+      "pdf_page": 293,
+      "hathi_page": 293,
+      "image_object": 4096,
+      "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+      "printed_page": 285
     }
   ],
   "icons": [
@@ -225,7 +242,7 @@
       "id": "marder-luse-1889-p42-flared-cross",
       "name": "Cross with curved shoulders and four flat feet",
       "specimen_number": "Latin, GRACEFUL TEARS",
-      "source_label": "Latin, GRACEFUL TEARS",
+      "source_label": "Latin, cross between COMES and Not",
       "tags": [
         "cross",
         "flared arms",
@@ -233,11 +250,18 @@
       ],
       "codepoint": "E000",
       "glyph": "uniE000",
-      "source_index": 9,
-      "printed_page": 36,
-      "pdf_page": 43,
+      "source_index": 12,
+      "printed_page": 285,
+      "pdf_page": 293,
       "recommended_min_px": 49,
-      "source_location": "New York Public Library copy, HathiTrust page 42, Google PDF page 43, image 317, printed page 36"
+      "source_location": "University of Michigan copy, HathiTrust page 293, printed page 285, Latin, cross between COMES and Not",
+      "catalogue_location": {
+        "source_index": 9,
+        "printed_page": 36,
+        "pdf_page": 43,
+        "source_label": "Latin, GRACEFUL TEARS",
+        "source_location": "New York Public Library copy, HathiTrust page 42, Google PDF page 43, image 317, printed page 36"
+      }
     },
     {
       "id": "marder-luse-1889-p43-floret-cross",
@@ -665,5 +689,6 @@
     ],
     "notes": "The inventory records the printed folios and unnumbered front and back matter. Page coordinates start at the top left of the named original image. Each source identifies its PDF, page and image object."
   },
-  "proof_specimen_labels": true
+  "proof_specimen_labels": true,
+  "proof_size_gap": 16
 }

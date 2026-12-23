@@ -4,7 +4,7 @@ Astronomical, mathematical, medical, commercial, crochet and map symbols from th
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**460 icon(s) · Version 1.002 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**460 icon(s) · Version 1.003 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/BostonSymbols1889-Regular.otf) · [TTF](fonts/BostonSymbols1889-Regular.ttf) · [WOFF2](web/BostonSymbols1889-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
