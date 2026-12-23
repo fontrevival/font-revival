@@ -387,7 +387,225 @@
         "separation": "native-mask-bands"
       },
       "file": "reference/ryan-1894-leaf-310.jp2",
-      "notes": "Complete engraving with surviving native proportions."
+      "notes": "The bar and key in the Chicago guide of 1890, printed page 138, match the Peerless steel quoin on page 404 of the John Ryan specimen. The Chicago impression shows the outline clearly. Ryan preserves finer detail in the handle and the very light PATENTED mark. Keep the Ryan crop for all versions. Use local contrast for the monochrome drawing, retaining a fixed level inside the PEERLESS band and a lighter one over the recessed letters below it. The three shaded layers retain their previous outlines.",
+      "monochrome_adaptive_threshold": {
+        "radius": 5.1,
+        "minimum": 104,
+        "maximum": 204,
+        "offset": 4
+      },
+      "monochrome_threshold_regions": [
+        {
+          "points_fraction": [
+            [
+              0.2734584,
+              0.849162
+            ],
+            [
+              0.7252011,
+              0.7625698
+            ],
+            [
+              0.7252011,
+              0.8058659
+            ],
+            [
+              0.2734584,
+              0.8924581
+            ]
+          ],
+          "threshold": 158
+        },
+        {
+          "points_fraction": [
+            [
+              0.0348525,
+              0.9413408
+            ],
+            [
+              0.2922252,
+              0.8896648
+            ],
+            [
+              0.2922252,
+              0.9259777
+            ],
+            [
+              0.0348525,
+              0.9748603
+            ]
+          ],
+          "threshold": 209
+        },
+        {
+          "points_fraction": [
+            [
+              0.7050938,
+              0.0391061
+            ],
+            [
+              0.7198391,
+              0.0391061
+            ],
+            [
+              0.7198391,
+              0.0530726
+            ],
+            [
+              0.7050938,
+              0.0530726
+            ]
+          ],
+          "threshold": 120
+        },
+        {
+          "points_fraction": [
+            [
+              0.3391421,
+              0.2695531
+            ],
+            [
+              0.3525469,
+              0.2695531
+            ],
+            [
+              0.3525469,
+              0.2863128
+            ],
+            [
+              0.3391421,
+              0.2863128
+            ]
+          ],
+          "threshold": 120
+        },
+        {
+          "points_fraction": [
+            [
+              0.3163539,
+              0.3184358
+            ],
+            [
+              0.3297587,
+              0.3184358
+            ],
+            [
+              0.3297587,
+              0.3324022
+            ],
+            [
+              0.3163539,
+              0.3324022
+            ]
+          ],
+          "threshold": 120
+        },
+        {
+          "points_fraction": [
+            [
+              0.8123324,
+              0.5097765
+            ],
+            [
+              0.8270777,
+              0.5097765
+            ],
+            [
+              0.8270777,
+              0.5223464
+            ],
+            [
+              0.8123324,
+              0.5223464
+            ]
+          ],
+          "threshold": 120
+        },
+        {
+          "points_fraction": [
+            [
+              0.7158177,
+              0.5837989
+            ],
+            [
+              0.7292225,
+              0.5837989
+            ],
+            [
+              0.7292225,
+              0.5977654
+            ],
+            [
+              0.7158177,
+              0.5977654
+            ]
+          ],
+          "threshold": 120
+        },
+        {
+          "points_fraction": [
+            [
+              0.769437,
+              0.872905
+            ],
+            [
+              0.7828418,
+              0.872905
+            ],
+            [
+              0.7828418,
+              0.8896648
+            ],
+            [
+              0.769437,
+              0.8896648
+            ]
+          ],
+          "threshold": 120
+        },
+        {
+          "points_fraction": [
+            [
+              0.4879357,
+              0.9636872
+            ],
+            [
+              0.5053619,
+              0.9636872
+            ],
+            [
+              0.5053619,
+              0.9804469
+            ],
+            [
+              0.4879357,
+              0.9804469
+            ]
+          ],
+          "threshold": 120
+        },
+        {
+          "points_fraction": [
+            [
+              0.7225201,
+              0.9790503
+            ],
+            [
+              0.7399464,
+              0.9790503
+            ],
+            [
+              0.7399464,
+              0.9972067
+            ],
+            [
+              0.7225201,
+              0.9972067
+            ]
+          ],
+          "threshold": 120
+        }
+      ]
     },
     "": {
       "box": [

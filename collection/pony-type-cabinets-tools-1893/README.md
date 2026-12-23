@@ -4,7 +4,7 @@ Illustrated tools, composing furniture and type cabinets from the Pony equipment
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**33 icon(s) · Version 1.006 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**33 icon(s) · Version 1.007 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/PonyTypeCabinetsAndTools1893-Regular.otf) · [TTF](fonts/PonyTypeCabinetsAndTools1893-Regular.ttf) · [WOFF2](web/PonyTypeCabinetsAndTools1893-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -129,6 +129,10 @@ The fonts and editable font source data are available under your choice of the [
 - [Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n313](https://archive.org/details/thirdrevisedspec00palmrich/page/n313/mode/1up) — Printed in San Francisco in 1887. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/thirdrevisedspec00palmrich).
 - [The Seventeenth Book of Specimens from the Cincinnati Type Foundry, 1888. New York Public Library copy, HathiTrust page 36, Google PDF page 37, image 273, printed page xxx.](https://hdl.handle.net/2027/nyp.33433006348324?urlappend=%3Bseq=36) — Original United States printing published in Cincinnati in 1888. The printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433006348324).
 - [Abridged Specimen Book of Printing Type from Marder, Luse & Co., Type Founders, Chicago, Ill., 1889. New York Public Library copy, HathiTrust page 14, Google PDF page 15, image 131, printed page 8.](https://hdl.handle.net/2027/nyp.33433000824080?urlappend=%3Bseq=14) — Original United States printing published in Chicago in 1889. The printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000824080).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 32, printed page 26.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=32) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 36, printed page 30.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=36) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 37, printed page 31.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=37) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 91, printed page 85.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=91) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

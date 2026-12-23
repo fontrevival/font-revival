@@ -4,7 +4,7 @@ Galleys, bronzing equipment, quoins, brushes, plate blocks and cases for printer
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**44 icon(s) · Version 1.002 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**44 icon(s) · Version 1.003 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/RyanGalleysAndTypeCases1894-Regular.otf) · [TTF](fonts/RyanGalleysAndTypeCases1894-Regular.ttf) · [WOFF2](web/RyanGalleysAndTypeCases1894-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -117,6 +117,7 @@ The fonts and editable font source data are available under your choice of the [
 - [Pacific Coast Blue Book, 1896, p. 58](https://archive.org/details/pacificcoastblue00amerrich/page/n62/mode/1up) — Original United States printing published in 1896, public domain. [Rights basis](https://archive.org/details/pacificcoastblue00amerrich).
 - [Pacific Coast Blue Book, 1896, p. 89](https://archive.org/details/pacificcoastblue00amerrich/page/n93/mode/1up) — Original United States printing published in 1896, public domain. [Rights basis](https://archive.org/details/pacificcoastblue00amerrich).
 - [Pacific Coast Blue Book, 1896, p. 27. Jumbo Job Case compartment plan.](https://archive.org/details/pacificcoastblue00amerrich/page/n31/mode/1up) — Original United States printing published in 1896, public domain. [Rights basis](https://archive.org/details/pacificcoastblue00amerrich).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 144, printed page 138.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=144) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

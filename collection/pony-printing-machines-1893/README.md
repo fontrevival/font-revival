@@ -4,7 +4,7 @@ Printing presses, paper handling machinery, engines and a stitcher engraved for 
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**17 icon(s) · Version 1.003 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**17 icon(s) · Version 1.004 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/PonyPrintingMachines1893-Regular.otf) · [TTF](fonts/PonyPrintingMachines1893-Regular.ttf) · [WOFF2](web/PonyPrintingMachines1893-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -120,6 +120,7 @@ The fonts and editable font source data are available under your choice of the [
 - [Latest and Standard Faces in Type, printed p. 449](https://archive.org/details/lateststandardfa00ryan/page/n355/mode/1up) — United States edition, 1894, public domain. Library of Congress copy and scan. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
 - [Latest and Standard Faces in Type, printed p. 455](https://archive.org/details/lateststandardfa00ryan/page/n361/mode/1up) — United States edition, 1894, public domain. Library of Congress copy and scan. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
 - [Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n329](https://archive.org/details/thirdrevisedspec00palmrich/page/n329/mode/1up) — Printed in San Francisco in 1887. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/thirdrevisedspec00palmrich).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 134, printed page 128.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=134) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

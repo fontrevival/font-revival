@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "marder-roman-no-17-1889",
   "name": "Marder Roman No. 17 1889",
-  "version": "1.001",
+  "version": "1.002",
   "postscript_name": "MarderRomanNo171889-Regular",
   "style": "Regular",
   "year": 1889,
@@ -11,12 +11,12 @@
   "license": "MIT OR OFL-1.1",
   "copyright": "Copyright (c) 2026 Harold Lehmann",
   "description": "A compact book Roman sold in several original bodies by the Chicago Type Foundry.",
-  "observed": "The Bourgeois specimen on p. 17 prints the full capital and figure lines. The lowercase and punctuation are taken from its upright prose and verse. The clearer zero is from the adjacent Long Primer Roman No. 17.",
-  "reconstructed": "Digital alignment, spacing and separation of four ink contacts in the original capital chart.",
+  "observed": "Bourgeois Roman No. 17 on page 17 of the 1889 specimen supplies the alphabet. Long Primer on page 18 supplies zero. The 1890 guide supplies the lower d, the dollar sign and further impressions of the figure sets printed on pages 12 and 13 of the 1889 book.",
+  "reconstructed": "Separate touching serifs and reopen plugged counters in the figure rows. Level the final capitals to account for the slope of the printed line. Both optional sets have tabular spacing.",
   "character_style": "mixed-case",
-  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789,.;:!—-’'",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789,.;:!—-’'$",
   "sample_text": "Book of nature! Pictured volume!",
-  "character_set_notes": "A–Z, a–z, ten lining figures and witnessed punctuation. The catalogue names this cut Roman No. 17.",
+  "character_set_notes": "Both cases, ten figures, the dollar sign and observed punctuation. Use ss01 for Skeleton figures or ss02 for Three-fifths figures. Both options include a matching dollar sign.",
   "sources": [
     {
       "title": "Marder, Luse & Co. (1889), Bourgeois Roman No. 17, printed p. 17",
@@ -47,6 +47,108 @@
       "rights_url": "https://babel.hathitrust.org/cgi/pt?id=nyp.33433000824080",
       "rights": "Original Chicago catalogue published March 1889. Public domain by age. New York Public Library copy.",
       "extraction": "Unmodified embedded raster extracted with pdfimages."
+    },
+    {
+      "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 196, printed page 190.",
+      "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=196",
+      "file": "reference/marder-luse-1890-hathi-196.png",
+      "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+      "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+      "sha256": "bc7837b8311343efa5d4b87f8d037d2333675a99a2dad13809093cc51b4632ae",
+      "pixels": [
+        2464,
+        4092
+      ],
+      "pdf_page": 196,
+      "hathi_page": 196,
+      "image_object": 2738,
+      "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+      "printed_page": 190
+    },
+    {
+      "title": "Abridged Specimen Book of Printing Type from Marder, Luse & Co., Type Founders, Chicago, Ill., 1889. New York Public Library copy, HathiTrust page 23, Google PDF page 24, image 192, printed page 17.",
+      "url": "https://hdl.handle.net/2027/nyp.33433000824080?urlappend=%3Bseq=23",
+      "file": "reference/marder-luse-1889-nypl-024-192.png",
+      "rights": "Original United States printing published in Chicago in 1889. The printing is in the public domain.",
+      "rights_url": "https://hdl.handle.net/2027/nyp.33433000824080",
+      "sha256": "9a67b16cfa4764df95cf7b5b484c7a5640b7e2428459488fbc8a850c7bd8456f",
+      "pixels": [
+        4968,
+        6814
+      ],
+      "pdf_page": 24,
+      "hathi_page": 23,
+      "image_object": 192,
+      "source_pdf_sha256": "68abdc5ae84129c381382adfdf6371a6a87d484c024cb7fe7ede125bb52da079",
+      "printed_page": 17
+    },
+    {
+      "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 197, printed page 191.",
+      "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=197",
+      "file": "reference/marder-luse-1890-hathi-197.png",
+      "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+      "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+      "sha256": "14fe78f7e30f88022e6df45ef2dd411185b3b57da130d60e91e584b27266a786",
+      "pixels": [
+        2486,
+        4094
+      ],
+      "pdf_page": 197,
+      "hathi_page": 197,
+      "image_object": 2752,
+      "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+      "printed_page": 191
+    },
+    {
+      "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 189, printed page 183.",
+      "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=189",
+      "file": "reference/marder-luse-1890-hathi-189.png",
+      "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+      "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+      "sha256": "a405a9a583dd018d86904302b069464ee3353fccf936432639cb0c856f1e6c37",
+      "pixels": [
+        2486,
+        4094
+      ],
+      "pdf_page": 189,
+      "hathi_page": 189,
+      "image_object": 2640,
+      "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+      "printed_page": 183
+    },
+    {
+      "title": "Abridged Specimen Book of Printing Type from Marder, Luse & Co., Type Founders, Chicago, Ill., 1889. New York Public Library copy, HathiTrust page 19, Google PDF page 20, image 168, printed page 13.",
+      "url": "https://hdl.handle.net/2027/nyp.33433000824080?urlappend=%3Bseq=19",
+      "file": "reference/marder-luse-1889-nypl-020-168.png",
+      "rights": "Original United States printing published in Chicago in 1889. The printing is in the public domain.",
+      "rights_url": "https://hdl.handle.net/2027/nyp.33433000824080",
+      "sha256": "b5b668d6292d0390ef1511077d3e2b51500dfc5de4b6416da2104e18cd2494d3",
+      "pixels": [
+        4968,
+        6814
+      ],
+      "pdf_page": 20,
+      "hathi_page": 19,
+      "image_object": 168,
+      "source_pdf_sha256": "68abdc5ae84129c381382adfdf6371a6a87d484c024cb7fe7ede125bb52da079",
+      "printed_page": 13
+    },
+    {
+      "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 188, printed page 182.",
+      "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=188",
+      "file": "reference/marder-luse-1890-hathi-188.png",
+      "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+      "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+      "sha256": "88b9f463d662b31c88912c432d61e361dcd0715d0b707954018d776314dc7150",
+      "pixels": [
+        2486,
+        4094
+      ],
+      "pdf_page": 188,
+      "hathi_page": 188,
+      "image_object": 2626,
+      "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+      "printed_page": 182
     }
   ],
   "revival": {
@@ -56,6 +158,6 @@
       "Potrace 1.16",
       "fontTools"
     ],
-    "notes": "The original Bourgeois body is the selected representative of the named Roman No. 17."
+    "notes": "One scalable family of Roman No. 17. The Skeleton and Three-fifths figures are stylistic sets."
   }
 }

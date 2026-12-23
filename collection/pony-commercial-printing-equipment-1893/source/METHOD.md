@@ -15,3 +15,9 @@ Restore the engraved handle and fine shadow lines of Barth’s lead cutter, the 
 Restore the open spaces in the racks, the lamp holder fittings and the shadows under the imposing table. The 1887 price list shows the bevels of the upright galley rack and the lamp holder, the partitions of the furniture case and the mouldings on the two front legs of the imposing table. Read the fine and dark strokes at local thresholds. Fit the drawings proportionally to their established frames after any correction measured on straight members.
 
 The comparison inventory in `palmer-rey-1887-comparisons.json` gives the previous recipe and the selected impression for each revised drawing. Earlier assignments and advances stay in place. Native coordinates precede the page turn. The tracing recipe includes any additional turn used to retain the catalogue orientation.
+
+## Chicago equipment impressions
+
+Restore the edges of the galleys, ink fountain and slice, the divisions in the racks, two mailers and the newspaper file. The 1890 Chicago guide shows the galleys on page 64 and the Challenge Pony on page 72. Turn the ink slice from page 75 halfway around to keep its loop at the right. Compare the racks on pages 79 and 80, the two mailing machines on page 87 and Hamilton’s newspaper file on page 92. The hand mailer appears here under the name Lever Cut.
+
+The comparison inventory in `marder-luse-1890-comparisons.json` pairs the original citation and tracing settings with the selected Chicago impression. Native coordinates start at the upper left of each HathiTrust page image. Local thresholds separate the hatch lines from their shadows. Fit each drawing proportionally within its previous frame and keep its advance. The inventory records the axis, length and slope of the straight edges used to correct small tilts before the final fit.

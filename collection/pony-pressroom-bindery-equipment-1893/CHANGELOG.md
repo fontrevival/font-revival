@@ -1,5 +1,9 @@
 # Changes
 
+## 1.005
+
+- Recover the inscriptions on the Paragon cutter and Rosback perforator and the pack beneath Cott’s clamp.
+
 ## 1.004
 
 - Restore the small hand roller, cylinder and shelf of the proof press.

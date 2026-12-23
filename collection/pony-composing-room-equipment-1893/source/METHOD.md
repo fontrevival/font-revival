@@ -17,3 +17,9 @@ The comparison inventory in `palmer-rey-1887-comparisons.json` gives the previou
 Recover the open spaces between the supports of the case rack and the divisions in the Yankee job case and German lower case. The 1889 Abridged Specimen Book of Marder, Luse & Co. shows the rack and Yankee case on page 5 and the pair of German cases on page 6. The lower case in that pair has a distinctive group of narrow boxes beside the central divider.
 
 The comparison inventory in `marder-luse-1889-comparisons.json` pairs the original citation and tracing settings with the selected Chicago impression. Native coordinates start at the upper left of each Google Books image object. Local thresholds separate the hatch lines from their shadows. Fit each drawing proportionally within its previous frame and keep its advance.
+
+## Chicago equipment impressions
+
+Restore three divided cases, two views of quads, a rotary cutter, a cutting stick and the drying rack. The 1890 Chicago guide shows the job and furniture cases on page 33 and the rule case on page 34. Compare the card cutter on page 42, the circular and corner quads on pages 47 and 53 and the cutting stick and drying rack on pages 56 and 57. The corner quad is a black and white impression. Smooth the edge of the solid ink to provide the three existing levels of coverage.
+
+The comparison inventory in `marder-luse-1890-comparisons.json` pairs the original citation and tracing settings with the selected Chicago impression. Native coordinates start at the upper left of each HathiTrust page image. Local thresholds separate the hatch lines from their shadows. Fit each drawing proportionally within its previous frame and keep its advance. The inventory records the axis, length and slope of the straight edges used to correct small tilts before the final fit.

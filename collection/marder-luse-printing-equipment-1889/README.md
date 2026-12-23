@@ -4,7 +4,7 @@ The Chicago price list illustrates the arrangement of type in a pair of cases, t
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**5 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**5 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/MarderLusePrintingEquipment1889-Regular.otf) · [TTF](fonts/MarderLusePrintingEquipment1889-Regular.ttf) · [WOFF2](web/MarderLusePrintingEquipment1889-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -108,6 +108,8 @@ The fonts and editable font source data are available under your choice of the [
 - [Abridged Specimen Book of Printing Type from Marder, Luse & Co., Type Founders, Chicago, Ill., 1889. New York Public Library copy, HathiTrust page 12, Google PDF page 13, image 100, printed page 6.](https://hdl.handle.net/2027/nyp.33433000824080?urlappend=%3Bseq=12) — Original United States printing published in Chicago in 1889. The printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000824080).
 - [Abridged Specimen Book of Printing Type from Marder, Luse & Co., Type Founders, Chicago, Ill., 1889. New York Public Library copy, HathiTrust page 12, Google PDF page 13, image 108, printed page 6.](https://hdl.handle.net/2027/nyp.33433000824080?urlappend=%3Bseq=12) — Original United States printing published in Chicago in 1889. The printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000824080).
 - [Abridged Specimen Book of Printing Type from Marder, Luse & Co., Type Founders, Chicago, Ill., 1889. New York Public Library copy, HathiTrust page 15, Google PDF page 16, image 143, printed page 9.](https://hdl.handle.net/2027/nyp.33433000824080?urlappend=%3Bseq=15) — Original United States printing published in Chicago in 1889. The printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000824080).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 29, printed page 23.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=29) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 142, printed page 136.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=142) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and
@@ -124,3 +126,7 @@ python scripts/fontrevival.py glyph marder-luse-printing-equipment-1889 uniE000
 ## Sprite files
 
 The sprites span numbered SVG files in `web/`. Each icon’s manifest entry and gallery example names the file containing it. Keep all sprite files together when distributing the collection.
+
+## Detailed icon fonts
+
+The densest engravings use default OpenType `ccmp` shaping to assemble registered outline pieces. Each icon keeps one character code and its original advance width. This retains fine engraved detail while keeping each piece within renderer limits. Keep OpenType shaping enabled. Software that draws glyphs without shaping uses a simplified compatibility outline; use the SVG for full detail in those applications. The source manifest records each piece and the canonical drawing it belongs to.

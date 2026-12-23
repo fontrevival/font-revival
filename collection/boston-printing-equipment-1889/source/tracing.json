@@ -2406,83 +2406,99 @@
       ]
     },
     "": {
+      "file": "reference/marder-luse-1890-hathi-056.png",
       "box": [
-        0,
-        0,
-        745,
-        243
-      ],
-      "height": 880,
-      "max_ink_dimension": 1300,
-      "y_min": 10,
-      "center_vertical": true,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.45,
-      "threshold": 181,
-      "frame_threshold": 208,
-      "component_min_area": 3,
-      "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.28,
-      "multitone": {
-        "thresholds": {
-          "primary": 88,
-          "secondary": 148,
-          "tertiary": 208
-        },
-        "separation": "native-mask-bands"
-      },
-      "file": "reference/crops/boston-1889-p17-equipment-06.png"
-    },
-    "": {
-      "file": "reference/crops/boston-1889-p17-equipment-07.png",
-      "box": [
-        0,
-        0,
-        741,
-        197
+        388,
+        294,
+        973,
+        560
       ],
       "threshold": 145,
       "rotation": 0,
       "erase": [],
-      "blur": 0.28,
+      "blur": 0.2,
       "component_min_area": 4,
       "alphamax": 0.91,
       "tolerance": 0.23,
       "fill_holes": 0,
       "advance_width": 1380,
-      "height": 328.5,
-      "y_min": 286,
+      "height": 397.3938769133981,
+      "y_min": 251,
       "bearings": [
-        41,
-        41
+        40,
+        42.58818536399849
       ],
-      "notes": "A curved spring returns to the adjustable knee. Boston resolves individual lines on the bed of the Albion stick. A local threshold preserves the continuous outer contour and stop.",
-      "frame_threshold": 214,
+      "notes": "The front screw, locking plate and ruled marks on the fin show through the previously pale body. The right fin has an engraved scale.",
+      "frame_threshold": 193,
       "multitone": {
         "thresholds": {
-          "primary": 87,
-          "secondary": 155,
-          "tertiary": 214
+          "primary": 79,
+          "secondary": 145,
+          "tertiary": 193
         },
         "separation": "native-mask-bands"
       },
       "monochrome_adaptive_threshold": {
         "radius": 5,
-        "minimum": 66,
-        "maximum": 222,
-        "offset": 8
+        "minimum": 78,
+        "maximum": 192,
+        "offset": 5
       },
       "post_trace_transform": [
-        0.96759941089838,
+        1.0014679231235033,
         0,
         0,
-        0.96759941089838,
-        24.77945706014043,
-        8.298969072164937
+        1.0014679231235033,
+        202.44115848133828,
+        -0.557337270632047
+      ]
+    },
+    "": {
+      "file": "reference/marder-luse-1890-hathi-054.png",
+      "box": [
+        365,
+        917,
+        987,
+        1082
+      ],
+      "threshold": 145,
+      "rotation": 180,
+      "erase": [],
+      "blur": 0.23,
+      "component_min_area": 3,
+      "alphamax": 0.91,
+      "tolerance": 0.23,
+      "fill_holes": 0,
+      "advance_width": 1380,
+      "height": 328.5,
+      "y_min": 286.0,
+      "bearings": [
+        65.40880037715326,
+        65.40625
+      ],
+      "notes": "Rotate through half a turn to match the Boston plate. The 1890 stick retains the bolt, the outline of the curved spring and the hatched back.",
+      "frame_threshold": 196,
+      "multitone": {
+        "thresholds": {
+          "primary": 83,
+          "secondary": 149,
+          "tertiary": 196
+        },
+        "separation": "native-mask-bands"
+      },
+      "monochrome_adaptive_threshold": {
+        "radius": 5,
+        "minimum": 78,
+        "maximum": 198,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        0.960496069445457,
+        0,
+        0,
+        0.960496069445457,
+        2.1582686389353967,
+        17.109196839314336
       ]
     },
     "": {
@@ -4131,36 +4147,52 @@
       ]
     },
     "": {
+      "file": "reference/marder-luse-1890-hathi-100.png",
       "box": [
-        0,
-        0,
-        778,
-        658
+        349,
+        270,
+        1004,
+        818
       ],
-      "height": 880,
-      "max_ink_dimension": 1300,
-      "y_min": 10,
-      "center_vertical": true,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.45,
-      "threshold": 174,
-      "frame_threshold": 208,
-      "component_min_area": 3,
+      "threshold": 145,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.26,
+      "component_min_area": 4,
+      "alphamax": 0.91,
+      "tolerance": 0.23,
       "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.28,
+      "advance_width": 1125,
+      "height": 877.6568542494924,
+      "y_min": 11,
+      "bearings": [
+        40.739870411273934,
+        44
+      ],
+      "notes": "Identical hand and Jones lettering on the curved foot. Chicago separates the face of the handle, the four curled fingers and the shading along the cuff.",
+      "frame_threshold": 184,
       "multitone": {
         "thresholds": {
-          "primary": 96,
-          "secondary": 148,
-          "tertiary": 208
+          "primary": 71,
+          "secondary": 130,
+          "tertiary": 184
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/crops/boston-1889-p25-equipment-01.png"
+      "monochrome_adaptive_threshold": {
+        "radius": 4.8,
+        "minimum": 69,
+        "maximum": 189,
+        "offset": 8
+      },
+      "post_trace_transform": [
+        0.9904881024410628,
+        0,
+        0,
+        0.9904881024410628,
+        0.12985821119025331,
+        4.401059180119091
+      ]
     },
     "": {
       "box": [
@@ -5385,36 +5417,52 @@
       "file": "reference/crops/boston-1889-p30-equipment-03.png"
     },
     "": {
+      "file": "reference/marder-luse-1890-hathi-052.png",
       "box": [
-        0,
-        0,
-        372,
-        586
+        160,
+        1302,
+        615,
+        1823
       ],
-      "height": 880,
-      "max_ink_dimension": 1300,
-      "y_min": 10,
-      "center_vertical": true,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.45,
-      "threshold": 158,
-      "frame_threshold": 208,
-      "component_min_area": 3,
+      "threshold": 145,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.24,
+      "component_min_area": 4,
+      "alphamax": 0.91,
+      "tolerance": 0.23,
       "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.28,
+      "advance_width": 621,
+      "height": 855.5550614670408,
+      "y_min": 12.25,
+      "bearings": [
+        41,
+        41
+      ],
+      "notes": "The image includes the clearly hatched right side, neck, pouring lip and shadow of the kettle. The original tracing blocked the right flank.",
+      "frame_threshold": 194,
       "multitone": {
         "thresholds": {
-          "primary": 90,
-          "secondary": 148,
-          "tertiary": 208
+          "primary": 66,
+          "secondary": 132,
+          "tertiary": 194
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/crops/boston-1889-p30-equipment-04.png"
+      "monochrome_adaptive_threshold": {
+        "radius": 4.7,
+        "minimum": 61,
+        "maximum": 193,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        0.7433189201236722,
+        0,
+        0,
+        0.7433189201236722,
+        10.338094544898524,
+        113.09818610027793
+      ]
     },
     "": {
       "box": [
@@ -6266,36 +6314,52 @@
       "file": "reference/crops/boston-1889-p39-equipment-01.png"
     },
     "": {
+      "file": "reference/marder-luse-1890-hathi-123.png",
       "box": [
-        0,
-        0,
-        778,
-        806
+        257,
+        270,
+        899,
+        948
       ],
-      "height": 880,
-      "max_ink_dimension": 1300,
-      "y_min": 10,
-      "center_vertical": true,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.45,
-      "threshold": 158,
-      "frame_threshold": 208,
-      "component_min_area": 3,
+      "threshold": 145,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.28,
+      "component_min_area": 5,
+      "alphamax": 0.91,
+      "tolerance": 0.23,
       "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.28,
+      "advance_width": 933,
+      "height": 879.4444444444445,
+      "y_min": 10,
+      "bearings": [
+        48.58578643762691,
+        41.95948164509571
+      ],
+      "notes": "The Peerless word at the foot, rising lever and platen coincide. Chicago preserves the stroke of the name, the spokes and the hatch on the near wheel.",
+      "frame_threshold": 187,
       "multitone": {
         "thresholds": {
-          "primary": 90,
-          "secondary": 148,
-          "tertiary": 208
+          "primary": 72,
+          "secondary": 135,
+          "tertiary": 187
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/crops/boston-1889-p39-equipment-02.png"
+      "monochrome_adaptive_threshold": {
+        "radius": 5.5,
+        "minimum": 73,
+        "maximum": 186,
+        "offset": 8
+      },
+      "post_trace_transform": [
+        1.0012437977514321,
+        0,
+        0,
+        1.0012437977514321,
+        4.306989441647772,
+        -1.013681775265809
+      ]
     },
     "": {
       "file": "reference/palmer-rey-1887-n0302.jp2",
@@ -6732,36 +6796,52 @@
       "file": "reference/crops/boston-1889-p41-equipment-03.png"
     },
     "": {
+      "file": "reference/marder-luse-1890-hathi-109.png",
       "box": [
-        0,
-        0,
-        871,
-        855
+        225,
+        267,
+        952,
+        988
       ],
-      "height": 880,
-      "max_ink_dimension": 1300,
-      "y_min": 10,
-      "center_vertical": true,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.45,
-      "threshold": 158,
-      "frame_threshold": 208,
-      "component_min_area": 3,
+      "threshold": 145,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.33,
+      "component_min_area": 5,
+      "alphamax": 0.91,
+      "tolerance": 0.23,
       "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.28,
+      "advance_width": 968,
+      "height": 878.2833164555531,
+      "y_min": 11.34314575050762,
+      "bearings": [
+        49.34314575050762,
+        63
+      ],
+      "notes": "The handwheel and table register together. The Chicago impression keeps the Peerless name, the wheel spokes and the small gear on the side panel distinct from the shadow.",
+      "frame_threshold": 176,
       "multitone": {
         "thresholds": {
-          "primary": 96,
-          "secondary": 148,
-          "tertiary": 208
+          "primary": 71,
+          "secondary": 123,
+          "tertiary": 176
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/crops/boston-1889-p41-equipment-04.png"
+      "monochrome_adaptive_threshold": {
+        "radius": 5.7,
+        "minimum": 69,
+        "maximum": 183,
+        "offset": 8
+      },
+      "post_trace_transform": [
+        0.9696547091633946,
+        0,
+        0,
+        0.9696547091633946,
+        2.2514657688796547,
+        13.454535434497643
+      ]
     },
     "": {
       "file": "reference/crops/boston-1889-p41-equipment-05.png",
@@ -7321,36 +7401,52 @@
       "file": "reference/crops/boston-1889-p45-equipment-01.png"
     },
     "": {
+      "file": "reference/marder-luse-1890-hathi-151.png",
       "box": [
-        0,
-        0,
-        814,
-        802
+        236,
+        980,
+        907,
+        1639
       ],
-      "height": 880,
-      "max_ink_dimension": 1300,
-      "y_min": 10,
-      "center_vertical": true,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.45,
-      "threshold": 158,
-      "frame_threshold": 208,
-      "component_min_area": 3,
+      "threshold": 145,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.25,
+      "component_min_area": 4,
+      "alphamax": 0.91,
+      "tolerance": 0.23,
       "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.28,
+      "advance_width": 984,
+      "height": 878.9151163857046,
+      "y_min": 10.084883614295453,
+      "bearings": [
+        41.99809168818752,
+        41.44948163372112
+      ],
+      "notes": "The Brown and Somer patent dates identify the breech loader. The Chicago image separates the open holes and their joint from the dark body and shows the shading on the plate.",
+      "frame_threshold": 189,
       "multitone": {
         "thresholds": {
-          "primary": 80,
-          "secondary": 148,
-          "tertiary": 208
+          "primary": 72,
+          "secondary": 139,
+          "tertiary": 189
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/crops/boston-1889-p45-equipment-02.png"
+      "monochrome_adaptive_threshold": {
+        "radius": 4.5,
+        "minimum": 80,
+        "maximum": 183,
+        "offset": 7
+      },
+      "post_trace_transform": [
+        0.9997274835105494,
+        0,
+        0,
+        0.9997274835105494,
+        4.7102720281181405,
+        0.08760877918990673
+      ]
     },
     "": {
       "box": [
@@ -7385,36 +7481,59 @@
       "file": "reference/crops/boston-1889-p45-equipment-03.png"
     },
     "": {
+      "file": "reference/marder-luse-1890-hathi-157.png",
       "box": [
-        0,
-        0,
-        838,
-        1304
+        167,
+        694,
+        1031,
+        1791
       ],
-      "height": 880,
-      "max_ink_dimension": 1300,
-      "y_min": 10,
-      "center_vertical": true,
-      "bearings": [
-        40,
-        40
+      "threshold": 145,
+      "rotation": 0,
+      "erase": [
+        [
+          0,
+          0,
+          356,
+          104
+        ]
       ],
-      "blur": 0.45,
-      "threshold": 158,
-      "frame_threshold": 208,
-      "component_min_area": 3,
+      "blur": 0.31,
+      "component_min_area": 5,
+      "alphamax": 0.91,
+      "tolerance": 0.23,
       "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.28,
+      "advance_width": 648,
+      "height": 878.5384484845406,
+      "y_min": 10.9375,
+      "bearings": [
+        41.19122976707075,
+        40.1875
+      ],
+      "notes": "The crown on the post reads Little Office Seeker. The Chicago impression preserves the model name, scrollwork on the base and the narrow strand from the reel.",
+      "frame_threshold": 181,
       "multitone": {
         "thresholds": {
-          "primary": 93,
-          "secondary": 148,
-          "tertiary": 208
+          "primary": 68,
+          "secondary": 136,
+          "tertiary": 181
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/crops/boston-1889-p46-equipment-01.png"
+      "monochrome_adaptive_threshold": {
+        "radius": 5.1,
+        "minimum": 74,
+        "maximum": 180,
+        "offset": 8
+      },
+      "post_trace_transform": [
+        0.8200018382531536,
+        0,
+        0,
+        0.8200018382531536,
+        7.571154398691533,
+        81.07504468916414
+      ]
     },
     "": {
       "box": [

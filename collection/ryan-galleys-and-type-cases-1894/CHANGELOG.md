@@ -1,5 +1,9 @@
 # Changes
 
+## 1.003
+
+- Restore the hatching on the Peerless quoin and the outline of its locking key.
+
 ## 1.002
 
 - Restore the Jumbo Job Case compartment plan from a clearer Pacific Coast Blue Book impression. Keep the existing character and the earlier equipment source improvements.

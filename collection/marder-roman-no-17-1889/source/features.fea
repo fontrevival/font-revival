@@ -1,0 +1,32 @@
+languagesystem DFLT dflt;
+languagesystem latn dflt;
+
+feature ss01 {
+  featureNames { name "Skeleton figures"; };
+  sub dollar by dollar.ss01;
+  sub one by one.ss01;
+  sub two by two.ss01;
+  sub three by three.ss01;
+  sub four by four.ss01;
+  sub five by five.ss01;
+  sub six by six.ss01;
+  sub seven by seven.ss01;
+  sub eight by eight.ss01;
+  sub nine by nine.ss01;
+  sub zero by zero.ss01;
+} ss01;
+
+feature ss02 {
+  featureNames { name "Three-fifths figures"; };
+  sub dollar by dollar.ss02;
+  sub one by one.ss02;
+  sub two by two.ss02;
+  sub three by three.ss02;
+  sub four by four.ss02;
+  sub five by five.ss02;
+  sub six by six.ss02;
+  sub seven by seven.ss02;
+  sub eight by eight.ss02;
+  sub nine by nine.ss02;
+  sub zero by zero.ss02;
+} ss02;

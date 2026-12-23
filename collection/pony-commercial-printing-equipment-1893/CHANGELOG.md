@@ -1,5 +1,9 @@
 # Changes
 
+## 1.005
+
+- Restore the edges of the galleys, ink fountain and slice, the divisions in the racks, two mailers and the newspaper file.
+
 ## 1.004
 
 - Restore the open spaces in the racks, the lamp holder fittings and the shadows under the imposing table.

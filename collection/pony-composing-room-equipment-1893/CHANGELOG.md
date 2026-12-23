@@ -1,5 +1,9 @@
 # Changes
 
+## 1.004
+
+- Restore three divided cases, two views of quads, a rotary cutter, a cutting stick and the drying rack.
+
 ## 1.003
 
 - Recover the open spaces between the supports of the case rack and the divisions in the Yankee job case and German lower case.

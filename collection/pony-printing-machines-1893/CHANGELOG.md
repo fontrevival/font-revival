@@ -1,5 +1,9 @@
 # Changes
 
+## 1.004
+
+- Recover the joints, disk and foot of the Pilot hand press.
+
 ## 1.003
 
 - Restore the open spokes, platen detail and lettering on the smaller Baltimore Jobber.

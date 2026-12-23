@@ -15,3 +15,9 @@ The Ryan revisions preserve encoded IDs and advance widths. Exact original scan 
 Restore the open spokes, platen detail and lettering on the smaller Baltimore Jobber. The cut on page 31 of the 1887 price list agrees with the Pony view in its wheel, table and treadle. The larger advertisement on page 46 has a different support, tables and ground. Read the fine and dark strokes at local thresholds. Fit the drawings proportionally to their established frames after any correction measured on straight members.
 
 The comparison inventory in `palmer-rey-1887-comparisons.json` gives the previous recipe and the selected impression for each revised drawing. Earlier assignments and advances stay in place. Native coordinates precede the page turn. The tracing recipe includes any additional turn used to retain the catalogue orientation.
+
+## Chicago equipment impressions
+
+Recover the joints, disk and foot of the Pilot hand press. The Pilot on printed page 128 of the 1890 Chicago guide has an exposed disk with two bright sectors. The long upright lies to the left of the hinged arm.
+
+The comparison inventory in `marder-luse-1890-comparisons.json` pairs the original citation and tracing settings with the selected Chicago impression. Native coordinates start at the upper left of each HathiTrust page image. Local thresholds separate the hatch lines from their shadows. Fit each drawing proportionally within its previous frame and keep its advance.

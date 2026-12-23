@@ -228,39 +228,59 @@
       "center": true
     },
     "": {
+      "file": "reference/marder-luse-1890-hathi-134.png",
       "box": [
-        303,
-        1015,
-        685,
-        1328
+        372,
+        1278,
+        966,
+        1809
       ],
+      "threshold": 145,
       "rotation": 0,
-      "erase": [],
-      "height": 850,
-      "y_min": 30,
-      "center_vertical": true,
-      "max_ink_dimension": 1360,
-      "bearings": [
-        40,
-        40
+      "erase": [
+        [
+          581,
+          518,
+          594,
+          530
+        ]
       ],
-      "blur": 0.42,
-      "threshold": 161,
-      "frame_threshold": 202,
-      "component_min_area": 3,
+      "blur": 0.3,
+      "component_min_area": 5,
+      "alphamax": 0.91,
+      "tolerance": 0.23,
       "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.3,
+      "advance_width": 1125,
+      "height": 846.375,
+      "y_min": 31.625,
+      "bearings": [
+        43.0,
+        43
+      ],
+      "notes": "The upright lever, disk with rays and projecting tray coincide. Chicago separates the joints in the base, the crossed braces under the roller and the spokes of the disk.",
+      "frame_threshold": 181,
       "multitone": {
         "thresholds": {
-          "primary": 97,
-          "secondary": 151,
-          "tertiary": 202
+          "primary": 64,
+          "secondary": 133,
+          "tertiary": 181
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/pony-1893-p465.jpg",
-      "notes": "Registered engraving of Pilot Hand Press."
+      "monochrome_adaptive_threshold": {
+        "radius": 5.2,
+        "minimum": 66,
+        "maximum": 177,
+        "offset": 8
+      },
+      "post_trace_transform": [
+        1.0004432624113475,
+        0,
+        0,
+        1.0004432624113475,
+        44.27409404500372,
+        -0.38918439716309194
+      ]
     },
     "": {
       "box": [

@@ -4,7 +4,7 @@ All seventy-five numbered two-letter, three-letter, word and punctuation sorts f
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**75 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**75 icon(s) · Version 1.002 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/MarderBodyLogotypes1889-Regular.otf) · [TTF](fonts/MarderBodyLogotypes1889-Regular.ttf) · [WOFF2](web/MarderBodyLogotypes1889-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -100,12 +100,14 @@ The fonts and editable font source data are available under your choice of the [
 
 **Designer:** Marder, Luse & Co.
 
-**Observed:** The foundry printed an explicit numbered specimen underneath the original type case diagram and sold the logotypes in Brevier No. 17 and Bourgeois No. 15.
+**Observed:** The numbered case in the 1889 catalogue lists all seventy-five sorts. The 1890 guide prints the full list twice, in Brevier No. 17 and Bourgeois No. 15.
 
-**Interpreted or new:** The three original rows establish the relative scale and baseline. The lighter examples fit the existing positions and advances. A single pixel of ink compensation opens selected details.
+**Interpreted or new:** The 1889 case determines the spacing and position of each sort. The Brevier impressions of 1890 supply the letters. Compensate for ink spread and reopen small spaces in and between the letters. The two turns of s are reconstructed from separate impressions.
 
 - [Marder, Luse & Co., Abridged Specimen Book, 1889, Logotypes for Body Letter Fonts, printed p. 16](https://babel.hathitrust.org/cgi/pt?id=nyp.33433000824080&seq=22) — Original United States foundry catalogue published in 1889, public domain by age. New York Public Library copy. [Rights basis](https://babel.hathitrust.org/cgi/pt?id=nyp.33433000824080).
 - [Abridged Specimen Book of Printing Type from Marder, Luse & Co., Type Founders, Chicago, Ill., 1889. New York Public Library copy, HathiTrust page 22, Google PDF page 23, image 186, printed page 16.](https://hdl.handle.net/2027/nyp.33433000824080?urlappend=%3Bseq=22) — Original United States printing published in Chicago in 1889. The printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000824080).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 201, printed page 195.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=201) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 202, printed page 196.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=202) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

@@ -1,5 +1,9 @@
 # Changes
 
+## 1.004
+
+- Separate the ink in the kettle, composing sticks, proof planer, Peerless machines and wire binders.
+
 ## 1.003
 
 - Recover the feed board, cutter frames, composing sticks, padding boxes and galley rack in the printing equipment plate.

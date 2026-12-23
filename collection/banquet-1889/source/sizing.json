@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "notes": "The source sheet places long tails beneath the line, even in the capitals. Top measurements retain the variation among rounded tops, terminals and straight strokes.",
+  "rules": [
+    {
+      "characters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "y_max": [
+        775,
+        856
+      ],
+      "notes": "The top strokes belong to a single cap row with small differences at the curls."
+    },
+    {
+      "characters": "acemnopqrsyz",
+      "y_max": [
+        384,
+        427
+      ],
+      "notes": "Body heights in the two rows of small letters and the z on the last letter row."
+    },
+    {
+      "characters": "bdfhijkl",
+      "y_max": [
+        596,
+        627
+      ],
+      "notes": "Full ascenders and the dots of i and j rise well above the body."
+    },
+    {
+      "characters": "gt",
+      "y_max": [
+        495,
+        523
+      ],
+      "notes": "High entrance to g and short upright of t."
+    },
+    {
+      "characters": "uvw",
+      "y_max": [
+        527,
+        577
+      ],
+      "notes": "The three consecutive letters have long rising entrance strokes. Each is taller than the previous one on the patent sheet."
+    },
+    {
+      "characters": "x",
+      "y_max": [
+        474,
+        486
+      ],
+      "notes": "The longer slash extends above the crossing stroke."
+    },
+    {
+      "characters": "0123456789",
+      "y_max": [
+        563,
+        607
+      ],
+      "notes": "Single row of figures with 3, 5, 7 and 9 dropping below the writing line."
+    },
+    {
+      "characters": "AEFGHKMNTVWY",
+      "y_max": [
+        803,
+        854
+      ],
+      "notes": "The rightward top strokes curl over short letters.",
+      "ink_width": [
+        1000,
+        1320
+      ]
+    },
+    {
+      "characters": "BDPR",
+      "y_max": [
+        814,
+        846
+      ],
+      "notes": "The patent extends these four top strokes backwards.",
+      "ink_width": [
+        1010,
+        1210
+      ]
+    }
+  ]
+}

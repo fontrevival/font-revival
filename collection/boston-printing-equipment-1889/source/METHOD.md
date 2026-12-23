@@ -60,3 +60,9 @@ The comparison inventory in `palmer-rey-1887-comparisons.json` gives the previou
 Recover the feed board, cutter frames, composing sticks, padding boxes and galley rack in the printing equipment plate. Compare the surviving impressions in Cincinnati’s Compact Edition of 1888. Use its Country Cylinder and Clipper views, Sanborn cutter and two padding boxes. The Boston scan has the full Boss handle, finer shading on the two composing sticks and the credit beneath the Autocrat stand. Keep the existing Boston crops for those four and trace the details at local thresholds. The comparison inventory records the locations of both printings.
 
 The comparison inventory in `cincinnati-1888-comparisons.json` gives the previous recipe and the selected impression for each revised drawing. Earlier assignments and advances stay in place. Native coordinates precede the page turn. The tracing recipe includes any additional turn used to retain the catalogue orientation.
+
+## Chicago equipment impressions
+
+Separate the ink in the kettle, composing sticks, proof planer, Peerless machines and wire binders. The 1890 Chicago guide shows the kettle on page 46 and the composing sticks on pages 48 and 50. Turn the Albion half a revolution to match the catalogue orientation. The Jones proof planer on page 94 has lettering on the curved foot. Peerless appears on the power cutter on page 103 and the job press on page 117. The patent notices beside the binder on page 145 and the Little Office Seeker name on the stitcher on page 151 belong to the illustrations.
+
+The comparison inventory in `marder-luse-1890-comparisons.json` pairs the original citation and tracing settings with the selected Chicago impression. Native coordinates start at the upper left of each HathiTrust page image. Local thresholds separate the hatch lines from their shadows. Fit each drawing proportionally within its previous frame and keep its advance.

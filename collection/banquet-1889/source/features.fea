@@ -1,0 +1,492 @@
+languagesystem DFLT dflt;
+languagesystem latn dflt;
+
+feature dlig { sub t h by t_h; } dlig;
+
+feature ss01 {
+  featureNames { name "Short capital flourishes"; };
+  sub A by A.short;
+  sub B by B.short;
+  sub D by D.short;
+  sub E by E.short;
+  sub F by F.short;
+  sub M by M.short;
+  sub N by N.short;
+  sub P by P.short;
+  sub R by R.short;
+  sub T by T.short;
+  sub V by V.short;
+} ss01;
+
+feature ss02 {
+  featureNames { name "Descending c, e and s"; };
+  sub c by c.alt;
+  sub e by e.alt;
+  sub s by s.alt;
+} ss02;
+
+feature swsh { sub t by t.swash; } swsh;
+
+@min170 = [space a b c d e f g h i j k l m n o p q r s t u v w x y z t_h one two three four five six seven eight nine zero period comma colon semicolon hyphen quoteright exclam question c.alt e.alt s.alt t.swash];
+@min220 = [space a b c d e f g h k m n o p q r s t u v w x y z t_h one two three four five six seven eight nine zero colon semicolon hyphen exclam question c.alt e.alt s.alt t.swash];
+@min250 = [space a b c d e f g h k m n o p q r s t u v w x y z t_h one two three four five six seven eight nine zero hyphen question c.alt e.alt s.alt t.swash];
+@min315 = [a b c d e f g h k m n o p q r s u v w x y z t_h two three four five six seven eight nine zero hyphen question c.alt e.alt s.alt t.swash];
+@min335 = [a b c d e f g h k m n o p q r s u v w x y z t_h two three four five six seven eight nine zero hyphen question c.alt e.alt s.alt t.swash];
+@min405 = [a b d g h k m n o p q w x y z t_h two three four five six eight nine zero question c.alt e.alt t.swash];
+@min490 = [m w y t_h t.swash];
+@min620 = [m w t_h t.swash];
+@Right = [A E F G H K M N T V W Y];
+lookup Right655 {
+  pos A -595;
+  pos E -528;
+  pos F -592;
+  pos G -450;
+  pos H -565;
+  pos K -606;
+  pos M -625;
+  pos N -602;
+  pos T -655;
+  pos V -610;
+  pos W -640;
+  pos Y -508;
+} Right655;
+lookup Right620 {
+  pos A -595;
+  pos E -528;
+  pos F -592;
+  pos G -450;
+  pos H -565;
+  pos K -606;
+  pos M -620;
+  pos N -602;
+  pos T -620;
+  pos V -610;
+  pos W -620;
+  pos Y -508;
+} Right620;
+lookup Right585 {
+  pos A -585;
+  pos E -528;
+  pos F -585;
+  pos G -450;
+  pos H -565;
+  pos K -585;
+  pos M -585;
+  pos N -585;
+  pos T -585;
+  pos V -585;
+  pos W -585;
+  pos Y -508;
+} Right585;
+lookup Right575 {
+  pos A -575;
+  pos E -528;
+  pos F -575;
+  pos G -450;
+  pos H -565;
+  pos K -575;
+  pos M -575;
+  pos N -575;
+  pos T -575;
+  pos V -575;
+  pos W -575;
+  pos Y -508;
+} Right575;
+lookup Right560 {
+  pos A -560;
+  pos E -528;
+  pos F -560;
+  pos G -450;
+  pos H -560;
+  pos K -560;
+  pos M -560;
+  pos N -560;
+  pos T -560;
+  pos V -560;
+  pos W -560;
+  pos Y -508;
+} Right560;
+lookup Right510 {
+  pos A -510;
+  pos E -510;
+  pos F -510;
+  pos G -450;
+  pos H -510;
+  pos K -510;
+  pos M -510;
+  pos N -510;
+  pos T -510;
+  pos V -510;
+  pos W -510;
+  pos Y -508;
+} Right510;
+lookup Right505 {
+  pos A -505;
+  pos E -505;
+  pos F -505;
+  pos G -450;
+  pos H -505;
+  pos K -505;
+  pos M -505;
+  pos N -505;
+  pos T -505;
+  pos V -505;
+  pos W -505;
+  pos Y -505;
+} Right505;
+lookup Right500 {
+  pos A -500;
+  pos E -500;
+  pos F -500;
+  pos G -450;
+  pos H -500;
+  pos K -500;
+  pos M -500;
+  pos N -500;
+  pos T -500;
+  pos V -500;
+  pos W -500;
+  pos Y -500;
+} Right500;
+lookup Right490 {
+  pos A -490;
+  pos E -490;
+  pos F -490;
+  pos G -450;
+  pos H -490;
+  pos K -490;
+  pos M -490;
+  pos N -490;
+  pos T -490;
+  pos V -490;
+  pos W -490;
+  pos Y -490;
+} Right490;
+lookup Right420 {
+  pos A -420;
+  pos E -420;
+  pos F -420;
+  pos G -420;
+  pos H -420;
+  pos K -420;
+  pos M -420;
+  pos N -420;
+  pos T -420;
+  pos V -420;
+  pos W -420;
+  pos Y -420;
+} Right420;
+lookup Right405 {
+  pos A -405;
+  pos E -405;
+  pos F -405;
+  pos G -405;
+  pos H -405;
+  pos K -405;
+  pos M -405;
+  pos N -405;
+  pos T -405;
+  pos V -405;
+  pos W -405;
+  pos Y -405;
+} Right405;
+lookup Right340 {
+  pos A -340;
+  pos E -340;
+  pos F -340;
+  pos G -340;
+  pos H -340;
+  pos K -340;
+  pos M -340;
+  pos N -340;
+  pos T -340;
+  pos V -340;
+  pos W -340;
+  pos Y -340;
+} Right340;
+lookup Right335 {
+  pos A -335;
+  pos E -335;
+  pos F -335;
+  pos G -335;
+  pos H -335;
+  pos K -335;
+  pos M -335;
+  pos N -335;
+  pos T -335;
+  pos V -335;
+  pos W -335;
+  pos Y -335;
+} Right335;
+lookup Right250 {
+  pos A -250;
+  pos E -250;
+  pos F -250;
+  pos G -250;
+  pos H -250;
+  pos K -250;
+  pos M -250;
+  pos N -250;
+  pos T -250;
+  pos V -250;
+  pos W -250;
+  pos Y -250;
+} Right250;
+lookup Right220 {
+  pos A -220;
+  pos E -220;
+  pos F -220;
+  pos G -220;
+  pos H -220;
+  pos K -220;
+  pos M -220;
+  pos N -220;
+  pos T -220;
+  pos V -220;
+  pos W -220;
+  pos Y -220;
+} Right220;
+lookup Right170 {
+  pos A -170;
+  pos E -170;
+  pos F -170;
+  pos G -170;
+  pos H -170;
+  pos K -170;
+  pos M -170;
+  pos N -170;
+  pos T -170;
+  pos V -170;
+  pos W -170;
+  pos Y -170;
+} Right170;
+lookup SetRight {
+  pos @Right' lookup Right655 @min170 @min170 @min170 @min170;
+  pos @Right' lookup Right655 @min335 @min335;
+  pos @Right' lookup Right655 @min170 @min490;
+  pos @Right' lookup Right655 @min490 @min170;
+  pos @Right' lookup Right655 @min250 @min405;
+  pos @Right' lookup Right655 @min405 @min250;
+  pos @Right' lookup Right655 @min170 @min170 @min315;
+  pos @Right' lookup Right655 @min170 @min315 @min170;
+  pos @Right' lookup Right655 @min315 @min170 @min170;
+  pos @Right' lookup Right620 @min620;
+  pos @Right' lookup Right585 @min250 @min335;
+  pos @Right' lookup Right585 @min335 @min250;
+  pos @Right' lookup Right575 @min170 @min405;
+  pos @Right' lookup Right575 @min405 @min170;
+  pos @Right' lookup Right560 @min170 @min170 @min220;
+  pos @Right' lookup Right560 @min170 @min220 @min170;
+  pos @Right' lookup Right560 @min220 @min170 @min170;
+  pos @Right' lookup Right510 @min170 @min170 @min170;
+  pos @Right' lookup Right505 @min170 @min335;
+  pos @Right' lookup Right505 @min335 @min170;
+  pos @Right' lookup Right500 @min250 @min250;
+  pos @Right' lookup Right490 @min490;
+  pos @Right' lookup Right420 @min170 @min250;
+  pos @Right' lookup Right420 @min250 @min170;
+  pos @Right' lookup Right405 @min405;
+  pos @Right' lookup Right340 @min170 @min170;
+  pos @Right' lookup Right335 @min335;
+  pos @Right' lookup Right250 @min250;
+  pos @Right' lookup Right220 @min220;
+  pos @Right' lookup Right170 @min170;
+} SetRight;
+
+@Left = [B D P R];
+lookup Left603 {
+  pos B <-500 0 -500 0>;
+  pos D <-520 0 -520 0>;
+  pos P <-603 0 -603 0>;
+  pos R <-495 0 -495 0>;
+} Left603;
+lookup Left595 {
+  pos B <-500 0 -500 0>;
+  pos D <-520 0 -520 0>;
+  pos P <-595 0 -595 0>;
+  pos R <-495 0 -495 0>;
+} Left595;
+lookup Left560 {
+  pos B <-500 0 -500 0>;
+  pos D <-520 0 -520 0>;
+  pos P <-560 0 -560 0>;
+  pos R <-495 0 -495 0>;
+} Left560;
+lookup Left535 {
+  pos B <-500 0 -500 0>;
+  pos D <-520 0 -520 0>;
+  pos P <-535 0 -535 0>;
+  pos R <-495 0 -495 0>;
+} Left535;
+lookup Left520 {
+  pos B <-500 0 -500 0>;
+  pos D <-520 0 -520 0>;
+  pos P <-520 0 -520 0>;
+  pos R <-495 0 -495 0>;
+} Left520;
+lookup Left515 {
+  pos B <-500 0 -500 0>;
+  pos D <-515 0 -515 0>;
+  pos P <-515 0 -515 0>;
+  pos R <-495 0 -495 0>;
+} Left515;
+lookup Left365 {
+  pos B <-365 0 -365 0>;
+  pos D <-365 0 -365 0>;
+  pos P <-365 0 -365 0>;
+  pos R <-365 0 -365 0>;
+} Left365;
+lookup Left350 {
+  pos B <-350 0 -350 0>;
+  pos D <-350 0 -350 0>;
+  pos P <-350 0 -350 0>;
+  pos R <-350 0 -350 0>;
+} Left350;
+lookup Left265 {
+  pos B <-265 0 -265 0>;
+  pos D <-265 0 -265 0>;
+  pos P <-265 0 -265 0>;
+  pos R <-265 0 -265 0>;
+} Left265;
+lookup Left195 {
+  pos B <-195 0 -195 0>;
+  pos D <-195 0 -195 0>;
+  pos P <-195 0 -195 0>;
+  pos R <-195 0 -195 0>;
+} Left195;
+lookup Left585 {
+  pos B <-500 0 -500 0>;
+  pos D <-520 0 -520 0>;
+  pos P <-585 0 -585 0>;
+  pos R <-495 0 -495 0>;
+} Left585;
+lookup Left575 {
+  pos B <-500 0 -500 0>;
+  pos D <-520 0 -520 0>;
+  pos P <-575 0 -575 0>;
+  pos R <-495 0 -495 0>;
+} Left575;
+lookup Left510 {
+  pos B <-500 0 -500 0>;
+  pos D <-510 0 -510 0>;
+  pos P <-510 0 -510 0>;
+  pos R <-495 0 -495 0>;
+} Left510;
+lookup Left505 {
+  pos B <-500 0 -500 0>;
+  pos D <-505 0 -505 0>;
+  pos P <-505 0 -505 0>;
+  pos R <-495 0 -495 0>;
+} Left505;
+lookup Left500 {
+  pos B <-500 0 -500 0>;
+  pos D <-500 0 -500 0>;
+  pos P <-500 0 -500 0>;
+  pos R <-495 0 -495 0>;
+} Left500;
+lookup Left490 {
+  pos B <-490 0 -490 0>;
+  pos D <-490 0 -490 0>;
+  pos P <-490 0 -490 0>;
+  pos R <-490 0 -490 0>;
+} Left490;
+lookup Left420 {
+  pos B <-420 0 -420 0>;
+  pos D <-420 0 -420 0>;
+  pos P <-420 0 -420 0>;
+  pos R <-420 0 -420 0>;
+} Left420;
+lookup Left405 {
+  pos B <-405 0 -405 0>;
+  pos D <-405 0 -405 0>;
+  pos P <-405 0 -405 0>;
+  pos R <-405 0 -405 0>;
+} Left405;
+lookup Left340 {
+  pos B <-340 0 -340 0>;
+  pos D <-340 0 -340 0>;
+  pos P <-340 0 -340 0>;
+  pos R <-340 0 -340 0>;
+} Left340;
+lookup Left335 {
+  pos B <-335 0 -335 0>;
+  pos D <-335 0 -335 0>;
+  pos P <-335 0 -335 0>;
+  pos R <-335 0 -335 0>;
+} Left335;
+lookup Left250 {
+  pos B <-250 0 -250 0>;
+  pos D <-250 0 -250 0>;
+  pos P <-250 0 -250 0>;
+  pos R <-250 0 -250 0>;
+} Left250;
+lookup Left220 {
+  pos B <-220 0 -220 0>;
+  pos D <-220 0 -220 0>;
+  pos P <-220 0 -220 0>;
+  pos R <-220 0 -220 0>;
+} Left220;
+lookup Left170 {
+  pos B <-170 0 -170 0>;
+  pos D <-170 0 -170 0>;
+  pos P <-170 0 -170 0>;
+  pos R <-170 0 -170 0>;
+} Left170;
+lookup SetLeft {
+  pos @min335 @min335 @min335 @min335 @Left' lookup Left603;
+  pos @min250 @min250 @min250 @min250 @min250 @Left' lookup Left595;
+  pos @min405 @min405 @min405 @Left' lookup Left560;
+  pos @min170 @min170 @min170 @min170 @min170 @min170 @min170 @Left' lookup Left535;
+  pos @min335 @min335 @min335 @min170 @Left' lookup Left520;
+  pos @min170 @min335 @min335 @min335 @Left' lookup Left520;
+  pos @min335 @min335 @min250 @min250 @Left' lookup Left515;
+  pos @min250 @min250 @min335 @min335 @Left' lookup Left515;
+  pos @min170 @min170 @min170 @min170 @min170 @min170 @Left' lookup Left365;
+  pos @min335 @min335 @min335 @Left' lookup Left350;
+  pos @min335 @min335 @min250 @Left' lookup Left265;
+  pos @min335 @min250 @min335 @Left' lookup Left265;
+  pos @min250 @min335 @min335 @Left' lookup Left265;
+  pos @min170 @min170 @min170 @min170 @min170 @Left' lookup Left195;
+  ignore pos @Right @min170 @Left';
+  ignore pos @Right @min170 @min170 @Left';
+  ignore pos @Right @min170 @min170 @min170 @Left';
+  ignore pos @Right @min170 @min170 @min170 @min170 @Left';
+  ignore pos @Right @min170 @min170 @min170 @min170 @min170 @Left';
+  ignore pos @Right @min170 @min170 @min170 @min170 @min170 @min170 @Left';
+  ignore pos @Right @min170 @min170 @min170 @min170 @min170 @min170 @min170 @Left';
+  pos @min170 @min170 @min170 @min170 @Left' lookup Left603;
+  pos @min335 @min335 @Left' lookup Left603;
+  pos @min170 @min490 @Left' lookup Left603;
+  pos @min490 @min170 @Left' lookup Left603;
+  pos @min250 @min405 @Left' lookup Left603;
+  pos @min405 @min250 @Left' lookup Left603;
+  pos @min170 @min170 @min315 @Left' lookup Left603;
+  pos @min170 @min315 @min170 @Left' lookup Left603;
+  pos @min315 @min170 @min170 @Left' lookup Left603;
+  pos @min620 @Left' lookup Left603;
+  pos @min250 @min335 @Left' lookup Left585;
+  pos @min335 @min250 @Left' lookup Left585;
+  pos @min170 @min405 @Left' lookup Left575;
+  pos @min405 @min170 @Left' lookup Left575;
+  pos @min170 @min170 @min220 @Left' lookup Left560;
+  pos @min170 @min220 @min170 @Left' lookup Left560;
+  pos @min220 @min170 @min170 @Left' lookup Left560;
+  pos @min170 @min170 @min170 @Left' lookup Left510;
+  pos @min170 @min335 @Left' lookup Left505;
+  pos @min335 @min170 @Left' lookup Left505;
+  pos @min250 @min250 @Left' lookup Left500;
+  pos @min490 @Left' lookup Left490;
+  pos @min170 @min250 @Left' lookup Left420;
+  pos @min250 @min170 @Left' lookup Left420;
+  pos @min405 @Left' lookup Left405;
+  pos @min170 @min170 @Left' lookup Left340;
+  pos @min335 @Left' lookup Left335;
+  pos @min250 @Left' lookup Left250;
+  pos @min220 @Left' lookup Left220;
+  pos @min170 @Left' lookup Left170;
+} SetLeft;
+
+feature kern {
+  lookup SetRight;
+  lookup SetLeft;
+} kern;

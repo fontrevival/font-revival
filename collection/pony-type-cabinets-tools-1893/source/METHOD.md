@@ -31,3 +31,9 @@ The comparison inventory in `cincinnati-1888-comparisons.json` gives the previou
 Restore the side panel and drawer pulls of the stained type cabinet. Page 8 of the 1889 Abridged Specimen Book of Marder, Luse & Co. shows the same stained cabinet, with the Chicago imprint on the base. Preserve that wording as part of the selected engraving. The Pony impression leaves the base blank.
 
 The comparison inventory in `marder-luse-1889-comparisons.json` pairs the original citation and tracing settings with the selected Chicago impression. Native coordinates start at the upper left of each Google Books image object. Local thresholds separate the hatch lines from their shadows. Fit each drawing proportionally within its previous frame and keep its advance.
+
+## Chicago equipment impressions
+
+Recover the compartments, hinges and small lettering of three cases and the grain in the back of a brush. The 1890 Chicago guide shows the bookbinder’s half case on page 26, the wood type case on page 30, the mail list cabinet on page 31 and the benzine brush on page 85.
+
+The comparison inventory in `marder-luse-1890-comparisons.json` pairs the original citation and tracing settings with the selected Chicago impression. Native coordinates start at the upper left of each HathiTrust page image. Local thresholds separate the hatch lines from their shadows. Fit each drawing proportionally within its previous frame and keep its advance. The inventory records the axis, length and slope of the straight edges used to correct small tilts before the final fit.

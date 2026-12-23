@@ -4,7 +4,7 @@ Engraved paper cutters, illustrated presses, overhead fittings and bindery machi
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**37 icon(s) · Version 1.004 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**37 icon(s) · Version 1.005 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/PonyPressroomAndBinderyEquipment1893-Regular.otf) · [TTF](fonts/PonyPressroomAndBinderyEquipment1893-Regular.ttf) · [WOFF2](web/PonyPressroomAndBinderyEquipment1893-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -139,6 +139,9 @@ The fonts and editable font source data are available under your choice of the [
 - [Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n306](https://archive.org/details/thirdrevisedspec00palmrich/page/n306/mode/1up) — Printed in San Francisco in 1887. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/thirdrevisedspec00palmrich).
 - [Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n331](https://archive.org/details/thirdrevisedspec00palmrich/page/n331/mode/1up) — Printed in San Francisco in 1887. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/thirdrevisedspec00palmrich).
 - [Abridged Specimen Book of Printing Type from Marder, Luse & Co., Type Founders, Chicago, Ill., 1889. New York Public Library copy, HathiTrust page 15, Google PDF page 16, image 142, printed page 9.](https://hdl.handle.net/2027/nyp.33433000824080?urlappend=%3Bseq=15) — Original United States printing published in Chicago in 1889. The printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000824080).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 102, printed page 96.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=102) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 117, printed page 111.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=117) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 159, printed page 153.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=159) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

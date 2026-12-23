@@ -1,5 +1,9 @@
 # Changes
 
+## 1.007
+
+- Recover the compartments, hinges and small lettering of three cases and the grain in the back of a brush.
+
 ## 1.006
 
 - Restore the side panel and drawer pulls of the stained type cabinet.

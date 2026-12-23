@@ -264,74 +264,100 @@
       "notes": "Registered whole catalogue engraving with historical shadows and proportions."
     },
     "": {
-      "file": "reference/pony-1893-p441.png",
+      "file": "reference/marder-luse-1890-hathi-070.png",
       "box": [
-        126,
-        1152,
-        637,
-        1227
+        256,
+        1328,
+        1048,
+        1431
       ],
+      "threshold": 145,
       "rotation": 0,
       "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1375,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.42,
-      "threshold": 157,
-      "frame_threshold": 206,
-      "component_min_area": 3,
+      "blur": 0.2,
+      "component_min_area": 4,
+      "alphamax": 0.91,
+      "tolerance": 0.23,
       "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.29,
+      "advance_width": 1455,
+      "height": 159,
+      "y_min": 358,
+      "bearings": [
+        41,
+        39.86156123669389
+      ],
+      "notes": "The long brass-bottomed tray now shows the horizontal hatching, the continuous dark back and the front moulding.",
+      "frame_threshold": 194,
       "multitone": {
         "thresholds": {
-          "primary": 61,
-          "secondary": 150,
-          "tertiary": 206
+          "primary": 84,
+          "secondary": 149,
+          "tertiary": 194
         },
         "separation": "native-mask-bands"
       },
-      "notes": "Registered whole catalogue engraving with historical shadows and proportions."
+      "monochrome_adaptive_threshold": {
+        "radius": 4,
+        "minimum": 85,
+        "maximum": 197,
+        "offset": 5
+      },
+      "post_trace_transform": [
+        1.0015748031496063,
+        0,
+        0,
+        1.0015748031496063,
+        11.245986403950042,
+        -1.565354330708658
+      ]
     },
     "": {
-      "file": "reference/pony-1893-p442.png",
+      "file": "reference/marder-luse-1890-hathi-070.png",
       "box": [
-        216,
-        275,
-        617,
-        350
+        340,
+        1662,
+        969,
+        1786
       ],
+      "threshold": 145,
       "rotation": 0,
       "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1375,
+      "blur": 0.2,
+      "component_min_area": 4,
+      "alphamax": 0.91,
+      "tolerance": 0.23,
+      "fill_holes": 0,
+      "advance_width": 1455,
+      "height": 227,
+      "y_min": 322,
       "bearings": [
-        40,
+        43.274036897449626,
         40
       ],
-      "blur": 0.42,
-      "threshold": 157,
-      "frame_threshold": 206,
-      "component_min_area": 3,
-      "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.29,
+      "notes": "The new image preserves the diagonal lines in the bottom, the hollow front edge and the bevel on the far end.",
+      "frame_threshold": 194,
       "multitone": {
         "thresholds": {
-          "primary": 61,
-          "secondary": 150,
-          "tertiary": 206
+          "primary": 84,
+          "secondary": 149,
+          "tertiary": 194
         },
         "separation": "native-mask-bands"
       },
-      "notes": "Registered whole catalogue engraving with historical shadows and proportions."
+      "monochrome_adaptive_threshold": {
+        "radius": 4,
+        "minimum": 85,
+        "maximum": 197,
+        "offset": 5
+      },
+      "post_trace_transform": [
+        1.0,
+        0,
+        0,
+        1.0,
+        69.1370184487248,
+        0.0
+      ]
     },
     "": {
       "file": "reference/pony-1893-p442.png",
@@ -955,39 +981,59 @@
       "notes": "Registered whole catalogue engraving with historical shadows and proportions."
     },
     "": {
-      "file": "reference/pony-1893-p448.jpg",
+      "file": "reference/marder-luse-1890-hathi-078.png",
       "box": [
-        194,
-        210,
-        661,
-        559
+        136,
+        1157,
+        882,
+        1849
       ],
+      "threshold": 145,
       "rotation": 0,
-      "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1375,
-      "bearings": [
-        40,
-        40
+      "erase": [
+        [
+          713,
+          409,
+          746,
+          691
+        ]
       ],
-      "blur": 0.42,
-      "threshold": 144,
-      "frame_threshold": 206,
-      "component_min_area": 3,
+      "blur": 0.31,
+      "component_min_area": 6,
+      "alphamax": 0.91,
+      "tolerance": 0.23,
       "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.39,
+      "advance_width": 1160,
+      "height": 823.3938769133981,
+      "y_min": 26,
+      "bearings": [
+        42,
+        42
+      ],
+      "notes": "The numbers on the rollers, suspended disk and bracket coincide. The Chicago impression continues down the side rails and across the shaded panel beneath the disk where the Pony impression ends abruptly.",
+      "frame_threshold": 185,
       "multitone": {
         "thresholds": {
-          "primary": 61,
-          "secondary": 150,
-          "tertiary": 206
+          "primary": 65,
+          "secondary": 129,
+          "tertiary": 185
         },
         "separation": "native-mask-bands"
       },
-      "notes": "Registered whole catalogue engraving with historical shadows and proportions."
+      "monochrome_adaptive_threshold": {
+        "radius": 5.6,
+        "minimum": 66,
+        "maximum": 180,
+        "offset": 9
+      },
+      "post_trace_transform": [
+        1.0010867804418213,
+        0,
+        0,
+        1.0010867804418213,
+        93.09641716260916,
+        -1.0293430719291337
+      ]
     },
     "": {
       "file": "reference/pony-1893-p448.jpg",
@@ -1068,39 +1114,52 @@
       "center": true
     },
     "": {
-      "file": "reference/pony-1893-p448.jpg",
+      "file": "reference/marder-luse-1890-hathi-081.png",
       "box": [
-        233,
-        1106,
-        634,
-        1300
+        321,
+        1309,
+        922,
+        1607
       ],
-      "rotation": 0,
+      "threshold": 145,
+      "rotation": 180,
       "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1375,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.42,
-      "threshold": 157,
-      "frame_threshold": 206,
+      "blur": 0.2,
       "component_min_area": 3,
+      "alphamax": 0.91,
+      "tolerance": 0.23,
       "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.29,
+      "advance_width": 1455,
+      "height": 676.680199886084,
+      "y_min": 98.7340136762891,
+      "bearings": [
+        42.0,
+        41.92247214330882
+      ],
+      "notes": "Both impressions have the loop handle and three rivets. The Chicago scan separates the engraved lines on the wide blade and on the inside edge of the loop. Turn the cut half a revolution to follow the earlier orientation.",
+      "frame_threshold": 199,
       "multitone": {
         "thresholds": {
-          "primary": 90,
-          "secondary": 150,
-          "tertiary": 206
+          "primary": 73,
+          "secondary": 143,
+          "tertiary": 199
         },
         "separation": "native-mask-bands"
       },
-      "notes": "Registered whole catalogue engraving with historical shadows and proportions."
+      "monochrome_adaptive_threshold": {
+        "radius": 4.5,
+        "minimum": 75,
+        "maximum": 213,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        0.9881899573688706,
+        0.010521169937250933,
+        -0.010521169937250933,
+        0.9881899573688706,
+        2.7270047410946745,
+        2.63361455416873
+      ]
     },
     "": {
       "file": "reference/palmer-rey-1887-n0315.jp2",
@@ -1164,39 +1223,52 @@
       ]
     },
     "": {
-      "file": "reference/pony-1893-p449.jpg",
+      "file": "reference/marder-luse-1890-hathi-086.png",
       "box": [
-        63,
-        921,
-        353,
-        1355
+        154,
+        1207,
+        569,
+        1887
       ],
+      "threshold": 145,
       "rotation": 0,
       "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1375,
+      "blur": 0.23,
+      "component_min_area": 4,
+      "alphamax": 0.91,
+      "tolerance": 0.23,
+      "fill_holes": 0,
+      "advance_width": 592,
+      "height": 823.432008813501,
+      "y_min": 25.822825182438027,
       "bearings": [
         40,
-        40
+        42
       ],
-      "blur": 0.42,
-      "threshold": 157,
-      "frame_threshold": 206,
-      "component_min_area": 3,
-      "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.39,
+      "notes": "The same inclined double rack. The larger Chicago impression retains the circular holes up the central strip and separates the feet from the ground line.",
+      "frame_threshold": 188,
       "multitone": {
         "thresholds": {
-          "primary": 69,
-          "secondary": 150,
-          "tertiary": 206
+          "primary": 73,
+          "secondary": 135,
+          "tertiary": 188
         },
         "separation": "native-mask-bands"
       },
-      "notes": "Registered whole catalogue engraving with historical shadows and proportions."
+      "monochrome_adaptive_threshold": {
+        "radius": 4.4,
+        "minimum": 84,
+        "maximum": 188,
+        "offset": 5
+      },
+      "post_trace_transform": [
+        1.0005249195789807,
+        0,
+        0,
+        1.0005249195789807,
+        5.671646393147341,
+        -0.19082272661552224
+      ]
     },
     "": {
       "file": "reference/pony-1893-p450.jpg",
@@ -1234,39 +1306,52 @@
       "notes": "Registered whole catalogue engraving with historical shadows and proportions."
     },
     "": {
-      "file": "reference/pony-1893-p450.jpg",
+      "file": "reference/marder-luse-1890-hathi-085.png",
       "box": [
-        434,
-        814,
-        716,
-        1099
+        75,
+        1343,
+        532,
+        1798
       ],
+      "threshold": 145,
       "rotation": 0,
       "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1375,
+      "blur": 0.27,
+      "component_min_area": 5,
+      "alphamax": 0.91,
+      "tolerance": 0.23,
+      "fill_holes": 0,
+      "advance_width": 889,
+      "height": 824,
+      "y_min": 27,
       "bearings": [
         40,
-        40
+        42.42071802419355
       ],
-      "blur": 0.42,
-      "threshold": 139,
-      "frame_threshold": 206,
-      "component_min_area": 3,
-      "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.29,
+      "notes": "Identical block, open wells and ground shadow. Chicago separates the small compartments at the top and the vertical grain down the right face.",
+      "frame_threshold": 180,
       "multitone": {
         "thresholds": {
           "primary": 66,
-          "secondary": 150,
-          "tertiary": 206
+          "secondary": 126,
+          "tertiary": 180
         },
         "separation": "native-mask-bands"
       },
-      "notes": "Registered whole catalogue engraving with historical shadows and proportions."
+      "monochrome_adaptive_threshold": {
+        "radius": 6,
+        "minimum": 70,
+        "maximum": 189,
+        "offset": 8
+      },
+      "post_trace_transform": [
+        0.9857369776667356,
+        0,
+        0,
+        0.9857369776667356,
+        1.0633893821639617,
+        6.538157407787764
+      ]
     },
     "": {
       "file": "reference/palmer-rey-1887-n0301.jp2",
@@ -1560,52 +1645,65 @@
       "notes": "Registered whole catalogue engraving with historical shadows and proportions."
     },
     "": {
-      "file": "reference/pony-1893-p453.png",
+      "file": "reference/marder-luse-1890-hathi-093.png",
       "box": [
-        94,
-        180,
-        474,
-        718
+        497,
+        194,
+        1097,
+        1032
       ],
+      "threshold": 145,
       "rotation": 0,
       "erase": [
         [
-          290,
-          111,
-          380,
-          538
+          0,
+          0,
+          8,
+          632
         ],
         [
-          369,
-          14,
-          380,
-          111
+          151,
+          835,
+          570,
+          838
         ]
       ],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1375,
+      "blur": 0.29,
+      "component_min_area": 4,
+      "alphamax": 0.91,
+      "tolerance": 0.23,
+      "fill_holes": 0,
+      "advance_width": 653,
+      "height": 824.6382592402293,
+      "y_min": 25.361740759770697,
       "bearings": [
-        40,
+        40.58578643762691,
         40
       ],
-      "blur": 0.42,
-      "threshold": 157,
-      "frame_threshold": 206,
-      "component_min_area": 3,
-      "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.29,
+      "notes": "The two front legs, chain and long top board coincide. The Chicago impression separates the chain links, the column and the braces beneath the table.",
+      "frame_threshold": 185,
       "multitone": {
         "thresholds": {
-          "primary": 61,
-          "secondary": 150,
-          "tertiary": 206
+          "primary": 72,
+          "secondary": 128,
+          "tertiary": 185
         },
         "separation": "native-mask-bands"
       },
-      "notes": "Registered whole catalogue engraving with historical shadows and proportions."
+      "monochrome_adaptive_threshold": {
+        "radius": 5,
+        "minimum": 68,
+        "maximum": 182,
+        "offset": 8
+      },
+      "post_trace_transform": [
+        0.9732217641998211,
+        0,
+        0,
+        0.9732217641998211,
+        1.08681575936248,
+        11.843942908292263
+      ]
     },
     "": {
       "file": "reference/pony-1893-p454.jpg",
@@ -1643,39 +1741,59 @@
       "notes": "Registered whole catalogue engraving with historical shadows and proportions."
     },
     "": {
-      "file": "reference/pony-1893-p454.jpg",
+      "file": "reference/marder-luse-1890-hathi-093.png",
       "box": [
-        120,
-        583,
-        516,
-        780
+        296,
+        1220,
+        913,
+        1532
       ],
+      "threshold": 145,
       "rotation": 0,
-      "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1375,
-      "bearings": [
-        40,
-        40
+      "erase": [
+        [
+          92,
+          308,
+          437,
+          312
+        ]
       ],
-      "blur": 0.42,
-      "threshold": 157,
-      "frame_threshold": 206,
-      "component_min_area": 3,
+      "blur": 0.29,
+      "component_min_area": 4,
+      "alphamax": 0.91,
+      "tolerance": 0.23,
       "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.29,
+      "advance_width": 1455,
+      "height": 674.821501264796,
+      "y_min": 98.216604411862,
+      "bearings": [
+        38.982813043456616,
+        42.94271033750647
+      ],
+      "notes": "Chicago shows the same hand guiding paper into a lever. The larger impression preserves the knuckles, the hinge at the nose and the lettering on the paper band.",
+      "frame_threshold": 186,
       "multitone": {
         "thresholds": {
-          "primary": 77,
-          "secondary": 150,
-          "tertiary": 206
+          "primary": 64,
+          "secondary": 120,
+          "tertiary": 186
         },
         "separation": "native-mask-bands"
       },
-      "notes": "Registered whole catalogue engraving with historical shadows and proportions."
+      "monochrome_adaptive_threshold": {
+        "radius": 5,
+        "minimum": 65,
+        "maximum": 186,
+        "offset": 8
+      },
+      "post_trace_transform": [
+        1.0037850829371757,
+        0,
+        0,
+        1.0037850829371757,
+        3.556443634985385,
+        -1.1581187989183945
+      ]
     },
     "": {
       "file": "reference/pony-1893-p454.jpg",
@@ -1827,39 +1945,52 @@
       "notes": "Registered whole catalogue engraving with historical shadows and proportions."
     },
     "": {
-      "file": "reference/pony-1893-p455.jpg",
+      "file": "reference/marder-luse-1890-hathi-098.png",
       "box": [
-        90,
-        1008,
-        681,
-        1098
+        190,
+        465,
+        1125,
+        576
       ],
+      "threshold": 145,
       "rotation": 0,
       "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1375,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.42,
-      "threshold": 157,
-      "frame_threshold": 206,
+      "blur": 0.22,
       "component_min_area": 3,
+      "alphamax": 0.91,
+      "tolerance": 0.23,
       "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.29,
+      "advance_width": 1455,
+      "height": 145,
+      "y_min": 365,
+      "bearings": [
+        41,
+        39
+      ],
+      "notes": "The twin clamp and strip with dotted top edge match. The Chicago impression separates the fasteners from the rail and keeps the grain below the slot.",
+      "frame_threshold": 189,
       "multitone": {
         "thresholds": {
-          "primary": 61,
-          "secondary": 150,
-          "tertiary": 206
+          "primary": 84,
+          "secondary": 139,
+          "tertiary": 189
         },
         "separation": "native-mask-bands"
       },
-      "notes": "Registered whole catalogue engraving with historical shadows and proportions."
+      "monochrome_adaptive_threshold": {
+        "radius": 4.1,
+        "minimum": 78,
+        "maximum": 182,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        1.0288239898170055,
+        0.004489119706114931,
+        -0.004489119706114931,
+        1.0288239898170055,
+        24.22434996915115,
+        -16.505688596502296
+      ]
     },
     "": {
       "file": "reference/pony-1893-p456.png",

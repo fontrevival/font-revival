@@ -4,7 +4,7 @@ Engraved composing equipment, pressroom tools, printing presses and bindery mach
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**207 icon(s) · Version 1.003 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**207 icon(s) · Version 1.004 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/BostonPrintingEquipment1889-Regular.otf) · [TTF](fonts/BostonPrintingEquipment1889-Regular.ttf) · [WOFF2](web/BostonPrintingEquipment1889-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -166,6 +166,14 @@ The fonts and editable font source data are available under your choice of the [
 - [The Seventeenth Book of Specimens from the Cincinnati Type Foundry, 1888. New York Public Library copy, HathiTrust page 34, Google PDF page 35, image 253, printed page xxviii.](https://hdl.handle.net/2027/nyp.33433006348324?urlappend=%3Bseq=34) — Original United States printing published in Cincinnati in 1888. The printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433006348324).
 - [The Seventeenth Book of Specimens from the Cincinnati Type Foundry, 1888. New York Public Library copy, HathiTrust page 34, Google PDF page 35, image 254, printed page xxviii.](https://hdl.handle.net/2027/nyp.33433006348324?urlappend=%3Bseq=34) — Original United States printing published in Cincinnati in 1888. The printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433006348324).
 - [The Seventeenth Book of Specimens from the Cincinnati Type Foundry, 1888. New York Public Library copy, HathiTrust page 37, Google PDF page 38, image 287, printed page xxxi.](https://hdl.handle.net/2027/nyp.33433006348324?urlappend=%3Bseq=37) — Original United States printing published in Cincinnati in 1888. The printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433006348324).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 52, printed page 46.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=52) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 54, printed page 48.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=54) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 56, printed page 50.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=56) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 100, printed page 94.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=100) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 109, printed page 103.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=109) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 123, printed page 117.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=123) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 151, printed page 145.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=151) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 157, printed page 151.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=157) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and
@@ -191,5 +199,5 @@ The densest engravings use default OpenType `ccmp` shaping to assemble registere
 
 Download every part and extract them into the same folder.
 
-- [ZIP part 1](downloads/boston-printing-equipment-1889-web.zip) — 85.2 MB
-- [ZIP part 2](downloads/boston-printing-equipment-1889-web-2.zip) — 35.3 MB
+- [ZIP part 1](downloads/boston-printing-equipment-1889-web.zip) — 86.6 MB
+- [ZIP part 2](downloads/boston-printing-equipment-1889-web-2.zip) — 36.1 MB

@@ -4,7 +4,7 @@
   "kind": "icons",
   "name": "Ryan Composing Tools 1894",
   "style": "Regular",
-  "version": "1.000",
+  "version": "1.001",
   "postscript_name": "RyanComposingTools1894-Regular",
   "year": 1894,
   "designer": "Historical engraver or manufacturer where identified",
@@ -222,6 +222,40 @@
         2398,
         3976
       ]
+    },
+    {
+      "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 53, printed page 47.",
+      "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=53",
+      "file": "reference/marder-luse-1890-hathi-053.png",
+      "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+      "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+      "sha256": "61fb8e23a450cd34f93b7c9f0714ba379fc40d1e65b9ca7c8b8d6b0713e05dca",
+      "pixels": [
+        1216,
+        2046
+      ],
+      "pdf_page": 53,
+      "hathi_page": 53,
+      "image_object": 736,
+      "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+      "printed_page": 47
+    },
+    {
+      "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 100, printed page 94.",
+      "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=100",
+      "file": "reference/marder-luse-1890-hathi-100.png",
+      "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+      "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+      "sha256": "0046feadfdedbf9c68c820426dcf60c74c51b58e698e32407467edee6a21f708",
+      "pixels": [
+        1251,
+        2046
+      ],
+      "pdf_page": 100,
+      "hathi_page": 100,
+      "image_object": 1394,
+      "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+      "printed_page": 94
     }
   ],
   "icons": [
@@ -684,11 +718,11 @@
       "id": "ryan-1894-p391-kennedys-hand-paster",
       "name": "Kennedy’s Hand Paster",
       "specimen_number": "p. 391",
-      "source_label": "Kennedy’s Hand Paster",
-      "source_index": 2,
-      "printed_page": null,
-      "pdf_page": null,
-      "source_location": "Printed p. 391, Internet Archive leaf 297",
+      "source_label": "Kennedy’s hand paster",
+      "source_index": 14,
+      "printed_page": 94,
+      "pdf_page": 100,
+      "source_location": "University of Michigan copy, HathiTrust page 100, printed page 94, Kennedy’s hand paster",
       "tags": [
         "printing",
         "printing-equipment",
@@ -713,7 +747,14 @@
           "role": "tertiary",
           "opacity": 0.25
         }
-      ]
+      ],
+      "catalogue_location": {
+        "source_index": 2,
+        "printed_page": null,
+        "pdf_page": null,
+        "source_label": "Kennedy’s Hand Paster",
+        "source_location": "Printed p. 391, Internet Archive leaf 297"
+      }
     },
     {
       "id": "ryan-1894-p391-shoot-board-and-plane",
@@ -824,11 +865,11 @@
       "id": "ryan-1894-p392-steel-composing-rule",
       "name": "Steel Composing Rule",
       "specimen_number": "p. 392",
-      "source_label": "Steel Composing Rule",
-      "source_index": 3,
-      "printed_page": null,
-      "pdf_page": null,
-      "source_location": "Printed p. 392, Internet Archive leaf 298",
+      "source_label": "Composing rule",
+      "source_index": 13,
+      "printed_page": 47,
+      "pdf_page": 53,
+      "source_location": "University of Michigan copy, HathiTrust page 53, printed page 47, Composing rule",
       "tags": [
         "printing",
         "printing-equipment",
@@ -853,7 +894,14 @@
           "role": "tertiary",
           "opacity": 0.25
         }
-      ]
+      ],
+      "catalogue_location": {
+        "source_index": 3,
+        "printed_page": null,
+        "pdf_page": null,
+        "source_label": "Steel Composing Rule",
+        "source_location": "Printed p. 392, Internet Archive leaf 298"
+      }
     },
     {
       "id": "ryan-1894-p392-steel-make-up-rule",
@@ -1929,5 +1977,6 @@
     ],
     "notes": "Exact archive leaves, crop coordinates and comparison decisions accompany the engravings."
   },
-  "otf_uses_truetype_approximations": true
+  "otf_uses_truetype_approximations": true,
+  "proof_size_gap": 13
 }

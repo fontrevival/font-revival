@@ -92,154 +92,148 @@
       }
     },
     "": {
-      "file": "reference/marder-luse-1889-nypl-013-108.png",
+      "file": "reference/marder-luse-1890-hathi-029.png",
       "box": [
-        0,
-        0,
-        532,
-        376
+        186,
+        1474,
+        718,
+        1851
       ],
+      "threshold": 145,
       "rotation": 0,
       "erase": [],
-      "threshold": 145,
-      "blur": 0.22,
+      "blur": 0.19,
       "component_min_area": 3,
+      "alphamax": 0.91,
+      "tolerance": 0.23,
       "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.25,
-      "height": 820,
-      "y_min": 40,
-      "center_vertical": true,
-      "max_ink_dimension": 1340,
+      "advance_width": 1243,
+      "height": 815.8125,
+      "y_min": 40.984375,
       "bearings": [
-        40,
-        40
+        41.42056682847915,
+        37.09375
       ],
+      "notes": "The 1890 case has distinct diagonal partitions at the back and fine edges between the narrow central boxes. The upper row is partly filled in 1889.",
+      "frame_threshold": 176,
+      "multitone": {
+        "thresholds": {
+          "primary": 56,
+          "secondary": 98,
+          "tertiary": 176
+        },
+        "separation": "native-mask-bands"
+      },
       "monochrome_adaptive_threshold": {
         "radius": 4.2,
-        "minimum": 82,
-        "maximum": 189,
-        "offset": 5
-      },
-      "frame_threshold": 174,
-      "multitone": {
-        "thresholds": {
-          "primary": 51,
-          "secondary": 95,
-          "tertiary": 174
-        },
-        "separation": "native-mask-bands"
+        "minimum": 65,
+        "maximum": 183,
+        "offset": 6
       },
       "post_trace_transform": [
-        1,
-        -0.007330514,
-        -0.005236036,
-        1,
-        2.356216023,
-        4.559899394
-      ],
-      "notes": "Remove the small shear using the median inclinations of the horizontal and vertical case rules recorded in the inventory."
+        0.9952360935421741,
+        0.0059059195596729,
+        -0.0059059195596729,
+        0.9952360935421741,
+        5.073706299091668,
+        -3.1333517398638833
+      ]
     },
     "": {
-      "file": "reference/marder-luse-1889-hathi-012.png",
+      "file": "reference/marder-luse-1890-hathi-029.png",
       "box": [
-        2058,
-        2336,
-        2188,
-        2727
+        834,
+        1471,
+        949,
+        1852
       ],
+      "threshold": 145,
       "rotation": 0,
       "erase": [],
-      "threshold": 145,
-      "blur": 0.28,
-      "component_min_area": 4,
+      "blur": 0.19,
+      "component_min_area": 3,
+      "alphamax": 0.91,
+      "tolerance": 0.23,
       "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.25,
-      "height": 820,
-      "y_min": 40,
-      "center_vertical": true,
-      "max_ink_dimension": 1340,
+      "advance_width": 312,
+      "height": 818.7193402162421,
+      "y_min": 40.12440978375784,
       "bearings": [
-        40,
-        40
+        40.40625,
+        39.75811880817787
       ],
-      "monochrome_adaptive_threshold": {
-        "radius": 4.8,
-        "minimum": 105,
-        "maximum": 180,
-        "offset": 7
-      },
-      "frame_threshold": 173,
+      "notes": "The new impression separates the diagonal hatch lines on the left panel and in the ten compartments of the drawer.",
+      "frame_threshold": 167,
       "multitone": {
         "thresholds": {
-          "primary": 46,
-          "secondary": 95,
-          "tertiary": 173
+          "primary": 47,
+          "secondary": 105,
+          "tertiary": 167
         },
         "separation": "native-mask-bands"
       },
+      "monochrome_adaptive_threshold": {
+        "radius": 4,
+        "minimum": 53,
+        "maximum": 179,
+        "offset": 6
+      },
       "post_trace_transform": [
-        0.999975631,
-        0.00698126,
-        -0.00698126,
-        0.999975631,
-        3.145388921,
-        -1.083890607
+        0.998625084920222,
+        0.0026144004442456995,
+        -0.0026144004442456995,
+        0.998625084920222,
+        2.5836820397032056,
+        0.7097908894139096
       ]
     },
     "": {
-      "file": "reference/marder-luse-1889-nypl-016-143.png",
+      "file": "reference/marder-luse-1890-hathi-142.png",
       "box": [
-        0,
-        0,
-        700,
-        564
-      ],
-      "rotation": 0,
-      "erase": [
-        [
-          18,
-          402,
-          27,
-          412
-        ],
-        [
-          151,
-          79,
-          161,
-          88
-        ]
+        305,
+        1123,
+        1008,
+        1690
       ],
       "threshold": 145,
-      "blur": 0.28,
-      "component_min_area": 5,
+      "rotation": 0,
+      "erase": [],
+      "blur": 0.27,
+      "component_min_area": 4,
+      "alphamax": 0.91,
+      "tolerance": 0.23,
       "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.25,
-      "height": 820,
+      "advance_width": 1099,
+      "height": 818.6568542494924,
       "y_min": 40,
-      "center_vertical": true,
-      "max_ink_dimension": 1340,
       "bearings": [
         40,
-        40
+        39.87210941031276
       ],
-      "monochrome_adaptive_threshold": {
-        "radius": 5,
-        "minimum": 87,
-        "maximum": 202,
-        "offset": 8
-      },
-      "frame_threshold": 202,
+      "notes": "Same roller on the open drop front and the same lower shelf. The 1890 Chicago impression separates the ends of the hand roller, the mesh of the frame and the fine parallel floor lines.",
+      "frame_threshold": 195,
       "multitone": {
         "thresholds": {
           "primary": 78,
-          "secondary": 146,
-          "tertiary": 202
+          "secondary": 143,
+          "tertiary": 195
         },
         "separation": "native-mask-bands"
-      }
+      },
+      "monochrome_adaptive_threshold": {
+        "radius": 5.1,
+        "minimum": 78,
+        "maximum": 201,
+        "offset": 7
+      },
+      "post_trace_transform": [
+        0.9987799772614412,
+        0,
+        0,
+        0.9987799772614412,
+        1.2337377783123884,
+        1.0475808868037575
+      ]
     }
   }
 }

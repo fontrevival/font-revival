@@ -650,39 +650,52 @@
       "notes": "Registered whole catalogue engraving with historical shadows and proportions."
     },
     "": {
-      "file": "reference/pony-1893-p411.jpg",
+      "file": "reference/marder-luse-1890-hathi-091.png",
       "box": [
-        200,
-        938,
-        567,
-        1073
+        281,
+        952,
+        852,
+        1165
       ],
+      "threshold": 145,
       "rotation": 0,
       "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1375,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.42,
-      "threshold": 157,
-      "frame_threshold": 206,
-      "component_min_area": 3,
+      "blur": 0.23,
+      "component_min_area": 4,
+      "alphamax": 0.91,
+      "tolerance": 0.23,
       "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.29,
+      "advance_width": 1455,
+      "height": 494.6738660403371,
+      "y_min": 191,
+      "bearings": [
+        41.40776917384188,
+        39.607695154586736
+      ],
+      "notes": "The recessed grip and arched wood back agree. The larger Chicago impression keeps the wood grain, the thin lower lip of the recess and the separate tufts.",
+      "frame_threshold": 192,
       "multitone": {
         "thresholds": {
-          "primary": 61,
-          "secondary": 150,
-          "tertiary": 206
+          "primary": 78,
+          "secondary": 128,
+          "tertiary": 192
         },
         "separation": "native-mask-bands"
       },
-      "notes": "Registered whole catalogue engraving with historical shadows and proportions."
+      "monochrome_adaptive_threshold": {
+        "radius": 4.6,
+        "minimum": 78,
+        "maximum": 192,
+        "offset": 5
+      },
+      "post_trace_transform": [
+        0.9985292197535811,
+        0,
+        0,
+        0.9985292197535811,
+        2.9568266917046913,
+        1.2794482468195838
+      ]
     },
     "": {
       "file": "reference/pony-1893-p411.jpg",
@@ -921,39 +934,52 @@
       "notes": "Registered whole catalogue engraving with historical shadows and proportions."
     },
     "": {
-      "file": "reference/pony-1893-p416.jpg",
+      "file": "reference/marder-luse-1890-hathi-032.png",
       "box": [
-        198,
-        934,
-        381,
-        1054
+        289,
+        1215,
+        568,
+        1399
       ],
+      "threshold": 145,
       "rotation": 0,
       "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1375,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.42,
-      "threshold": 157,
-      "frame_threshold": 206,
+      "blur": 0.21,
       "component_min_area": 3,
+      "alphamax": 0.91,
+      "tolerance": 0.23,
       "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.29,
+      "advance_width": 1324,
+      "height": 809.6382592402293,
+      "y_min": 32.3617407597707,
+      "bearings": [
+        41.618557636963885,
+        44.979233188435046
+      ],
+      "notes": "The half case for the binder’s cabinet has seven rows of seven boxes. The continuous ribs, shaded compartments and central pull are clearer here.",
+      "frame_threshold": 194,
       "multitone": {
         "thresholds": {
-          "primary": 61,
-          "secondary": 150,
-          "tertiary": 206
+          "primary": 70,
+          "secondary": 138,
+          "tertiary": 194
         },
         "separation": "native-mask-bands"
       },
-      "notes": "Registered whole catalogue engraving with historical shadows and proportions."
+      "monochrome_adaptive_threshold": {
+        "radius": 4.1,
+        "minimum": 81,
+        "maximum": 185,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        0.9867453673574396,
+        0,
+        0,
+        0.9867453673574396,
+        -1.7982385267633845,
+        4.389755080439386
+      ]
     },
     "": {
       "box": [
@@ -1062,39 +1088,59 @@
       "notes": "Registered whole catalogue engraving with historical shadows and proportions."
     },
     "": {
-      "file": "reference/pony-1893-p418.jpg",
+      "file": "reference/marder-luse-1890-hathi-037.png",
       "box": [
-        303,
-        164,
-        717,
-        637
+        432,
+        1208,
+        1097,
+        1934
       ],
+      "threshold": 145,
       "rotation": 0,
-      "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1375,
-      "bearings": [
-        40,
-        40
+      "erase": [
+        [
+          0,
+          5,
+          25,
+          55
+        ]
       ],
-      "blur": 0.42,
-      "threshold": 157,
-      "frame_threshold": 206,
-      "component_min_area": 3,
+      "blur": 0.32,
+      "component_min_area": 5,
+      "alphamax": 0.91,
+      "tolerance": 0.23,
       "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.29,
+      "advance_width": 816,
+      "height": 823.3480762113534,
+      "y_min": 26.25,
+      "bearings": [
+        41.58578643762691,
+        42.61464675687273
+      ],
+      "notes": "The open left door, pigeonholes and six closed drawers recur. The larger view shows the grained side panel, latch and small blocks in the open drawer.",
+      "frame_threshold": 177,
       "multitone": {
         "thresholds": {
-          "primary": 61,
-          "secondary": 150,
-          "tertiary": 206
+          "primary": 55,
+          "secondary": 117,
+          "tertiary": 177
         },
         "separation": "native-mask-bands"
       },
-      "notes": "Registered whole catalogue engraving with historical shadows and proportions."
+      "monochrome_adaptive_threshold": {
+        "radius": 5.4,
+        "minimum": 61,
+        "maximum": 184,
+        "offset": 8
+      },
+      "post_trace_transform": [
+        0.9712415029842499,
+        0,
+        0,
+        0.9712415029842499,
+        0.7936433122883955,
+        12.683324660756455
+      ]
     },
     "": {
       "box": [
@@ -1181,39 +1227,59 @@
       ]
     },
     "": {
-      "file": "reference/pony-1893-p419.jpg",
+      "file": "reference/marder-luse-1890-hathi-036.png",
       "box": [
-        96,
-        955,
-        674,
-        1178
+        211,
+        1513,
+        1119,
+        1857
       ],
+      "threshold": 145,
       "rotation": 0,
-      "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1375,
+      "erase": [
+        [
+          0,
+          270,
+          129,
+          343
+        ]
+      ],
+      "blur": 0.21,
+      "component_min_area": 3,
+      "alphamax": 0.91,
+      "tolerance": 0.23,
+      "fill_holes": 0,
+      "advance_width": 1455,
+      "height": 527.9271363322492,
+      "y_min": 174,
       "bearings": [
         40,
-        40
+        41
       ],
-      "blur": 0.42,
-      "threshold": 149,
-      "frame_threshold": 206,
-      "component_min_area": 3,
-      "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.29,
+      "notes": "The Chicago impression shows the imprint between two drawer pulls and the teeth in the movable case partitions.",
+      "frame_threshold": 198,
       "multitone": {
         "thresholds": {
-          "primary": 80,
-          "secondary": 150,
-          "tertiary": 206
+          "primary": 74,
+          "secondary": 144,
+          "tertiary": 198
         },
         "separation": "native-mask-bands"
       },
-      "notes": "Registered whole catalogue engraving with historical shadows and proportions."
+      "monochrome_adaptive_threshold": {
+        "radius": 4.2,
+        "minimum": 79,
+        "maximum": 205,
+        "offset": 5
+      },
+      "post_trace_transform": [
+        0.9739650103531811,
+        -0.026184605697520333,
+        0.026184605697520333,
+        0.9739650103531811,
+        -15.475170075564506,
+        27.37271346716392
+      ]
     },
     "": {
       "file": "reference/pony-1893-p429.jpg",
