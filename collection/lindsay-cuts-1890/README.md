@@ -4,7 +4,7 @@ Numbered newspaper cuts from the Lindsay Type Foundry’s 1890 specimen.
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**66 icon(s) · Version 1.004 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**66 icon(s) · Version 1.005 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/LindsayCuts1890-Regular.otf) · [TTF](fonts/LindsayCuts1890-Regular.ttf) · [WOFF2](web/LindsayCuts1890-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 

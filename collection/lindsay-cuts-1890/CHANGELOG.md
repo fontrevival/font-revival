@@ -1,5 +1,9 @@
 # Changes
 
+## 1.005
+
+- Identify the top hat, bonnet, drawknife, cannon, fur muff, travelling trunk and soldier on the newspaper plate.
+
 ## 1.004
 
 - Separate the fingers and seams of the gloves, the brim and ribbons of the hat, the spokes of the handcart and the fine strokes on the furniture and tools.

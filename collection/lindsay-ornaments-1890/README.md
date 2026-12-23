@@ -4,7 +4,7 @@ Border sorts, a weather signal, ornamental corners and a blind-stamped ivy corne
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**30 icon(s) · Version 1.002 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**32 icon(s) · Version 1.003 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/LindsayOrnaments1890-Regular.otf) · [TTF](fonts/LindsayOrnaments1890-Regular.ttf) · [WOFF2](web/LindsayOrnaments1890-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -100,9 +100,9 @@ The fonts and editable font source data are available under your choice of the [
 
 **Designer:** Lindsay Type Foundry
 
-**Observed:** 29 independent designs from unnumbered PDF pp. 201, 203 and 205. The impression inventory links earlier Boston witnesses and preserves two remaining gaps. The cloth covers repeat the same foliate die in eight corner positions.
+**Observed:** Thirty-one independent designs from unnumbered PDF pages 201, 203 and 205, and a foliate die repeated at the corners of both boards. Nonpareil Border No. 2 appears as two loose sorts and as a complete frame.
 
-**Interpreted or new:** Small ink voids in the blue weather signal are cleared. The border components use individually proofed thresholds to preserve curled stems, rings and open areas.
+**Interpreted or new:** Small ink voids in the blue weather signal are cleared. The border components use individually proofed thresholds to preserve curled stems, rings and open areas. The repeat and corner of Nonpareil No. 2 use measured petal centres and rail curves. Their fine tips and joins are regularised interpretations of the surviving ink. The relief of the ribbon, fine branch lines, arch and flower shading are redrawn from the isolated pieces and their repeats. Paired curves and the intervals of short shade marks are regularised.
 
 - [Lindsay Type Foundry specimen (1890), Border Ornaments No. 1 and Signal Service Signs, unnumbered PDF p. 201](https://archive.org/details/specimenofprinti00lind/page/n201/mode/1up) — 1890 United States publication, public domain by age. Original native Library of Congress scan in the Internet Archive. [Rights basis](https://archive.org/metadata/specimenofprinti00lind).
 - [Lindsay Type Foundry specimen (1890), Agate, Nonpareil, Long Primer and Pica borders, unnumbered PDF p. 203](https://archive.org/details/specimenofprinti00lind/page/n203/mode/1up) — 1890 United States publication, public domain by age. Original native Library of Congress scan in the Internet Archive. [Rights basis](https://archive.org/metadata/specimenofprinti00lind).

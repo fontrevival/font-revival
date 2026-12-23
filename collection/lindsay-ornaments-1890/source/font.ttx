@@ -35,19 +35,21 @@
     <GlyphID id="29" name="uniE01B"/>
     <GlyphID id="30" name="uniE01C"/>
     <GlyphID id="31" name="uniE01D"/>
+    <GlyphID id="32" name="uniE01E"/>
+    <GlyphID id="33" name="uniE01F"/>
   </GlyphOrder>
 
   <head>
     <!-- Most of this table will be recalculated by the compiler -->
     <tableVersion value="1.0"/>
-    <fontRevision value="1.001"/>
-    <checkSumAdjustment value="0xeba78efe"/>
+    <fontRevision value="1.003"/>
+    <checkSumAdjustment value="0xc6cec2d5"/>
     <magicNumber value="0x5f0f3cf5"/>
     <flags value="00000000 00000011"/>
     <unitsPerEm value="2048"/>
     <created value="Thu Jan  1 00:00:00 2026"/>
     <modified value="Thu Jan  1 00:00:00 2026"/>
-    <xMin value="60"/>
+    <xMin value="14"/>
     <yMin value="-1"/>
     <xMax value="1865"/>
     <yMax value="1801"/>
@@ -64,7 +66,7 @@
     <descent value="-228"/>
     <lineGap value="0"/>
     <advanceWidthMax value="1928"/>
-    <minLeftSideBearing value="60"/>
+    <minLeftSideBearing value="15"/>
     <minRightSideBearing value="60"/>
     <xMaxExtent value="1866"/>
     <caretSlopeRise value="1"/>
@@ -75,12 +77,12 @@
     <reserved2 value="0"/>
     <reserved3 value="0"/>
     <metricDataFormat value="0"/>
-    <numberOfHMetrics value="32"/>
+    <numberOfHMetrics value="33"/>
   </hhea>
 
   <maxp>
     <tableVersion value="0x5000"/>
-    <numGlyphs value="32"/>
+    <numGlyphs value="34"/>
   </maxp>
 
   <OS_2>
@@ -121,7 +123,7 @@
     <achVendID value="????"/>
     <fsSelection value="00000000 00000000"/>
     <usFirstCharIndex value="32"/>
-    <usLastCharIndex value="57373"/>
+    <usLastCharIndex value="57375"/>
     <sTypoAscender value="1820"/>
     <sTypoDescender value="-228"/>
     <sTypoLineGap value="0"/>
@@ -147,13 +149,13 @@
       Regular
     </namerecord>
     <namerecord nameID="3" platformID="3" platEncID="1" langID="0x409">
-      LindsayOrnaments1890-Regular;1.001
+      LindsayOrnaments1890-Regular;1.003
     </namerecord>
     <namerecord nameID="4" platformID="3" platEncID="1" langID="0x409">
       Lindsay Ornaments 1890 Regular
     </namerecord>
     <namerecord nameID="5" platformID="3" platEncID="1" langID="0x409">
-      Version 1.001
+      Version 1.003
     </namerecord>
     <namerecord nameID="6" platformID="3" platEncID="1" langID="0x409">
       LindsayOrnaments1890-Regular
@@ -367,6 +369,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       <map code="0xe01b" name="uniE01B"/><!-- ???? -->
       <map code="0xe01c" name="uniE01C"/><!-- ???? -->
       <map code="0xe01d" name="uniE01D"/><!-- ???? -->
+      <map code="0xe01e" name="uniE01E"/><!-- ???? -->
+      <map code="0xe01f" name="uniE01F"/><!-- ???? -->
     </cmap_format_4>
     <cmap_format_4 platformID="3" platEncID="1" language="0">
       <map code="0x20" name="space"/><!-- SPACE -->
@@ -400,6 +404,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       <map code="0xe01b" name="uniE01B"/><!-- ???? -->
       <map code="0xe01c" name="uniE01C"/><!-- ???? -->
       <map code="0xe01d" name="uniE01D"/><!-- ???? -->
+      <map code="0xe01e" name="uniE01E"/><!-- ???? -->
+      <map code="0xe01f" name="uniE01F"/><!-- ???? -->
     </cmap_format_4>
   </cmap>
 
@@ -419,7 +425,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <major value="1"/>
     <minor value="0"/>
     <CFFFont name="LindsayOrnaments1890-Regular">
-      <version value="1.001"/>
+      <version value="1.003"/>
       <Notice value="Copyright (c) 2026 Harold Lehmann. Historical design: Lindsay Type Foundry."/>
       <Copyright value="Copyright (c) 2026 Harold Lehmann"/>
       <FullName value="Lindsay Ornaments 1890 Regular"/>
@@ -432,7 +438,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       <PaintType value="0"/>
       <CharstringType value="2"/>
       <FontMatrix value="0.00048828125 0 0 0.00048828125 0 0"/>
-      <FontBBox value="60 -1 1865 1801"/>
+      <FontBBox value="14 -1 1865 1801"/>
       <StrokeWidth value="0"/>
       <!-- charset is dumped separately as the 'GlyphOrder' element -->
       <Encoding name="StandardEncoding"/>
@@ -1693,34 +1699,57 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
           7fe87894 1e78987f 47fb141a 0e
         </CharString>
         <CharString name="uniE01C" raw="1">
-          1c0788fa ac1c06f4 15747b89 7f9e60ad
-          40877161 b14cc42b 716f3a7b 5ca37fb2
-          af9f9ca3 93978508 ae76a5fb 18fb2c1a
-          fb24074e 97fb10a3 20fb01a5 fb0e1997
-          54fb7d97 fb1491fb 04967f95 197f978d
-          a19ba29e ad8b9374 957b916b 85747f5f
-          73897baf fb069962 898959a0 669d758b
-          7c7b086e 6da556ba 1ba9947d 6154bf48
-          b49793a9 ae891f89 caf79c91 05f78a8f
-          9b897d6c 68368f69 c04cb854 9d83d091
-          08da918d fb6b058d fb499168 a877a37b
-          9e8ba59b a79d91b2 90f74f08 91f771c7
-          7f05d37d eab79dc6 93a18bbc 85b0087d
-          ccf77c91 f77d918b f70afb7b 9dfb7c9d
-          97d697cc 859c53c1 195cbc70 9759854c
-          85898d85 e280f729 a6f750ad 969c93a3
-          819b76a2 698f8b97 ab08b099 54d45d1b
-          7a6d7b7a 761f6769 898b99d6 97c287a5
-          77976aa0 838b6976 0852fd56 159f799a
-          6e771a6c 23226b64 4eceb9f7 00f70ec2
-          da421ef7 ed8115c0 5a8f6460 4e634f50
-          8f46cc4a ca879bb7 c8b2c2dc 8dc65208
-          fb42fb9c 15977091 6b85817a 704a9169
-          ae73a389 9a99a9a9 c0c685a6 4e08fb6a
-          331581a0 77a77f1e c8708b75 54505a56
-          518758b8 68aa7fe0 a6b308a9 b6e89160
-          1af81e8d 1540d65b fb0f231b 4a6d9fc4
-          761f7db1 939eb2b7 caceb98f be58080e
+          1c07881c 04c51c06 f4155d75 876db15d
+          08af5d7d 6864b308 3dd8fb24 5a75fb04
+          087f5299 58a78b08 a08b8f92 99c70897
+          baba97b1 6808aa70 058ffb6f 058ffb85
+          88823eb0 08fb24d1 fb34fb2e c8fb2a08
+          a64e8488 fb6d9508 fb8c9884 8d66bc08
+          6db105a1 a2059998 a89aa290 08be9487
+          a3559c08 549c2c68 6c5a086a 568f56b3
+          5208b751 847e57b1 0840c141 6d923a08
+          8d63957c a97c08b0 7705b7aa 05b7a8a9
+          8d636d08 70768b29 a65a08ad 4ff70c76
+          c6b808a3 9d7d9d64 8b085a8b 65b99eb0
+          089eb2ae 90f79695 08f77a94 878c5c38
+          08664895 5ccd4808 cb49df7d cab608cf
+          b9947a81 fb410884 fb2d05f2 8b05f48b
+          058bf72d 058be191 d3928f08 928fb280
+          b27a08dd 69ab90d3 c608c3ba 9dcf76dd
+          0882b087 ac918f08 8f8fb68c be8908e4
+          87058bed 058bed05 fb0b8b05 4a8b568d
+          8b90088b 8f9aa49e a5089fa4 9aae8b9c
+          088bb05f db65ac08 62acfb09 965e6e08
+          78807781 878b0885 8b8be890 f7070893
+          f77e96af d28b08ad 8b95839e 5e08b42f
+          aeca6cf7 030877d6 fb17a63c 55085468
+          7ea1b8bc 08d9e24d d9205908 f7cbfd83
+          15ab80a4 749c6d08 b0407c6c fb102a08
+          5e6a0577 ac05809f 75a37a96 08799572
+          9d7b9708 6f9e05b8 d605c7eb b19ce268
+          08fc4e82 15b1809a 79a84d08 9f609968
+          8a8a084d 6a727579 6708745f 0569a405
+          77986e97 788b0831 8b6cf726 d6db08bb
+          bcaf91d8 7108f76b fb59158b 87888987
+          8b08878b 888d8b8f 088b8f8e 8d8f8b08
+          8f8b8e89 8b8708fb 0471158b 87898986
+          8b08878b 888d8b8f 088b8f8e 8e8f8b08
+          908b8d88 8b8708f7 587d158b 79878a77
+          9a087d94 7d95898d 08888d95 8d9b8b08
+          9f8b9683 8b7e08fb 747f158b 88898887
+          8b08868b 898e8b8e 088b8f8d 8e908b08
+          8f8b8d88 8b8708f7 4a571596 8092718b
+          75088b64 9484a5a4 08a6a385 6a6f6d08
+          6360fb18 898bb508 8b998497 838b0873
+          8ba0dba7 a008aba1 ca88a073 08cd8315
+          8780868f 8b9a088a 998f928f 86089087
+          8c808782 08f759fb 1d15ac64 7f345d5a
+          083a3622 9658ee08 7baa7eaa 8b92088b
+          9adcd79c 8b08918b 979c92a1 089ab005
+          cf6a05af 79b27295 8108fc8f b0159677
+          a76da17d 08b57005 6e490568 405b6352
+          8b083d8b 53b679d2 087bcea3 afe6bc08
+          ebbf878b a65d080e  
         </CharString>
         <CharString name="uniE01D" raw="1">
           1c06e0ff 0378b3f4 ff01f190 4c15ffff
@@ -2530,6 +2559,528 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
           fbabf4ff 00033f08 fffffc80 e6ff0003
           f8a1ffff fd55d8ff 0004b239 080e
         </CharString>
+        <CharString name="uniE01E" raw="1">
+          1c0708ff 027b237c ff046c21 9915ffff
+          e982cdff 001fbfd0 ffffdcb3 91ff0022
+          5a80ffff cfe455ff 0024f52f 08ffffe2
+          0828ff00 1705b2ff ffcd83c1 ff0022d3
+          3fffffb8 ff5bff00 2ea0cc08 ffffb8fe
+          c8ff002e a12cffff cb257cff 00243118
+          ffffdd4c 2fff0019 c10408ff ffe0386e
+          ff001795 b6ffffe3 2a07ff00 173fe9ff
+          ffe61ba0 ff0016ea 1b08ffff e6ee9aff
+          000709af ffffea12 ccff0011 74f1ffff
+          f7fe13ff 001c4a49 08fffffe 4d3eff00
+          01c8a9ff fffe5294 ff0001c7 86fffffe
+          57e9ff00 01c66308 fffffd79 0bff0002
+          b52dffff fe164bff 00031697 fffffeb3
+          8bff0003 780108ff fffeb38b ff000378
+          01ffffff 6a1dff00 0395d1ff 000020af
+          ff0003b3 a008ff00 0020afff 0003b3a0
+          ff0000d4 c2ff0003 894fff00 0188d4ff
+          00035efe 08ff0001 88d4ff00 035efeff
+          00021f00 ff0002f2 feff0002 b52bff00
+          0286fd08 ff0001be cdff0001 a105ff00
+          01ec2eff 000161ea ff000219 8fff0001
+          22d008ff 00008424 ff000047 7cff0000
+          8623ff00 00485bff 00008822 ff000049
+          3b08ff00 0f1946ff 001dca97 ff0024b5
+          2bff000e 1fc2ff00 21d813ff fffbf5a8
+          08ff004f 0e1dff00 1fe218ff 005d38e0
+          ff0019cc 9eff006b 63a3ff00 13b72508
+          ff008d20 e8ff0019 e8d8ff00 97196aff
+          000cf46c ff00a111 ed8b08ff 00a111ed
+          8bff0097 196affff f30b94ff 008d20e8
+          ffffe617 2808ff00 6b63a3ff ffec48db
+          ff005d38 e0ffffe6 3362ff00 4f0e1dff
+          ffe01de8 08ff0021 d817ff00 040a58ff
+          0024b528 fffff1e0 3eff000f 193fffff
+          e2356908 ff000088 2affffff b6c3ff00
+          008625ff ffffb7a5 ff000084 1fffffff
+          b88608ff 000341f9 fffffe3c d2ff0002
+          cbe7ffff fdae6cff 000255d6 fffffd20
+          0608ff00 0255d6ff fffd2006 ff0001b2
+          43fffffc c9a5ff00 010eb0ff fffc7343
+          08ff0001 0eb0ffff fc7343ff 00005682
+          fffffc62 0fffffff 9e55ffff fc50da08
+          ffffff9e 55fffffc 50daffff feed95ff
+          fffc8772 fffffe3c d6fffffc be0a08ff
+          fffedd2e fffffde6 71fffffe 9e16ffff
+          fe13d1ff fffe5efe fffffe41 3108ffff
+          fe57e1ff fffe3994 fffffe52 96fffffe
+          387affff fe4d4aff fffe375f 08fffff7
+          fe0dffff e3b5b4ff ffea12c9 ffffee8b
+          12ffffe6 ee9dffff f8f65408 ffffe61b
+          98ffffe9 15deffff e32a07ff ffe8c016
+          ffffe038 77ffffe8 6a4e08ff ffdd4c17
+          ffffe63e e9ffffcb 2593ffff dbcef6ff
+          ffb8ff0f ffffd15f 0308ffff b8ff0fff
+          ffd15f03 ffffcd83 aaffffdd 2cb4ffff
+          e20845ff ffe8fa64 08ffffcf e456ffff
+          db0ad1ff ffdcb391 ffffdda5 80ffffe9
+          82ccffff e0402f08 fffffddb ecfffffc
+          fa3fffff fd5cbcff fffd8091 fffffcdd
+          8bfffffe 06e308ff fffcdd8b fffffe06
+          e3fffffc 9b70ffff feb3a7ff fffc5955
+          ffffff60 6c08ffff fc5955ff ffff606c
+          fffffc5e 5fff0000 1956ffff fc6369ff
+          0000d241 08fffffc 6369ff00 00d241ff
+          fffcaed5 ff00017b 2afffffc fa40ff00
+          02241208 fffffcfa 40ff0002 2412ffff
+          fd8091ff 0002a343 fffffe06 e3ff0003
+          227408ff fffe06e3 ff000322 74fffffe
+          b3a7ff00 036490ff ffff606c ff0003a6
+          ac08ffff ff606cff 0003a6ac ff000019
+          56ff0003 a1a1ff00 00d241ff 00039c97
+          08ff0000 d241ff00 039c97ff 00017b2a
+          ff000351 2cff0002 2413ff00 0305c208
+          ff0019bc 78ff0024 555eff00 27264eff
+          00265b59 ff003490 24ff0028 615408ff
+          001f0f88 ff0017dc 8fff0033 9b9dff00
+          239f8fff 004827b2 ff002f62 8e08ff00
+          461c4dff 002e0ad7 ff0033fa 57ff0023
+          9481ff00 21d862ff 00191e2b 08ff000f
+          e410ff00 0bcb11ff 000f1934 ff000bae
+          dbff000e 4e58ff00 0b92a508 ffffeefc
+          bfff000b 55adffff f45f62ff 0012486a
+          8bff0018 fdb0088b ff001003 a2ff0003
+          92fcff00 0d70d7ff 000615d2 ff000af9
+          cf08ffff bd0862ff 0017e3e3 ffffb323
+          48ff0013 e8adffff a93e2eff 000fed76
+          08ffff76 34c5ff00 194c1fff ff6c4359
+          ff000ca6 0fffff62 51ed8b08 ffff6251
+          ed8bffff 6c4358ff fff359f1 ffff7634
+          c4ffffe6 b3e108ff ffa93e28 fffff012
+          8affffb3 2348ffff ec1754ff ffbd0868
+          ffffe81c 1f08ff00 0615cfff fff5062e
+          ff000392 fffffff2 8f298bff ffeffc5e
+          088bffff e70250ff fff45f62 ffffedb7
+          96ffffee fcbfffff f4aa5308 ff000e4e
+          58fffff4 6d5bff00 0f1934ff fff45125
+          ff000fe4 10fffff4 34ef08ff 0021d847
+          ffffe6e1 e8ff0033 fa57ffff dc6b80ff
+          00461c68 ffffd1f5 1808ff00 482792ff
+          ffd09d87 ff00339b 9dffffdc 6070ff00
+          1f0fa8ff ffe82359 08ff0034 9025ffff
+          d79eacff 0027264e ffffd9a4 a8ff0019
+          bc77ffff dbaaa308 ff000224 13fffffc
+          fa3eff00 017b2aff fffcaed4 ff0000d2
+          41fffffc 636908ff 0000d241 fffffc63
+          69ff0000 1956ffff fc5e5fff ffff606c
+          fffffc59 5408ffff ff606cff fffc5954
+          fffffeb3 a7fffffc 9b70ffff fe06e3ff
+          fffcdd8c 08fffffe 06e3ffff fcdd8cff
+          fffd8091 fffffd5c bdfffffc fa40ffff
+          fddbee08 fffffcfa 40fffffd dbeeffff
+          fcaed5ff fffe84d6 fffffc63 69ffffff
+          2dbf08ff fffc6369 ffffff2d bffffffc
+          5e5fffff ffe6aaff fffc5955 ff00009f
+          9408ffff fc5955ff 00009f94 fffffc9b
+          70ff0001 4c59ffff fcdd8bff 0001f91d
+          08fffffc dd8bff00 01f91dff fffd5cbc
+          ff00027f 6ffffffd dbecff00 0305c108
+          ff0211b9 07fffe2f bcce15ff 00167d33
+          ffffe040 30ff0023 4c6fffff dda580ff
+          00301bab ffffdb0a d108ff00 1df7d8ff
+          ffe8fa4e ff00327c 3fffffdd 2cc1ff00
+          4700a5ff ffd15f34 08ff0047 0138ffff
+          d15ed4ff 0034da84 ffffdbce e8ff0022
+          b3d1ffff e63efc08 ff001fc7 92ffffe8
+          6a4aff00 1cd5f9ff ffe8c017 ff0019e4
+          60ffffe9 15e508ff 00191166 fffff8f6
+          51ff0015 ed34ffff ee8b0fff 000801ed
+          ffffe3b5 b708ff00 01b2c2ff fffe3757
+          ff0001ad 6cfffffe 387aff00 01a817ff
+          fffe399d 08ff0002 86f5ffff fd4ad3ff
+          0001e9b5 fffffce9 69ff0001 4c75ffff
+          fc87ff08 ff00014c 75fffffc 87ffff00
+          0095e3ff fffc6a2f ffffffdf 51fffffc
+          4c6008ff ffffdf51 fffffc4c 60ffffff
+          2b3effff fc76b1ff fffe772c fffffca1
+          0208ffff fe772cff fffca102 fffffde1
+          00fffffd 0d02ffff fd4ad5ff fffd7903
+          08fffffe 4133ffff fe5efbff fffe13d2
+          fffffe9e 16fffffd e671ffff fedd3008
+          ffffff7b dcffffff b884ffff ff79ddff
+          ffffb7a5 ffffff77 deffffff b6c508ff
+          fff0e6ba ffffe235 69ffffdb 4ad5ffff
+          f1e03eff ffde27ed ff00040a 5808ffff
+          b0f1e3ff ffe01de8 ffffa2c7 20ffffe6
+          3362ffff 949c5dff ffec48db 08ffff72
+          df18ffff e61728ff ff68e696 fffff30b
+          94ffff5e ee138b08 ffff5eee 138bffff
+          68e696ff 000cf46c ffff72df 18ff0019
+          e8d808ff ff949c5d ff0013b7 25ffffa2
+          c720ff00 19cc9eff ffb0f1e3 ff001fe2
+          1808ffff de27e9ff fffbf5a8 ffffdb4a
+          d8ff000e 1fc2ffff f0e6c1ff 001dca97
+          08ffffff 77d6ff00 00493dff ffff79db
+          ff000048 5bffffff 7be1ff00 00477a08
+          fffffcbe 07ff0001 c32effff fd3419ff
+          00025194 fffffdaa 2aff0002 dffa08ff
+          fffdaa2a ff0002df fafffffe 4dbdff00
+          03365bff fffef150 ff00038c bd08ffff
+          fef150ff 00038cbd ffffffa9 7eff0003
+          9df1ff00 0061abff 0003af26 08ff0000
+          61abff00 03af26ff 0001126b ff000378
+          8eff0001 c32aff00 0341f608 ff000122
+          d2ff0002 198fff00 0161eaff 0001ec2f
+          ff0001a1 02ff0001 becf08ff 0001a81f
+          ff0001c6 6cff0001 ad6aff00 01c786ff
+          0001b2b6 ff0001c8 a108ff00 0801f3ff
+          001c4a4c ff0015ed 37ff0011 74eeff00
+          191163ff 000709ac 08ff0019 e468ff00
+          16ea22ff 001cd5f9 ff00173f eaff001f
+          c789ff00 1795b208 ff0022b3 e9ff0019
+          c117ff00 34da6dff 0024310a ff004700
+          f1ff002e a0fd08ff 004700f1 ff002ea0
+          fdff0032 7c56ff00 22d34cff 001df7bb
+          ff001705 9c08ff00 301baaff 0024f52f
+          ff00234c 6fff0022 5a80ff00 167d34ff
+          001fbfd1 08ff0002 2414ff00 0305c1ff
+          0002a344 ff00027f 6fff0003 2275ff00
+          01f91d08 ff000322 75ff0001 f91dff00
+          036490ff 00014c59 ff0003a6 abff0000
+          9f9408ff 0003a6ab ff00009f 94ff0003
+          a1a1ffff ffe6aaff 00039c97 ffffff2d
+          bf08ff00 039c97ff ffff2dbf ff000351
+          2cfffffe 84d6ff00 0305c0ff fffddbee
+          08ff0003 05c0ffff fddbeeff 00027f6f
+          fffffd5c bdff0001 f91dffff fcdd8c08
+          ff0001f9 1dfffffc dd8cff00 014c59ff
+          fffc9b70 ff00009f 94fffffc 595408ff
+          00009f94 fffffc59 54ffffff e6aaffff
+          fc5e5fff ffff2dbf fffffc63 6908ffff
+          ff2dbfff fffc6369 fffffe84 d6fffffc
+          aed4ffff fddbedff fffcfa3e 08ffffe6
+          4388ffff dbaaa2ff ffd8d9b2 ffffd9a4
+          a7ffffcb 6fdcffff d79eac08 ffffe0f0
+          78ffffe8 2371ffff cc6463ff ffdc6071
+          ffffb7d8 4effffd0 9d7208ff ffb9e3b3
+          ffffd1f5 29ffffcc 05a9ffff dc6b7fff
+          ffde279e ffffe6e1 d508ffff f01bf0ff
+          fff434ef fffff0e6 ccfffff4 5125ffff
+          f1b1a8ff fff46d5b 08ff0011 0341ffff
+          f4aa53ff 000ba09e ffffedb7 968bffff
+          e7025008 8bffffef fc5effff fc6d04ff
+          fff28f29 fffff9ea 2efffff5 063108ff
+          0042f79e ffffe81c 1dff004c dcb8ffff
+          ec1753ff 0056c1d2 fffff012 8a08ff00
+          89cb3bff ffe6b3e1 ff0093bc a7fffff3
+          59f1ff00 9dae138b 08ff009d ae138bff
+          0093bca8 ff000ca6 0fff0089 cb3cff00
+          194c1f08 ff0056c1 d8ff000f ed76ff00
+          4cdcb8ff 0013e8ac ff0042f7 98ff0017
+          e3e108ff fff9ea31 ff000af9 d2fffffc
+          6d01ff00 0d70d78b ff001003 a2088bff
+          0018fdb0 ff000ba0 9eff0012 486aff00
+          110341ff 000b55ad 08fffff1 b1a8ff00
+          0b92a5ff fff0e6cc ff000bae dbfffff0
+          1bf0ff00 0bcb1108 ffffde27 b9ff0019
+          1e18ffff cc05a9ff 00239480 ffffb9e3
+          98ff002e 0ae808ff ffb7d86e ff002f62
+          79ffffcc 6463ff00 239f90ff ffe0f058
+          ff0017dc a708ffff cb6fdbff 00286154
+          ffffd8d9 b2ff0026 5b58ffff e64389ff
+          0024555d 08fffffd dbedff00 0305c2ff
+          fffe84d6 ff000351 2cffffff 2dbfff00
+          039c9708 ffffff2d bfff0003 9c97ffff
+          ffe6aaff 0003a1a1 ff00009f 94ff0003
+          a6ac08ff 00009f94 ff0003a6 acff0001
+          4c59ff00 036490ff 0001f91d ff000322
+          7408ff00 01f91dff 00032274 ff00027f
+          6fff0002 a343ff00 0305c0ff 00022412
+          08ff0003 05c0ff00 022412ff 0003512c
+          ff00017b 2aff0003 9c97ff00 00d24108
+          ff00039c 97ff0000 d241ff00 03a1a1ff
+          00001956 ff0003a6 abffffff 606c08ff
+          0003a6ab ffffff60 6cff0003 6490ffff
+          feb3a7ff 00032275 fffffe06 e308ff00
+          032275ff fffe06e3 ff0002a3 44fffffd
+          8091ff00 022414ff fffcfa3f 08fffef7
+          237cff03 8caed715 ff0031a7 b9ffffc1
+          ee58ff00 75ee58ff ffc1ee58 8bffff96
+          7b96088b ffffb9a7 b9ffffc8 234fffff
+          bbb961ff ff90469f ffffbdcb 0908ffff
+          90469fff 004234f7 ffffc823 4fff0044
+          469f8bff 00465847 088bff00 69846aff
+          0075ee58 ff003e11 a8ff0031 a7b9ff00
+          3e11a808 fffd5b72 c2fffd5b 72c215ff
+          003e11a8 ff0031a7 b9ff003e 11a8ff00
+          75ee58ff 0069846a 8b08ff00 4658478b
+          ff004446 9fffffc8 234fff00 4234f7ff
+          ff90469f 08ffffbd cb09ffff 90469fff
+          ffbbb961 ffffc823 4fffffb9 a7b98b08
+          ffff967b 968bffff c1ee58ff 0075ee58
+          ffffc1ee 58ff0031 a7b908ff 05491a7c
+          8b15ffff c1ee58ff ffce5847 ffffc1ee
+          58ffff8a 11a8ffff 967b968b 08ffffb9
+          a7b98bff ffbbb961 ff0037dc b1ffffbd
+          cb09ff00 6fb96108 ff004234 f7ff006f
+          b961ff00 44469fff 0037dcb1 ff004658
+          478b08ff 0069846a 8bff003e 11a8ffff
+          8a11a8ff 003e11a8 ffffce58 4708fffd
+          5b72c2ff fd5b72c2 15ffffce 5847ff00
+          3e11a8ff ff8a11a8 ff003e11 a88bff00
+          69846a08 8bff0046 5847ff00 37dcb1ff
+          0044469f ff006fb9 61ff0042 34f708ff
+          006fb961 ffffbdcb 09ff0037 dcb1ffff
+          bbb9618b ffffb9a7 b9088bff ff967b96
+          ffff8a11 a8ffffc1 ee58ffff ce5847ff
+          ffc1ee58 088bff02 e8d3dd15 ff00274f
+          73ffffe9 3dcbff00 13a7b9ff ffe93dcb
+          8bffffe9 3dcb088b ffffe93d cbffffec
+          5847ffff e93dcbff ffd8b08d ffffe93d
+          cb08ffff d8b08dff 0016c235 ffffec58
+          47ff0016 c2358bff 0016c235 088bff00
+          16c235ff 0013a7b9 ff0016c2 35ff0027
+          4f73ff00 16c23508 0e 
+        </CharString>
+        <CharString name="uniE01F" raw="1">
+          1c0708ff 0294aa0c ff02a52b 0b15ffff
+          4e6efdff ff2d65df ffff652d beffff3d
+          f5d5ffff 7bec7fff ff4e85cb 08fffffd
+          c9eeffff fd0755ff fffd4deb fffffd90
+          99fffffc d1e9ffff fe19de08 fffffcd1
+          e9fffffe 19deffff fc93e1ff fffec823
+          fffffc55 d8ffffff 766808ff fffc55d8
+          ffffff76 68fffffc 5f39ff00 002f26ff
+          fffc6899 ff0000e7 e508ffff fc6899ff
+          0000e7e5 fffffcb7 f5ff0001 8efcffff
+          fd0751ff 00023612 08fffffd 3f9fff00
+          020c2dff fffdb41e ff000278 77fffffe
+          289eff00 02e4c108 ffffd3f7 42ff0045
+          324cffff dde081ff 00666188 ffffe7c9
+          c0ff0087 90c308ff ffe98365 ff007de7
+          e8fffff4 f5eaff00 882d8dff 0000686f
+          ff009273 3308ff00 0069e8ff 00948385
+          ff000c2e 96ff0084 dc99ff00 17f344ff
+          007535ac 08ff0017 0bb0ff00 70c860ff
+          001fb2d1 ff0054df 6fff0028 59f3ff00
+          38f67f08 fffff44e faff0012 1372ffff
+          fc52a9ff 0014fdf4 ff000456 59ff0017
+          e87608ff 0005833a ff001e62 f6ff0012
+          9b65ff00 1cc99eff 001fb38f ff001b30
+          4608ff00 1a4fa6ff 001ee893 ff001c59
+          58ff0010 ee6fff00 1e630bff 0002f44c
+          08ff0015 57f8ff00 021339ff 0012bbed
+          fffffb7d 58ff0010 1fe3ffff f4e77708
+          ff0038f7 faff0029 059cff00 558779ff
+          00202ad6 ff007216 f9ff0017 500f08ff
+          007535ac ff0017f3 44ff0084 dc99ff00
+          0c2e96ff 00948386 ff000069 e808ff00
+          927332ff 0000686f ff00882d 8dfffff4
+          f5eaff00 7de7e9ff ffe98365 08ff0087
+          90c1ffff e7c9c0ff 00666188 ffffdde0
+          81ff0045 324effff d3f74208 ff00031f
+          f2fffffe 02ecff00 02a019ff fffd7d3d
+          ff000220 40fffffc f78e08ff 00022040
+          fffffcf7 8eff0001 76f9ffff fcacf9ff
+          0000cdb1 fffffc62 6308ff00 00cdb1ff
+          fffc6263 ff000014 c1fffffc 5e42ffff
+          ff5bd1ff fffc5a21 08ffffff 5bd1ffff
+          fc5a21ff fffeaf63 fffffc9d 17fffffe
+          02f4ffff fce00e08 fffffe4b 31fffffd
+          5199ffff fde5b9ff fffdad78 fffffd80
+          41fffffe 095708ff ff524ea8 ffff7786
+          f2ffff3d 9d7affff 64e7d4ff ff28ec4c
+          ffff5248 b508ffff fd1e5bff fffdac35
+          fffffcc8 6ffffffe 5007ffff fc7283ff
+          fffef3d9 08fffffc 7283ffff fef3d9ff
+          fffc61d2 ffffffac 14fffffc 5120ff00
+          00644e08 fffffc51 20ff0000 644effff
+          fc8834ff 000114e6 fffffcbf 49ff0001
+          c57e08ff fffcbf49 ff0001c5 7efffffd
+          35c0ff00 025391ff fffdac37 ff0002e1
+          a408ffff fdac37ff 0002e1a4 fffffe50
+          08ff0003 3790ffff fef3d9ff 00038d7c
+          08fffffe f3d9ff00 038d7cff ffffac14
+          ff00039e 2eff0000 644eff00 03aee008
+          ff000064 4eff0003 aee0ff00 0114e6ff
+          000377cc ff0001c5 7eff0003 40b808ff
+          0001c57e ff000340 b8ff0002 5391ff00
+          02ca41ff 0002e1a4 ff000253 ca08ff00
+          c9d713ff 00a30658 ff00b7a7 3fff0092
+          a7c9ff00 a5776bff 0082493a 08ffffc2
+          81a5ff00 1ed42fff ffac05ef ff0018eb
+          d9ffff95 8a38ff00 13038408 ffff8564
+          d6ff0015 e5bcffff 7b25d4ff 000abfd8
+          ffff70e6 d2ffffff 99f508ff ff6f332c
+          ffffff98 bfffff7e d076ffff f431e6ff
+          ff8e6dbf ffffe8cb 0e08ffff 970907ff
+          ffea8d44 ffffb26c 67ffffe3 8d1affff
+          cdcfc8ff ffdc8cef 08ff0007 090fffff
+          ef6949ff 0002829d ffffed81 36fffffd
+          fc2affff eb992408 fffffdb9 14ffffe8
+          f1e3ffff f7fdd3ff ffea7b33 fffff242
+          93ffffec 048208ff 00ef8ed9 ffff1695
+          a805ff00 02a720ff fffd6a48 ff00020e
+          aafffffd 0186ff00 017634ff fffc98c4
+          08ff0000 e74affff fde581ff 0000a22a
+          fffffdd6 d1ff0000 5d0affff fdc82108
+          ff00002f a1ffffff ed92ff00 002f93ff
+          ffffecf1 ff00002f 86ffffff ec5108ff
+          00030aaf fffffebd 76ff0002 af54ffff
+          fe34bfff 000253f9 fffffdac 0708ff00
+          69846aff ff967b96 05ff0002 53fbffff
+          fdac05ff 0001cb43 fffffd50 abff0001
+          428bffff fcf55108 ff000142 8bfffffc
+          f551ff00 00a145ff fffcd53d 8bfffffc
+          b529088b fffffcb5 29ffffff 5ebbffff
+          fcd53dff fffebd75 fffffcf5 5208ffff
+          febd75ff fffcf552 fffffe34 befffffd
+          50acffff fdac06ff fffdac06 08fffffd
+          ac06ffff fdac06ff fffd50ac fffffe34
+          befffffc f552ffff febd7508 fffffcf5
+          52fffffe bd75ffff fcd53dff ffff5ebb
+          fffffcb5 298b08ff fffcb529 8bfffffc
+          d53dff00 00a145ff fffcf551 ff000142
+          8b08ffff fcf551ff 0001428b fffffd50
+          abff0001 cb43ffff fdac05ff 000253fb
+          08ffff96 7b96ff00 69846a05 fffffdac
+          07ff0002 53f9ffff fe34bfff 0002af54
+          fffffebd 76ff0003 0aaf08ff ffffec57
+          ff00002f 76ffffff ecf6ff00 002f88ff
+          ffffed94 ff00002f 9908ffff fe05bbff
+          0000532f fffffe0f fdff0000 8a85ffff
+          fe1a40ff 0000c1da 08fffffc 8f58ff00
+          015f74ff fffcf41b ff0001fa 96fffffd
+          58dfff00 0295b808 ffff1009 bfff00e9
+          cf2205ff ffe8b056 ffffefc9 faffffe7
+          7774ffff f723e0ff ffe63e92 fffffe7d
+          c608ffff ee02a3ff fffef23a ffffefd1
+          08ff0002 7443ffff f19f6cff 0005f64c
+          08ffffdd 72eeffff cdbf01ff ffe4323d
+          ffffb359 64ffffea f18bffff 98f3c708
+          ffffe8cb 0effff8e 6dbfffff f431e6ff
+          ff7ed076 ffffff98 bfffff6f 332c08ff
+          ffff99f5 ffff70e6 d2ff000a bfd8ffff
+          7b25d4ff 0015e5bc ffff8564 d608ff00
+          12e894ff ff96210e ff0018c0 35ffffac
+          5d3fff00 1e97d6ff ffc29970 08ff007e
+          feceff00 a8f7f3ff 0092f369 ff00b776
+          b0ff00a6 e805ff00 c5f56d08 ff000263
+          35ff0002 d4ebff00 02d6a6ff 00024461
+          ff00034a 18ff0001 b3d708ff 00034a18
+          ff0001b3 d7ff0003 7d70ff00 01021fff
+          0003b0c8 ff000050 6808ff00 03b0c8ff
+          00005068 ff00039c 35ffffff 9892ff00
+          0387a1ff fffee0bc 08ff0003 87a1ffff
+          fee0bcff 00032e46 fffffe3e c4ff0002
+          d4ebffff fd9ccc08 ff0002d4 ebfffffd
+          9cccff00 024461ff fffd295a ff0001b3
+          d6fffffc b5e908ff 0001b3d6 fffffcb5
+          e9ff0001 021fffff fc8291ff 00005068
+          fffffc4f 3808ff00 005068ff fffc4f38
+          ffffff98 92fffffc 63cbffff fee0bcff
+          fffc785e 08fffffe e0bcffff fc785eff
+          fffe3ec4 fffffcd1 bafffffd 9ccbffff
+          fd2b1508 ff00ef55 f4ff0383 623215ff
+          0031a7b9 ffffc1ee 58ff0075 ee58ffff
+          c1ee588b ffff967b 96088bff ffb9a7b9
+          ffffc823 4fffffbb b961ffff 90469fff
+          ffbdcb09 08ffff90 469fff00 4234f7ff
+          ffc8234f ff004446 9f8bff00 46584708
+          8bff0069 846aff00 75ee58ff 003e11a8
+          ff0031a7 b9ff003e 11a808ff fd5b72c2
+          fffd5b72 c215ff00 3e11a8ff 0031a7b9
+          ff003e11 a8ff0075 ee58ff00 69846a8b
+          08ff0046 58478bff 0044469f ffffc823
+          4fff0042 34f7ffff 90469f08 ffffbdcb
+          09ffff90 469fffff bbb961ff ffc8234f
+          ffffb9a7 b98b08ff ff967b96 8bffffc1
+          ee58ff00 75ee58ff ffc1ee58 ff0031a7
+          b908ff05 491a7c8b 15ffffc1 ee58ffff
+          ce5847ff ffc1ee58 ffff8a11 a8ffff96
+          7b968b08 ffffb9a7 b98bffff bbb961ff
+          0037dcb1 ffffbdcb 09ff006f b96108ff
+          004234f7 ff006fb9 61ff0044 469fff00
+          37dcb1ff 00465847 8b08ff00 69846a8b
+          ff003e11 a8ffff8a 11a8ff00 3e11a8ff
+          ffce5847 08fffd5b 72c2fffd 5b72c215
+          ffffce58 47ff003e 11a8ffff 8a11a8ff
+          003e11a8 8bff0069 846a088b ff004658
+          47ff0037 dcb1ff00 44469fff 006fb961
+          ff004234 f708ff00 6fb961ff ffbdcb09
+          ff0037dc b1ffffbb b9618bff ffb9a7b9
+          088bffff 967b96ff ff8a11a8 ffffc1ee
+          58ffffce 5847ffff c1ee5808 ff00d1f8
+          34ff01ef 7c9e15ff 00309c4d ffffcf63
+          b305ff00 0dccc4ff 0006e8a3 ff001141
+          42ff0004 250bff00 14b5c0ff 00016173
+          08ff0031 a7b9ffff ef72c2ff 0014b08d
+          ffffdcd3 ddfffff7 b961ffff ca34f708
+          ffffff17 aefffffd 757fffff ff0863ff
+          fffd9514 fffffef9 19fffffd b4a808ff
+          00713eab ffff8ec1 5805ff00 4d221eff
+          fff8100b ff00383e 52ffffe6 ba81ff00
+          235a85ff ffd564f7 08ff0022 c8daffff
+          d61483ff 000e8fcf ffffc54c aafffffa
+          56c3ffff b484d108 ffffb484 d1fffffa
+          56c3ffff c54caaff 000e8fcf ffffd614
+          83ff0022 c8da08ff ffd564f7 ff00235a
+          85ffffe6 ba81ff00 383e52ff fff8100b
+          ff004d22 1e08ffff 954322ff 006abce0
+          05fffffd 9835ff00 013188ff fffdd658
+          ff00018e 87fffffe 147bff00 01eb8508
+          fffff671 beff0009 8e4205ff ffe5d565
+          ff00022d ebffffdd 96c0ff00 1337eaff
+          ffd5581c ff002441 e9088bff 000eba3c
+          ff000253 82ff000c ddd4ff00 04a704ff
+          000b016c 08ffffce a357ff00 315ca905
+          fffffdac 05ff0002 53fbffff fe34bdff
+          0002af55 fffffebd 75ff0003 0aaf08ff
+          fffebd75 ff00030a afffffff 5ebbff00
+          032ac38b ff00034a d7088bff 00034ad7
+          ff0000a1 45ff0003 2ac3ff00 01428bff
+          00030aae 08ff0001 428bff00 030aaeff
+          0001cb42 ff0002af 54ff0002 53faff00
+          0253fa08 ff000253 faff0002 53faff00
+          02af54ff 0001cb42 ff00030a afff0001
+          428a08ff 00030aaf ff000142 8aff0003
+          2ac3ff00 00a145ff 00034ad7 8b08ff00
+          034ad78b ff00032a c3ffffff 5ebbff00
+          030aafff fffebd76 08ff0003 0aafffff
+          febd76ff 0002af55 fffffe34 bdff0002
+          53fbffff fdac0508 fffc9285 abff035a
+          5b3a15ff fffef280 fffffebc 9afffffe
+          d840ffff fed6b8ff fffebe00 fffffef0
+          d608ffff e96b64ff ffecfc1f fffff318
+          cdffffed 9a17ffff fcc635ff ffee380f
+          08fffffe 9ad2ffff f84f2dff 0000ad26
+          fffff939 66ff0002 bf79ffff fa239f08
+          ff0000ff 61ffffff c61cff00 00fd65ff
+          ffffb7b2 ff0000fb 69ffffff a94808ff
+          0003805d fffffeca ceff0003 2316ffff
+          fe2b0eff 0002c5cf fffffd8b 4f08ff00
+          02c5cfff fffd8b4f ff000232 7ffffffd
+          1b6cff00 019f2fff fffcab8a 08ff0000
+          5d92ffff ff3fe3ff 0000547d ffffff3d
+          7bff0000 4b67ffff ff3b1408 ff000674
+          f9fffffd 9f43ff00 0777f2ff ffff0f37
+          ff00087a ebff0000 7f2b08ff 00132c73
+          ff00011f 88ff0012 d83bff00 08906bff
+          00128402 ff001001 4e08ff00 10d94bff
+          00111239 ff000962 8dff0012 42e3ff00
+          01ebcfff 0013738e 08ff0001 2f2fff00
+          0bfdbfff fffe5a8a ff000a6d 27fffffb
+          85e4ff00 08dc8e08 fffffd9b c2ff0001
+          72adffff fddd4bff 0001c8f6 fffffe1e
+          d4ff0002 1f4008ff fffd9574 ff0002ba
+          5bfffffe 3016ff00 0314a7ff fffecab9
+          ff00036e f208ffff f9f717ff 00048656
+          fffff900 6cff0001 e017ffff f809c1ff
+          ffff39d7 08fffff0 373dffff fe7726ff
+          ffef9f46 fffff50c c3ffffef 074fffff
+          eba26008 ff029b82 21fffd9e fc0515ff
+          00274f73 ffffe93d cbff0013 a7b9ffff
+          e93dcb8b ffffe93d cb088bff ffe93dcb
+          ffffec58 47ffffe9 3dcbffff d8b08dff
+          ffe93dcb 08ffffd8 b08dff00 16c235ff
+          ffec5847 ff0016c2 358bff00 16c23508
+          8bff0016 c235ff00 13a7b9ff 0016c235
+          ff00274f 73ff0016 c235080e 
+        </CharString>
       </CharStrings>
     </CFFFont>
 
@@ -2569,8 +3120,10 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <mtx name="uniE019" width="1928" lsb="64"/>
     <mtx name="uniE01A" width="1928" lsb="64"/>
     <mtx name="uniE01B" width="1928" lsb="64"/>
-    <mtx name="uniE01C" width="1928" lsb="64"/>
+    <mtx name="uniE01C" width="1928" lsb="65"/>
     <mtx name="uniE01D" width="1760" lsb="60"/>
+    <mtx name="uniE01E" width="1800" lsb="65"/>
+    <mtx name="uniE01F" width="1800" lsb="15"/>
   </hmtx>
 
 </ttFont>

@@ -5,8 +5,7 @@
   "scope": "Separate ornaments, border sorts and construction witnesses on unnumbered PDF pp. 201, 203 and 205.",
   "status_summary": {
     "represented": 80,
-    "included": 30,
-    "source-gap": 2,
+    "included": 32,
     "represented-construction": 7,
     "reflected-setting": 2,
     "composed-setting": 2,
@@ -722,22 +721,19 @@
         2247
       ],
       "rotation": 270,
-      "name": "Four separated petals between shallow curved bars",
+      "name": "Four petals between two shallow arches",
       "source_url": "https://archive.org/details/specimenofprinti00lind/page/n203/mode/1up",
       "tags": [
         "border",
         "ornament",
         "letterpress"
       ],
-      "source_locator": "PDF p. 203 · nonpareil 2 repeat",
-      "status": "source-gap",
-      "decision": "The detached Lindsay impression is small and ink spread joins details under thresholding. Preserve the native crop and use a better printing to recover the individual piece.",
+      "source_locator": "PDF p. 203 · Nonpareil No. 2 repeat",
+      "status": "included",
+      "decision": "Four lobes around a central dot recur at the same pitch in both composed frames. Separate settings in the two Lindsay copies establish the limits of this repeat. See nonpareil-2.json for registration.",
       "earlier_composed_frame": "boston-1889-p266-border-24-frame",
-      "missing_elements": [
-        "separation of the four small petals around the middle",
-        "continuity of both shallow outside rules"
-      ],
-      "source_file": "reference/lindsay-leaf-203.jp2"
+      "source_file": "reference/lindsay-leaf-203.jp2",
+      "codepoint": "E01E"
     },
     {
       "id": "lindsay-1890-leaf203-nonpareil-2-corner",
@@ -751,22 +747,19 @@
         2047
       ],
       "rotation": 270,
-      "name": "Small crossed leaves and dots corner",
+      "name": "Four-petal corner with a diagonal sprig",
       "source_url": "https://archive.org/details/specimenofprinti00lind/page/n203/mode/1up",
       "tags": [
         "border",
         "ornament",
         "letterpress"
       ],
-      "source_locator": "PDF p. 203 · nonpareil 2 corner",
-      "status": "source-gap",
-      "decision": "The detached Lindsay impression is small and ink spread joins details under thresholding. Preserve the native crop and use a better printing to recover the individual piece.",
+      "source_locator": "PDF p. 203 · Nonpareil No. 2 corner",
+      "status": "included",
+      "decision": "Four lobes around a central dot recur at the same pitch in both composed frames. Separate settings in the two Lindsay copies establish the limits of this corner. See nonpareil-2.json for registration.",
       "earlier_composed_frame": "boston-1889-p266-border-24-frame",
-      "missing_elements": [
-        "joins around the diagonal tips",
-        "separate flower petals and surrounding hairlines"
-      ],
-      "source_file": "reference/lindsay-leaf-203.jp2"
+      "source_file": "reference/lindsay-leaf-203.jp2",
+      "codepoint": "E01F"
     },
     {
       "id": "lindsay-1890-leaf203-nonpareil-3-repeat",
@@ -1017,11 +1010,12 @@
       ],
       "source_locator": "PDF p. 203 · long primer 1 repeat",
       "status": "included",
-      "decision": "The plate presents this piece separately under the frame. Shape and counter details follow the selected native impression.",
+      "decision": "Separate the upper grain lines and retain the narrow cut in the lower branch.",
       "earlier_composed_frame": null,
       "canonical_id": "lindsay-1890-leaf203-long-primer-1-repeat",
       "source_file": "reference/lindsay-leaf-203.jp2",
-      "codepoint": "E00B"
+      "codepoint": "E00B",
+      "review": "border-measurements.json"
     },
     {
       "id": "lindsay-1890-leaf203-long-primer-1-corner",
@@ -1044,7 +1038,7 @@
       ],
       "source_locator": "PDF p. 203 · long primer 1 corner",
       "status": "included",
-      "decision": "The plate presents this piece separately under the frame. Shape and counter details follow the selected native impression.",
+      "decision": "Follow the binding round both sticks, the horizontal cut end and the inner grain.",
       "earlier_composed_frame": null,
       "canonical_id": "lindsay-1890-leaf203-long-primer-1-corner",
       "source_file": "reference/lindsay-leaf-203.jp2",
@@ -1054,7 +1048,8 @@
         3188,
         2078
       ],
-      "codepoint": "E00C"
+      "codepoint": "E00C",
+      "review": "border-measurements.json"
     },
     {
       "id": "lindsay-1890-leaf203-pica-1-corner",
@@ -1077,7 +1072,7 @@
       ],
       "source_locator": "PDF p. 203 · pica 1 corner",
       "status": "included",
-      "decision": "The plate presents this piece separately under the frame. Shape and counter details follow the selected native impression. The Boston frame is earlier evidence for the composed border.",
+      "decision": "Restore the fine outer curls and the short radial strokes around the centre ring.",
       "earlier_composed_frame": "boston-1889-p265-border-40-frame",
       "canonical_id": "lindsay-1890-leaf203-pica-1-corner",
       "source_file": "reference/lindsay-leaf-203.jp2",
@@ -1087,7 +1082,8 @@
         685,
         1055
       ],
-      "codepoint": "E00D"
+      "codepoint": "E00D",
+      "review": "border-measurements.json"
     },
     {
       "id": "lindsay-1890-leaf203-pica-1-repeat",
@@ -1110,11 +1106,12 @@
       ],
       "source_locator": "PDF p. 203 · pica 1 repeat",
       "status": "included",
-      "decision": "The plate presents this piece separately under the frame. Shape and counter details follow the selected native impression. The Boston frame is earlier evidence for the composed border.",
+      "decision": "Keep the light turn of each loop separate from the seven tapered shade strokes.",
       "earlier_composed_frame": "boston-1889-p265-border-40-frame",
       "canonical_id": "lindsay-1890-leaf203-pica-1-repeat",
       "source_file": "reference/lindsay-leaf-203.jp2",
-      "codepoint": "E00E"
+      "codepoint": "E00E",
+      "review": "border-measurements.json"
     },
     {
       "id": "lindsay-1890-leaf203-pica-2-corner",
@@ -1137,11 +1134,12 @@
       ],
       "source_locator": "PDF p. 203 · pica 2 corner",
       "status": "included",
-      "decision": "The plate presents this piece separately under the frame. Shape and counter details follow the selected native impression. The Boston frame is earlier evidence for the composed border.",
+      "decision": "The corner has two open terminal loops. The sloping rails cross beside the petals.",
       "earlier_composed_frame": "boston-1889-p265-border-38-frame",
       "canonical_id": "lindsay-1890-leaf203-pica-2-corner",
       "source_file": "reference/lindsay-leaf-203.jp2",
-      "codepoint": "E00F"
+      "codepoint": "E00F",
+      "review": "border-measurements.json"
     },
     {
       "id": "lindsay-1890-leaf203-pica-2-repeat",
@@ -1164,11 +1162,12 @@
       ],
       "source_locator": "PDF p. 203 · pica 2 repeat",
       "status": "included",
-      "decision": "The plate presents this piece separately under the frame. Shape and counter details follow the selected native impression. The Boston frame is earlier evidence for the composed border.",
+      "decision": "Preserve the fine rails and four diamond petals on their stems.",
       "earlier_composed_frame": "boston-1889-p265-border-38-frame",
       "canonical_id": "lindsay-1890-leaf203-pica-2-repeat",
       "source_file": "reference/lindsay-leaf-203.jp2",
-      "codepoint": "E010"
+      "codepoint": "E010",
+      "review": "border-measurements.json"
     },
     {
       "id": "lindsay-1890-leaf203-pica-3-arch-left",
@@ -1191,11 +1190,12 @@
       ],
       "source_locator": "PDF p. 203 · pica 3 arch left",
       "status": "included",
-      "decision": "The plate presents this piece separately under the frame. Shape and counter details follow the selected native impression.",
+      "decision": "The left example preserves all seven teeth. The right example confirms the outer curl but loses part of the base.",
       "earlier_composed_frame": null,
       "canonical_id": "lindsay-1890-leaf203-pica-3-arch-left",
       "source_file": "reference/lindsay-leaf-203.jp2",
-      "codepoint": "E011"
+      "codepoint": "E011",
+      "review": "border-measurements.json"
     },
     {
       "id": "lindsay-1890-leaf203-pica-3-flower",
@@ -1218,11 +1218,12 @@
       ],
       "source_locator": "PDF p. 203 · pica 3 flower",
       "status": "included",
-      "decision": "The plate presents this piece separately under the frame. Shape and counter details follow the selected native impression.",
+      "decision": "The floret has two shaded leaves, one rolled tendril and three slender stems with small round ends.",
       "earlier_composed_frame": null,
       "canonical_id": "lindsay-1890-leaf203-pica-3-flower",
       "source_file": "reference/lindsay-leaf-203.jp2",
-      "codepoint": "E012"
+      "codepoint": "E012",
+      "review": "border-measurements.json"
     },
     {
       "id": "lindsay-1890-leaf203-pica-3-repeat",
@@ -1245,11 +1246,12 @@
       ],
       "source_locator": "PDF p. 203 · pica 3 repeat",
       "status": "included",
-      "decision": "The plate presents this piece separately under the frame. Shape and counter details follow the selected native impression.",
+      "decision": "Retain the centre ring and separate the two side scrolls from the return strokes.",
       "earlier_composed_frame": null,
       "canonical_id": "lindsay-1890-leaf203-pica-3-repeat",
       "source_file": "reference/lindsay-leaf-203.jp2",
-      "codepoint": "E013"
+      "codepoint": "E013",
+      "review": "border-measurements.json"
     },
     {
       "id": "lindsay-1890-leaf203-pica-3-arch-small",
@@ -1272,11 +1274,12 @@
       ],
       "source_locator": "PDF p. 203 · pica 3 arch small",
       "status": "included",
-      "decision": "The plate presents this piece separately under the frame. Shape and counter details follow the selected native impression.",
+      "decision": "Two round counters sit inside a dark crescent above a row of distinct teeth.",
       "earlier_composed_frame": null,
       "canonical_id": "lindsay-1890-leaf203-pica-3-arch-small",
       "source_file": "reference/lindsay-leaf-203.jp2",
-      "codepoint": "E014"
+      "codepoint": "E014",
+      "review": "border-measurements.json"
     },
     {
       "id": "lindsay-1890-leaf203-pica-4-left",
@@ -3407,5 +3410,7 @@
     ],
     "proof": "reference/lindsay-cover-comparison.jpg",
     "observation": "Eight matching impressions, four on each board. The rear left ones are partially cropped or stained."
-  }
+  },
+  "nonpareil_2": "source/nonpareil-2.json",
+  "register": "source/border-measurements.json"
 }
