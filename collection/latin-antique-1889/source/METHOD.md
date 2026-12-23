@@ -8,9 +8,9 @@ retained in `reference/`; `font.json` records the source and rights evidence.
 requires one segmented impression per transcribed character. `selections.json`
 records the chosen sorts; `tracing.json` records the final native-pixel crops,
 cleanup, target heights and bearings. Larger impressions take priority; smaller
-ones supply additional letters. All scaling within an impression is uniform.
-Differences between optical sizes remain visible. The tiny punctuation samples
-are excluded; punctuation comes from explicit MIT project drawings.
+ones supply additional letters. The Boston crops use uniform scales.
+Differences between optical sizes remain visible. The Pacific and Chicago sources supply the comma and hyphen.
+Project drawings supply the remaining punctuation.
 
 The historical lowercase is retained, including dots and descenders. Measured
 baselines preserve ascenders and descenders independently of the body height.
@@ -55,3 +55,19 @@ source crops with `../specimens/source-review.pdf` and the revision with
 `../specimens/specimen-restoration-review.pdf`.
 
 Pacific Coast Blue Book p. 405 supplies original 10-point dollar, pound sterling and comma impressions. The first complete currency line and following Marie text give the design scale from 0 and E. The established dollar and comma advances are preserved.
+
+## Chicago impressions
+
+The Nonpareil “Full-point” on page 286 of the 1890 guide supplies
+the hyphen. Its impression spans 31 by 12 pixels. Scale the stroke
+to fit the existing 265-unit ink width with the centre at the level
+of the adjoining lowercase. Retain the advance of 345 units.
+
+On page 287 the Double Pica g in “Thought” stands 144 pixels high.
+Compare its separate loops, narrow link and turned ear with the small
+Boston impression. The Four-Line Pica setting “TINder 3” shows the
+end of e, the shoulder of r and the short central bar of 3. Place
+these contours at the existing ink widths, heights and baselines.
+The tracing file gives the native pixel boxes for both pages.
+
+The single quotation marks use their own project outlines. Their shapes are independent of the Pacific comma.

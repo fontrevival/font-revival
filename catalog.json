@@ -3981,7 +3981,7 @@
       "schema_version": 1,
       "id": "critic-1885",
       "name": "Critic 1885",
-      "version": "1.000",
+      "version": "1.001",
       "style": "Regular",
       "postscript_name": "Critic1885-Regular",
       "year": 1885,
@@ -3990,7 +3990,7 @@
       "license": "MIT OR OFL-1.1",
       "copyright": "Copyright (c) 2026 Harold Lehmann",
       "description": "Fine-lined decorative capitals with offset serifs, curling bowls and tall alternate strokes.",
-      "observed": "Complete upright capitals and ten figures, assembled from named Marder, Luse & Co. specimens and Capitain’s original 1885 Critic patent. The 1890 specimen supplies K and ampersand. The patent supplies J, X, Æ and Œ.",
+      "observed": "Complete upright capitals and ten figures, assembled from named Marder, Luse & Co. specimens and Capitain’s original 1885 Critic patent. The 1890 specimen supplies B, C, D, G, K, M, O and the ampersand. The patent supplies J, X, Æ and Œ.",
       "reconstructed": "Digital alignment and spacing between matching optical bodies. Lowercase keys map to the historical capitals.",
       "character_style": "capitals-only",
       "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789&ÆŒ·abcdefghijklmnopqrstuvwxyzæœ",
@@ -4704,7 +4704,7 @@
       "id": "doric-1889",
       "name": "Doric 1889",
       "style": "Regular",
-      "version": "1.004",
+      "version": "1.005",
       "postscript_name": "Doric1889-Regular",
       "year": 1889,
       "designer": "Unidentified in the consulted historical specimen",
@@ -4713,36 +4713,40 @@
       "license": "MIT OR OFL-1.1",
       "copyright": "Copyright (c) 2026 Harold Lehmann",
       "sample_text": "Comical Tenors",
-      "observed": "Directly traced characters: 0123456789ABCDEFGHILMNOQRSTUVYacdehiklmnoqrstuv. Printed page 138, PDF page 144. Larger impressions anchor the master; smaller optical sizes supply additional characters. Crops are retained for separately labelled small-source reconstructions as well. Additional directly traced impressions supply JKbfgj. Exact editions, pages, crops, scale anchors and cleanup are recorded in source/tracing.json and reference/specimen-restoration-sources.json. The Pacific p. 410–411 showings supply original ¾, ⅞ and lowercase y. MacKellar, Smiths & Jordan’s 1885 Doric specimen supplies native impressions of P, W, p and w.",
-      "reconstructed": "Inferred companion letters and figures: XZxz. Punctuation and remaining symbols are new project drawings. Both historical cases are retained. Spacing and harmonisation of optical sizes are modern choices. The 1889 suffix dates the source, not a claim of first release.",
+      "observed": "Directly traced characters: 0123456789ABCDEFGHILMNOQRSTUVYacdehiklmnoqrstuv. Printed page 138, PDF page 144. Larger impressions anchor the master; smaller optical sizes supply additional characters. Crops are retained for separately labelled small-source reconstructions as well. Additional directly traced impressions supply JKbfgj. Exact editions, pages, crops, scale anchors and cleanup are recorded in source/tracing.json and reference/specimen-restoration-sources.json. The Pacific p. 410–411 showings supply original ¾, ⅞ and lowercase y. MacKellar, Smiths & Jordan’s 1885 Doric specimen supplies native impressions of P, W, p and w. The Doric settings on page 251 of the Chicago guide for 1890 supply ¼ and ½.",
+      "reconstructed": "Inferred companion letters and figures: XZxz. Separate two ink contacts in ½. Punctuation and remaining symbols are new project drawings. Both historical cases are retained. Spacing and harmonisation of optical sizes are modern choices. The 1889 suffix dates the source, not a claim of first release.",
       "sources": [
         {
           "title": "Specimen book from the Boston type foundry (1889), Doric; printed p. 138, one-based PDF page 144, Internet Archive leaf 144",
           "url": "https://archive.org/details/specimenbookfrom00unse/page/n144/mode/1up",
           "file": "reference/pdf-144.jp2",
           "rights": "1889 US publication, public domain under the maximum historical 95-year term. Library of Congress scan hosted by Internet Archive; retained institutional metadata says the Library is unaware of copyright restrictions. Original native JP2 leaf; no modern digital typeface used.",
-          "rights_url": "https://archive.org/metadata/specimenbookfrom00unse"
+          "rights_url": "https://archive.org/metadata/specimenbookfrom00unse",
+          "sha256": "8fac71ba5560cd5c4a75cede025c1fff63920c940c9681f4f312a73c16e4cc01"
         },
         {
           "title": "GPO Job Division 1897, printed p. 75, leaf 157",
           "url": "https://archive.org/details/specimensofjobdi00unit/page/n157/mode/1up",
           "file": "reference/gpo1897-leaf-157.jp2",
           "rights": "1897 US publication, public domain by age. Historical scan and institutional metadata retained; no modern digital font used. Native JP2 page.",
-          "rights_url": "https://archive.org/metadata/specimensofjobdi00unit"
+          "rights_url": "https://archive.org/metadata/specimensofjobdi00unit",
+          "sha256": "f71fb8d53bea3604e173a43adc0d3c43085406ef2af4151712b92d5111f14611"
         },
         {
           "title": "American Type Founders Company 1898, leaf 226",
           "url": "https://archive.org/details/deskbookofprinti00amer/page/n226/mode/1up",
           "file": "reference/atf1898-leaf-226.jp2",
           "rights": "1898 US publication, public domain by age. Historical scan and institutional metadata retained; no modern digital font used. Native JP2 page.",
-          "rights_url": "https://archive.org/metadata/deskbookofprinti00amer"
+          "rights_url": "https://archive.org/metadata/deskbookofprinti00amer",
+          "sha256": "904e34c1034449eeff8e7cec29d408331c6a0e6c7cd9b407c67eb12cfbe1d1e8"
         },
         {
           "title": "American Type Founders Company 1898, leaf 227",
           "url": "https://archive.org/details/deskbookofprinti00amer/page/n227/mode/1up",
           "file": "reference/atf1898-leaf-227.jp2",
           "rights": "1898 US publication, public domain by age. Historical scan and institutional metadata retained; no modern digital font used. Native JP2 page.",
-          "rights_url": "https://archive.org/metadata/deskbookofprinti00amer"
+          "rights_url": "https://archive.org/metadata/deskbookofprinti00amer",
+          "sha256": "32026740e5a88758db6942d32bb8ef07434677fb927414f73e39de7c5fa9ffd0"
         },
         {
           "title": "American Type Founders Company Pacific Coast Blue Book (1896), Doric, p. 410, archive leaf 414",
@@ -4777,6 +4781,23 @@
             3802
           ],
           "sha256": "e1e8f5840b7926fdc12ec911616c079c6bb2453dc9bf20dc624605e59bd7f1b6"
+        },
+        {
+          "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 259, printed page 251.",
+          "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=259",
+          "file": "reference/marder-luse-1890-hathi-259.png",
+          "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+          "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+          "sha256": "c31b646fcddc61e84b46e55010888487745f1797be964f1c84e9cc9b5bbd0bc8",
+          "pixels": [
+            2464,
+            4092
+          ],
+          "pdf_page": 259,
+          "hathi_page": 259,
+          "image_object": 3620,
+          "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+          "printed_page": 251
         }
       ],
       "revival": {
@@ -4788,8 +4809,8 @@
         ],
         "notes": "Reviewed transcriptions and exact native crops are retained in source/rows.json, selections.json and tracing.json. New companions are recorded separately with construction notes. Ordinary cap bodies and baseline slope are measured independently for each row. Optical-size differences are retained and reconstructions are explicitly labelled."
       },
-      "characters": 106,
-      "glyphs": 106
+      "characters": 108,
+      "glyphs": 108
     },
     {
       "schema_version": 1,
@@ -5481,7 +5502,7 @@
       "id": "french-clarendon-1894",
       "name": "French Clarendon 1894",
       "style": "Regular",
-      "version": "1.001",
+      "version": "1.002",
       "postscript_name": "FrenchClarendon1894-Regular",
       "year": 1894,
       "designer": "Uncredited in the consulted specimens",
@@ -5491,38 +5512,42 @@
       "copyright": "Copyright (c) 2026 Harold Lehmann",
       "sample_text": "Picturesque Novels and Latest Poems",
       "character_style": "mixed-case",
-      "observed": "Both full Latin cases and all ten figures come from the named original French Clarendon. Ryan’s 1894 pages establish the family. The 1896 American Type Founders Company source supplies the original lowercase q in Picturesque, and the GPO 1904 source supplies j and x. The 1889 Marder, Luse & Co. original supplies a witnessed exclamation mark, question mark and hyphen.",
-      "reconstructed": "New digital spacing and compatible optical-body registration.",
-      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,’!?-",
-      "character_set_notes": "Complete Latin capitals and lowercase, decimal figures, space and the directly observed punctuation listed below.",
+      "observed": "Both full Latin cases and all ten figures come from the named original French Clarendon. Ryan’s 1894 pages establish the family. The 1896 specimen of the American Type Founders Company supplies the original lowercase q in Picturesque, and the GPO 1904 source supplies j and x. The 1889 Marder, Luse & Co. original supplies a witnessed exclamation mark, question mark and hyphen. The Chicago guide for 1890 supplies F, M, 3, 4, 5 and 8.",
+      "reconstructed": "Repair two small breaks in k and y and separate the serifs of x. Baseline placement and spacing are editorial.",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,’!?-'",
+      "character_set_notes": "Both full cases, all ten figures, space, period, comma, apostrophe, exclamation mark, question mark and hyphen. The straight apostrophe and right single quotation mark share an outline.",
       "sources": [
         {
           "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), French Clarendon, printed p. 195, archive leaf 201",
           "url": "https://archive.org/details/lateststandardfa00ryan/page/n201/mode/1up",
           "file": "reference/ryan-1894-french-clarendon-p195.jp2",
           "rights_url": "https://archive.org/metadata/lateststandardfa00ryan",
-          "rights": "Original United States publication in the public domain by age; native scan retained."
+          "rights": "Original United States publication in the public domain by age; native scan retained.",
+          "sha256": "a68c9f7335c60c2e97eb9115e58ea086b3e369896f4bb3f592a7bbaad4044696"
         },
         {
           "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), French Clarendon, printed p. 196, archive leaf 202",
           "url": "https://archive.org/details/lateststandardfa00ryan/page/n202/mode/1up",
           "file": "reference/ryan-1894-french-clarendon-p196.jp2",
           "rights_url": "https://archive.org/metadata/lateststandardfa00ryan",
-          "rights": "Original United States publication in the public domain by age; native scan retained."
+          "rights": "Original United States publication in the public domain by age; native scan retained.",
+          "sha256": "5be4419f1e9f86b099f3d822d61dcf440a78f20939f2e10ae53c6146dcdf2062"
         },
         {
           "title": "American Type Founders Collective Specimen (1896), French Clarendon No. 40, printed p. 190, part 12 PDF leaf 4",
           "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-12-publicdomain.pdf",
           "file": "reference/atf-1896-french-clarendon-p190.jpg",
           "rights_url": "https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/",
-          "rights": "Original United States publication in the public domain by age; native scan retained."
+          "rights": "Original United States publication in the public domain by age; native scan retained.",
+          "sha256": "c487db7a6b564e820b89eed386c2e88e5abe18fcf33bb02ee3d714334001e217"
         },
         {
           "title": "Government Printing Office Specimens of Job Room Type (1904), French Clarendon, printed p. 128, archive leaf 144",
           "url": "https://archive.org/details/123459_1904/page/n144/mode/1up",
           "file": "reference/gpo-1904-french-clarendon-p128.jp2",
           "rights_url": "https://archive.org/metadata/123459_1904",
-          "rights": "Original United States publication in the public domain by age; native scan retained."
+          "rights": "Original United States publication in the public domain by age; native scan retained.",
+          "sha256": "8e67159225591b9e8a1f00c740bc69bd9eb916c2dc2ad96e65cfc51dd1f0fa70"
         },
         {
           "title": "Marder, Luse & Co. (1889), French Clarendon, printed p. 34",
@@ -5537,6 +5562,23 @@
           "url": "https://babel.hathitrust.org/cgi/pt?id=nyp.33433000824080&seq=40",
           "rights_url": "https://babel.hathitrust.org/cgi/pt?id=nyp.33433000824080",
           "rights": "Historical Chicago specimen published March 1889. Public domain by age. New York Public Library copy."
+        },
+        {
+          "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 283, printed page 275.",
+          "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=283",
+          "file": "reference/marder-luse-1890-hathi-283.png",
+          "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+          "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+          "sha256": "16667bf9ba85963002ccd670520c64289a0010f26c43e8ac45d8b2bb437d3eb6",
+          "pixels": [
+            2480,
+            4084
+          ],
+          "pdf_page": 283,
+          "hathi_page": 283,
+          "image_object": 3956,
+          "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+          "printed_page": 275
         }
       ],
       "revival": {
@@ -5548,7 +5590,7 @@
         ],
         "notes": "One scalable regular cut. Original named sizes and native photos accompany the per-glyph recipe."
       },
-      "characters": 69,
+      "characters": 70,
       "glyphs": 70
     },
     {
@@ -6520,7 +6562,7 @@
       "id": "latin-antique-1889",
       "name": "Latin Antique 1889",
       "style": "Regular",
-      "version": "1.003",
+      "version": "1.004",
       "postscript_name": "LatinAntique1889-Regular",
       "year": 1889,
       "designer": "Unidentified in the consulted historical specimen",
@@ -6529,36 +6571,40 @@
       "license": "MIT OR OFL-1.1",
       "copyright": "Copyright (c) 2026 Harold Lehmann",
       "sample_text": "Model Productions",
-      "observed": "Directly traced characters: 012345679ABCDEFGHIJKLMNOPQRSTUXacdefgiklmnorstuvwy. Printed page 139, PDF page 145. Larger impressions anchor the master; smaller optical sizes supply additional characters. Crops are retained for separately labelled small-source reconstructions as well. Additional directly traced impressions supply 8VWYZbhjpqxz. Exact editions, pages, crops, scale anchors and cleanup are recorded in source/tracing.json and reference/specimen-restoration-sources.json. Pacific p. 405 directly supplies the dollar sign, comma and pound sterling sign.",
-      "reconstructed": "Other punctuation and symbols are new project drawings. Both historical cases are retained. Spacing and harmonisation of optical sizes are modern choices. The 1889 suffix dates the source.",
+      "observed": "Directly traced characters: 012345679ABCDEFGHIJKLMNOPQRSTUXacdefgiklmnorstuvwy. Printed page 139, PDF page 145. Larger impressions anchor the master; smaller optical sizes supply additional characters. Crops are retained for separately labelled small-source reconstructions as well. Additional directly traced impressions supply 8VWYZbhjpqxz. Exact editions, pages, crops, scale anchors and cleanup are recorded in source/tracing.json and reference/specimen-restoration-sources.json. Pacific p. 405 directly supplies the dollar sign, comma and pound sterling sign. Marder, Luse & Co. supply a printed hyphen on page 286 and clearer e, g, r and 3 on page 287 of their 1890 guide.",
+      "reconstructed": "The remaining punctuation and symbols are new project drawings. Both historical cases are retained. Spacing and harmonisation of optical sizes are modern choices. The 1889 suffix dates the source.",
       "sources": [
         {
           "title": "Specimen book from the Boston type foundry (1889), Latin Antique; printed p. 139, one-based PDF page 145, Internet Archive leaf 145",
           "url": "https://archive.org/details/specimenbookfrom00unse/page/n145/mode/1up",
           "file": "reference/pdf-145.jp2",
           "rights": "1889 US publication, public domain under the maximum historical 95-year term. Library of Congress scan hosted by Internet Archive; retained institutional metadata says the Library is unaware of copyright restrictions. Original native JP2 leaf; no modern digital typeface used.",
-          "rights_url": "https://archive.org/metadata/specimenbookfrom00unse"
+          "rights_url": "https://archive.org/metadata/specimenbookfrom00unse",
+          "sha256": "59e99e6c37af00a60a5120292d31f46ef434fa6f014648c46daf989c327af7f7"
         },
         {
           "title": "GPO Job Division 1897, printed p. 38, leaf 85",
           "url": "https://archive.org/details/specimensofjobdi00unit/page/n85/mode/1up",
           "file": "reference/gpo1897-leaf-85.jp2",
           "rights": "1897 US publication, public domain by age. Historical scan and institutional metadata retained; no modern digital font used. Native JP2 page.",
-          "rights_url": "https://archive.org/metadata/specimensofjobdi00unit"
+          "rights_url": "https://archive.org/metadata/specimensofjobdi00unit",
+          "sha256": "0f7d98f0c3ac5b33cb29719b9b13253600084ba126cce7d75ffbc70ec1201e6b"
         },
         {
           "title": "GPO Job Division 1897, printed p. 39, leaf 87",
           "url": "https://archive.org/details/specimensofjobdi00unit/page/n87/mode/1up",
           "file": "reference/gpo1897-leaf-87.jp2",
           "rights": "1897 US publication, public domain by age. Historical scan and institutional metadata retained; no modern digital font used. Native JP2 page.",
-          "rights_url": "https://archive.org/metadata/specimensofjobdi00unit"
+          "rights_url": "https://archive.org/metadata/specimensofjobdi00unit",
+          "sha256": "f389df692092cd1bcd3f8f4862d6d79fc8c739e37a286b195c2e35bdbbcccaea"
         },
         {
           "title": "American Type Founders Company 1898, leaf 260",
           "url": "https://archive.org/details/deskbookofprinti00amer/page/n260/mode/1up",
           "file": "reference/atf1898-leaf-260.jp2",
           "rights": "1898 US publication, public domain by age. Historical scan and institutional metadata retained; no modern digital font used. Native JP2 page.",
-          "rights_url": "https://archive.org/metadata/deskbookofprinti00amer"
+          "rights_url": "https://archive.org/metadata/deskbookofprinti00amer",
+          "sha256": "643a77bd0c056f8d1b21d98b9a2c709480a39d989bdfb6c05245c55a76767f91"
         },
         {
           "title": "American Type Founders Company Pacific Coast Blue Book (1896), Latin Antique, p. 405, archive leaf 409",
@@ -6569,6 +6615,40 @@
           "printed_page": 405,
           "archive_leaf": 409,
           "sha256": "b55a6d5a24b152126a6ec69d9182801680b4c3efbb7c44f978c4e9a7eb9ec0e0"
+        },
+        {
+          "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 295, printed page 287.",
+          "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=295",
+          "file": "reference/marder-luse-1890-hathi-295.png",
+          "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+          "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+          "sha256": "0d686482c64115bb209f2b0739ee05b4209866af39dcaab28ac2cea4c6af9102",
+          "pixels": [
+            2480,
+            4084
+          ],
+          "pdf_page": 295,
+          "hathi_page": 295,
+          "image_object": 4124,
+          "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+          "printed_page": 287
+        },
+        {
+          "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 294, printed page 286.",
+          "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=294",
+          "file": "reference/marder-luse-1890-hathi-294.png",
+          "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+          "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+          "sha256": "db5ec50c5aed4c3bb34af7b0f4363d691c6c74f154abded0f2eb2c0b937287bd",
+          "pixels": [
+            2480,
+            4084
+          ],
+          "pdf_page": 294,
+          "hathi_page": 294,
+          "image_object": 4110,
+          "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+          "printed_page": 286
         }
       ],
       "revival": {
@@ -6588,7 +6668,7 @@
       "id": "latin-condensed-1889",
       "name": "Latin Condensed 1889",
       "style": "Regular",
-      "version": "1.001",
+      "version": "1.002",
       "postscript_name": "LatinCondensed1889-Regular",
       "year": 1889,
       "designer": "Unidentified in the consulted historical specimens",
@@ -6597,36 +6677,74 @@
       "license": "MIT OR OFL-1.1",
       "copyright": "Copyright (c) 2026 Harold Lehmann",
       "sample_text": "Roman Astronomical Books",
-      "observed": "All capitals, lowercase and figures trace to the 24-point Latin Condensed alphabet in the United States Government Printing Office’s 1897 Job Division specimen. Boston’s 1889 showing supplies the dollar sign and right apostrophe. Ryan’s 1894 specimen supplies the period, comma and hyphen. The 72-point Pony specimen supplies the current E and F outlines.",
-      "reconstructed": "Digital spacing and line metrics are provided for the traced impressions. The straight apostrophe key shares the observed right apostrophe outline. Every other non-space character has its own directly traced impression.",
+      "observed": "The complete 24-point alphabet and figures of the United States Government Printing Office’s 1897 Job Division specimen establish the design. Boston supplies the dollar sign. Ryan supplies the period, comma and hyphen. The 72-point Pony specimen supplies E and F. Marder, Luse & Co. supply A, L, M, N, S, T, c, d, e, f, l, m, n, o, r, s, t, 6, 8 and the apostrophe.",
+      "reconstructed": "Separate the feet of x and close a pinhole in M. Digital spacing and line metrics follow the existing alphabet. Both apostrophe keys use the Chicago mark.",
       "sources": [
         {
           "title": "Boston Type Foundry specimen (1889), Latin Condensed, printed p. 142, archive leaf 148",
           "url": "https://archive.org/details/specimenbookfrom00unse/page/n148/mode/1up",
           "file": "reference/boston-1889-leaf-148.jp2",
           "rights": "1889 United States publication, public domain by age. Library of Congress contributed the scan and reports no known copyright restrictions. Original archived JP2 member retained.",
-          "rights_url": "https://archive.org/metadata/specimenbookfrom00unse"
+          "rights_url": "https://archive.org/metadata/specimenbookfrom00unse",
+          "sha256": "2e9bc9510d397e800f41126c1093103a2e01b7e8d8e1cef6879ae8e9a1f56e7f"
         },
         {
           "title": "Specimens of the Job Division, Government Printing Office (1897), Latin Condensed, printed p. 40, archive leaf 89",
           "url": "https://archive.org/details/specimensofjobdi00unit/page/n89/mode/1up",
           "file": "reference/gpo-1897-leaf-89.jp2",
           "rights": "1897 United States publication, public domain by age. Scan and edition provenance are recorded in the archived item metadata. Original archived JP2 member retained.",
-          "rights_url": "https://archive.org/metadata/specimensofjobdi00unit"
+          "rights_url": "https://archive.org/metadata/specimensofjobdi00unit",
+          "sha256": "de5e63485a815aaf0c2c4a2efeaf623e83f8ee888494e5548d503497c1527910"
         },
         {
           "title": "Ryan, Latest standard faces of type (1894), Latin Condensed, printed p. 180, archive leaf 186",
           "url": "https://archive.org/details/lateststandardfa00ryan/page/n186/mode/1up",
           "file": "reference/ryan-1894-leaf-186.jp2",
           "rights": "1894 United States publication, public domain by age. Scan and edition provenance are recorded in the archived item metadata. Original archived JP2 member retained.",
-          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan",
+          "sha256": "da7e8b916e347007d758a149bfe94e5ebe1733dd13c1bc603713008e12636a72"
         },
         {
           "file": "reference/bbs-pony-1893-p153.png",
           "title": "Barnhart Bros. & Spindler, Pony Specimen Book and Price List (1893–94), printed p. 153",
           "url": "https://books.google.com/books?id=WQdQAAAAYAAJ&pg=PA153",
           "rights": "1893–94 US publication, public domain by age. New York Public Library copy digitized by Google.",
-          "rights_url": "https://hdl.handle.net/2027/nyp.33433006348530"
+          "rights_url": "https://hdl.handle.net/2027/nyp.33433006348530",
+          "sha256": "ba9a5c8a333729253577612fac629b626ff3097c4693b5624ef8dd651672dd98"
+        },
+        {
+          "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 297, printed page 289.",
+          "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=297",
+          "file": "reference/marder-luse-1890-hathi-297.png",
+          "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+          "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+          "sha256": "df378ef9fd2e37e94f8cda7a96a9b6dfc58d3f5fd64627fe711f1eb917037a64",
+          "pixels": [
+            1240,
+            2042
+          ],
+          "pdf_page": 297,
+          "hathi_page": 297,
+          "image_object": 4152,
+          "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+          "printed_page": 289
+        },
+        {
+          "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 296, printed page 288.",
+          "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=296",
+          "file": "reference/marder-luse-1890-hathi-296.png",
+          "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+          "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+          "sha256": "aecfeb7f9fa80471298d4b5670739ed3805ba3553b88deb8c11d616c04d53741",
+          "pixels": [
+            2480,
+            4084
+          ],
+          "pdf_page": 296,
+          "hathi_page": 296,
+          "image_object": 4138,
+          "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+          "printed_page": 288
         }
       ],
       "character_style": "mixed-case",
@@ -6990,6 +7108,105 @@
       },
       "characters": 74,
       "glyphs": 101
+    },
+    {
+      "schema_version": 1,
+      "id": "lithotint-1888",
+      "name": "Lithotint 1888",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "Lithotint1888-Regular",
+      "year": 1888,
+      "designer": "William F. Capitain",
+      "foundry": "Marder, Luse & Co., Chicago",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "character_style": "mixed-case",
+      "sample_text": "National Bank",
+      "description": "Wavy display letters with a fine horizontal tint, a close black shadow and curling tails.",
+      "observed": "The signed design sheet shows both alphabets, figures, ten marks, a second e, n and s, and three logotypes. The Chicago, Ryan and American Type Founders Company impressions show the tint and the shade at working sizes.",
+      "reconstructed": "Redraw broken contours, restore the interrupted rules at the pitch of the large settings and sweep the shadow along the diagonal. Level each setting while keeping the stepped heights of the figures.",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789&$.,:;-’!?'",
+      "character_set_notes": "A–Z, a–z, 0–9, ampersand, dollar, period, comma, colon, semicolon, hyphen, apostrophe, exclamation and question mark. Both apostrophe keys share one drawing.",
+      "sources": [
+        {
+          "title": "William F. Capitain, United States Design Patent D18,613, September 18, 1888",
+          "file": "reference/us-design-patent-D18613.pdf",
+          "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D018613",
+          "sha256": "de405d406a255eb8b058ab75daec3f6bcba59e5668bce83442a4a091b552dfdf",
+          "selected_plate": "reference/us-design-patent-D18613-native-sheet-1.png",
+          "selected_plate_sha256": "7d973e6eae06907bf5b1f11299071b3443edd40949ce23f9a1eae4c0fbdff1c2",
+          "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D018613",
+          "rights": "Original United States patent publication in the public domain by age."
+        },
+        {
+          "title": "Marder, Luse & Co., Price List and Printers’ Purchasing Guide (1890), Lithotint, printed p. 343",
+          "file": "reference/marder-luse-1890-p343-lithotint.png",
+          "printed_page": 343,
+          "pdf_page": 351,
+          "sha256": "3465c42d9cc555da26f6311a3295bf03d3842302c1db4b4deb51778256042058",
+          "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=351",
+          "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+          "rights": "University of Michigan copy. Public domain by age. HathiTrust lists the volume as public domain."
+        },
+        {
+          "title": "Abridged Specimen Book of Printing Type from Marder, Luse & Co., Type Founders, Chicago, Ill., 1889. New York Public Library copy, HathiTrust page 64, printed page 58.",
+          "url": "https://hdl.handle.net/2027/nyp.33433000824080?urlappend=%3Bseq=64",
+          "file": "reference/marder-luse-1889-hathi-064.png",
+          "rights": "Original United States printing published in Chicago in 1889. The printing is in the public domain.",
+          "rights_url": "https://hdl.handle.net/2027/nyp.33433000824080",
+          "sha256": "cd12d2fa4d666272b850bf0add84b4a4bb4d894d40915a6b6e1383dd2cad175f",
+          "pixels": [
+            4968,
+            6814
+          ],
+          "pdf_page": 64,
+          "hathi_page": 64,
+          "image_object": 890,
+          "source_pdf_sha256": "6de15b9425fe4385c3eadc631d03081ce0954392a42e91327367f0a030539ffc",
+          "printed_page": 58
+        },
+        {
+          "title": "John Ryan, Latest and Standard Faces in Type (1894), Lithotint, printed p. 85",
+          "file": "reference/ryan-1894-leaf-091.jp2",
+          "printed_page": 85,
+          "archive_leaf": 91,
+          "url": "https://archive.org/details/lateststandardfa00ryan/page/n91/mode/1up",
+          "sha256": "74af74bc4beb6f9110e835e81b5c1f12e8994324f5756cfc74c3bf243c74de63",
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan",
+          "rights": "Original United States edition published in 1894, public domain by age."
+        },
+        {
+          "title": "American Type Founders Company, Pacific Coast Blue Book (1896), Lithotint, printed p. 502",
+          "file": "reference/pacific-coast-blue-book-1896-leaf-506.jp2",
+          "printed_page": 502,
+          "archive_leaf": 506,
+          "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n506/mode/1up",
+          "sha256": "f29b3f3694422305465aed1998aadbe5a9b02360f3d1cf2e7a4cfdeedfd30605",
+          "rights_url": "https://archive.org/metadata/pacificcoastblue00amerrich",
+          "rights": "Original United States edition published in 1896, public domain by age."
+        },
+        {
+          "title": "American Type Founders Company, Specimens of Type (Philadelphia, 1896), Lithotint Series, printed p. 474, historical part 21, PDF page 2.",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-21-publicdomain.pdf#page=2",
+          "file": "reference/american-type-founders-company-1896-p474.jpg",
+          "printed_page": 474,
+          "pdf_page": 2,
+          "sha256": "1403da4bb18ac70f474c21f22752322cfa36d9bda646f853752d529a4bdbda39",
+          "rights_url": "https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html",
+          "rights": "United States publication of 1896, public domain by age. Native historical page in the Garland facsimile digitized by CircuitousRoot."
+        }
+      ],
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "fontTools",
+          "skia-pathops 0.9.0"
+        ],
+        "notes": "Discretionary ligatures join Co, Ch and Th. Stylistic sets 1 to 3 select the small capital form of e, the short n and the descending s respectively."
+      },
+      "characters": 74,
+      "glyphs": 80
     },
     {
       "schema_version": 1,
@@ -7631,12 +7848,12 @@
       "style": "Regular",
       "postscript_name": "MarderLuseCircularGothic1889-Regular",
       "year": 1889,
-      "version": "1.000",
+      "version": "1.001",
       "designer": "William F. Capitain",
       "foundry": "Marder, Luse & Co., Chicago",
       "description": "A light, forward-sloping Gothic with a low V-shaped bar crossing A and H, a hooked Q and a long final stroke on n.",
-      "observed": "The Chicago specimen sets Circular Gothic in five sizes. The A in COMPANY and the H in TELEPHONE extend below the line. Palmer & Rey show the same broad W and rounded terminals. William F. Capitain’s drawing shows two forms of H and M and the paired vowels.",
-      "reconstructed": "Chicago supplies 48 outlines, Palmer & Rey supply eleven and the signed patent drawing supplies sixteen, including X, Z, j and q. The space, spacing pairs, baseline alignment and allowances for curved letters are editorial. The question mark follows the separation of the dot in the drawing.",
+      "observed": "The Chicago specimen sets Circular Gothic in five sizes. The A in COMPANY and the H in TELEPHONE extend below the line. Palmer & Rey show the same broad W and rounded terminals. William F. Capitain’s drawing shows two forms of H and M and the paired vowels. The five sizes recur on page 355 of the Chicago guide for 1890. The larger figures in 475 and both forms of K are particularly clear.",
+      "reconstructed": "The Chicago specimens supply 44 outlines from 1889 and eight from 1890. Palmer & Rey supply eight and the signed patent drawing supplies fifteen, including X, Z, j and q. The space, spacing pairs, baseline alignment and allowances for curved letters are editorial. The question mark follows the separation of the dot in the drawing.",
       "character_style": "mixed-case",
       "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,;:!?-&$ÆŒæœ",
       "character_set_notes": "Complete upper and lower case, all ten figures, nine punctuation and currency signs, Æ, Œ, æ, œ and space.",
@@ -7690,6 +7907,23 @@
           ],
           "pdf_page": 1,
           "source_pdf_sha256": "0439890aef292e1f3917d9ba68b586cab9fbd86e320e7f6c5465cf6e374b7cf3"
+        },
+        {
+          "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 363, printed page 355.",
+          "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=363",
+          "file": "reference/marder-luse-1890-hathi-363.png",
+          "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+          "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+          "sha256": "3a8e324156a722397ec447daa45de38a74b6d8fb0ec08a04878fca54f3023fbc",
+          "pixels": [
+            2456,
+            4080
+          ],
+          "pdf_page": 363,
+          "hathi_page": 363,
+          "image_object": 5076,
+          "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+          "printed_page": 355
         }
       ],
       "revival": {
@@ -7978,6 +8212,68 @@
       "copyright": "Copyright (c) 2026 Harold Lehmann",
       "characters": 104,
       "glyphs": 104
+    },
+    {
+      "schema_version": 1,
+      "id": "mentor-1882",
+      "name": "Mentor 1882",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "Mentor1882-Regular",
+      "year": 1882,
+      "designer": "Carl Müller",
+      "foundry": "Marder, Luse & Co., Chicago",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "character_style": "capitals-only",
+      "sample_text": "CHICAGO ALUMNI",
+      "description": "Carl Müller’s bold capitals with split serifs and a fine detached shadow.",
+      "observed": "D12,796 gives the complete capitals, Æ and Œ, figures and marks. The printed pages show the fine parallel strokes below and to the right of the letters.",
+      "reconstructed": "Redraw the detached shade where it fades in the patent. The interruptions follow the two commercial printings. The reconstruction of faint shadows on the punctuation follows the letters. Spacing and pair adjustments are editorial.",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZ&ÆŒ.,’-:;!?$1234567890abcdefghijklmnopqrstuvwxyzæœ'",
+      "character_set_notes": "A–Z, Æ, Œ, 0–9, ampersand, dollar sign and eight punctuation marks. Lowercase keys call the capitals. Both apostrophe keys produce the curved form.",
+      "sources": [
+        {
+          "title": "Carl Müller, United States Design Patent D12,796, February 28, 1882",
+          "file": "reference/us-design-patent-D12796.pdf",
+          "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D012796",
+          "sha256": "f8b4b32431b957aaf933fc1a8670f0fbb4efa40926bed186f16fc4eddd648150",
+          "selected_plate": "reference/us-design-patent-D12796-native-sheet-1.png",
+          "selected_plate_sha256": "345949c1b9b729ee1d8e5143f988c8614f4e9cd8782acf20705f9a851b057730",
+          "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D012796",
+          "rights": "Original United States patent publication in the public domain by age."
+        },
+        {
+          "title": "Marder, Luse & Co., Price List and Printers’ Purchasing Guide (1890), Mentor, printed p. 367",
+          "file": "reference/marder-luse-1890-p367-mentor.png",
+          "printed_page": 367,
+          "pdf_page": 375,
+          "sha256": "51fb845d233158e6371361991c7bed1d765ead0bf1c5b32b6834fdf383aa6236",
+          "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=375",
+          "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+          "rights": "University of Michigan copy. Public domain by age. HathiTrust lists the volume as public domain."
+        },
+        {
+          "title": "Palmer & Rey, Third Revised Specimen Book (1887), Mentor, printed p. 166",
+          "file": "reference/palmer-rey-1887-leaf-176.jp2",
+          "printed_page": 166,
+          "archive_leaf": 176,
+          "sha256": "c70faca8b3fbc7274ac347e25edcd061a85c8363bc344c208000762c866c6886",
+          "url": "https://archive.org/details/thirdrevisedspec00palmrich/page/n176/mode/1up",
+          "rights_url": "https://archive.org/metadata/thirdrevisedspec00palmrich",
+          "rights": "United States publication of 1887 in the public domain by age. Original scan at the Internet Archive."
+        }
+      ],
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "fontTools",
+          "skia-pathops 0.9.0"
+        ],
+        "notes": "One scalable capital alphabet from the design sheet and two named specimen pages. The terminal and centre ornaments are separate pieces."
+      },
+      "characters": 78,
+      "glyphs": 50
     },
     {
       "schema_version": 1,
@@ -8557,7 +8853,7 @@
       "schema_version": 1,
       "id": "octagon-1885",
       "name": "Octagon 1885",
-      "version": "1.000",
+      "version": "1.001",
       "postscript_name": "Octagon1885-Regular",
       "style": "Regular",
       "year": 1885,
@@ -8565,9 +8861,9 @@
       "foundry": "Marder, Luse & Co., Chicago",
       "license": "MIT OR OFL-1.1",
       "copyright": "Copyright (c) 2026 Harold Lehmann",
-      "description": "Caps and lowercase constructed from thin connecting strokes and clipped corners, with an original forward incline.",
-      "observed": "Both original cases, ten figures, Æ, Œ, æ, œ and directly witnessed marks in the 1885 design patent. Stronger commercial impressions supply six forms from the 1889 specimen.",
-      "reconstructed": "Digital alignment, spacing and optical-body harmonization. A straight apostrophe key maps to the original curved apostrophe.",
+      "description": "Thin straight strokes, cut corners and a backward incline, with crossed diagonals in M and W.",
+      "observed": "Both cases, paired vowels, figures and marks from the original design patent. Palmer & Rey’s Octagon Inclined and the 1889 and 1890 Chicago books show the working proportions. The 1890 page specifies common top and bottom lines.",
+      "reconstructed": "Redraw the centre lines between measured corners. Restore a consistent stroke and the angle of the stems. Keep the digital advances. The keyboard apostrophe selects the printed curved mark.",
       "character_style": "mixed-case",
       "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789ÆŒæœ&$.,;:-!?’'",
       "sample_text": "Artistic and Neat Designs",
@@ -8591,14 +8887,40 @@
           "sha256": "b859e1fe9a46495fd483d9ee896c814099921cfda13fa80af4431ae5ba41f24a",
           "rights": "United States catalogue published March 1889 in the public domain by age. New York Public Library copy.",
           "rights_url": "https://babel.hathitrust.org/cgi/pt?id=nyp.33433000824080"
+        },
+        {
+          "title": "Palmer & Rey, Third Revised Specimen Book (1887), Octagon Inclined, printed p. 162",
+          "file": "reference/palmer-rey-1887-n0172.jp2",
+          "printed_page": 162,
+          "archive_leaf": 172,
+          "sha256": "66f49160ba56c5164a32a39a398eb3f047ef9d859f8acf1f006884812359e05e",
+          "url": "https://archive.org/details/thirdrevisedspec00palmrich/page/n172/mode/1up",
+          "rights_url": "https://archive.org/metadata/thirdrevisedspec00palmrich",
+          "rights": "United States publication of 1887 in the public domain by age. Original scan at the Internet Archive."
+        },
+        {
+          "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 362, printed page 354.",
+          "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=362",
+          "file": "reference/marder-luse-1890-hathi-362.png",
+          "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+          "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+          "sha256": "d8dfaf4a4dc846a76008c9455ae1a0b39657849fccadb6bf9c42cf6867c2a547",
+          "pixels": [
+            2464,
+            4084
+          ],
+          "pdf_page": 362,
+          "hathi_page": 362,
+          "image_object": 5062,
+          "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+          "printed_page": 354
         }
       ],
       "revival": {
         "author": "Harold Lehmann",
         "tools": [
-          "Pillow",
-          "Potrace 1.16",
-          "fontTools"
+          "fontTools",
+          "skia-pathops 0.9.0"
         ],
         "notes": "The original patented letter construction and incline are retained."
       },
@@ -8699,15 +9021,15 @@
       "style": "Regular",
       "postscript_name": "PalmerReyConcave1887-Regular",
       "year": 1887,
-      "version": "1.000",
+      "version": "1.001",
       "designer": "Uncredited in the specimen",
       "foundry": "Palmer & Rey",
       "description": "Wide display capitals with scooped stems, pointed bowls and a loop in the tail of Q.",
-      "observed": "Palmer & Rey printed Concave in ten sizes. GOLD PINS shows the pointed O and the deeply curved sides of I. A note beneath that line says that figures accompany each size. Other printers show the J in JACKDAW, Q in SQUALLS and Z in MATERIALIZED.",
-      "reconstructed": "The larger Palmer & Rey impressions supply 21 capitals. Cincinnati supplies F, the figures 1 through 9 and the two stops. Marder, Luse & Co. supply J, Q and X. The MacKellar, Smiths & Jordan setting supplies Z and zero. The common cap line, overshoots, space, bearings, pair spacing and shared figure width are editorial.",
+      "observed": "Palmer & Rey printed Concave in ten sizes. GOLD PINS shows the pointed O and the deeply curved sides of I. A note beneath that line says that figures accompany each size. Other printers show the J in JACKDAW, Q in SQUALLS and Z in MATERIALIZED. The 1890 Chicago guide prints BATTLE-AXES with a heavy hyphen, and CARDINAL’S with a deep apostrophe.",
+      "reconstructed": "Palmer & Rey supply 16 capitals. Cincinnati supplies F, the figures 1 through 9 and the comma and period. The two books of Marder, Luse & Co. supply B, C, H, J, M, Q, X and Y, the hyphen and the apostrophe. MacKellar, Smiths & Jordan supply Z and zero. The common cap line, overshoots, space, bearings, pair spacing and shared figure width are editorial.",
       "character_style": "capitals-only",
-      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789.,",
-      "character_set_notes": "A through Z, all ten figures, period, comma and space. The stars and ends between words are separately catalogued ornaments.",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789.,-’'",
+      "character_set_notes": "A through Z, all ten figures, period, comma, hyphen, apostrophe and space. The keyboard apostrophe and right single quotation mark share an outline. The stars and ends between words are separately catalogued ornaments.",
       "license": "MIT OR OFL-1.1",
       "copyright": "Copyright (c) 2026 Harold Lehmann",
       "sample_text": "GOLD PINS",
@@ -8786,6 +9108,23 @@
             3025,
             4201
           ]
+        },
+        {
+          "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 289, printed page 281.",
+          "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=289",
+          "file": "reference/marder-luse-1890-hathi-289.png",
+          "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+          "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+          "sha256": "8af498ee63b286ac89f031c428aec645e06601e64166efdfd138a196b326b803",
+          "pixels": [
+            2480,
+            4084
+          ],
+          "pdf_page": 289,
+          "hathi_page": 289,
+          "image_object": 4040,
+          "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+          "printed_page": 281
         }
       ],
       "revival": {
@@ -8795,10 +9134,10 @@
           "Potrace 1.16",
           "FontTools"
         ],
-        "notes": "Five specimens supply one set of capitals and figures. The inventory links each outline to its printed line. Adjustments to the scan angle precede tracing."
+        "notes": "Six specimen pages supply one set of capitals and figures. The inventory links each outline to its printed line. Adjustments to the scan angle precede tracing."
       },
-      "characters": 39,
-      "glyphs": 40
+      "characters": 42,
+      "glyphs": 42
     },
     {
       "schema_version": 1,
@@ -9179,17 +9518,17 @@
       "style": "Regular",
       "postscript_name": "PalmerReyOldStyleAntique1887-Regular",
       "year": 1887,
-      "version": "1.000",
+      "version": "1.001",
       "designer": "Uncredited in the specimen",
       "foundry": "Palmer & Rey",
       "description": "A broad slab serif with a long foot on the L, a descending J and old-style figures.",
-      "observed": "Palmer & Rey printed Old Style Antique in seven sizes. The Great Primer setting reads “EVERY MAN WILL BE THY Friend if thou hast wherewith to spend 8”. The Government Printing Office shows four complete alphabets under the same name.",
-      "reconstructed": "The 1897 sheet supplies the capitals J, Q, X and Z and the lowercase j, q, x and z missing from this page. Its clear impressions of C, G, K, P, b, g, y and the figures 0 through 3 complete the selection. The other printed characters come from Palmer & Rey. The two pages agree on the shape of the L, the curled foot of t and the heights of the low figures. Vertical alignment, spacing and pair adjustments are editorial.",
+      "observed": "Palmer & Rey printed Old Style Antique in seven sizes. The Great Primer setting reads “EVERY MAN WILL BE THY Friend if thou hast wherewith to spend 8”. The Government Printing Office shows four complete alphabets under the same name. The Chicago guide of 1890 shows the hyphen in HIGH-PRESSURE and a large x in Exhibition.",
+      "reconstructed": "The 1897 sheet supplies J, Q, X, Z, j, q and z as well as the clearer C, G, K, P, g, y and 0 through 2. Marder, Luse & Co. supply M, b, t, x, 3, 4 and the hyphen. The remaining printed characters come from Palmer & Rey. The books agree on the foot of L, the curl of t and the heights of the low figures. Vertical alignment, spacing and pair adjustments are editorial.",
       "license": "MIT OR OFL-1.1",
       "copyright": "Copyright (c) 2026 Harold Lehmann",
       "character_style": "mixed-case",
-      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,;’",
-      "character_set_notes": "Both cases, all ten figures, space, period, comma, semicolon and right single quotation mark for the apostrophe.",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,;’-'",
+      "character_set_notes": "Both cases, all ten figures, space, period, comma, semicolon, hyphen and apostrophe. The two apostrophe positions share an outline.",
       "sample_text": "Old Style Antique",
       "sources": [
         {
@@ -9222,6 +9561,23 @@
             3813
           ],
           "printed_page": 69
+        },
+        {
+          "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 218, printed page 212.",
+          "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=218",
+          "file": "reference/marder-luse-1890-hathi-218.png",
+          "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+          "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+          "sha256": "c3816e5aaf138244c6776ee42cb4dd20e028b289464192e16d32b32f337bbfdc",
+          "pixels": [
+            2486,
+            4094
+          ],
+          "pdf_page": 218,
+          "hathi_page": 218,
+          "image_object": 3046,
+          "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+          "printed_page": 212
         }
       ],
       "revival": {
@@ -9233,8 +9589,8 @@
         ],
         "notes": "The inventory records the book, body and source position for each printed character. All bodies contribute to one scalable design."
       },
-      "characters": 67,
-      "glyphs": 68
+      "characters": 69,
+      "glyphs": 69
     },
     {
       "schema_version": 1,
@@ -9696,6 +10052,75 @@
       "copyright": "Copyright (c) 2026 Harold Lehmann",
       "characters": 104,
       "glyphs": 104
+    },
+    {
+      "schema_version": 1,
+      "id": "roumanian-1886",
+      "name": "Roumanian 1886",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "Roumanian1886-Regular",
+      "year": 1886,
+      "designer": "William F. Capitain",
+      "foundry": "Marder, Luse & Co., Chicago",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "character_style": "capitals-only",
+      "sample_text": "FLYING 3",
+      "description": "Wide capitals with curved sides, pointed bowls and a fine line of shadow below and to the right.",
+      "observed": "D17,004 shows all the capitals, ten figures and ten marks. Two Chicago specimens show how the shadow meets each bowl and where the fine line ends on the stems.",
+      "reconstructed": "Redraw the thin line around the shifted edge, restoring faint sections on the figures and punctuation. Level the rows and adjust the spacing for digital setting.",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZ&$1234567890.,:;-’!?abcdefghijklmnopqrstuvwxyz'",
+      "character_set_notes": "A–Z, 0–9, ampersand, dollar, period, comma, colon, semicolon, hyphen, apostrophe, exclamation and question mark. Lowercase keys call the capitals. Both apostrophe keys call the same drawing.",
+      "sources": [
+        {
+          "title": "William F. Capitain, United States Design Patent D17,004, November 30, 1886",
+          "file": "reference/us-design-patent-D17004.pdf",
+          "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D017004",
+          "sha256": "a8c2b4cb6a4cd487fc3ab5bcbe6d4b923338efbd6a596de00aa4983b34ae1116",
+          "selected_plate": "reference/us-design-patent-D17004-native-sheet-1.png",
+          "selected_plate_sha256": "e44f8ab51d9484a2783b476b6803fe1e4412624c026165ea4735afedbc51b68e",
+          "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D017004",
+          "rights": "Original United States patent publication in the public domain by age."
+        },
+        {
+          "title": "Marder, Luse & Co., Price List and Printers’ Purchasing Guide (1890), Roumanian, printed p. 368",
+          "file": "reference/marder-luse-1890-p368-roumanian.png",
+          "printed_page": 368,
+          "pdf_page": 376,
+          "sha256": "0562a6a27cf606a73552eade982e22a69374ccc1cc50c992cfb34d218c28d9e9",
+          "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=376",
+          "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+          "rights": "University of Michigan copy. Public domain by age. HathiTrust lists the volume as public domain."
+        },
+        {
+          "title": "Abridged Specimen Book of Printing Type from Marder, Luse & Co., Type Founders, Chicago, Ill., 1889. New York Public Library copy, HathiTrust page 69, printed page 63.",
+          "url": "https://hdl.handle.net/2027/nyp.33433000824080?urlappend=%3Bseq=69",
+          "file": "reference/marder-luse-1889-hathi-069.png",
+          "rights": "Original United States printing published in Chicago in 1889. The printing is in the public domain.",
+          "rights_url": "https://hdl.handle.net/2027/nyp.33433000824080",
+          "sha256": "3e97c81c30de51d0e54b5446b3e82600edeaac554e1b4d84771c2232c8ab2a48",
+          "pixels": [
+            2484,
+            3407
+          ],
+          "pdf_page": 69,
+          "hathi_page": 69,
+          "image_object": 960,
+          "source_pdf_sha256": "6de15b9425fe4385c3eadc631d03081ce0954392a42e91327367f0a030539ffc",
+          "printed_page": 63
+        }
+      ],
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "fontTools",
+          "skia-pathops 0.9.0"
+        ],
+        "notes": "The solid face sits on the baseline. Its thin lower line extends below it. The cross and curled line ends in the specimen are separate ornaments."
+      },
+      "characters": 74,
+      "glyphs": 48
     },
     {
       "schema_version": 1,
@@ -10623,6 +11048,58 @@
     },
     {
       "schema_version": 1,
+      "id": "spartan-1886",
+      "name": "Spartan 1886",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "Spartan1886-Regular",
+      "year": 1886,
+      "designer": "William F. Capitain",
+      "foundry": "Marder, Luse & Co., Chicago",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "character_style": "capitals-only",
+      "sample_text": "FAMOUS MEN",
+      "description": "Outlined capitals with round beads on the stems, curled terminals and a notched R.",
+      "observed": "The complete capital alphabet, figures, dollar, ampersand and seven punctuation marks follow D17,013. The Chicago impression shows the interior line, projections and stem widths at four sizes.",
+      "reconstructed": "Restore thin strokes and the continuous line around the face using the large Chicago settings for weight. Level the rows and fit the letters digitally.",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZ&$1234567890.,:;-!?abcdefghijklmnopqrstuvwxyz",
+      "character_set_notes": "A–Z, 0–9, dollar, ampersand, period, comma, colon, semicolon, hyphen, exclamation and question mark. Lowercase keys call the capitals.",
+      "sources": [
+        {
+          "title": "William F. Capitain, United States Design Patent D17,013, December 7, 1886",
+          "file": "reference/us-design-patent-D17013.pdf",
+          "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D017013",
+          "sha256": "8049a46709769094c1f914b616da35358614209c4af1d1bde4281d67991b6bc6",
+          "selected_plate": "reference/us-design-patent-D17013-native-sheet-1.png",
+          "selected_plate_sha256": "2be3994cab2024512717737b55a569a278c8ea803f9f5d3623a8aa85845523aa",
+          "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D017013",
+          "rights": "Original United States patent publication in the public domain by age."
+        },
+        {
+          "title": "Marder, Luse & Co., Price List and Printers’ Purchasing Guide (1890), Spartan, printed p. 366",
+          "file": "reference/marder-luse-1890-p366-spartan.png",
+          "printed_page": 366,
+          "pdf_page": 374,
+          "sha256": "8c3124cf413901db9398de3147fc41ad37f4b7e0591ab6967573bcd096b8dce4",
+          "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=374",
+          "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+          "rights": "University of Michigan copy. Public domain by age. HathiTrust lists the volume as public domain."
+        }
+      ],
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "fontTools",
+          "skia-pathops 0.9.0"
+        ],
+        "notes": "A single display alphabet. The price list states that all sizes line at the bottom. The letter bodies share a baseline and curved terminals overshoot it."
+      },
+      "characters": 72,
+      "glyphs": 47
+    },
+    {
+      "schema_version": 1,
       "id": "spencerian-ornamented-capitals-1894",
       "name": "Spencerian Ornamented Capitals 1894",
       "style": "Regular",
@@ -10874,7 +11351,7 @@
       "id": "trinal-1888",
       "name": "Trinal 1888",
       "style": "Regular",
-      "version": "1.003",
+      "version": "1.004",
       "postscript_name": "Trinal1888-Regular",
       "year": 1888,
       "designer": "William F. Capitain",
@@ -10882,7 +11359,7 @@
       "description": "Curled Victorian capitals with fine serifs, open bowls, and looping terminals, based on Trinal’s larger sizes.",
       "license": "MIT OR OFL-1.1",
       "sample_text": "PENSION BUREAU",
-      "observed": "A–Z, 0–9 and ampersand, from the 1888 patent and named 1888, 1889 and 1894 specimens. The 24-point letters anchor the revival; documented 18- and 36-point impressions and the patent supply missing forms. K, Q, W, Z, 0, 6 and 7 are redrawn to repair damaged or rough patent impressions. H and M follow the 36-point TRIUMPHS in the 1889 specimen.",
+      "observed": "A–Z, 0–9 and ampersand, from the 1888 patent and named 1888, 1889, 1890 and 1894 specimens. The 24-point letters anchor the revival; documented 18- and 36-point impressions and the patent supply missing forms. Q, W, Z, 0, 6 and 7 are redrawn to repair damaged or rough patent impressions. H and M follow the 36-point TRIUMPHS in the 1889 specimen. K and O follow TALK and MORNING in the 1890 guide.",
       "reconstructed": "Modern punctuation and symbols are newly drawn companions. Lowercase input aliases the capitals; this is a capitals-only display face. Spacing, kerning and harmonisation between optical sizes are new. The separate swash initial alphabet and small-size variants are not included.",
       "sources": [
         {
@@ -10890,28 +11367,32 @@
           "url": "https://archive.org/details/lateststandardfa00ryan/page/130/mode/1up",
           "file": "reference/ryan-1894-p130.png",
           "rights": "1894 US publication, beyond the 95-year maximum term. Library of Congress scan; Archive metadata states that the Library of Congress is unaware of copyright restrictions. Metadata evidence retained in reference/ryan-rights.json.",
-          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan",
+          "sha256": "12d85e2d51d4824c4206cfd6ddf2b808315995dda176a780da5a2c7263835899"
         },
         {
           "title": "John Ryan Foundry, Latest and Standard Faces in Type (September 1894), p. 131",
           "url": "https://archive.org/details/lateststandardfa00ryan/page/131/mode/1up",
           "file": "reference/ryan-1894-p131.png",
           "rights": "1894 US publication, beyond the 95-year maximum term. Library of Congress scan; Archive metadata states that the Library of Congress is unaware of copyright restrictions. Metadata evidence retained in reference/ryan-rights.json.",
-          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+          "rights_url": "https://archive.org/metadata/lateststandardfa00ryan",
+          "sha256": "ae455743d7fc91bd58339c39cba02c564596c6b7d253c89fc03e47f57c77e384"
         },
         {
           "title": "The Inland Printer, vol. 6, no. 2 (November 1888), pp. 138–139, Trinal advertisements",
           "url": "https://archive.org/details/sim_american-printer_1888-11_6_2/page/n49/mode/1up",
           "file": "reference/inland-printer-1888-p138.png",
           "rights": "US journal published in 1888; public domain under the maximum 95-year term. Internet Archive microfilm scan, a faithful reproduction of the historical page. Publication date and scan source retained in reference/printer-metadata.json.",
-          "rights_url": "https://www.copyright.gov/circs/circ15a.pdf"
+          "rights_url": "https://www.copyright.gov/circs/circ15a.pdf",
+          "sha256": "29d7206887752a9bc0cf2a274e2096d0fd9014c6f6d81a8798833d9d4ce49a96"
         },
         {
           "title": "William F. Capitain, US design patent D18,671, plate and specification (9 October 1888)",
           "url": "https://patents.google.com/patent/USD18671S/en",
           "file": "reference/USD18671.pdf",
           "rights": "1888 US patent publication, beyond the maximum copyright term; its specification grants a seven-year design patent term. Plate reproduced from the historical patent, not a later digital font.",
-          "rights_url": "https://www.copyright.gov/circs/circ15a.pdf"
+          "rights_url": "https://www.copyright.gov/circs/circ15a.pdf",
+          "sha256": "3a60e933ee938ba4bf23b9ac024f3bad0562aa7a11f3daf14bb113ab21c2ad2a"
         },
         {
           "title": "Abridged Specimen Book of Printing Type from Marder, Luse & Co., Type Founders, Chicago, Ill., 1889. New York Public Library copy, HathiTrust page 63, printed page 57.",
@@ -10929,6 +11410,40 @@
           "image_object": 876,
           "source_pdf_sha256": "6de15b9425fe4385c3eadc631d03081ce0954392a42e91327367f0a030539ffc",
           "printed_page": 57
+        },
+        {
+          "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 344, printed page 336.",
+          "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=344",
+          "file": "reference/marder-luse-1890-hathi-344.png",
+          "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+          "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+          "sha256": "89eb79ac6521c82c7352d5b014981a6861dc849f95d7da7d131b6a3e65d54cb1",
+          "pixels": [
+            2480,
+            4084
+          ],
+          "pdf_page": 344,
+          "hathi_page": 344,
+          "image_object": 4810,
+          "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+          "printed_page": 336
+        },
+        {
+          "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 345, printed page 337.",
+          "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=345",
+          "file": "reference/marder-luse-1890-hathi-345.png",
+          "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+          "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+          "sha256": "a9ba6074b3a6681dd2fb269a2b49f8f2ce079307fcfe8868aeda035139d1f5d8",
+          "pixels": [
+            2480,
+            4084
+          ],
+          "pdf_page": 345,
+          "hathi_page": 345,
+          "image_object": 4824,
+          "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+          "printed_page": 337
         }
       ],
       "revival": {
@@ -10945,6 +11460,75 @@
       "copyright": "Copyright (c) 2026 Harold Lehmann",
       "characters": 104,
       "glyphs": 78
+    },
+    {
+      "schema_version": 1,
+      "id": "utopian-1887",
+      "name": "Utopian 1887",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "Utopian1887-Regular",
+      "year": 1887,
+      "designer": "William F. Capitain",
+      "foundry": "Marder, Luse & Co., Chicago",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "character_style": "mixed-case",
+      "sample_text": "Roving Tribes",
+      "description": "Fine curled display letters with high-set lowercase, mortised capitals and a diagonal word for “and”.",
+      "observed": "The signed design sheet shows both alphabets, the figures, ten marks, four alternate letters and the joined Ch, Th and diagonal “and”. The two Chicago settings show the mortised letters at work and supply three further forms.",
+      "reconstructed": "Rebuild fine lines at consistent weight from the drawing and the large printed impressions. Level the rows and set the lowercase baseline above the foot of the capitals. Fit the digital pairs to approximate mortised type.",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789&$.,:;-’!?'",
+      "character_set_notes": "A–Z, a–z, 0–9, ampersand, dollar, period, comma, colon, semicolon, hyphen, apostrophe, exclamation and question mark. Both apostrophe keys share one drawing.",
+      "sources": [
+        {
+          "title": "William F. Capitain, United States Design Patent D17,629, August 16, 1887",
+          "file": "reference/us-design-patent-D17629.pdf",
+          "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D017629",
+          "sha256": "c5060f5f2aa1055280d98cd503043afbeed893a6b38edbd2a4304ce297292eb7",
+          "selected_plate": "reference/us-design-patent-D17629-native-sheet-1.png",
+          "selected_plate_sha256": "908e0a42415abb1c61d267f53f0c7fdf86171cf53899ca02606add3a6ea6c4bb",
+          "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D017629",
+          "rights": "Original United States patent publication in the public domain by age."
+        },
+        {
+          "title": "Marder, Luse & Co., Price List and Printers’ Purchasing Guide (1890), Utopian, printed p. 339",
+          "file": "reference/marder-luse-1890-p339-utopian.png",
+          "printed_page": 339,
+          "pdf_page": 347,
+          "sha256": "a7dfa4b19193bd00f8ca880bad8d37f152613d7b678d76c0d68995c34874675f",
+          "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=347",
+          "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+          "rights": "University of Michigan copy. Public domain by age. HathiTrust lists the volume as public domain."
+        },
+        {
+          "title": "Abridged Specimen Book of Printing Type from Marder, Luse & Co., Type Founders, Chicago, Ill., 1889. New York Public Library copy, HathiTrust page 59, printed page 53.",
+          "url": "https://hdl.handle.net/2027/nyp.33433000824080?urlappend=%3Bseq=59",
+          "file": "reference/marder-luse-1889-hathi-059.png",
+          "rights": "Original United States printing published in Chicago in 1889. The printing is in the public domain.",
+          "rights_url": "https://hdl.handle.net/2027/nyp.33433000824080",
+          "sha256": "35f97174318460622f7f7f61697aa9e80828e6b3e8f49ff146de92f4d1fd074c",
+          "pixels": [
+            4968,
+            6814
+          ],
+          "pdf_page": 59,
+          "hathi_page": 59,
+          "image_object": 820,
+          "source_pdf_sha256": "6de15b9425fe4385c3eadc631d03081ce0954392a42e91327367f0a030539ffc",
+          "printed_page": 53
+        }
+      ],
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "fontTools",
+          "skia-pathops 0.9.0"
+        ],
+        "notes": "Use discretionary ligatures for Ch, Th and the separate word and. Stylistic sets 1 to 4 offer the mortised A R W, plain A and T, pointed C and descending s respectively."
+      },
+      "characters": 74,
+      "glyphs": 84
     },
     {
       "schema_version": 1,

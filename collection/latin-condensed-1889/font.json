@@ -3,7 +3,7 @@
   "id": "latin-condensed-1889",
   "name": "Latin Condensed 1889",
   "style": "Regular",
-  "version": "1.001",
+  "version": "1.002",
   "postscript_name": "LatinCondensed1889-Regular",
   "year": 1889,
   "designer": "Unidentified in the consulted historical specimens",
@@ -12,36 +12,74 @@
   "license": "MIT OR OFL-1.1",
   "copyright": "Copyright (c) 2026 Harold Lehmann",
   "sample_text": "Roman Astronomical Books",
-  "observed": "All capitals, lowercase and figures trace to the 24-point Latin Condensed alphabet in the United States Government Printing Office’s 1897 Job Division specimen. Boston’s 1889 showing supplies the dollar sign and right apostrophe. Ryan’s 1894 specimen supplies the period, comma and hyphen. The 72-point Pony specimen supplies the current E and F outlines.",
-  "reconstructed": "Digital spacing and line metrics are provided for the traced impressions. The straight apostrophe key shares the observed right apostrophe outline. Every other non-space character has its own directly traced impression.",
+  "observed": "The complete 24-point alphabet and figures of the United States Government Printing Office’s 1897 Job Division specimen establish the design. Boston supplies the dollar sign. Ryan supplies the period, comma and hyphen. The 72-point Pony specimen supplies E and F. Marder, Luse & Co. supply A, L, M, N, S, T, c, d, e, f, l, m, n, o, r, s, t, 6, 8 and the apostrophe.",
+  "reconstructed": "Separate the feet of x and close a pinhole in M. Digital spacing and line metrics follow the existing alphabet. Both apostrophe keys use the Chicago mark.",
   "sources": [
     {
       "title": "Boston Type Foundry specimen (1889), Latin Condensed, printed p. 142, archive leaf 148",
       "url": "https://archive.org/details/specimenbookfrom00unse/page/n148/mode/1up",
       "file": "reference/boston-1889-leaf-148.jp2",
       "rights": "1889 United States publication, public domain by age. Library of Congress contributed the scan and reports no known copyright restrictions. Original archived JP2 member retained.",
-      "rights_url": "https://archive.org/metadata/specimenbookfrom00unse"
+      "rights_url": "https://archive.org/metadata/specimenbookfrom00unse",
+      "sha256": "2e9bc9510d397e800f41126c1093103a2e01b7e8d8e1cef6879ae8e9a1f56e7f"
     },
     {
       "title": "Specimens of the Job Division, Government Printing Office (1897), Latin Condensed, printed p. 40, archive leaf 89",
       "url": "https://archive.org/details/specimensofjobdi00unit/page/n89/mode/1up",
       "file": "reference/gpo-1897-leaf-89.jp2",
       "rights": "1897 United States publication, public domain by age. Scan and edition provenance are recorded in the archived item metadata. Original archived JP2 member retained.",
-      "rights_url": "https://archive.org/metadata/specimensofjobdi00unit"
+      "rights_url": "https://archive.org/metadata/specimensofjobdi00unit",
+      "sha256": "de5e63485a815aaf0c2c4a2efeaf623e83f8ee888494e5548d503497c1527910"
     },
     {
       "title": "Ryan, Latest standard faces of type (1894), Latin Condensed, printed p. 180, archive leaf 186",
       "url": "https://archive.org/details/lateststandardfa00ryan/page/n186/mode/1up",
       "file": "reference/ryan-1894-leaf-186.jp2",
       "rights": "1894 United States publication, public domain by age. Scan and edition provenance are recorded in the archived item metadata. Original archived JP2 member retained.",
-      "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+      "rights_url": "https://archive.org/metadata/lateststandardfa00ryan",
+      "sha256": "da7e8b916e347007d758a149bfe94e5ebe1733dd13c1bc603713008e12636a72"
     },
     {
       "file": "reference/bbs-pony-1893-p153.png",
       "title": "Barnhart Bros. & Spindler, Pony Specimen Book and Price List (1893–94), printed p. 153",
       "url": "https://books.google.com/books?id=WQdQAAAAYAAJ&pg=PA153",
       "rights": "1893–94 US publication, public domain by age. New York Public Library copy digitized by Google.",
-      "rights_url": "https://hdl.handle.net/2027/nyp.33433006348530"
+      "rights_url": "https://hdl.handle.net/2027/nyp.33433006348530",
+      "sha256": "ba9a5c8a333729253577612fac629b626ff3097c4693b5624ef8dd651672dd98"
+    },
+    {
+      "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 297, printed page 289.",
+      "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=297",
+      "file": "reference/marder-luse-1890-hathi-297.png",
+      "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+      "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+      "sha256": "df378ef9fd2e37e94f8cda7a96a9b6dfc58d3f5fd64627fe711f1eb917037a64",
+      "pixels": [
+        1240,
+        2042
+      ],
+      "pdf_page": 297,
+      "hathi_page": 297,
+      "image_object": 4152,
+      "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+      "printed_page": 289
+    },
+    {
+      "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 296, printed page 288.",
+      "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=296",
+      "file": "reference/marder-luse-1890-hathi-296.png",
+      "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+      "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+      "sha256": "aecfeb7f9fa80471298d4b5670739ed3805ba3553b88deb8c11d616c04d53741",
+      "pixels": [
+        2480,
+        4084
+      ],
+      "pdf_page": 296,
+      "hathi_page": 296,
+      "image_object": 4138,
+      "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+      "printed_page": 288
     }
   ],
   "character_style": "mixed-case",

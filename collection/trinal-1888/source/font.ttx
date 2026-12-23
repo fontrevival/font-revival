@@ -86,8 +86,8 @@
   <head>
     <!-- Most of this table will be recalculated by the compiler -->
     <tableVersion value="1.0"/>
-    <fontRevision value="1.0"/>
-    <checkSumAdjustment value="0x37de274"/>
+    <fontRevision value="1.004"/>
+    <checkSumAdjustment value="0x5b614b25"/>
     <magicNumber value="0x5f0f3cf5"/>
     <flags value="00000000 00000011"/>
     <unitsPerEm value="1000"/>
@@ -193,13 +193,13 @@
       Regular
     </namerecord>
     <namerecord nameID="3" platformID="3" platEncID="1" langID="0x409">
-      Trinal1888-Regular;1.000
+      Trinal1888-Regular;1.004
     </namerecord>
     <namerecord nameID="4" platformID="3" platEncID="1" langID="0x409">
       Trinal 1888 Regular
     </namerecord>
     <namerecord nameID="5" platformID="3" platEncID="1" langID="0x409">
-      Version 1.000
+      Version 1.004
     </namerecord>
     <namerecord nameID="6" platformID="3" platEncID="1" langID="0x409">
       Trinal1888-Regular
@@ -217,7 +217,7 @@
       https://github.com/haroldus-/font-revival
     </namerecord>
     <namerecord nameID="13" platformID="3" platEncID="1" langID="0x409">
-Font Revival font licensing
+      Font Revival font licensing
 
 Copyright (c) 2026 Harold Lehmann
 SPDX-License-Identifier: MIT OR OFL-1.1
@@ -369,7 +369,7 @@ FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
     </namerecord>
     <namerecord nameID="14" platformID="3" platEncID="1" langID="0x409">
-https://font-revival.com/FONT-LICENSES.txt
+      https://font-revival.com/FONT-LICENSES.txt
     </namerecord>
     <namerecord nameID="16" platformID="3" platEncID="1" langID="0x409">
       Trinal 1888
@@ -611,7 +611,7 @@ https://font-revival.com/FONT-LICENSES.txt
     <major value="1"/>
     <minor value="0"/>
     <CFFFont name="Trinal1888-Regular">
-      <version value="1.000"/>
+      <version value="1.004"/>
       <Notice value="Copyright (c) 2026 Harold Lehmann. Historical design: William F. Capitain."/>
       <Copyright value="Copyright (c) 2026 Harold Lehmann"/>
       <FullName value="Trinal 1888 Regular"/>
@@ -769,30 +769,31 @@ https://font-revival.com/FONT-LICENSES.txt
           endchar
         </CharString>
         <CharString name="H">
-          696 616 698 rmoveto
-          -3 -3 -33 -2 -37 hhcurveto
-          -76 1 1 1 33 -36 30 -32 7 -35 -9 -62 -3 -25 -3 -40 1 -25 2 -47 -10 -15 -19 24 rrcurveto
-          -25 30 -26 -11 -40 vvcurveto
-          -40 -2 0 -93 46 vhcurveto
-          -48 22 -44 3 -49 -16 -18 -6 -18 -2 -4 3 -11 11 7 246 12 4 rrcurveto
-          6 2 15 10 12 11 24 20 0 0 -79 -3 rrcurveto
-          -74 -2 -6 -2 -20 vvcurveto
-          -11 3 -14 4 -4 vhcurveto
-          5 -4 4 -46 1 -51 1 -53 1 -49 1 -8 rrcurveto
-          1 -9 1 -39 -40 vvcurveto
-          -1 -39 0 -44 -14 vvcurveto
-          1 -145 -5 -41 -23 -26 rrcurveto
-          -14 -14 -11 -12 -3 vvcurveto
-          -2 39 -1 48 1 vhcurveto
-          92 1 12 6 -41 18 -24 10 -2 8 -3 84 rrcurveto
-          115 -4 5 73 14 hhcurveto
-          5 12 7 9 8 hvcurveto
-          19 18 35 -1 115 -25 72 -15 25 4 25 28 23 27 19 -77 -11 -76 -4 -32 -2 -36 2 -11 rrcurveto
-          -34 7 -24 -84 -16 hhcurveto
-          -8 -7 -3 -4 -7 150 -3 24 6 hvcurveto
-          2 1 -10 9 -16 12 -26 21 rcurveline
-          303 vlineto
-          207 3 95 8 10 30 24 10 8 -29 8 -6 -6 vhcurveto
+          696 460 699 rmoveto
+          -8 -1 -4 -7 4 -5 1 -1 9 -3 9 -2 39 -7 2 -7 0 -155 1 -116 0 3 -18 19 -24 25 -39 -6 -4 -30 -3 -20 9 -11 23 -2 rrcurveto
+          15 -2 2 -4 -11 -6 -15 -10 -6 2 -60 31 -19 10 -21 9 -7 2 -6 3 -11 4 -6 2 -19 8 -14 1 -30 -5 -21 -2 -11 -3 -7 -5 rrcurveto
+          -3 -6 -6 -3 -1 hhcurveto
+          -2 -3 -2 -2 -2 hvcurveto
+          -3 -2 -2 -1 -1 1 -2 3 -3 88 0 106 -1 46 1 3 5 13 rrcurveto
+          17 7 7 5 14 hhcurveto
+          14 8 3 7 2 hvcurveto
+          11 3 -1 0 -99 hhcurveto
+          -93 hlineto
+          -1 -6 rlineto
+          -1 -8 4 -4 16 -1 18 -2 8 -4 4 -12 4 -13 0 -591 -4 -14 -4 -12 -8 -5 -18 -2 rrcurveto
+          -14 -1 -2 -1 -2 -6 -2 -5 1 -3 3 -4 4 -4 2 -1 21 2 29 2 76 0 23 -2 rrcurveto
+          21 -2 11 3 7 vvcurveto
+          7 -6 3 -18 5 vhcurveto
+          -17 4 0 0 -6 12 -9 20 -2 158 8 69 3 21 18 15 32 9 28 8 25 -3 72 -20 rrcurveto
+          23 -7 9 -1 24 -1 39 0 10 4 23 23 9 10 8 7 1 -2 3 -5 1 -271 -3 -19 -4 -25 -5 -4 -34 -5 rrcurveto
+          -2 -3 -3 -2 -1 hvcurveto
+          -10 -6 4 0 98 hhcurveto
+          90 3 0 4 1 hvcurveto
+          7 1 -6 5 -9 hhcurveto
+          -11 -14 5 6 -4 hvcurveto
+          -11 18 -2 79 345 vvcurveto
+          193 1 5 33 4 vhcurveto
+          9 2 8 1 1 1 3 2 -1 14 -3 1 -4 2 -174 1 -8 -2 rrcurveto
           endchar
         </CharString>
         <CharString name="I">
@@ -829,17 +830,35 @@ https://font-revival.com/FONT-LICENSES.txt
           endchar
         </CharString>
         <CharString name="K">
-          550 45 hmoveto
-          16 29 668 -29 16 160 -16 -30 -299 vlineto
-          45 52 1 38 33 hvcurveto
-          53 62 28 110 14 88 rrcurveto
-          -29 16 106 -16 -30 hlineto
-          -28 -114 -38 -120 -52 -64 52 -38 32 -98 31 -107 20 -76 17 -49 34 -2 rrcurveto
-          -16 -150 16 32 vlineto
-          -31 90 -7 136 -48 77 -44 -24 -56 5 -36 26 rrcurveto
-          -310 30 -16 -160 vlineto
-          130 359 rmoveto
-          31 -35 57 -3 29 21 -26 28 -50 0 -41 -11 rrcurveto
+          550 351 696 rmoveto
+          -5 -7 2 -9 7 -3 37 -14 6 -21 -14 -55 -14 -54 -14 -35 -29 -52 -22 -39 1 0 -27 15 -33 17 -38 1 -23 -15 -21 -13 0 0 -1 78 rrcurveto
+          38 0 52 1 24 vhcurveto
+          2 45 11 13 rlineto
+          11 8 5 3 7 hhcurveto
+          12 7 8 8 -5 hvcurveto
+          4 -3 -16 1 -60 hhcurveto
+          -89 -8 -3 -21 32 hvcurveto
+          28 -18 0 -2 -315 vvcurveto
+          1 -231 -1 -33 -4 -18 -5 -21 -13 -18 -8 3 -12 5 -14 -15 9 -8 6 -5 163 4 4 5 rrcurveto
+          8 7 -8 8 -14 hhcurveto
+          -28 -8 26 106 -5 hvcurveto
+          -3 91 0 95 3 7 rrcurveto
+          3 5 2 0 9 -8 31 -24 33 -7 32 9 12 4 3 0 3 -4 5 -7 23 -58 9 -28 rrcurveto
+          -131 42 5 -76 -34 hhcurveto
+          -12 -6 -3 -8 -4 1 -3 1 hvcurveto
+          53 -3 130 1 3 4 rrcurveto
+          7 4 -3 6 -8 hhcurveto
+          -19 -17 22 50 -19 hvcurveto
+          -16 43 -17 55 6 vvcurveto
+          10 -37 85 -21 40 vhcurveto
+          -8 16 -7 14 3 vvcurveto
+          5 6 12 24 37 vhcurveto
+          10 16 12 23 5 13 10 28 20 61 12 36 19 60 8 15 20 7 14 5 4 5 -5 7 rrcurveto
+          3 -2 -16 1 -46 hhcurveto
+          -33 -33 1 1 -7 hvcurveto
+          -10 2 -3 -1 -3 -4 rrcurveto
+          -103 -308 rmoveto
+          11 -7 2 -10 -8 -4 -8 -4 -28 2 -6 6 -7 6 -1 11 5 3 8 4 23 -2 9 -5 rrcurveto
           endchar
         </CharString>
         <CharString name="L">
@@ -860,34 +879,32 @@ https://font-revival.com/FONT-LICENSES.txt
           endchar
         </CharString>
         <CharString name="M">
-          775 583 698 rmoveto
-          -44 -28 -2 -2 -2 3 -2 5 19 18 -23 -25 -39 -35 -65 -47 -50 hvcurveto
-          -16 -18 -7 -10 2 -4 rrcurveto
-          3 -8 -8 -9 -8 3 -5 1 -7 -7 -16 -24 -11 -17 -11 -18 -1 -3 -4 -9 -8 3 -6 14 -6 15 -23 33 -35 45 -49 64 -22 40 -10 39 -9 36 6 17 25 13 9 5 0 1 -6 1 rrcurveto
-          -12 -58 0 -72 hhcurveto
-          -67 -1 16 -9 rlineto
-          26 -16 -1 15 -344 vvcurveto
-          -308 vlineto
-          -12 -11 rlineto
-          -6 -7 -9 -5 -4 hhcurveto
-          -4 -3 -1 -3 2 hvcurveto
-          1 -1 7 -2 8 1 7 1 37 1 37 0 41 1 21 1 -7 2 -45 11 0 0 -3 329 rrcurveto
-          226 -2 1 28 4 hhcurveto
-          4 4 -6 -7 3 hvcurveto
-          15 -47 43 -74 49 -62 rrcurveto
-          81 -104 10 -66 -64 -11 -7 -1 -6 -3 1 -2 rrcurveto
-          -2 19 -1 32 2 vhcurveto
-          26 44 1 26 hhcurveto
-          47 17 5 5 -30 hvcurveto
-          -32 6 -14 17 35 vvcurveto
-          45 16 28 61 67 vhcurveto
-          45 50 29 40 19 43 13 28 5 7 3 -4 5 -7 -4 -516 -5 -18 rrcurveto
-          -22 -6 -14 -12 -18 hhcurveto
-          -7 -3 -2 -2 2 hvcurveto
-          1 -3 16 -1 34 2 rrcurveto
-          1 27 39 1 20 hhcurveto
-          38 4 2 7 -21 hvcurveto
-          -25 9 -2 4 -3 113 -3 134 3 364 5 18 4 16 6 7 16 8 17 9 12 0 -167 -3 rrcurveto
+          775 491 699 rmoveto
+          -7 -6 10 -10 15 -3 rrcurveto
+          18 -3 13 -19 -24 vvcurveto
+          -14 -10 -32 -7 -13 vhcurveto
+          -4 -7 -3 -6 -1 vvcurveto
+          -6 -37 -51 -22 -24 vhcurveto
+          -14 -16 -16 -19 -7 -9 -6 -9 -6 -9 -2 -2 -2 -2 -5 -7 -6 -7 -10 -15 -2 -1 -6 10 -12 20 -14 21 -8 11 rrcurveto
+          -3 5 -12 16 -11 14 -10 15 -12 15 -3 4 -3 4 -4 8 -3 4 -2 5 -4 6 -1 2 -3 4 -16 34 -8 19 -18 43 7 25 32 10 11 4 3 5 -5 7 -4 5 -221 -1 -6 -6 rrcurveto
+          -7 -6 3 -5 12 hhcurveto
+          13 11 -7 -9 4 hvcurveto
+          10 -21 1 -12 -300 vvcurveto
+          1 -286 -5 -9 rlineto
+          -7 -12 -8 -6 -14 -2 -13 -2 -6 -6 5 -6 5 -5 176 1 6 6 7 7 -6 5 -18 2 -37 4 -4 14 -4 126 -2 106 0 290 3 2 1 0 11 -18 11 -23 rrcurveto
+          12 -22 12 -22 3 -5 3 -4 6 -9 3 -6 3 -7 5 -8 3 -2 21 -19 52 -82 7 -24 1 -3 3 -7 3 -7 rrcurveto
+          -28 12 -17 -33 -28 hhcurveto
+          -13 -7 -4 -7 -9 5 -2 17 1 hvcurveto
+          8 1 45 1 46 1 47 1 39 1 1 0 3 2 0 11 -4 2 rrcurveto
+          -1 2 -9 2 -8 1 -21 2 -11 10 -5 22 -5 21 0 6 8 24 8 24 8 16 12 13 4 5 5 7 2 3 2 4 12 14 13 14 42 47 5 7 3 4 rrcurveto
+          1 3 5 7 5 6 rrcurveto
+          8 10 14 23 4 vvcurveto
+          6 10 18 2 -2 vhcurveto
+          3 -3 0 -495 -3 -9 -6 -15 -12 -9 -19 -2 -14 -1 -6 -6 7 -6 rrcurveto
+          -4 3 11 0 79 hhcurveto
+          49 41 1 1 1 hvcurveto
+          7 7 -7 6 -18 5 -13 3 -4 5 -4 15 -9 37 -1 543 8 29 3 12 10 8 18 5 12 4 4 5 -3 5 -2 4 -15 0 -104 1 rrcurveto
+          -65 -54 0 -1 -1 hvcurveto
           endchar
         </CharString>
         <CharString name="N">
@@ -902,30 +919,26 @@ https://font-revival.com/FONT-LICENSES.txt
           endchar
         </CharString>
         <CharString name="O">
-          657 294 703 rmoveto
-          -19 -6 -10 -6 -8 vvcurveto
-          -3 -5 -2 -8 -17 -36 -37 -36 -17 vhcurveto
-          -11 -24 -1 -5 -35 vvcurveto
-          -39 vlineto
-          -17 -13 -34 -27 -33 -38 -15 -31 rlinecurve
-          -29 -60 -9 -88 19 -57 35 -112 88 -70 120 -12 54 -5 37 4 43 20 92 40 53 69 27 110 17 67 1 104 -16 65 -31 124 -61 77 -92 29 -34 11 -59 2 -32 -8 rrcurveto
-          92 -42 rmoveto
-          92 -21 58 -120 -167 vvcurveto
-          -143 -41 -99 -77 -42 vhcurveto
-          -21 -40 -6 -2 -49 hhcurveto
-          -64 -34 13 43 -44 hvcurveto
-          -83 81 -5 160 79 87 20 23 2 -1 27 -35 33 -44 2 -17 -9 -113 -3 -39 7 -20 22 -16 rrcurveto
-          -6 9 10 -5 4 hhcurveto
-          7 -1 1 4 -9 hvcurveto
-          -27 12 -6 19 12 40 rrcurveto
-          35 114 -1 49 -38 56 -19 27 0 4 20 6 21 6 20 -2 14 -8 17 -11 2 3 -11 20 -12 23 -2 43 11 29 7 21 0 21 -7 4 -2 1 -9 -6 -9 -9 rrcurveto
-          -14 -14 -54 -34 -7 hhcurveto
-          -7 5 19 17 11 hvcurveto
-          31 46 51 17 61 -14 rrcurveto
-          -68 -55 rmoveto
-          -9 -7 -5 -15 -3 vhcurveto
-          -17 -3 0 8 17 11 rrcurveto
-          15 10 7 0 -9 vvcurveto
+          657 314 707 rmoveto
+          -37 -6 -24 -13 -33 -32 rrcurveto
+          -35 -34 -13 -32 -50 vvcurveto
+          -16 -1 -15 -1 -2 vhcurveto
+          -1 -2 -9 -9 -11 -8 -54 -43 -30 -46 -14 -61 rrcurveto
+          -2 -10 -3 -13 -2 -6 -3 -14 0 -40 3 -22 12 -80 56 -82 69 -38 7 -4 10 -5 5 -3 45 -26 89 -11 53 14 111 28 78 89 28 133 rrcurveto
+          7 35 1 4 57 vvcurveto
+          66 -2 17 -13 52 vhcurveto
+          -27 104 -58 75 -80 34 -30 12 -58 7 -33 -4 rrcurveto
+          66 -48 rmoveto
+          57 -14 53 -60 21 -73 3 -13 5 -18 3 -8 rrcurveto
+          2 -9 3 -12 -7 vvcurveto
+          -6 1 -9 1 -5 vhcurveto
+          14 -49 -12 -134 -23 -57 -28 -71 -43 -43 -60 -18 -24 -7 -51 -1 -23 7 -87 26 -53 68 -17 107 -9 55 21 71 40 49 rrcurveto
+          16 20 5 1 12 -13 36 -38 17 -56 -10 -48 -5 -27 -1 -50 5 -16 6 -22 41 -32 11 7 4 3 -3 2 -19 12 -23 14 -2 19 15 44 18 53 3 16 -1 46 rrcurveto
+          -1 41 -10 21 rlineto
+          -6 12 -9 15 -5 7 -12 16 1 6 12 6 15 8 19 -1 18 -9 24 -13 1 2 -14 31 -8 20 -1 3 1 23 0 18 1 12 4 12 9 27 -4 1 -20 -23 rrcurveto
+          -26 -24 -37 -25 -13 hhcurveto
+          -14 0 25 27 13 hvcurveto
+          26 51 55 24 60 -15 rrcurveto
           endchar
         </CharString>
         <CharString name="P">

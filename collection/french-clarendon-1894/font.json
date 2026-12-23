@@ -3,7 +3,7 @@
   "id": "french-clarendon-1894",
   "name": "French Clarendon 1894",
   "style": "Regular",
-  "version": "1.001",
+  "version": "1.002",
   "postscript_name": "FrenchClarendon1894-Regular",
   "year": 1894,
   "designer": "Uncredited in the consulted specimens",
@@ -13,38 +13,42 @@
   "copyright": "Copyright (c) 2026 Harold Lehmann",
   "sample_text": "Picturesque Novels and Latest Poems",
   "character_style": "mixed-case",
-  "observed": "Both full Latin cases and all ten figures come from the named original French Clarendon. Ryan’s 1894 pages establish the family. The 1896 ATF source supplies the original lowercase q in Picturesque, and the GPO 1904 source supplies j and x. The 1889 Marder, Luse & Co. original supplies a witnessed exclamation mark, question mark and hyphen.",
-  "reconstructed": "New digital spacing and compatible optical-body registration.",
-  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,’!?-",
-  "character_set_notes": "Complete Latin capitals and lowercase, decimal figures, space and the directly observed punctuation listed below.",
+  "observed": "Both full Latin cases and all ten figures come from the named original French Clarendon. Ryan’s 1894 pages establish the family. The 1896 specimen of the American Type Founders Company supplies the original lowercase q in Picturesque, and the GPO 1904 source supplies j and x. The 1889 Marder, Luse & Co. original supplies a witnessed exclamation mark, question mark and hyphen. The Chicago guide for 1890 supplies F, M, 3, 4, 5 and 8.",
+  "reconstructed": "Repair two small breaks in k and y and separate the serifs of x. Baseline placement and spacing are editorial.",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,’!?-'",
+  "character_set_notes": "Both full cases, all ten figures, space, period, comma, apostrophe, exclamation mark, question mark and hyphen. The straight apostrophe and right single quotation mark share an outline.",
   "sources": [
     {
       "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), French Clarendon, printed p. 195, archive leaf 201",
       "url": "https://archive.org/details/lateststandardfa00ryan/page/n201/mode/1up",
       "file": "reference/ryan-1894-french-clarendon-p195.jp2",
       "rights_url": "https://archive.org/metadata/lateststandardfa00ryan",
-      "rights": "Original United States publication in the public domain by age; native scan retained."
+      "rights": "Original United States publication in the public domain by age; native scan retained.",
+      "sha256": "a68c9f7335c60c2e97eb9115e58ea086b3e369896f4bb3f592a7bbaad4044696"
     },
     {
       "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), French Clarendon, printed p. 196, archive leaf 202",
       "url": "https://archive.org/details/lateststandardfa00ryan/page/n202/mode/1up",
       "file": "reference/ryan-1894-french-clarendon-p196.jp2",
       "rights_url": "https://archive.org/metadata/lateststandardfa00ryan",
-      "rights": "Original United States publication in the public domain by age; native scan retained."
+      "rights": "Original United States publication in the public domain by age; native scan retained.",
+      "sha256": "5be4419f1e9f86b099f3d822d61dcf440a78f20939f2e10ae53c6146dcdf2062"
     },
     {
       "title": "American Type Founders Collective Specimen (1896), French Clarendon No. 40, printed p. 190, part 12 PDF leaf 4",
       "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-12-publicdomain.pdf",
       "file": "reference/atf-1896-french-clarendon-p190.jpg",
       "rights_url": "https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/",
-      "rights": "Original United States publication in the public domain by age; native scan retained."
+      "rights": "Original United States publication in the public domain by age; native scan retained.",
+      "sha256": "c487db7a6b564e820b89eed386c2e88e5abe18fcf33bb02ee3d714334001e217"
     },
     {
       "title": "Government Printing Office Specimens of Job Room Type (1904), French Clarendon, printed p. 128, archive leaf 144",
       "url": "https://archive.org/details/123459_1904/page/n144/mode/1up",
       "file": "reference/gpo-1904-french-clarendon-p128.jp2",
       "rights_url": "https://archive.org/metadata/123459_1904",
-      "rights": "Original United States publication in the public domain by age; native scan retained."
+      "rights": "Original United States publication in the public domain by age; native scan retained.",
+      "sha256": "8e67159225591b9e8a1f00c740bc69bd9eb916c2dc2ad96e65cfc51dd1f0fa70"
     },
     {
       "title": "Marder, Luse & Co. (1889), French Clarendon, printed p. 34",
@@ -59,6 +63,23 @@
       "url": "https://babel.hathitrust.org/cgi/pt?id=nyp.33433000824080&seq=40",
       "rights_url": "https://babel.hathitrust.org/cgi/pt?id=nyp.33433000824080",
       "rights": "Historical Chicago specimen published March 1889. Public domain by age. New York Public Library copy."
+    },
+    {
+      "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 283, printed page 275.",
+      "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=283",
+      "file": "reference/marder-luse-1890-hathi-283.png",
+      "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+      "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+      "sha256": "16667bf9ba85963002ccd670520c64289a0010f26c43e8ac45d8b2bb437d3eb6",
+      "pixels": [
+        2480,
+        4084
+      ],
+      "pdf_page": 283,
+      "hathi_page": 283,
+      "image_object": 3956,
+      "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+      "printed_page": 275
     }
   ],
   "revival": {

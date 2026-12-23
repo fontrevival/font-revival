@@ -1,5 +1,9 @@
 # Changes
 
+## 1.004
+
+- Restore the looped K and the solid tip of O from the 1890 Chicago specimen. Keep all advances and pair spacing.
+
 ## 1.003
 
 - Restore the curled bar on H and the inner diagonal on M from the 1889 Chicago printing of TRIUMPHS.

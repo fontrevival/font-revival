@@ -4,7 +4,7 @@ Palmer & Rey printed Old Style Antique on page 118 of their 1887 specimen book. 
 
 Page 69 of the United States Government Printing Office’s 1897 specimen carries four alphabets headed Old Style Antique. The 12 point alphabet agrees with the Palmer & Rey Pica and Great Primer settings. Compare the projecting foot of the L, the small turn at the lower end of t, the ear and lower loop of g and the position of the short figures. The two books document the same design. Their respective headings do not establish who cut the punches.
 
-The 12 point alphabet supplies the eight missing letters. Use its C, G, K, P, b, g and y for the clarity of the strokes in the larger impression. It also supplies a consecutive set of the four short or descending figures 0 through 3. Palmer & Rey supply all other printed characters. The period and semicolon are small Nonpareil impressions in “Age.” and “stage”. Long Primer supplies the comma after “despair” and Paragon supplies the apostrophe in “MAN’S”.
+The 12 point alphabet supplies J, Q, X, Z, j, q and z and clear impressions of C, G, K, P, g, y, 0, 1 and 2. The Chicago specimen supplies six letters and figures and a hyphen. Palmer & Rey supply the rest. The period and semicolon are small Nonpareil impressions in “Age.” and “stage”. Long Primer supplies the comma after “despair” and Paragon supplies the apostrophe in “MAN’S”.
 
 ## Measurements
 
@@ -20,4 +20,22 @@ Run this command from the repository root with the production dependencies avail
 
     PYTHONPATH=scripts python collection/palmer-rey-old-style-antique-1887/source/prepare.py --output /tmp/old-style-antique.otf --potrace potrace
 
-The script reads the two original scans, the tracing recipes and the feature file. The editable master is source/font.ttx.
+The script reads the three original scans, the tracing recipes and the feature file. The editable master is source/font.ttx.
+
+## The Chicago impressions
+
+The guide of Marder, Luse & Co. for 1890 shows a hyphen in the Pica
+line “HIGH-PRESSURE POETRY” on page 212. The Great Primer x in
+“Exhibition” is 69 pixels high before filtering. Compare the short inner ends of its
+four serifs with the small alphabet impression in the government book.
+A light threshold keeps the serifs apart and leaves the thinner stroke
+open on either side of the crossing. The b and t in the same word show
+the join at the bowl and the blunt top of t. The 4 at the end of that
+line and the 3 in Double English restore the flat ends of both figures.
+The latter setting also gives the square feet of M in “MUCH”.
+
+Use the original advances and levels for these six characters. For
+the Chicago entries the word and setting identify the printed line,
+and the box gives its location on the upright page. The prior comma,
+semicolon and full stop retain their places. Both keyboard apostrophe
+and right single quotation mark select the Paragon apostrophe.

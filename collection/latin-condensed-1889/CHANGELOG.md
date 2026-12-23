@@ -1,5 +1,9 @@
 # Changes
 
+## 1.002
+
+- Use the large Chicago settings for six capitals, eleven lowercase letters, 6, 8 and the apostrophe. Separate the touching lower serifs of the government x.
+
 ## 1.001
 
 - Restore the E and F outlines from the 72-point Latin Condensed in the Barnhart Pony specimen. Preserve their spacing and baseline.

@@ -4,7 +4,7 @@ A broad slab serif with a long foot on the L, a descending J and old-style figur
 
 ![Palmer and Rey Old Style Antique 1887 specimen](specimens/preview.png)
 
-**1887 · Regular · Version 1.000 · 67 characters · MIT or SIL OFL 1.1**
+**1887 · Regular · Version 1.001 · 69 characters · MIT or SIL OFL 1.1**
 
 [OTF](fonts/PalmerReyOldStyleAntique1887-Regular.otf) · [TTF](fonts/PalmerReyOldStyleAntique1887-Regular.ttf) · [WOFF2](web/PalmerReyOldStyleAntique1887-Regular.woff2) · [PDF specimen](specimens/specimen.pdf) · [Changes](CHANGELOG.md)
 
@@ -19,14 +19,15 @@ and use `font-family: "Palmer and Rey Old Style Antique 1887"`. Designed for dis
 
 **Foundry:** Palmer & Rey
 
-**Observed:** Palmer & Rey printed Old Style Antique in seven sizes. The Great Primer setting reads “EVERY MAN WILL BE THY Friend if thou hast wherewith to spend 8”. The Government Printing Office shows four complete alphabets under the same name.
+**Observed:** Palmer & Rey printed Old Style Antique in seven sizes. The Great Primer setting reads “EVERY MAN WILL BE THY Friend if thou hast wherewith to spend 8”. The Government Printing Office shows four complete alphabets under the same name. The Chicago guide of 1890 shows the hyphen in HIGH-PRESSURE and a large x in Exhibition.
 
-**Reconstructed:** The 1897 sheet supplies the capitals J, Q, X and Z and the lowercase j, q, x and z missing from this page. Its clear impressions of C, G, K, P, b, g, y and the figures 0 through 3 complete the selection. The other printed characters come from Palmer & Rey. The two pages agree on the shape of the L, the curled foot of t and the heights of the low figures. Vertical alignment, spacing and pair adjustments are editorial.
+**Reconstructed:** The 1897 sheet supplies J, Q, X, Z, j, q and z as well as the clearer C, G, K, P, g, y and 0 through 2. Marder, Luse & Co. supply M, b, t, x, 3, 4 and the hyphen. The remaining printed characters come from Palmer & Rey. The books agree on the foot of L, the curl of t and the heights of the low figures. Vertical alignment, spacing and pair adjustments are editorial.
 
 ## Sources
 
 1. [Palmer & Rey, Third Revised Specimen Book, 1887. Old Style Antique, printed page 118, archive leaf n128.](https://archive.org/details/thirdrevisedspec00palmrich/page/n128/mode/1up) — Printed in San Francisco in 1887. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/thirdrevisedspec00palmrich).
 2. [United States Government Printing Office, Specimens of the Job Division Type, 1897. Old Style Antique, printed page 69, archive leaf n145.](https://archive.org/details/specimensofjobdi00unit/page/n145/mode/1up) — The United States Government Printing Office published this specimen in Washington in 1897. The original publication is in the public domain in the United States. [Rights basis](https://archive.org/metadata/specimensofjobdi00unit).
+3. [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 218, printed page 212.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=218) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
 
 Source images are in `reference/`; the source record is [font.json](font.json).
 Historical reference material retains the rights status recorded there.

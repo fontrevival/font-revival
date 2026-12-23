@@ -1,5 +1,9 @@
 # Changes
 
+## 1.005
+
+- Add the quarter and half from the Doric fractions in the Chicago specimen.
+
 ## 1.004
 
 - Trace the original Doric P, W, p and w from the 1885 MacKellar specimen.

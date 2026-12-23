@@ -6,7 +6,11 @@ page 348 shows P, S, M and W. John Ryan’s page 90 supplies D, E and Q
 alongside another P. The American Type Founders Company credits the design
 to Marder, Luse & Co. on page 328. That page shows two different settings
 of A and supplies B, L, M, O, P and S. The A at the left edge of the Chicago
-greeting is clipped and was excluded from the twenty complete impressions.
+greeting is clipped and was excluded from the twenty-five complete impressions.
+The Pacific Coast Blue Book shows M and W in *Modern Women*. Its line
+*Elegant Receipt Printer* supplies R alongside further examples of E and P.
+The underside of R has a hanging leaf with fine vertical strokes. Compare
+the long side curls and the open gap between the left curl and the stem.
 
 ## Drawing
 

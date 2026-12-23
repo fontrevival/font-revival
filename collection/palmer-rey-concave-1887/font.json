@@ -5,15 +5,15 @@
   "style": "Regular",
   "postscript_name": "PalmerReyConcave1887-Regular",
   "year": 1887,
-  "version": "1.000",
+  "version": "1.001",
   "designer": "Uncredited in the specimen",
   "foundry": "Palmer & Rey",
   "description": "Wide display capitals with scooped stems, pointed bowls and a loop in the tail of Q.",
-  "observed": "Palmer & Rey printed Concave in ten sizes. GOLD PINS shows the pointed O and the deeply curved sides of I. A note beneath that line says that figures accompany each size. Other printers show the J in JACKDAW, Q in SQUALLS and Z in MATERIALIZED.",
-  "reconstructed": "The larger Palmer & Rey impressions supply 21 capitals. Cincinnati supplies F, the figures 1 through 9 and the two stops. Marder, Luse & Co. supply J, Q and X. The MacKellar, Smiths & Jordan setting supplies Z and zero. The common cap line, overshoots, space, bearings, pair spacing and shared figure width are editorial.",
+  "observed": "Palmer & Rey printed Concave in ten sizes. GOLD PINS shows the pointed O and the deeply curved sides of I. A note beneath that line says that figures accompany each size. Other printers show the J in JACKDAW, Q in SQUALLS and Z in MATERIALIZED. The 1890 Chicago guide prints BATTLE-AXES with a heavy hyphen, and CARDINAL’S with a deep apostrophe.",
+  "reconstructed": "Palmer & Rey supply 16 capitals. Cincinnati supplies F, the figures 1 through 9 and the comma and period. The two books of Marder, Luse & Co. supply B, C, H, J, M, Q, X and Y, the hyphen and the apostrophe. MacKellar, Smiths & Jordan supply Z and zero. The common cap line, overshoots, space, bearings, pair spacing and shared figure width are editorial.",
   "character_style": "capitals-only",
-  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789.,",
-  "character_set_notes": "A through Z, all ten figures, period, comma and space. The stars and ends between words are separately catalogued ornaments.",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789.,-’'",
+  "character_set_notes": "A through Z, all ten figures, period, comma, hyphen, apostrophe and space. The keyboard apostrophe and right single quotation mark share an outline. The stars and ends between words are separately catalogued ornaments.",
   "license": "MIT OR OFL-1.1",
   "copyright": "Copyright (c) 2026 Harold Lehmann",
   "sample_text": "GOLD PINS",
@@ -92,6 +92,23 @@
         3025,
         4201
       ]
+    },
+    {
+      "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 289, printed page 281.",
+      "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=289",
+      "file": "reference/marder-luse-1890-hathi-289.png",
+      "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+      "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+      "sha256": "8af498ee63b286ac89f031c428aec645e06601e64166efdfd138a196b326b803",
+      "pixels": [
+        2480,
+        4084
+      ],
+      "pdf_page": 289,
+      "hathi_page": 289,
+      "image_object": 4040,
+      "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+      "printed_page": 281
     }
   ],
   "revival": {
@@ -101,6 +118,6 @@
       "Potrace 1.16",
       "FontTools"
     ],
-    "notes": "Five specimens supply one set of capitals and figures. The inventory links each outline to its printed line. Adjustments to the scan angle precede tracing."
+    "notes": "Six specimen pages supply one set of capitals and figures. The inventory links each outline to its printed line. Adjustments to the scan angle precede tracing."
   }
 }

@@ -22,3 +22,18 @@ the slope is measurable, the four points in `tracing.json` describe an
 interior rectangle for deskewing the complete crop without changing
 its scale. Preserve the sharp outer corners, the low curl on Q and
 the different widths of M and W.
+
+## Chicago impressions
+
+Page 280 of the 1890 guide of Marder, Luse & Co. shows the short high
+hyphen in BATTLE-AXES and the deep apostrophe in CARDINAL’S. Measure
+each mark against the adjoining capitals in its own line. Use a single
+outline for the keyboard apostrophe and right single quotation mark.
+
+The Two-Line Brevier setting on that page shows B and Y in BLUE EYES.
+On page 281 the first C of CHECK gives the open right side, with a
+short point at the top. DREAM supplies M. The H of FRENCH has a sharp
+diamond on both sides of the crossbar, as in the Palmer & Rey setting.
+The larger H of HAROLD has a pendant point on one side only. The five
+capital outlines retain the widths and vertical positions of the
+Palmer & Rey letters. The boxes on the Chicago pages need no rotation.

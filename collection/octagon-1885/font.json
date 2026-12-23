@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "octagon-1885",
   "name": "Octagon 1885",
-  "version": "1.000",
+  "version": "1.001",
   "postscript_name": "Octagon1885-Regular",
   "style": "Regular",
   "year": 1885,
@@ -10,9 +10,9 @@
   "foundry": "Marder, Luse & Co., Chicago",
   "license": "MIT OR OFL-1.1",
   "copyright": "Copyright (c) 2026 Harold Lehmann",
-  "description": "Caps and lowercase constructed from thin connecting strokes and clipped corners, with an original forward incline.",
-  "observed": "Both original cases, ten figures, Æ, Œ, æ, œ and directly witnessed marks in the 1885 design patent. Stronger commercial impressions supply six forms from the 1889 specimen.",
-  "reconstructed": "Digital alignment, spacing and optical-body harmonization. A straight apostrophe key maps to the original curved apostrophe.",
+  "description": "Thin straight strokes, cut corners and a backward incline, with crossed diagonals in M and W.",
+  "observed": "Both cases, paired vowels, figures and marks from the original design patent. Palmer & Rey’s Octagon Inclined and the 1889 and 1890 Chicago books show the working proportions. The 1890 page specifies common top and bottom lines.",
+  "reconstructed": "Redraw the centre lines between measured corners. Restore a consistent stroke and the angle of the stems. Keep the digital advances. The keyboard apostrophe selects the printed curved mark.",
   "character_style": "mixed-case",
   "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789ÆŒæœ&$.,;:-!?’'",
   "sample_text": "Artistic and Neat Designs",
@@ -36,14 +36,40 @@
       "sha256": "b859e1fe9a46495fd483d9ee896c814099921cfda13fa80af4431ae5ba41f24a",
       "rights": "United States catalogue published March 1889 in the public domain by age. New York Public Library copy.",
       "rights_url": "https://babel.hathitrust.org/cgi/pt?id=nyp.33433000824080"
+    },
+    {
+      "title": "Palmer & Rey, Third Revised Specimen Book (1887), Octagon Inclined, printed p. 162",
+      "file": "reference/palmer-rey-1887-n0172.jp2",
+      "printed_page": 162,
+      "archive_leaf": 172,
+      "sha256": "66f49160ba56c5164a32a39a398eb3f047ef9d859f8acf1f006884812359e05e",
+      "url": "https://archive.org/details/thirdrevisedspec00palmrich/page/n172/mode/1up",
+      "rights_url": "https://archive.org/metadata/thirdrevisedspec00palmrich",
+      "rights": "United States publication of 1887 in the public domain by age. Original scan at the Internet Archive."
+    },
+    {
+      "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 362, printed page 354.",
+      "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=362",
+      "file": "reference/marder-luse-1890-hathi-362.png",
+      "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+      "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+      "sha256": "d8dfaf4a4dc846a76008c9455ae1a0b39657849fccadb6bf9c42cf6867c2a547",
+      "pixels": [
+        2464,
+        4084
+      ],
+      "pdf_page": 362,
+      "hathi_page": 362,
+      "image_object": 5062,
+      "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+      "printed_page": 354
     }
   ],
   "revival": {
     "author": "Harold Lehmann",
     "tools": [
-      "Pillow",
-      "Potrace 1.16",
-      "fontTools"
+      "fontTools",
+      "skia-pathops 0.9.0"
     ],
     "notes": "The original patented letter construction and incline are retained."
   }

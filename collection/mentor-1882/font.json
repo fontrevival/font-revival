@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "id": "mentor-1882",
+  "name": "Mentor 1882",
+  "style": "Regular",
+  "version": "1.000",
+  "postscript_name": "Mentor1882-Regular",
+  "year": 1882,
+  "designer": "Carl Müller",
+  "foundry": "Marder, Luse & Co., Chicago",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "character_style": "capitals-only",
+  "sample_text": "CHICAGO ALUMNI",
+  "description": "Carl Müller’s bold capitals with split serifs and a fine detached shadow.",
+  "observed": "D12,796 gives the complete capitals, Æ and Œ, figures and marks. The printed pages show the fine parallel strokes below and to the right of the letters.",
+  "reconstructed": "Redraw the detached shade where it fades in the patent. The interruptions follow the two commercial printings. The reconstruction of faint shadows on the punctuation follows the letters. Spacing and pair adjustments are editorial.",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZ&ÆŒ.,’-:;!?$1234567890abcdefghijklmnopqrstuvwxyzæœ'",
+  "character_set_notes": "A–Z, Æ, Œ, 0–9, ampersand, dollar sign and eight punctuation marks. Lowercase keys call the capitals. Both apostrophe keys produce the curved form.",
+  "sources": [
+    {
+      "title": "Carl Müller, United States Design Patent D12,796, February 28, 1882",
+      "file": "reference/us-design-patent-D12796.pdf",
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D012796",
+      "sha256": "f8b4b32431b957aaf933fc1a8670f0fbb4efa40926bed186f16fc4eddd648150",
+      "selected_plate": "reference/us-design-patent-D12796-native-sheet-1.png",
+      "selected_plate_sha256": "345949c1b9b729ee1d8e5143f988c8614f4e9cd8782acf20705f9a851b057730",
+      "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D012796",
+      "rights": "Original United States patent publication in the public domain by age."
+    },
+    {
+      "title": "Marder, Luse & Co., Price List and Printers’ Purchasing Guide (1890), Mentor, printed p. 367",
+      "file": "reference/marder-luse-1890-p367-mentor.png",
+      "printed_page": 367,
+      "pdf_page": 375,
+      "sha256": "51fb845d233158e6371361991c7bed1d765ead0bf1c5b32b6834fdf383aa6236",
+      "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=375",
+      "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+      "rights": "University of Michigan copy. Public domain by age. HathiTrust lists the volume as public domain."
+    },
+    {
+      "title": "Palmer & Rey, Third Revised Specimen Book (1887), Mentor, printed p. 166",
+      "file": "reference/palmer-rey-1887-leaf-176.jp2",
+      "printed_page": 166,
+      "archive_leaf": 176,
+      "sha256": "c70faca8b3fbc7274ac347e25edcd061a85c8363bc344c208000762c866c6886",
+      "url": "https://archive.org/details/thirdrevisedspec00palmrich/page/n176/mode/1up",
+      "rights_url": "https://archive.org/metadata/thirdrevisedspec00palmrich",
+      "rights": "United States publication of 1887 in the public domain by age. Original scan at the Internet Archive."
+    }
+  ],
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "fontTools",
+      "skia-pathops 0.9.0"
+    ],
+    "notes": "One scalable capital alphabet from the design sheet and two named specimen pages. The terminal and centre ornaments are separate pieces."
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "spartan-1886",
+  "name": "Spartan 1886",
+  "style": "Regular",
+  "version": "1.000",
+  "postscript_name": "Spartan1886-Regular",
+  "year": 1886,
+  "designer": "William F. Capitain",
+  "foundry": "Marder, Luse & Co., Chicago",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "character_style": "capitals-only",
+  "sample_text": "FAMOUS MEN",
+  "description": "Outlined capitals with round beads on the stems, curled terminals and a notched R.",
+  "observed": "The complete capital alphabet, figures, dollar, ampersand and seven punctuation marks follow D17,013. The Chicago impression shows the interior line, projections and stem widths at four sizes.",
+  "reconstructed": "Restore thin strokes and the continuous line around the face using the large Chicago settings for weight. Level the rows and fit the letters digitally.",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZ&$1234567890.,:;-!?abcdefghijklmnopqrstuvwxyz",
+  "character_set_notes": "A–Z, 0–9, dollar, ampersand, period, comma, colon, semicolon, hyphen, exclamation and question mark. Lowercase keys call the capitals.",
+  "sources": [
+    {
+      "title": "William F. Capitain, United States Design Patent D17,013, December 7, 1886",
+      "file": "reference/us-design-patent-D17013.pdf",
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D017013",
+      "sha256": "8049a46709769094c1f914b616da35358614209c4af1d1bde4281d67991b6bc6",
+      "selected_plate": "reference/us-design-patent-D17013-native-sheet-1.png",
+      "selected_plate_sha256": "2be3994cab2024512717737b55a569a278c8ea803f9f5d3623a8aa85845523aa",
+      "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D017013",
+      "rights": "Original United States patent publication in the public domain by age."
+    },
+    {
+      "title": "Marder, Luse & Co., Price List and Printers’ Purchasing Guide (1890), Spartan, printed p. 366",
+      "file": "reference/marder-luse-1890-p366-spartan.png",
+      "printed_page": 366,
+      "pdf_page": 374,
+      "sha256": "8c3124cf413901db9398de3147fc41ad37f4b7e0591ab6967573bcd096b8dce4",
+      "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=374",
+      "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+      "rights": "University of Michigan copy. Public domain by age. HathiTrust lists the volume as public domain."
+    }
+  ],
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "fontTools",
+      "skia-pathops 0.9.0"
+    ],
+    "notes": "A single display alphabet. The price list states that all sizes line at the bottom. The letter bodies share a baseline and curved terminals overshoot it."
+  }
+}

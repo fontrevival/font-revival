@@ -1,5 +1,9 @@
 # Changes
 
+## 1.004
+
+- Use the printed hyphen in Full-point. Refine the loop and ear of g, the ends of e and r and the middle bar of 3 from larger impressions.
+
 ## 1.003
 
 - Use the original Latin Antique dollar and comma and add the witnessed pound sterling sign.

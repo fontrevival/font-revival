@@ -27,7 +27,7 @@ and useful typographic punctuation are supplied. There are no accent extensions.
 `tracing.json` records every selected crop at full scan resolution. Ryan's 24-point
 UNEXCELLED and STANDARD FACES supply the large A, C, D, E, L, N, R, S, U and X;
 the Inland Printer 24-point lines supply B, F, P, T, V and figures 1–4. Ryan's
-36-point showing supplies G, I, O and 5; its 18-point figures supply 8 and 9.
+36-point showing supplies G, I and 5; its 18-point figures supply 8 and 9.
 The patent supplies J, Q, W, Y, Z, 0, 6 and 7. The ampersand comes from Ryan's
 20-point line on p. 131.
 
@@ -37,8 +37,7 @@ have eight-unit overshoots. N, U, V and Y retain rising curls up to approximatel
 space. These are new digital spacing decisions. `features.fea` supplies conservative
 kerning for diagonal and overhanging pairs.
 
-The damaged patent K was redrawn with its characteristic loop joining the stem
-and split arms. The patent 0 has a scan dropout at the lower right; the repaired
+The patent 0 has a scan dropout at the lower right; the repaired
 oval is closed. Q, W, Z, 6 and 7 also use explicit curves and straight segments to
 remove scan-edge stair steps while preserving their observed construction.
 These repairs are SVG paths in `companions.json`, overriding
@@ -66,8 +65,7 @@ Archive item URLs, page links and rights evidence are in `font.json`. The Librar
 of Congress metadata and the journal's publication metadata are retained locally.
 The patent's specification grants seven years. All underlying publications are
 nineteenth-century US material; Circular 15A supplies the public-domain term basis.
-The MIT license covers the project's digital revival, not a claim to ownership
-of the historical pages.
+See FONT-LICENSES.txt for the terms of use of the digital revival.
 
 
 ## Commercial H and M
@@ -77,8 +75,7 @@ Primer on printed page 57. Both replacement letters come from TRIUMPHS.
 The H in DELIGHT confirms the rising curled tip on the middle stroke.
 The M preserves the uninterrupted inner edge of the right diagonal.
 The curved crossbar on the smaller H and the straight arms of the small
-Y belong to other cuts. The looped K follows the patent at the design
-size. BANK on the facing page has the lighter, open join of the smaller
+Y belong to other cuts. The 24-point K and the patent both show a loop. BANK on the facing page has the lighter, open join of the smaller
 cut. The separate swash initials have their own terminals.
 
 The full page comes from HathiTrust sequence 63 in the New York Public
@@ -86,3 +83,16 @@ Library copy. The page image is the lossless native grayscale decode.
 The two boxes use that image at its original size, measured from the top
 left. The new impressions have 286 and 287 rows of ink respectively.
 Both retain the original cap height, left bearing and advance.
+
+## TALK and MORNING
+
+On printed page 336 of the 1890 Chicago guide, TALK shows the eye of
+the K and the heavier foot of its leg. The 197 rows of ink preserve
+the complete loop. Discard a separate speck beside it. The upper
+extension in the initials below belongs to a separate sort.
+
+On the following page, the O in MORNING stands 293 pixels high. Its
+inner crossing ends in a solid point, confirmed by HONEST on page 336.
+This resolves a pale spot in the smaller Ryan image. The 28 point O
+in SHOES is a plain oval. Keep the curled design, set at the existing
+cap overshoot and advance.

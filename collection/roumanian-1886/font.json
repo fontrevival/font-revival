@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "id": "roumanian-1886",
+  "name": "Roumanian 1886",
+  "style": "Regular",
+  "version": "1.000",
+  "postscript_name": "Roumanian1886-Regular",
+  "year": 1886,
+  "designer": "William F. Capitain",
+  "foundry": "Marder, Luse & Co., Chicago",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "character_style": "capitals-only",
+  "sample_text": "FLYING 3",
+  "description": "Wide capitals with curved sides, pointed bowls and a fine line of shadow below and to the right.",
+  "observed": "D17,004 shows all the capitals, ten figures and ten marks. Two Chicago specimens show how the shadow meets each bowl and where the fine line ends on the stems.",
+  "reconstructed": "Redraw the thin line around the shifted edge, restoring faint sections on the figures and punctuation. Level the rows and adjust the spacing for digital setting.",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZ&$1234567890.,:;-’!?abcdefghijklmnopqrstuvwxyz'",
+  "character_set_notes": "A–Z, 0–9, ampersand, dollar, period, comma, colon, semicolon, hyphen, apostrophe, exclamation and question mark. Lowercase keys call the capitals. Both apostrophe keys call the same drawing.",
+  "sources": [
+    {
+      "title": "William F. Capitain, United States Design Patent D17,004, November 30, 1886",
+      "file": "reference/us-design-patent-D17004.pdf",
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D017004",
+      "sha256": "a8c2b4cb6a4cd487fc3ab5bcbe6d4b923338efbd6a596de00aa4983b34ae1116",
+      "selected_plate": "reference/us-design-patent-D17004-native-sheet-1.png",
+      "selected_plate_sha256": "e44f8ab51d9484a2783b476b6803fe1e4412624c026165ea4735afedbc51b68e",
+      "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D017004",
+      "rights": "Original United States patent publication in the public domain by age."
+    },
+    {
+      "title": "Marder, Luse & Co., Price List and Printers’ Purchasing Guide (1890), Roumanian, printed p. 368",
+      "file": "reference/marder-luse-1890-p368-roumanian.png",
+      "printed_page": 368,
+      "pdf_page": 376,
+      "sha256": "0562a6a27cf606a73552eade982e22a69374ccc1cc50c992cfb34d218c28d9e9",
+      "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=376",
+      "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+      "rights": "University of Michigan copy. Public domain by age. HathiTrust lists the volume as public domain."
+    },
+    {
+      "title": "Abridged Specimen Book of Printing Type from Marder, Luse & Co., Type Founders, Chicago, Ill., 1889. New York Public Library copy, HathiTrust page 69, printed page 63.",
+      "url": "https://hdl.handle.net/2027/nyp.33433000824080?urlappend=%3Bseq=69",
+      "file": "reference/marder-luse-1889-hathi-069.png",
+      "rights": "Original United States printing published in Chicago in 1889. The printing is in the public domain.",
+      "rights_url": "https://hdl.handle.net/2027/nyp.33433000824080",
+      "sha256": "3e97c81c30de51d0e54b5446b3e82600edeaac554e1b4d84771c2232c8ab2a48",
+      "pixels": [
+        2484,
+        3407
+      ],
+      "pdf_page": 69,
+      "hathi_page": 69,
+      "image_object": 960,
+      "source_pdf_sha256": "6de15b9425fe4385c3eadc631d03081ce0954392a42e91327367f0a030539ffc",
+      "printed_page": 63
+    }
+  ],
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "fontTools",
+      "skia-pathops 0.9.0"
+    ],
+    "notes": "The solid face sits on the baseline. Its thin lower line extends below it. The cross and curled line ends in the specimen are separate ornaments."
+  }
+}

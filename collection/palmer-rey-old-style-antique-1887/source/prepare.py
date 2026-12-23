@@ -42,8 +42,9 @@ def main():
             with Image.open(family / name) as page:
                 pages[name] = page.convert("L")
         text[glyph] = draw(pages[name], entry, args.potrace)
-    text.update(json.loads((source / "companions.json").read_text())["glyphs"])
-    assemble(family, text, {}, args.output, (source / "features.fea").read_text(),
+    companions = json.loads((source / "companions.json").read_text())
+    text.update(companions["glyphs"])
+    assemble(family, text, companions["aliases"], args.output, (source / "features.fea").read_text(),
              book["font_metrics"], {})
 
 

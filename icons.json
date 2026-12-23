@@ -842,7 +842,7 @@
       "id": "marder-luse",
       "name": "Marder, Luse & Co.",
       "description": "Chicago foundry stock from Marder, Luse & Co. and its identified American Type Founders Company reissues.",
-      "icon_count": 270,
+      "icon_count": 271,
       "plates": [
         "american-type-founders-company-hiawatha-ornaments-1896",
         "marder-body-logotypes-1889",
@@ -503169,15 +503169,15 @@
       "name": "Marder Luse Banquet Initials 1890",
       "style": "Regular",
       "year": 1890,
-      "version": "1.000",
+      "version": "1.001",
       "proof_specimen_labels": true,
       "postscript_name": "MarderLuseBanquetInitials1890-Regular",
       "designer": "Historical engravers uncredited",
       "foundry": "Marder, Luse & Co., Chicago",
       "license": "MIT OR OFL-1.1",
       "copyright": "Copyright (c) 2026 Harold Lehmann",
-      "description": "Twelve decorated initials from the Banquet series, with spiral terminals and leaves shaded by fine vertical lines.",
-      "observed": "Marder, Luse & Co. lists ornamental caps separately beside Banquet on page 348. Two Chicago titles and specimens from John Ryan and the American Type Founders Company show further initials. The latter credits the series to the Chicago foundry.",
+      "description": "Thirteen decorated initials from the Banquet series, with spiral terminals and leaves shaded by fine vertical lines.",
+      "observed": "Marder, Luse & Co. lists ornamental caps separately beside Banquet on page 348. Two Chicago titles and specimens from John Ryan and the American Type Founders Company show further initials. The latter credits the series to the Chicago foundry. In the Pacific Coast Blue Book, R opens Receipt on printed page 363.",
       "reconstructed": "The pen drawings follow the selected impressions, with repeated settings used to recover fine lines. The broken curves, thin terminals and individual strokes of the leaf shading are interpreted by hand. Only initials printed in full are included.",
       "sources": [
         {
@@ -503259,6 +503259,20 @@
             7007
           ],
           "provider_pdf_sha256": "65def81fe6a6d810e7a2deb9acae3358381f88203f1586eef3d25536a0ed2974"
+        },
+        {
+          "title": "American Type Founders Company, Pacific Coast Blue Book (1896), Banquet, printed p. 363",
+          "file": "reference/pacific-coast-blue-book-1896-n367.jp2",
+          "printed_page": 363,
+          "archive_leaf": 367,
+          "sha256": "985a7c488141870291d83768786bb4b6ff7576bc70ee77df651168e2aab6a729",
+          "pixels": [
+            2320,
+            4004
+          ],
+          "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n367/mode/1up",
+          "rights_url": "https://archive.org/details/pacificcoastblue00amerrich",
+          "rights": "Original United States printing published in 1896, public domain by age."
         }
       ],
       "icons": [
@@ -503495,11 +503509,30 @@
           "recommended_min_px": 96,
           "printed_page": 348,
           "pdf_page": 356
+        },
+        {
+          "id": "marder-luse-banquet-initial-r",
+          "name": "Initial R with a spiral bowl and a hanging leaf",
+          "specimen_number": "Banquet, Ornamental Caps, R",
+          "source_label": "Banquet, Ornamental Caps, R in “Receipt”",
+          "tags": [
+            "initial",
+            "ornamental initial",
+            "R",
+            "Banquet"
+          ],
+          "glyph": "uniE00C",
+          "codepoint": "E00C",
+          "source_index": 5,
+          "recommended_min_px": 96,
+          "printed_page": null,
+          "pdf_page": null,
+          "source_location": "Printed p. 363, Internet Archive leaf 367"
         }
       ],
-      "sample_text": "           ",
-      "characters": 13,
-      "glyphs": 14
+      "sample_text": "            ",
+      "characters": 14,
+      "glyphs": 15
     },
     {
       "schema_version": 1,
@@ -1493682,6 +1493715,52 @@
           2480,
           4084
         ]
+      }
+    },
+    {
+      "id": "marder-luse-banquet-initial-r",
+      "name": "Initial R with a spiral bowl and a hanging leaf",
+      "specimen_number": "Banquet, Ornamental Caps, R",
+      "source_label": "Banquet, Ornamental Caps, R in “Receipt”",
+      "tags": [
+        "initial",
+        "ornamental initial",
+        "R",
+        "Banquet"
+      ],
+      "glyph": "uniE00C",
+      "codepoint": "E00C",
+      "source_index": 5,
+      "recommended_min_px": 96,
+      "printed_page": null,
+      "pdf_page": null,
+      "source_location": "Printed p. 363, Internet Archive leaf 367",
+      "advance_width": 1467,
+      "viewBox": "0 -1820 1467 2048",
+      "aspect_ratio": 0.71630859375,
+      "collection": "marder-luse",
+      "plate": "marder-luse-banquet-initials-1890",
+      "type": "initials",
+      "sections": [
+        "art-initials"
+      ],
+      "page": "icons/marder-luse-banquet-initial-r.html",
+      "svg": "collection/marder-luse-banquet-initials-1890/svg/marder-luse-banquet-initial-r.svg",
+      "sprite": "collection/marder-luse-banquet-initials-1890/web/icons.svg#marder-luse-banquet-initial-r",
+      "css_class": "fr-icon fr-marder-luse-banquet-initial-r",
+      "source": {
+        "title": "American Type Founders Company, Pacific Coast Blue Book (1896), Banquet, printed p. 363",
+        "file": "reference/pacific-coast-blue-book-1896-n367.jp2",
+        "printed_page": 363,
+        "archive_leaf": 367,
+        "sha256": "985a7c488141870291d83768786bb4b6ff7576bc70ee77df651168e2aab6a729",
+        "pixels": [
+          2320,
+          4004
+        ],
+        "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n367/mode/1up",
+        "rights_url": "https://archive.org/details/pacificcoastblue00amerrich",
+        "rights": "Original United States printing published in 1896, public domain by age."
       }
     },
     {

@@ -4,7 +4,7 @@ Wide display capitals with scooped stems, pointed bowls and a loop in the tail o
 
 ![Palmer and Rey Concave 1887 specimen](specimens/preview.png)
 
-**1887 · Regular · Version 1.000 · 39 characters · Capitals only · MIT or SIL OFL 1.1**
+**1887 · Regular · Version 1.001 · 42 characters · Capitals only · MIT or SIL OFL 1.1**
 
 [OTF](fonts/PalmerReyConcave1887-Regular.otf) · [TTF](fonts/PalmerReyConcave1887-Regular.ttf) · [WOFF2](web/PalmerReyConcave1887-Regular.woff2) · [PDF specimen](specimens/specimen.pdf) · [Changes](CHANGELOG.md)
 
@@ -19,9 +19,9 @@ and use `font-family: "Palmer and Rey Concave 1887"`. Designed for display sizes
 
 **Foundry:** Palmer & Rey
 
-**Observed:** Palmer & Rey printed Concave in ten sizes. GOLD PINS shows the pointed O and the deeply curved sides of I. A note beneath that line says that figures accompany each size. Other printers show the J in JACKDAW, Q in SQUALLS and Z in MATERIALIZED.
+**Observed:** Palmer & Rey printed Concave in ten sizes. GOLD PINS shows the pointed O and the deeply curved sides of I. A note beneath that line says that figures accompany each size. Other printers show the J in JACKDAW, Q in SQUALLS and Z in MATERIALIZED. The 1890 Chicago guide prints BATTLE-AXES with a heavy hyphen, and CARDINAL’S with a deep apostrophe.
 
-**Reconstructed:** The larger Palmer & Rey impressions supply 21 capitals. Cincinnati supplies F, the figures 1 through 9 and the two stops. Marder, Luse & Co. supply J, Q and X. The MacKellar, Smiths & Jordan setting supplies Z and zero. The common cap line, overshoots, space, bearings, pair spacing and shared figure width are editorial.
+**Reconstructed:** Palmer & Rey supply 16 capitals. Cincinnati supplies F, the figures 1 through 9 and the comma and period. The two books of Marder, Luse & Co. supply B, C, H, J, M, Q, X and Y, the hyphen and the apostrophe. MacKellar, Smiths & Jordan supply Z and zero. The common cap line, overshoots, space, bearings, pair spacing and shared figure width are editorial.
 
 ## Sources
 
@@ -30,6 +30,7 @@ and use `font-family: "Palmer and Rey Concave 1887"`. Designed for display sizes
 3. [Marder, Luse & Co., 1889. Concave, printed page 40, PDF page 46.](https://babel.hathitrust.org/cgi/pt?id=nyp.33433000824080&seq=46) — United States specimen printed in 1889, in the public domain. Original embedded page image. [Rights basis](https://babel.hathitrust.org/cgi/pt?id=nyp.33433000824080).
 4. [Marder, Luse & Co., 1890. Concave, printed page 280, PDF page 288.](https://babel.hathitrust.org/cgi/pt?id=mdp.39015033790497&seq=288) — United States specimen printed in 1890, in the public domain. Original embedded page image. [Rights basis](https://babel.hathitrust.org/cgi/pt?id=mdp.39015033790497).
 5. [MacKellar, Smiths & Jordan, Eleventh Book of Specimens, 1878. Long Primer Concave, printed page 359.](https://archive.org/details/eleventhbookofsp00mack/page/n367/mode/1up) — The 1878 United States printing is in the public domain. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
+6. [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 289, printed page 281.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=289) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
 
 Source images are in `reference/`; the source record is [font.json](font.json).
 Historical reference material retains the rights status recorded there.

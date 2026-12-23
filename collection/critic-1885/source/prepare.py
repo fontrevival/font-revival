@@ -1,4 +1,4 @@
-"""Reproduce the directly observed Roman, small capitals and alternate figures from the native crop records."""
+"""Reproduce Critic from the recorded Chicago and patent impressions."""
 import argparse
 import json
 from pathlib import Path

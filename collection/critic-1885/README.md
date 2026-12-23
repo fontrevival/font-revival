@@ -4,7 +4,7 @@ Fine-lined decorative capitals with offset serifs, curling bowls and tall altern
 
 ![Critic 1885 specimen](specimens/preview.png)
 
-**1885 · Regular · Version 1.000 · 69 characters · Capitals only · MIT or SIL OFL 1.1**
+**1885 · Regular · Version 1.001 · 69 characters · Capitals only · MIT or SIL OFL 1.1**
 
 [OTF](fonts/Critic1885-Regular.otf) · [TTF](fonts/Critic1885-Regular.ttf) · [WOFF2](web/Critic1885-Regular.woff2) · [PDF specimen](specimens/specimen.pdf) · [Changes](CHANGELOG.md)
 
@@ -19,7 +19,7 @@ and use `font-family: "Critic 1885"`. Designed for display sizes.
 
 **Foundry:** Marder, Luse & Co., Chicago
 
-**Observed:** Complete upright capitals and ten figures, assembled from named Marder, Luse & Co. specimens and Capitain’s original 1885 Critic patent. The 1890 specimen supplies K and ampersand. The patent supplies J, X, Æ and Œ.
+**Observed:** Complete upright capitals and ten figures, assembled from named Marder, Luse & Co. specimens and Capitain’s original 1885 Critic patent. The 1890 specimen supplies B, C, D, G, K, M, O and the ampersand. The patent supplies J, X, Æ and Œ.
 
 **Reconstructed:** Digital alignment and spacing between matching optical bodies. Lowercase keys map to the historical capitals.
 

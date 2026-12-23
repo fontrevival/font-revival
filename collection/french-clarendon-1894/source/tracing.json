@@ -112,26 +112,29 @@
       ]
     },
     "F": {
-      "file": "reference/ryan-1894-french-clarendon-p195.jp2",
+      "file": "reference/marder-luse-1890-hathi-283.png",
       "box": [
-        1581,
-        3219,
-        1629,
-        3298
+        843,
+        1804,
+        922,
+        1924
       ],
-      "threshold": 157,
-      "blur": 0.24,
-      "alphamax": 0.88,
-      "tolerance": 0.28,
-      "fill_holes": 3,
-      "keep_components": 1,
-      "notes": "Original 18-point F in FOUNDERS (ryan195, French Clarendon).",
       "height": 690.54,
       "y_min": 0.0,
       "bearings": [
         34,
         34
-      ]
+      ],
+      "rotation": 0,
+      "threshold": 61,
+      "keep_components": 1,
+      "fill_holes": 5,
+      "blur": 1.35,
+      "tolerance": 0.25,
+      "alphamax": 0.76,
+      "notes": "Marder, Luse & Co., 1890, page 275. 18 point F in “DISTORTED Faces of Prisoners 365”. The top bar is solid here.",
+      "ink_width": 416,
+      "advance_width": 484
     },
     "G": {
       "file": "reference/atf-1896-french-clarendon-p190.jpg",
@@ -266,26 +269,29 @@
       ]
     },
     "M": {
-      "file": "reference/atf-1896-french-clarendon-p190.jpg",
+      "file": "reference/marder-luse-1890-hathi-283.png",
       "box": [
-        2144,
-        1542,
-        2436,
-        1856
+        963,
+        2479,
+        1140,
+        2668
       ],
-      "threshold": 157,
-      "blur": 0.24,
-      "alphamax": 0.88,
-      "tolerance": 0.28,
-      "fill_holes": 3,
-      "keep_components": 1,
-      "notes": "Original 48-point M in REMARKABLE (atf190, French Clarendon).",
       "height": 698.87,
       "y_min": 0.0,
       "bearings": [
         34,
         34
-      ]
+      ],
+      "rotation": 0,
+      "threshold": 96,
+      "keep_components": 1,
+      "fill_holes": 5,
+      "blur": 1.18,
+      "tolerance": 0.37,
+      "alphamax": 0.87,
+      "notes": "Marder, Luse & Co., 1890, page 275. 28 point M in “INDIAN Medicines 35”. Follow the separate feet of the M in Medicines.",
+      "ink_width": 655,
+      "advance_width": 723
     },
     "N": {
       "file": "reference/atf-1896-french-clarendon-p190.jpg",
@@ -805,15 +811,17 @@
       "blur": 0.24,
       "alphamax": 0.88,
       "tolerance": 0.28,
-      "fill_holes": 3,
+      "fill_holes": 10,
       "keep_components": 1,
-      "notes": "Original 28-point k in Bankers’ (ryan196, French Clarendon).",
+      "notes": "Original 28-point k in Bankers’ (ryan196, French Clarendon). Close one small white speck in the printed stroke.",
       "height": 688.71,
       "y_min": 5.65,
       "bearings": [
         28,
         28
-      ]
+      ],
+      "ink_width": 434,
+      "advance_width": 490
     },
     "l": {
       "file": "reference/ryan-1894-french-clarendon-p196.jp2",
@@ -1088,18 +1096,44 @@
         3575
       ],
       "threshold": 157,
-      "blur": 0.24,
-      "alphamax": 0.88,
-      "tolerance": 0.28,
+      "blur": 0.48,
+      "alphamax": 0.86,
+      "tolerance": 0.13,
       "fill_holes": 3,
       "keep_components": 1,
-      "notes": "Original 8-point x in excitement (gpo128, French Clarendon).",
+      "notes": "Original 8-point x in excitement (gpo128, French Clarendon). Reopen the pale channels between the serifs and connect the interrupted fine stroke.",
       "height": 519.35,
       "y_min": 0.0,
       "bearings": [
         28,
         28
-      ]
+      ],
+      "erase": [
+        [
+          10,
+          3,
+          12,
+          8
+        ],
+        [
+          10,
+          21,
+          12,
+          25
+        ]
+      ],
+      "rule_join_tone": 132,
+      "rule_joins": [
+        [
+          16,
+          8,
+          7,
+          20,
+          2
+        ]
+      ],
+      "ink_width": 430,
+      "advance_width": 486
     },
     "y": {
       "file": "reference/ryan-1894-french-clarendon-p196.jp2",
@@ -1110,18 +1144,46 @@
         3297
       ],
       "threshold": 157,
-      "blur": 0.24,
+      "blur": 0.7,
       "alphamax": 0.88,
       "tolerance": 0.28,
-      "fill_holes": 3,
+      "fill_holes": 10,
       "keep_components": 1,
-      "notes": "Original 48-point y in Types (ryan196, French Clarendon).",
+      "notes": "Original 48-point y in Types (ryan196, French Clarendon). Close one small white speck in the printed stroke. Clear a speck of ink just below the tail.",
       "height": 759.66,
       "y_min": -263.49,
       "bearings": [
         28,
         28
-      ]
+      ],
+      "erase": [
+        [
+          17,
+          220,
+          19,
+          220
+        ],
+        [
+          17,
+          221,
+          22,
+          221
+        ],
+        [
+          17,
+          222,
+          24,
+          222
+        ],
+        [
+          17,
+          223,
+          26,
+          225
+        ]
+      ],
+      "ink_width": 449,
+      "advance_width": 505
     },
     "z": {
       "file": "reference/ryan-1894-french-clarendon-p195.jp2",
@@ -1212,70 +1274,79 @@
       ]
     },
     "3": {
-      "file": "reference/ryan-1894-french-clarendon-p195.jp2",
+      "file": "reference/marder-luse-1890-hathi-283.png",
       "box": [
-        1096,
-        2864,
-        1130,
-        2929
+        1854,
+        2482,
+        1942,
+        2673
       ],
-      "threshold": 157,
-      "blur": 0.24,
-      "alphamax": 0.88,
-      "tolerance": 0.28,
-      "fill_holes": 3,
-      "keep_components": 1,
-      "notes": "Original 12-point 3 in 1234567890 (ryan195, French Clarendon).",
       "height": 649.0,
       "y_min": 0.0,
       "bearings": [
         28,
         28
-      ]
+      ],
+      "rotation": 0,
+      "threshold": 65,
+      "keep_components": 1,
+      "fill_holes": 5,
+      "blur": 1.39,
+      "tolerance": 0.37,
+      "alphamax": 0.87,
+      "notes": "Marder, Luse & Co., 1890, page 275. 28 point 3 in “INDIAN Medicines 35”.",
+      "ink_width": 332,
+      "advance_width": 388
     },
     "4": {
-      "file": "reference/ryan-1894-french-clarendon-p195.jp2",
+      "file": "reference/marder-luse-1890-hathi-283.png",
       "box": [
-        1131,
-        2862,
-        1176,
-        2928
+        1887,
+        3363,
+        2063,
+        3674
       ],
-      "threshold": 157,
-      "blur": 0.24,
-      "alphamax": 0.88,
-      "tolerance": 0.28,
-      "fill_holes": 3,
-      "keep_components": 1,
-      "notes": "Original 12-point 4 in 1234567890 (ryan195, French Clarendon).",
       "height": 660.0,
       "y_min": 11.0,
       "bearings": [
         28,
         28
-      ]
+      ],
+      "rotation": 0,
+      "threshold": 65,
+      "keep_components": 1,
+      "fill_holes": 5,
+      "blur": 1.39,
+      "tolerance": 0.37,
+      "alphamax": 0.87,
+      "notes": "Marder, Luse & Co., 1890, page 275. 48 point 4 in “LOST Bears 4”.",
+      "ink_width": 456,
+      "advance_width": 512
     },
     "5": {
-      "file": "reference/ryan-1894-french-clarendon-p195.jp2",
+      "file": "reference/marder-luse-1890-hathi-283.png",
       "box": [
-        1178,
-        2863,
-        1212,
-        2929
+        1960,
+        2482,
+        2051,
+        2674
       ],
-      "threshold": 157,
-      "blur": 0.24,
-      "alphamax": 0.88,
-      "tolerance": 0.28,
-      "fill_holes": 3,
-      "keep_components": 1,
-      "notes": "Original 12-point 5 in 1234567890 (ryan195, French Clarendon).",
       "height": 660.0,
       "y_min": 0.0,
       "bearings": [
         28,
         28
-      ]
+      ],
+      "rotation": 0,
+      "threshold": 65,
+      "keep_components": 1,
+      "fill_holes": 5,
+      "blur": 1.39,
+      "tolerance": 0.37,
+      "alphamax": 0.87,
+      "notes": "Marder, Luse & Co., 1890, page 275. 28 point 5 in “INDIAN Medicines 35”.",
+      "ink_width": 331,
+      "advance_width": 387
     },
     "6": {
       "file": "reference/ryan-1894-french-clarendon-p195.jp2",
@@ -1322,26 +1393,29 @@
       ]
     },
     "8": {
-      "file": "reference/ryan-1894-french-clarendon-p195.jp2",
+      "file": "reference/marder-luse-1890-hathi-283.png",
       "box": [
-        1287,
-        2862,
-        1321,
-        2928
+        169,
+        2885,
+        300,
+        3122
       ],
-      "threshold": 157,
-      "blur": 0.24,
-      "alphamax": 0.88,
-      "tolerance": 0.28,
-      "fill_holes": 3,
-      "keep_components": 1,
-      "notes": "Original 12-point 8 in 1234567890 (ryan195, French Clarendon).",
       "height": 660.0,
       "y_min": 0.0,
       "bearings": [
         28,
         28
-      ]
+      ],
+      "rotation": 0,
+      "threshold": 65,
+      "keep_components": 1,
+      "fill_holes": 5,
+      "blur": 1.39,
+      "tolerance": 0.37,
+      "alphamax": 0.87,
+      "notes": "Marder, Luse & Co., 1890, page 275. 36 point 8 in “8 BOLD Soldiers”.",
+      "ink_width": 342,
+      "advance_width": 398
     },
     "9": {
       "file": "reference/ryan-1894-french-clarendon-p195.jp2",
@@ -1506,8 +1580,12 @@
     "win_ascent": 920,
     "win_descent": 305
   },
-  "review_characters": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789",
+  "review_characters": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,’!?-",
   "review_words": [
+    "Faces of Type",
+    "Medicines 35   Bears 4",
+    "Eight boxes for the makers.",
+    "It’s the printer’s work.  1234567890",
     "Picturesque Novels and Latest Poems",
     "The John Ryan Type Foundry",
     "A jack rabbit jumping",

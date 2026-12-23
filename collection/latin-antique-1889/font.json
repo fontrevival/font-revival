@@ -3,7 +3,7 @@
   "id": "latin-antique-1889",
   "name": "Latin Antique 1889",
   "style": "Regular",
-  "version": "1.003",
+  "version": "1.004",
   "postscript_name": "LatinAntique1889-Regular",
   "year": 1889,
   "designer": "Unidentified in the consulted historical specimen",
@@ -12,36 +12,40 @@
   "license": "MIT OR OFL-1.1",
   "copyright": "Copyright (c) 2026 Harold Lehmann",
   "sample_text": "Model Productions",
-  "observed": "Directly traced characters: 012345679ABCDEFGHIJKLMNOPQRSTUXacdefgiklmnorstuvwy. Printed page 139, PDF page 145. Larger impressions anchor the master; smaller optical sizes supply additional characters. Crops are retained for separately labelled small-source reconstructions as well. Additional directly traced impressions supply 8VWYZbhjpqxz. Exact editions, pages, crops, scale anchors and cleanup are recorded in source/tracing.json and reference/specimen-restoration-sources.json. Pacific p. 405 directly supplies the dollar sign, comma and pound sterling sign.",
-  "reconstructed": "Other punctuation and symbols are new project drawings. Both historical cases are retained. Spacing and harmonisation of optical sizes are modern choices. The 1889 suffix dates the source.",
+  "observed": "Directly traced characters: 012345679ABCDEFGHIJKLMNOPQRSTUXacdefgiklmnorstuvwy. Printed page 139, PDF page 145. Larger impressions anchor the master; smaller optical sizes supply additional characters. Crops are retained for separately labelled small-source reconstructions as well. Additional directly traced impressions supply 8VWYZbhjpqxz. Exact editions, pages, crops, scale anchors and cleanup are recorded in source/tracing.json and reference/specimen-restoration-sources.json. Pacific p. 405 directly supplies the dollar sign, comma and pound sterling sign. Marder, Luse & Co. supply a printed hyphen on page 286 and clearer e, g, r and 3 on page 287 of their 1890 guide.",
+  "reconstructed": "The remaining punctuation and symbols are new project drawings. Both historical cases are retained. Spacing and harmonisation of optical sizes are modern choices. The 1889 suffix dates the source.",
   "sources": [
     {
       "title": "Specimen book from the Boston type foundry (1889), Latin Antique; printed p. 139, one-based PDF page 145, Internet Archive leaf 145",
       "url": "https://archive.org/details/specimenbookfrom00unse/page/n145/mode/1up",
       "file": "reference/pdf-145.jp2",
       "rights": "1889 US publication, public domain under the maximum historical 95-year term. Library of Congress scan hosted by Internet Archive; retained institutional metadata says the Library is unaware of copyright restrictions. Original native JP2 leaf; no modern digital typeface used.",
-      "rights_url": "https://archive.org/metadata/specimenbookfrom00unse"
+      "rights_url": "https://archive.org/metadata/specimenbookfrom00unse",
+      "sha256": "59e99e6c37af00a60a5120292d31f46ef434fa6f014648c46daf989c327af7f7"
     },
     {
       "title": "GPO Job Division 1897, printed p. 38, leaf 85",
       "url": "https://archive.org/details/specimensofjobdi00unit/page/n85/mode/1up",
       "file": "reference/gpo1897-leaf-85.jp2",
       "rights": "1897 US publication, public domain by age. Historical scan and institutional metadata retained; no modern digital font used. Native JP2 page.",
-      "rights_url": "https://archive.org/metadata/specimensofjobdi00unit"
+      "rights_url": "https://archive.org/metadata/specimensofjobdi00unit",
+      "sha256": "0f7d98f0c3ac5b33cb29719b9b13253600084ba126cce7d75ffbc70ec1201e6b"
     },
     {
       "title": "GPO Job Division 1897, printed p. 39, leaf 87",
       "url": "https://archive.org/details/specimensofjobdi00unit/page/n87/mode/1up",
       "file": "reference/gpo1897-leaf-87.jp2",
       "rights": "1897 US publication, public domain by age. Historical scan and institutional metadata retained; no modern digital font used. Native JP2 page.",
-      "rights_url": "https://archive.org/metadata/specimensofjobdi00unit"
+      "rights_url": "https://archive.org/metadata/specimensofjobdi00unit",
+      "sha256": "f389df692092cd1bcd3f8f4862d6d79fc8c739e37a286b195c2e35bdbbcccaea"
     },
     {
       "title": "ATF 1898, leaf 260",
       "url": "https://archive.org/details/deskbookofprinti00amer/page/n260/mode/1up",
       "file": "reference/atf1898-leaf-260.jp2",
       "rights": "1898 US publication, public domain by age. Historical scan and institutional metadata retained; no modern digital font used. Native JP2 page.",
-      "rights_url": "https://archive.org/metadata/deskbookofprinti00amer"
+      "rights_url": "https://archive.org/metadata/deskbookofprinti00amer",
+      "sha256": "643a77bd0c056f8d1b21d98b9a2c709480a39d989bdfb6c05245c55a76767f91"
     },
     {
       "title": "ATF Pacific Coast Blue Book (1896), Latin Antique, p. 405, archive leaf 409",
@@ -52,6 +56,40 @@
       "printed_page": 405,
       "archive_leaf": 409,
       "sha256": "b55a6d5a24b152126a6ec69d9182801680b4c3efbb7c44f978c4e9a7eb9ec0e0"
+    },
+    {
+      "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 295, printed page 287.",
+      "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=295",
+      "file": "reference/marder-luse-1890-hathi-295.png",
+      "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+      "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+      "sha256": "0d686482c64115bb209f2b0739ee05b4209866af39dcaab28ac2cea4c6af9102",
+      "pixels": [
+        2480,
+        4084
+      ],
+      "pdf_page": 295,
+      "hathi_page": 295,
+      "image_object": 4124,
+      "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+      "printed_page": 287
+    },
+    {
+      "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 294, printed page 286.",
+      "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=294",
+      "file": "reference/marder-luse-1890-hathi-294.png",
+      "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+      "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+      "sha256": "db5ec50c5aed4c3bb34af7b0f4363d691c6c74f154abded0f2eb2c0b937287bd",
+      "pixels": [
+        2480,
+        4084
+      ],
+      "pdf_page": 294,
+      "hathi_page": 294,
+      "image_object": 4110,
+      "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+      "printed_page": 286
     }
   ],
   "revival": {

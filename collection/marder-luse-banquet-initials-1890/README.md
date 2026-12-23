@@ -1,10 +1,10 @@
 # Marder Luse Banquet Initials 1890
 
-Twelve decorated initials from the Banquet series, with spiral terminals and leaves shaded by fine vertical lines.
+Thirteen decorated initials from the Banquet series, with spiral terminals and leaves shaded by fine vertical lines.
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**12 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**13 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/MarderLuseBanquetInitials1890-Regular.otf) · [TTF](fonts/MarderLuseBanquetInitials1890-Regular.ttf) · [WOFF2](web/MarderLuseBanquetInitials1890-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -100,7 +100,7 @@ The fonts and editable font source data are available under your choice of the [
 
 **Designer:** Historical engravers uncredited
 
-**Observed:** Marder, Luse & Co. lists ornamental caps separately beside Banquet on page 348. Two Chicago titles and specimens from John Ryan and the American Type Founders Company show further initials. The latter credits the series to the Chicago foundry.
+**Observed:** Marder, Luse & Co. lists ornamental caps separately beside Banquet on page 348. Two Chicago titles and specimens from John Ryan and the American Type Founders Company show further initials. The latter credits the series to the Chicago foundry. In the Pacific Coast Blue Book, R opens Receipt on printed page 363.
 
 **Interpreted or new:** The pen drawings follow the selected impressions, with repeated settings used to recover fine lines. The broken curves, thin terminals and individual strokes of the leaf shading are interpreted by hand. Only initials printed in full are included.
 
@@ -109,6 +109,7 @@ The fonts and editable font source data are available under your choice of the [
 - [Marder, Luse & Co., Specimens of Printing Types (1890), scan 185](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=185) — University of Michigan copy. Public domain by age. HathiTrust lists the volume as public domain. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
 - [Latest and Standard Faces in Type, printed p. 90](https://archive.org/details/lateststandardfa00ryan/page/n96/mode/1up) — United States edition, 1894, public domain. Library of Congress copy and scan. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
 - [American Type Founders Company, Collective Specimen Book, Banquet Series, printed p. 328, part 16 PDF page 32](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-16-devinne-etc-publicdomain.pdf#page=32) — Original United States plate published in 1895/6, public domain. CircuitousRoot scan from the Garland facsimile. The original historical page is retained. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
+- [American Type Founders Company, Pacific Coast Blue Book (1896), Banquet, printed p. 363](https://archive.org/details/pacificcoastblue00amerrich/page/n367/mode/1up) — Original United States printing published in 1896, public domain by age. [Rights basis](https://archive.org/details/pacificcoastblue00amerrich).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and
