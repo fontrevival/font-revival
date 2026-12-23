@@ -1,5 +1,13 @@
 # Changes
 
+## 1.017
+
+- Clarify the small openings in both hands of corners 103, 106, 108 and 109.
+
+## 1.016
+
+- Recover the fine printing in seventeen pairs of corners, including the five small pairs with only fragments in single ink.
+
 ## 1.015
 
 - Restore the two curls, open diamonds and inner lines of the right corner of No. 78 in single ink and in the three tone layers.

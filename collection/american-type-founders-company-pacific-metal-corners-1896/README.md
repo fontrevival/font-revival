@@ -4,7 +4,7 @@ Separately cast curved, geometric and ornamental joints for brass-rule compositi
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**26 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**26 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/AmericanTypeFoundersCompanyPacificMetalCorners1896-Regular.otf) · [TTF](fonts/AmericanTypeFoundersCompanyPacificMetalCorners1896-Regular.ttf) · [WOFF2](web/AmericanTypeFoundersCompanyPacificMetalCorners1896-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -102,11 +102,12 @@ The fonts and editable font source data are available under your choice of the [
 
 **Observed:** Eight printed rule compositions show the original named metal corners and junctions on pp. 144–146.
 
-**Interpreted or new:** Original ink contours retain the engraved lines and the product views.
+**Interpreted or new:** Original ink contours retain the engraved lines and the product views. Restore the two pierced ends on the ring in the lower frame on page 146. See capped-ring.json for the impressions and original measurements.
 
 - [Pacific Coast Blue Book, 1896, printed p. 144](https://archive.org/details/pacificcoastblue00amerrich/page/n148/mode/1up) — Original United States printing published in 1896, public domain. [Rights basis](https://archive.org/details/pacificcoastblue00amerrich).
 - [Pacific Coast Blue Book, 1896, printed p. 145](https://archive.org/details/pacificcoastblue00amerrich/page/n149/mode/1up) — Original United States printing published in 1896, public domain. [Rights basis](https://archive.org/details/pacificcoastblue00amerrich).
 - [Pacific Coast Blue Book, 1896, printed p. 146](https://archive.org/details/pacificcoastblue00amerrich/page/n150/mode/1up) — Original United States printing published in 1896, public domain. [Rights basis](https://archive.org/details/pacificcoastblue00amerrich).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 470, printed page 460.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=470) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

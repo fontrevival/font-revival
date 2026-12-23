@@ -1,5 +1,9 @@
 # Changes
 
+## 1.004
+
+- Recover the upright shading and scrollwork of check blanks 3301 and 3302 from the larger Chicago pair.
+
 ## 1.003
 
 - Restore the inner strokes of Office of and the fine hatching on its folded ribbon.

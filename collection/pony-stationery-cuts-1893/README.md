@@ -4,7 +4,7 @@ Engraved check headings, certificate panels and commercial logotypes from the Po
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**44 icon(s) · Version 1.003 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**44 icon(s) · Version 1.004 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/PonyStationeryCuts1893-Regular.otf) · [TTF](fonts/PonyStationeryCuts1893-Regular.ttf) · [WOFF2](web/PonyStationeryCuts1893-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -102,7 +102,7 @@ The fonts and editable font source data are available under your choice of the [
 
 **Observed:** The stationery plates show separately numbered designs for check numbers, currency amounts, share counts and office or shop wording.
 
-**Interpreted or new:** Registered crop boxes exclude catalogue matter. The solid glyphs reproduce the printed forms. Three-tone check art retains gradations in engraved fields.
+**Interpreted or new:** Registered crop boxes exclude catalogue matter. The solid glyphs reproduce the printed forms. Three-tone check art retains gradations in engraved fields. The shadows and upright hatch spacing in the single-ink versions of Nos. 3301 and 3302 are approximate. The larger Chicago print supplies the three tones.
 
 - [Pony Specimen Book and Price List, printed p. 390](https://books.google.com.au/books?id=WQdQAAAAYAAJ&pg=PA390) — United States publication, 1893–1894, public domain. NYPL Robinson-Pforzheimer copy 33433006348530, digitized by Google. [Rights basis](https://catalog.hathitrust.org/Record/008609009).
 - [Pony Specimen Book and Price List, printed p. 391](https://books.google.com.au/books?id=WQdQAAAAYAAJ&pg=PA391) — United States publication, 1893–1894, public domain. NYPL Robinson-Pforzheimer copy 33433006348530, digitized by Google. [Rights basis](https://catalog.hathitrust.org/Record/008609009).
@@ -112,6 +112,7 @@ The fonts and editable font source data are available under your choice of the [
 - [The Cincinnati Type Foundry Co.’s Specimen and Price-List, 1870. New York Public Library copy, HathiTrust PDF page 217](https://hdl.handle.net/2027/nyp.33433000823397?urlappend=%3Bseq=217) — United States edition published in Cincinnati in 1870. The original printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000823397).
 - [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n145](https://archive.org/details/fifteenthbookofs00cincrich/page/n145/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
 - [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n141](https://archive.org/details/fifteenthbookofs00cincrich/page/n141/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 479, printed page 469.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=479) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

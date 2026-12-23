@@ -158,7 +158,52 @@
           "tertiary": 163
         },
         "separation": "native-mask-bands"
-      }
+      },
+      "monochrome_threshold_regions": [
+        {
+          "points_fraction": [
+            [
+              0.0,
+              0.8870967741935484
+            ],
+            [
+              0.9961315280464217,
+              0.8870967741935484
+            ],
+            [
+              0.9961315280464217,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ]
+          ],
+          "threshold": 178
+        },
+        {
+          "points_fraction": [
+            [
+              0.5899419729206963,
+              0.5967741935483871
+            ],
+            [
+              0.9477756286266924,
+              0.5967741935483871
+            ],
+            [
+              0.9477756286266924,
+              0.9064516129032258
+            ],
+            [
+              0.5899419729206963,
+              0.9064516129032258
+            ]
+          ],
+          "threshold": 168
+        }
+      ],
+      "notes": "Follow both lower rules to the rolled end. Reconnect the hatching through the right curl. See chicago-logotypes.json for the single-ink strokes."
     },
     "": {
       "file": "reference/pacific-coast-blue-book-1896-p552-n556.jp2",
@@ -578,7 +623,94 @@
           "tertiary": 163
         },
         "separation": "native-mask-bands"
-      }
+      },
+      "monochrome_threshold_regions": [
+        {
+          "points_fraction": [
+            [
+              0.08237232289950576,
+              0.8713826366559485
+            ],
+            [
+              0.7051070840197694,
+              0.8713826366559485
+            ],
+            [
+              0.7051070840197694,
+              1.0
+            ],
+            [
+              0.08237232289950576,
+              1.0
+            ]
+          ],
+          "threshold": 189
+        },
+        {
+          "points_fraction": [
+            [
+              0.0214168039538715,
+              0.0
+            ],
+            [
+              0.9983525535420099,
+              0.0
+            ],
+            [
+              0.9983525535420099,
+              0.2347266881028939
+            ],
+            [
+              0.0214168039538715,
+              0.2347266881028939
+            ]
+          ],
+          "threshold": 175
+        },
+        {
+          "points_fraction": [
+            [
+              0.44481054365733114,
+              0.6913183279742765
+            ],
+            [
+              0.7067545304777595,
+              0.6913183279742765
+            ],
+            [
+              0.7067545304777595,
+              1.0
+            ],
+            [
+              0.44481054365733114,
+              1.0
+            ]
+          ],
+          "threshold": 193
+        },
+        {
+          "points_fraction": [
+            [
+              0.15485996705107083,
+              0.4855305466237942
+            ],
+            [
+              0.20098846787479407,
+              0.4855305466237942
+            ],
+            [
+              0.20098846787479407,
+              0.6141479099678456
+            ],
+            [
+              0.15485996705107083,
+              0.6141479099678456
+            ]
+          ],
+          "threshold": 186
+        }
+      ],
+      "notes": "Use the Chicago lettering to follow the faint spiral beneath the rule and the long return below the initial. See chicago-logotypes.json for the single-ink strokes."
     },
     "": {
       "file": "reference/pacific-coast-blue-book-1896-p552-n556.jp2",
@@ -1110,7 +1242,52 @@
           "tertiary": 163
         },
         "separation": "native-mask-bands"
-      }
+      },
+      "monochrome_threshold_regions": [
+        {
+          "points_fraction": [
+            [
+              0.0,
+              0.3037974683544304
+            ],
+            [
+              0.2812903225806452,
+              0.3037974683544304
+            ],
+            [
+              0.2812903225806452,
+              0.9873417721518988
+            ],
+            [
+              0.0,
+              0.9873417721518988
+            ]
+          ],
+          "threshold": 172
+        },
+        {
+          "points_fraction": [
+            [
+              0.727741935483871,
+              0.22784810126582278
+            ],
+            [
+              1.0,
+              0.22784810126582278
+            ],
+            [
+              1.0,
+              0.9873417721518988
+            ],
+            [
+              0.727741935483871,
+              0.9873417721518988
+            ]
+          ],
+          "threshold": 172
+        }
+      ],
+      "notes": "The banner sweeps from the outer point at each end to the crest. Connect the thin arcs of the roll at each end. See chicago-logotypes.json for the single-ink strokes."
     },
     "": {
       "file": "reference/palmer-rey-1887-n0250.jp2",
@@ -1548,9 +1725,9 @@
       ],
       "monochrome_adaptive_threshold": {
         "radius": 4,
-        "offset": 7,
-        "minimum": 66,
-        "maximum": 153
+        "minimum": 70,
+        "maximum": 168,
+        "offset": 7
       },
       "frame_threshold": 163,
       "multitone": {
@@ -1560,7 +1737,52 @@
           "tertiary": 163
         },
         "separation": "native-mask-bands"
-      }
+      },
+      "monochrome_threshold_regions": [
+        {
+          "points_fraction": [
+            [
+              0.0,
+              0.54
+            ],
+            [
+              0.29102564102564105,
+              0.54
+            ],
+            [
+              0.29102564102564105,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ]
+          ],
+          "threshold": 174
+        },
+        {
+          "points_fraction": [
+            [
+              0.8333333333333334,
+              0.0
+            ],
+            [
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              0.8333333333333334,
+              1.0
+            ]
+          ],
+          "threshold": 187
+        }
+      ],
+      "notes": "Close the fine roll at the upper right and carry its stem through the folded tip. Chicago confirms the outside of the B and the three short strokes at its foot. See chicago-logotypes.json for the single-ink strokes."
     },
     "": {
       "file": "reference/pacific-coast-blue-book-1896-p553-n557.jp2",

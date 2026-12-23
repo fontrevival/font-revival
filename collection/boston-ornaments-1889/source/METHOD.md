@@ -130,3 +130,53 @@ to the width of the Boston right corner. Keep the original advance,
 centre line and sidebearings. Apply the same transform to all three
 ink densities. The original Boston crop and the two Chicago positions
 are recorded in `lace-corner.json`.
+
+## Paired corners on pages 269 and 270
+
+On page 269 the fine lines of five small pairs are far lighter than
+the black terminals beside them. The first single-ink reading showed
+only pieces of each design. Read the circles, flared tips and pierced
+leaves from both impressions. The small square ornaments are related.
+One has solid black leaves, another has open leaves and a third has
+short lines of shading. On page 270 follow each striped leaf around
+its bend. The shading differs between the two impressions. The width
+and spacing of the finest lines are approximate.
+
+The Chicago specimen of 1890 shows the full path through the two
+interlocking loops of Boston No. 45 on printed page 461, No. 281.
+Its metal corners on pages 460 and 461 also show how the ruled bands
+pass above and below one another. Measure the bands in the Boston
+impressions. Intersect each group of parallel lines with the square
+of the sort. The sequence of crossings reverses at the other hand.
+The diagonal in the left print passes over the horizontal stroke.
+In the right print the horizontal stroke passes over the diagonal.
+The two heavier single rules on page 269 show a slight trace of a
+neighbouring cut at the edge of the crop. Exclude the stray ink.
+
+The entries in `corner-pairs.json` identify both pieces, the comparisons
+and the fitted dimensions. Each pair retains the individual character
+advances. The three tone layers still follow the photographic
+impressions. The revised single-ink drawings are in `source/glyphs`.
+
+## Curled and fretted corners on pages 269 and 270
+
+The Chicago metal and electrotyped corners show these patterns in
+different sizes. The clearest open details are in four electrotypes
+on printed page 464 of the Chicago specimen of 1890.
+
+- No. 209 gives the three lobes in the middle of Boston No. 106.
+  Preserve the square meeting of the two little stems on the Boston
+  pair. The three surrounding dots form a triangle in Chicago.
+- No. 224 shows the return of the fine lines round the small squares
+  in the fret of Boston No. 108.
+- No. 227 distinguishes the rings at the ends of the pointed arms
+  and the tiny openings in the side leaves of Boston No. 109.
+- No. 226 has a sharp impression of the two curls, small hooks
+  and split stems of Boston No. 103.
+
+Measure long straight edges on the Chicago prints, align the arms
+and reflect the drawing for the opposite hand. The finest tips and
+the diameters of the rings are approximate. Fit each single-ink
+drawing to its earlier frame. The comparisons and measurements are
+in `electrotyped-corners.json`. The three tonal drawings follow the
+original prints.

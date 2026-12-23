@@ -1,5 +1,9 @@
 # Changes
 
+## 1.008
+
+- Recover the ruled ground of check headings 1-J and 2-J.
+
 ## 1.007
 
 - Restore the feather lines on four eagles and the stippled detail of two pointing hands.

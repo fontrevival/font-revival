@@ -1,5 +1,9 @@
 # Changes
 
+## 1.002
+
+- Recover thin rules and curled strokes in the single-ink Bought of logotypes.
+
 ## 1.001
 
 - Open the interior letterforms and restore the contours in two Office of and two Of the billhead ornaments.

@@ -4,7 +4,7 @@
   "kind": "icons",
   "name": "Pony Stationery Cuts 1893",
   "style": "Regular",
-  "version": "1.003",
+  "version": "1.004",
   "postscript_name": "PonyStationeryCuts1893-Regular",
   "year": 1893,
   "designer": "Unrecorded",
@@ -13,7 +13,7 @@
   "copyright": "Copyright (c) 2026 Harold Lehmann",
   "description": "Engraved check headings, certificate panels and commercial logotypes from the Pony Specimen Book.",
   "observed": "The stationery plates show separately numbered designs for check numbers, currency amounts, share counts and office or shop wording.",
-  "reconstructed": "Registered crop boxes exclude catalogue matter. The solid glyphs reproduce the printed forms. Three-tone check art retains gradations in engraved fields.",
+  "reconstructed": "Registered crop boxes exclude catalogue matter. The solid glyphs reproduce the printed forms. Three-tone check art retains gradations in engraved fields. The shadows and upright hatch spacing in the single-ink versions of Nos. 3301 and 3302 are approximate. The larger Chicago print supplies the three tones.",
   "sources": [
     {
       "file": "reference/pony-1893-p390.jpg",
@@ -139,6 +139,23 @@
       ],
       "pdf_page": null,
       "printed_page": 107
+    },
+    {
+      "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 479, printed page 469.",
+      "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=479",
+      "file": "reference/marder-luse-1890-hathi-479.png",
+      "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+      "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+      "sha256": "cf6bfc22e41bb8eea355f955f8c904c62fc4149afabd1991e06ed699fc19c69e",
+      "pixels": [
+        1228,
+        2043
+      ],
+      "pdf_page": 479,
+      "hathi_page": 479,
+      "image_object": 6700,
+      "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+      "printed_page": 469
     }
   ],
   "icons": [
@@ -216,11 +233,11 @@
       "id": "pony-1893-p390-cheque-3302",
       "name": "No. in a short carved scroll frame",
       "specimen_number": "3302",
-      "source_label": "No. 3302",
-      "source_index": 0,
-      "printed_page": null,
-      "pdf_page": null,
-      "source_location": "Printed p. 390, Google Books reader selector PA390",
+      "source_label": "Electrotype Check Blanks, No. 635, number abbreviation",
+      "source_index": 8,
+      "printed_page": 469,
+      "pdf_page": 479,
+      "source_location": "University of Michigan copy, HathiTrust page 479, printed page 469, Electrotype Check Blanks, No. 635, number abbreviation",
       "codepoint": "E002",
       "glyph": "uniE002",
       "tags": [
@@ -245,7 +262,14 @@
           "role": "tertiary",
           "opacity": 0.25
         }
-      ]
+      ],
+      "catalogue_location": {
+        "source_index": 0,
+        "printed_page": null,
+        "pdf_page": null,
+        "source_label": "No. 3302",
+        "source_location": "Printed p. 390, Google Books reader selector PA390"
+      }
     },
     {
       "id": "pony-1893-p390-cheque-3289",
@@ -286,11 +310,11 @@
       "id": "pony-1893-p390-cheque-3301",
       "name": "Dollar sign in a short carved scroll frame",
       "specimen_number": "3301",
-      "source_label": "No. 3301",
-      "source_index": 0,
-      "printed_page": null,
-      "pdf_page": null,
-      "source_location": "Printed p. 390, Google Books reader selector PA390",
+      "source_label": "Electrotype Check Blanks, No. 635, dollar sign",
+      "source_index": 8,
+      "printed_page": 469,
+      "pdf_page": 479,
+      "source_location": "University of Michigan copy, HathiTrust page 479, printed page 469, Electrotype Check Blanks, No. 635, dollar sign",
       "codepoint": "E004",
       "glyph": "uniE004",
       "tags": [
@@ -315,7 +339,14 @@
           "role": "tertiary",
           "opacity": 0.25
         }
-      ]
+      ],
+      "catalogue_location": {
+        "source_index": 0,
+        "printed_page": null,
+        "pdf_page": null,
+        "source_label": "No. 3301",
+        "source_location": "Printed p. 390, Google Books reader selector PA390"
+      }
     },
     {
       "id": "pony-1893-p390-cheque-3209",

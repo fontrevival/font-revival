@@ -4,7 +4,7 @@
   "kind": "icons",
   "name": "Boston Ornaments 1889",
   "style": "Regular",
-  "version": "1.015",
+  "version": "1.017",
   "postscript_name": "BostonOrnaments1889-Regular",
   "year": 1889,
   "designer": "Individual designers and engravers unidentified",
@@ -14,7 +14,7 @@
   "copyright": "Copyright (c) 2026 Harold Lehmann",
   "sample_text": "",
   "observed": "Individually catalogued historical impressions from the 1889 Boston specimen; see each icon and source/inventory.json for subjects, pages, specimen numbers, crop evidence and review status.",
-  "reconstructed": "No new pictorial content. Thresholding, documented crop cleanup, cubic curve fitting and font-unit rounding interpret the scanned impressions. Names, search tags, Private Use assignments, scale and bearings are new project work. Paper, catalogue numbers and prices are excluded. Multi-tone companions separate observed ink strengths into three disjoint vector regions at default opacities 1, 0.55 and 0.25; these are modern interpretations, not evidence of separately printed inks. The monochrome fastener outlines use fitted circles and straight edges. Their fine gaps are approximate. The right corner of No. 78 reflects the stronger MacKellar impression of the left corner. The two Boston prints establish the orientation of each piece.",
+  "reconstructed": "No new pictorial content. Thresholding, documented crop cleanup, cubic curve fitting and font-unit rounding interpret the scanned impressions. Names, search tags, Private Use assignments, scale and bearings are new project work. Paper, catalogue numbers and prices are excluded. Multi-tone companions separate observed ink strengths into three disjoint vector regions at default opacities 1, 0.55 and 0.25; these are modern interpretations, not evidence of separately printed inks. The monochrome fastener outlines use fitted circles and straight edges. Their fine gaps are approximate. The right corner of No. 78 reflects the stronger MacKellar impression of the left corner. The two Boston prints establish the orientation of each piece. Use both Boston impressions for the small flowers, coils, loops, striped leaves and crossed rules on pages 269 and 270. Single-ink outlines follow the original margins and turns. Very small hatching and the weights of hairlines are approximate. For four corner pairs on pages 269 and 270 the larger Chicago electrotypes clarify fine leaf openings and terminals. Retain the Boston arrangement of the dotted stems on No. 106. The original impressions supply all three tone layers.",
   "sources": [
     {
       "title": "Specimen book from the Boston type foundry (1889), printed p. 258; PDF page 266, Internet Archive leaf 266",
@@ -390,6 +390,57 @@
       "image_object": 5860,
       "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
       "printed_page": 411
+    },
+    {
+      "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 471, printed page 461.",
+      "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=471",
+      "file": "reference/marder-luse-1890-hathi-471.png",
+      "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+      "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+      "sha256": "d87f575a61c86b9d68f3ceae4d17699ed45039439c7870561bceaeb95843807c",
+      "pixels": [
+        2454,
+        4086
+      ],
+      "pdf_page": 471,
+      "hathi_page": 471,
+      "image_object": 6588,
+      "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+      "printed_page": 461
+    },
+    {
+      "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 470, printed page 460.",
+      "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=470",
+      "file": "reference/marder-luse-1890-hathi-470.png",
+      "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+      "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+      "sha256": "83ee28fd3e1960afa0c5d85eac70978249886b11b2081a7b824217dc32b17b83",
+      "pixels": [
+        2454,
+        4086
+      ],
+      "pdf_page": 470,
+      "hathi_page": 470,
+      "image_object": 6574,
+      "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+      "printed_page": 460
+    },
+    {
+      "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 474, printed page 464.",
+      "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=474",
+      "file": "reference/marder-luse-1890-hathi-474.png",
+      "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+      "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+      "sha256": "fa1303007e2db04c11b966c6bdf08f397edd0b782061f0e61e98d67469d56861",
+      "pixels": [
+        1228,
+        2043
+      ],
+      "pdf_page": 474,
+      "hathi_page": 474,
+      "image_object": 6630,
+      "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+      "printed_page": 464
     }
   ],
   "icons": [
@@ -16048,7 +16099,7 @@
     },
     {
       "id": "boston-1889-p269-corner-98-left",
-      "name": "Small flower square, left corner",
+      "name": "Flower with two dark leaves and a small square, left corner",
       "specimen_number": "corner-98-left",
       "printed_page": 269,
       "pdf_page": 277,
@@ -16058,6 +16109,7 @@
         "border",
         "left",
         "flower",
+        "leaves",
         "square"
       ],
       "codepoint": "E1B0",
@@ -16084,7 +16136,7 @@
     },
     {
       "id": "boston-1889-p269-corner-98-right",
-      "name": "Small flower square, right corner",
+      "name": "Flower with two dark leaves and a small square, right corner",
       "specimen_number": "corner-98-right",
       "printed_page": 269,
       "pdf_page": 277,
@@ -16094,6 +16146,7 @@
         "border",
         "right",
         "flower",
+        "leaves",
         "square"
       ],
       "codepoint": "E1B1",
@@ -16194,7 +16247,7 @@
     },
     {
       "id": "boston-1889-p269-corner-100-left",
-      "name": "Small looped flower square, left corner",
+      "name": "Flower with two open leaves and a small square, left corner",
       "specimen_number": "corner-100-left",
       "printed_page": 269,
       "pdf_page": 277,
@@ -16204,8 +16257,8 @@
         "border",
         "left",
         "flower",
-        "square",
-        "loop"
+        "leaves",
+        "square"
       ],
       "codepoint": "E1B4",
       "glyph": "uniE1B4",
@@ -16231,7 +16284,7 @@
     },
     {
       "id": "boston-1889-p269-corner-100-right",
-      "name": "Small looped flower square, right corner",
+      "name": "Flower with two open leaves and a small square, right corner",
       "specimen_number": "corner-100-right",
       "printed_page": 269,
       "pdf_page": 277,
@@ -16241,8 +16294,8 @@
         "border",
         "right",
         "flower",
-        "square",
-        "loop"
+        "leaves",
+        "square"
       ],
       "codepoint": "E1B5",
       "glyph": "uniE1B5",
@@ -16486,7 +16539,7 @@
     },
     {
       "id": "boston-1889-p269-corner-96-left",
-      "name": "Tiny radiating star, left corner",
+      "name": "Two folded loops and a curled spray around a ring, left corner",
       "specimen_number": "corner-96-left",
       "printed_page": 269,
       "pdf_page": 277,
@@ -16495,8 +16548,10 @@
         "frame",
         "border",
         "left",
-        "star",
-        "rays"
+        "loops",
+        "curl",
+        "spray",
+        "ring"
       ],
       "codepoint": "E1BC",
       "glyph": "uniE1BC",
@@ -16522,7 +16577,7 @@
     },
     {
       "id": "boston-1889-p269-corner-96-right",
-      "name": "Tiny radiating star, right corner",
+      "name": "Two folded loops and a curled spray around a ring, right corner",
       "specimen_number": "corner-96-right",
       "printed_page": 269,
       "pdf_page": 277,
@@ -16531,8 +16586,10 @@
         "frame",
         "border",
         "right",
-        "star",
-        "rays"
+        "loops",
+        "curl",
+        "spray",
+        "ring"
       ],
       "codepoint": "E1BD",
       "glyph": "uniE1BD",
@@ -16630,7 +16687,7 @@
     },
     {
       "id": "boston-1889-p269-corner-99-small-left",
-      "name": "Tiny square rosette, left corner",
+      "name": "Square rosette with hatched leaves, left corner",
       "specimen_number": "corner-99-small-left",
       "printed_page": 269,
       "pdf_page": 277,
@@ -16641,7 +16698,7 @@
         "left",
         "flower",
         "rosette",
-        "square"
+        "leaves"
       ],
       "codepoint": "E1C0",
       "glyph": "uniE1C0",
@@ -16667,7 +16724,7 @@
     },
     {
       "id": "boston-1889-p269-corner-99-small-right",
-      "name": "Tiny square rosette, right corner",
+      "name": "Square rosette with hatched leaves, right corner",
       "specimen_number": "corner-99-small-right",
       "printed_page": 269,
       "pdf_page": 277,
@@ -16678,7 +16735,7 @@
         "right",
         "flower",
         "rosette",
-        "square"
+        "leaves"
       ],
       "codepoint": "E1C1",
       "glyph": "uniE1C1",
@@ -16776,7 +16833,7 @@
     },
     {
       "id": "boston-1889-p269-corner-45-left",
-      "name": "Square and loop, left corner",
+      "name": "Square with interlaced loops, left corner",
       "specimen_number": "corner-45-left",
       "printed_page": 269,
       "pdf_page": 277,
@@ -16786,7 +16843,7 @@
         "border",
         "left",
         "square",
-        "loop"
+        "loops"
       ],
       "codepoint": "E1C4",
       "glyph": "uniE1C4",
@@ -16812,7 +16869,7 @@
     },
     {
       "id": "boston-1889-p269-corner-45-right",
-      "name": "Square and loop, right corner",
+      "name": "Square with interlaced loops, right corner",
       "specimen_number": "corner-45-right",
       "printed_page": 269,
       "pdf_page": 277,
@@ -16822,7 +16879,7 @@
         "border",
         "right",
         "square",
-        "loop"
+        "loops"
       ],
       "codepoint": "E1C5",
       "glyph": "uniE1C5",
@@ -17797,7 +17854,7 @@
     },
     {
       "id": "boston-1889-p269-corner-47-left",
-      "name": "Tiny eye-shaped curl, left corner",
+      "name": "Two spirals with a diagonal spear, left corner",
       "specimen_number": "corner-47-left",
       "printed_page": 269,
       "pdf_page": 277,
@@ -17806,8 +17863,9 @@
         "frame",
         "border",
         "left",
-        "eye",
-        "curl"
+        "spirals",
+        "spear",
+        "diagonal"
       ],
       "codepoint": "E1E0",
       "glyph": "uniE1E0",
@@ -17833,7 +17891,7 @@
     },
     {
       "id": "boston-1889-p269-corner-47-right",
-      "name": "Tiny eye-shaped curl, right corner",
+      "name": "Two spirals with a diagonal spear, right corner",
       "specimen_number": "corner-47-right",
       "printed_page": 269,
       "pdf_page": 277,
@@ -17842,8 +17900,9 @@
         "frame",
         "border",
         "right",
-        "eye",
-        "curl"
+        "spirals",
+        "spear",
+        "diagonal"
       ],
       "codepoint": "E1E1",
       "glyph": "uniE1E1",
@@ -19669,7 +19728,7 @@
     },
     {
       "id": "boston-1889-p270-corner-81-left",
-      "name": "Dark leaf and triple loop, left corner",
+      "name": "Looped leaf with a trail of three beads, left corner",
       "specimen_number": "corner-81-left",
       "printed_page": 270,
       "pdf_page": 278,
@@ -19679,7 +19738,8 @@
         "border",
         "left",
         "leaf",
-        "loop"
+        "curls",
+        "beads"
       ],
       "codepoint": "E213",
       "glyph": "uniE213",
@@ -19705,7 +19765,7 @@
     },
     {
       "id": "boston-1889-p270-corner-81-right",
-      "name": "Dark leaf and triple loop, right corner",
+      "name": "Looped leaf with a trail of three beads, right corner",
       "specimen_number": "corner-81-right",
       "printed_page": 270,
       "pdf_page": 278,
@@ -19715,7 +19775,8 @@
         "border",
         "right",
         "leaf",
-        "loop"
+        "curls",
+        "beads"
       ],
       "codepoint": "E214",
       "glyph": "uniE214",
@@ -20899,7 +20960,7 @@
     },
     {
       "id": "boston-1889-p270-corner-113-left",
-      "name": "Striped broad leaf, left corner",
+      "name": "Pinwheel of three striped leaves, left corner",
       "specimen_number": "corner-113-left",
       "printed_page": 270,
       "pdf_page": 278,
@@ -20908,8 +20969,9 @@
         "frame",
         "border",
         "left",
-        "leaf",
-        "stripe"
+        "leaves",
+        "stripes",
+        "pinwheel"
       ],
       "codepoint": "E235",
       "glyph": "uniE235",
@@ -20935,7 +20997,7 @@
     },
     {
       "id": "boston-1889-p270-corner-113-right",
-      "name": "Striped broad leaf, right corner",
+      "name": "Pinwheel of three striped leaves, right corner",
       "specimen_number": "corner-113-right",
       "printed_page": 270,
       "pdf_page": 278,
@@ -20944,8 +21006,9 @@
         "frame",
         "border",
         "right",
-        "leaf",
-        "stripe"
+        "leaves",
+        "stripes",
+        "pinwheel"
       ],
       "codepoint": "E236",
       "glyph": "uniE236",

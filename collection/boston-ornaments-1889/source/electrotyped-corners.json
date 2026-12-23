@@ -1,0 +1,1233 @@
+{
+  "schema_version": 1,
+  "comparisons": [
+    {
+      "id": "boston-1889-p269-corner-106-left",
+      "source_index": 37,
+      "stock_number": "209",
+      "native_box": [
+        690,
+        528,
+        908,
+        753
+      ],
+      "erase": [
+        [
+          65,
+          123,
+          218,
+          225
+        ]
+      ],
+      "mask": {
+        "threshold": 145,
+        "component_min_area": 3,
+        "blur": 0.25,
+        "monochrome_adaptive_threshold": {
+          "radius": 4,
+          "minimum": 70,
+          "maximum": 193,
+          "offset": 3
+        },
+        "fill_holes": 0,
+        "alphamax": 1.02
+      },
+      "correction": {
+        "segments": [
+          {
+            "axis": "H",
+            "segments": [
+              {
+                "center": [
+                  117.53,
+                  49.33
+                ],
+                "length": 51.3,
+                "degrees": -2.83
+              },
+              {
+                "center": [
+                  120.0,
+                  33.16
+                ],
+                "length": 46.3,
+                "degrees": -1.05
+              },
+              {
+                "center": [
+                  117.5,
+                  29.79
+                ],
+                "length": 48.8,
+                "degrees": -0.51
+              }
+            ],
+            "median": -1.05
+          },
+          {
+            "axis": "V",
+            "segments": [
+              {
+                "center": [
+                  50.94,
+                  118.75
+                ],
+                "length": 46.3,
+                "degrees": 0.36
+              },
+              {
+                "center": [
+                  46.55,
+                  129.38
+                ],
+                "length": 65.0,
+                "degrees": 0.94
+              },
+              {
+                "center": [
+                  32.75,
+                  118.74
+                ],
+                "length": 46.3,
+                "degrees": -2.65
+              },
+              {
+                "center": [
+                  36.06,
+                  119.95
+                ],
+                "length": 51.3,
+                "degrees": -2.67
+              },
+              {
+                "center": [
+                  42.82,
+                  115.64
+                ],
+                "length": 47.5,
+                "degrees": -2.86
+              },
+              {
+                "center": [
+                  39.86,
+                  116.82
+                ],
+                "length": 55.1,
+                "degrees": -2.84
+              }
+            ],
+            "median": -2.66
+          }
+        ],
+        "horizontal": -1.05,
+        "vertical": -2.66,
+        "reflect_horizontal": false
+      },
+      "corrected_drawing_to_font": [
+        8.596321100319113,
+        0,
+        0,
+        -8.596321100319113,
+        40.08305315541406,
+        1867.9599534282645
+      ],
+      "reading": "Open the tiny three-lobed figure and the two little arrowheads. The Boston stems form a square at the junction, with small dots on the three outer corners."
+    },
+    {
+      "id": "boston-1889-p269-corner-106-right",
+      "source_index": 37,
+      "stock_number": "209",
+      "native_box": [
+        690,
+        528,
+        908,
+        753
+      ],
+      "erase": [
+        [
+          65,
+          123,
+          218,
+          225
+        ]
+      ],
+      "mask": {
+        "threshold": 145,
+        "component_min_area": 3,
+        "blur": 0.25,
+        "monochrome_adaptive_threshold": {
+          "radius": 4,
+          "minimum": 70,
+          "maximum": 193,
+          "offset": 3
+        },
+        "fill_holes": 0,
+        "alphamax": 1.02
+      },
+      "correction": {
+        "segments": [
+          {
+            "axis": "H",
+            "segments": [
+              {
+                "center": [
+                  117.53,
+                  49.33
+                ],
+                "length": 51.3,
+                "degrees": -2.83
+              },
+              {
+                "center": [
+                  120.0,
+                  33.16
+                ],
+                "length": 46.3,
+                "degrees": -1.05
+              },
+              {
+                "center": [
+                  117.5,
+                  29.79
+                ],
+                "length": 48.8,
+                "degrees": -0.51
+              }
+            ],
+            "median": -1.05
+          },
+          {
+            "axis": "V",
+            "segments": [
+              {
+                "center": [
+                  50.94,
+                  118.75
+                ],
+                "length": 46.3,
+                "degrees": 0.36
+              },
+              {
+                "center": [
+                  46.55,
+                  129.38
+                ],
+                "length": 65.0,
+                "degrees": 0.94
+              },
+              {
+                "center": [
+                  32.75,
+                  118.74
+                ],
+                "length": 46.3,
+                "degrees": -2.65
+              },
+              {
+                "center": [
+                  36.06,
+                  119.95
+                ],
+                "length": 51.3,
+                "degrees": -2.67
+              },
+              {
+                "center": [
+                  42.82,
+                  115.64
+                ],
+                "length": 47.5,
+                "degrees": -2.86
+              },
+              {
+                "center": [
+                  39.86,
+                  116.82
+                ],
+                "length": 55.1,
+                "degrees": -2.84
+              }
+            ],
+            "median": -2.66
+          }
+        ],
+        "horizontal": -1.05,
+        "vertical": -2.66,
+        "reflect_horizontal": true
+      },
+      "corrected_drawing_to_font": [
+        8.646542368041226,
+        0,
+        0,
+        -8.646542368041226,
+        1889.2186452588228,
+        1873.652591736451
+      ],
+      "reading": "Open the tiny three-lobed figure and the two little arrowheads. The Boston stems form a square at the junction, with small dots on the three outer corners."
+    },
+    {
+      "id": "boston-1889-p269-corner-108-left",
+      "source_index": 37,
+      "stock_number": "224",
+      "native_box": [
+        891,
+        1195,
+        1137,
+        1437
+      ],
+      "erase": [
+        [
+          0,
+          195,
+          176,
+          242
+        ]
+      ],
+      "mask": {
+        "threshold": 145,
+        "component_min_area": 3,
+        "blur": 0.25,
+        "monochrome_adaptive_threshold": {
+          "radius": 6,
+          "minimum": 65,
+          "maximum": 160,
+          "offset": 10
+        },
+        "alphamax": 1.02,
+        "fill_holes": 0
+      },
+      "correction": {
+        "segments": [
+          {
+            "axis": "H",
+            "segments": [
+              {
+                "center": [
+                  194.99,
+                  20.76
+                ],
+                "length": 53.7,
+                "degrees": 0.41
+              },
+              {
+                "center": [
+                  196.25,
+                  9.7
+                ],
+                "length": 78.8,
+                "degrees": -0.32
+              },
+              {
+                "center": [
+                  110.67,
+                  23.51
+                ],
+                "length": 45.0,
+                "degrees": 2.72
+              },
+              {
+                "center": [
+                  195.0,
+                  12.84
+                ],
+                "length": 68.8,
+                "degrees": 0.07
+              },
+              {
+                "center": [
+                  148.11,
+                  30.8
+                ],
+                "length": 87.5,
+                "degrees": 0.94
+              },
+              {
+                "center": [
+                  197.5,
+                  6.27
+                ],
+                "length": 78.8,
+                "degrees": -0.18
+              },
+              {
+                "center": [
+                  136.88,
+                  35.53
+                ],
+                "length": 62.5,
+                "degrees": 0.88
+              },
+              {
+                "center": [
+                  148.75,
+                  27.46
+                ],
+                "length": 88.8,
+                "degrees": 0.58
+              },
+              {
+                "center": [
+                  130.01,
+                  38.22
+                ],
+                "length": 46.3,
+                "degrees": 1.28
+              },
+              {
+                "center": [
+                  196.88,
+                  17.36
+                ],
+                "length": 55.0,
+                "degrees": 0.05
+              }
+            ],
+            "median": 0.49
+          },
+          {
+            "axis": "V",
+            "segments": [
+              {
+                "center": [
+                  210.75,
+                  93.75
+                ],
+                "length": 83.8,
+                "degrees": -0.16
+              },
+              {
+                "center": [
+                  221.89,
+                  48.12
+                ],
+                "length": 52.5,
+                "degrees": 0.73
+              },
+              {
+                "center": [
+                  206.42,
+                  103.75
+                ],
+                "length": 61.3,
+                "degrees": 0.01
+              },
+              {
+                "center": [
+                  200.84,
+                  113.13
+                ],
+                "length": 47.5,
+                "degrees": 0.2
+              },
+              {
+                "center": [
+                  238.13,
+                  45.0
+                ],
+                "length": 76.3,
+                "degrees": 1.33
+              },
+              {
+                "center": [
+                  228.94,
+                  48.09
+                ],
+                "length": 65.1,
+                "degrees": 1.92
+              },
+              {
+                "center": [
+                  234.61,
+                  46.9
+                ],
+                "length": 70.0,
+                "degrees": 1.35
+              },
+              {
+                "center": [
+                  203.61,
+                  110.63
+                ],
+                "length": 47.5,
+                "degrees": -0.13
+              }
+            ],
+            "median": 0.46
+          }
+        ],
+        "horizontal": 0.49,
+        "vertical": 0.49,
+        "reflect_horizontal": true
+      },
+      "corrected_drawing_to_font": [
+        7.796255450608725,
+        0,
+        0,
+        -7.796255450608725,
+        1926.9239003141415,
+        1824.534857727228
+      ],
+      "reading": "Separate the small squares along the turn. The two fine leaves end in curls."
+    },
+    {
+      "id": "boston-1889-p269-corner-108-right",
+      "source_index": 37,
+      "stock_number": "224",
+      "native_box": [
+        891,
+        1195,
+        1137,
+        1437
+      ],
+      "erase": [
+        [
+          0,
+          195,
+          176,
+          242
+        ]
+      ],
+      "mask": {
+        "threshold": 145,
+        "component_min_area": 3,
+        "blur": 0.25,
+        "monochrome_adaptive_threshold": {
+          "radius": 6,
+          "minimum": 65,
+          "maximum": 160,
+          "offset": 10
+        },
+        "alphamax": 1.02,
+        "fill_holes": 0
+      },
+      "correction": {
+        "segments": [
+          {
+            "axis": "H",
+            "segments": [
+              {
+                "center": [
+                  194.99,
+                  20.76
+                ],
+                "length": 53.7,
+                "degrees": 0.41
+              },
+              {
+                "center": [
+                  196.25,
+                  9.7
+                ],
+                "length": 78.8,
+                "degrees": -0.32
+              },
+              {
+                "center": [
+                  110.67,
+                  23.51
+                ],
+                "length": 45.0,
+                "degrees": 2.72
+              },
+              {
+                "center": [
+                  195.0,
+                  12.84
+                ],
+                "length": 68.8,
+                "degrees": 0.07
+              },
+              {
+                "center": [
+                  148.11,
+                  30.8
+                ],
+                "length": 87.5,
+                "degrees": 0.94
+              },
+              {
+                "center": [
+                  197.5,
+                  6.27
+                ],
+                "length": 78.8,
+                "degrees": -0.18
+              },
+              {
+                "center": [
+                  136.88,
+                  35.53
+                ],
+                "length": 62.5,
+                "degrees": 0.88
+              },
+              {
+                "center": [
+                  148.75,
+                  27.46
+                ],
+                "length": 88.8,
+                "degrees": 0.58
+              },
+              {
+                "center": [
+                  130.01,
+                  38.22
+                ],
+                "length": 46.3,
+                "degrees": 1.28
+              },
+              {
+                "center": [
+                  196.88,
+                  17.36
+                ],
+                "length": 55.0,
+                "degrees": 0.05
+              }
+            ],
+            "median": 0.49
+          },
+          {
+            "axis": "V",
+            "segments": [
+              {
+                "center": [
+                  210.75,
+                  93.75
+                ],
+                "length": 83.8,
+                "degrees": -0.16
+              },
+              {
+                "center": [
+                  221.89,
+                  48.12
+                ],
+                "length": 52.5,
+                "degrees": 0.73
+              },
+              {
+                "center": [
+                  206.42,
+                  103.75
+                ],
+                "length": 61.3,
+                "degrees": 0.01
+              },
+              {
+                "center": [
+                  200.84,
+                  113.13
+                ],
+                "length": 47.5,
+                "degrees": 0.2
+              },
+              {
+                "center": [
+                  238.13,
+                  45.0
+                ],
+                "length": 76.3,
+                "degrees": 1.33
+              },
+              {
+                "center": [
+                  228.94,
+                  48.09
+                ],
+                "length": 65.1,
+                "degrees": 1.92
+              },
+              {
+                "center": [
+                  234.61,
+                  46.9
+                ],
+                "length": 70.0,
+                "degrees": 1.35
+              },
+              {
+                "center": [
+                  203.61,
+                  110.63
+                ],
+                "length": 47.5,
+                "degrees": -0.13
+              }
+            ],
+            "median": 0.46
+          }
+        ],
+        "horizontal": 0.49,
+        "vertical": 0.49,
+        "reflect_horizontal": false
+      },
+      "corrected_drawing_to_font": [
+        7.714594099645697,
+        0,
+        0,
+        -7.714594099645697,
+        1.5133813646109502,
+        1814.8130148793907
+      ],
+      "reading": "Separate the small squares along the turn. The two fine leaves end in curls."
+    },
+    {
+      "id": "boston-1889-p269-corner-109-left",
+      "source_index": 37,
+      "stock_number": "227",
+      "native_box": [
+        666,
+        1470,
+        908,
+        1717
+      ],
+      "erase": [
+        [
+          143,
+          125,
+          242,
+          247
+        ]
+      ],
+      "mask": {
+        "threshold": 145,
+        "component_min_area": 3,
+        "blur": 0.25,
+        "monochrome_adaptive_threshold": {
+          "radius": 6,
+          "minimum": 65,
+          "maximum": 160,
+          "offset": 10
+        },
+        "alphamax": 1.02,
+        "fill_holes": 0
+      },
+      "correction": {
+        "segments": [
+          {
+            "axis": "H",
+            "segments": [
+              {
+                "center": [
+                  128.77,
+                  39.16
+                ],
+                "length": 86.3,
+                "degrees": 0.95
+              },
+              {
+                "center": [
+                  128.14,
+                  34.45
+                ],
+                "length": 82.6,
+                "degrees": 0.83
+              },
+              {
+                "center": [
+                  127.49,
+                  45.48
+                ],
+                "length": 78.7,
+                "degrees": 0.4
+              },
+              {
+                "center": [
+                  143.74,
+                  56.24
+                ],
+                "length": 56.3,
+                "degrees": 1.07
+              },
+              {
+                "center": [
+                  131.25,
+                  48.71
+                ],
+                "length": 56.3,
+                "degrees": 1.54
+              }
+            ],
+            "median": 0.95
+          },
+          {
+            "axis": "V",
+            "segments": [
+              {
+                "center": [
+                  49.32,
+                  155.01
+                ],
+                "length": 51.3,
+                "degrees": 0.53
+              },
+              {
+                "center": [
+                  24.01,
+                  134.96
+                ],
+                "length": 88.8,
+                "degrees": 1.48
+              },
+              {
+                "center": [
+                  29.27,
+                  135.6
+                ],
+                "length": 87.6,
+                "degrees": 2.04
+              },
+              {
+                "center": [
+                  45.63,
+                  153.76
+                ],
+                "length": 56.3,
+                "degrees": 1.21
+              },
+              {
+                "center": [
+                  38.1,
+                  150.62
+                ],
+                "length": 47.5,
+                "degrees": 0.62
+              },
+              {
+                "center": [
+                  35.1,
+                  133.74
+                ],
+                "length": 71.3,
+                "degrees": 1.43
+              }
+            ],
+            "median": 1.32
+          }
+        ],
+        "horizontal": 1.07,
+        "vertical": 1.07,
+        "reflect_horizontal": false
+      },
+      "corrected_drawing_to_font": [
+        7.6971914934518955,
+        0,
+        0,
+        -7.6971914934518955,
+        40.45053198657001,
+        1849.512343326977
+      ],
+      "reading": "Both Chicago impressions show a separate small ring at each end of the two terminal diamonds. Open the fine loops in the spray."
+    },
+    {
+      "id": "boston-1889-p269-corner-109-right",
+      "source_index": 37,
+      "stock_number": "227",
+      "native_box": [
+        666,
+        1470,
+        908,
+        1717
+      ],
+      "erase": [
+        [
+          143,
+          125,
+          242,
+          247
+        ]
+      ],
+      "mask": {
+        "threshold": 145,
+        "component_min_area": 3,
+        "blur": 0.25,
+        "monochrome_adaptive_threshold": {
+          "radius": 6,
+          "minimum": 65,
+          "maximum": 160,
+          "offset": 10
+        },
+        "alphamax": 1.02,
+        "fill_holes": 0
+      },
+      "correction": {
+        "segments": [
+          {
+            "axis": "H",
+            "segments": [
+              {
+                "center": [
+                  128.77,
+                  39.16
+                ],
+                "length": 86.3,
+                "degrees": 0.95
+              },
+              {
+                "center": [
+                  128.14,
+                  34.45
+                ],
+                "length": 82.6,
+                "degrees": 0.83
+              },
+              {
+                "center": [
+                  127.49,
+                  45.48
+                ],
+                "length": 78.7,
+                "degrees": 0.4
+              },
+              {
+                "center": [
+                  143.74,
+                  56.24
+                ],
+                "length": 56.3,
+                "degrees": 1.07
+              },
+              {
+                "center": [
+                  131.25,
+                  48.71
+                ],
+                "length": 56.3,
+                "degrees": 1.54
+              }
+            ],
+            "median": 0.95
+          },
+          {
+            "axis": "V",
+            "segments": [
+              {
+                "center": [
+                  49.32,
+                  155.01
+                ],
+                "length": 51.3,
+                "degrees": 0.53
+              },
+              {
+                "center": [
+                  24.01,
+                  134.96
+                ],
+                "length": 88.8,
+                "degrees": 1.48
+              },
+              {
+                "center": [
+                  29.27,
+                  135.6
+                ],
+                "length": 87.6,
+                "degrees": 2.04
+              },
+              {
+                "center": [
+                  45.63,
+                  153.76
+                ],
+                "length": 56.3,
+                "degrees": 1.21
+              },
+              {
+                "center": [
+                  38.1,
+                  150.62
+                ],
+                "length": 47.5,
+                "degrees": 0.62
+              },
+              {
+                "center": [
+                  35.1,
+                  133.74
+                ],
+                "length": 71.3,
+                "degrees": 1.43
+              }
+            ],
+            "median": 1.32
+          }
+        ],
+        "horizontal": 1.07,
+        "vertical": 1.07,
+        "reflect_horizontal": true
+      },
+      "corrected_drawing_to_font": [
+        7.629499654872282,
+        0,
+        0,
+        -7.629499654872282,
+        1858.584888883438,
+        1841.0580914815991
+      ],
+      "reading": "Both Chicago impressions show a separate small ring at each end of the two terminal diamonds. Open the fine loops in the spray."
+    },
+    {
+      "id": "boston-1889-p270-corner-103-left",
+      "source_index": 37,
+      "stock_number": "226",
+      "native_box": [
+        518,
+        1209,
+        747,
+        1444
+      ],
+      "erase": [
+        [
+          65,
+          183,
+          229,
+          235
+        ],
+        [
+          207,
+          77,
+          226,
+          100
+        ]
+      ],
+      "mask": {
+        "threshold": 145,
+        "component_min_area": 3,
+        "blur": 0.25,
+        "monochrome_adaptive_threshold": {
+          "radius": 6,
+          "minimum": 65,
+          "maximum": 160,
+          "offset": 10
+        },
+        "alphamax": 1.02,
+        "fill_holes": 0
+      },
+      "correction": {
+        "segments": [
+          {
+            "axis": "H",
+            "segments": [
+              {
+                "center": [
+                  119.38,
+                  37.87
+                ],
+                "length": 62.5,
+                "degrees": 0.16
+              },
+              {
+                "center": [
+                  134.38,
+                  27.5
+                ],
+                "length": 45.0,
+                "degrees": -0.49
+              },
+              {
+                "center": [
+                  130.62,
+                  33.92
+                ],
+                "length": 47.5,
+                "degrees": 0.49
+              },
+              {
+                "center": [
+                  104.32,
+                  44.48
+                ],
+                "length": 55.1,
+                "degrees": -2.52
+              },
+              {
+                "center": [
+                  108.11,
+                  41.49
+                ],
+                "length": 52.5,
+                "degrees": -1.53
+              }
+            ],
+            "median": -0.49
+          },
+          {
+            "axis": "V",
+            "segments": [
+              {
+                "center": [
+                  34.19,
+                  121.87
+                ],
+                "length": 57.5,
+                "degrees": 2.5
+              },
+              {
+                "center": [
+                  30.18,
+                  127.51
+                ],
+                "length": 53.8,
+                "degrees": 2.44
+              },
+              {
+                "center": [
+                  40.41,
+                  118.12
+                ],
+                "length": 62.5,
+                "degrees": 2.56
+              }
+            ],
+            "median": 2.5
+          }
+        ],
+        "horizontal": -0.49,
+        "vertical": 2.5,
+        "reflect_horizontal": false
+      },
+      "corrected_drawing_to_font": [
+        7.986045596557586,
+        0,
+        0,
+        -7.986045596557586,
+        7.2120897637460075,
+        1842.0975155893693
+      ],
+      "reading": "The fine hooks continue behind the larger curls. Retain the diamond openings and fine dots beside them."
+    },
+    {
+      "id": "boston-1889-p270-corner-103-right",
+      "source_index": 37,
+      "stock_number": "226",
+      "native_box": [
+        518,
+        1209,
+        747,
+        1444
+      ],
+      "erase": [
+        [
+          65,
+          183,
+          229,
+          235
+        ],
+        [
+          207,
+          77,
+          226,
+          100
+        ]
+      ],
+      "mask": {
+        "threshold": 145,
+        "component_min_area": 3,
+        "blur": 0.25,
+        "monochrome_adaptive_threshold": {
+          "radius": 6,
+          "minimum": 65,
+          "maximum": 160,
+          "offset": 10
+        },
+        "alphamax": 1.02,
+        "fill_holes": 0
+      },
+      "correction": {
+        "segments": [
+          {
+            "axis": "H",
+            "segments": [
+              {
+                "center": [
+                  119.38,
+                  37.87
+                ],
+                "length": 62.5,
+                "degrees": 0.16
+              },
+              {
+                "center": [
+                  134.38,
+                  27.5
+                ],
+                "length": 45.0,
+                "degrees": -0.49
+              },
+              {
+                "center": [
+                  130.62,
+                  33.92
+                ],
+                "length": 47.5,
+                "degrees": 0.49
+              },
+              {
+                "center": [
+                  104.32,
+                  44.48
+                ],
+                "length": 55.1,
+                "degrees": -2.52
+              },
+              {
+                "center": [
+                  108.11,
+                  41.49
+                ],
+                "length": 52.5,
+                "degrees": -1.53
+              }
+            ],
+            "median": -0.49
+          },
+          {
+            "axis": "V",
+            "segments": [
+              {
+                "center": [
+                  34.19,
+                  121.87
+                ],
+                "length": 57.5,
+                "degrees": 2.5
+              },
+              {
+                "center": [
+                  30.18,
+                  127.51
+                ],
+                "length": 53.8,
+                "degrees": 2.44
+              },
+              {
+                "center": [
+                  40.41,
+                  118.12
+                ],
+                "length": 62.5,
+                "degrees": 2.56
+              }
+            ],
+            "median": 2.5
+          }
+        ],
+        "horizontal": -0.49,
+        "vertical": 2.5,
+        "reflect_horizontal": true
+      },
+      "corrected_drawing_to_font": [
+        8.009901961162623,
+        0,
+        0,
+        -8.009901961162623,
+        1901.6022476800558,
+        1837.9791193234335
+      ],
+      "reading": "The fine hooks continue behind the larger curls. Retain the diamond openings and fine dots beside them."
+    }
+  ]
+}

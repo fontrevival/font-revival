@@ -4,7 +4,7 @@ Historical pictorial cuts, seals, ornamental wordmarks, borders, binding ornamen
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**597 icon(s) · Version 1.007 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**597 icon(s) · Version 1.008 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/GPOCuts1904-Regular.otf) · [TTF](fonts/GPOCuts1904-Regular.ttf) · [WOFF2](web/GPOCuts1904-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -102,7 +102,7 @@ The fonts and editable font source data are available under your choice of the [
 
 **Observed:** Complete historical compositions and measured border components, with repeated and existing-design witnesses recorded individually. Exact native source pages, measured crops and source identification evidence are retained.
 
-**Interpreted or new:** No new pictorial content. Crop selection, noise removal, quarter-turn orientation, curve fitting and font-unit rounding interpret the historical impressions. Three tonal regions interpret scanned ink strength, not separate historical inks. Names, tags, Private Use assignments, bearings and a blank space are new project work.
+**Interpreted or new:** No new pictorial content. Crop selection, noise removal, quarter-turn orientation, curve fitting and font-unit rounding interpret the historical impressions. Three tonal regions interpret scanned ink strength, not separate historical inks. Names, tags, Private Use assignments, bearings and a blank space are new project work. The single-ink drawings of check headings 1-J and 2-J retain nineteen ruled lines, with small openings around the two Gothic marks. The Government Printing Office impressions supply the letterforms and line spacing.
 
 - [Job room type faces (Government Printing Office, 1904), printed page 174; PDF page 190, Internet Archive leaf 190](https://archive.org/details/123459_1904/page/n190/mode/1up) — 1904 United States historical publication, public domain by age. Scan contributed and sponsored by the U.S. Government Printing Office. The archive metadata note about a title-page copyright is retained; no copyright claim is inferred to survive for this 1904 publication. No modern digital artwork was traced. [Rights basis](https://www.govinfo.gov/app/details/GOVPUB-GP-d2c787aba0ecc03f4689c5244878f48f).
 - [Job room type faces (Government Printing Office, 1904), printed page 175; PDF page 191, Internet Archive leaf 191](https://archive.org/details/123459_1904/page/n191/mode/1up) — 1904 United States historical publication, public domain by age. Scan contributed and sponsored by the U.S. Government Printing Office. The archive metadata note about a title-page copyright is retained; no copyright claim is inferred to survive for this 1904 publication. No modern digital artwork was traced. [Rights basis](https://www.govinfo.gov/app/details/GOVPUB-GP-d2c787aba0ecc03f4689c5244878f48f).
@@ -184,6 +184,7 @@ The fonts and editable font source data are available under your choice of the [
 - [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n154](https://archive.org/details/fifteenthbookofs00cincrich/page/n154/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
 - [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n155](https://archive.org/details/fifteenthbookofs00cincrich/page/n155/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
 - [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n171](https://archive.org/details/fifteenthbookofs00cincrich/page/n171/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 477, printed page 467.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=477) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

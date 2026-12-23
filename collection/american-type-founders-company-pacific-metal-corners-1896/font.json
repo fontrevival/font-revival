@@ -4,7 +4,7 @@
   "id": "american-type-founders-company-pacific-metal-corners-1896",
   "name": "American Type Founders Company Pacific Metal Corners 1896",
   "style": "Regular",
-  "version": "1.000",
+  "version": "1.001",
   "year": 1896,
   "foundry": "American Type Founders Company, San Francisco",
   "designer": "Historical engravers uncredited",
@@ -13,7 +13,7 @@
   "copyright": "Copyright (c) 2026 Harold Lehmann",
   "description": "Separately cast curved, geometric and ornamental joints for brass-rule compositions.",
   "observed": "Eight printed rule compositions show the original named metal corners and junctions on pp. 144–146.",
-  "reconstructed": "Original ink contours retain the engraved lines and the product views.",
+  "reconstructed": "Original ink contours retain the engraved lines and the product views. Restore the two pierced ends on the ring in the lower frame on page 146. See capped-ring.json for the impressions and original measurements.",
   "sources": [
     {
       "title": "Pacific Coast Blue Book, 1896, printed p. 144",
@@ -59,6 +59,23 @@
         4004
       ],
       "archive_member": "pacificcoastblue00amerrich_jp2/pacificcoastblue00amerrich_0150.jp2"
+    },
+    {
+      "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 470, printed page 460.",
+      "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=470",
+      "file": "reference/marder-luse-1890-hathi-470.png",
+      "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+      "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+      "sha256": "83ee28fd3e1960afa0c5d85eac70978249886b11b2081a7b824217dc32b17b83",
+      "pixels": [
+        2454,
+        4086
+      ],
+      "pdf_page": 470,
+      "hathi_page": 470,
+      "image_object": 6574,
+      "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+      "printed_page": 460
     }
   ],
   "icons": [
@@ -496,8 +513,8 @@
     },
     {
       "id": "american-type-founders-company-pacific-1896-p146-1-2pt-0-open-circle",
-      "name": "Open circle with crossed shafts and bead terminals",
-      "specimen_number": "Open circle with crossed shafts and bead terminals",
+      "name": "Ring with crossed rules, two solid stops and two open caps",
+      "specimen_number": "0 (1½-pt., lower left)",
       "source_index": 2,
       "codepoint": "E018",
       "glyph": "uniE018",

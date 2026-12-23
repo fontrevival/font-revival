@@ -596,3 +596,23 @@ For the more detailed engravings, the OpenType ccmp feature places sections of t
 ## Cincinnati impressions of 1882
 
 Restore the feather lines on four eagles and the stippled detail of two pointing hands. The four eagle engravings in the Cincinnati Type Foundry specimen of 1882 occur on printed pages 120 and 121. The two pointing hands on page 137 share the field of fine dots on the fingers. Both hands preserve the direction shown in the earlier revival. The revised outlines retain the original advances and character assignments. The records in `cincinnati-impressions.json` preserve the earlier recipes, catalogue numbers, source locations, native crops and observations for each comparison.
+
+## Check headings 1-J and 2-J
+
+On page 162 the shading in each of these two check headings has
+nineteen ruled lines. On the common right half of each panel,
+average the grey values across columns 135 to 464 of the crop.
+Fit the row positions of the nineteen troughs to an arithmetic
+progression. The step is about five and a half pixels. Shorten
+the first four and last four strokes progressively for the
+chamfered ends. The measured rows and limits are in
+`check-j.json`.
+
+Chicago No. 605 on printed page 467 has the same squared dollar
+sign with two bars and the same angular small o. It confirms
+the horizontal strokes and the cut-away ends. Follow the spacing
+and count in the larger Washington impressions. Draw the lettering
+at the original positions, leaving narrow clearances where the
+rules approach the black strokes. Their widths and the smallest
+interior clearances are approximate. The original three tonal
+layers are unchanged.

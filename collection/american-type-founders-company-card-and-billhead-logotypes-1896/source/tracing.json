@@ -604,7 +604,51 @@
         "separation": "native-mask-bands"
       },
       "file": "reference/atf-collective-1896-part31-page004.jpg",
-      "notes": "Stacked initials and isolated upper and lower strokes frame a strongly sloped central phrase."
+      "notes": "Stacked initials and isolated upper and lower strokes frame a strongly sloped central phrase. The underlining stroke turns at the small left loop. Keep the second loop open towards the B as in Chicago No. 48. See chicago-logotypes.json for the single-ink strokes.",
+      "monochrome_threshold_regions": [
+        {
+          "points_fraction": [
+            [
+              0.0,
+              0.6460674157303371
+            ],
+            [
+              0.9980506822612085,
+              0.6460674157303371
+            ],
+            [
+              0.9980506822612085,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ]
+          ],
+          "threshold": 174
+        },
+        {
+          "points_fraction": [
+            [
+              0.05847953216374269,
+              0.0
+            ],
+            [
+              0.898635477582846,
+              0.0
+            ],
+            [
+              0.898635477582846,
+              0.19662921348314608
+            ],
+            [
+              0.05847953216374269,
+              0.19662921348314608
+            ]
+          ],
+          "threshold": 168
+        }
+      ]
     },
     "": {
       "box": [
@@ -709,7 +753,78 @@
         "separation": "native-mask-bands"
       },
       "file": "reference/atf-collective-1896-part31-page004.jpg",
-      "notes": "The black capitals sit inside an S-shaped frame above a dark OF oval. The small ornamented panels are complete."
+      "notes": "The black capitals sit inside an S-shaped frame above a dark OF oval. The small ornamented panels are complete. Trace the curled leaves below the ribbon through the weak areas. The lower ornament of Chicago No. 64 shows both scrolls. See chicago-logotypes.json for the single-ink strokes.",
+      "monochrome_adaptive_threshold": {
+        "radius": 7,
+        "minimum": 118,
+        "maximum": 179,
+        "offset": 5
+      },
+      "monochrome_threshold_regions": [
+        {
+          "points_fraction": [
+            [
+              0.3844311377245509,
+              0.6541176470588236
+            ],
+            [
+              0.8239520958083832,
+              0.6541176470588236
+            ],
+            [
+              0.8239520958083832,
+              1.0
+            ],
+            [
+              0.3844311377245509,
+              1.0
+            ]
+          ],
+          "threshold": 185
+        },
+        {
+          "points_fraction": [
+            [
+              0.0,
+              0.18823529411764706
+            ],
+            [
+              0.16766467065868262,
+              0.18823529411764706
+            ],
+            [
+              0.16766467065868262,
+              0.8941176470588236
+            ],
+            [
+              0.0,
+              0.8941176470588236
+            ]
+          ],
+          "threshold": 173
+        },
+        {
+          "points_fraction": [
+            [
+              0.859880239520958,
+              0.2635294117647059
+            ],
+            [
+              1.0,
+              0.2635294117647059
+            ],
+            [
+              1.0,
+              0.8282352941176471
+            ],
+            [
+              0.859880239520958,
+              0.8282352941176471
+            ]
+          ],
+          "threshold": 179
+        }
+      ]
     },
     "": {
       "box": [
@@ -814,7 +929,99 @@
         "separation": "native-mask-bands"
       },
       "file": "reference/atf-collective-1896-part31-page004.jpg",
-      "notes": "Heavy slightly sloping letters with thin border strokes present the phrase in two overlapping groups."
+      "notes": "Heavy slightly sloping letters with thin border strokes present the phrase in two overlapping groups. Continue the fine returns inside and around the lower ornament. The loose curls to the left and right also recur in Chicago No. 63. See chicago-logotypes.json for the single-ink strokes.",
+      "monochrome_adaptive_threshold": {
+        "radius": 6,
+        "minimum": 137,
+        "maximum": 170,
+        "offset": 6
+      },
+      "monochrome_threshold_regions": [
+        {
+          "points_fraction": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              0.18604651162790697
+            ],
+            [
+              0.0,
+              0.18604651162790697
+            ]
+          ],
+          "threshold": 170
+        },
+        {
+          "points_fraction": [
+            [
+              0.0,
+              0.7325581395348837
+            ],
+            [
+              1.0,
+              0.7325581395348837
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ]
+          ],
+          "threshold": 189
+        },
+        {
+          "points_fraction": [
+            [
+              0.835509138381201,
+              0.20930232558139536
+            ],
+            [
+              1.0,
+              0.20930232558139536
+            ],
+            [
+              1.0,
+              0.7674418604651163
+            ],
+            [
+              0.835509138381201,
+              0.7674418604651163
+            ]
+          ],
+          "threshold": 185
+        },
+        {
+          "points_fraction": [
+            [
+              0.0,
+              0.30697674418604654
+            ],
+            [
+              0.11096605744125326,
+              0.30697674418604654
+            ],
+            [
+              0.11096605744125326,
+              0.5511627906976744
+            ],
+            [
+              0.0,
+              0.5511627906976744
+            ]
+          ],
+          "threshold": 182
+        }
+      ]
     },
     "": {
       "box": [

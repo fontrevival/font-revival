@@ -101,45 +101,52 @@
       }
     },
     "": {
-      "file": "reference/pony-1893-p390.jpg",
+      "file": "reference/marder-luse-1890-hathi-479.png",
       "box": [
-        232,
-        418,
-        402,
-        515
+        723,
+        1138,
+        1015,
+        1295
       ],
+      "threshold": 145,
       "rotation": 0,
       "erase": [],
-      "threshold": 158,
-      "blur": 0.27,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.29,
-      "height": 780,
-      "max_ink_dimension": 1480,
-      "y_min": 35,
-      "center_vertical": true,
+      "blur": 0.39,
+      "component_min_area": 4,
+      "alphamax": 0.92,
+      "tolerance": 0.2,
+      "fill_holes": 4,
+      "advance_width": 1459,
+      "height": 775.8464287624749,
+      "y_min": 37.47112533495896,
       "bearings": [
-        40,
-        40
+        40.395716106130806,
+        39.38724921322478
       ],
-      "notes": "Complete registered stationery design, No. 3302.",
-      "monochrome_adaptive_threshold": {
-        "radius": 7,
-        "offset": 10,
-        "minimum": 83,
-        "maximum": 185
-      },
-      "frame_threshold": 209,
+      "notes": "Recover the upright shading and scrollwork of check blanks 3301 and 3302 from the larger Chicago pair. Keep the earlier width and the fine white line inside the scrollwork.",
+      "frame_threshold": 199,
       "multitone": {
         "thresholds": {
-          "primary": 60,
-          "secondary": 152,
-          "tertiary": 209
+          "primary": 76,
+          "secondary": 137,
+          "tertiary": 199
         },
         "separation": "native-mask-bands"
-      }
+      },
+      "monochrome_adaptive_threshold": {
+        "radius": 5,
+        "minimum": 67,
+        "maximum": 173,
+        "offset": 9
+      },
+      "post_trace_transform": [
+        0.9937411695623357,
+        0.00971298007483766,
+        -0.00971298007483766,
+        0.9937411695623357,
+        2.8197704482516883,
+        -3.1292444349401762
+      ]
     },
     "": {
       "file": "reference/pony-1893-p390.jpg",
@@ -183,45 +190,59 @@
       }
     },
     "": {
-      "file": "reference/pony-1893-p390.jpg",
+      "file": "reference/marder-luse-1890-hathi-479.png",
       "box": [
-        232,
-        547,
-        402,
-        642
+        723,
+        962,
+        1015,
+        1134
       ],
+      "threshold": 145,
       "rotation": 0,
-      "erase": [],
-      "threshold": 158,
-      "blur": 0.27,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.29,
-      "height": 780,
-      "max_ink_dimension": 1480,
-      "y_min": 35,
-      "center_vertical": true,
-      "bearings": [
-        40,
-        40
+      "erase": [
+        [
+          239,
+          156,
+          254,
+          169
+        ]
       ],
-      "notes": "Complete registered stationery design, No. 3301.",
-      "monochrome_adaptive_threshold": {
-        "radius": 7,
-        "offset": 10,
-        "minimum": 83,
-        "maximum": 185
-      },
-      "frame_threshold": 209,
+      "blur": 0.39,
+      "component_min_area": 4,
+      "alphamax": 0.92,
+      "tolerance": 0.2,
+      "fill_holes": 4,
+      "advance_width": 1459,
+      "height": 773.1514836798091,
+      "y_min": 36.95712015895304,
+      "bearings": [
+        48,
+        46.98999313068316
+      ],
+      "notes": "Recover the upright shading and scrollwork of check blanks 3301 and 3302 from the larger Chicago pair. Keep the earlier width and the fine white line inside the scrollwork.",
+      "frame_threshold": 199,
       "multitone": {
         "thresholds": {
-          "primary": 60,
-          "secondary": 152,
-          "tertiary": 209
+          "primary": 76,
+          "secondary": 137,
+          "tertiary": 199
         },
         "separation": "native-mask-bands"
-      }
+      },
+      "monochrome_adaptive_threshold": {
+        "radius": 5,
+        "minimum": 67,
+        "maximum": 173,
+        "offset": 9
+      },
+      "post_trace_transform": [
+        0.99837283493083,
+        -0.011675210090309814,
+        0.011675210090309814,
+        0.99837283493083,
+        -7.241302925519449,
+        12.21098069825132
+      ]
     },
     "": {
       "box": [

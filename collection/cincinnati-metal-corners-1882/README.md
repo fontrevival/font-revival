@@ -4,7 +4,7 @@ Metal corners and centre pieces with ruled arms, penwork, interlaced bands, leav
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**52 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**52 icon(s) · Version 1.003 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/CincinnatiMetalCorners1882-Regular.otf) · [TTF](fonts/CincinnatiMetalCorners1882-Regular.ttf) · [WOFF2](web/CincinnatiMetalCorners1882-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -102,11 +102,13 @@ The fonts and editable font source data are available under your choice of the [
 
 **Observed:** The Cincinnati Type Foundry lists the paired impressions on pages 83c and 83d. Nos. 159, 161 and 103 include separate centre pieces. Each of Nos. 109 and 157 shows four turns of a small corner.
 
-**Interpreted or new:** These outlines follow the printed corners. Fine rule weights, open ends and small interruptions in the impression are retained. The inventory identifies the measured turns and the supporting impressions.
+**Interpreted or new:** These outlines follow the printed corners. Fine rule weights, open ends and small interruptions in the impression are retained. The inventory identifies the measured turns and the supporting impressions. Recover the stem and right cap of No. 62 and clarify the curl at its centre. See capped-ring.json for the impressions and original measurements. For No. 12 the other hand on page 83c and the related Chicago prints clarify two faint stems and the small loops at each end. The fine lines in the knot are approximate.
 
 - [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n116](https://archive.org/details/fifteenthbookofs00cincrich/page/n116/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
 - [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n117](https://archive.org/details/fifteenthbookofs00cincrich/page/n117/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
 - [Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n219](https://archive.org/details/thirdrevisedspec00palmrich/page/n219/mode/1up) — Printed in San Francisco in 1887. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/thirdrevisedspec00palmrich).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 470, printed page 460.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=470) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 473, printed page 463.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=473) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

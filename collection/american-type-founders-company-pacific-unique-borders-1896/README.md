@@ -4,7 +4,7 @@ Independent unique border components from the Pacific Coast Blue Book.
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**17 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**17 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/AmericanTypeFoundersCompanyPacificUniqueBorders1896-Regular.otf) · [TTF](fonts/AmericanTypeFoundersCompanyPacificUniqueBorders1896-Regular.ttf) · [WOFF2](web/AmericanTypeFoundersCompanyPacificUniqueBorders1896-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -102,10 +102,11 @@ The fonts and editable font source data are available under your choice of the [
 
 **Observed:** The specimen shows reusable single casting impressions within the border settings.
 
-**Interpreted or new:** The measured period and native ink align consecutive pieces. Point body records the foundry offering.
+**Interpreted or new:** The measured period and native ink align consecutive pieces. Point body records the foundry offering. Compare Unique Border No. 313 with the frame on printed page 454 of the 1890 Chicago specimen. Use the clearer impressions for the leaf tips, the dot below each spray and the divided opening on each joint.
 
 - [Pacific Coast Blue Book, 1896, p. 620. Unique Border.](https://archive.org/details/pacificcoastblue00amerrich/page/n624/mode/1up) — Original United States printing published in 1896, public domain. [Rights basis](https://archive.org/details/pacificcoastblue00amerrich).
 - [Pacific Coast Blue Book, 1896, p. 621. Unique Border.](https://archive.org/details/pacificcoastblue00amerrich/page/n625/mode/1up) — Original United States printing published in 1896, public domain. [Rights basis](https://archive.org/details/pacificcoastblue00amerrich).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 464, printed page 454.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=464) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and
