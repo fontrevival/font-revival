@@ -1,5 +1,9 @@
 # Changes
 
+## 1.004
+
+- Restore both smaller stars and the long right ray of the large star in Twinklers No. 6.
+
 ## 1.003
 
 - Restore broken hairlines and remove stray ink from six rule ornaments.

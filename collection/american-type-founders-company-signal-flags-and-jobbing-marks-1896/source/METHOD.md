@@ -13,3 +13,9 @@ The 1878 Recipe Marks chart and the 1892 medical and recipe tables distinguish t
 Distinguish the small round drop from a stray mark beside Ink-Spot No. 2. The compact teardrop and its round satellite recur on printed page 71 of the Chicago specimen. The extra mark above and to the left of both drops is confined to the 1896 scan.
 
 The comparison inventory in `marder-luse-1889-comparisons.json` gives the previous recipe and the selected impression for each revised drawing. Earlier assignments and advances stay in place. Native coordinates precede the page turn. The tracing recipe includes any additional turn used to retain the catalogue orientation.
+
+## Twinklers
+
+The small stars on page 377 of the John Ryan catalogue show rings where the Chicago impressions are heavily inked. No. 1 is particularly faint. Its central bead and the separation from the rays are approximate. No. 2 has a round centre and eleven rays. For No. 5, follow the American Type Founders Company impression on printed page 591. The Chicago No. 5 confirms that the ring at the left is clear.
+
+Check the drawings against the numbered series on printed page 407 of the 1890 Chicago specimen. The points in `twinklers.json` locate the ray tips and centres in each primary crop. Draw a circle for the hub. Extend each ray from 83 percent of the hub radius to its recorded tip. Taper it from the root width to the tip width and close the end with a short quadratic curve. Cut the circular opening and set a bead inside. The six numbers of the transform put the resulting drawing into the former frame at a uniform scale. The editable outlines are in `source/glyphs`.

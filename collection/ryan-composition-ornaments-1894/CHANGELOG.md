@@ -1,5 +1,9 @@
 # Changes
 
+## 1.003
+
+- Recover the fine coils and pointed shaft of the Utopian terminal.
+
 ## 1.002
 
 - Restore the beads and stop of the Trinal fork and open the central gap in the Utopian scroll. Identify the word ornaments, rules and logotype by their uses.

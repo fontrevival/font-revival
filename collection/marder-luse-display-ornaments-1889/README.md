@@ -4,7 +4,7 @@ Word dividers, joined words and abbreviations, script endings and a pointed flow
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**23 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**23 icon(s) · Version 1.002 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/MarderLuseDisplayOrnaments1889-Regular.otf) · [TTF](fonts/MarderLuseDisplayOrnaments1889-Regular.ttf) · [WOFF2](web/MarderLuseDisplayOrnaments1889-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -102,7 +102,7 @@ The fonts and editable font source data are available under your choice of the [
 
 **Observed:** Small punctuation marks appear between words. Larger ornaments close the ends of lines. The monograms for And and Co. change with the face, from the stair-step form of Program to the rising diagonal in Utopian.
 
-**Interpreted or new:** Contours follow the printed ink. The tracing record identifies the crop and any cleaning or rotation for each design.
+**Interpreted or new:** Contours follow the printed ink. The tracing record identifies the crop and any cleaning or rotation for each design. Open the curls on the pointed cross in the Roumanian setting. The widths of the fine strokes are approximate.
 
 - [Abridged Specimen Book of Printing Type from Marder, Luse & Co., Type Founders, Chicago, Ill., 1889. New York Public Library copy, HathiTrust page 47, printed page 41.](https://hdl.handle.net/2027/nyp.33433000824080?urlappend=%3Bseq=47) — Original United States printing published in Chicago in 1889. The printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000824080).
 - [Abridged Specimen Book of Printing Type from Marder, Luse & Co., Type Founders, Chicago, Ill., 1889. New York Public Library copy, HathiTrust page 52, printed page 46.](https://hdl.handle.net/2027/nyp.33433000824080?urlappend=%3Bseq=52) — Original United States printing published in Chicago in 1889. The printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000824080).
@@ -117,6 +117,7 @@ The fonts and editable font source data are available under your choice of the [
 - [Abridged Specimen Book of Printing Type from Marder, Luse & Co., Type Founders, Chicago, Ill., 1889. New York Public Library copy, HathiTrust page 43, Google PDF page 44, image 325, printed page 37.](https://hdl.handle.net/2027/nyp.33433000824080?urlappend=%3Bseq=43) — Original United States printing published in Chicago in 1889. The printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000824080).
 - [Abridged Specimen Book of Printing Type from Marder, Luse & Co., Type Founders, Chicago, Ill., 1889. New York Public Library copy, HathiTrust page 69, Google PDF page 70, image 503, printed page 63.](https://hdl.handle.net/2027/nyp.33433000824080?urlappend=%3Bseq=69) — Original United States printing published in Chicago in 1889. The printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000824080).
 - [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 293, printed page 285.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=293) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 430, printed page 422.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=430) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

@@ -4,7 +4,7 @@
   "kind": "icons",
   "name": "Palmer and Rey Display Ornaments 1887",
   "style": "Regular",
-  "version": "1.002",
+  "version": "1.003",
   "year": 1887,
   "postscript_name": "PalmerandReyDisplayOrnaments1887-Regular",
   "foundry": "Palmer & Rey",
@@ -13,7 +13,7 @@
   "copyright": "Copyright (c) 2026 Harold Lehmann",
   "description": "Caption ends, interword stops, monogram pieces and flourishes printed with display type.",
   "observed": "The ornaments range from crosses and rays set with Concave, Latin Antique and Program to angular stops for Normandy and Mentor. The six caption ends on page 97 accompany Sectional Gothic and Sectional Graphic. A diamond terminal appears both with Concave and at either end of Palmer & Rey on the Card Ornaments page. Page 165 numbers the three monogram pieces individually.",
-  "reconstructed": "The outlines follow complete printed pieces. Use the four straight sides to square the rectangular key on page 97. For the diamond with a dotted surround, read the paper intervals at local thresholds. Separate the two Patent Flourishes from the letter tops below them and close isolated paper specks inside their dark strokes. The numbered monograms remain separate ornaments.",
+  "reconstructed": "The outlines follow complete printed pieces. Use the four straight sides to square the rectangular key on page 97. For the diamond with a dotted surround, read the paper intervals at local thresholds. Separate the two Patent Flourishes from the letter tops below them and close isolated paper specks inside their dark strokes. The numbered monograms remain separate ornaments. Restore the fine lines of three ray ornaments, the forked ends of two Normandy ornaments and the straight sides of the Mentor half diamonds. The widths of the fine strokes are approximate.",
   "sources": [
     {
       "title": "Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n77",
@@ -272,6 +272,40 @@
       "image_object": 5146,
       "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
       "printed_page": 360
+    },
+    {
+      "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 427, printed page 419.",
+      "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=427",
+      "file": "reference/marder-luse-1890-hathi-427.png",
+      "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+      "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+      "sha256": "02787ea8c4d0d83b3db5b06dd533df856adb0fcb639851a41a7507c3f1af7d65",
+      "pixels": [
+        2472,
+        4088
+      ],
+      "pdf_page": 427,
+      "hathi_page": 427,
+      "image_object": 5972,
+      "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+      "printed_page": 419
+    },
+    {
+      "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 429, printed page 421.",
+      "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=429",
+      "file": "reference/marder-luse-1890-hathi-429.png",
+      "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+      "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+      "sha256": "367b13183c3b76f5b4587b1a7ddb5f2c84306d2f5c0f2110ea8b78eb1eb113e0",
+      "pixels": [
+        2464,
+        4084
+      ],
+      "pdf_page": 429,
+      "hathi_page": 429,
+      "image_object": 6000,
+      "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+      "printed_page": 421
     }
   ],
   "icons": [
@@ -506,7 +540,7 @@
     },
     {
       "id": "palmer-rey-1887-n110-program-star",
-      "name": "Eight wedge rays around an open centre",
+      "name": "Eight slender rays around an open centre",
       "specimen_number": "Program, Columbian, after the paired fans",
       "source_label": "Program, Stubborn Things",
       "tags": [
@@ -796,7 +830,7 @@
     },
     {
       "id": "palmer-rey-1887-n173-normandy-step",
-      "name": "Stepped spiral with forked side tips",
+      "name": "Stepped spiral with two forked ends",
       "specimen_number": "Normandy, Double English, after STAND",
       "source_label": "Normandy, Double English, after STAND",
       "tags": [
@@ -814,7 +848,7 @@
     },
     {
       "id": "palmer-rey-1887-n173-normandy-square",
-      "name": "Open square with three angled arms",
+      "name": "Two open rectangles and three forked arms",
       "specimen_number": "Normandy, Paragon, second separate sort after GOOD",
       "source_label": "Normandy, Paragon, second separate sort after GOOD",
       "tags": [

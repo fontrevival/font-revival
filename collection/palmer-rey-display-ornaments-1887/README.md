@@ -4,7 +4,7 @@ Caption ends, interword stops, monogram pieces and flourishes printed with displ
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**35 icon(s) · Version 1.002 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**35 icon(s) · Version 1.003 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/PalmerandReyDisplayOrnaments1887-Regular.otf) · [TTF](fonts/PalmerandReyDisplayOrnaments1887-Regular.ttf) · [WOFF2](web/PalmerandReyDisplayOrnaments1887-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -102,7 +102,7 @@ The fonts and editable font source data are available under your choice of the [
 
 **Observed:** The ornaments range from crosses and rays set with Concave, Latin Antique and Program to angular stops for Normandy and Mentor. The six caption ends on page 97 accompany Sectional Gothic and Sectional Graphic. A diamond terminal appears both with Concave and at either end of Palmer & Rey on the Card Ornaments page. Page 165 numbers the three monogram pieces individually.
 
-**Interpreted or new:** The outlines follow complete printed pieces. Use the four straight sides to square the rectangular key on page 97. For the diamond with a dotted surround, read the paper intervals at local thresholds. Separate the two Patent Flourishes from the letter tops below them and close isolated paper specks inside their dark strokes. The numbered monograms remain separate ornaments.
+**Interpreted or new:** The outlines follow complete printed pieces. Use the four straight sides to square the rectangular key on page 97. For the diamond with a dotted surround, read the paper intervals at local thresholds. Separate the two Patent Flourishes from the letter tops below them and close isolated paper specks inside their dark strokes. The numbered monograms remain separate ornaments. Restore the fine lines of three ray ornaments, the forked ends of two Normandy ornaments and the straight sides of the Mentor half diamonds. The widths of the fine strokes are approximate.
 
 - [Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n77](https://archive.org/details/thirdrevisedspec00palmrich/page/n77/mode/1up) — Printed in San Francisco in 1887. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/thirdrevisedspec00palmrich).
 - [Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n84](https://archive.org/details/thirdrevisedspec00palmrich/page/n84/mode/1up) — Printed in San Francisco in 1887. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/thirdrevisedspec00palmrich).
@@ -120,6 +120,8 @@ The fonts and editable font source data are available under your choice of the [
 - [Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n190](https://archive.org/details/thirdrevisedspec00palmrich/page/n190/mode/1up) — Printed in San Francisco in 1887. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/thirdrevisedspec00palmrich).
 - [Abridged Specimen Book of Printing Type from Marder, Luse & Co., Type Founders, Chicago, Ill., 1889. New York Public Library copy, HathiTrust page 52, printed page 46.](https://hdl.handle.net/2027/nyp.33433000824080?urlappend=%3Bseq=52) — Original United States printing published in Chicago in 1889. The printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000824080).
 - [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 368, printed page 360.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=368) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 427, printed page 419.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=427) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 429, printed page 421.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=429) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

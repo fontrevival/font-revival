@@ -4,7 +4,7 @@ Loops, small fans, corners and ornamental terminals cast to line with brass rule
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**34 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**34 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/PalmerandReyWordOrnamentsFirstSeries1887-Regular.otf) · [TTF](fonts/PalmerandReyWordOrnamentsFirstSeries1887-Regular.ttf) · [WOFF2](web/PalmerandReyWordOrnamentsFirstSeries1887-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -102,9 +102,10 @@ The fonts and editable font source data are available under your choice of the [
 
 **Observed:** Palmer & Rey printed the characters in numbered rows. Facing pieces frame the headings and prices. The same stroke can form a horizontal terminal or a short upright at a corner.
 
-**Interpreted or new:** Correct each small rotation from the neighbouring row. Separate fine curls from heavier strokes at local thresholds. Preserve the spaces in the loops, the loose dots and the cut ends of the rules.
+**Interpreted or new:** Correct each small rotation from the neighbouring row. Separate fine curls from heavier strokes at local thresholds. Preserve the spaces in the loops, the loose dots and the cut ends of the rules. For Nos. 3 and 39 to 41, the joint positions and foot widths are fitted by eye to the Chicago and San Francisco impressions.
 
 - [Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n188](https://archive.org/details/thirdrevisedspec00palmrich/page/n188/mode/1up) — Printed in San Francisco in 1887. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/thirdrevisedspec00palmrich).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 421, printed page 413.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=421) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

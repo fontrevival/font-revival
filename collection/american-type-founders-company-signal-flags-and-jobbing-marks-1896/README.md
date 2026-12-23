@@ -4,7 +4,7 @@ Wavy signal flags, lettered weather indicators, prescription signs, crosses, ope
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**49 icon(s) · Version 1.002 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**49 icon(s) · Version 1.003 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/SignalFlagsAndJobbingMarks1896-Regular.otf) · [TTF](fonts/SignalFlagsAndJobbingMarks1896-Regular.ttf) · [WOFF2](web/SignalFlagsAndJobbingMarks1896-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -102,7 +102,7 @@ The fonts and editable font source data are available under your choice of the [
 
 **Observed:** The plate lists signal and weather flags, numbered prescription signs, crosses, pin and screw heads, Twinklers, ink spots and Slocum seals. The Twinkle, Little Star and Co. advertisement demonstrates arrangements of the star sorts. The small rule bands and the composed advertisement are preserved as setting evidence.
 
-**Interpreted or new:** Digital sidebearings and a common maximum dimension suit the individually sold cuts. Each drawing preserves its own source proportions.
+**Interpreted or new:** Digital sidebearings and a common maximum dimension suit the individually sold cuts. Each drawing preserves its own source proportions. Restore the rings and unequal rays of Twinklers Nos. 1, 2 and 5. The pen drawings use measured tips and circular openings.
 
 - [American Type Founders Company, Specimens of Type (Philadelphia, 1896), Signal Flags, Weather Indicators and Jobbing Marks, printed p. 591, historical part 26, PDF page 2.](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-26-symbols-publicdomain.pdf#page=2) — United States publication of 1896, public domain by age. Native historical page in the Garland facsimile digitized by CircuitousRoot. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
 - [The MacKellar, Smiths & Jordan Co., Specimens of Printing Types (Philadelphia, 1892), Recipe Marks, printed p. 491, archive leaf 397.](https://archive.org/details/specimensofprint00mackrich/page/n397/mode/1up) — United States publication of 1892, public domain by age. Native scan from the University of California Libraries copy. [Rights basis](https://archive.org/metadata/specimensofprint00mackrich).
@@ -110,6 +110,7 @@ The fonts and editable font source data are available under your choice of the [
 - [MacKellar, Smiths & Jordan, Eleventh Book of Specimens (Philadelphia, 1878), printed p. 717, Recipe Marks, archive leaf 619.](https://archive.org/details/eleventhbookofsp00mack/page/n619/mode/1up) — United States foundry book published in 1878, public domain by age. [Rights basis](https://archive.org/metadata/eleventhbookofsp00mack).
 - [The MacKellar, Smiths & Jordan Co., Specimens of Printing Types (Philadelphia, 1892), printed p. 472, medical signs, archive leaf 384.](https://archive.org/details/specimensofprint00mackrich/page/n384/mode/1up) — United States foundry book published in 1892, public domain by age. [Rights basis](https://archive.org/metadata/specimensofprint00mackrich).
 - [Abridged Specimen Book of Printing Type from Marder, Luse & Co., Type Founders, Chicago, Ill., 1889. New York Public Library copy, HathiTrust page 77, printed page 71.](https://hdl.handle.net/2027/nyp.33433000824080?urlappend=%3Bseq=77) — Original United States printing published in Chicago in 1889. The printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000824080).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 415, printed page 407.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=415) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

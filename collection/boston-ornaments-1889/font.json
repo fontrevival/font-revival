@@ -4,7 +4,7 @@
   "kind": "icons",
   "name": "Boston Ornaments 1889",
   "style": "Regular",
-  "version": "1.013",
+  "version": "1.014",
   "postscript_name": "BostonOrnaments1889-Regular",
   "year": 1889,
   "designer": "Individual designers and engravers unidentified",
@@ -14,7 +14,7 @@
   "copyright": "Copyright (c) 2026 Harold Lehmann",
   "sample_text": "",
   "observed": "Individually catalogued historical impressions from the 1889 Boston specimen; see each icon and source/inventory.json for subjects, pages, specimen numbers, crop evidence and review status.",
-  "reconstructed": "No new pictorial content. Thresholding, documented crop cleanup, cubic curve fitting and font-unit rounding interpret the scanned impressions. Names, search tags, Private Use assignments, scale and bearings are new project work. Paper, catalogue numbers and prices are excluded. Multi-tone companions separate observed ink strengths into three disjoint vector regions at default opacities 1, 0.55 and 0.25; these are modern interpretations, not evidence of separately printed inks.",
+  "reconstructed": "No new pictorial content. Thresholding, documented crop cleanup, cubic curve fitting and font-unit rounding interpret the scanned impressions. Names, search tags, Private Use assignments, scale and bearings are new project work. Paper, catalogue numbers and prices are excluded. Multi-tone companions separate observed ink strengths into three disjoint vector regions at default opacities 1, 0.55 and 0.25; these are modern interpretations, not evidence of separately printed inks. The monochrome fastener outlines use fitted circles and straight edges. Their fine gaps are approximate.",
   "sources": [
     {
       "title": "Specimen book from the Boston type foundry (1889), printed p. 258; PDF page 266, Internet Archive leaf 266",
@@ -373,6 +373,23 @@
       ],
       "pdf_page": 234,
       "printed_page": 224
+    },
+    {
+      "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 419, printed page 411.",
+      "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=419",
+      "file": "reference/marder-luse-1890-hathi-419.png",
+      "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+      "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+      "sha256": "6bca351da24d1315d62a433c6b2b4c297c62fa7ebbaafce2a2742b9daf7435b2",
+      "pixels": [
+        2472,
+        4088
+      ],
+      "pdf_page": 419,
+      "hathi_page": 419,
+      "image_object": 5860,
+      "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+      "printed_page": 411
     }
   ],
   "icons": [
@@ -21236,14 +21253,14 @@
     },
     {
       "id": "boston-1889-p270-head-23",
-      "name": "Long diagonal pin",
+      "name": "Diagonal pin point at the lower left",
       "specimen_number": "head-23",
       "printed_page": 270,
       "pdf_page": 278,
       "tags": [
         "hardware",
         "pin",
-        "head",
+        "point",
         "fastener"
       ],
       "codepoint": "E23F",
@@ -21270,14 +21287,14 @@
     },
     {
       "id": "boston-1889-p270-head-24",
-      "name": "Short diagonal pin",
+      "name": "Diagonal pin shaft rising to the right",
       "specimen_number": "head-24",
       "printed_page": 270,
       "pdf_page": 278,
       "tags": [
         "hardware",
         "pin",
-        "head",
+        "shaft",
         "fastener"
       ],
       "codepoint": "E240",
@@ -21304,7 +21321,7 @@
     },
     {
       "id": "boston-1889-p270-head-25",
-      "name": "Round-headed diagonal pin",
+      "name": "Diagonal pin with the head at the upper right",
       "specimen_number": "head-25",
       "printed_page": 270,
       "pdf_page": 278,
@@ -21726,13 +21743,13 @@
     },
     {
       "id": "boston-1889-p270-head-9",
-      "name": "Tiny nail head",
-      "specimen_number": "head-9",
+      "name": "Tiny screw head with a horizontal slot",
+      "specimen_number": "head-2",
       "printed_page": 270,
       "pdf_page": 278,
       "tags": [
         "hardware",
-        "nail",
+        "screw",
         "head",
         "fastener"
       ],
@@ -21760,7 +21777,7 @@
     },
     {
       "id": "boston-1889-p270-head-20",
-      "name": "Round-headed diagonal pin, reversed",
+      "name": "Diagonal pin with the head at the upper left",
       "specimen_number": "head-20",
       "printed_page": 270,
       "pdf_page": 278,
@@ -21794,14 +21811,14 @@
     },
     {
       "id": "boston-1889-p270-head-21",
-      "name": "Short diagonal pin, reversed",
+      "name": "Diagonal pin shaft descending to the right",
       "specimen_number": "head-21",
       "printed_page": 270,
       "pdf_page": 278,
       "tags": [
         "hardware",
         "pin",
-        "head",
+        "shaft",
         "fastener"
       ],
       "codepoint": "E24F",
@@ -21828,14 +21845,14 @@
     },
     {
       "id": "boston-1889-p270-head-22",
-      "name": "Long diagonal pin, reversed",
+      "name": "Diagonal pin point at the lower right",
       "specimen_number": "head-22",
       "printed_page": 270,
       "pdf_page": 278,
       "tags": [
         "hardware",
         "pin",
-        "head",
+        "point",
         "fastener"
       ],
       "codepoint": "E250",
@@ -22012,7 +22029,7 @@
     },
     {
       "id": "boston-1889-p270-head-second-7",
-      "name": "Horizontal round-headed pin",
+      "name": "Horizontal pin with a round head at the left",
       "specimen_number": "head-second-7",
       "printed_page": 270,
       "pdf_page": 278,

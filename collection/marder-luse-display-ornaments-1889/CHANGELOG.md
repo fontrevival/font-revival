@@ -1,5 +1,9 @@
 # Changes
 
+## 1.002
+
+- Open the curls on the pointed cross in the Roumanian setting.
+
 ## 1.001
 
 - Refine the shoulders of the Latin cross.

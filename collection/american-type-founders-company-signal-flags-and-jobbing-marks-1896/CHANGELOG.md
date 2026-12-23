@@ -1,5 +1,9 @@
 # Changes
 
+## 1.003
+
+- Restore the rings and unequal rays of Twinklers Nos. 1, 2 and 5.
+
 ## 1.002
 
 - Distinguish the small round drop from a stray mark beside Ink-Spot No. 2.

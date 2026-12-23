@@ -1,5 +1,9 @@
 # Changes
 
+## 1.014
+
+- Restore the shafts and highlights of seven pin pieces and open the engraved shading in ten fastener heads. Correct the tiny horizontal screw to No. 2.
+
 ## 1.013
 
 - Restore the fine rings of three fasteners and the continuous edges of two horizontal pins.

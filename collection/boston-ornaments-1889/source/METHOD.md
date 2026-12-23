@@ -90,3 +90,27 @@ The comparison inventory in `palmer-rey-1884-comparisons.json` gives the previou
 Restore the fine rings of three fasteners and the continuous edges of two horizontal pins. Compare the screw and nail heads in the Palmer & Rey 1887 price table with those alongside its pointing hands. The first setting separates the rings of the slotted screw. The second shows the plain heads with even spacing between the inner circles. Use the numbered shafts for the long point and the straight short shaft, checking both against other impressions. Turn No. 17 through a half circle to keep the shadow along the upper edge. Measure the slope of each shaft. Keep the three ink densities separate and retain each Boston advance.
 
 The comparison inventory in `palmer-rey-1887-comparisons.json` gives the previous recipe and the selected impression for each revised drawing. Earlier assignments and advances stay in place. Native coordinates precede the page turn. The tracing recipe includes any additional turn used to retain the catalogue orientation.
+
+## Pins, nails and screws
+
+On Boston page 270, the screw between Nos. 6 and 20 is No. 2. The
+historical number 9 belongs to the straight shaft in the next row. The
+identifier for the first row retains its original spelling. Read the pin
+pieces as a head, shaft and point. The diagonals are intentional. Nos.
+20 to 22 descend to the right and Nos. 23 to 25 descend to the left.
+The Chicago setting on printed page 411 shows the same construction.
+There the pieces are grouped under Nos. 11 and 12. The slots and the
+shadows in the Chicago setting are useful checks on orientation. The
+Boston impressions show the individual rings more clearly.
+
+The measurements in `fasteners.json` refer to the Boston crops. Fit
+a straight line to the long axis of each pin. Follow the two outer edges
+as far as the point or end face and take out the narrow highlight. The
+heads have oval openings. For the screws, space the circles from the
+separate dark peaks on the light side. Displace the openings opposite
+the recorded phase to broaden the shadows. Join the two sets of arcs
+with the dark bar and cut a notch at each end. Keep the plain nail
+head round. Some small gaps run together in the lower half. Their
+widths follow the spacing of the clearer lines above. The editable
+monochrome paths are in `source/glyphs`. The three tone layers
+preserve the original scan densities.
