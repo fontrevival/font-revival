@@ -212,6 +212,12 @@ class WorkflowTests(unittest.TestCase):
         self.assertEqual(title("A & B", roman, gallery_title="capitals"), ("A & B", False))
         self.assertEqual(title("Figures", " 0123456789"), ("Figures", False))
 
+    def test_gallery_provides_a_second_source_for_failed_font_requests(self):
+        page = revival.catalog_outputs()["index.html"]
+        url = "collection/johnson-1892/web/Johnson1892-Regular.woff2"
+        self.assertIn(f'src:url("{url}") format("woff2"),url("{url}?retry=1") format("woff2")', page)
+        self.assertIn(f'download href="{url}"', page)
+
     def test_gallery_title_size_uses_visible_capitals_and_preserves_full_name(self):
         with TTFont(self.family / "fonts/Johnson1892-Regular.otf") as font:
             scale = revival.gallery_title_scale(font, "Johnson")

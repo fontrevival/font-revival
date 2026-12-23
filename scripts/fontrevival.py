@@ -1813,6 +1813,15 @@ def gallery_title_scale(font, title):
     return round(0.7 * font["head"].unitsPerEm / cap_height, 4) if cap_height else 1
 
 
+def gallery_face(m, *, retry=False):
+    """Allow one fresh request if a specimen font fails during the gallery's initial load."""
+    url = f'collection/{m["id"]}/web/{m["postscript_name"]}.woff2'
+    source = f'url("{url}") format("woff2")'
+    if retry:
+        source += f',url("{url}?retry=1") format("woff2")'
+    return f'@font-face{{font-family:"{m["id"]}";src:{source};font-display:swap}}'
+
+
 def iter_catalog_outputs(*, source_exists=Path.is_file):
     """Render the catalog one output at a time without modifying the collection."""
     entries, icon_collections = [], []
@@ -1838,7 +1847,7 @@ def iter_catalog_outputs(*, source_exists=Path.is_file):
         entries.append(m)
         e = {key: html.escape(str(value), quote=True) for key, value in m.items() if isinstance(value, (str, int))}
         base = f'collection/{m["id"]}'
-        styles.append(f'@font-face{{font-family:"{m["id"]}";src:url("{base}/web/{m["postscript_name"]}.woff2") format("woff2");font-display:swap}}')
+        styles.append(gallery_face(m, retry=True))
         links = " ".join(f'<a download href="{base}/{folder}/{m["postscript_name"]}.{ext}">{ext.upper()} <span aria-hidden="true">↗</span></a>'
                          for folder, ext in [("fonts", "otf"), ("fonts", "ttf"), ("web", "woff2")])
         sample_direction = ' dir="auto"' if profile.get("specimen_direction") == "rtl" else ""
@@ -1855,8 +1864,8 @@ def iter_catalog_outputs(*, source_exists=Path.is_file):
     template = (ROOT / "site" / "index.template.html").read_text()
     for token, replacement in {"@@FONT_CSS@@": "\n".join(styles), "@@SITE_CSS@@": (ROOT / "site/shared.css").read_text(), "@@SITE_HEADER@@": site_header('typefaces'), "@@CARDS@@": "\n".join(cards), "@@COUNT@@": str(len(entries))}.items():
         template = template.replace(token, replacement)
-    brand_styles = [style for style in styles if any(f'font-family:"{family}"' in style
-                   for family in ("quaint-gothic-1894", "erebus-1894", "hades-1894", "remington-1888"))]
+    brand_styles = [gallery_face(m) for m in entries if m["id"] in
+                    ("quaint-gothic-1894", "erebus-1894", "hades-1894", "remington-1888")]
     yield "catalog.json", catalog
     yield "index.html", template
     yield from site_favicon_outputs().items()
