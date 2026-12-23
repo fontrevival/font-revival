@@ -35,7 +35,7 @@ from PIL import Image, ImageDraw, ImageFont
 from reportlab.lib.colors import HexColor
 from reportlab.lib.utils import ImageReader
 from reportlab.pdfbase import pdfmetrics
-from reportlab.pdfbase.ttfonts import TTFont as PDFont
+from reportlab.pdfbase.ttfonts import TTFont as PDFont, shapeFragWord
 from reportlab.pdfgen import canvas
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -567,8 +567,16 @@ def font_delivery_master(font, m, approximations=None, decompositions=None):
     return exported
 
 
-def fit_pdf(c, text, name, size, x, y, width):
-    size = min(size, size * width / max(pdfmetrics.stringWidth(text, name, size), 1))
+def fit_pdf(c, text, name, size, x, y, width, *, shape=False):
+    measured = pdfmetrics.stringWidth(text, name, size)
+    if shape and text:
+        # Shape the entire line so lookups can see both sides of a space.
+        # ReportLab enables discretionary ligatures by default in shapeFragWord.
+        if not pdfmetrics.getFont(name).shapable:
+            raise ValueError("Shaped PDF samples require a TrueType font and uharfbuzz.")
+        style = argparse.Namespace(fontName=name, fontSize=size)
+        measured, (_, text) = shapeFragWord([measured, (style, text)], features={"dlig": False})
+    size = min(size, size * width / max(measured, 1))
     c.setFont(name, size)
     c.drawString(x, y, text)
 
@@ -617,6 +625,7 @@ def specimen(path, m):
     title = m["name"]
     profile = proof_profile(path)
     neutral_title = profile.get("specimen_title") == "neutral"
+    shape = profile.get("shape_pdf_samples") is True
     if (not neutral_title and "character_set" in m and m.get("character_style") == "capitals-only"
             and not any(ord(ch) in codepoints for ch in "abcdefghijklmnopqrstuvwxyz")):
         title = title.upper()
@@ -632,8 +641,8 @@ def specimen(path, m):
     if neutral_title:
         fit_pdf(c, title, "Helvetica", 54, 42, 431, 758)
     else:
-        fit_pdf(c, supported(title), pdfname, 82, 42, 431, 758)
-    fit_pdf(c, specimen_pdf_text(m["sample_text"], profile), pdfname, 43, 42, 339, 758)
+        fit_pdf(c, supported(title), pdfname, 82, 42, 431, 758, shape=shape)
+    fit_pdf(c, specimen_pdf_text(m["sample_text"], profile), pdfname, 43, 42, 339, 758, shape=shape)
     rows = profile.get("specimen_rows")
     if rows is None:
         figures = "0123456789  & ! ? @ $ % ( )"
@@ -752,7 +761,8 @@ def source_review(path, m):
     for size, y, line in zip((64, 36, 24, 16), (430, 320, 225, 145), lines):
         c.setFont("Helvetica", 9)
         c.drawString(36, y+65, f"{size} pt maximum")
-        fit_pdf(c, specimen_pdf_text(line, profile), fontname, size, 36, y, 770)
+        fit_pdf(c, specimen_pdf_text(line, profile), fontname, size, 36, y, 770,
+                shape=profile.get("shape_pdf_samples") is True)
     c.save()
 
 
@@ -2550,7 +2560,8 @@ def comparison(args):
         top = 550 - index * 280
         c.setFont("Helvetica", 11); c.drawString(40, top, m["name"] + " / " + label)
         for size, offset in [(84, 112), (36, 183), (20, 226)]:
-            fit_pdf(c, sample, name, size, 40, top - offset, 762)
+            fit_pdf(c, sample, name, size, 40, top - offset, 762,
+                    shape=proof_profile(path).get("shape_pdf_samples") is True)
     c.save()
     print(f"Wrote {output}")
 

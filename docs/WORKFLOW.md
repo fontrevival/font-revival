@@ -53,6 +53,11 @@ tool](TRACING.md) records measurements and explicit companion drawings, then pre
 the OTF for `import`. The build uses those records to generate a historical-source
 comparison proof for visual review.
 
+For left-to-right type with contextual positioning, set
+`"shape_pdf_samples": true` in `source/proof.json`. HarfBuzz then positions
+the title and word samples before they are fitted to the PDF. Character
+inventories show the individual forms. Discretionary ligatures stay off.
+
 ## 3. Improve an existing family
 
 Save the current font before editing. For example:

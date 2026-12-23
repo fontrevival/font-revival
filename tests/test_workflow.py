@@ -57,6 +57,21 @@ class WorkflowTests(unittest.TestCase):
             with self.subTest(value=value), self.assertRaises(ValueError):
                 revival.family_dir(value)
 
+    def test_pdf_word_samples_fit_the_positioned_line(self):
+        font = self.family / "fonts/Johnson1892-Regular.ttf"
+        name = "johnson-kerning-test"
+        revival.register_pdf_font(name, font)
+        width = revival.pdfmetrics.stringWidth("AV", name, 100)
+        c = revival.canvas.Canvas(io.BytesIO(), invariant=1)
+        with patch.object(c, "setFont", wraps=c.setFont) as set_font:
+            revival.fit_pdf(c, "AV", name, 100, 0, 50, 90, shape=True)
+            # Johnson's AV pair removes 55 units per em.
+            self.assertAlmostEqual(set_font.call_args.args[1], 100 * 90 / (width - 5.5))
+            self.assertIn("(A) 55 (V)", c.getCurrentPageContent())
+            revival.fit_pdf(c, "AV", name, 100, 0, 80, 90)
+            self.assertAlmostEqual(set_font.call_args.args[1], 100 * 90 / width)
+            self.assertIn("(AV) Tj", c.getCurrentPageContent())
+
     def test_scaffold_refuses_to_overwrite_existing_work(self):
         before = (self.family / "font.json").read_bytes()
         with self.assertRaisesRegex(ValueError, "already exists"):
