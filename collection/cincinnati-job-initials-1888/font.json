@@ -4,7 +4,7 @@
   "kind": "icons",
   "name": "Cincinnati Job Initials 1888",
   "style": "Regular",
-  "version": "1.000",
+  "version": "1.001",
   "year": 1888,
   "postscript_name": "CincinnatiJobInitials1888-Regular",
   "foundry": "Cincinnati Type Foundry",
@@ -12,8 +12,8 @@
   "license": "MIT OR OFL-1.1",
   "copyright": "Copyright (c) 2026 Harold Lehmann",
   "description": "Decorative initials with inset ornaments, loops, pendants and scrolls from short settings of Cincinnati job types.",
-  "observed": "The Æsthetic settings show a curled leg on the R in RANTER and a pointed leg on the R in RATS. Grolier and Pencraft place long flourishes above or below the following letters. Lady Text includes a deep spiral below the E in EXHIBIT.",
-  "reconstructed": "The letters follow individual printed impressions. Short joins in the ornaments connect surviving strokes across small scan breaks.",
+  "observed": "The Æsthetic settings show a curled leg on the R in RANTER and a pointed leg on the R in RATS. Grolier and Pencraft place long flourishes above or below the following letters. Lady Text includes a deep spiral below the E in EXHIBIT. The Grolier D has a separate dot on the lower flourish. A fine hook lies inside C.",
+  "reconstructed": "The letters follow individual printed impressions. Short joins in the ornaments connect surviving strokes across small scan breaks. The seven Grolier initials use clearer impressions from 1892 to 1898 to recover fine strokes. The Cincinnati references identify their original positions.",
   "sources": [
     {
       "title": "The Seventeenth Book of Specimens from the Cincinnati Type Foundry, 1888. New York Public Library copy, HathiTrust page 365, printed page 139.",
@@ -82,6 +82,77 @@
       "image_object": 5356,
       "source_pdf_sha256": "59acbb7032ddc8e0a7dcba0326b1de7ab62c664008ab57a499d17cd200161bb5",
       "printed_page": 157
+    },
+    {
+      "pdf_page": null,
+      "title": "American Type Founders Company, A Desk Book of Printing Types, 1898, archive n556, printed page 566",
+      "archive_member": "deskbookofprinti00amer_jp2/deskbookofprinti00amer_0556.jp2",
+      "archive_leaf": 556,
+      "printed_page": 566,
+      "url": "https://archive.org/details/deskbookofprinti00amer/page/n556/mode/1up",
+      "rights_url": "https://archive.org/details/deskbookofprinti00amer",
+      "rights": "United States publication of 1898. Public domain by age.",
+      "file": "reference/american-type-founders-company-desk-1898-n0556.jp2",
+      "sha256": "a05c210db60a09db6beccb15240bc64364e1af635deb097fd42f64a096ff6d08",
+      "pixels": [
+        2016,
+        3660
+      ]
+    },
+    {
+      "pdf_page": null,
+      "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n57, printed page 53",
+      "url": "https://archive.org/details/specimensofprint00mackrich/page/n57/mode/1up",
+      "file": "reference/mackellar-1892-n0057-upright.png",
+      "rights": "United States publication of 1892. Public domain by age.",
+      "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+      "sha256": "ac52fb0578d860ecce0543beaea0bb61f99e2c015ea35c2321d5ac16eeb925d9",
+      "pixels": [
+        3336,
+        5010
+      ],
+      "archive_leaf": 57,
+      "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0057.jp2",
+      "printed_page": 53,
+      "camera_sha256": "03e1557d0a829440903891878cf79694ae61d6de8e44e1a872c55817000c8065",
+      "camera_pixels": [
+        5010,
+        3336
+      ],
+      "clockwise": 90,
+      "conversion": "Turn the original camera image clockwise by the signed angle in degrees, then retain the greyscale samples without scaling."
+    },
+    {
+      "pdf_page": 15,
+      "title": "American Type Founders Company, Specimens of Type, 1896, part 15, printed page 274, PDF page 15",
+      "file": "reference/american-type-founders-company-1896-p274.jpg",
+      "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-15-publicdomain.pdf#page=15",
+      "rights": "United States public domain printing of 1896. The reference is a photograph of an original specimen page in the Garland facsimile.",
+      "rights_url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-15-publicdomain.pdf",
+      "printed_page": 274,
+      "pdf_part": 15,
+      "pdf_sha256": "7fa9fa630fd985924bd28fed39d96fae2108985a417d2069273d12efeccc98cb",
+      "sha256": "3cb0370bb5d95f08ee2cdcfbbbfcdda89bf590f6ce0b46929d6a233bb77c98cd",
+      "pixels": [
+        5080,
+        7007
+      ]
+    },
+    {
+      "pdf_page": null,
+      "title": "American Type Founders Company, Specimens of Type, Borders, Ornaments, Brass Rules and Cuts, Brigham Young University copy, 1897, archive n547, printed page 545",
+      "archive_member": "specimensoftypeb00amer_jp2/specimensoftypeb00amer_0547.jp2",
+      "archive_leaf": 547,
+      "printed_page": 545,
+      "url": "https://archive.org/details/specimensoftypeb00amer/page/n547/mode/1up",
+      "rights_url": "https://archive.org/details/specimensoftypeb00amer",
+      "rights": "United States publication of 1897. Public domain by age.",
+      "file": "reference/american-type-founders-company-handy-byu-1897-n0547.jp2",
+      "sha256": "3d34f92878036ce509399ec9d871065d7452fb6498e7430765a0142e46463b5e",
+      "pixels": [
+        2673,
+        4396
+      ]
     }
   ],
   "icons": [
@@ -347,142 +418,160 @@
     },
     {
       "id": "cincinnati-1888-p382-job-grolier-d",
-      "name": "Script D with a looped flourish",
+      "name": "Grolier initial D with a dotted flourish",
       "specimen_number": "Grolier, D",
       "source_label": "Grolier, D",
       "tags": [
-        "loop",
-        "flourish",
-        "script",
         "initial",
-        "D"
+        "script",
+        "Grolier",
+        "D",
+        "flourish",
+        "tail",
+        "loop",
+        "dot"
       ],
       "codepoint": "E00D",
       "glyph": "uniE00D",
       "source_index": 2,
       "printed_page": 156,
       "pdf_page": 382,
-      "recommended_min_px": 82,
+      "recommended_min_px": 100,
       "source_location": "New York Public Library copy, HathiTrust page 382, printed page 156"
     },
     {
       "id": "cincinnati-1888-p382-job-grolier-c",
-      "name": "Script C with a looped flourish",
+      "name": "Grolier initial C with an inner hook and a long foot",
       "specimen_number": "Grolier, C",
       "source_label": "Grolier, C",
       "tags": [
-        "loop",
-        "flourish",
-        "script",
         "initial",
-        "C"
+        "script",
+        "Grolier",
+        "C",
+        "flourish",
+        "hooked stroke",
+        "curl"
       ],
       "codepoint": "E00E",
       "glyph": "uniE00E",
       "source_index": 2,
       "printed_page": 156,
       "pdf_page": 382,
-      "recommended_min_px": 82,
+      "recommended_min_px": 100,
       "source_location": "New York Public Library copy, HathiTrust page 382, printed page 156"
     },
     {
       "id": "cincinnati-1888-p382-job-grolier-p",
-      "name": "Script P with a looped flourish",
+      "name": "Grolier initial P with a long sweep beneath the bowl",
       "specimen_number": "Grolier, P",
       "source_label": "Grolier, P",
       "tags": [
-        "loop",
-        "flourish",
-        "script",
         "initial",
-        "P"
+        "script",
+        "Grolier",
+        "P",
+        "flourish",
+        "sweep",
+        "bowl"
       ],
       "codepoint": "E00F",
       "glyph": "uniE00F",
       "source_index": 2,
       "printed_page": 156,
       "pdf_page": 382,
-      "recommended_min_px": 82,
+      "recommended_min_px": 100,
       "source_location": "New York Public Library copy, HathiTrust page 382, printed page 156"
     },
     {
       "id": "cincinnati-1888-p382-job-grolier-r",
-      "name": "Script R with a looped flourish",
+      "name": "Grolier initial R with a looped leg and a curled head",
       "specimen_number": "Grolier, R",
       "source_label": "Grolier, R",
       "tags": [
-        "loop",
-        "flourish",
-        "script",
         "initial",
-        "R"
+        "script",
+        "Grolier",
+        "R",
+        "flourish",
+        "loop",
+        "arch",
+        "curl"
       ],
       "codepoint": "E010",
       "glyph": "uniE010",
       "source_index": 2,
       "printed_page": 156,
       "pdf_page": 382,
-      "recommended_min_px": 82,
+      "recommended_min_px": 100,
       "source_location": "New York Public Library copy, HathiTrust page 382, printed page 156"
     },
     {
       "id": "cincinnati-1888-p382-job-grolier-a",
-      "name": "Script A with a looped flourish",
+      "name": "Grolier initial A with a double spiral at the crossbar",
       "specimen_number": "Grolier, A",
       "source_label": "Grolier, A",
       "tags": [
-        "loop",
-        "flourish",
-        "script",
         "initial",
-        "A"
+        "script",
+        "Grolier",
+        "A",
+        "flourish",
+        "spiral",
+        "crossbar",
+        "loop"
       ],
       "codepoint": "E011",
       "glyph": "uniE011",
       "source_index": 2,
       "printed_page": 156,
       "pdf_page": 382,
-      "recommended_min_px": 82,
+      "recommended_min_px": 100,
       "source_location": "New York Public Library copy, HathiTrust page 382, printed page 156"
     },
     {
       "id": "cincinnati-1888-p382-job-grolier-e",
-      "name": "Script E with a looped flourish",
+      "name": "Grolier initial E with crossed curves below the foot",
       "specimen_number": "Grolier, E",
       "source_label": "Grolier, E",
       "tags": [
-        "loop",
-        "flourish",
-        "script",
         "initial",
-        "E"
+        "script",
+        "Grolier",
+        "E",
+        "flourish",
+        "loop",
+        "hooked stroke",
+        "bowls"
       ],
       "codepoint": "E012",
       "glyph": "uniE012",
       "source_index": 2,
       "printed_page": 156,
       "pdf_page": 382,
-      "recommended_min_px": 82,
+      "recommended_min_px": 100,
       "source_location": "New York Public Library copy, HathiTrust page 382, printed page 156"
     },
     {
       "id": "cincinnati-1888-p382-job-grolier-i",
-      "name": "Script I with a looped flourish",
+      "name": "Grolier initial I with a circular flourish",
       "specimen_number": "Grolier, I",
       "source_label": "Grolier, I",
       "tags": [
-        "loop",
-        "flourish",
-        "script",
         "initial",
-        "I"
+        "script",
+        "Grolier",
+        "I",
+        "flourish",
+        "loop",
+        "circle"
       ],
       "codepoint": "E013",
       "glyph": "uniE013",
       "source_index": 2,
       "printed_page": 156,
       "pdf_page": 382,
-      "recommended_min_px": 82,
+      "recommended_min_px": 100,
       "source_location": "New York Public Library copy, HathiTrust page 382, printed page 156"
     },
     {
@@ -905,7 +994,8 @@
     "tools": [
       "Potrace 1.16",
       "FontTools",
-      "Pillow"
+      "Pillow",
+      "skia-pathops 0.9.0"
     ],
     "notes": "The inventory distinguishes the two paginations and the preliminary matter. Page coordinates start at the top left of the named original image. Each source identifies its PDF, page and image object."
   },

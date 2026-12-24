@@ -4,7 +4,7 @@ Decorative initials with inset ornaments, loops, pendants and scrolls from short
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**40 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**40 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/CincinnatiJobInitials1888-Regular.otf) · [TTF](fonts/CincinnatiJobInitials1888-Regular.ttf) · [WOFF2](web/CincinnatiJobInitials1888-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -100,14 +100,18 @@ The fonts and editable font source data are available under your choice of the [
 
 **Designer:** Historical engravers uncredited
 
-**Observed:** The Æsthetic settings show a curled leg on the R in RANTER and a pointed leg on the R in RATS. Grolier and Pencraft place long flourishes above or below the following letters. Lady Text includes a deep spiral below the E in EXHIBIT.
+**Observed:** The Æsthetic settings show a curled leg on the R in RANTER and a pointed leg on the R in RATS. Grolier and Pencraft place long flourishes above or below the following letters. Lady Text includes a deep spiral below the E in EXHIBIT. The Grolier D has a separate dot on the lower flourish. A fine hook lies inside C.
 
-**Interpreted or new:** The letters follow individual printed impressions. Short joins in the ornaments connect surviving strokes across small scan breaks.
+**Interpreted or new:** The letters follow individual printed impressions. Short joins in the ornaments connect surviving strokes across small scan breaks. The seven Grolier initials use clearer impressions from 1892 to 1898 to recover fine strokes. The Cincinnati references identify their original positions.
 
 - [The Seventeenth Book of Specimens from the Cincinnati Type Foundry, 1888. New York Public Library copy, HathiTrust page 365, printed page 139.](https://hdl.handle.net/2027/nyp.33433006348324?urlappend=%3Bseq=365) — Original United States printing published in Cincinnati in 1888. The printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433006348324).
 - [The Seventeenth Book of Specimens from the Cincinnati Type Foundry, 1888. New York Public Library copy, HathiTrust page 376, printed page 150.](https://hdl.handle.net/2027/nyp.33433006348324?urlappend=%3Bseq=376) — Original United States printing published in Cincinnati in 1888. The printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433006348324).
 - [The Seventeenth Book of Specimens from the Cincinnati Type Foundry, 1888. New York Public Library copy, HathiTrust page 382, printed page 156.](https://hdl.handle.net/2027/nyp.33433006348324?urlappend=%3Bseq=382) — Original United States printing published in Cincinnati in 1888. The printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433006348324).
 - [The Seventeenth Book of Specimens from the Cincinnati Type Foundry, 1888. New York Public Library copy, HathiTrust page 383, printed page 157.](https://hdl.handle.net/2027/nyp.33433006348324?urlappend=%3Bseq=383) — Original United States printing published in Cincinnati in 1888. The printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433006348324).
+- [American Type Founders Company, A Desk Book of Printing Types, 1898, archive n556, printed page 566](https://archive.org/details/deskbookofprinti00amer/page/n556/mode/1up) — United States publication of 1898. Public domain by age. [Rights basis](https://archive.org/details/deskbookofprinti00amer).
+- [Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n57, printed page 53](https://archive.org/details/specimensofprint00mackrich/page/n57/mode/1up) — United States publication of 1892. Public domain by age. [Rights basis](https://archive.org/details/specimensofprint00mackrich).
+- [American Type Founders Company, Specimens of Type, 1896, part 15, printed page 274, PDF page 15](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-15-publicdomain.pdf#page=15) — United States public domain printing of 1896. The reference is a photograph of an original specimen page in the Garland facsimile. [Rights basis](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-15-publicdomain.pdf).
+- [American Type Founders Company, Specimens of Type, Borders, Ornaments, Brass Rules and Cuts, Brigham Young University copy, 1897, archive n547, printed page 545](https://archive.org/details/specimensoftypeb00amer/page/n547/mode/1up) — United States publication of 1897. Public domain by age. [Rights basis](https://archive.org/details/specimensoftypeb00amer).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and
