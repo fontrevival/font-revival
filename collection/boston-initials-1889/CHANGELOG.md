@@ -1,5 +1,9 @@
 # Changes
 
+## 1.002
+
+- Redraw the 50 initials of Series 11 and 12 from page 238, with the matching MacKellar impressions as guides to fine engraved curls and shading.
+
 ## 1.001
 
 - Offer fonts and editable font data under the choice MIT or SIL OFL 1.1,

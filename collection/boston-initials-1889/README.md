@@ -4,7 +4,7 @@ Decorative spiral, leafy and geometric initials and their printing components fr
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**312 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**312 icon(s) · Version 1.002 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/BostonInitials1889-Regular.otf) · [TTF](fonts/BostonInitials1889-Regular.ttf) · [WOFF2](web/BostonInitials1889-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -100,9 +100,9 @@ The fonts and editable font source data are available under your choice of the [
 
 **Designer:** Individual designers and engravers unidentified
 
-**Observed:** Individually catalogued historical impressions from the 1889 Boston specimen; see each icon and source/inventory.json for subjects, pages, specimen numbers, crop evidence and review status.
+**Observed:** Individual decorative initials and combination pieces from pages 237–241 of the Boston specimen. The 25 designs of Series 11 and the 25 of Series 12 also appear in the MacKellar catalogues as the Thirty-First and Thirtieth Series. Both alphabets have a single initial between H and K.
 
-**Interpreted or new:** No new pictorial content. Thresholding, documented crop cleanup, cubic curve fitting and font-unit rounding interpret the scanned impressions. Names, search tags, Private Use assignments, scale and bearings are new project work. Paper, catalogue numbers and prices are excluded. Multi-tone companions separate observed ink strengths into three disjoint vector regions at default opacities 1, 0.55 and 0.25; these are modern interpretations, not evidence of separately printed inks.
+**Interpreted or new:** Most outlines follow cleaned crops and cubic fits. Series 11 and 12 follow pen drawings corrected for the tilt of the three rows in each set. Their fine turns, joins, hatching and leaf tips are interpretations. The tones distinguish strokes by the strength of the impression. The three opacities are a modern treatment of a single printed ink. Names, tags, Private Use assignments, scale and bearings are editorial.
 
 - [Specimen book from the Boston type foundry (1889), printed p. 237; PDF page 243, Internet Archive leaf 243](https://archive.org/details/specimenbookfrom00unse/page/237/mode/1up) — 1889 US publication; public domain in the United States under the maximum 95-year term. Library of Congress scan hosted by Internet Archive; its recorded assessment says the Library is unaware of copyright restrictions. Metadata and page map are retained locally. No modern redraw was used. [Rights basis](https://www.copyright.gov/circs/circ15a.pdf).
 - [Specimen book from the Boston type foundry (1889), printed p. 238; PDF page 244, Internet Archive leaf 244](https://archive.org/details/specimenbookfrom00unse/page/238/mode/1up) — 1889 US publication; public domain in the United States under the maximum 95-year term. Library of Congress scan hosted by Internet Archive; its recorded assessment says the Library is unaware of copyright restrictions. Metadata and page map are retained locally. No modern redraw was used. [Rights basis](https://www.copyright.gov/circs/circ15a.pdf).
