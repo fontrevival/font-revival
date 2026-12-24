@@ -4,7 +4,7 @@ Foundry-cut script date prefixes and ledger marks alongside ornamental conjuncti
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**28 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**28 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/RyanCommercialLogotypes1894-Regular.otf) · [TTF](fonts/RyanCommercialLogotypes1894-Regular.ttf) · [WOFF2](web/RyanCommercialLogotypes1894-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -102,9 +102,10 @@ The fonts and editable font source data are available under your choice of the [
 
 **Observed:** The single native plate numbers each cast logotype and demonstrates how a separate fine rule fits a script initial. Existing Boston designs and size repetitions have linked records.
 
-**Interpreted or new:** Adaptive tracing preserves the fine hairlines, small terminal dots and original separate ornamental components.
+**Interpreted or new:** Adaptive tracing preserves the fine hairlines, small terminal dots and original separate ornamental components. For Nos. 924 and 925, a lighter impression in the 1892 Philadelphia book supplies the full hairline loops.
 
 - [John Ryan Foundry, Latest and Standard Faces in Type, Printers’ Tools and Machinery (September 1894), printed p. 383, archive leaf 289](https://archive.org/details/lateststandardfa00ryan/page/n289/mode/1up) — United States publication of 1894, in the public domain by age. Library of Congress copy digitized for Internet Archive. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
+- [Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n44, printed page 42](https://archive.org/details/specimensofprint00mackrich/page/n44/mode/1up) — United States publication of 1892. Public domain by age. [Rights basis](https://archive.org/details/specimensofprint00mackrich).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

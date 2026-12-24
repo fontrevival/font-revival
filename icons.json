@@ -116568,14 +116568,14 @@
       "kind": "icons",
       "name": "American Type Founders Company Script Companion Logotypes 1896",
       "postscript_name": "AmericanTypeFoundersCompanyScriptCompanionLogotypes1896-Regular",
-      "version": "1.000",
+      "version": "1.001",
       "style": "Regular",
       "year": 1896,
       "designer": "Uncredited in the specimen",
       "foundry": "American Type Founders Company",
       "description": "The separate nine-cast Spencerian Script accessory line and the swashed Italic Ornate conjunction.",
-      "observed": "Native p. 211 prints nine original abbreviations or joined forms in an independent row. The swashed Italic Ornate word and occurs in several body sizes on p. 192.",
-      "reconstructed": "Drawings follow the complete casts, keeping literal superscripts, drawn swashes and separate small punctuation marks.",
+      "observed": "The nine separate Spencerian Script logotypes on p. 211 recur in four rows of the MacKellar, Smiths & Jordan specimen of 1892. The swashed Italic Ornate word and occurs in several sizes on p. 192.",
+      "reconstructed": "Clearer Philadelphia impressions preserve fine strokes, raised letters and punctuation. The open oval of Dr and low loop of Cr sold by John Ryan form a different pair.",
       "license": "MIT OR OFL-1.1",
       "copyright": "Copyright (c) 2026 Harold Lehmann",
       "sources": [
@@ -116600,6 +116600,75 @@
           "pdf_part": 13,
           "pdf_page": 3,
           "printed_page": 211
+        },
+        {
+          "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n43, printed page 41",
+          "url": "https://archive.org/details/specimensofprint00mackrich/page/n43/mode/1up",
+          "file": "reference/mackellar-1892-n0043-upright.png",
+          "rights": "United States publication of 1892. Public domain by age.",
+          "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+          "sha256": "1909de07dd2bce0839130cf5c55c26dc6d10471bd30cc89b8fd54a5d4feec8be",
+          "pixels": [
+            3336,
+            5010
+          ],
+          "pdf_page": null,
+          "archive_leaf": 43,
+          "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0043.jp2",
+          "printed_page": 41,
+          "camera_sha256": "3119865fa715c2027e6907360d8fde05d6f58c55d7adc0daef0628d7eee00770",
+          "camera_pixels": [
+            5010,
+            3336
+          ],
+          "clockwise": 90,
+          "conversion": "Turn the original camera image clockwise by the signed angle in degrees, then retain the greyscale samples without scaling."
+        },
+        {
+          "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n42, printed page 40",
+          "url": "https://archive.org/details/specimensofprint00mackrich/page/n42/mode/1up",
+          "file": "reference/mackellar-1892-n0042-upright.png",
+          "rights": "United States publication of 1892. Public domain by age.",
+          "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+          "sha256": "bed7ee1613d75d21ab35a2501ca96ec871205aa03c7427f2b0c504ab286d140b",
+          "pixels": [
+            3336,
+            5010
+          ],
+          "pdf_page": null,
+          "archive_leaf": 42,
+          "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0042.jp2",
+          "printed_page": 40,
+          "camera_sha256": "f2d7eeb3f8b4f30fa8397befadbda3fe22e994725e75d5f04f16deed57c5ff15",
+          "camera_pixels": [
+            5010,
+            3336
+          ],
+          "clockwise": 270,
+          "conversion": "Turn the original camera image clockwise by the signed angle in degrees, then retain the greyscale samples without scaling."
+        },
+        {
+          "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n44, printed page 42",
+          "url": "https://archive.org/details/specimensofprint00mackrich/page/n44/mode/1up",
+          "file": "reference/mackellar-1892-n0044-upright.png",
+          "rights": "United States publication of 1892. Public domain by age.",
+          "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+          "sha256": "52f44f254e405d86e68c5080f65fc28bff27bb67b70d030d896b529fdf9b0e2f",
+          "pixels": [
+            3336,
+            5010
+          ],
+          "pdf_page": null,
+          "archive_leaf": 44,
+          "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0044.jp2",
+          "printed_page": 42,
+          "camera_sha256": "a111290d2054b058a3df1216ed9f43f6f4e1bf7413c6c2bdc2ea82a91d4e347b",
+          "camera_pixels": [
+            5010,
+            3336
+          ],
+          "clockwise": 270,
+          "conversion": "Turn the original camera image clockwise by the signed angle in degrees, then retain the greyscale samples without scaling."
         }
       ],
       "icons": [
@@ -116609,7 +116678,7 @@
           "codepoint": "E000",
           "glyph": "uniE000",
           "specimen_number": "and",
-          "source_label": "American Type Founders Company Collective, p. 192, original and",
+          "source_label": "American Type Founders Company, p. 192, original and",
           "printed_page": 192,
           "pdf_page": 6,
           "source_index": 0,
@@ -116627,17 +116696,24 @@
           "codepoint": "E001",
           "glyph": "uniE001",
           "specimen_number": "Mrs.",
-          "source_label": "American Type Founders Company Collective, p. 211, original Mrs.",
-          "printed_page": 211,
-          "pdf_page": 3,
-          "source_index": 1,
+          "source_label": "Spencerian Script, 28 point, Mrs.",
+          "printed_page": null,
+          "pdf_page": null,
+          "source_index": 2,
           "tags": [
             "letterpress",
             "logotype",
             "script",
             "typographic ligature"
           ],
-          "recommended_min_px": 56
+          "recommended_min_px": 56,
+          "catalogue_location": {
+            "source_index": 1,
+            "printed_page": 211,
+            "pdf_page": 3,
+            "source_label": "American Type Founders Company, p. 211, original Mrs."
+          },
+          "source_location": "MacKellar, Smiths & Jordan, 1892, archive n43, printed page 41, Spencerian Script, 28 point, Mrs."
         },
         {
           "id": "american-type-founders-company-1896-p211-spencerian-mr",
@@ -116645,17 +116721,24 @@
           "codepoint": "E002",
           "glyph": "uniE002",
           "specimen_number": "Mr.",
-          "source_label": "American Type Founders Company Collective, p. 211, original Mr.",
-          "printed_page": 211,
-          "pdf_page": 3,
-          "source_index": 1,
+          "source_label": "Spencerian Script, 22 point, Mr.",
+          "printed_page": null,
+          "pdf_page": null,
+          "source_index": 3,
           "tags": [
             "letterpress",
             "logotype",
             "script",
             "typographic ligature"
           ],
-          "recommended_min_px": 56
+          "recommended_min_px": 56,
+          "catalogue_location": {
+            "source_index": 1,
+            "printed_page": 211,
+            "pdf_page": 3,
+            "source_label": "American Type Founders Company, p. 211, original Mr."
+          },
+          "source_location": "MacKellar, Smiths & Jordan, 1892, archive n42, printed page 40, Spencerian Script, 22 point, Mr."
         },
         {
           "id": "american-type-founders-company-1896-p211-spencerian-dr",
@@ -116663,17 +116746,24 @@
           "codepoint": "E003",
           "glyph": "uniE003",
           "specimen_number": "Dr.",
-          "source_label": "American Type Founders Company Collective, p. 211, original Dr.",
-          "printed_page": 211,
-          "pdf_page": 3,
-          "source_index": 1,
+          "source_label": "Spencerian Script, 22 point, Dr.",
+          "printed_page": null,
+          "pdf_page": null,
+          "source_index": 3,
           "tags": [
             "letterpress",
             "logotype",
             "script",
             "typographic ligature"
           ],
-          "recommended_min_px": 56
+          "recommended_min_px": 56,
+          "catalogue_location": {
+            "source_index": 1,
+            "printed_page": 211,
+            "pdf_page": 3,
+            "source_label": "American Type Founders Company, p. 211, original Dr."
+          },
+          "source_location": "MacKellar, Smiths & Jordan, 1892, archive n42, printed page 40, Spencerian Script, 22 point, Dr."
         },
         {
           "id": "american-type-founders-company-1896-p211-spencerian-cr",
@@ -116681,17 +116771,24 @@
           "codepoint": "E004",
           "glyph": "uniE004",
           "specimen_number": "Cr.",
-          "source_label": "American Type Founders Company Collective, p. 211, original Cr.",
-          "printed_page": 211,
-          "pdf_page": 3,
-          "source_index": 1,
+          "source_label": "Spencerian Script, 22 point, Cr.",
+          "printed_page": null,
+          "pdf_page": null,
+          "source_index": 3,
           "tags": [
             "letterpress",
             "logotype",
             "script",
             "typographic ligature"
           ],
-          "recommended_min_px": 56
+          "recommended_min_px": 56,
+          "catalogue_location": {
+            "source_index": 1,
+            "printed_page": 211,
+            "pdf_page": 3,
+            "source_label": "American Type Founders Company, p. 211, original Cr."
+          },
+          "source_location": "MacKellar, Smiths & Jordan, 1892, archive n42, printed page 40, Spencerian Script, 22 point, Cr."
         },
         {
           "id": "american-type-founders-company-1896-p211-spencerian-ordinal-th",
@@ -116699,17 +116796,24 @@
           "codepoint": "E005",
           "glyph": "uniE005",
           "specimen_number": "th",
-          "source_label": "American Type Founders Company Collective, p. 211, original th",
-          "printed_page": 211,
-          "pdf_page": 3,
-          "source_index": 1,
+          "source_label": "Spencerian Script, 40 point, th",
+          "printed_page": null,
+          "pdf_page": null,
+          "source_index": 4,
           "tags": [
             "letterpress",
             "logotype",
             "script",
             "typographic ligature"
           ],
-          "recommended_min_px": 56
+          "recommended_min_px": 56,
+          "catalogue_location": {
+            "source_index": 1,
+            "printed_page": 211,
+            "pdf_page": 3,
+            "source_label": "American Type Founders Company, p. 211, original th"
+          },
+          "source_location": "MacKellar, Smiths & Jordan, 1892, archive n44, printed page 42, Spencerian Script, 40 point, th"
         },
         {
           "id": "american-type-founders-company-1896-p211-spencerian-and-co",
@@ -116717,17 +116821,24 @@
           "codepoint": "E006",
           "glyph": "uniE006",
           "specimen_number": "& Co.",
-          "source_label": "American Type Founders Company Collective, p. 211, original & Co.",
-          "printed_page": 211,
-          "pdf_page": 3,
-          "source_index": 1,
+          "source_label": "Spencerian Script, 28 point, & Co.",
+          "printed_page": null,
+          "pdf_page": null,
+          "source_index": 2,
           "tags": [
             "letterpress",
             "logotype",
             "script",
             "typographic ligature"
           ],
-          "recommended_min_px": 56
+          "recommended_min_px": 56,
+          "catalogue_location": {
+            "source_index": 1,
+            "printed_page": 211,
+            "pdf_page": 3,
+            "source_label": "American Type Founders Company, p. 211, original & Co."
+          },
+          "source_location": "MacKellar, Smiths & Jordan, 1892, archive n43, printed page 41, Spencerian Script, 28 point, & Co."
         },
         {
           "id": "american-type-founders-company-1896-p211-spencerian-th",
@@ -116735,17 +116846,24 @@
           "codepoint": "E007",
           "glyph": "uniE007",
           "specimen_number": "Th",
-          "source_label": "American Type Founders Company Collective, p. 211, original Th",
-          "printed_page": 211,
-          "pdf_page": 3,
-          "source_index": 1,
+          "source_label": "Spencerian Script, 40 point, Th",
+          "printed_page": null,
+          "pdf_page": null,
+          "source_index": 4,
           "tags": [
             "letterpress",
             "logotype",
             "script",
             "typographic ligature"
           ],
-          "recommended_min_px": 56
+          "recommended_min_px": 56,
+          "catalogue_location": {
+            "source_index": 1,
+            "printed_page": 211,
+            "pdf_page": 3,
+            "source_label": "American Type Founders Company, p. 211, original Th"
+          },
+          "source_location": "MacKellar, Smiths & Jordan, 1892, archive n44, printed page 42, Spencerian Script, 40 point, Th"
         },
         {
           "id": "american-type-founders-company-1896-p211-spencerian-fl",
@@ -116753,17 +116871,24 @@
           "codepoint": "E008",
           "glyph": "uniE008",
           "specimen_number": "Fl",
-          "source_label": "American Type Founders Company Collective, p. 211, original Fl",
-          "printed_page": 211,
-          "pdf_page": 3,
-          "source_index": 1,
+          "source_label": "Spencerian Script, 40 point, Fl",
+          "printed_page": null,
+          "pdf_page": null,
+          "source_index": 4,
           "tags": [
             "letterpress",
             "logotype",
             "script",
             "typographic ligature"
           ],
-          "recommended_min_px": 56
+          "recommended_min_px": 56,
+          "catalogue_location": {
+            "source_index": 1,
+            "printed_page": 211,
+            "pdf_page": 3,
+            "source_label": "American Type Founders Company, p. 211, original Fl"
+          },
+          "source_location": "MacKellar, Smiths & Jordan, 1892, archive n44, printed page 42, Spencerian Script, 40 point, Fl"
         },
         {
           "id": "american-type-founders-company-1896-p211-spencerian-wh",
@@ -116771,17 +116896,24 @@
           "codepoint": "E009",
           "glyph": "uniE009",
           "specimen_number": "Wh",
-          "source_label": "American Type Founders Company Collective, p. 211, original Wh",
-          "printed_page": 211,
-          "pdf_page": 3,
-          "source_index": 1,
+          "source_label": "Spencerian Script, 40 point, Wh",
+          "printed_page": null,
+          "pdf_page": null,
+          "source_index": 4,
           "tags": [
             "letterpress",
             "logotype",
             "script",
             "typographic ligature"
           ],
-          "recommended_min_px": 56
+          "recommended_min_px": 56,
+          "catalogue_location": {
+            "source_index": 1,
+            "printed_page": 211,
+            "pdf_page": 3,
+            "source_label": "American Type Founders Company, p. 211, original Wh"
+          },
+          "source_location": "MacKellar, Smiths & Jordan, 1892, archive n44, printed page 42, Spencerian Script, 40 point, Wh"
         }
       ],
       "sample_text": "         ",
@@ -116794,7 +116926,6 @@
         ],
         "notes": "The two original case witnesses remain independent within this companion-mark collection."
       },
-      "credit_sha256": "b05ae18bf5b666004c293665fa0df18b8fbfcdc2b620e4599abcdacd3c015019",
       "characters": 11,
       "glyphs": 12
     },
@@ -588344,7 +588475,7 @@
       "name": "Ryan Commercial Logotypes 1894",
       "style": "Regular",
       "year": 1894,
-      "version": "1.000",
+      "version": "1.001",
       "postscript_name": "RyanCommercialLogotypes1894-Regular",
       "designer": "Individual engravers unidentified",
       "foundry": "John Ryan Foundry, Baltimore",
@@ -588353,7 +588484,7 @@
       "sample_text": "                           ",
       "description": "Foundry-cut script date prefixes and ledger marks alongside ornamental conjunctions and abbreviations for card printing.",
       "observed": "The single native plate numbers each cast logotype and demonstrates how a separate fine rule fits a script initial. Existing Boston designs and size repetitions have linked records.",
-      "reconstructed": "Adaptive tracing preserves the fine hairlines, small terminal dots and original separate ornamental components.",
+      "reconstructed": "Adaptive tracing preserves the fine hairlines, small terminal dots and original separate ornamental components. For Nos. 924 and 925, a lighter impression in the 1892 Philadelphia book supplies the full hairline loops.",
       "sources": [
         {
           "title": "John Ryan Foundry, Latest and Standard Faces in Type, Printers’ Tools and Machinery (September 1894), printed p. 383, archive leaf 289",
@@ -588362,6 +588493,29 @@
           "sha256": "7fc3780d5869bf7536a1d41672b2bc30f44401460bbe6e546b511dae4d70c7e3",
           "rights": "United States publication of 1894, in the public domain by age. Library of Congress copy digitized for Internet Archive.",
           "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+        },
+        {
+          "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n44, printed page 42",
+          "url": "https://archive.org/details/specimensofprint00mackrich/page/n44/mode/1up",
+          "file": "reference/mackellar-1892-n0044-upright.png",
+          "rights": "United States publication of 1892. Public domain by age.",
+          "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+          "sha256": "52f44f254e405d86e68c5080f65fc28bff27bb67b70d030d896b529fdf9b0e2f",
+          "pixels": [
+            3336,
+            5010
+          ],
+          "pdf_page": null,
+          "archive_leaf": 44,
+          "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0044.jp2",
+          "printed_page": 42,
+          "camera_sha256": "a111290d2054b058a3df1216ed9f43f6f4e1bf7413c6c2bdc2ea82a91d4e347b",
+          "camera_pixels": [
+            5010,
+            3336
+          ],
+          "clockwise": 270,
+          "conversion": "Turn the original camera image clockwise by the signed angle in degrees, then retain the greyscale samples without scaling."
         }
       ],
       "icons": [
@@ -588622,11 +588776,11 @@
         },
         {
           "id": "ryan-1894-p383-commercial-924",
-          "name": "Dr with superscript r and two descending dots",
+          "name": "Dr with raised r and two diagonal marks",
           "specimen_number": "924",
-          "printed_page": 383,
-          "pdf_page": 289,
-          "source_index": 0,
+          "printed_page": null,
+          "pdf_page": null,
+          "source_index": 1,
           "codepoint": "E00F",
           "glyph": "uniE00F",
           "tags": [
@@ -588635,15 +588789,22 @@
             "script",
             "dr"
           ],
-          "recommended_min_px": 64
+          "recommended_min_px": 64,
+          "catalogue_location": {
+            "source_index": 0,
+            "printed_page": 383,
+            "pdf_page": 289
+          },
+          "source_label": "Spencerian Script, 40 point, Dr.",
+          "source_location": "MacKellar, Smiths & Jordan, 1892, archive n44, printed page 42, Spencerian Script, 40 point, Dr."
         },
         {
           "id": "ryan-1894-p383-commercial-925",
           "name": "Cr with a three-loop entrance and raised r",
           "specimen_number": "925",
-          "printed_page": 383,
-          "pdf_page": 289,
-          "source_index": 0,
+          "printed_page": null,
+          "pdf_page": null,
+          "source_index": 1,
           "codepoint": "E010",
           "glyph": "uniE010",
           "tags": [
@@ -588652,7 +588813,14 @@
             "script",
             "cr"
           ],
-          "recommended_min_px": 64
+          "recommended_min_px": 64,
+          "catalogue_location": {
+            "source_index": 0,
+            "printed_page": 383,
+            "pdf_page": 289
+          },
+          "source_label": "Spencerian Script, 40 point, Cr.",
+          "source_location": "MacKellar, Smiths & Jordan, 1892, archive n44, printed page 42, Spencerian Script, 40 point, Cr."
         },
         {
           "id": "ryan-1894-p383-commercial-926",
@@ -822140,7 +822308,7 @@
       "codepoint": "E000",
       "glyph": "uniE000",
       "specimen_number": "and",
-      "source_label": "American Type Founders Company Collective, p. 192, original and",
+      "source_label": "American Type Founders Company, p. 192, original and",
       "printed_page": 192,
       "pdf_page": 6,
       "source_index": 0,
@@ -822182,10 +822350,10 @@
       "codepoint": "E001",
       "glyph": "uniE001",
       "specimen_number": "Mrs.",
-      "source_label": "American Type Founders Company Collective, p. 211, original Mrs.",
-      "printed_page": 211,
-      "pdf_page": 3,
-      "source_index": 1,
+      "source_label": "Spencerian Script, 28 point, Mrs.",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_index": 2,
       "tags": [
         "letterpress",
         "logotype",
@@ -822193,6 +822361,13 @@
         "typographic ligature"
       ],
       "recommended_min_px": 56,
+      "catalogue_location": {
+        "source_index": 1,
+        "printed_page": 211,
+        "pdf_page": 3,
+        "source_label": "American Type Founders Company, p. 211, original Mrs."
+      },
+      "source_location": "MacKellar, Smiths & Jordan, 1892, archive n43, printed page 41, Spencerian Script, 28 point, Mrs.",
       "advance_width": 1273,
       "viewBox": "0 -940 1273 1000",
       "aspect_ratio": 1.273,
@@ -822207,15 +822382,27 @@
       "sprite": "collection/american-type-founders-company-script-companion-logotypes-1896/web/icons.svg#american-type-founders-company-1896-p211-spencerian-mrs",
       "css_class": "fr-icon fr-american-type-founders-company-1896-p211-spencerian-mrs",
       "source": {
-        "title": "American Type Founders Company Collective Specimen Book (1896), Spencerian Script, p. 211",
-        "file": "reference/atf-collective-1896-p211.jpg",
-        "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-13-script-publicdomain.pdf#page=3",
-        "rights_url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-13-script-publicdomain.pdf",
-        "rights": "Historical United States publication in the public domain by age. Native JPEG retained.",
-        "sha256": "ee91f778eae7792d54e5b5dde2433112612ca3d92023a1066d75b0150240da8d",
-        "pdf_part": 13,
-        "pdf_page": 3,
-        "printed_page": 211
+        "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n43, printed page 41",
+        "url": "https://archive.org/details/specimensofprint00mackrich/page/n43/mode/1up",
+        "file": "reference/mackellar-1892-n0043-upright.png",
+        "rights": "United States publication of 1892. Public domain by age.",
+        "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+        "sha256": "1909de07dd2bce0839130cf5c55c26dc6d10471bd30cc89b8fd54a5d4feec8be",
+        "pixels": [
+          3336,
+          5010
+        ],
+        "pdf_page": null,
+        "archive_leaf": 43,
+        "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0043.jp2",
+        "printed_page": 41,
+        "camera_sha256": "3119865fa715c2027e6907360d8fde05d6f58c55d7adc0daef0628d7eee00770",
+        "camera_pixels": [
+          5010,
+          3336
+        ],
+        "clockwise": 90,
+        "conversion": "Turn the original camera image clockwise by the signed angle in degrees, then retain the greyscale samples without scaling."
       }
     },
     {
@@ -822224,10 +822411,10 @@
       "codepoint": "E002",
       "glyph": "uniE002",
       "specimen_number": "Mr.",
-      "source_label": "American Type Founders Company Collective, p. 211, original Mr.",
-      "printed_page": 211,
-      "pdf_page": 3,
-      "source_index": 1,
+      "source_label": "Spencerian Script, 22 point, Mr.",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_index": 3,
       "tags": [
         "letterpress",
         "logotype",
@@ -822235,6 +822422,13 @@
         "typographic ligature"
       ],
       "recommended_min_px": 56,
+      "catalogue_location": {
+        "source_index": 1,
+        "printed_page": 211,
+        "pdf_page": 3,
+        "source_label": "American Type Founders Company, p. 211, original Mr."
+      },
+      "source_location": "MacKellar, Smiths & Jordan, 1892, archive n42, printed page 40, Spencerian Script, 22 point, Mr.",
       "advance_width": 1149,
       "viewBox": "0 -940 1149 1000",
       "aspect_ratio": 1.149,
@@ -822249,15 +822443,27 @@
       "sprite": "collection/american-type-founders-company-script-companion-logotypes-1896/web/icons.svg#american-type-founders-company-1896-p211-spencerian-mr",
       "css_class": "fr-icon fr-american-type-founders-company-1896-p211-spencerian-mr",
       "source": {
-        "title": "American Type Founders Company Collective Specimen Book (1896), Spencerian Script, p. 211",
-        "file": "reference/atf-collective-1896-p211.jpg",
-        "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-13-script-publicdomain.pdf#page=3",
-        "rights_url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-13-script-publicdomain.pdf",
-        "rights": "Historical United States publication in the public domain by age. Native JPEG retained.",
-        "sha256": "ee91f778eae7792d54e5b5dde2433112612ca3d92023a1066d75b0150240da8d",
-        "pdf_part": 13,
-        "pdf_page": 3,
-        "printed_page": 211
+        "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n42, printed page 40",
+        "url": "https://archive.org/details/specimensofprint00mackrich/page/n42/mode/1up",
+        "file": "reference/mackellar-1892-n0042-upright.png",
+        "rights": "United States publication of 1892. Public domain by age.",
+        "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+        "sha256": "bed7ee1613d75d21ab35a2501ca96ec871205aa03c7427f2b0c504ab286d140b",
+        "pixels": [
+          3336,
+          5010
+        ],
+        "pdf_page": null,
+        "archive_leaf": 42,
+        "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0042.jp2",
+        "printed_page": 40,
+        "camera_sha256": "f2d7eeb3f8b4f30fa8397befadbda3fe22e994725e75d5f04f16deed57c5ff15",
+        "camera_pixels": [
+          5010,
+          3336
+        ],
+        "clockwise": 270,
+        "conversion": "Turn the original camera image clockwise by the signed angle in degrees, then retain the greyscale samples without scaling."
       }
     },
     {
@@ -822266,10 +822472,10 @@
       "codepoint": "E003",
       "glyph": "uniE003",
       "specimen_number": "Dr.",
-      "source_label": "American Type Founders Company Collective, p. 211, original Dr.",
-      "printed_page": 211,
-      "pdf_page": 3,
-      "source_index": 1,
+      "source_label": "Spencerian Script, 22 point, Dr.",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_index": 3,
       "tags": [
         "letterpress",
         "logotype",
@@ -822277,6 +822483,13 @@
         "typographic ligature"
       ],
       "recommended_min_px": 56,
+      "catalogue_location": {
+        "source_index": 1,
+        "printed_page": 211,
+        "pdf_page": 3,
+        "source_label": "American Type Founders Company, p. 211, original Dr."
+      },
+      "source_location": "MacKellar, Smiths & Jordan, 1892, archive n42, printed page 40, Spencerian Script, 22 point, Dr.",
       "advance_width": 866,
       "viewBox": "0 -940 866 1000",
       "aspect_ratio": 0.866,
@@ -822291,15 +822504,27 @@
       "sprite": "collection/american-type-founders-company-script-companion-logotypes-1896/web/icons.svg#american-type-founders-company-1896-p211-spencerian-dr",
       "css_class": "fr-icon fr-american-type-founders-company-1896-p211-spencerian-dr",
       "source": {
-        "title": "American Type Founders Company Collective Specimen Book (1896), Spencerian Script, p. 211",
-        "file": "reference/atf-collective-1896-p211.jpg",
-        "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-13-script-publicdomain.pdf#page=3",
-        "rights_url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-13-script-publicdomain.pdf",
-        "rights": "Historical United States publication in the public domain by age. Native JPEG retained.",
-        "sha256": "ee91f778eae7792d54e5b5dde2433112612ca3d92023a1066d75b0150240da8d",
-        "pdf_part": 13,
-        "pdf_page": 3,
-        "printed_page": 211
+        "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n42, printed page 40",
+        "url": "https://archive.org/details/specimensofprint00mackrich/page/n42/mode/1up",
+        "file": "reference/mackellar-1892-n0042-upright.png",
+        "rights": "United States publication of 1892. Public domain by age.",
+        "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+        "sha256": "bed7ee1613d75d21ab35a2501ca96ec871205aa03c7427f2b0c504ab286d140b",
+        "pixels": [
+          3336,
+          5010
+        ],
+        "pdf_page": null,
+        "archive_leaf": 42,
+        "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0042.jp2",
+        "printed_page": 40,
+        "camera_sha256": "f2d7eeb3f8b4f30fa8397befadbda3fe22e994725e75d5f04f16deed57c5ff15",
+        "camera_pixels": [
+          5010,
+          3336
+        ],
+        "clockwise": 270,
+        "conversion": "Turn the original camera image clockwise by the signed angle in degrees, then retain the greyscale samples without scaling."
       }
     },
     {
@@ -822308,10 +822533,10 @@
       "codepoint": "E004",
       "glyph": "uniE004",
       "specimen_number": "Cr.",
-      "source_label": "American Type Founders Company Collective, p. 211, original Cr.",
-      "printed_page": 211,
-      "pdf_page": 3,
-      "source_index": 1,
+      "source_label": "Spencerian Script, 22 point, Cr.",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_index": 3,
       "tags": [
         "letterpress",
         "logotype",
@@ -822319,6 +822544,13 @@
         "typographic ligature"
       ],
       "recommended_min_px": 56,
+      "catalogue_location": {
+        "source_index": 1,
+        "printed_page": 211,
+        "pdf_page": 3,
+        "source_label": "American Type Founders Company, p. 211, original Cr."
+      },
+      "source_location": "MacKellar, Smiths & Jordan, 1892, archive n42, printed page 40, Spencerian Script, 22 point, Cr.",
       "advance_width": 954,
       "viewBox": "0 -940 954 1000",
       "aspect_ratio": 0.954,
@@ -822333,15 +822565,27 @@
       "sprite": "collection/american-type-founders-company-script-companion-logotypes-1896/web/icons.svg#american-type-founders-company-1896-p211-spencerian-cr",
       "css_class": "fr-icon fr-american-type-founders-company-1896-p211-spencerian-cr",
       "source": {
-        "title": "American Type Founders Company Collective Specimen Book (1896), Spencerian Script, p. 211",
-        "file": "reference/atf-collective-1896-p211.jpg",
-        "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-13-script-publicdomain.pdf#page=3",
-        "rights_url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-13-script-publicdomain.pdf",
-        "rights": "Historical United States publication in the public domain by age. Native JPEG retained.",
-        "sha256": "ee91f778eae7792d54e5b5dde2433112612ca3d92023a1066d75b0150240da8d",
-        "pdf_part": 13,
-        "pdf_page": 3,
-        "printed_page": 211
+        "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n42, printed page 40",
+        "url": "https://archive.org/details/specimensofprint00mackrich/page/n42/mode/1up",
+        "file": "reference/mackellar-1892-n0042-upright.png",
+        "rights": "United States publication of 1892. Public domain by age.",
+        "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+        "sha256": "bed7ee1613d75d21ab35a2501ca96ec871205aa03c7427f2b0c504ab286d140b",
+        "pixels": [
+          3336,
+          5010
+        ],
+        "pdf_page": null,
+        "archive_leaf": 42,
+        "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0042.jp2",
+        "printed_page": 40,
+        "camera_sha256": "f2d7eeb3f8b4f30fa8397befadbda3fe22e994725e75d5f04f16deed57c5ff15",
+        "camera_pixels": [
+          5010,
+          3336
+        ],
+        "clockwise": 270,
+        "conversion": "Turn the original camera image clockwise by the signed angle in degrees, then retain the greyscale samples without scaling."
       }
     },
     {
@@ -822350,10 +822594,10 @@
       "codepoint": "E005",
       "glyph": "uniE005",
       "specimen_number": "th",
-      "source_label": "American Type Founders Company Collective, p. 211, original th",
-      "printed_page": 211,
-      "pdf_page": 3,
-      "source_index": 1,
+      "source_label": "Spencerian Script, 40 point, th",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_index": 4,
       "tags": [
         "letterpress",
         "logotype",
@@ -822361,6 +822605,13 @@
         "typographic ligature"
       ],
       "recommended_min_px": 56,
+      "catalogue_location": {
+        "source_index": 1,
+        "printed_page": 211,
+        "pdf_page": 3,
+        "source_label": "American Type Founders Company, p. 211, original th"
+      },
+      "source_location": "MacKellar, Smiths & Jordan, 1892, archive n44, printed page 42, Spencerian Script, 40 point, th",
       "advance_width": 659,
       "viewBox": "0 -940 659 1000",
       "aspect_ratio": 0.659,
@@ -822375,15 +822626,27 @@
       "sprite": "collection/american-type-founders-company-script-companion-logotypes-1896/web/icons.svg#american-type-founders-company-1896-p211-spencerian-ordinal-th",
       "css_class": "fr-icon fr-american-type-founders-company-1896-p211-spencerian-ordinal-th",
       "source": {
-        "title": "American Type Founders Company Collective Specimen Book (1896), Spencerian Script, p. 211",
-        "file": "reference/atf-collective-1896-p211.jpg",
-        "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-13-script-publicdomain.pdf#page=3",
-        "rights_url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-13-script-publicdomain.pdf",
-        "rights": "Historical United States publication in the public domain by age. Native JPEG retained.",
-        "sha256": "ee91f778eae7792d54e5b5dde2433112612ca3d92023a1066d75b0150240da8d",
-        "pdf_part": 13,
-        "pdf_page": 3,
-        "printed_page": 211
+        "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n44, printed page 42",
+        "url": "https://archive.org/details/specimensofprint00mackrich/page/n44/mode/1up",
+        "file": "reference/mackellar-1892-n0044-upright.png",
+        "rights": "United States publication of 1892. Public domain by age.",
+        "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+        "sha256": "52f44f254e405d86e68c5080f65fc28bff27bb67b70d030d896b529fdf9b0e2f",
+        "pixels": [
+          3336,
+          5010
+        ],
+        "pdf_page": null,
+        "archive_leaf": 44,
+        "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0044.jp2",
+        "printed_page": 42,
+        "camera_sha256": "a111290d2054b058a3df1216ed9f43f6f4e1bf7413c6c2bdc2ea82a91d4e347b",
+        "camera_pixels": [
+          5010,
+          3336
+        ],
+        "clockwise": 270,
+        "conversion": "Turn the original camera image clockwise by the signed angle in degrees, then retain the greyscale samples without scaling."
       }
     },
     {
@@ -822392,10 +822655,10 @@
       "codepoint": "E006",
       "glyph": "uniE006",
       "specimen_number": "& Co.",
-      "source_label": "American Type Founders Company Collective, p. 211, original & Co.",
-      "printed_page": 211,
-      "pdf_page": 3,
-      "source_index": 1,
+      "source_label": "Spencerian Script, 28 point, & Co.",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_index": 2,
       "tags": [
         "letterpress",
         "logotype",
@@ -822403,6 +822666,13 @@
         "typographic ligature"
       ],
       "recommended_min_px": 56,
+      "catalogue_location": {
+        "source_index": 1,
+        "printed_page": 211,
+        "pdf_page": 3,
+        "source_label": "American Type Founders Company, p. 211, original & Co."
+      },
+      "source_location": "MacKellar, Smiths & Jordan, 1892, archive n43, printed page 41, Spencerian Script, 28 point, & Co.",
       "advance_width": 717,
       "viewBox": "0 -940 717 1000",
       "aspect_ratio": 0.717,
@@ -822417,15 +822687,27 @@
       "sprite": "collection/american-type-founders-company-script-companion-logotypes-1896/web/icons.svg#american-type-founders-company-1896-p211-spencerian-and-co",
       "css_class": "fr-icon fr-american-type-founders-company-1896-p211-spencerian-and-co",
       "source": {
-        "title": "American Type Founders Company Collective Specimen Book (1896), Spencerian Script, p. 211",
-        "file": "reference/atf-collective-1896-p211.jpg",
-        "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-13-script-publicdomain.pdf#page=3",
-        "rights_url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-13-script-publicdomain.pdf",
-        "rights": "Historical United States publication in the public domain by age. Native JPEG retained.",
-        "sha256": "ee91f778eae7792d54e5b5dde2433112612ca3d92023a1066d75b0150240da8d",
-        "pdf_part": 13,
-        "pdf_page": 3,
-        "printed_page": 211
+        "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n43, printed page 41",
+        "url": "https://archive.org/details/specimensofprint00mackrich/page/n43/mode/1up",
+        "file": "reference/mackellar-1892-n0043-upright.png",
+        "rights": "United States publication of 1892. Public domain by age.",
+        "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+        "sha256": "1909de07dd2bce0839130cf5c55c26dc6d10471bd30cc89b8fd54a5d4feec8be",
+        "pixels": [
+          3336,
+          5010
+        ],
+        "pdf_page": null,
+        "archive_leaf": 43,
+        "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0043.jp2",
+        "printed_page": 41,
+        "camera_sha256": "3119865fa715c2027e6907360d8fde05d6f58c55d7adc0daef0628d7eee00770",
+        "camera_pixels": [
+          5010,
+          3336
+        ],
+        "clockwise": 90,
+        "conversion": "Turn the original camera image clockwise by the signed angle in degrees, then retain the greyscale samples without scaling."
       }
     },
     {
@@ -822434,10 +822716,10 @@
       "codepoint": "E007",
       "glyph": "uniE007",
       "specimen_number": "Th",
-      "source_label": "American Type Founders Company Collective, p. 211, original Th",
-      "printed_page": 211,
-      "pdf_page": 3,
-      "source_index": 1,
+      "source_label": "Spencerian Script, 40 point, Th",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_index": 4,
       "tags": [
         "letterpress",
         "logotype",
@@ -822445,6 +822727,13 @@
         "typographic ligature"
       ],
       "recommended_min_px": 56,
+      "catalogue_location": {
+        "source_index": 1,
+        "printed_page": 211,
+        "pdf_page": 3,
+        "source_label": "American Type Founders Company, p. 211, original Th"
+      },
+      "source_location": "MacKellar, Smiths & Jordan, 1892, archive n44, printed page 42, Spencerian Script, 40 point, Th",
       "advance_width": 971,
       "viewBox": "0 -940 971 1000",
       "aspect_ratio": 0.971,
@@ -822459,15 +822748,27 @@
       "sprite": "collection/american-type-founders-company-script-companion-logotypes-1896/web/icons.svg#american-type-founders-company-1896-p211-spencerian-th",
       "css_class": "fr-icon fr-american-type-founders-company-1896-p211-spencerian-th",
       "source": {
-        "title": "American Type Founders Company Collective Specimen Book (1896), Spencerian Script, p. 211",
-        "file": "reference/atf-collective-1896-p211.jpg",
-        "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-13-script-publicdomain.pdf#page=3",
-        "rights_url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-13-script-publicdomain.pdf",
-        "rights": "Historical United States publication in the public domain by age. Native JPEG retained.",
-        "sha256": "ee91f778eae7792d54e5b5dde2433112612ca3d92023a1066d75b0150240da8d",
-        "pdf_part": 13,
-        "pdf_page": 3,
-        "printed_page": 211
+        "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n44, printed page 42",
+        "url": "https://archive.org/details/specimensofprint00mackrich/page/n44/mode/1up",
+        "file": "reference/mackellar-1892-n0044-upright.png",
+        "rights": "United States publication of 1892. Public domain by age.",
+        "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+        "sha256": "52f44f254e405d86e68c5080f65fc28bff27bb67b70d030d896b529fdf9b0e2f",
+        "pixels": [
+          3336,
+          5010
+        ],
+        "pdf_page": null,
+        "archive_leaf": 44,
+        "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0044.jp2",
+        "printed_page": 42,
+        "camera_sha256": "a111290d2054b058a3df1216ed9f43f6f4e1bf7413c6c2bdc2ea82a91d4e347b",
+        "camera_pixels": [
+          5010,
+          3336
+        ],
+        "clockwise": 270,
+        "conversion": "Turn the original camera image clockwise by the signed angle in degrees, then retain the greyscale samples without scaling."
       }
     },
     {
@@ -822476,10 +822777,10 @@
       "codepoint": "E008",
       "glyph": "uniE008",
       "specimen_number": "Fl",
-      "source_label": "American Type Founders Company Collective, p. 211, original Fl",
-      "printed_page": 211,
-      "pdf_page": 3,
-      "source_index": 1,
+      "source_label": "Spencerian Script, 40 point, Fl",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_index": 4,
       "tags": [
         "letterpress",
         "logotype",
@@ -822487,6 +822788,13 @@
         "typographic ligature"
       ],
       "recommended_min_px": 56,
+      "catalogue_location": {
+        "source_index": 1,
+        "printed_page": 211,
+        "pdf_page": 3,
+        "source_label": "American Type Founders Company, p. 211, original Fl"
+      },
+      "source_location": "MacKellar, Smiths & Jordan, 1892, archive n44, printed page 42, Spencerian Script, 40 point, Fl",
       "advance_width": 963,
       "viewBox": "0 -940 963 1000",
       "aspect_ratio": 0.963,
@@ -822501,15 +822809,27 @@
       "sprite": "collection/american-type-founders-company-script-companion-logotypes-1896/web/icons.svg#american-type-founders-company-1896-p211-spencerian-fl",
       "css_class": "fr-icon fr-american-type-founders-company-1896-p211-spencerian-fl",
       "source": {
-        "title": "American Type Founders Company Collective Specimen Book (1896), Spencerian Script, p. 211",
-        "file": "reference/atf-collective-1896-p211.jpg",
-        "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-13-script-publicdomain.pdf#page=3",
-        "rights_url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-13-script-publicdomain.pdf",
-        "rights": "Historical United States publication in the public domain by age. Native JPEG retained.",
-        "sha256": "ee91f778eae7792d54e5b5dde2433112612ca3d92023a1066d75b0150240da8d",
-        "pdf_part": 13,
-        "pdf_page": 3,
-        "printed_page": 211
+        "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n44, printed page 42",
+        "url": "https://archive.org/details/specimensofprint00mackrich/page/n44/mode/1up",
+        "file": "reference/mackellar-1892-n0044-upright.png",
+        "rights": "United States publication of 1892. Public domain by age.",
+        "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+        "sha256": "52f44f254e405d86e68c5080f65fc28bff27bb67b70d030d896b529fdf9b0e2f",
+        "pixels": [
+          3336,
+          5010
+        ],
+        "pdf_page": null,
+        "archive_leaf": 44,
+        "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0044.jp2",
+        "printed_page": 42,
+        "camera_sha256": "a111290d2054b058a3df1216ed9f43f6f4e1bf7413c6c2bdc2ea82a91d4e347b",
+        "camera_pixels": [
+          5010,
+          3336
+        ],
+        "clockwise": 270,
+        "conversion": "Turn the original camera image clockwise by the signed angle in degrees, then retain the greyscale samples without scaling."
       }
     },
     {
@@ -822518,10 +822838,10 @@
       "codepoint": "E009",
       "glyph": "uniE009",
       "specimen_number": "Wh",
-      "source_label": "American Type Founders Company Collective, p. 211, original Wh",
-      "printed_page": 211,
-      "pdf_page": 3,
-      "source_index": 1,
+      "source_label": "Spencerian Script, 40 point, Wh",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_index": 4,
       "tags": [
         "letterpress",
         "logotype",
@@ -822529,6 +822849,13 @@
         "typographic ligature"
       ],
       "recommended_min_px": 56,
+      "catalogue_location": {
+        "source_index": 1,
+        "printed_page": 211,
+        "pdf_page": 3,
+        "source_label": "American Type Founders Company, p. 211, original Wh"
+      },
+      "source_location": "MacKellar, Smiths & Jordan, 1892, archive n44, printed page 42, Spencerian Script, 40 point, Wh",
       "advance_width": 951,
       "viewBox": "0 -940 951 1000",
       "aspect_ratio": 0.951,
@@ -822543,15 +822870,27 @@
       "sprite": "collection/american-type-founders-company-script-companion-logotypes-1896/web/icons.svg#american-type-founders-company-1896-p211-spencerian-wh",
       "css_class": "fr-icon fr-american-type-founders-company-1896-p211-spencerian-wh",
       "source": {
-        "title": "American Type Founders Company Collective Specimen Book (1896), Spencerian Script, p. 211",
-        "file": "reference/atf-collective-1896-p211.jpg",
-        "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-13-script-publicdomain.pdf#page=3",
-        "rights_url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-13-script-publicdomain.pdf",
-        "rights": "Historical United States publication in the public domain by age. Native JPEG retained.",
-        "sha256": "ee91f778eae7792d54e5b5dde2433112612ca3d92023a1066d75b0150240da8d",
-        "pdf_part": 13,
-        "pdf_page": 3,
-        "printed_page": 211
+        "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n44, printed page 42",
+        "url": "https://archive.org/details/specimensofprint00mackrich/page/n44/mode/1up",
+        "file": "reference/mackellar-1892-n0044-upright.png",
+        "rights": "United States publication of 1892. Public domain by age.",
+        "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+        "sha256": "52f44f254e405d86e68c5080f65fc28bff27bb67b70d030d896b529fdf9b0e2f",
+        "pixels": [
+          3336,
+          5010
+        ],
+        "pdf_page": null,
+        "archive_leaf": 44,
+        "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0044.jp2",
+        "printed_page": 42,
+        "camera_sha256": "a111290d2054b058a3df1216ed9f43f6f4e1bf7413c6c2bdc2ea82a91d4e347b",
+        "camera_pixels": [
+          5010,
+          3336
+        ],
+        "clockwise": 270,
+        "conversion": "Turn the original camera image clockwise by the signed angle in degrees, then retain the greyscale samples without scaling."
       }
     },
     {
@@ -1658883,11 +1659222,11 @@
     },
     {
       "id": "ryan-1894-p383-commercial-924",
-      "name": "Dr with superscript r and two descending dots",
+      "name": "Dr with raised r and two diagonal marks",
       "specimen_number": "924",
-      "printed_page": 383,
-      "pdf_page": 289,
-      "source_index": 0,
+      "printed_page": null,
+      "pdf_page": null,
+      "source_index": 1,
       "codepoint": "E00F",
       "glyph": "uniE00F",
       "tags": [
@@ -1658897,6 +1659236,13 @@
         "dr"
       ],
       "recommended_min_px": 64,
+      "catalogue_location": {
+        "source_index": 0,
+        "printed_page": 383,
+        "pdf_page": 289
+      },
+      "source_label": "Spencerian Script, 40 point, Dr.",
+      "source_location": "MacKellar, Smiths & Jordan, 1892, archive n44, printed page 42, Spencerian Script, 40 point, Dr.",
       "advance_width": 1660,
       "viewBox": "0 -1830 1660 2048",
       "aspect_ratio": 0.810546875,
@@ -1658912,21 +1659258,36 @@
       "sprite": "collection/ryan-commercial-logotypes-1894/web/icons.svg#ryan-1894-p383-commercial-924",
       "css_class": "fr-icon fr-ryan-1894-p383-commercial-924",
       "source": {
-        "title": "John Ryan Foundry, Latest and Standard Faces in Type, Printers’ Tools and Machinery (September 1894), printed p. 383, archive leaf 289",
-        "url": "https://archive.org/details/lateststandardfa00ryan/page/n289/mode/1up",
-        "file": "reference/ryan-p383.jp2",
-        "sha256": "7fc3780d5869bf7536a1d41672b2bc30f44401460bbe6e546b511dae4d70c7e3",
-        "rights": "United States publication of 1894, in the public domain by age. Library of Congress copy digitized for Internet Archive.",
-        "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+        "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n44, printed page 42",
+        "url": "https://archive.org/details/specimensofprint00mackrich/page/n44/mode/1up",
+        "file": "reference/mackellar-1892-n0044-upright.png",
+        "rights": "United States publication of 1892. Public domain by age.",
+        "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+        "sha256": "52f44f254e405d86e68c5080f65fc28bff27bb67b70d030d896b529fdf9b0e2f",
+        "pixels": [
+          3336,
+          5010
+        ],
+        "pdf_page": null,
+        "archive_leaf": 44,
+        "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0044.jp2",
+        "printed_page": 42,
+        "camera_sha256": "a111290d2054b058a3df1216ed9f43f6f4e1bf7413c6c2bdc2ea82a91d4e347b",
+        "camera_pixels": [
+          5010,
+          3336
+        ],
+        "clockwise": 270,
+        "conversion": "Turn the original camera image clockwise by the signed angle in degrees, then retain the greyscale samples without scaling."
       }
     },
     {
       "id": "ryan-1894-p383-commercial-925",
       "name": "Cr with a three-loop entrance and raised r",
       "specimen_number": "925",
-      "printed_page": 383,
-      "pdf_page": 289,
-      "source_index": 0,
+      "printed_page": null,
+      "pdf_page": null,
+      "source_index": 1,
       "codepoint": "E010",
       "glyph": "uniE010",
       "tags": [
@@ -1658936,6 +1659297,13 @@
         "cr"
       ],
       "recommended_min_px": 64,
+      "catalogue_location": {
+        "source_index": 0,
+        "printed_page": 383,
+        "pdf_page": 289
+      },
+      "source_label": "Spencerian Script, 40 point, Cr.",
+      "source_location": "MacKellar, Smiths & Jordan, 1892, archive n44, printed page 42, Spencerian Script, 40 point, Cr.",
       "advance_width": 1660,
       "viewBox": "0 -1830 1660 2048",
       "aspect_ratio": 0.810546875,
@@ -1658951,12 +1659319,27 @@
       "sprite": "collection/ryan-commercial-logotypes-1894/web/icons.svg#ryan-1894-p383-commercial-925",
       "css_class": "fr-icon fr-ryan-1894-p383-commercial-925",
       "source": {
-        "title": "John Ryan Foundry, Latest and Standard Faces in Type, Printers’ Tools and Machinery (September 1894), printed p. 383, archive leaf 289",
-        "url": "https://archive.org/details/lateststandardfa00ryan/page/n289/mode/1up",
-        "file": "reference/ryan-p383.jp2",
-        "sha256": "7fc3780d5869bf7536a1d41672b2bc30f44401460bbe6e546b511dae4d70c7e3",
-        "rights": "United States publication of 1894, in the public domain by age. Library of Congress copy digitized for Internet Archive.",
-        "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+        "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n44, printed page 42",
+        "url": "https://archive.org/details/specimensofprint00mackrich/page/n44/mode/1up",
+        "file": "reference/mackellar-1892-n0044-upright.png",
+        "rights": "United States publication of 1892. Public domain by age.",
+        "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+        "sha256": "52f44f254e405d86e68c5080f65fc28bff27bb67b70d030d896b529fdf9b0e2f",
+        "pixels": [
+          3336,
+          5010
+        ],
+        "pdf_page": null,
+        "archive_leaf": 44,
+        "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0044.jp2",
+        "printed_page": 42,
+        "camera_sha256": "a111290d2054b058a3df1216ed9f43f6f4e1bf7413c6c2bdc2ea82a91d4e347b",
+        "camera_pixels": [
+          5010,
+          3336
+        ],
+        "clockwise": 270,
+        "conversion": "Turn the original camera image clockwise by the signed angle in degrees, then retain the greyscale samples without scaling."
       }
     },
     {

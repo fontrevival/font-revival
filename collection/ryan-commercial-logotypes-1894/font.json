@@ -5,7 +5,7 @@
   "name": "Ryan Commercial Logotypes 1894",
   "style": "Regular",
   "year": 1894,
-  "version": "1.000",
+  "version": "1.001",
   "postscript_name": "RyanCommercialLogotypes1894-Regular",
   "designer": "Individual engravers unidentified",
   "foundry": "John Ryan Foundry, Baltimore",
@@ -14,7 +14,7 @@
   "sample_text": "                           ",
   "description": "Foundry-cut script date prefixes and ledger marks alongside ornamental conjunctions and abbreviations for card printing.",
   "observed": "The single native plate numbers each cast logotype and demonstrates how a separate fine rule fits a script initial. Existing Boston designs and size repetitions have linked records.",
-  "reconstructed": "Adaptive tracing preserves the fine hairlines, small terminal dots and original separate ornamental components.",
+  "reconstructed": "Adaptive tracing preserves the fine hairlines, small terminal dots and original separate ornamental components. For Nos. 924 and 925, a lighter impression in the 1892 Philadelphia book supplies the full hairline loops.",
   "sources": [
     {
       "title": "John Ryan Foundry, Latest and Standard Faces in Type, Printers’ Tools and Machinery (September 1894), printed p. 383, archive leaf 289",
@@ -23,6 +23,29 @@
       "sha256": "7fc3780d5869bf7536a1d41672b2bc30f44401460bbe6e546b511dae4d70c7e3",
       "rights": "United States publication of 1894, in the public domain by age. Library of Congress copy digitized for Internet Archive.",
       "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+    },
+    {
+      "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n44, printed page 42",
+      "url": "https://archive.org/details/specimensofprint00mackrich/page/n44/mode/1up",
+      "file": "reference/mackellar-1892-n0044-upright.png",
+      "rights": "United States publication of 1892. Public domain by age.",
+      "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+      "sha256": "52f44f254e405d86e68c5080f65fc28bff27bb67b70d030d896b529fdf9b0e2f",
+      "pixels": [
+        3336,
+        5010
+      ],
+      "pdf_page": null,
+      "archive_leaf": 44,
+      "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0044.jp2",
+      "printed_page": 42,
+      "camera_sha256": "a111290d2054b058a3df1216ed9f43f6f4e1bf7413c6c2bdc2ea82a91d4e347b",
+      "camera_pixels": [
+        5010,
+        3336
+      ],
+      "clockwise": 270,
+      "conversion": "Turn the original camera image clockwise by the signed angle in degrees, then retain the greyscale samples without scaling."
     }
   ],
   "icons": [
@@ -283,11 +306,11 @@
     },
     {
       "id": "ryan-1894-p383-commercial-924",
-      "name": "Dr with superscript r and two descending dots",
+      "name": "Dr with raised r and two diagonal marks",
       "specimen_number": "924",
-      "printed_page": 383,
-      "pdf_page": 289,
-      "source_index": 0,
+      "printed_page": null,
+      "pdf_page": null,
+      "source_index": 1,
       "codepoint": "E00F",
       "glyph": "uniE00F",
       "tags": [
@@ -296,15 +319,22 @@
         "script",
         "dr"
       ],
-      "recommended_min_px": 64
+      "recommended_min_px": 64,
+      "catalogue_location": {
+        "source_index": 0,
+        "printed_page": 383,
+        "pdf_page": 289
+      },
+      "source_label": "Spencerian Script, 40 point, Dr.",
+      "source_location": "MacKellar, Smiths & Jordan, 1892, archive n44, printed page 42, Spencerian Script, 40 point, Dr."
     },
     {
       "id": "ryan-1894-p383-commercial-925",
       "name": "Cr with a three-loop entrance and raised r",
       "specimen_number": "925",
-      "printed_page": 383,
-      "pdf_page": 289,
-      "source_index": 0,
+      "printed_page": null,
+      "pdf_page": null,
+      "source_index": 1,
       "codepoint": "E010",
       "glyph": "uniE010",
       "tags": [
@@ -313,7 +343,14 @@
         "script",
         "cr"
       ],
-      "recommended_min_px": 64
+      "recommended_min_px": 64,
+      "catalogue_location": {
+        "source_index": 0,
+        "printed_page": 383,
+        "pdf_page": 289
+      },
+      "source_label": "Spencerian Script, 40 point, Cr.",
+      "source_location": "MacKellar, Smiths & Jordan, 1892, archive n44, printed page 42, Spencerian Script, 40 point, Cr."
     },
     {
       "id": "ryan-1894-p383-commercial-926",
