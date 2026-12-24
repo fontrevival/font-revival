@@ -2728,10 +2728,10 @@
       "id": "centennial-ornamented-capitals-1876",
       "name": "Centennial Ornamented Capitals 1876",
       "style": "Regular",
-      "version": "1.000",
+      "version": "1.001",
       "postscript_name": "CentennialOrnamentedCapitals1876-Regular",
       "year": 1876,
-      "designer": "Ornament engraver unidentified in the specimen",
+      "designer": "Peter A. Jordan (script). Ornament engraver unidentified.",
       "foundry": "MacKellar, Smiths & Jordan, Philadelphia",
       "description": "Sloping script capitals within individually engraved panels of hatchwork, curled leaves and scrolls.",
       "license": "MIT OR OFL-1.1",
@@ -2740,8 +2740,8 @@
       "character_style": "capitals-only",
       "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZ",
       "character_set_notes": "All twenty-six ornamented capitals in the separately printed display alphabet.",
-      "observed": "The complete ornamented A–Z is printed in the English Centennial Script form on p. 64 of both editions. The foundry’s illustrated announcement is dated 1876.",
-      "reconstructed": "Digital spacing, row alignment and photograph background normalization.",
+      "observed": "The full alphabet on page 64 of the Eleventh Book. The 1876 Handy Book and the 1892 Compact Book supply larger examples and individual ornamental initials set in words. The ordinary script occurs on Peter A. Jordan’s 1875 patent plate.",
+      "reconstructed": "The scrolls, hatching and relief around the pen strokes are redrawn. Local curvature, terminals and hatch spacing are inferred across weak, broken or filled areas. Letter spacing, the space and row alignment are digital.",
       "sources": [
         {
           "title": "MacKellar, Smiths & Jordan, Eleventh Book, Centennial Script, printed p. 64 (Library of Congress, original 1878 edition)",
@@ -2772,7 +2772,7 @@
           ]
         },
         {
-          "title": "American Type Founders Collective Specimen, Centennial Script Series, printed p. 237",
+          "title": "American Type Founders Company, Collective Specimen, Centennial Script Series, printed p. 237",
           "file": "reference/atf-collective-1896-p237.jpg",
           "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-13-script-publicdomain.pdf#page=27",
           "rights_url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-13-script-publicdomain.pdf",
@@ -2785,21 +2785,188 @@
             5080,
             7007
           ]
+        },
+        {
+          "title": "The Printers’ Handy Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1876, archive n45, printed page 39",
+          "url": "https://archive.org/details/printershandyboo00mack/page/n45/mode/1up",
+          "rights_url": "https://archive.org/details/printershandyboo00mack",
+          "rights": "United States publication of 1876. Public domain by age.",
+          "archive_leaf": 45,
+          "printed_page": 39,
+          "archive_member": "printershandyboo00mack_jp2/printershandyboo00mack_0045.jp2",
+          "pdf_page": null,
+          "file": "reference/mackellar-1876-n0045.jp2",
+          "sha256": "2cd08e6383886e2fd1f2806b4f18748076a81293151f9258d45c13524650e89d",
+          "pixels": [
+            2696,
+            3686
+          ]
+        },
+        {
+          "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n54, printed page 50b",
+          "url": "https://archive.org/details/specimensofprint00mackrich/page/n54/mode/1up",
+          "file": "reference/mackellar-1892-n0054.jp2",
+          "rights": "United States publication of 1892. Public domain by age.",
+          "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+          "sha256": "4dbf9f4edd3eb344423e447932d946e8ebfdf05ad38451210b4072222707bfee",
+          "pixels": [
+            2658,
+            4322
+          ],
+          "pdf_page": null,
+          "archive_leaf": 54,
+          "archive_member": "specimensofprint00mackrich_jp2/specimensofprint00mackrich_0054.jp2",
+          "printed_folio": "50b"
+        },
+        {
+          "title": "Peter A. Jordan, Design for a Font of Printing-Type, United States design patent 8,420, June 22, 1875",
+          "file": "reference/jordan-1875-D008420.pdf",
+          "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D008420",
+          "sha256": "0b07642daf4ba514488e9923eefcb7bf0cfa896fbf41f4cf4edf62ce4d6e2487",
+          "rights": "United States design patent published in 1875. Public domain by age.",
+          "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D008420"
         }
       ],
       "revival": {
         "author": "Harold Lehmann",
         "tools": [
-          "Potrace 1.16",
+          "fontTools",
+          "skia-pathops",
           "Pillow",
-          "NumPy",
-          "SciPy",
-          "fontTools"
+          "NumPy"
         ],
-        "notes": "The first edition preserves the full exact alphabet. Higher-resolution later impressions supply sixteen repeatedly witnessed original decorative capitals."
+        "notes": "The sources and alignment measurements in source/tracing.json locate the individual initials. See source/METHOD.md for the panels and the comparison impressions."
       },
+      "preserve_truetype_origins": true,
       "characters": 27,
       "glyphs": 28
+    },
+    {
+      "schema_version": 1,
+      "id": "centennial-script-1876",
+      "name": "Centennial Script 1876",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "CentennialScript1876-Regular",
+      "year": 1876,
+      "designer": "Peter A. Jordan",
+      "foundry": "MacKellar, Smiths & Jordan, Philadelphia",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "character_style": "mixed-case",
+      "sample_text": "Art Preservative of all the Arts",
+      "preserve_truetype_origins": true,
+      "description": "Peter A. Jordan’s sloping pen script with high hairline joins, pointed bowls and descending figures. Three looped full stops and a flourished comma can close a line.",
+      "observed": "The five specimen books supply 42 ordinary letters, all ten figures and six punctuation marks or signs. Jordan’s patent shows both alphabets, the figures, the dollar sign and the pound sign. The 1876 Handy Book prints the four flourished endings.",
+      "reconstructed": "Fine breaks in the impressions are bridged. For F J N Q R X Y Z j z the ordinary forms follow the patent. Compare the engraved initials for the course of the capital hairlines. The meeting points of adjoining letters, stroke weights across sizes and spacing are fitted for digital use.",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,:!&$£—",
+      "character_set_notes": "A–Z, a–z, 0–9, period, comma, colon, exclamation mark, ampersand, dollar and pound signs and em dash. Stylistic sets ss01 to ss03 select the three flourished stops. Use ss04 for the sweeping comma or swsh for the first stop and the comma together.",
+      "sources": [
+        {
+          "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n54, printed page 50b",
+          "url": "https://archive.org/details/specimensofprint00mackrich/page/n54/mode/1up",
+          "file": "reference/mackellar-1892-n0054.jp2",
+          "rights": "United States publication of 1892. Public domain by age.",
+          "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+          "sha256": "4dbf9f4edd3eb344423e447932d946e8ebfdf05ad38451210b4072222707bfee",
+          "pixels": [
+            2658,
+            4322
+          ],
+          "pdf_page": null,
+          "archive_leaf": 54,
+          "archive_member": "specimensofprint00mackrich_jp2/specimensofprint00mackrich_0054.jp2",
+          "printed_folio": "50b"
+        },
+        {
+          "title": "Eleventh Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1885, archive n103, printed page 64",
+          "url": "https://archive.org/details/cu31924032183760/page/n103/mode/1up",
+          "rights_url": "https://archive.org/details/cu31924032183760",
+          "rights": "United States publication of 1885. Public domain by age.",
+          "archive_leaf": 103,
+          "printed_page": 64,
+          "archive_member": "cu31924032183760_jp2/cu31924032183760_0103.jp2",
+          "pdf_page": null,
+          "file": "reference/mackellar-1885-n0103.jp2",
+          "sha256": "0a94bd8dd7e72740f2f2f6e6fcee8187a7eb8d8c621e321a7288836972102c84",
+          "pixels": [
+            2780,
+            3802
+          ]
+        },
+        {
+          "title": "The Printers’ Handy Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1876, archive n45, printed page 39",
+          "url": "https://archive.org/details/printershandyboo00mack/page/n45/mode/1up",
+          "rights_url": "https://archive.org/details/printershandyboo00mack",
+          "rights": "United States publication of 1876. Public domain by age.",
+          "archive_leaf": 45,
+          "printed_page": 39,
+          "archive_member": "printershandyboo00mack_jp2/printershandyboo00mack_0045.jp2",
+          "pdf_page": null,
+          "file": "reference/mackellar-1876-n0045.jp2",
+          "sha256": "2cd08e6383886e2fd1f2806b4f18748076a81293151f9258d45c13524650e89d",
+          "pixels": [
+            2696,
+            3686
+          ]
+        },
+        {
+          "title": "Eleventh Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1878, archive n71, printed page 64",
+          "url": "https://archive.org/details/eleventhbookofsp00mack/page/n71/mode/1up",
+          "rights_url": "https://archive.org/details/eleventhbookofsp00mack",
+          "rights": "United States publication of 1878. Public domain by age.",
+          "archive_leaf": 71,
+          "printed_page": 64,
+          "archive_member": "eleventhbookofsp00mack_jp2/eleventhbookofsp00mack_0071.jp2",
+          "pdf_page": null,
+          "file": "reference/mackellar-1878-n0071.jp2",
+          "sha256": "f147b5d7c5beff7505f1bae3718458c5ecf5c511d6529d3e524a6210c37fcbda",
+          "pixels": [
+            3088,
+            4232
+          ]
+        },
+        {
+          "title": "American Type Founders Company, Specimens of Type, 1896, part 13, printed page 237, PDF page 27",
+          "file": "reference/american-type-founders-company-1896-p237.jpg",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-13-script-publicdomain.pdf#page=27",
+          "rights": "United States public domain printing of 1896. The reference is a photograph of an original specimen page in the Garland facsimile.",
+          "rights_url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-13-script-publicdomain.pdf",
+          "printed_page": 237,
+          "pdf_part": 13,
+          "pdf_page": 27,
+          "pdf_sha256": "817cf43c473108735d5ee827a4506bfe526d726a155c95f51778cec638de971c",
+          "sha256": "8131cf326b728de2cb6d3b38acce23820c4d45b7e93d92242a3e6fe3958792b2",
+          "pixels": [
+            5080,
+            7007
+          ]
+        },
+        {
+          "title": "Peter A. Jordan, Design for a Font of Printing-Type, United States design patent 8,420, June 22, 1875",
+          "file": "reference/jordan-1875-D008420.pdf",
+          "selected_plate": "reference/jordan-1875-D008420-000.png",
+          "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D008420",
+          "sha256": "0b07642daf4ba514488e9923eefcb7bf0cfa896fbf41f4cf4edf62ce4d6e2487",
+          "rights": "United States design patent published in 1875. Public domain by age.",
+          "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D008420",
+          "selected_plate_sha256": "f733ce6e2ae319ae7c56d721ca9f3514b515b5e90fb358ff1c7d582112b38a01",
+          "pixels": [
+            2320,
+            3408
+          ]
+        }
+      ],
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "fontTools",
+          "skia-pathops 0.9.0"
+        ],
+        "notes": "One scalable face from the ordinary Centennial Script sorts. The separately engraved display initials appear in Centennial Ornamented Capitals 1876."
+      },
+      "characters": 71,
+      "glyphs": 76
     },
     {
       "schema_version": 1,

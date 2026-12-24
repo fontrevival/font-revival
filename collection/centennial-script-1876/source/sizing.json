@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "notes": "Cap height 1200 and short stems 618. The script descenders come below the writing line by a quarter of the cap height. The ornamental stops may take nearly half that height below the line.",
+  "rules": [
+    {
+      "characters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "notes": "The cap line in Art Preservative and the other full capitals. The top of M in Magniloquent falls just short of it.",
+      "y_max": [
+        1130,
+        1220
+      ]
+    },
+    {
+      "characters": "JY",
+      "notes": "The patent shows extended returns under these two capitals.",
+      "y_min": [
+        -315,
+        -285
+      ]
+    },
+    {
+      "characters": "acemnouvwxzqry",
+      "notes": "Top of the short stems and pointed bowls in Preservative, Caxton and Unknown.",
+      "y_max": [
+        594,
+        645
+      ]
+    },
+    {
+      "characters": "bdfhijklp",
+      "notes": "The ascenders and comma-shaped dots in Library, given, Uproariousness, the and all.",
+      "y_max": [
+        957,
+        995
+      ]
+    },
+    {
+      "characters": "st",
+      "notes": "The cross stroke on t and pointed entry of s rise past the body.",
+      "y_max": [
+        901,
+        952
+      ]
+    },
+    {
+      "characters": "g",
+      "notes": "Hook above the bowl in given.",
+      "y_max": [
+        858,
+        900
+      ]
+    },
+    {
+      "characters": "fgjpqy",
+      "notes": "Lower loops and extended stems in of, Library and Magniloquent Uproariousness and the j in the patent.",
+      "y_min": [
+        -330,
+        -271
+      ]
+    },
+    {
+      "characters": "0123456789",
+      "notes": "The Great Primer figures stand on equal bodies.",
+      "advance_width": [
+        780,
+        780
+      ]
+    },
+    {
+      "characters": "01234579",
+      "notes": "Short figures on printed page 50b. The strokes of 4, 7 and 9 extend below the line.",
+      "y_max": [
+        863,
+        910
+      ]
+    },
+    {
+      "characters": "68",
+      "notes": "These figures have long upper curves.",
+      "y_max": [
+        1070,
+        1136
+      ]
+    },
+    {
+      "characters": "49",
+      "notes": "Descending strokes in the Great Primer figure row.",
+      "y_min": [
+        -320,
+        -290
+      ]
+    },
+    {
+      "characters": "7",
+      "notes": "Shorter descent than 4 and 9, visible below the cross stroke.",
+      "y_min": [
+        -117,
+        -88
+      ]
+    },
+    {
+      "characters": ".,",
+      "notes": "Marks following March and 1876 in the Handy Book.",
+      "y_max": [
+        117,
+        158
+      ]
+    }
+  ]
+}
