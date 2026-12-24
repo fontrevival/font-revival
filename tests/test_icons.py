@@ -718,6 +718,23 @@ class IconWorkflowTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'null printed_page'):
             revival.validate_icon_metadata(self.family, m)
 
+    def test_repeated_impression_can_predate_the_catalogue_reference(self):
+        m = revival.metadata(self.family)
+        icon = m['icons'][0]
+        ref = icon['source_index']
+        m['sources'][ref]['title'] = 'Collective specimen, 1896'
+        m['sources'].append(m['sources'][ref] | {'title': 'Philadelphia specimen, 1892'})
+        icon.update(catalogue_location={k: icon[k] for k in ('source_index', 'pdf_page', 'printed_page')},
+                    source_index=len(m['sources']) - 1, printed_page=None, pdf_page=None,
+                    source_location='Philadelphia, 1892, Mrs.', source_label='Mrs.')
+        with TTFont(self.family / 'fonts' / (m['postscript_name'] + '.otf')) as font:
+            record = revival.icon_records(m, font)[0]
+        page = revival.icon_detail(m, record, [])
+        self.assertIn('<p>Philadelphia, 1892, Mrs.</p>', page)
+        self.assertIn('Catalogue reference · ', page)
+        self.assertIn('Collective specimen, 1896</a>', page)
+        self.assertNotIn('Earlier catalogue', page)
+
     def test_web_bundle_resolves_copyable_html_and_stylesheet_assets(self):
         archive = self.family / "downloads/boston-cuts-1889-web.zip"
         extracted = self.root / "downloaded"

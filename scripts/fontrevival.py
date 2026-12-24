@@ -2020,17 +2020,20 @@ def icon_detail(m, r, sections, foundry=None):
     source_label = r.get('source_label', source['title'])
     source_page = ''
     if r['pdf_page'] is None:
-        if r['source_location'].rstrip('.') != source_label.rstrip('.'):
-            source_page = f'  <p>{html.escape(r["source_location"])}.</p>\n'
+        location = r['source_location'].rstrip()
+        if location.rstrip('.') != source_label.rstrip('.'):
+            if not location.endswith(('.', '?', '!', '…')):
+                location += '.'
+            source_page = f'  <p>{html.escape(location)}</p>\n'
     elif r['printed_page'] is None:
         folio = icon_folio(m, r)
         caption = f'printed p. {folio}' if folio is not None else 'unnumbered leaf'
         source_page = f'  <p>Specimen PDF page {r["pdf_page"]} ({caption}).</p>\n'
     source_page += (f'  <p class="source-citation"><a href="{html.escape(source["url"], quote=True)}">'
                     f'{html.escape(source_label)}</a></p>\n')
-    if earlier := r.get('catalogue_location'):
-        witness = m['sources'][earlier['source_index']]
-        source_page += (f'  <p class="source-citation">Earlier catalogue impression · '
+    if catalogue := r.get('catalogue_location'):
+        witness = m['sources'][catalogue['source_index']]
+        source_page += (f'  <p class="source-citation">Catalogue reference · '
                         f'<a href="{html.escape(witness["url"], quote=True)}">'
                         f'{html.escape(witness["title"])}</a></p>\n')
     bundle_links = f'<a download href="{base}/downloads/{m["id"]}-web.zip">Download web bundle (ZIP)</a>'
