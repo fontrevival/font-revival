@@ -1,5 +1,9 @@
 # Changes
 
+## 1.019
+
+- Restore the shaded bead of No. 72 and complete the two arms of No. 58 on Boston page 270.
+
 ## 1.018
 
 - Align the fine rules in Combination, Santa Claus and Grimaldi ornaments. Separate the ten free dots and restore the short upturn and one, two and four waves of the fine border.

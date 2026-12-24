@@ -4,7 +4,7 @@
   "kind": "icons",
   "name": "Boston Ornaments 1889",
   "style": "Regular",
-  "version": "1.018",
+  "version": "1.019",
   "postscript_name": "BostonOrnaments1889-Regular",
   "year": 1889,
   "designer": "Individual designers and engravers unidentified",
@@ -14,7 +14,7 @@
   "copyright": "Copyright (c) 2026 Harold Lehmann",
   "sample_text": "",
   "observed": "Individually catalogued historical impressions from the 1889 Boston specimen; see each icon and source/inventory.json for subjects, pages, specimen numbers, crop evidence and review status.",
-  "reconstructed": "No new pictorial content. Thresholding, documented crop cleanup, cubic curve fitting and font-unit rounding interpret the scanned impressions. Names, search tags, Private Use assignments, scale and bearings are new project work. Paper, catalogue numbers and prices are excluded. Multi-tone companions separate observed ink strengths into three disjoint vector regions at default opacities 1, 0.55 and 0.25; these are modern interpretations, not evidence of separately printed inks. The monochrome fastener outlines use fitted circles and straight edges. Their fine gaps are approximate. The right corner of No. 78 reflects the stronger MacKellar impression of the left corner. The two Boston prints establish the orientation of each piece. Use both Boston impressions for the small flowers, coils, loops, striped leaves and crossed rules on pages 269 and 270. Single-ink outlines follow the original margins and turns. Very small hatching and the weights of hairlines are approximate. For four corner pairs on pages 269 and 270 the larger Chicago electrotypes clarify fine leaf openings and terminals. Retain the Boston arrangement of the dotted stems on No. 106. The original impressions supply all three tone layers. For the plain and dotted rules, level strokes of averaged weight replace broken edges. The little wave pieces follow a common pitch. The widths of faint strokes, small dots and the end of the quarter turn are approximate.",
+  "reconstructed": "No new pictorial content. Thresholding, documented crop cleanup, cubic curve fitting and font-unit rounding interpret the scanned impressions. Names, search tags, Private Use assignments, scale and bearings are new project work. Paper, catalogue numbers and prices are excluded. Multi-tone companions separate observed ink strengths into three disjoint vector regions at default opacities 1, 0.55 and 0.25; these are modern interpretations, not evidence of separately printed inks. The monochrome fastener outlines use fitted circles and straight edges. Their fine gaps are approximate. The right corner of No. 78 reflects the stronger MacKellar impression of the left corner. The two Boston prints establish the orientation of each piece. Use both Boston impressions for the small flowers, coils, loops, striped leaves and crossed rules on pages 269 and 270. Single-ink outlines follow the original margins and turns. Very small hatching and the weights of hairlines are approximate. For four corner pairs on pages 269 and 270 the larger Chicago electrotypes clarify fine leaf openings and terminals. Retain the Boston arrangement of the dotted stems on No. 106. The original impressions supply all three tone layers. For the plain and dotted rules, level strokes of averaged weight replace broken edges. The little wave pieces follow a common pitch. The widths of faint strokes, small dots and the end of the quarter turn are approximate. The two dashes on Boston page 270 numbered 58 and 72 use measured curves from the 1892 MacKellar specimen. The three tone layers indicate areas of strong, medium and faint ink.",
   "sources": [
     {
       "title": "Specimen book from the Boston type foundry (1889), printed p. 258; PDF page 266, Internet Archive leaf 266",
@@ -22285,8 +22285,8 @@
       "id": "boston-1889-p270-dash-72",
       "name": "Beaded floral dash",
       "specimen_number": "dash-72",
-      "printed_page": 270,
-      "pdf_page": 278,
+      "printed_page": null,
+      "pdf_page": null,
       "tags": [
         "dash",
         "divider",
@@ -22296,7 +22296,7 @@
       ],
       "codepoint": "E258",
       "glyph": "uniE258",
-      "source_index": 7,
+      "source_index": 22,
       "recommended_min_px": 64,
       "multitone_layers": [
         {
@@ -22314,7 +22314,14 @@
           "role": "tertiary",
           "opacity": 0.25
         }
-      ]
+      ],
+      "catalogue_location": {
+        "source_index": 7,
+        "printed_page": 270,
+        "pdf_page": 278
+      },
+      "source_label": "MacKellar Ornamental Dash No. 13",
+      "source_location": "MacKellar, Smiths & Jordan, 1892, archive n23, printed page 21, MacKellar Ornamental Dash No. 13"
     },
     {
       "id": "boston-1889-p270-dash-73",
@@ -22635,7 +22642,7 @@
         "source_location": null
       },
       "source_label": "MacKellar Ornamental Dash No. 17",
-      "source_location": "1892 edition, p. 21, Internet Archive leaf n23"
+      "source_location": "MacKellar, Smiths & Jordan, 1892, archive n23, printed page 21, MacKellar Ornamental Dash No. 17"
     },
     {
       "id": "boston-1889-p270-dash-80",

@@ -203,3 +203,33 @@ The observations in rule-measures.json identify the boxes,
 comparisons and placement of each path. The outlines in glyphs/
 are rounded to whole font units for the single ink impression.
 The density layers keep the original surface of the print.
+
+## MacKellar impressions of 1892
+
+Restore the shaded bead of No. 72 and complete the two arms of No. 58 on Boston page 270. Compare MacKellar ornamental dashes Nos. 13 and 17 on page 21. These are larger impressions of the Boston designs.
+
+The comparison inventory in `mackellar-1892-comparisons.json` pairs the original citation and tracing settings with the selected Philadelphia impression. Native coordinates start at the upper left of each reference image. Fit each drawing proportionally within its previous frame and keep its advance.
+
+### Beads and diamonds
+
+Read the 1892 dashes on page 21 after a clockwise quarter turn.
+The comparison gives the original locator, the left and right shifts
+in reading order and a crop with six pixels of extra margin on both
+ends. At each sampled column take the ninetieth percentile along the
+column as paper, smooth those paper values horizontally with a Gaussian
+of radius 12 pixels, then mark ink at least 60 grey levels darker.
+The upper endpoint of a recorded interval is exclusive.
+
+Place the origin at the measured centre of each dash. The two pairs
+of rings in No. 13 have unequal weights, with their heavier sides
+toward the centre. The four curved stems end separately above and
+below the crescent. Check the open space between the crescent and
+the outer rim against the smaller Boston printing. In No. 17 take
+the centres of the two rings for the axis. Use the complete right
+terminal beyond the earlier registration and keep the lower edges
+of the diamonds lighter than their upper sides.
+
+The measured contours in glyphs/ supersede both threshold studies
+and the earlier crop of No. 17 in mackellar-brass-dash-impressions.json.
+The three tone bands interpret the ink on the arms, rings and other
+details within the same contours. They do not imply multiple inks.

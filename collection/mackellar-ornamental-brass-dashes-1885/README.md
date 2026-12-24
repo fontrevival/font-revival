@@ -4,7 +4,7 @@ Engraved ornamental dashes with shaded beads, interlaced loops, undulating rules
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**33 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**33 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/MacKellarOrnamentalBrassDashes1885-Regular.otf) · [TTF](fonts/MacKellarOrnamentalBrassDashes1885-Regular.ttf) · [WOFF2](web/MacKellarOrnamentalBrassDashes1885-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -102,7 +102,7 @@ The fonts and editable font source data are available under your choice of the [
 
 **Observed:** The 1878 and 1885 settings carry forty-five numbered dashes around a diamond of graded brass braces. The 1892 plate repeats thirty-two of those numbers.
 
-**Interpreted or new:** The selected complete impressions are rotated to read horizontally and squared to the original terminal axis. Local paper and ink levels preserve fine curls and counters.
+**Interpreted or new:** The selected complete impressions are rotated to read horizontally and squared to the original terminal axis. Local paper and ink levels preserve fine curls and counters. The fitted outlines restore continuous strokes and open counters, using repeated curves for indistinct shading. In No. 16 the clearer right spear determines the spacing of the left hatching.
 
 - [MacKellar, Smiths & Jordan, 1878, Brass Braces and Ornamental Dashes, p. 34](https://archive.org/details/eleventhbookofsp00mack/page/n33/mode/1up) — Original United States printing, public domain by age. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
 - [MacKellar, Smiths & Jordan, 1885, Brass Braces and Ornamental Dashes, p. 34](https://archive.org/details/cu31924032183760/page/n39/mode/1up) — Original United States printing, public domain by age. [Rights basis](https://archive.org/details/cu31924032183760).

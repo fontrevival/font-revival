@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "id": "mackellar-title-rule-and-monogram-1892",
+  "kind": "icons",
+  "name": "MacKellar Title Rule and Monogram 1892",
+  "style": "Regular",
+  "version": "1.000",
+  "year": 1892,
+  "postscript_name": "MacKellarTitleRuleandMonogram1892-Regular",
+  "foundry": "MacKellar, Smiths & Jordan",
+  "designer": "Historical engravers uncredited",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "description": "A hooked underline from the title page and the interlaced foundry initials with a dated patent ribbon.",
+  "observed": "The underline sits beneath Specimens. The initials and folded ribbon appear above the brass corners. Other pages carry the same device with different inscriptions.",
+  "reconstructed": "The long underline is levelled and its curves fitted from the title. The monogram follows the page 15 impression with small isolated specks removed.",
+  "sources": [
+    {
+      "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n7",
+      "url": "https://archive.org/details/specimensofprint00mackrich/page/n7/mode/1up",
+      "file": "reference/mackellar-1892-n0007.jp2",
+      "rights": "United States publication of 1892. Public domain by age.",
+      "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+      "sha256": "73c54ec5bf7aa0af9b91d9260f8febf1e15ce437ece11837bbce9ffe02eacb23",
+      "pixels": [
+        2814,
+        4250
+      ],
+      "pdf_page": null,
+      "archive_leaf": 7,
+      "archive_member": "specimensofprint00mackrich_jp2/specimensofprint00mackrich_0007.jp2"
+    },
+    {
+      "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n17, printed page 15",
+      "url": "https://archive.org/details/specimensofprint00mackrich/page/n17/mode/1up",
+      "file": "reference/mackellar-1892-n0017.jp2",
+      "rights": "United States publication of 1892. Public domain by age.",
+      "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+      "sha256": "ca3a511796c7b62e4e549737b316be8307bad8b06e6861d44c2bb74f70288ec4",
+      "pixels": [
+        2658,
+        4322
+      ],
+      "pdf_page": null,
+      "archive_leaf": 17,
+      "archive_member": "specimensofprint00mackrich_jp2/specimensofprint00mackrich_0017.jp2",
+      "printed_page": 15
+    }
+  ],
+  "icons": [
+    {
+      "id": "mackellar-1892-title-underline",
+      "name": "Underline with a short hook and a large rising spiral",
+      "specimen_number": "Specimens",
+      "source_label": "Specimens",
+      "tags": [
+        "title",
+        "rule",
+        "hooked end",
+        "spiral",
+        "underline"
+      ],
+      "codepoint": "E000",
+      "glyph": "uniE000",
+      "source_index": 0,
+      "printed_page": null,
+      "pdf_page": null,
+      "recommended_min_px": 103,
+      "source_location": "1892, archive n7"
+    },
+    {
+      "id": "mackellar-1892-p15-patent",
+      "name": "MacKellar, Smiths & Jordan monogram with patent ribbon",
+      "specimen_number": "Brass Slotted Corners",
+      "source_label": "Brass Slotted Corners",
+      "tags": [
+        "interlaced initials",
+        "ribbon",
+        "patent",
+        "lettering",
+        "foundry"
+      ],
+      "codepoint": "E001",
+      "glyph": "uniE001",
+      "source_index": 1,
+      "printed_page": null,
+      "pdf_page": null,
+      "recommended_min_px": 212,
+      "source_location": "1892, archive n17, printed page 15"
+    }
+  ],
+  "sample_text": " ",
+  "font_export_glyphs": "encoded",
+  "cff_charstring_chunk_bytes": 48000,
+  "compact_svg_paths": true,
+  "sprite_max_bytes": 8000000,
+  "web_bundle_max_bytes": 95000000,
+  "proof_source_image": {
+    "max_pixels": 800,
+    "jpeg_quality": 91
+  },
+  "proof_tone_image": {
+    "max_pixels": 490,
+    "jpeg_quality": 91
+  },
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "Potrace 1.16",
+      "FontTools",
+      "Pillow"
+    ],
+    "notes": "The inventory follows the archive image numbers of the University of California copy. Coordinates start at the upper left of each reference image. The preface dates this issue to June 1892."
+  },
+  "proof_specimen_labels": true
+}

@@ -4,14 +4,14 @@
   "id": "mackellar-metal-and-quotation-furniture-1885",
   "name": "MacKellar Metal and Quotation Furniture 1885",
   "style": "Regular",
-  "version": "1.000",
+  "version": "1.001",
   "year": 1885,
   "postscript_name": "MacKellarMetalQuotationFurniture1885-Regular",
   "foundry": "MacKellar, Smiths & Jordan",
   "designer": "Historical engravers uncredited",
   "description": "Engravings of metal furniture used to hold letterpress formes, with stock sizes from the Philadelphia foundry’s 1885 specimen.",
-  "observed": "The Standard Metal Furniture plate shows the shapes of the ribs, openings, bevels and cast size marks. The quotation furniture plate shows the top cavities and side hatching of each block.",
-  "reconstructed": "The traces isolate each complete engraving from its caption. The original extent, proportions and engraved shadows follow the measured native impression.",
+  "observed": "The Standard Metal Furniture plate shows the shapes of the ribs, openings, bevels and cast size marks. The quotation furniture plate shows the top cavities and side hatching of each block. The 1892 Philadelphia printing shows the blocks of 3 × 12 and 3 × 16 pica ems as 36 × 144 and 36 × 192 points.",
+  "reconstructed": "The traces isolate each complete engraving from its caption. The original extent, proportions and engraved shadows follow the measured native impression. The side walls and upper openings of those two blocks use straightened hatch lines and aligned edges fitted to the larger impressions.",
   "copyright": "Copyright (c) 2026 Harold Lehmann",
   "license": "MIT OR OFL-1.1",
   "sample_text": "                  ",
@@ -43,6 +43,21 @@
         2780,
         3802
       ]
+    },
+    {
+      "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n14",
+      "url": "https://archive.org/details/specimensofprint00mackrich/page/n14/mode/1up",
+      "file": "reference/mackellar-1892-n0014.jp2",
+      "rights": "United States publication of 1892. Public domain by age.",
+      "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+      "sha256": "b42d68a3833b528fae5b1922f0203224e853ed057adba4a3514fdb998a117deb",
+      "pixels": [
+        2658,
+        4322
+      ],
+      "pdf_page": null,
+      "archive_leaf": 14,
+      "archive_member": "specimensofprint00mackrich_jp2/specimensofprint00mackrich_0014.jp2"
     }
   ],
   "icons": [
@@ -530,11 +545,11 @@
     {
       "id": "mackellar-1885-quotation-furniture-3x12",
       "name": "Quotation furniture block, 3 × 12 pica ems",
-      "source_index": 1,
+      "source_index": 2,
       "codepoint": "E00D",
       "glyph": "uniE00D",
-      "source_location": "Archive n23, stock labelled 3 × 12",
-      "source_label": "Eleventh Book of Specimens, 1885, 3 × 12",
+      "source_location": "MacKellar, Smiths & Jordan, 1892, archive n14, Labor-Saving Quotation Furniture, 36 × 144 points",
+      "source_label": "Labor-Saving Quotation Furniture, 36 × 144 points",
       "printed_page": null,
       "pdf_page": null,
       "specimen_number": "3 × 12",
@@ -562,16 +577,23 @@
           "role": "tertiary",
           "opacity": 0.25
         }
-      ]
+      ],
+      "catalogue_location": {
+        "source_index": 1,
+        "printed_page": null,
+        "pdf_page": null,
+        "source_label": "Eleventh Book of Specimens, 1885, 3 × 12",
+        "source_location": "Archive n23, stock labelled 3 × 12"
+      }
     },
     {
       "id": "mackellar-1885-quotation-furniture-3x16",
       "name": "Quotation furniture block, 3 × 16 pica ems",
-      "source_index": 1,
+      "source_index": 2,
       "codepoint": "E00E",
       "glyph": "uniE00E",
-      "source_location": "Archive n23, stock labelled 3 × 16",
-      "source_label": "Eleventh Book of Specimens, 1885, 3 × 16",
+      "source_location": "MacKellar, Smiths & Jordan, 1892, archive n14, Labor-Saving Quotation Furniture, 36 × 192 points",
+      "source_label": "Labor-Saving Quotation Furniture, 36 × 192 points",
       "printed_page": null,
       "pdf_page": null,
       "specimen_number": "3 × 16",
@@ -599,7 +621,14 @@
           "role": "tertiary",
           "opacity": 0.25
         }
-      ]
+      ],
+      "catalogue_location": {
+        "source_index": 1,
+        "printed_page": null,
+        "pdf_page": null,
+        "source_label": "Eleventh Book of Specimens, 1885, 3 × 16",
+        "source_location": "Archive n23, stock labelled 3 × 16"
+      }
     },
     {
       "id": "mackellar-1885-quotation-furniture-3x20",

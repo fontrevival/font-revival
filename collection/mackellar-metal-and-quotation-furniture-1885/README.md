@@ -4,7 +4,7 @@ Engravings of metal furniture used to hold letterpress formes, with stock sizes 
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**19 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**19 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/MacKellarMetalQuotationFurniture1885-Regular.otf) · [TTF](fonts/MacKellarMetalQuotationFurniture1885-Regular.ttf) · [WOFF2](web/MacKellarMetalQuotationFurniture1885-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -100,12 +100,13 @@ The fonts and editable font source data are available under your choice of the [
 
 **Designer:** Historical engravers uncredited
 
-**Observed:** The Standard Metal Furniture plate shows the shapes of the ribs, openings, bevels and cast size marks. The quotation furniture plate shows the top cavities and side hatching of each block.
+**Observed:** The Standard Metal Furniture plate shows the shapes of the ribs, openings, bevels and cast size marks. The quotation furniture plate shows the top cavities and side hatching of each block. The 1892 Philadelphia printing shows the blocks of 3 × 12 and 3 × 16 pica ems as 36 × 144 and 36 × 192 points.
 
-**Interpreted or new:** The traces isolate each complete engraving from its caption. The original extent, proportions and engraved shadows follow the measured native impression.
+**Interpreted or new:** The traces isolate each complete engraving from its caption. The original extent, proportions and engraved shadows follow the measured native impression. The side walls and upper openings of those two blocks use straightened hatch lines and aligned edges fitted to the larger impressions.
 
 - [Eleventh Book of Specimens, revised 1885, Standard Metal Furniture, archive n21](https://archive.org/details/cu31924032183760/page/n21/mode/1up) — Historical United States printing published in 1885, public domain by age. [Rights basis](https://archive.org/details/cu31924032183760).
 - [Eleventh Book of Specimens, revised 1885, Labour-Saving Quotation Furniture, archive n23](https://archive.org/details/cu31924032183760/page/n23/mode/1up) — Historical United States printing published in 1885, public domain by age. [Rights basis](https://archive.org/details/cu31924032183760).
+- [Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n14](https://archive.org/details/specimensofprint00mackrich/page/n14/mode/1up) — United States publication of 1892. Public domain by age. [Rights basis](https://archive.org/details/specimensofprint00mackrich).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

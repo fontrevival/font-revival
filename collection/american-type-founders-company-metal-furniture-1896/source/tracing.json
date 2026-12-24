@@ -47,80 +47,91 @@
       "notes": "The earlier MacKellar engraving preserves the milled concave ends, top channel and face outline."
     },
     "": {
-      "file": "reference/mackellar-eleventh-book-1885-n0023.jp2",
+      "file": "reference/msj-1892-archive-n14.jp2",
       "box": [
-        940,
-        1459,
-        1431,
-        1742
+        257,
+        1066,
+        1075,
+        1530
       ],
-      "threshold": 142,
-      "blur": 0.21,
-      "component_min_area": 3,
-      "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.23,
-      "height": 760.4444444444445,
+      "rotation": 0,
+      "advance_width": 1455,
+      "height": 760.2659863237109,
       "y_min": 57,
       "bearings": [
         41,
-        0
+        42.19493853295921
       ],
-      "frame_threshold": 195,
+      "notes": "Two small bevels lead into the end walls of the openings. Clear the isolated spot on the front face. The hatching follows the measured ink centres in mackellar-1892-comparisons.json.",
+      "threshold": 145,
+      "component_min_area": 17,
+      "alphamax": 1,
+      "tolerance": 0.32,
+      "erase": [
+        [
+          253,
+          147,
+          329,
+          219
+        ]
+      ],
+      "blur": 0.4,
       "monochrome_adaptive_threshold": {
-        "radius": 4,
-        "minimum": 83,
-        "maximum": 175,
-        "offset": 6
+        "radius": 8,
+        "minimum": 95,
+        "maximum": 151,
+        "offset": 11
       },
+      "fill_holes": 9,
+      "frame_threshold": 151,
       "multitone": {
         "thresholds": {
           "primary": 84,
-          "secondary": 144,
-          "tertiary": 195
+          "secondary": 119,
+          "tertiary": 151
         },
         "separation": "native-mask-bands"
-      },
-      "advance_width": 1455,
-      "ink_width": 1372
+      }
     },
     "": {
-      "file": "reference/mackellar-eleventh-book-1885-n0023.jp2",
+      "file": "reference/msj-1892-archive-n14.jp2",
       "box": [
-        328,
-        1459,
-        615,
-        1742
+        252,
+        1625,
+        726,
+        2105
       ],
-      "threshold": 142,
-      "blur": 0.21,
-      "component_min_area": 3,
-      "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.23,
+      "rotation": 0,
+      "advance_width": 912,
       "height": 812,
       "y_min": 27,
       "bearings": [
         42,
-        0
+        41
       ],
-      "frame_threshold": 195,
+      "notes": "The left edge of the single opening has a short bevel. Keep the fine parallel lines apart on the shaded end. The hatching follows the measured ink centres in mackellar-1892-comparisons.json.",
+      "threshold": 145,
+      "component_min_area": 17,
+      "alphamax": 1,
+      "tolerance": 0.32,
+      "erase": [],
+      "blur": 0.4,
       "monochrome_adaptive_threshold": {
-        "radius": 4,
-        "minimum": 83,
-        "maximum": 175,
-        "offset": 6
+        "radius": 8,
+        "minimum": 95,
+        "maximum": 151,
+        "offset": 11
       },
+      "fill_holes": 9,
+      "frame_threshold": 151,
       "multitone": {
         "thresholds": {
           "primary": 84,
-          "secondary": 144,
-          "tertiary": 195
+          "secondary": 119,
+          "tertiary": 151
         },
         "separation": "native-mask-bands"
-      },
-      "advance_width": 912,
-      "ink_width": 829.3923048454133
+      }
     },
     "": {
       "file": "reference/mackellar-eleventh-book-1885-n0021.jp2",

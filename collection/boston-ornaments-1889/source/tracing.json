@@ -21198,36 +21198,42 @@
       ]
     },
     "": {
-      "file": "reference/boston-270.jp2",
+      "file": "reference/mackellar-1892-p21-n23.jp2",
       "box": [
-        345,
-        2457,
-        596,
-        2519
+        749,
+        3439,
+        838,
+        3800
       ],
-      "height": 1800,
-      "max_ink_dimension": 1800,
-      "center_vertical": true,
-      "y_min": 0,
+      "rotation": 270,
+      "advance_width": 1928,
+      "height": 321.93033988749903,
+      "y_min": 735.25,
       "bearings": [
-        64,
-        64
+        74.6217065677691,
+        67.02669325413876
       ],
-      "paper_normalization_radius": 12,
-      "threshold": 215,
-      "frame_threshold": 230,
-      "blur": 0.3,
-      "component_min_area": 2,
-      "fill_holes": 0,
-      "tolerance": 0.15,
-      "notes": "Native scan crop measured against the page grid; catalogue label excluded. Observed orientation retained. Reviewed native contact sheets; recorded masks exclude nested neighbours and catalogue labels without changing ornamental linework.",
+      "notes": "Use the larger shaded centre and four turned ends of the 1892 impression. Keep both pairs of rings open and remove the detached ink below the Boston dash.",
+      "threshold": 145,
+      "component_min_area": 4,
+      "alphamax": 0.91,
+      "tolerance": 0.23,
+      "erase": [],
+      "blur": 0.26,
+      "monochrome_adaptive_threshold": {
+        "radius": 6,
+        "minimum": 88,
+        "maximum": 143,
+        "offset": 14
+      },
+      "frame_threshold": 139,
       "multitone": {
         "thresholds": {
-          "primary": 180,
-          "secondary": 215,
-          "tertiary": 230
+          "primary": 73,
+          "secondary": 108,
+          "tertiary": 139
         },
-        "notes": "Three disjoint regions interpret scan ink strengths after local paper correction; the printed page does not establish separately coloured inks."
+        "separation": "native-mask-bands"
       }
     },
     "": {
@@ -21474,40 +21480,43 @@
       }
     },
     "": {
+      "file": "reference/mackellar-1892-p21-n23.jp2",
       "box": [
-        0,
-        0,
-        1476,
-        142
+        647,
+        3305,
+        736,
+        3803
       ],
-      "rotation": 0,
-      "erase": [],
-      "height": 109.77670963607791,
-      "y_min": 842.464627387634,
-      "center_vertical": false,
+      "rotation": 270,
+      "advance_width": 1928,
+      "height": 106.97056274847716,
+      "y_min": 844,
       "bearings": [
-        66.49371289196768,
-        0
+        68.99935907707098,
+        68
       ],
-      "blur": 0.24,
-      "threshold": 164,
+      "notes": "Restore the far end of the right arm beyond the first registered crop. Use the repeated ring positions to level the dash. Keep the lighter lower strokes on all three diamonds.",
+      "threshold": 145,
       "component_min_area": 4,
-      "fill_holes": 0,
-      "alphamax": 0.88,
-      "tolerance": 0.27,
-      "frame_threshold": 195,
+      "alphamax": 0.91,
+      "tolerance": 0.23,
+      "erase": [],
+      "blur": 0.26,
+      "monochrome_adaptive_threshold": {
+        "radius": 6,
+        "minimum": 88,
+        "maximum": 143,
+        "offset": 14
+      },
+      "frame_threshold": 139,
       "multitone": {
         "thresholds": {
-          "primary": 72,
-          "secondary": 134,
-          "tertiary": 193
+          "primary": 73,
+          "secondary": 108,
+          "tertiary": 139
         },
         "separation": "native-mask-bands"
-      },
-      "file": "reference/1892-brass-dash-17.png",
-      "advance_width": 1928,
-      "ink_width": 1793.6458538630852,
-      "center": false
+      }
     },
     "": {
       "file": "reference/boston-270.jp2",

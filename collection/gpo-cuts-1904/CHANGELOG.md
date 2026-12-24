@@ -1,5 +1,9 @@
 # Changes
 
+## 1.010
+
+- Repair the fine strokes of thirteen brass braces on page 17 and level each pair of lobes.
+
 ## 1.009
 
 - Rejoin the pointing fingers and remove spots in six hands. Restore the straight edges and dot alignment of fourteen signs.

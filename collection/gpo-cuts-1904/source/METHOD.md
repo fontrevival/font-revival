@@ -348,7 +348,7 @@ Eight measured rule directions support a rigid correction of approximately -0.31
 
 Brass circles are isolated individually from four nested numbered groups on printed page 17. `brass-circle-isolation.json` records broad blank-paper masks, separate caption rectangles and two paper-mark exclusions. `isolate_brass_circles.py` reproduces the native-pixel derivatives; the full original leaf remains authoritative. No circle is replaced by ideal geometry. Diameter-specific stroke and spacing proportions distinguish the numbered forms from uniform rescalings.
 
-The 24 brass brace impressions supply 13 distinct proportioned forms and 11 rotated witnesses. The opposed No.11 specimens differ in length and curvature, so both remain. Complete observed braces are turned horizontally with their middle point upward. `brass-brace-alignment.json` records endpoint measurements; three corrections over 0.15 degrees are applied rigidly, without changing aspect ratio or imposing lobe symmetry. Native printing gaps remain where a complete matching impression does not supply stronger evidence. Instructional binding diagrams and ordinary tables on printed pages 15 and 19 are documented separately in `technical-components.json`.
+The 24 brass brace impressions supply 13 distinct proportioned forms and 11 rotated witnesses. The opposed No.11 specimens differ in length and curvature, so both remain. Complete observed braces are turned horizontally with their middle point upward. `brass-brace-alignment.json` records the endpoint tests before curve fitting. The measured drawings use both lobes and the opposite impressions described below. Instructional binding diagrams and ordinary tables on printed pages 15 and 19 are documented separately in `technical-components.json`.
 
 The signs on printed page 18 are catalogued impression by impression in
 `sign-components.json`, with 141 main specimens and 81 explanatory-legend forms.
@@ -649,3 +649,51 @@ For the remaining small signs fit straight strokes through the
 surviving ends and intersections. The paths in glyphs/ and their
 crop transformations in hands-and-signs.json apply to single ink.
 The layers retain the varying density of the original impressions.
+
+## MacKellar impressions of 1892
+
+Repair the fine strokes of thirteen brass braces on page 17 and level each pair of lobes. Use the opposite impressions to check five short breaks. The MacKellar, Smiths & Jordan specimen of 1892, printed page 21, supplies further examples of the continuous curves and the varying depths of the two lobes.
+
+The comparison inventory in `mackellar-1892-braces.json` pairs the original citation and tracing settings with a Philadelphia comparison. The Government Printing Office impressions remain the primary sources. Native coordinates start at the upper left of each reference image. Fit each drawing proportionally within its previous frame and keep its advance.
+
+### Fitting the brass braces
+
+The comparison file `mackellar-1892-braces.json` records each brace
+in reading orientation. The box applies to the page before rotation.
+The file `technical-components.json` gives the other printing of each
+number. No. 11 has two different lengths. Keep them independent.
+
+At a grey level of 195 interpolate the first and last crossings in
+each column of the rotated crop. Ignore holes between the crossings.
+The columns at left and right are the first ink column and the first
+column beyond the ink. The point lies near their midpoint. Estimate
+its position from the intersection of the two inner tangents. Sample
+the midlines at 160 equally spaced fractions from 0.015 to 0.987 of
+each half span. Use the median slope between paired samples to measure
+the page tilt. The angle is in degrees, with positive values descending
+to the right. Subtract the slope before fitting.
+
+Take the two halves together. For each column except the two at each
+end, measure the fractional distance from the cusp to the outer tip.
+Fit a pair of cubic B-splines on that axis by least squares, omitting
+columns without ink. After each pass weight each pair of observations
+by the reciprocal of the square root of one plus the squared ratio of
+its root mean square residual to 1.15 pixels. Six fits give the listed
+coefficients. The two columns give upper and lower edges in crop pixels.
+Repeat the two end knots three more times each. For the left lobe
+reverse the direction of the fractional axis. Give each lobe half
+the measured width. The recorded transform takes the centred horizontal
+position and the original vertical coordinate into font units.
+
+In Nos. 1, 4, 5, 6 and 10 the repeated impression carries ink through
+the short breaks. The gap record gives each run of empty columns, with
+an exclusive end, and the darkest value at the corresponding start
+in the opposite impression. The MacKellar specimens show the shape
+of the repeated curve at comparable proportions. Their numbers refer
+to that book alone.
+
+The editable paths in glyphs/ supersede the threshold studies and the
+earlier rigid turns. They pair the lobes, close the pinholes and retain
+the measured differences in depth and stroke weight. Three tone layers
+represent the dark body, the edge within the silhouette and a light
+outer fringe. The fitted tone boundaries interpret the printed edge.

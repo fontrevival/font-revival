@@ -4,7 +4,7 @@ Printing furniture, cast quads, a quotations panel and a reversible brass take s
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**9 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**9 icon(s) · Version 1.002 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/AmericanTypeFoundersCompanyMetalFurniture1896-Regular.otf) · [TTF](fonts/AmericanTypeFoundersCompanyMetalFurniture1896-Regular.ttf) · [WOFF2](web/AmericanTypeFoundersCompanyMetalFurniture1896-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -100,9 +100,9 @@ The fonts and editable font source data are available under your choice of the [
 
 **Designer:** Historical engravers where identified
 
-**Observed:** Nine independently supported catalogue drawings. The original 1892 MacKellar engraving supplies three complete equipment witnesses.
+**Observed:** Nine independently supported catalogue drawings. The upper cavities of the one-opening and two-opening blocks and the long channel of the reversible piece follow the 1892 MacKellar specimen.
 
-**Interpreted or new:** Native ink is isolated with measured masks and traced with original proportions. Separate bands retain light engraving details.
+**Interpreted or new:** Three density bands record lighter engraving details. For the quotation blocks the ruled contours and hatching follow measured strokes from the larger Philadelphia impressions.
 
 - [American Type Founders Company Collective Specimen Book, printed p. 7, part 3 PDF page 1](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-03-furniture-rule-music-greek-hebrew-publicdomain.pdf#page=1) — Original United States plate published in 1895/6, public domain. CircuitousRoot scan from the Garland facsimile. The original historical page is retained. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
 - [MacKellar, Smiths & Jordan, Specimens of Printing Types, 1892, archive leaf n14](https://archive.org/details/specimensofprint00mackrich/page/n14/mode/1up) — Original United States printing published in 1892, public domain. [Rights basis](https://archive.org/details/specimensofprint00mackrich).

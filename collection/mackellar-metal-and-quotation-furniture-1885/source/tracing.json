@@ -493,75 +493,81 @@
       }
     },
     "": {
-      "file": "reference/mackellar-eleventh-book-1885-n0023.jp2",
+      "file": "reference/mackellar-1892-n0014.jp2",
       "box": [
-        1757,
-        1448,
-        2458,
-        1742
+        1220,
+        1062,
+        2398,
+        1556
       ],
-      "threshold": 142,
-      "blur": 0.21,
-      "component_min_area": 3,
-      "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.23,
-      "max_ink_dimension": 930,
-      "height": 813,
-      "y_min": 43,
+      "rotation": 0,
+      "advance_width": 1014,
+      "height": 374.75,
+      "y_min": 43.25,
       "bearings": [
         42,
-        42
+        42.25
       ],
-      "frame_threshold": 195,
+      "notes": "Three separate openings break the top face. Keep the short darker strokes at the right edge of each opening. The hatching follows the measured ink centres in mackellar-1892-comparisons.json.",
+      "threshold": 145,
+      "component_min_area": 17,
+      "alphamax": 1,
+      "tolerance": 0.32,
+      "erase": [],
+      "blur": 0.4,
       "monochrome_adaptive_threshold": {
-        "radius": 4,
-        "minimum": 83,
-        "maximum": 175,
-        "offset": 6
+        "radius": 8,
+        "minimum": 95,
+        "maximum": 151,
+        "offset": 11
       },
+      "fill_holes": 9,
+      "frame_threshold": 151,
       "multitone": {
         "thresholds": {
           "primary": 84,
-          "secondary": 144,
-          "tertiary": 195
+          "secondary": 119,
+          "tertiary": 151
         },
         "separation": "native-mask-bands"
       }
     },
     "": {
-      "file": "reference/mackellar-eleventh-book-1885-n0023.jp2",
+      "file": "reference/mackellar-1892-n0014.jp2",
       "box": [
-        325,
-        1846,
-        1234,
-        2139
+        896,
+        1640,
+        2394,
+        2120
       ],
-      "threshold": 142,
-      "blur": 0.21,
-      "component_min_area": 3,
-      "fill_holes": 0,
-      "alphamax": 0.9,
-      "tolerance": 0.23,
-      "max_ink_dimension": 930,
-      "height": 813,
+      "rotation": 0,
+      "advance_width": 1014,
+      "height": 290,
       "y_min": 43,
       "bearings": [
         42,
         42
       ],
-      "frame_threshold": 195,
+      "notes": "The four groups of hatching run close to the right edges of the openings. Keep the sloping end face clear of the front. The hatching follows the measured ink centres in mackellar-1892-comparisons.json.",
+      "threshold": 145,
+      "component_min_area": 17,
+      "alphamax": 1,
+      "tolerance": 0.32,
+      "erase": [],
+      "blur": 0.4,
       "monochrome_adaptive_threshold": {
-        "radius": 4,
-        "minimum": 83,
-        "maximum": 175,
-        "offset": 6
+        "radius": 8,
+        "minimum": 95,
+        "maximum": 151,
+        "offset": 11
       },
+      "fill_holes": 9,
+      "frame_threshold": 151,
       "multitone": {
         "thresholds": {
           "primary": 84,
-          "secondary": 144,
-          "tertiary": 195
+          "secondary": 119,
+          "tertiary": 151
         },
         "separation": "native-mask-bands"
       }

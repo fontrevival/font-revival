@@ -4,7 +4,7 @@ Sixty-six distinct brass dash designs from the Philadelphia foundry, ranging fro
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**66 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**66 icon(s) · Version 1.002 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/AmericanTypeFoundersCompanyCollectiveBrassDashes1896-Regular.otf) · [TTF](fonts/AmericanTypeFoundersCompanyCollectiveBrassDashes1896-Regular.ttf) · [WOFF2](web/AmericanTypeFoundersCompanyCollectiveBrassDashes1896-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -102,7 +102,7 @@ The fonts and editable font source data are available under your choice of the [
 
 **Observed:** The original number follows each printed dash across the 1878, 1885 and 1896 plates. The 1892 specimen provides wider, better-defined impressions of many smaller numbers.
 
-**Interpreted or new:** The tracings follow the original ink after a rigid correction for the slope of the printed rule. Sidebearings, vertical alignment and a common digital line length are editorial.
+**Interpreted or new:** The tracings follow the original ink after a rigid correction for the slope of the printed rule. Sidebearings, vertical alignment and a common digital line length are editorial. The full 1892 impression of No. 16 determines the two arm lengths, the paired diamonds and their measured separation from the bead.
 
 - [American Type Founders Company, Specimens of Type, Philadelphia 1896, part 3, printed p. 14, Brass Dashes](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-03-furniture-rule-music-greek-hebrew-publicdomain.pdf#page=8) — United States publication of 1896, public domain by age. Original specimen reproduced in the Garland facsimile digitized by CircuitousRoot. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
 - [American Type Founders Company, Specimens of Type, Philadelphia 1896, part 3, printed p. 15, Brass Dashes](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-03-furniture-rule-music-greek-hebrew-publicdomain.pdf#page=9) — United States publication of 1896, public domain by age. Original specimen reproduced in the Garland facsimile digitized by CircuitousRoot. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).

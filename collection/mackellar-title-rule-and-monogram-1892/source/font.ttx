@@ -1,0 +1,745 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ttFont sfntVersion="OTTO" ttLibVersion="4.64">
+
+  <GlyphOrder>
+    <!-- The 'id' attribute is only for humans; it is ignored when parsed. -->
+    <GlyphID id="0" name=".notdef"/>
+    <GlyphID id="1" name="uniE000"/>
+    <GlyphID id="2" name="uniE001"/>
+    <GlyphID id="3" name="space"/>
+  </GlyphOrder>
+
+  <head>
+    <!-- Most of this table will be recalculated by the compiler -->
+    <tableVersion value="1.0"/>
+    <fontRevision value="1.0"/>
+    <checkSumAdjustment value="0x7a3c3a75"/>
+    <magicNumber value="0x5f0f3cf5"/>
+    <flags value="00000000 00000011"/>
+    <unitsPerEm value="1000"/>
+    <created value="Thu Jan  1 00:00:00 2026"/>
+    <modified value="Thu Jan  1 00:00:00 2026"/>
+    <xMin value="40"/>
+    <yMin value="0"/>
+    <xMax value="1380"/>
+    <yMax value="860"/>
+    <macStyle value="00000000 00000000"/>
+    <lowestRecPPEM value="3"/>
+    <fontDirectionHint value="2"/>
+    <indexToLocFormat value="0"/>
+    <glyphDataFormat value="0"/>
+  </head>
+
+  <hhea>
+    <tableVersion value="0x00010000"/>
+    <ascent value="940"/>
+    <descent value="-60"/>
+    <lineGap value="0"/>
+    <advanceWidthMax value="1420"/>
+    <minLeftSideBearing value="40"/>
+    <minRightSideBearing value="39"/>
+    <xMaxExtent value="1380"/>
+    <caretSlopeRise value="1"/>
+    <caretSlopeRun value="0"/>
+    <caretOffset value="0"/>
+    <reserved0 value="0"/>
+    <reserved1 value="0"/>
+    <reserved2 value="0"/>
+    <reserved3 value="0"/>
+    <metricDataFormat value="0"/>
+    <numberOfHMetrics value="4"/>
+  </hhea>
+
+  <maxp>
+    <tableVersion value="0x5000"/>
+    <numGlyphs value="4"/>
+  </maxp>
+
+  <OS_2>
+    <!-- The fields 'usFirstCharIndex' and 'usLastCharIndex'
+         will be recalculated by the compiler -->
+    <version value="3"/>
+    <xAvgCharWidth value="889"/>
+    <usWeightClass value="400"/>
+    <usWidthClass value="5"/>
+    <fsType value="00000000 00000000"/>
+    <ySubscriptXSize value="0"/>
+    <ySubscriptYSize value="0"/>
+    <ySubscriptXOffset value="0"/>
+    <ySubscriptYOffset value="0"/>
+    <ySuperscriptXSize value="0"/>
+    <ySuperscriptYSize value="0"/>
+    <ySuperscriptXOffset value="0"/>
+    <ySuperscriptYOffset value="0"/>
+    <yStrikeoutSize value="0"/>
+    <yStrikeoutPosition value="0"/>
+    <sFamilyClass value="0"/>
+    <panose>
+      <bFamilyType value="0"/>
+      <bSerifStyle value="0"/>
+      <bWeight value="0"/>
+      <bProportion value="0"/>
+      <bContrast value="0"/>
+      <bStrokeVariation value="0"/>
+      <bArmStyle value="0"/>
+      <bLetterForm value="0"/>
+      <bMidline value="0"/>
+      <bXHeight value="0"/>
+    </panose>
+    <ulUnicodeRange1 value="00000000 00000000 00000000 00000001"/>
+    <ulUnicodeRange2 value="00010000 00000000 00000000 00000000"/>
+    <ulUnicodeRange3 value="00000000 00000000 00000000 00000000"/>
+    <ulUnicodeRange4 value="00000000 00000000 00000000 00000000"/>
+    <achVendID value="????"/>
+    <fsSelection value="00000000 00000000"/>
+    <usFirstCharIndex value="32"/>
+    <usLastCharIndex value="57345"/>
+    <sTypoAscender value="940"/>
+    <sTypoDescender value="-60"/>
+    <sTypoLineGap value="0"/>
+    <usWinAscent value="940"/>
+    <usWinDescent value="60"/>
+    <ulCodePageRange1 value="00000000 00000000 00000000 00000000"/>
+    <ulCodePageRange2 value="00000000 00000000 00000000 00000000"/>
+    <sxHeight value="480"/>
+    <sCapHeight value="820"/>
+    <usDefaultChar value="0"/>
+    <usBreakChar value="32"/>
+    <usMaxContext value="0"/>
+  </OS_2>
+
+  <name>
+    <namerecord nameID="0" platformID="3" platEncID="1" langID="0x409">
+      Copyright (c) 2026 Harold Lehmann. Historical design: Historical engravers uncredited.
+    </namerecord>
+    <namerecord nameID="1" platformID="3" platEncID="1" langID="0x409">
+      MacKellar Title Rule and Monogram 1892
+    </namerecord>
+    <namerecord nameID="2" platformID="3" platEncID="1" langID="0x409">
+      Regular
+    </namerecord>
+    <namerecord nameID="3" platformID="3" platEncID="1" langID="0x409">
+      MacKellarTitleRuleandMonogram1892-Regular;1.000
+    </namerecord>
+    <namerecord nameID="4" platformID="3" platEncID="1" langID="0x409">
+      MacKellar Title Rule and Monogram 1892 Regular
+    </namerecord>
+    <namerecord nameID="5" platformID="3" platEncID="1" langID="0x409">
+      Version 1.000
+    </namerecord>
+    <namerecord nameID="6" platformID="3" platEncID="1" langID="0x409">
+      MacKellarTitleRuleandMonogram1892-Regular
+    </namerecord>
+    <namerecord nameID="8" platformID="3" platEncID="1" langID="0x409">
+      Harold Lehmann
+    </namerecord>
+    <namerecord nameID="9" platformID="3" platEncID="1" langID="0x409">
+      Historical engravers uncredited
+    </namerecord>
+    <namerecord nameID="10" platformID="3" platEncID="1" langID="0x409">
+      A hooked underline from the title page and the interlaced foundry initials with a dated patent ribbon.
+    </namerecord>
+    <namerecord nameID="11" platformID="3" platEncID="1" langID="0x409">
+      https://github.com/haroldus-/font-revival
+    </namerecord>
+    <namerecord nameID="13" platformID="3" platEncID="1" langID="0x409">
+      Font Revival font licensing
+
+Copyright (c) 2026 Harold Lehmann
+SPDX-License-Identifier: MIT OR OFL-1.1
+
+The Font Software is available under your choice of the MIT License (LICENSE)
+or the SIL Open Font License, Version 1.1 (OFL.txt). You may choose either
+license; you do not have to comply with both. No Reserved Font Names are
+declared. Keep the notices required by the license you choose when
+redistributing the Font Software.
+
+Within each collection/&lt;family&gt;/ directory, or its corresponding directory
+in a release archive, this choice covers the following original project work:
+
+- Desktop fonts in fonts/ (.otf and .ttf).
+- Webfonts in web/ (.woff and .woff2).
+- Editable font source data under source/ (.ttx, .json and .svg), including
+  masters, glyph outlines, tracing data and reviewed font approximations.
+
+It also covers the generated browsing fonts in site/icon-fonts/ (.woff2).
+The license field in font.json describes this Font Software, rather than
+every file in a family directory.
+
+Other original project work, including standalone SVG/PNG artwork outside
+source/, CSS, scripts, documentation and specimen layouts, uses the MIT
+License. Historical reference material retains its recorded rights status;
+no ownership of underlying public-domain designs is claimed. These grants
+apply only to rights held by the project copyright holder.
+
+The separately developed Font Revival editor is proprietary and is covered
+by its own notices. These licenses do not license the editor.
+
+License texts accompany this notice in LICENSE and OFL.txt.
+https://font-revival.com/FONT-LICENSES.txt
+
+MIT License
+
+Copyright (c) 2026 Harold Lehmann
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Copyright (c) 2026 Harold Lehmann
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://openfontlicense.org
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION &amp; CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+    </namerecord>
+    <namerecord nameID="14" platformID="3" platEncID="1" langID="0x409">
+      https://font-revival.com/FONT-LICENSES.txt
+    </namerecord>
+    <namerecord nameID="16" platformID="3" platEncID="1" langID="0x409">
+      MacKellar Title Rule and Monogram 1892
+    </namerecord>
+    <namerecord nameID="17" platformID="3" platEncID="1" langID="0x409">
+      Regular
+    </namerecord>
+  </name>
+
+  <cmap>
+    <tableVersion version="0"/>
+    <cmap_format_4 platformID="0" platEncID="3" language="0">
+      <map code="0x20" name="space"/><!-- SPACE -->
+      <map code="0xe000" name="uniE000"/><!-- ???? -->
+      <map code="0xe001" name="uniE001"/><!-- ???? -->
+    </cmap_format_4>
+    <cmap_format_4 platformID="3" platEncID="1" language="0">
+      <map code="0x20" name="space"/><!-- SPACE -->
+      <map code="0xe000" name="uniE000"/><!-- ???? -->
+      <map code="0xe001" name="uniE001"/><!-- ???? -->
+    </cmap_format_4>
+  </cmap>
+
+  <post>
+    <formatType value="3.0"/>
+    <italicAngle value="0.0"/>
+    <underlinePosition value="0"/>
+    <underlineThickness value="0"/>
+    <isFixedPitch value="0"/>
+    <minMemType42 value="0"/>
+    <maxMemType42 value="0"/>
+    <minMemType1 value="0"/>
+    <maxMemType1 value="0"/>
+  </post>
+
+  <CFF>
+    <major value="1"/>
+    <minor value="0"/>
+    <CFFFont name="MacKellarTitleRuleandMonogram1892-Regular">
+      <version value="1.000"/>
+      <Notice value="Copyright (c) 2026 Harold Lehmann. Historical design: Historical engravers uncredited."/>
+      <Copyright value="Copyright (c) 2026 Harold Lehmann"/>
+      <FullName value="MacKellar Title Rule and Monogram 1892 Regular"/>
+      <FamilyName value="MacKellar Title Rule and Monogram 1892"/>
+      <Weight value="Regular"/>
+      <isFixedPitch value="0"/>
+      <ItalicAngle value="0"/>
+      <UnderlinePosition value="-100"/>
+      <UnderlineThickness value="50"/>
+      <PaintType value="0"/>
+      <CharstringType value="2"/>
+      <FontMatrix value="0.001 0 0 0.001 0 0"/>
+      <FontBBox value="40 0 1380 860"/>
+      <StrokeWidth value="0"/>
+      <!-- charset is dumped separately as the 'GlyphOrder' element -->
+      <Encoding name="StandardEncoding"/>
+      <Private>
+        <BlueScale value="0.039625"/>
+        <BlueShift value="7"/>
+        <BlueFuzz value="1"/>
+        <ForceBold value="0"/>
+        <LanguageGroup value="0"/>
+        <ExpansionFactor value="0.06"/>
+        <initialRandomSeed value="0"/>
+        <defaultWidthX value="0"/>
+        <nominalWidthX value="0"/>
+      </Private>
+      <CharStrings>
+        <CharString name=".notdef" raw="1">
+          f8ecc716 f874f950 fc74fd50 06b3b315
+          f900f824 fd00fc24 070e 
+        </CharString>
+        <CharString name="space" raw="1">
+          f8240e   
+        </CharString>
+        <CharString name="uniE000" raw="1">
+          1c058c1c 04eff8d5 157f887c 82818285
+          858a8985 7e837b8c 6f947d08 947e8f87
+          95869f80 998b9f95 9f9793a3 7f9c0894
+          85848f82 1b75846f 849f1f8e 898c8b89
+          88088788 878a821b 86888c91 851f7b99
+          899c979e 959ba592 a4859389 9d808f86
+          08908493 7a881a89 8c878c89 1e8d8688
+          76868208 8a888a88 8a1a8a87 8686861e
+          87878786 8a1a897c 807b841e 7f858588
+          7e89838a 7f89868a 858a7c8a 7e8b7f8a
+          718b798a 0879fb50 8a8afb67 1ffb68fb
+          7c8a421b fb188a81 86057884 7f7b7a1a
+          7b90859b 891e948a 8d8b8f8f 91918b96
+          85928691 8b8b8e8d 08929594 8cf70e1b
+          8cdaf9eb 8da11bb8 8a918cb3 8faa8fb1
+          9f9ea09d a1939b8e a18fa983 a4769f72
+          a36b9469 84080e  
+        </CharString>
+        <CharString name="uniE001" raw="1">
+          1c0471f9 fef9ee15 8987898a 891f888a
+          7c877c87 627f637f 86870889 88858985
+          1b868189 88831f84 897b867f 877f887c
+          86868908 868a7b86 7d867d87 7a868488
+          84898288 868a0883 8a8a8b8e 1a97999a
+          9d921e90 8c908e8d 8d8f9087 92848d87
+          8c6b8c67 8c4b8c8a 8b8a8688 848e8491
+          89088e8a 94889387 9a848f85 8f768e7c
+          8b8b7686 7c878a8a 6e828388 7f87868a
+          85898589 888a888a 83888489 08818787
+          898b878a 888e7d90 7e086995 8b8b891b
+          877ba59a 851f8793 89948c8f 8c8e9093
+          90919596 8c8f868d 0889758c 721b7275
+          8c8c8a1f 8a8c8289 82897d88 86888182
+          7f808a89 8a7e8978 917f9884 9885908b
+          95900892 908e9298 1a938093 80891e83
+          8a919005 908f8e8b 958a928a 92898e88
+          96828c83 8c4b086a 8c6f8a1a 8c898b88
+          881a8986 898a7788 7f897c88 86887c85
+          7878857e 88848885 89890886 884a7d6f
+          88086a88 8b8a831a 878d7f8d 811e9360
+          8e75801a 848c858d 881e8c89 95889688
+          96889887 92899189 93888f8a 8f8a9b86
+          9a869a86 a5839b87 9b869a87 8e8a088d
+          8a8d8a8a 1a887983 81881e79 87838293
+          848d8aa7 8ab48b08 ca8a908c 8f8f8f90
+          8b8b9886 a782b77e a884908a 8f898d8a
+          8e8a8a6d 876a8769 7b77728a 7c898191
+          83970885 958b9691 8a08a983 a097a31a
+          9b84957a 921e7e91 7f8a7e83 087b8085
+          7f711a73 907e9a7c 1e7d9899 86a41b9f
+          908c9098 1f938f96 92909094 9596a38c
+          9b8c908c 998c9608 968c8d95 8c1b8c93
+          8694861e 94859a81 95849585 95848c8a
+          91868784 7c820884 8785868a 1a8b8686
+          87851f77 7d747988 1a89988b 978e1e9e
+          8fa7909b 8e9e8f98 8da49096 8d998e92
+          8c08928c 998e978d 088d9698 8d8f1b94
+          a0928f90 1f8e8e8b 8e879e89 9786a688
+          a083b78b 8c759083 8d828d87 8d878d84
+          8d878d7d 90819786 9c88988a 988cbf08
+          8cc9a58f 059a8e98 8c8d8a8c 8b91838f
+          82908292 7d90838f 8291818d 85088e86
+          8f858c89 8d899180 91819080 92808d87
+          8e888e83 8c868d85 8d868c8a 8e8a8a7d
+          89898a8a 898d8a8f 0882a06a 86741a78
+          a3789e8f 1e9f8e9b 9c8fa108 8c949c8c
+          05a28d9b 93939892 978b9384 9980a46a
+          8a857308 8a868c86 8f859181 8a898192
+          81928296 7ca58498 7da3819b 7aa88895
+          91908c8d 948d948c 938d998e 948c0894
+          8da590a1 8fc9979b 8ea590ae 92928c8e
+          8a8e8ba5 918e8d8f 8e899485 9a889188
+          9c8a9a85 c28a8f86 8f08878f 838c768c
+          7c8c758d 808c808d 7b8c848c 6c8d5890
+          8b8b8a8c 8b908a91 8b988396 7f90848f
+          868b7f8a 7b891892 078f8991 898f1e93
+          867e9385 1b81a194 90a21f93 8ca392a5
+          9308a191 908da691 a291938f 898f898e
+          868b808a 7e8a4c89 48897f8b 898f9691
+          8f8d9591 91909290 92908d8c 9792c3b2
+          8e8e088e 8d898b7f 1b83838a 8a891f6f
+          74158788 80848285 8285777d 7b827c81
+          7f828c89 8c88898b d98e08b1 8c9d8b89
+          1a8a8688 868a1e7c 8779866c 8108877c
+          7e87891b 88818889 811f7a85 858b578a
+          6b8b718a 8a8a8989 8f869284 0895828c
+          89898789 87738278 87818a8b 8990a68d
+          968b938a 8e88908c 8b808784 88888786
+          81088387 88858b1b 8b859091 851f8095
+          8b8c971a 938c908e 8e1e8e8d 99919a8f
+          9b90a493 9b90089b 90a19295 8e958e96
+          8f8e8c8f 8c958e95 8e958e95 8e8c8c8d
+          8c928d93 8d938d9e 919b90c1 9b888a82
+          8408fbf8 fb031587 8a8a878c 1e8c8786
+          8c871b82 8c8c8d95 1f8f8c8e 8c8c8c08
+          8e8e9088 871a4b77 1580807f 8d057d8e
+          8b8e978e 908c948d 918e9c91 8c8a7e80
+          08f7d488 157c8993 80971b91 8e8d918f
+          1f91928b 8b8d868c 888a8488 82088488
+          89848b1b 8a898b87 8c1e888c 7a8d798d
+          788e7c8d 898d888e 8b8d8f95 08999097
+          97931b8f 908c8d8f 1f95918c 8a8a7f08
+          fb9a8315 8d8d8889 87898a80 8c1f848c
+          858c8a8c 8a8c8d8c 8d8d908f 938c9288
+          08388415 93898679 85768b7a 9176198d
+          838c848a 1a8a878b 8c851f82 8d84a488
+          9a859d89 95198894 88968e1a 908c8b9a
+          8a1e938a 958a8f8a 08d18115 9b8a8c5f
+          058c728a 778a1a8a 8a828b82 8c798c8b
+          8b849508 8397849e 961a9d98 a494891e
+          8d8a948a 948a08f7 3988158a 8a898a89
+          8a8d8c8a 1e8c8a8c 8c8d1b8d 8d8a8a1f
+          3184158e 878d8789 1a8a8d85 8f861e8e
+          8691808e 82917d8d 888f8c08 908c8b8c
+          a11a8c97 8b998f1a 929e0795 8a958a8c
+          8a088c8a 89838783 84807d6c 81728986
+          898a888c 888b808c 808c698e 8f868cbb
+          8ca28ca0 8c8f8c92 918a9183 08f74e7a
+          15899397 8a911b91 918a8a8c 1f8a8279
+          7f761e7f 7681798a 1a898a89 898a1e88
+          89878b81 8d7e8e18 b707a48c 9f8c8c1e
+          8c8d8f8c 9189908a 9689938a 08f70590
+          157d8685 76968496 839f918f 978c8f8c
+          8b938990 89968994 8a08948a 94898a1a
+          8d89916d 8a1a8b84 8a831b7c 8a899905
+          8a948990 898a888a 8b8a8e79 08818d8b
+          8a841b86 8a8d8f96 88958889 8a88848d
+          1f8f7a8b 8b868808 8587868f 941a8f89
+          91898e1e 878f8b8b 8c828c85 8c858c89
+          8c888989 838a8589 8289848b 858a7b88
+          7e89087c 88818a8c 1a8f9daa 92931e8f
+          8f8d8f8d 1a8c8d8e 8e8d1e8e 8e8d8e8c
+          1a8c8e90 908f1e92 93979192 8a088e8b
+          8b8a881f fca47215 9082947e 918308a0
+          6fb54c89 1a898288 81891e75 868d8b73
+          9a839081 8f868c82 8c18c107 a98ba58d
+          1a908a8c 928c1b8c 8f848391 1ff7e36a
+          156a077d 8c05838c 848c8a8c 8a8c8e91
+          8f938f93 8f948c8e 08958e94 9c8d1b8c
+          8b7c791f f7b6a215 8c888d84 861a8c83
+          8a89888a 0888898d 92891f98 878c948f
+          1b8d8e89 888c1f9a 8415808e 8a85861b
+          898a8f94 8a1f8a9b 8f8d8f7d 08988815
+          848d8a89 881b8787 9a908e1f 8e8f8e86
+          8c810896 8f15898c 8a8d8c8c 8c8d8d8d
+          8d8d8d8c 8989898d 8a8c8c8c 8c8d9098
+          8b90861e 8d888b8a 8889088a 89878a89
+          1b88838a 8a841f7e 8a059407 908c8e8d
+          8a1e8c8a 8c89891a b98a158a 8b8a898a
+          8a8c8c8d 8c8c8c8d 8b8a891e 9c8c158a
+          8a898b89 8c898c8c 8b8e8b8d 8c8d8a8a
+          8a089e7f 158e8590 738c758c 828d7f8d
+          84088d83 8c868989 89888489 7588848a
+          79887d88 61836584 6f865e83 76878488
+          878a7b88 7c897c89 7c89898a 08898983
+          8a848a84 8a7a887e 897f8873 877b887b
+          88798884 8a718554 827c8882 8a828a89
+          8a898a7a 88778908 78887087 7d887c88
+          75887e89 7d896884 6d866c86 67857d89
+          7d897887 82896d85 6686888d 088a8a91
+          90918996 8a931f89 9389988a 928a9289
+          968a9008 87978e8e 9e8d938c b091b193
+          b092bc94 a190a18f a890978e c497a790
+          ab90948c 978d918d a3909e8e 8d8a088d
+          938c8d94 1f8d9494 8c8d1b8c 8a968c96
+          8d08968e a48f9f8e 9e8fa18e 918d928c
+          a18fa08e a08ebf94 b793b692 b993978d
+          a38eab91 a1909f90 928b8d86 08fd186d
+          158f858f 858a1a88 987a977f 1e81958b
+          87811b85 8790a777 1f7e9d81 9b8a8c08
+          8c8e8c8f 918d8a81 911ecb8d 158e8c88
+          848c1f86 8c8a878a 1b88799c 8d8c8e8c
+          8e1f8f8a 908b8d8a 08d58215 9889968a
+          8a1a8c8a 8484881f 877d8b8b 7f898489
+          818a858a 818a8b8b 8a92088a 908b9390
+          1a8c908c 928d1a8e 8c8c8c8a 1e8c9689
+          8a991fe1 8115928e 8a888684 8978891f
+          7e89898c 8e1a938f 90938a1e 90938a91
+          1bfc0650 158a7c82 8905858a 79887a87
+          66848e8b 8b8f8c93 a5a19a8f 0892a291
+          8d921b93 068a7c05 bb901593 878d8989
+          8989877d 89868c08 8d888a9b 8f1b8c91
+          8988911f f7de2115 888b6f8a 6c1e6d8a
+          6e8a861e 877e8584 7b848387 8287888a
+          08848888 8190898d 8aac8ab3 8bd0898d
+          8b8e908e 8f8d8c8f 8908898e 8f8a8e1b
+          8d8f8988 8d1f8d88 8f768e75 8e758e75
+          8c870884 8c8a8a86 1b88868d 8c861f84
+          8f569b42 a0789171 927f907f 8e7b9084
+          8d087e8d 899c0597 8a8c8f8d 1b8d9690
+          90951f99 93969397 96089b9c 99860594
+          88918a8c 8c8d8d8a 8c898c89 8b848e85
+          8d818e89 8d8d8f93 a48ea28a a18aa087
+          9c869088 8ea09096 8a08948c 8a848a1f
+          4b851592 7b8d8375 1a7c897f 88821e85
+          778b8b7f 8f858d7f 8e838d08 7d8e8bdf
+          9f8f0596 8c958d8c 8c8e8e91 898e8608
+          2763157a 8a8a7d8b 1b8a8a86 8c868d86
+          8c838e86 8c086e94 8b8a941a 908a9189
+          8d1e8597 8a8abf95 088d9593 8c8b1b8c
+          8a7e7a1f 2a16838b 8a888e1e 898c838f
+          838d087d 90938d90 8d938c90 8a19938b
+          8a828c1f 67881587 9698878f 1b908e8b
+          8b838167 83771f85 7c877d8c 898c8788
+          8c7c9081 8e808e88 8c878b87 8e898d87
+          8e89a08a b6088aa3 988d938c 918c8c8c
+          198c9487 88971f37 4a15848a 89858a1b
+          8a878c8c 871f888d 79907990 7a907b90
+          8a8c088a 8c89928a 92089e89 8b8b901b
+          8d8d8a89 8a1f898c 848c841e 8f79908b
+          889c88a0 8c8d908b 908c8c8a 8c810877
+          8e8c858d 1b8e8b92 9a881f89 948b908d
+          8c8c8c92 8d928d96 8c8c8b8d 87088d89
+          8c87891a 898c878d 871e8d84 8b8b8d90
+          8c8e8b91 8a908995 8d8e978c 08948c8c
+          73057d8b 7a8a851e 2bac158e 7b8b8986
+          8c888c8a 8f8a958a 9d8f8c8f 7a087f83
+          15868a8a 888c1e89 8c898f93 1a8c968b
+          8b8e858d 878c868c 87087d94 158c8588
+          84898d08 8a8c898f 8f1a9289 8c8c8e1b
+          8d8d8987 8c1ff7cc 16889595 888c1b8f
+          8f818689 1f8a898c 838c8208 798d8a85
+          851b8578 9b97821f 8298839c 921a9290
+          8ba2831e fbda8615 88888791 8d8e8c8e
+          8c8a8d88 8c898c89 8a8a087e 9015898a
+          888b8a8c 08898c8c 8f8e8c8a 8a1bf839
+          74158f8a 95889389 08998787 84058386
+          717b841b 878a8c9e 9c8c918e 8b8f8b89
+          8e1ffb0f 7015967c a1799887 91889388
+          8d899086 8c7d868d 868c4c9f 70930875
+          92949090 8d949391 93199291 92918d1b
+          8d908686 8e1ff73b fb01158d 8d898986
+          858c8591 1f87908b 8b8f8a08 8a8e8e8a
+          8d1ba682 158d8a8e 898c8a08 888e8b7e
+          891b8873 9c8d8c1f 8d8b8d8c 1a8c8d91
+          8a978608 a37c1586 8d85881a 8c888c83
+          8c858c7f 8f858d8e 088c8993 938a1f89
+          94889690 1a8a938b 8d8f8a8e 8a8d878d
+          7d8f7a8e 848d8d8c 8c8a9189 92899289
+          938c8e8c 93928a8b 83088c88 8d828d83
+          8f7b8a85 848d898c 878a8a89 89898288
+          828a8189 8089888a 08888569 84861b85
+          8d8f9396 1faaa29c 978c8d8c 8d8c918b
+          928c928b 918c8c08 8b8c8b8d 8d8d8885
+          8c1eb576 158d838d 828c898c 86898b86
+          8e888d85 aa8d8f8e 8f8d868e 7c089796
+          158c878c 8a8e8e8e 8d8c8b8d 88088c89
+          8c888989 8c85871a 8d81878b 87958895
+          888a8d81 08848d8a 89881b89 898e8e8a
+          1f879e8a 938c8d8d 8e8e8a8d 8608a57d
+          158e7a83 8d879c08 918a8b8c 8f1b8e8d
+          88858c1f 98881585 8c8a8988 1b89898c
+          8c8c8b8e 8a8e1f8d 8b8f8c8c 1e8d8f90
+          87831a9a 8a15888c 8a8a871b 898c898d
+          8a8e8a8e 8c8c8f8a 088d8d88 898c1ff7
+          3bf88d15 8d818c89 8d8d088d 8d879c89
+          1b898b88 858c1f42 8415888a 8d818e1b
+          8e8b9290 881f8a8c 898c8a8a 08f71f64
+          157c7e95 6b9d1b92 9091988e 1f90a075
+          9f7e7e08 9d7e158f 7f897b86 8a858a88
+          92899d8a 968b908e 8c908e8f 878e8008
+          56931585 8a898a88 1a848d8a 928e1e95
+          8e8c8787 7c88808a 868d878e 858d8a90
+          8e8e8d8b 8e899588 978c998f 8d088c8c
+          8c8d8d1a 8f878b7a 891e6986 15878889
+          88851a87 8d868c1e 8c8a8c86 8a858983
+          8c888f89 9087968b 928e088e 8d8c8e93
+          1a928a90 898d1e89 8d8a8e8c 8e8d967c
+          93818408 99841587 8f888784 1b848792
+          8e901f90 8e8e8a8f 87088e75 1590898b
+          84878784 8582938e 948d8f8f 8c918808
+          54a21581 86928805 92888c89 8e7d8d7e
+          8b898889 83878f88 978d9a8d 8c8c868f
+          878d8992 899886a3 8a8d7f85 083b7d15
+          83869289 0591888d 898d798c 848b8589
+          8987868f 8a968d96 8e8c8c85 90888f89
+          918a9587 a4898e7e 83086b86 15888189
+          87931b91 8c88798e 1f8d7f8b 88878886
+          87908a98 8c968d8d 8d848f88 8d899189
+          99899589 958a8c8a 8d888b84 8808f796
+          8e158a8a 8a88891a 888d8a8f 918f9090
+          881e8a8d 838c8988 08fbe07c 1588898b
+          8a8e8808 878f8d7f 881b8a86 8f90861f
+          9284878d 841b8089 8984911f 92848f70
+          86880888 868d8892 1b989290 8e821f88
+          898f8f8a 1f8a8f8a 908a8f88 9490889a
+          7b948291 868c8d8d 8c8b9389 97889b8b
+          8e8f8f08 8d8d8d8e 8c1a8d7e 8a87891e
+          447e158a 898a8787 1a838472 88871e8a
+          8a89898a 1a89958a 918e1e8e 8c8b8c88
+          8e86908c 8f918f8f 8d8d8b8e 888e878b
+          8a898787 858e8996 8e978e8c 8b859188
+          8e849586 95089685 86938b1b 8b898a89
+          891f8f73 158a898b 8c8d1a8a 8e8c8c8c
+          8a088c8b 89898a1f 60a0157b 88898a8f
+          88089087 8f7e7e1a 7f888788 941e8a90
+          898d878a 858a8982 90869186 958b9290
+          918f8c97 879d8992 8b8e8e8e 088f8f8c
+          8e888a87 8a881bf7 96881588 8d888d89
+          1e8d898b 89898887 84908990 91089593
+          8897801b 89898a88 1ffc027a 15808989
+          88928891 898c898d 7c8d7e8b 87888908
+          88878b86 8f1b8c93 8d8d931f a492949e
+          7c9b8592 888c818c 0885828b 8a871fa9
+          79158f80 89818487 8889898b 898e898f
+          88a98c8d 8f919484 8e8008f7 6e9b158a
+          898b888d 8a088f87 928d911a 91818d89
+          851efbb9 86158289 84898a8a 8b8b8c89
+          8d899385 8f6d8488 888a8b89 8c8a8d89
+          918b958d 08a89089 8a941a97 878c8581
+          1e847f83 8c8a968a 948e8d8e 848d8590
+          90899288 998b8b86 8686878b 8b8a918a
+          8f8b8f8c 8c8d8f93 88928591 86189207
+          92879186 1e8a8a83 8a828908 5a821583
+          8984898a 8a088989 8f788d1b 8d8b8d8d
+          1f8c8e8c 8f8d8f08 8e908e82 91748b87
+          85851985 859a8d94 8c938c8c 8c198d8f
+          878f861b 88898e94 891f86a3 8e92947d
+          91818d8f 88988996 888b7587 08678415
+          85899086 8f888d88 8a86198a 84809505
+          9383878e 851b8189 8785911f 90868f6f
+          87898587 8f88958c 088c9591 91821b87
+          898d908a 1f8e8991 8a8f1e89 8f8b8f8c
+          8c088b93 8582941f 82949483 8c1b8c8b
+          8f911f86 a88b908e 8e909184 8e818608
+          49811576 88888a89 1a898d8a 8d8a1e8e
+          8d867e8d 1f8f7b8a 8a868708 88898a88
+          8b8a8e8a b091908e 8d8d8c8e 8a918993
+          888d8884 08857b7d 8a9c1a90 8d8c9185
+          1e8f888b 8b911a8f 8a908a8d 1e88908b
+          8b888788 878b8b88 90089188 8d92901b
+          8d908887 8f1f8e88 8f888c8c 8d8d8799
+          888c8a8c 838a848a 08528115 84898489
+          8a8a8a8b 8b868c85 8d80908a 8d968d96
+          8f8a8d7f 8c858c83 8c878b85 8b88888a
+          8386918a 998d998d 908f828d 0887898e
+          93891f89 918a9490 1a940794 82948189
+          96058a91 8a908a8d 8a8d838a 7a88085d
+          82158a89 89818880 88808880 88898685
+          8e88948d 968d8c8c 86900891 878d9191
+          1b928f85 85881f88 868b8b95 8d9d8d8c
+          8c849187 8e849586 94819f89 8e898608
+          8e721588 8b8a898d 1e898c8b 8e8c1a8e
+          8f8c8a85 1a4d9a15 7b878b8b 90869285
+          8f718683 87868b8b 988d9a8c 908f848e
+          08868d88 8e911a8e 8d8c9093 94949395
+          7b917a87 1e9d8315 878f877f 851b8886
+          94929096 8b8e861f ec2e158d 7b8c888e
+          8e8e8e87 a4878c89 8c8a898d 7f08f828
+          fb65158a 898a888c 878f7a8b 898e8d8c
+          8c8c8f8a 91899788 91898808 7d791587
+          898d858e 1b8c8c8e 8f91878d 8a861f79
+          8315878a 8c898f1b 8e8a918d 891f898c
+          8a8a8a89 080e  
+        </CharString>
+      </CharStrings>
+    </CFFFont>
+
+    <GlobalSubrs>
+      <!-- The 'index' attribute is only for humans; it is ignored when parsed. -->
+    </GlobalSubrs>
+  </CFF>
+
+  <hmtx>
+    <mtx name=".notdef" width="600" lsb="60"/>
+    <mtx name="space" width="400" lsb="0"/>
+    <mtx name="uniE000" width="1420" lsb="40"/>
+    <mtx name="uniE001" width="1137" lsb="40"/>
+  </hmtx>
+
+</ttFont>
