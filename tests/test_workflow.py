@@ -57,6 +57,21 @@ class WorkflowTests(unittest.TestCase):
             with self.subTest(value=value), self.assertRaises(ValueError):
                 revival.family_dir(value)
 
+    def test_pdf_shaper_does_not_repack_font_layout_tables(self):
+        meta = revival.metadata(self.family)
+        with TTFont(self.family / "fonts/Johnson1892-Regular.otf") as original:
+            layout = original.reader["GPOS"]
+        with revival.load_source(self.family, meta) as master:
+            self.assertEqual(master["GPOS"].compile(master), layout)
+            quadratic = revival.to_truetype(master)
+            self.assertEqual(quadratic["GPOS"].compile(quadratic), layout)
+        # Use the A–Z range so that kerning survives the gallery subset.
+        records = [{'codepoint': f'{code:04X}'} for code in range(65, 91)]
+        files = revival.icon_browse_fonts([(meta, records)])
+        with TTFont(io.BytesIO(files['site/icon-fonts/johnson-1892-000.woff2'])) as subset:
+            subset.cfg[revival.USE_HARFBUZZ_REPACKER] = False
+            self.assertEqual(subset.reader['GPOS'], subset['GPOS'].compile(subset))
+
     def test_preserve_truetype_origins_aligns_control_boxes_and_keeps_widths(self):
         meta = revival.metadata(self.family)
         path = self.family / "fonts/Johnson1892-Regular.ttf"

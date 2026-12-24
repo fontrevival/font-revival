@@ -31,6 +31,7 @@ from fontTools.pens.t2CharStringPen import T2CharStringPen
 from fontTools.pens.ttGlyphPen import TTGlyphPen
 from fontTools.svgLib.path import parse_path
 from fontTools.ttLib import TTFont
+from fontTools.ttLib.tables.otBase import USE_HARFBUZZ_REPACKER
 from PIL import Image, ImageDraw, ImageFont
 from reportlab.lib.colors import HexColor
 from reportlab.lib.utils import ImageReader
@@ -39,6 +40,9 @@ from reportlab.pdfbase.ttfonts import TTFont as PDFont, shapeFragWord
 from reportlab.pdfgen import canvas
 
 ROOT = Path(__file__).resolve().parents[1]
+# PDF shaping uses HarfBuzz. Keep the original FontTools table serializer
+# for both downloadable fonts and browser subsets regardless of its presence.
+FONT_CONFIG = {USE_HARFBUZZ_REPACKER: False}
 EPOCH = 3850070400  # 2026-01-01 UTC in OpenType's 1904 epoch; fixed for builds.
 COPYRIGHT_HOLDER = "Harold Lehmann"
 COPYRIGHT_NOTICE = f"Copyright (c) 2026 {COPYRIGHT_HOLDER}"
@@ -327,7 +331,7 @@ def apply_glyphs(font, folder, names=None):
 
 
 def load_source(path, m, encoded_only=False):
-    font = TTFont(recalcTimestamp=False)
+    font = TTFont(recalcTimestamp=False, cfg=FONT_CONFIG)
     font.importXML(path / "source" / "font.ttx")
     if "CFF " not in font or "fvar" in font:
         raise ValueError("The canonical source must be a static CFF OpenType font.")
@@ -1035,6 +1039,27 @@ def icon_proof_crop(source, entry):
     return crop.rotate(rotation, expand=True) if rotation else crop
 
 
+def draw_proof_caption(draw, y, width, font, fill, text, detail=None):
+    """Reserve both margins and keep a long reference on its own line."""
+    line = text if detail is None else f'{text} / {detail}'
+    for size in range(font.size, 13, -1):
+        face = font if size == font.size else ImageFont.load_default(size=size)
+        lines = (text, detail) if detail is not None and size <= 18 else (line,)
+        if all(face.getbbox(part)[2] <= width - 80 for part in lines):
+            for row, part in enumerate(lines):
+                draw.text((40, y + 24 * row), part, font=face, fill=fill)
+            return
+    raise ValueError(f'Icon proof caption is too long: {line}')
+
+
+def draw_proof_title(c, title, icon):
+    c.setFont("Helvetica", 18)
+    if icon['printed_page'] is None or pdfmetrics.stringWidth(title, 'Helvetica', 18) > 770:
+        fit_pdf(c, title, "Helvetica", 18, 36, 553, 770)
+    else:
+        c.drawString(36, 553, title)
+
+
 def icon_proofs(path, m, font):
     recipe = json.loads((path / "source/tracing.json").read_text())
     file = path / "fonts" / f'{m["postscript_name"]}.ttf'
@@ -1091,14 +1116,10 @@ def icon_proofs(path, m, font):
         gray = full_gray
         if gray is not None:
             gray = gray.crop(gray.getbbox())
-        c.setFont("Helvetica", 18)
         number = icon['specimen_number']
         identifier = specimen_label(number) if m.get('proof_specimen_labels') else 'No. ' + number
         title = f'{icon["name"]} / {identifier}'
-        if icon['printed_page'] is None:
-            fit_pdf(c, title, "Helvetica", 18, 36, 553, 770)
-        else:
-            c.drawString(36, 553, title)
+        draw_proof_title(c, title, icon)
         folio = icon_folio(m, icon)
         page_label = f'printed p. {folio}' if folio is not None else 'unnumbered leaf'
         location = (icon['source_location'] if icon['pdf_page'] is None
@@ -1132,11 +1153,7 @@ def icon_proofs(path, m, font):
         proof_sizes = m.get('proof_sizes', (16, 24, 32, 48, 64, 96, 192))
         if gray is not None:
             size_title = icon["name"] + " / Three-tone at different sizes"
-            c.setFont("Helvetica", 18)
-            if icon['printed_page'] is None:
-                fit_pdf(c, size_title, 'Helvetica', 18, 36, 553, 770)
-            else:
-                c.drawString(36, 553, size_title)
+            draw_proof_title(c, size_title, icon)
             x = 36
             tonal_reader = proof_image(full_gray, m.get('proof_tone_image', {}), 448)
             for size in proof_sizes:
@@ -1149,11 +1166,7 @@ def icon_proofs(path, m, font):
             c.drawString(36, 158, "The standard icon font and solid SVG remain monochrome. No additional shading has been invented.")
             c.showPage()
         size_title = icon["name"] + " / Size and inline proof"
-        c.setFont("Helvetica", 18)
-        if icon['printed_page'] is None:
-            fit_pdf(c, size_title, 'Helvetica', 18, 36, 553, 770)
-        else:
-            c.drawString(36, 553, size_title)
+        draw_proof_title(c, size_title, icon)
         x = 36
         for size in proof_sizes:
             c.setFont("Helvetica", 9); c.drawString(x, 282, f"{size} pt")
@@ -1177,11 +1190,11 @@ def icon_proofs(path, m, font):
         im = Image.new("RGB", (1700 if gray is not None else 1200, 690), PAPER)
         draw = ImageDraw.Draw(im); label = ImageFont.load_default(size=22)
         if icon.get('source_label'):
-            draw.text((40, 24), f'{icon["name"]} / U+{icon["codepoint"]}', font=label, fill=INK)
+            draw_proof_caption(draw, 24, im.width, label, INK, f'{icon["name"]} / U+{icon["codepoint"]}')
             source_label = ImageFont.load_default(size=14)
-            draw.text((40, 52), icon['source_label'], font=source_label, fill=INK)
+            draw_proof_caption(draw, 52, im.width, source_label, INK, icon['source_label'])
         else:
-            draw.text((40, 24), f'{icon["name"]} / {identifier} / {m["year"]}', font=label, fill=INK)
+            draw_proof_caption(draw, 24, im.width, label, INK, icon['name'], f'{identifier} / {m["year"]}')
         draw.text((40, 76), "Historical scan", font=label, fill=ACCENT)
         mono_x = 1160 if gray is not None else 650
         draw.text((mono_x, 76), "Monochrome vector", font=label, fill=ACCENT)
@@ -1198,7 +1211,7 @@ def icon_proofs(path, m, font):
         page_label = (icon['source_location'] if icon['pdf_page'] is None else
                       f'Printed p. {folio}' if folio is not None
                       else f'PDF page {icon["pdf_page"]} (unnumbered)')
-        draw.text((40, 624), f'{page_label} / source detail retained / MIT digital revival', font=label, fill=ACCENT)
+        draw_proof_caption(draw, 624, im.width, label, ACCENT, page_label, 'source detail retained / MIT digital revival')
         im.save(path / "specimens" / f'{icon["id"]}.png')
         if i == 0:
             im.save(path / "specimens/preview.png")
@@ -1936,7 +1949,7 @@ def icon_browse_fonts(collections):
             # even while drawing the correct Private Use glyphs.
             if start == 0:
                 codepoints.insert(0, 32)
-            with TTFont(source, recalcTimestamp=False) as font:
+            with TTFont(source, recalcTimestamp=False, cfg=FONT_CONFIG) as font:
                 upm = font['head'].unitsPerEm
                 ascent = 100 * font['hhea'].ascent / upm
                 descent = -100 * font['hhea'].descent / upm

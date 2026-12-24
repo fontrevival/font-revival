@@ -548,14 +548,108 @@ def transform_traced_drawing(drawing, matrix):
     return transform_drawing(drawing | {'path': canonical.getCommands()}, matrix)
 
 
+def impression_files(file, entry):
+    """Companion scans are siblings of the primary reference."""
+    yield file
+    for donor in entry.get('registration', {}).get('donors', []):
+        name = donor['file']
+        if not name or name != Path(name).name or name in ('.', '..'):
+            raise ValueError('An impression needs a filename in the same reference directory.')
+        source = file.with_name(name)
+        if source.resolve().parent != file.resolve().parent:
+            raise ValueError('An impression must stay in the reference directory.')
+        yield source
+
+
+def registered_frame(image, frame):
+    """Level a printed border on the common grid before making the tone layers."""
+    crop = rectify_frame(image, frame['corners'], clip=True)
+    if frame.get('square'):
+        if abs(crop.width - crop.height) > min(crop.size) * .05:
+            raise ValueError('A square frame needs nearly equal measured sides.')
+        side = round((crop.width + crop.height) / 2)
+        crop = crop.resize((side, side), Image.Resampling.BICUBIC)
+    if 'rules' not in frame:
+        return crop
+    rules = frame['rules']
+    if len(rules) != 4:
+        raise ValueError('A border needs four rules in clockwise order from the top.')
+    # Inspect all sides before replacing any ink at the corners.
+    for i, (width, tone) in enumerate(rules):
+        edge = crop.rotate(90 * i, expand=True)
+        if not (type(width) is int and 1 <= width <= edge.height / 10 and
+                type(tone) is int and 0 <= tone < 255):
+            raise ValueError('Invalid frame rule width or tone.')
+        strip = edge.crop((0, 0, edge.width, 2 * width))
+        marked = strip.point(lambda v: 255 if v < 210 else 0).getprojection()[0]
+        if sum(bool(v) for v in marked) < edge.width * .6:
+            raise ValueError('Frame rule lacks a visible printed edge.')
+    overlay = Image.new('L', crop.size, 255)
+    for width, tone in rules:
+        overlay.paste(tone, (0, 0, overlay.width, width))
+        overlay = overlay.transpose(Image.Transpose.ROTATE_90)
+    return ImageChops.darker(crop, overlay)
+
+
+def registered_image(images, entry):
+    """Align measured impressions before applying the shared tracing recipe."""
+    def crop(image, box, settings):
+        x, y, right, bottom = box
+        if not (0 <= x < right <= image.width and 0 <= y < bottom <= image.height):
+            raise ValueError('An impression lies outside its reference image.')
+        black, white = settings['levels']
+        if not 0 <= black < white <= 255:
+            raise ValueError('Expected increasing black and paper levels.')
+        patch = image.crop(box).point(lambda v: round((v - black) * 255 / (white - black)))
+        draw = ImageDraw.Draw(patch)
+        for rect in settings.get('erase', []):
+            draw.rectangle(rect, fill=255)
+        return patch
+
+    spec = entry['registration']
+    base = crop(images[0], entry['box'], spec)
+    scale = spec.get('scale', 1)
+    if type(scale) is not int or not 1 <= scale <= 4:
+        raise ValueError('Registration scale must be an integer from one through four.')
+    size = (base.width * scale, base.height * scale)
+    if scale > 1:
+        base = base.resize(size, Image.Resampling.BICUBIC)
+    for image, donor in zip(images[1:], spec.get('donors', []), strict=True):
+        patch = crop(image, donor['box'], donor)
+        a, b, c, d, e, f = donor['affine']
+        if not all(math.isfinite(t) for t in (a, b, c, d, e, f)) or a*e <= b*d:
+            raise ValueError('Registration needs a finite, orientation-preserving transform.')
+        aligned = patch.transform(size, Image.Transform.AFFINE,
+                                  (a/scale, b/scale, c, d/scale, e/scale, f),
+                                  Image.Resampling.BICUBIC, fillcolor=255)
+        weight = donor['weight']
+        dark, light = donor.get('recovery', [0, 0])
+        if not all(0 <= v <= 1 for v in (weight, dark, light)):
+            raise ValueError('Impression weights must lie between zero and one.')
+        # Prefer surviving strokes on pale paper while protecting deep shading.
+        mixed = Image.blend(base, aligned, weight)
+        ink = ImageChops.darker(base, aligned)
+        base = Image.composite(Image.blend(mixed, ink, light),
+                               Image.blend(mixed, ink, dark), mixed)
+    if 'frame' in spec:
+        base = registered_frame(base, spec['frame'])
+    return base, entry | {'box': [0, 0, *base.size]}
+
+
 def prepare_entry(task):
     file, entry, layers, signature, cached, potrace, label = task
     if cached and cached.exists():
         return json.loads(cached.read_text())
-    if file not in _decoded_images:
-        _decoded_images[file] = Image.open(file).convert('L')
-    image = _decoded_images[file]
     try:
+        images = []
+        for source in impression_files(file, entry):
+            if source not in _decoded_images:
+                with Image.open(source) as page:
+                    _decoded_images[source] = page.convert('L')
+            images.append(_decoded_images[source])
+        image = images[0]
+        if 'registration' in entry:
+            image, entry = registered_image(images, entry)
         result = {'solid': trace(image, entry, potrace), 'tones': {}}
         if 'multitone' in entry:
             result['tones'] = trace_tones(image, entry, layers, potrace)
@@ -579,6 +673,7 @@ def prepare_entry(task):
 
 def prepare(family, output, potrace, cache=None, jobs=1):
     require_potrace(potrace)
+    _decoded_images.clear()
     manifest = json.loads((family/'source/tracing.json').read_text())
     if manifest.get('mode') == 'glyph-revision':
         raise ValueError('Use trace_revisions.py for a glyph-revision recipe.')
@@ -590,10 +685,13 @@ def prepare(family, output, potrace, cache=None, jobs=1):
     icon_map = {chr(int(i['codepoint'], 16)): i for i in m.get('icons', [])}
     for ch, entry in manifest['glyphs'].items():
         file = family/entry['file']
-        if file not in source_hashes:
-            source_hashes[file] = hashlib.sha256(file.read_bytes()).hexdigest()
+        hashes = []
+        for source in impression_files(file, entry):
+            if source not in source_hashes:
+                source_hashes[source] = hashlib.sha256(source.read_bytes()).hexdigest()
+            hashes.append(source_hashes[source])
         layers = icon_map.get(ch, {}).get('multitone_layers', [])
-        signature = json.dumps([tool_hash, source_hashes[file], entry, layers], sort_keys=True)
+        signature = json.dumps([tool_hash, hashes, entry, layers], sort_keys=True)
         cached = cache / (hashlib.sha256(signature.encode()).hexdigest() + '.json') if cache else None
         tasks.append((file, entry, layers, signature, cached, potrace, icon_map.get(ch, {}).get('id', ch)))
     if jobs > 1:

@@ -23,6 +23,100 @@ import trace_specimen as tracing
 
 
 class TracingTests(unittest.TestCase):
+    def test_registered_impressions_recover_missing_ink_at_a_measured_offset(self):
+        first = Image.new('L', (20, 18), 218)
+        first.putpixel((4, 6), 19)
+        second = Image.new('L', (22, 20), 227)
+        second.putpixel((11, 10), 50)
+        second.putpixel((13, 11), 41)
+        donor = dict(file='b.png', box=[6, 4, 18, 17], levels=[50, 227],
+                     affine=[1, 0, 2, 0, 1, 1], weight=0, recovery=[1, 1],
+                     erase=[[7, 7, 7, 7]])
+        spec = dict(levels=[19, 218], donors=[donor])
+        entry = dict(box=[3, 4, 14, 16], registration=spec)
+        before = [im.tobytes() for im in [first, second]]
+        result, recipe = tracing.registered_image([first, second], entry)
+        self.assertEqual([0, 0, 11, 12], recipe['box'])
+        self.assertEqual([3, 4, 14, 16], entry['box'])
+        self.assertEqual(0, result.getpixel((1, 2)))
+        self.assertEqual(0, result.getpixel((3, 5)))
+        self.assertEqual(2, result.tobytes().count(b'\x00'))
+        self.assertEqual(255, result.getpixel((10, 11)))
+        self.assertEqual(before, [im.tobytes() for im in [first, second]])
+        spec['scale'] = 2
+        larger, scaled = tracing.registered_image([first, second], entry)
+        self.assertEqual([0, 0, 22, 24], scaled['box'])
+        self.assertLess(larger.getpixel((6, 10)), 130)
+        self.assertEqual(255, larger.getpixel((10, 12)))
+
+    def test_registration_cache_uses_current_donor_contents(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / 'source').mkdir()
+            (root / 'reference').mkdir()
+            page = Image.new('L', (8, 8), 255)
+            page.save(root / 'reference/a.png')
+            donor = root / 'reference/b.png'
+            page.save(donor)
+            crop = dict(box=[0, 0, 8, 8], levels=[0, 255])
+            partner = dict(**crop, file=donor.name, affine=[1, 0, 0, 0, 1, 0], weight=1)
+            entry = dict(file='reference/a.png', box=crop['box'],
+                         registration=dict(levels=crop['levels'], donors=[partner]))
+            (root / 'source/tracing.json').write_text(json.dumps({'glyphs': {'A': entry}}))
+            (root / 'source/companions.json').write_text('{"glyphs": {}, "aliases": {}}')
+            with (patch.object(tracing, 'require_potrace'),
+                  patch.object(tracing.fontrevival, 'metadata', return_value={}),
+                  patch.object(tracing, 'trace', return_value={}) as trace,
+                  patch.object(tracing, 'assemble')):
+                def prepare():
+                    tracing.prepare(root, root / 'test.otf', 'potrace', cache=root / 'cache')
+                prepare()
+                prepare()
+                self.assertEqual(1, trace.call_count)
+                self.assertEqual(255, trace.call_args.args[0].getpixel((3, 4)))
+                page.putpixel((3, 4), 0)
+                page.save(donor)
+                prepare()
+                self.assertEqual(2, trace.call_count)
+                self.assertEqual(0, trace.call_args.args[0].getpixel((3, 4)))
+
+    def test_registered_frame_keeps_each_measured_edge_and_requires_ink(self):
+        page = Image.new('L', (69, 66), 255)
+        frame = dict(corners=[[4, 3], [65, 3], [65, 62], [4, 62]], square=True,
+                     rules=[[1, 10], [2, 20], [3, 30], [4, 40]])
+        with self.assertRaisesRegex(ValueError, 'visible printed edge'):
+            tracing.registered_frame(page, frame)
+        ImageDraw.Draw(page).rectangle((4, 3, 64, 61), outline=120)
+        page.putpixel((34, 31), 12)
+        before = page.tobytes()
+        result = tracing.registered_frame(page, frame)
+        self.assertEqual((60, 60), result.size)
+        for i, (width, tone) in enumerate(frame['rules']):
+            side = result.rotate(i * 90, expand=True)
+            self.assertEqual(tone, side.getpixel((30, width - 1)))
+            self.assertGreater(side.getpixel((30, width)), 100)
+        self.assertEqual(before, page.tobytes())
+        self.assertLess(result.crop((20, 20, 40, 40)).getextrema()[0], 200)
+        rectangle = dict(corners=[[4, 3], [64, 3], [64, 43], [4, 43]])
+        self.assertEqual((60, 40), tracing.registered_frame(page, rectangle).size)
+        with self.assertRaisesRegex(ValueError, 'nearly equal'):
+            tracing.registered_frame(page, rectangle | {'square': True})
+
+    def test_registration_rejects_invalid_references_and_geometry(self):
+        page = Image.new('L', (10, 10), 255)
+        box = [0, 0, 8, 8]
+        donor = dict(file='b.png', box=box, levels=[51, 214],
+                     affine=[1, 0, 0, 0, 1, 0], weight=.2)
+        def recipe(**changes):
+            return dict(box=box, registration=dict(levels=[0, 250], donors=[donor | changes]))
+        for name in ('../ink.png', '/ink.png', '', '..'):
+            with self.assertRaises(ValueError):
+                list(tracing.impression_files(Path('reference/a.png'), recipe(file=name)))
+        for changes in [dict(box=[0, 0, 11, 9]), dict(levels=[71, 70]), dict(weight=-.1),
+                        dict(affine=[1, 0, 0, 0, -1, 0]), dict(affine=[1, 0, 0, 0, 0, 0])]:
+            with self.assertRaises(ValueError):
+                tracing.registered_image([page, page], recipe(**changes))
+
     def test_pale_foil_retains_contrast_after_turn_and_erasure(self):
         image = Image.new('L', (42, 38), 37)
         draw = ImageDraw.Draw(image)

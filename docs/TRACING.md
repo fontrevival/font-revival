@@ -50,6 +50,32 @@ Each family prepared with the tracer keeps:
 
 ## Crop cleanup and outline fitting
 
+When several impressions of the same cut preserve different fine strokes,
+an optional `registration` object aligns them before cleanup. The primary
+`file` and `box` still supply the unaltered comparison proof. Give the
+primary crop its measured `levels` (black, paper), optional local `erase`
+rectangles, and an integer `scale` from one through four. In `donors`, list
+each sibling filename, crop box, levels and any local erasures. The six
+`affine` values map primary crop coordinates to donor crop coordinates in
+native pixels, in Pillow order. Measure these on matching engraved details.
+
+The tracer samples each donor once on the output grid. Its `weight` sets
+the fraction of the aligned impression in the blend. Optional `recovery`
+gives the fractions of the darker sample to retain in shadows and highlights,
+interpolated by the blended grey value. All three fractions range from zero
+to one. Review the result for doubled lines and filled counters. Registration
+erasures use unscaled crop coordinates. Normal cleanup settings apply to the
+combined grid after registration.
+
+For a ruled border, `registration.frame.corners` gives the measured outer
+corners on the combined grid, clockwise from the upper left. The tracer
+levels the edges and clips exterior marks before separating the inks. Give
+`square` only for a documented square design with nearly equal measured
+sides. Optional `rules` pairs record each edge's width in grid pixels and
+grey level, starting with the top and proceeding clockwise. Each side
+must have surviving ink. Use the same grid and corner order when measuring
+the thin and heavy sides of a shaded frame.
+
 The tracer caches each decoded image, works on small crops, blurs by 0.55 pixels,
 thresholds at 135, retains the largest connected ink component, and fills enclosed
 white specks of at most eight pixels. Per-glyph settings override these defaults.

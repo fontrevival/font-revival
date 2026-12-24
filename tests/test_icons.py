@@ -21,7 +21,7 @@ from fontTools.pens.svgPathPen import SVGPathPen
 from fontTools.svgLib.path import parse_path
 from fontTools.ttLib import TTFont
 from fontTools import subset
-from PIL import Image
+from PIL import Image, ImageDraw, ImageFont
 
 REPO = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO / 'scripts'))
@@ -31,6 +31,29 @@ spec.loader.exec_module(revival)
 
 
 class CommittedIconProofTests(unittest.TestCase):
+    def test_long_proof_caption_keeps_the_credit_on_the_canvas(self):
+        image = Image.new("L", (1200, 690))
+        credit = ("The Printers’ Handy Book of Specimens, MacKellar, Smiths & Jordan, "
+                  "Philadelphia, 1876, archive n519, printed page 343")
+        note = "source detail retained / MIT digital revival"
+        revival.draw_proof_caption(ImageDraw.Draw(image), 624, image.width,
+                                   ImageFont.load_default(size=22), 255, credit, note)
+        self.assertLessEqual(image.getbbox()[2], 1160)
+        self.assertLess(image.getbbox()[3], image.height)
+        for y, text in [(624, credit), (648, note)]:
+            expected = Image.new("L", (1200, 24))
+            ImageDraw.Draw(expected).text((40, 0), text, font=ImageFont.load_default(size=18), fill=255)
+            self.assertEqual(image.crop((0, y, 1200, y + 24)).tobytes(), expected.tobytes())
+
+    def test_numbered_specimen_fits_pdf_heading(self):
+        title = ("White diamonds and smaller dark pearls between fine striped rails / "
+                 "No. MacKellar Numbered Borders 2, 12-point trade stock, No. 1221, straight ornament")
+        proof = revival.canvas.Canvas(io.BytesIO(), pagesize=(842, 595))
+        revival.draw_proof_title(proof, title, {'printed_page': 693})
+        self.assertAlmostEqual(proof.stringWidth(title), 770)
+        revival.draw_proof_title(proof, 'Short title', {'printed_page': 693})
+        self.assertEqual(proof.stringWidth('Short title'), revival.pdfmetrics.stringWidth('Short title', 'Helvetica', 18))
+
     def test_small_collection_proofs_match_committed_outputs(self):
         # Most icon tests build their fixture first. Keep a committed family as
         # a reference so shared proof changes cannot silently stale old releases.
