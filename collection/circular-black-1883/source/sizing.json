@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "notes": "Capitals measure about 1200 units. A short letter measures about 720. The ascenders, figures, extenders and two sorts of dot have separate limits.",
+  "rules": [
+    {
+      "characters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "notes": "The capitals in the large bank setting and the signed plate have small overshoots.",
+      "y_max": [
+        1175,
+        1234
+      ]
+    },
+    {
+      "characters": "AHJPSY",
+      "notes": "The returning strokes fall well below the feet of their neighbours.",
+      "y_min": [
+        -455,
+        -315
+      ]
+    },
+    {
+      "characters": "BCDEFGIKLMNOQRTUVWXZ",
+      "notes": "The skirts, points, round bases and the tail on Q cross the baseline.",
+      "y_min": [
+        -105,
+        -16
+      ]
+    },
+    {
+      "characters": "acegmnopqrsuwxyzæœ",
+      "notes": "The body in Cashtown and the two compound vowels occupies about three fifths of a capital.",
+      "y_max": [
+        698,
+        758
+      ]
+    },
+    {
+      "characters": "bfhkl",
+      "notes": "The tall loops and hooks approach the capital line.",
+      "y_max": [
+        1094,
+        1198
+      ]
+    },
+    {
+      "characters": "dt",
+      "notes": "The d in Wildman and t of National end short of the capitals.",
+      "y_max": [
+        963,
+        998
+      ]
+    },
+    {
+      "characters": "ij",
+      "notes": "The dot has a short curved tail. The grant pairs i and j.",
+      "y_max": [
+        1072,
+        1098
+      ]
+    },
+    {
+      "characters": "v",
+      "notes": "The curve rises over the body in Five Dollars.",
+      "y_max": [
+        855,
+        890
+      ]
+    },
+    {
+      "characters": "ghjpqxyz",
+      "notes": "The lower loops, hooks and stems extend below the body.",
+      "y_min": [
+        -397,
+        -288
+      ]
+    },
+    {
+      "characters": "&",
+      "notes": "The high curl in Typograph & Co. reaches above the short letters.",
+      "y_max": [
+        896,
+        924
+      ]
+    },
+    {
+      "characters": "$",
+      "notes": "Two vertical lines extend above and below the dollar in the large cheque.",
+      "y_max": [
+        953,
+        980
+      ],
+      "y_min": [
+        -288,
+        -260
+      ]
+    },
+    {
+      "characters": "01234579",
+      "notes": "The figures in the Philadelphia cheque are shorter than capitals.",
+      "y_max": [
+        754,
+        842
+      ]
+    },
+    {
+      "characters": "68",
+      "notes": "The tops of 6 and 8 rise above the other figures.",
+      "y_max": [
+        892,
+        982
+      ]
+    },
+    {
+      "characters": "12479",
+      "notes": "The terminal strokes descend below the figure line in the patent and the cheque.",
+      "y_min": [
+        -184,
+        -82
+      ]
+    },
+    {
+      "characters": ".,",
+      "notes": "The point and comma after the date have lozenge heads.",
+      "y_max": [
+        178,
+        210
+      ]
+    },
+    {
+      "characters": ",",
+      "notes": "A light tail curves to the left.",
+      "y_min": [
+        -227,
+        -205
+      ]
+    },
+    {
+      "characters": "’'",
+      "notes": "The mark in Owner’s on the 1885 page sits near the upper line.",
+      "y_max": [
+        1029,
+        1060
+      ],
+      "y_min": [
+        752,
+        783
+      ]
+    },
+    {
+      "characters": "-",
+      "notes": "Seventy-eight shows the two strokes just above the centre of the short body.",
+      "y_max": [
+        452,
+        493
+      ],
+      "y_min": [
+        265,
+        289
+      ]
+    },
+    {
+      "characters": "·",
+      "notes": "A single dot in the Philadelphia cheque.",
+      "y_max": [
+        484,
+        510
+      ],
+      "y_min": [
+        292,
+        322
+      ]
+    },
+    {
+      "characters": "⁘",
+      "notes": "The four dots stand between John and Wildman.",
+      "y_max": [
+        655,
+        691
+      ],
+      "y_min": [
+        212,
+        243
+      ]
+    }
+  ]
+}
