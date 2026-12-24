@@ -4,7 +4,7 @@
   "kind": "icons",
   "name": "Cincinnati Job Initials 1888",
   "style": "Regular",
-  "version": "1.001",
+  "version": "1.002",
   "year": 1888,
   "postscript_name": "CincinnatiJobInitials1888-Regular",
   "foundry": "Cincinnati Type Foundry",
@@ -12,8 +12,8 @@
   "license": "MIT OR OFL-1.1",
   "copyright": "Copyright (c) 2026 Harold Lehmann",
   "description": "Decorative initials with inset ornaments, loops, pendants and scrolls from short settings of Cincinnati job types.",
-  "observed": "The Æsthetic settings show a curled leg on the R in RANTER and a pointed leg on the R in RATS. Grolier and Pencraft place long flourishes above or below the following letters. Lady Text includes a deep spiral below the E in EXHIBIT. The Grolier D has a separate dot on the lower flourish. A fine hook lies inside C.",
-  "reconstructed": "The letters follow individual printed impressions. Short joins in the ornaments connect surviving strokes across small scan breaks. The seven Grolier initials use clearer impressions from 1892 to 1898 to recover fine strokes. The Cincinnati references identify their original positions.",
+  "observed": "The Æsthetic settings show a curled leg on the R in RANTER and a pointed leg on the R in RATS. Grolier and Pencraft place long flourishes above or below the following letters. Lady Text includes a deep spiral below the E in EXHIBIT. The Grolier D has a separate dot on the lower flourish. A fine hook lies inside C. The Pencraft H in History has a left curl and the D has a detached stroke inside the bowl.",
+  "reconstructed": "The letters follow individual printed impressions. Short joins in the ornaments connect surviving strokes across small scan breaks. The seven Grolier initials use clearer impressions from 1892 to 1898 to recover fine strokes. The Cincinnati references identify their original positions. Five Pencraft initials follow the clearer hairlines in the Philadelphia and collective specimens. The E and L retain their Cincinnati outlines.",
   "sources": [
     {
       "title": "The Seventeenth Book of Specimens from the Cincinnati Type Foundry, 1888. New York Public Library copy, HathiTrust page 365, printed page 139.",
@@ -153,6 +153,68 @@
         2673,
         4396
       ]
+    },
+    {
+      "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n61, printed page 57",
+      "url": "https://archive.org/details/specimensofprint00mackrich/page/n61/mode/1up",
+      "file": "reference/mackellar-1892-n0061-upright.png",
+      "rights": "United States publication of 1892. Public domain by age.",
+      "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+      "sha256": "d31e6173c9974e0759c4847bfeaf33b95bc49f0c299adb4f52b0c01e2f8d82e9",
+      "pixels": [
+        3336,
+        5010
+      ],
+      "pdf_page": null,
+      "archive_leaf": 61,
+      "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0061.jp2",
+      "printed_page": 57,
+      "camera_sha256": "e0bbd66c26c46c12508bb63eeaee4f0fe8a7bd88a81dd65062b8f84b840d7be8",
+      "camera_pixels": [
+        5010,
+        3336
+      ],
+      "clockwise": 90,
+      "conversion": "Turn the original camera image clockwise by the signed angle in degrees, then retain the greyscale samples without scaling."
+    },
+    {
+      "title": "American Type Founders Company, Specimens of Type, 1896, part 15, printed page 275, PDF page 16",
+      "file": "reference/american-type-founders-company-1896-p275.jpg",
+      "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-15-publicdomain.pdf#page=16",
+      "rights": "United States public domain printing of 1896. The reference is a photograph of an original specimen page in the Garland facsimile.",
+      "rights_url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-15-publicdomain.pdf",
+      "printed_page": 275,
+      "pdf_part": 15,
+      "pdf_page": 16,
+      "pdf_sha256": "7fa9fa630fd985924bd28fed39d96fae2108985a417d2069273d12efeccc98cb",
+      "sha256": "d60a65d0f0af747d86992e2d8dca5a1e6cdb4e4116ad1756e36041dc98fc0bbf",
+      "pixels": [
+        5080,
+        7007
+      ]
+    },
+    {
+      "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n60, printed page 56",
+      "url": "https://archive.org/details/specimensofprint00mackrich/page/n60/mode/1up",
+      "file": "reference/mackellar-1892-n0060-upright.png",
+      "rights": "United States publication of 1892. Public domain by age.",
+      "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+      "sha256": "f598d0708f5f303270a8f35e35cb56b1a4f7586135a3ca5418ef6cf1645363bb",
+      "pixels": [
+        3336,
+        5010
+      ],
+      "pdf_page": null,
+      "archive_leaf": 60,
+      "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0060.jp2",
+      "printed_page": 56,
+      "camera_sha256": "d5ad098e7e06d5505067c44a3c572df87bdb40ca2e902c0d2b1aba233ce1989e",
+      "camera_pixels": [
+        5010,
+        3336
+      ],
+      "clockwise": 270,
+      "conversion": "Turn the original camera image clockwise by the signed angle in degrees, then retain the greyscale samples without scaling."
     }
   ],
   "icons": [
@@ -576,142 +638,156 @@
     },
     {
       "id": "cincinnati-1888-p382-job-pencraft-h",
-      "name": "Script H with tapered strokes",
+      "name": "Pencraft initial H with a curl on the left",
       "specimen_number": "Pencraft, H",
       "source_label": "Pencraft, H",
       "tags": [
-        "script",
-        "pen",
-        "tapered",
         "initial",
-        "H"
+        "script",
+        "Pencraft",
+        "H",
+        "flourished initial",
+        "crossbar",
+        "curl"
       ],
       "codepoint": "E014",
       "glyph": "uniE014",
       "source_index": 2,
       "printed_page": 156,
       "pdf_page": 382,
-      "recommended_min_px": 82,
+      "recommended_min_px": 100,
       "source_location": "New York Public Library copy, HathiTrust page 382, printed page 156"
     },
     {
       "id": "cincinnati-1888-p382-job-pencraft-n",
-      "name": "Script N with tapered strokes",
+      "name": "Pencraft initial N with a tapering diagonal",
       "specimen_number": "Pencraft, N",
       "source_label": "Pencraft, N",
       "tags": [
-        "script",
-        "pen",
-        "tapered",
         "initial",
-        "N"
+        "script",
+        "Pencraft",
+        "N",
+        "flourished initial",
+        "stem",
+        "diagonal"
       ],
       "codepoint": "E015",
       "glyph": "uniE015",
       "source_index": 2,
       "printed_page": 156,
       "pdf_page": 382,
-      "recommended_min_px": 82,
+      "recommended_min_px": 100,
       "source_location": "New York Public Library copy, HathiTrust page 382, printed page 156"
     },
     {
       "id": "cincinnati-1888-p382-job-pencraft-l",
-      "name": "Script L with tapered strokes",
+      "name": "Pencraft initial L with a sweeping foot",
       "specimen_number": "Pencraft No. 2, L",
       "source_label": "Pencraft No. 2, L",
       "tags": [
-        "script",
-        "pen",
-        "tapered",
         "initial",
-        "L"
+        "script",
+        "Pencraft",
+        "L",
+        "flourished initial",
+        "loop",
+        "sweep"
       ],
       "codepoint": "E016",
       "glyph": "uniE016",
       "source_index": 2,
       "printed_page": 156,
       "pdf_page": 382,
-      "recommended_min_px": 82,
+      "recommended_min_px": 100,
       "source_location": "New York Public Library copy, HathiTrust page 382, printed page 156"
     },
     {
       "id": "cincinnati-1888-p382-job-pencraft-e",
-      "name": "Script E with tapered strokes",
+      "name": "Pencraft initial E with a coiled head",
       "specimen_number": "Pencraft, E",
       "source_label": "Pencraft, E",
       "tags": [
-        "script",
-        "pen",
-        "tapered",
         "initial",
-        "E"
+        "script",
+        "Pencraft",
+        "E",
+        "flourished initial",
+        "coil",
+        "curve"
       ],
       "codepoint": "E017",
       "glyph": "uniE017",
       "source_index": 2,
       "printed_page": 156,
       "pdf_page": 382,
-      "recommended_min_px": 82,
+      "recommended_min_px": 100,
       "source_location": "New York Public Library copy, HathiTrust page 382, printed page 156"
     },
     {
       "id": "cincinnati-1888-p382-job-pencraft-d",
-      "name": "Script D with tapered strokes",
+      "name": "Pencraft initial D with a tapered upright",
       "specimen_number": "Pencraft, D",
       "source_label": "Pencraft, D",
       "tags": [
-        "script",
-        "pen",
-        "tapered",
         "initial",
-        "D"
+        "script",
+        "Pencraft",
+        "D",
+        "flourished initial",
+        "upright",
+        "curve"
       ],
       "codepoint": "E018",
       "glyph": "uniE018",
       "source_index": 2,
       "printed_page": 156,
       "pdf_page": 382,
-      "recommended_min_px": 82,
+      "recommended_min_px": 100,
       "source_location": "New York Public Library copy, HathiTrust page 382, printed page 156"
     },
     {
       "id": "cincinnati-1888-p382-job-pencraft-p",
-      "name": "Script P with tapered strokes",
+      "name": "Pencraft initial P with an inward curl",
       "specimen_number": "Pencraft, P",
       "source_label": "Pencraft, P",
       "tags": [
-        "script",
-        "pen",
-        "tapered",
         "initial",
-        "P"
+        "script",
+        "Pencraft",
+        "P",
+        "flourished initial",
+        "curl",
+        "loop"
       ],
       "codepoint": "E019",
       "glyph": "uniE019",
       "source_index": 2,
       "printed_page": 156,
       "pdf_page": 382,
-      "recommended_min_px": 82,
+      "recommended_min_px": 100,
       "source_location": "New York Public Library copy, HathiTrust page 382, printed page 156"
     },
     {
       "id": "cincinnati-1888-p382-job-pencraft-m",
-      "name": "Script M with tapered strokes",
+      "name": "Pencraft initial M with a pointed centre",
       "specimen_number": "Pencraft, M",
       "source_label": "Pencraft, M",
       "tags": [
-        "script",
-        "pen",
-        "tapered",
         "initial",
-        "M"
+        "script",
+        "Pencraft",
+        "M",
+        "flourished initial",
+        "wedge",
+        "sweep"
       ],
       "codepoint": "E01A",
       "glyph": "uniE01A",
       "source_index": 2,
       "printed_page": 156,
       "pdf_page": 382,
-      "recommended_min_px": 82,
+      "recommended_min_px": 100,
       "source_location": "New York Public Library copy, HathiTrust page 382, printed page 156"
     },
     {
