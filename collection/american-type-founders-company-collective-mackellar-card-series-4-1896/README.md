@@ -1,10 +1,10 @@
 # American Type Founders Company Collective MacKellar Card Series 4 1896
 
-Numbered Card Ornaments Series 4 from the 1896 American Type Founders Company Collective specimen.
+Card Ornaments Series 4 from MacKellar, Smiths & Jordan. Oak sprigs, birds, emblems and portraits first patented in 1883 appear together on page 632 of the American Type Founders Company specimen of 1896.
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**21 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**21 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/CollectiveMackellarCardSeries41896-Regular.otf) · [TTF](fonts/CollectiveMackellarCardSeries41896-Regular.ttf) · [WOFF2](web/CollectiveMackellarCardSeries41896-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -25,7 +25,7 @@ transparent background. Change `height` to resize it; the proportions are retain
 
 ```html
 <img src="collection/american-type-founders-company-collective-mackellar-card-series-4-1896/svg/american-type-founders-company-collective-1896-p632-cards4-1.svg"
-     alt="Tiny upturned oak leaf" height="96">
+     alt="Small oak leaf with a recurved stem" height="96">
 ```
 
 An `<img>` has its own colour context: page CSS cannot recolour its internal
@@ -53,7 +53,7 @@ and two strengths of red. Each colour and opacity can be changed independently.
     --fr-tertiary-opacity: 0.25;
   }
 </style>
-<svg class="revival-cut" role="img" aria-label="Tiny upturned oak leaf">
+<svg class="revival-cut" role="img" aria-label="Small oak leaf with a recurved stem">
   <use href="collection/american-type-founders-company-collective-mackellar-card-series-4-1896/web/icons.svg#american-type-founders-company-collective-1896-p632-cards4-1"></use>
 </svg>
 ```
@@ -78,7 +78,7 @@ the solid artwork; use the SVG examples above for three-tone artwork.
 <link rel="stylesheet" href="collection/american-type-founders-company-collective-mackellar-card-series-4-1896/web/icons.css">
 <span class="fr-icon fr-american-type-founders-company-collective-1896-p632-cards4-1" aria-hidden="true"
       style="font-size:96px;color:#a5422c"></span>
-<span>Tiny upturned oak leaf</span>
+<span>Small oak leaf with a recurved stem</span>
 ```
 
 The example hides a decorative icon from screen readers and supplies visible
@@ -98,13 +98,16 @@ The fonts and editable font source data are available under your choice of the [
 
 **Foundry:** MacKellar, Smiths & Jordan Foundry, Philadelphia
 
-**Designer:** Individual designers uncredited
+**Designer:** Herman Ihlenburg
 
-**Observed:** The plate attributes the original stock to the MacKellar, Smiths & Jordan Foundry, Philadelphia.
+**Observed:** Herman Ihlenburg assigned the design for 21 type ornaments to MacKellar, Smiths & Jordan on the sheet of 29 May 1883. The 1885 and 1892 books print the individual pieces and composed examples. The later Philadelphia impression preserves the engraving of the faces, feathers, scrolls and names in the medallion.
 
-**Interpreted or new:** The strongest isolated impressions define the individual contours. Additional arrangements and the native comparison are documented in the plate inventory.
+**Interpreted or new:** The drawings follow the 1892 camera image after correction for the lean of the printed rules. Faint stems, smoke and hatching are interpreted from the impressions. The names, categories, scale, bearings and Private Use positions are editorial. The sheet does not identify the sitter in No. 20.
 
-- [American Type Founders, Specimens of Type. Part 28, PDF p. 25, printed folio 632](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-28-ornaments-and-borders-publicdomain.pdf#page=25) — Historical American Type Founders publication in the US public domain. Native leaf from CircuitousRoot’s public-domain scan of the Garland facsimile. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
+- [American Type Founders Company, Specimens of Type, 1896, part 28, PDF page 25, printed page 632](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-28-ornaments-and-borders-publicdomain.pdf#page=25) — United States specimen of 1896. Public domain by age. This page reproduces the original printing in the Garland facsimile. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
+- [Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n351, printed page 423](https://archive.org/details/specimensofprint00mackrich/page/n351/mode/1up) — United States publication of 1892. Public domain by age. [Rights basis](https://archive.org/details/specimensofprint00mackrich).
+- [Eleventh Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1885, archive n689, printed page 605f](https://archive.org/details/cu31924032183760/page/n689/mode/1up) — United States publication of 1885. Public domain by age. [Rights basis](https://archive.org/details/cu31924032183760).
+- [United States Design Patent D013951, drawing sheet, Herman Ihlenburg](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D013951) — United States design patent drawing published in the nineteenth century. Public domain by age. [Rights basis](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D013951).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

@@ -3,7 +3,7 @@
   "kind": "icons",
   "id": "american-type-founders-company-display-companion-ornaments-1896",
   "name": "American Type Founders Company Display Companion Ornaments 1896",
-  "version": "1.000",
+  "version": "1.001",
   "style": "Regular",
   "postscript_name": "DisplayCompanionOrnaments1896-Regular",
   "year": 1896,
@@ -11,7 +11,7 @@
   "foundry": "American Type Founders Company",
   "description": "Independent companion casts from seven separately labelled display series.",
   "observed": "Original Bijou, Chic, Artistic, Eastlake, Attic, Glyptic No. 2 and Outing impressions, individually selected from independently spaced setting marks.",
-  "reconstructed": "Each complete, individually spaced cast is traced from its recorded native crop. The original internal apertures and separate ink elements are retained.",
+  "reconstructed": "Individually spaced marks from the display series. The Bijou separator follows the clear gaps and tapered ends on the 1892 page, with the scale, orientation and advance of the later setting. The other curves follow isolated impressions on their cited pages.",
   "license": "MIT OR OFL-1.1",
   "copyright": "Copyright (c) 2026 Harold Lehmann",
   "sample_text": "            ",
@@ -127,25 +127,90 @@
         7007
       ],
       "provider_pdf_sha256": "65def81fe6a6d810e7a2deb9acae3358381f88203f1586eef3d25536a0ed2974"
+    },
+    {
+      "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n55, printed page 51",
+      "url": "https://archive.org/details/specimensofprint00mackrich/page/n55/mode/1up",
+      "file": "reference/mackellar-1892-n0055-upright.png",
+      "rights": "United States publication of 1892. Public domain by age.",
+      "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+      "sha256": "fa2175f866878fa5dcec8d948ce831a099247511e29cc08f012e4daba4a2c05b",
+      "pixels": [
+        3336,
+        5010
+      ],
+      "pdf_page": null,
+      "archive_leaf": 55,
+      "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0055.jp2",
+      "printed_page": 51,
+      "camera_sha256": "54f7d5a7dc348e62a17a37a138334d5cbe2514beef7267dec17d4e1dd0c2901c",
+      "camera_pixels": [
+        5010,
+        3336
+      ],
+      "clockwise": 90,
+      "conversion": "Turn the original camera image clockwise by the signed angle in degrees, then retain the greyscale samples without scaling."
+    },
+    {
+      "title": "Eleventh Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1885, archive n91, printed page 62b",
+      "url": "https://archive.org/details/cu31924032183760/page/n91/mode/1up",
+      "rights_url": "https://archive.org/details/cu31924032183760",
+      "rights": "United States publication of 1885. Public domain by age.",
+      "archive_leaf": 91,
+      "archive_member": "cu31924032183760_jp2/cu31924032183760_0091.jp2",
+      "pdf_page": null,
+      "file": "reference/mackellar-1885-n0091.jp2",
+      "sha256": "f83d529a90a6c86058f7fd40bc3219128690130a10e8831142772b462f144376",
+      "pixels": [
+        2780,
+        3802
+      ],
+      "printed_folio": "62b"
+    },
+    {
+      "title": "John Ryan Foundry, Baltimore, 1894, archive n217, printed page 211",
+      "url": "https://archive.org/details/lateststandardfa00ryan/page/n217/mode/1up",
+      "rights_url": "https://archive.org/details/lateststandardfa00ryan",
+      "rights": "United States publication of 1894. Public domain by age.",
+      "archive_leaf": 217,
+      "archive_member": "lateststandardfa00ryan_jp2/lateststandardfa00ryan_0217.jp2",
+      "printed_page": 211,
+      "pdf_page": null,
+      "sha256": "fc0eb9afcfab57407b486eb3dbc436f0ad52b3540295d1caa087216cb3bb2b9b",
+      "pixels": [
+        2413,
+        3816
+      ],
+      "file": "reference/john-ryan-1894-n0217.jp2"
     }
   ],
   "icons": [
     {
       "id": "american-type-founders-company-1896-p253-bijou-rosette-1",
-      "name": "Bijou pointed petal rosette",
+      "name": "Bijou word separator with eight tapered rays",
       "specimen_number": "24-point",
-      "printed_page": 253,
-      "pdf_page": 2,
-      "source_index": 0,
-      "source_label": "ATF Collective Specimen, part 15, printed p. 253, Bijou No. 24-point",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_index": 7,
+      "source_label": "Bijou, after Perpetual",
       "tags": [
         "letterpress",
         "typographic ornament",
-        "bijou"
+        "bijou",
+        "word separator",
+        "rosette",
+        "rays"
       ],
       "codepoint": "E000",
       "glyph": "uniE000",
-      "recommended_min_px": 76
+      "recommended_min_px": 76,
+      "catalogue_location": {
+        "source_index": 0,
+        "printed_page": 253,
+        "pdf_page": 2,
+        "source_label": "ATF Collective Specimen, part 15, printed p. 253, Bijou No. 24-point"
+      },
+      "source_location": "MacKellar, Smiths & Jordan, 1892, archive n55, printed page 51, Bijou, after Perpetual"
     },
     {
       "id": "american-type-founders-company-1896-p262-chic-rosette-3",

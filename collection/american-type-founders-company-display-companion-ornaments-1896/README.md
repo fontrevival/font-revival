@@ -4,7 +4,7 @@ Independent companion casts from seven separately labelled display series.
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**13 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**13 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/DisplayCompanionOrnaments1896-Regular.otf) · [TTF](fonts/DisplayCompanionOrnaments1896-Regular.ttf) · [WOFF2](web/DisplayCompanionOrnaments1896-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -25,7 +25,7 @@ transparent background. Change `height` to resize it; the proportions are retain
 
 ```html
 <img src="collection/american-type-founders-company-display-companion-ornaments-1896/svg/american-type-founders-company-1896-p253-bijou-rosette-1.svg"
-     alt="Bijou pointed petal rosette" height="96">
+     alt="Bijou word separator with eight tapered rays" height="96">
 ```
 
 An `<img>` has its own colour context: page CSS cannot recolour its internal
@@ -53,7 +53,7 @@ and two strengths of red. Each colour and opacity can be changed independently.
     --fr-tertiary-opacity: 0.25;
   }
 </style>
-<svg class="revival-cut" role="img" aria-label="Bijou pointed petal rosette">
+<svg class="revival-cut" role="img" aria-label="Bijou word separator with eight tapered rays">
   <use href="collection/american-type-founders-company-display-companion-ornaments-1896/web/icons.svg#american-type-founders-company-1896-p253-bijou-rosette-1"></use>
 </svg>
 ```
@@ -78,7 +78,7 @@ the solid artwork; use the SVG examples above for three-tone artwork.
 <link rel="stylesheet" href="collection/american-type-founders-company-display-companion-ornaments-1896/web/icons.css">
 <span class="fr-icon fr-american-type-founders-company-1896-p253-bijou-rosette-1" aria-hidden="true"
       style="font-size:96px;color:#a5422c"></span>
-<span>Bijou pointed petal rosette</span>
+<span>Bijou word separator with eight tapered rays</span>
 ```
 
 The example hides a decorative icon from screen readers and supplies visible
@@ -102,7 +102,7 @@ The fonts and editable font source data are available under your choice of the [
 
 **Observed:** Original Bijou, Chic, Artistic, Eastlake, Attic, Glyptic No. 2 and Outing impressions, individually selected from independently spaced setting marks.
 
-**Interpreted or new:** Each complete, individually spaced cast is traced from its recorded native crop. The original internal apertures and separate ink elements are retained.
+**Interpreted or new:** Individually spaced marks from the display series. The Bijou separator follows the clear gaps and tapered ends on the 1892 page, with the scale, orientation and advance of the later setting. The other curves follow isolated impressions on their cited pages.
 
 - [American Type Founders Company Collective Specimen Book, printed p. 253, part 15 PDF page 2](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-15-publicdomain.pdf#page=2) — Original United States plate published in 1895/6, public domain. CircuitousRoot scan from the Garland facsimile. The original historical page is retained. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
 - [American Type Founders Company Collective Specimen Book, printed p. 262, part 15 PDF page 11](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-15-publicdomain.pdf#page=11) — Original United States plate published in 1895/6, public domain. CircuitousRoot scan from the Garland facsimile. The original historical page is retained. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
@@ -111,6 +111,9 @@ The fonts and editable font source data are available under your choice of the [
 - [American Type Founders Company Collective Specimen Book, printed p. 299, part 16 PDF page 11](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-16-devinne-etc-publicdomain.pdf#page=11) — Original United States plate published in 1895/6, public domain. CircuitousRoot scan from the Garland facsimile. The original historical page is retained. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
 - [American Type Founders Company Collective Specimen Book, printed p. 301, part 16 PDF page 13](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-16-devinne-etc-publicdomain.pdf#page=13) — Original United States plate published in 1895/6, public domain. CircuitousRoot scan from the Garland facsimile. The original historical page is retained. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
 - [American Type Founders Company Collective Specimen Book, printed p. 304, part 16 PDF page 16](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-16-devinne-etc-publicdomain.pdf#page=16) — Original United States plate published in 1895/6, public domain. CircuitousRoot scan from the Garland facsimile. The original historical page is retained. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
+- [Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n55, printed page 51](https://archive.org/details/specimensofprint00mackrich/page/n55/mode/1up) — United States publication of 1892. Public domain by age. [Rights basis](https://archive.org/details/specimensofprint00mackrich).
+- [Eleventh Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1885, archive n91, printed page 62b](https://archive.org/details/cu31924032183760/page/n91/mode/1up) — United States publication of 1885. Public domain by age. [Rights basis](https://archive.org/details/cu31924032183760).
+- [John Ryan Foundry, Baltimore, 1894, archive n217, printed page 211](https://archive.org/details/lateststandardfa00ryan/page/n217/mode/1up) — United States publication of 1894. Public domain by age. [Rights basis](https://archive.org/details/lateststandardfa00ryan).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and
