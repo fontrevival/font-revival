@@ -1,5 +1,9 @@
 # Changes
 
+## 1.003
+
+- Rejoin the thin upper edge of the trefoil cross and align the shank.
+
 ## 1.002
 
 - Recover the inset rules and small stars on the cross with a stepped pedestal.

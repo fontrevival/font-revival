@@ -34,3 +34,19 @@ The comparison inventory in `palmer-rey-1887-comparisons.json` gives the previou
 ## Newspaper subjects
 
 The University of Chicago copy of John Lindsay’s specimen shows the same small cuts on PDF page 51. The numbers in the two settings correspond even where the spacing differs. The inventory describes the features that identify Nos. 2, 11, 23, 49, 58, 84 and 105. No. 2 has a broader crown than the other top hat at No. 17. No. 49 shows the muzzle and carriage behind a single spoked wheel. The earlier drawing sources remain in use.
+
+## Newspaper cuts in the Chicago guide of 1890
+
+Compare the numbered cuts on printed pages 508–516 with the
+primary impressions. The Chicago examples often print more heavily.
+Use the dark edges to confirm the direction of a line and the
+lighter impression to separate fine details.
+
+No. 353 in Chicago. The top and front bear marks. No. 353 shows the dark right panel of this chest. No. 657 and the Boston packaged tea cut have similar top markings, a light square on the front and parallel shading. The tea trade identification is probable. No dial, hinges or handle are visible. Follow the surviving verticals across the gaps in the hatching.
+
+See `news-comparisons.json` for the crops and measurements. Apply
+the local corrections in the orientation of the drawing. The six
+numbers of the transform put each result into its earlier frame
+at a uniform scale. The outlines in `glyphs/` include the estimated
+joins, alignment and removal of isolated flecks. The advance and
+any separate tonal drawings keep their earlier values.

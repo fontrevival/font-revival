@@ -4,7 +4,7 @@ Individually numbered advertising, trade, pictorial and emblematic engravings.
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**260 icon(s) · Version 1.009 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**260 icon(s) · Version 1.010 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/RyanNewspaperCuts1894-Regular.otf) · [TTF](fonts/RyanNewspaperCuts1894-Regular.ttf) · [WOFF2](web/RyanNewspaperCuts1894-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -102,7 +102,7 @@ The fonts and editable font source data are available under your choice of the [
 
 **Observed:** The published drawings follow the numbered original impressions. The inventory retains each source location and design decision. The 1885 MacKellar devotional plates provide a stronger ink edge for the cuts identified in the source register.
 
-**Interpreted or new:** Contours follow native impressions with digital edge fitting, three discrete engraving tones and margins.
+**Interpreted or new:** Contours follow native impressions with digital edge fitting, three discrete engraving tones and margins. Restore the long guns and target, the score and piano feet, the cords of the scales and the upper trefoil and rays of the cross. Local monochrome repairs use the surviving lines and Chicago comparisons. The joins are estimates.
 
 - [John Ryan Foundry, Latest and Standard Faces in Type (1894), Newspaper Cuts, printed p. 385, archive leaf 291](https://archive.org/details/lateststandardfa00ryan/page/n291/mode/1up) — 1894 United States foundry publication in the public domain. Library of Congress copy digitized by Internet Archive. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
 - [John Ryan Foundry, Latest and Standard Faces in Type (1894), Newspaper Cuts, printed p. 386, archive leaf 292](https://archive.org/details/lateststandardfa00ryan/page/n292/mode/1up) — 1894 United States foundry publication in the public domain. Library of Congress copy digitized by Internet Archive. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
@@ -147,6 +147,9 @@ The fonts and editable font source data are available under your choice of the [
 - [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n168](https://archive.org/details/fifteenthbookofs00cincrich/page/n168/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
 - [Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n185](https://archive.org/details/thirdrevisedspec00palmrich/page/n185/mode/1up) — Printed in San Francisco in 1887. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/thirdrevisedspec00palmrich).
 - [Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n186](https://archive.org/details/thirdrevisedspec00palmrich/page/n186/mode/1up) — Printed in San Francisco in 1887. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/thirdrevisedspec00palmrich).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 522, printed page 512.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=522) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 524, printed page 514.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=524) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 525, printed page 515.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=525) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

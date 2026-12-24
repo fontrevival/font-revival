@@ -117,39 +117,52 @@
       "notes": "Individually numbered Odd Fellows engraving. Native boundaries checked against the neighbouring stocks and prices."
     },
     "": {
+      "file": "reference/marder-luse-1890-hathi-530.png",
       "box": [
-        3859,
-        4595,
-        4681,
-        4789
+        527,
+        812,
+        768,
+        869
       ],
+      "threshold": 145,
       "rotation": 0,
       "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1350,
+      "blur": 0.26,
+      "component_min_area": 4,
+      "alphamax": 0.93,
+      "tolerance": 0.2,
+      "fill_holes": 1,
+      "advance_width": 1430,
+      "height": 258.0,
+      "y_min": 332.25,
       "bearings": [
-        40,
-        40
+        42.11456180001682,
+        42.18861169915817
       ],
-      "blur": 0.24,
-      "threshold": 146,
-      "component_min_area": 3,
-      "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.31,
-      "frame_threshold": 194,
+      "notes": "Chicago calls this the center, opposite the corner with the letters F, L and T. Match the exposed ends and the three ties. Rotate the long rods through the median slope of their horizontal edges.",
+      "frame_threshold": 198,
       "multitone": {
         "thresholds": {
-          "primary": 60,
-          "secondary": 170,
-          "tertiary": 194
+          "primary": 78,
+          "secondary": 140,
+          "tertiary": 198
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/atf-collective-1896-part34-page004.jpg",
-      "notes": "Individually numbered Odd Fellows engraving. Native boundaries checked against the neighbouring stocks and prices."
+      "monochrome_adaptive_threshold": {
+        "radius": 4,
+        "minimum": 66,
+        "maximum": 185,
+        "offset": 7
+      },
+      "post_trace_transform": [
+        1.0268718032660549,
+        -0.013442488693435482,
+        0.013442488693435482,
+        1.0268718032660549,
+        23.64284516092721,
+        -4.05184510533627
+      ]
     },
     "": {
       "box": [
@@ -1063,39 +1076,65 @@
       "notes": "Individually numbered Odd Fellows engraving. Native boundaries checked against the neighbouring stocks and prices."
     },
     "": {
+      "file": "reference/marder-luse-1890-hathi-527.png",
       "box": [
-        3716,
-        3366,
-        4316,
-        3985
+        467,
+        719,
+        741,
+        1077
       ],
+      "threshold": 145,
       "rotation": 0,
-      "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1350,
-      "bearings": [
-        40,
-        40
+      "erase": [
+        [
+          240,
+          0,
+          274,
+          27
+        ],
+        [
+          0,
+          0,
+          44,
+          56
+        ]
       ],
-      "blur": 0.24,
-      "threshold": 146,
-      "component_min_area": 3,
-      "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.31,
-      "frame_threshold": 194,
+      "blur": 0.26,
+      "component_min_area": 2,
+      "alphamax": 0.93,
+      "tolerance": 0.2,
+      "fill_holes": 1,
+      "advance_width": 799,
+      "height": 823.9868189424999,
+      "y_min": 26.013181057500063,
+      "bearings": [
+        41.68629150101524,
+        41.36069298417226
+      ],
+      "notes": "The rays above the eye are cut short in the earlier crop. Compare the full American Type Founders Company page above No. 3119A. The Chicago impression has distinct rays and a complete row of links below the tent.",
+      "frame_threshold": 198,
       "multitone": {
         "thresholds": {
-          "primary": 60,
-          "secondary": 170,
-          "tertiary": 194
+          "primary": 78,
+          "secondary": 140,
+          "tertiary": 198
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/atf-collective-1896-part34-page005.jpg",
-      "notes": "Individually numbered Odd Fellows engraving. Native boundaries checked against the neighbouring stocks and prices."
+      "monochrome_adaptive_threshold": {
+        "radius": 4,
+        "minimum": 66,
+        "maximum": 185,
+        "offset": 7
+      },
+      "post_trace_transform": [
+        1.0014135551323433,
+        0,
+        0,
+        1.0014135551323433,
+        45.858350270925484,
+        -0.6321255411322113
+      ]
     },
     "": {
       "box": [

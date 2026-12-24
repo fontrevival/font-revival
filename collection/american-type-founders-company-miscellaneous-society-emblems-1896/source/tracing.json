@@ -641,46 +641,52 @@
       "notes": "Complete numbered emblem. The separately set stock numbers, prices and society labels are excluded."
     },
     "": {
+      "file": "reference/marder-luse-1890-hathi-539.png",
       "box": [
-        868,
-        3228,
-        1362,
-        3671
+        557,
+        957,
+        787,
+        1176
       ],
+      "threshold": 145,
       "rotation": 0,
-      "erase": [
-        [
-          0,
-          0,
-          494,
-          23
-        ]
-      ],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1280,
+      "erase": [],
+      "blur": 0.26,
+      "component_min_area": 2,
+      "alphamax": 0.93,
+      "tolerance": 0.2,
+      "fill_holes": 1,
+      "advance_width": 973,
+      "height": 822.7696308176684,
+      "y_min": 27.230369182331604,
       "bearings": [
-        40,
-        40
+        42,
+        41
       ],
-      "blur": 0.25,
-      "threshold": 130,
-      "component_min_area": 4,
-      "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.31,
-      "frame_threshold": 175,
+      "notes": "The right and left lower points have small round tips. The Chicago copy shows the two parts of the motto around the eagle and a wreath behind the ten arms.",
+      "frame_threshold": 198,
       "multitone": {
         "thresholds": {
-          "primary": 76,
-          "secondary": 135,
-          "tertiary": 175
+          "primary": 78,
+          "secondary": 140,
+          "tertiary": 198
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/atf-collective-1896-part34-page012.jpg",
-      "notes": "Complete numbered emblem. The separately set stock numbers, prices and society labels are excluded."
+      "monochrome_adaptive_threshold": {
+        "radius": 3.35,
+        "minimum": 58,
+        "maximum": 196,
+        "offset": 9
+      },
+      "post_trace_transform": [
+        1.008443776724964,
+        0,
+        0,
+        1.008443776724964,
+        9.566356955365393,
+        -3.1434351093196256
+      ]
     },
     "": {
       "box": [

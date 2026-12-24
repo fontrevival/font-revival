@@ -49,3 +49,19 @@ Refine one engraving using clearer Cincinnati impressions from 1882. The 1870 ca
 ## Source details
 
 Bruce No. 205 and Cincinnati No. 4366 on 1870 PDF page 223 show the same script seal. The loop on the right returns to the left along the foot of the L. The seal reads L S, also seen as separate capitals on seals. Compare Cincinnati 1882, archive leaf n151, No. 554.
+
+## Newspaper cuts in the Chicago guide of 1890
+
+Compare the numbered cuts on printed pages 508–516 with the
+primary impressions. The Chicago examples often print more heavily.
+Use the dark edges to confirm the direction of a line and the
+lighter impression to separate fine details.
+
+No. 664 in Chicago. Compare the long edges of the outer rim with those of the inset field. The top descends by about two pixels in 140. Retain the original white L, S and two stops. Square the edges and continue the narrow interval around all eight sides.
+
+See `news-comparisons.json` for the crops and measurements. Apply
+the local corrections in the orientation of the drawing. The six
+numbers of the transform put each result into its earlier frame
+at a uniform scale. The outlines in `glyphs/` include the estimated
+joins, alignment and removal of isolated flecks. The advance and
+any separate tonal drawings keep their earlier values.

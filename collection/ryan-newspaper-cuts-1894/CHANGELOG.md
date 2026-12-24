@@ -1,5 +1,9 @@
 # Changes
 
+## 1.010
+
+- Restore the long guns and target, the score and piano feet, the cords of the scales and the upper trefoil and rays of the cross.
+
 ## 1.009
 
 - Correct the description of No. 6279 to “Square piano with a lyre pedal”. Cincinnati Type Foundry’s 1888 specimen shows the same piano among the musical instruments on printed page 34, No. 125. The drawing and spacing are unchanged.

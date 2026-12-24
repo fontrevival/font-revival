@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "coordinates": "Pixels in the primary crop. Positive x runs to the right and positive y down. Each entry gives the weight and the centre lines of the short connections.",
+  "drawings": [
+    {
+      "id": "boston-1889-p274-4095",
+      "number": "4095",
+      "primary_source_index": 25,
+      "native_box": [
+        1458,
+        1981,
+        1658,
+        2239
+      ],
+      "crop_rotation": 0,
+      "chicago": {
+        "number": 1231,
+        "source_index": 64,
+        "native_box": [
+          132,
+          430,
+          295,
+          645
+        ]
+      },
+      "observation": "Recover the hatching around the helmet and the lower return of the belt beneath the shield. The tail of the plume stops just short of the inner oval.",
+      "transform": [
+        7.420648002731936,
+        0,
+        0,
+        -7.420648002731936,
+        4.255309024155736,
+        1841.4828275296836
+      ],
+      "settings": {
+        "monochrome_adaptive_threshold": {
+          "radius": 4,
+          "minimum": 83,
+          "maximum": 194,
+          "offset": 7
+        },
+        "component_min_area": 3,
+        "blur": 0.24,
+        "alphamax": 0.91,
+        "tolerance": 0.19,
+        "fill_holes": 1
+      },
+      "dark_strokes": [
+        [
+          1.73,
+          "M39.9 30.0 Q44.5 26 49.3 23 M175 81 Q178 91 179.3 107 M143.9 85Q151 101 151.3 118"
+        ],
+        [
+          1.55,
+          "M88.4 165.12L94.9 161.35 M89.8 164L94.4 170.9 M92 167L95.3 164.8"
+        ]
+      ]
+    }
+  ]
+}

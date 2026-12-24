@@ -3,7 +3,7 @@
   "kind": "icons",
   "id": "american-type-founders-company-veterans-and-firemen-emblems-1896",
   "name": "American Type Founders Company Veterans and Firemen Emblems 1896",
-  "version": "1.001",
+  "version": "1.002",
   "style": "Regular",
   "postscript_name": "VeteransAndFiremenEmblems1896-Regular",
   "year": 1896,
@@ -11,7 +11,7 @@
   "foundry": "American Type Founders Company",
   "description": "Veterans and Firemen Emblems from the Philadelphia collective specimen. Original engraved details, lettered badges and order-number evidence are preserved in the stock inventory.",
   "observed": "Individually numbered impressions on the historical engraved plates. Alternate body sizes, repeated devices, and earlier stock numbers are recorded for each design.",
-  "reconstructed": "Native ink is isolated with measured masks and traced with original proportions. Separate bands retain light engraving details.",
+  "reconstructed": "Native ink is isolated with measured masks and traced with original proportions. Separate bands retain light engraving details. Recover the shading of the ribbon and the figures on the Woman’s Relief Corps medal. See the Chicago comparison records for the choice of impressions.",
   "license": "MIT OR OFL-1.1",
   "copyright": "Copyright (c) 2026 Harold Lehmann",
   "sample_text": "         ",
@@ -47,6 +47,23 @@
       ],
       "pdf_page": null,
       "printed_page": 119
+    },
+    {
+      "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 534, printed page 524.",
+      "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=534",
+      "file": "reference/marder-luse-1890-hathi-534.png",
+      "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+      "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+      "sha256": "81011edc83f8819e1faf376e8ccb4b5ca45f0182a16c3650a67d125754c89bc2",
+      "pixels": [
+        1227,
+        2043
+      ],
+      "pdf_page": 534,
+      "hathi_page": 534,
+      "image_object": 7470,
+      "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+      "printed_page": 524
     }
   ],
   "icons": [
@@ -263,16 +280,17 @@
     },
     {
       "id": "american-type-founders-company-1896-p806-general-cut-201b",
-      "name": "Large Woman's Relief Corps 1883 cross and shaded ribbon",
+      "name": "Woman’s Relief Corps cross dated 1883 on a striped ribbon",
       "specimen_number": "201B",
-      "printed_page": 806,
-      "pdf_page": 8,
-      "source_index": 0,
-      "source_label": "American Type Founders Company Collective Specimen, part 34, printed p. 806, Sons of Veterans No. 201B",
+      "printed_page": 524,
+      "pdf_page": 534,
+      "source_index": 2,
+      "source_label": "Society Emblems, No. 1252",
       "tags": [
-        "Sons of Veterans",
+        "Woman’s Relief Corps",
         "fraternal emblems",
-        "engraving"
+        "engraving",
+        "medal"
       ],
       "codepoint": "E006",
       "glyph": "uniE006",
@@ -293,7 +311,14 @@
           "role": "tertiary",
           "opacity": 0.25
         }
-      ]
+      ],
+      "catalogue_location": {
+        "source_index": 0,
+        "printed_page": 806,
+        "pdf_page": 8,
+        "source_label": "American Type Founders Company Collective Specimen, part 34, printed p. 806, Sons of Veterans No. 201B"
+      },
+      "source_location": "University of Michigan copy, HathiTrust page 534, printed page 524, Society Emblems, No. 1252"
     },
     {
       "id": "american-type-founders-company-1896-p806-general-cut-3201a",

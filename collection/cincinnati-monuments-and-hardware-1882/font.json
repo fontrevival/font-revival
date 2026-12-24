@@ -4,7 +4,7 @@
   "kind": "icons",
   "name": "Cincinnati Monuments and Hardware 1882",
   "style": "Regular",
-  "version": "1.000",
+  "version": "1.001",
   "year": 1882,
   "postscript_name": "CincinnatiMonumentsandHardware1882-Regular",
   "foundry": "Cincinnati Type Foundry",
@@ -13,7 +13,7 @@
   "copyright": "Copyright (c) 2026 Harold Lehmann",
   "description": "Monuments and stone carvers, two globes and a hardware merchant’s display of locks and tools.",
   "observed": "The Cincinnati Type Foundry shows the stone carver at work alongside completed memorials on printed page 134. The following page gathers the hardware advertisements, from small emblems to a display of the contents of a shop.",
-  "reconstructed": "Preserve the engraved shadows, empty panel and display lettering. Align the straight edges of the monuments, workbench, safe and padlocks and the horizontal shading behind two displays. Leave perspective in the receding fences and work surfaces.",
+  "reconstructed": "Preserve the engraved shadows, empty panel and display lettering. Align the straight edges of the monuments, workbench, safe and padlocks and the horizontal shading behind two displays. Leave perspective in the receding fences and work surfaces. Identify No. 755 as crossed guns with a powder horn. Continue the slings, gun barrels and the top of the horn. Local monochrome repairs use the surviving lines and Chicago comparisons. The joins are estimates.",
   "sources": [
     {
       "title": "Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n168",
@@ -46,6 +46,23 @@
       ],
       "pdf_page": null,
       "printed_page": 135
+    },
+    {
+      "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 524, printed page 514.",
+      "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=524",
+      "file": "reference/marder-luse-1890-hathi-524.png",
+      "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+      "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+      "sha256": "e1f13758beb42ed8dda80beba945b9695cc88ba2bfb9d8be92c33358ebd7317c",
+      "pixels": [
+        2456,
+        4086
+      ],
+      "pdf_page": 524,
+      "hathi_page": 524,
+      "image_object": 7330,
+      "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+      "printed_page": 514
     }
   ],
   "icons": [
@@ -380,11 +397,13 @@
     },
     {
       "id": "cincinnati-1882-n169-hardware-755",
-      "name": "Crossed trade emblems with a curling cord",
+      "name": "Crossed long guns and pistols with a powder horn",
       "specimen_number": "No. 755",
       "source_label": "No. 755",
       "tags": [
-        "trade emblem",
+        "guns",
+        "pistols",
+        "powder horn",
         "cord",
         "advertising"
       ],

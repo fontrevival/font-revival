@@ -3,7 +3,7 @@
   "kind": "icons",
   "id": "american-type-founders-company-miscellaneous-society-emblems-1896",
   "name": "American Type Founders Company Miscellaneous Society Emblems 1896",
-  "version": "1.002",
+  "version": "1.003",
   "style": "Regular",
   "postscript_name": "MiscellaneousSocietyEmblems1896-Regular",
   "year": 1896,
@@ -11,7 +11,7 @@
   "foundry": "MacKellar, Smiths & Jordan Foundry, American Type Founders Company",
   "description": "Twenty-five numbered society devices from the American Type Founders Company miscellaneous emblems plate.",
   "observed": "The original impressions show lodge architecture, society badges, crests and typography. Earlier MacKellar 1878 impressions supply three Sons of Temperance cuts.",
-  "reconstructed": "Native ink is isolated with measured masks and traced with original proportions. Separate bands retain light engraving details.",
+  "reconstructed": "Native ink is isolated with measured masks and traced with original proportions. Separate bands retain light engraving details. Restore the eagle, motto and paired points of the Legion of Honor badge. See the Chicago comparison records for the choice of impressions.",
   "license": "MIT OR OFL-1.1",
   "copyright": "Copyright (c) 2026 Harold Lehmann",
   "sample_text": "                        ",
@@ -90,6 +90,23 @@
       "image_object": 1865,
       "source_pdf_sha256": "aaa22dc16066947c5a113c87973515d4eeb6f0cd4386b05d64339d3112647e53",
       "printed_page": 17
+    },
+    {
+      "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 539, printed page 529.",
+      "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=539",
+      "file": "reference/marder-luse-1890-hathi-539.png",
+      "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+      "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+      "sha256": "93e988e463063bed32069acb075b283ab7a1cec52e5da068dc5865d4a44f6a71",
+      "pixels": [
+        1227,
+        2043
+      ],
+      "pdf_page": 539,
+      "hathi_page": 539,
+      "image_object": 7540,
+      "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+      "printed_page": 529
     }
   ],
   "icons": [
@@ -687,12 +704,12 @@
     },
     {
       "id": "american-type-founders-company-1896-p810-general-cut-3131a",
-      "name": "Dark Legion of Honor multi-pointed badge and central circle",
+      "name": "Legion of Honor badge with ten points and an eagle in a lettered ring",
       "specimen_number": "3131A",
-      "printed_page": 810,
-      "pdf_page": 12,
-      "source_index": 0,
-      "source_label": "American Type Founders Company Collective Specimen, part 34, printed p. 810, Society Emblems No. 3131A",
+      "printed_page": 529,
+      "pdf_page": 539,
+      "source_index": 5,
+      "source_label": "Society Emblems, No. 1284",
       "tags": [
         "society emblems",
         "historical insignia",
@@ -717,7 +734,14 @@
           "role": "tertiary",
           "opacity": 0.25
         }
-      ]
+      ],
+      "catalogue_location": {
+        "source_index": 0,
+        "printed_page": 810,
+        "pdf_page": 12,
+        "source_label": "American Type Founders Company Collective Specimen, part 34, printed p. 810, Society Emblems No. 3131A"
+      },
+      "source_location": "University of Michigan copy, HathiTrust page 539, printed page 529, Society Emblems, No. 1284"
     },
     {
       "id": "american-type-founders-company-1896-p810-general-cut-3138a",

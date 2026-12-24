@@ -3,7 +3,7 @@
   "kind": "icons",
   "id": "american-type-founders-company-fraternal-orders-emblems-1896",
   "name": "American Type Founders Company Fraternal Order Emblems 1896",
-  "version": "1.001",
+  "version": "1.002",
   "style": "Regular",
   "postscript_name": "AmericanTypeFoundersCompanyFraternalOrdersEmblems1896-Regular",
   "year": 1896,
@@ -11,7 +11,7 @@
   "foundry": "American Type Founders Company",
   "description": "Fraternal Order Emblems from the Philadelphia collective specimen. Original engraved details, lettered badges and order-number evidence are preserved in the stock inventory.",
   "observed": "Individually numbered impressions on the historical engraved plates. Alternate body sizes, repeated devices, and earlier stock numbers are recorded for each design.",
-  "reconstructed": "Native ink is isolated with measured masks and traced with original proportions. Separate bands retain light engraving details.",
+  "reconstructed": "Native ink is isolated with measured masks and traced with original proportions. Separate bands retain light engraving details. Recover the O, M and A and the open sides of the triangular pendant. See the Chicago comparison records for the choice of impressions.",
   "license": "MIT OR OFL-1.1",
   "copyright": "Copyright (c) 2026 Harold Lehmann",
   "sample_text": "                                            ",
@@ -77,6 +77,23 @@
       ],
       "pdf_page": null,
       "printed_page": 118
+    },
+    {
+      "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 539, printed page 529.",
+      "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=539",
+      "file": "reference/marder-luse-1890-hathi-539.png",
+      "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+      "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+      "sha256": "93e988e463063bed32069acb075b283ab7a1cec52e5da068dc5865d4a44f6a71",
+      "pixels": [
+        1227,
+        2043
+      ],
+      "pdf_page": 539,
+      "hathi_page": 539,
+      "image_object": 7540,
+      "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+      "printed_page": 529
     }
   ],
   "icons": [
@@ -1348,12 +1365,12 @@
     },
     {
       "id": "american-type-founders-company-1896-p805-general-cut-3125a",
-      "name": "Knights and Ladies of Honor triangular pendant",
+      "name": "Knights and Ladies of Honor pendant with O, M and A",
       "specimen_number": "3125A",
-      "printed_page": 805,
-      "pdf_page": 7,
-      "source_index": 1,
-      "source_label": "American Type Founders Company Collective Specimen, part 34, printed p. 805, Knights of Honor No. 3125A",
+      "printed_page": 529,
+      "pdf_page": 539,
+      "source_index": 4,
+      "source_label": "Society Emblems, No. 1280",
       "tags": [
         "Knights of Honor",
         "fraternal emblems",
@@ -1378,7 +1395,14 @@
           "role": "tertiary",
           "opacity": 0.25
         }
-      ]
+      ],
+      "catalogue_location": {
+        "source_index": 1,
+        "printed_page": 805,
+        "pdf_page": 7,
+        "source_label": "American Type Founders Company Collective Specimen, part 34, printed p. 805, Knights of Honor No. 3125A"
+      },
+      "source_location": "University of Michigan copy, HathiTrust page 539, printed page 529, Society Emblems, No. 1280"
     },
     {
       "id": "american-type-founders-company-1896-p805-general-cut-3130a",

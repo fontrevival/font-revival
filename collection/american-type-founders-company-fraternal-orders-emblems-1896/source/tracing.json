@@ -1441,39 +1441,52 @@
       "notes": "Individually numbered Knights of Honor engraving. Native boundaries checked against the neighbouring stocks and prices."
     },
     "": {
+      "file": "reference/marder-luse-1890-hathi-539.png",
       "box": [
-        3129,
-        4531,
-        3541,
-        4903
+        85,
+        603,
+        367,
+        878
       ],
+      "threshold": 145,
       "rotation": 0,
       "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1350,
+      "blur": 0.26,
+      "component_min_area": 2,
+      "alphamax": 0.93,
+      "tolerance": 0.2,
+      "fill_holes": 1,
+      "advance_width": 902,
+      "height": 820.3822186662603,
+      "y_min": 28.617781333739742,
       "bearings": [
-        40,
-        40
+        41.91542572403451,
+        42.39992245964493
       ],
-      "blur": 0.24,
-      "threshold": 146,
-      "component_min_area": 3,
-      "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.31,
-      "frame_threshold": 194,
+      "notes": "The O at the top, M at the left and A at the right survive in Chicago. The two views show the suspension rings at different angles. The outer corners of the triangle end in round knobs in both prints.",
+      "frame_threshold": 198,
       "multitone": {
         "thresholds": {
-          "primary": 60,
-          "secondary": 170,
-          "tertiary": 194
+          "primary": 78,
+          "secondary": 140,
+          "tertiary": 198
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/atf-collective-1896-part34-page007.jpg",
-      "notes": "Individually numbered Knights of Honor engraving. Native boundaries checked against the neighbouring stocks and prices."
+      "monochrome_adaptive_threshold": {
+        "radius": 4,
+        "minimum": 76,
+        "maximum": 201,
+        "offset": 6
+      },
+      "post_trace_transform": [
+        0.9738770774517974,
+        0,
+        0,
+        0.9738770774517974,
+        -0.8536495589440278,
+        11.773090147616244
+      ]
     },
     "": {
       "box": [

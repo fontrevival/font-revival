@@ -9,3 +9,19 @@ Both the 1878 and the 1885 originals are included. The registered impressions re
 ## Cincinnati impressions of 1882
 
 Recover the inset rules and small stars on the cross with a stepped pedestal. No. 578 on printed page 119 of the Cincinnati Type Foundry specimen of 1882 shows the pointed ends of the cross and both steps of the base. A measured turn of −0.9 degrees brings the post upright. The revised outlines retain the original advances and character assignments. The records in `cincinnati-impressions.json` preserve the earlier recipes, catalogue numbers, source locations, native crops and observations for each comparison.
+
+## Newspaper cuts in the Chicago guide of 1890
+
+Compare the numbered cuts on printed pages 508–516 with the
+primary impressions. The Chicago examples often print more heavily.
+Use the dark edges to confirm the direction of a line and the
+lighter impression to separate fine details.
+
+No. 870 in Chicago. The hairline between the left shoulder of the upper trefoil and the shaft is broken. No. 870 shows the junction. The small spot outside the lower left rays occurs in both impressions. Omit that isolated printing mark. The arms and shaft give a correction of 1.13 degrees.
+
+See `news-comparisons.json` for the crops and measurements. Apply
+the local corrections in the orientation of the drawing. The six
+numbers of the transform put each result into its earlier frame
+at a uniform scale. The outlines in `glyphs/` include the estimated
+joins, alignment and removal of isolated flecks. The advance and
+any separate tonal drawings keep their earlier values.

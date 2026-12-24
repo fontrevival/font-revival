@@ -1,5 +1,9 @@
 # Changes
 
+## 1.003
+
+- Restore the eagle, motto and paired points of the Legion of Honor badge.
+
 ## 1.002
 
 - Recover the eye, antlers and shaded neck on the large antlered profile.

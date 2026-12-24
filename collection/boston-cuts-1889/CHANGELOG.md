@@ -1,5 +1,9 @@
 # Changes
 
+## 1.019
+
+- Restore the shaded background and the lower belt of the Knights of Pythias emblem.
+
 ## 1.018
 
 - Restore the shading and outlines in eighteen hands. Level twelve stars and repair the fine returns and ink in the script initials.

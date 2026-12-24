@@ -4,7 +4,7 @@ Pointing hands, advertising illustrations and an engraved divider from the Pony 
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**20 icon(s) · Version 1.009 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**20 icon(s) · Version 1.010 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/PonyCommercialCuts1893-Regular.otf) · [TTF](fonts/PonyCommercialCuts1893-Regular.ttf) · [WOFF2](web/PonyCommercialCuts1893-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -102,7 +102,7 @@ The fonts and editable font source data are available under your choice of the [
 
 **Observed:** The catalogue presents numbered trade cuts and manicule stock. A paired-scroll divider recurs in the later Babcock press advertisements.
 
-**Interpreted or new:** The full impressions use a common scalable design height within a maximum artwork span. The contours preserve the printed marks and linework.
+**Interpreted or new:** The full impressions use a common scalable design height within a maximum artwork span. The contours preserve the printed marks and linework. Join the interrupted sling and bring out the long barrels and powder horn in No. A624. Local monochrome repairs use the surviving lines and Chicago comparisons. The joins are estimates.
 
 - [Pony Specimen Book and Price List, printed p. 393](https://books.google.com.au/books?id=WQdQAAAAYAAJ&pg=PA393) — United States publication, 1893–1894, public domain. NYPL Robinson-Pforzheimer copy 33433006348530, digitized by Google. [Rights basis](https://catalog.hathitrust.org/Record/008609009).
 - [Pony Specimen Book and Price List, printed p. 395](https://books.google.com.au/books?id=WQdQAAAAYAAJ&pg=PA395) — United States publication, 1893–1894, public domain. NYPL Robinson-Pforzheimer copy 33433006348530, digitized by Google. [Rights basis](https://catalog.hathitrust.org/Record/008609009).
@@ -125,6 +125,7 @@ The fonts and editable font source data are available under your choice of the [
 - [The Cincinnati Type Foundry Co.’s Specimen and Price-List, 1870. New York Public Library copy, HathiTrust PDF page 223](https://hdl.handle.net/2027/nyp.33433000823397?urlappend=%3Bseq=223) — United States edition published in Cincinnati in 1870. The original printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000823397).
 - [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n154](https://archive.org/details/fifteenthbookofs00cincrich/page/n154/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
 - [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n170](https://archive.org/details/fifteenthbookofs00cincrich/page/n170/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 524, printed page 514.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=524) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

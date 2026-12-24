@@ -4,7 +4,7 @@ Wheelmen, Railroad and Society Emblems from the Philadelphia collective specimen
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**30 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**30 icon(s) · Version 1.002 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/WheelmenAndSocietiesEmblems1896-Regular.otf) · [TTF](fonts/WheelmenAndSocietiesEmblems1896-Regular.ttf) · [WOFF2](web/WheelmenAndSocietiesEmblems1896-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -102,9 +102,11 @@ The fonts and editable font source data are available under your choice of the [
 
 **Observed:** Individually numbered impressions on the historical engraved plates. Alternate body sizes, repeated devices, and earlier stock numbers are recorded for each design.
 
-**Interpreted or new:** Native ink is isolated with measured masks and traced with original proportions. Separate bands retain light engraving details.
+**Interpreted or new:** Native ink is isolated with measured masks and traced with original proportions. Separate bands retain light engraving details. Recover the fine returns in the interlaced railroad monogram. The monochrome outline estimates the short joins confirmed by the Chicago print. Remove traces of type below the Foresters badge. The inner ring uses the surviving arcs to complete the breaks. The head remains dark as printed.
 
 - [American Type Founders Company Collective Specimen Book, printed p. 809, part 34 PDF page 11](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-34-emblems-publicdomain.pdf#page=11) — Original United States plate published in 1895/6, public domain. CircuitousRoot scan from the Garland facsimile. The original historical page is retained. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 538, printed page 528.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=538) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 536, printed page 526.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=536) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

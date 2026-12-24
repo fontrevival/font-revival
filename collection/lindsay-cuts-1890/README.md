@@ -4,7 +4,7 @@ Numbered newspaper cuts from the Lindsay Type Foundry’s 1890 specimen.
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**66 icon(s) · Version 1.005 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**66 icon(s) · Version 1.006 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/LindsayCuts1890-Regular.otf) · [TTF](fonts/LindsayCuts1890-Regular.ttf) · [WOFF2](web/LindsayCuts1890-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -102,7 +102,7 @@ The fonts and editable font source data are available under your choice of the [
 
 **Observed:** Sixty-six distinct cuts from the complete 143-impression newspaper plate. Earlier or equivalent designs are linked in the impression inventory.
 
-**Interpreted or new:** The surviving engraved linework supplies the solid and tonal drawings. The native crop excludes adjacent paper marks where recorded.
+**Interpreted or new:** The surviving engraved linework supplies the solid and tonal drawings. The native crop excludes adjacent paper marks where recorded. Identify the marked chest from the Chicago comparison and recover the fine upright strokes of its front panel. Local monochrome repairs use the surviving lines and Chicago comparisons. The joins are estimates.
 
 - [Lindsay Type Foundry specimen (1890), Newspaper Cuts, unnumbered PDF p. 207](https://archive.org/details/specimenofprinti00lind/page/n207/mode/1up) — 1890 United States publication, public domain by age. Original Library of Congress copy in the Internet Archive. [Rights basis](https://archive.org/metadata/specimenofprinti00lind).
 - [American Type Founders Company Collective Specimen Book, printed p. 712, part 31 PDF page 1](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-31-cuts-and-logotypes-publicdomain.pdf#page=1) — Original United States plate published in 1895/6, public domain. CircuitousRoot scan from the Garland facsimile. The original historical page is retained. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
@@ -117,6 +117,8 @@ The fonts and editable font source data are available under your choice of the [
 - [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n152](https://archive.org/details/fifteenthbookofs00cincrich/page/n152/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
 - [Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n185](https://archive.org/details/thirdrevisedspec00palmrich/page/n185/mode/1up) — Printed in San Francisco in 1887. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/thirdrevisedspec00palmrich).
 - [Palmer & Rey, Third Revised Specimen Book, 1887, archive leaf n186](https://archive.org/details/thirdrevisedspec00palmrich/page/n186/mode/1up) — Printed in San Francisco in 1887. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/thirdrevisedspec00palmrich).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 519, printed page 509.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=519) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 522, printed page 512.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=522) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

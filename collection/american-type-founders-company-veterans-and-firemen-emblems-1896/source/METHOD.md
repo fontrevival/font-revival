@@ -9,3 +9,9 @@ Renderer-safe font outlines for the densest engravings are in truetype-glyphs. T
 ## Cincinnati impressions of 1882
 
 Separate the stars and stripes of the ribbon and the figures within the pendant badge. No. 1318 on printed page 119 of the Cincinnati Type Foundry specimen of 1882 shows the raised wings with the field of stars at left. The reversed field and the lowered wings on two related medals distinguish them from this design. The revised outlines retain the original advances and character assignments. The records in `cincinnati-impressions.json` preserve the earlier recipes, catalogue numbers, source locations, native crops and observations for each comparison.
+
+## Chicago society emblems
+
+Recover the shading of the ribbon and the figures on the Woman’s Relief Corps medal. No. 1252 on printed page 524. Compare Chicago Nos. 1251 and 1252. Use the second, with the darker arms of the cross, the figures in the central medallion, and the differently shaded stripes of the ribbon.
+
+The comparison inventory in `marder-luse-1890-comparisons.json` pairs the original citation and tracing settings with the selected Chicago impression. Native coordinates start at the upper left of each HathiTrust page image. Local thresholds separate the hatch lines from their shadows. Fit each drawing proportionally within its previous frame and keep its advance.

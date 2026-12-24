@@ -4,7 +4,7 @@ Monuments and stone carvers, two globes and a hardware merchant’s display of l
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**17 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**17 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/CincinnatiMonumentsandHardware1882-Regular.otf) · [TTF](fonts/CincinnatiMonumentsandHardware1882-Regular.ttf) · [WOFF2](web/CincinnatiMonumentsandHardware1882-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -102,10 +102,11 @@ The fonts and editable font source data are available under your choice of the [
 
 **Observed:** The Cincinnati Type Foundry shows the stone carver at work alongside completed memorials on printed page 134. The following page gathers the hardware advertisements, from small emblems to a display of the contents of a shop.
 
-**Interpreted or new:** Preserve the engraved shadows, empty panel and display lettering. Align the straight edges of the monuments, workbench, safe and padlocks and the horizontal shading behind two displays. Leave perspective in the receding fences and work surfaces.
+**Interpreted or new:** Preserve the engraved shadows, empty panel and display lettering. Align the straight edges of the monuments, workbench, safe and padlocks and the horizontal shading behind two displays. Leave perspective in the receding fences and work surfaces. Identify No. 755 as crossed guns with a powder horn. Continue the slings, gun barrels and the top of the horn. Local monochrome repairs use the surviving lines and Chicago comparisons. The joins are estimates.
 
 - [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n168](https://archive.org/details/fifteenthbookofs00cincrich/page/n168/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
 - [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n169](https://archive.org/details/fifteenthbookofs00cincrich/page/n169/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 524, printed page 514.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=524) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

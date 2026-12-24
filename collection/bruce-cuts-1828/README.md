@@ -4,7 +4,7 @@ Pictorial cuts, framed scenes, animals, tools, heraldry and pointing hands from 
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**499 icon(s) · Version 1.015 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**499 icon(s) · Version 1.016 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/BruceCuts1828-Regular.otf) · [TTF](fonts/BruceCuts1828-Regular.ttf) · [WOFF2](web/BruceCuts1828-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -102,7 +102,7 @@ The fonts and editable font source data are available under your choice of the [
 
 **Observed:** 499 distinct complete cuts from unnumbered PDF pages 237–403. The inventory accounts for 816 printed settings, including repeated sheets, links matching designs to existing collection IDs and records unresolved or clipped source impressions.
 
-**Interpreted or new:** No invented pictorial content. Native-page crops, isolated-speck cleanup, cubic fitting and font-unit rounding interpret the printed impressions. Descriptive names, tags, Private Use assignments and digital metrics are new project work. Three compatible font drawings use a documented coverage screen to preserve apparent shading within renderer limits; the full-detail master and SVG keep the traced engraving.
+**Interpreted or new:** No invented pictorial content. Native-page crops, isolated-speck cleanup, cubic fitting and font-unit rounding interpret the printed impressions. Descriptive names, tags, Private Use assignments and digital metrics are new project work. Three compatible font drawings use a documented coverage screen to preserve apparent shading within renderer limits; the full-detail master and SVG keep the traced engraving. Square the chamfered L.S. seal and separate its border from the inset panel. Local monochrome repairs use the surviving lines and Chicago comparisons. The joins are estimates.
 
 - [A specimen of printing types, and ornaments cast in the letter-foundry of George Bruce (1828), numbered cuts; unnumbered leaf, PDF page 237](https://hdl.handle.net/2027/nyp.33433006349736) — 1828 United States publication; historical artwork is public domain by age. New York Public Library copy digitized by Google, distributed by HathiTrust and mirrored by Circuitous Root. A faithful scan of the historical page, not a modern digital typeface. [Rights basis](https://circuitousroot.com/artifice/letters/press/noncomptype/typography/bruce/index.html).
 - [A specimen of printing types, and ornaments cast in the letter-foundry of George Bruce (1828), numbered cuts; unnumbered leaf, PDF page 239](https://hdl.handle.net/2027/nyp.33433006349736) — 1828 United States publication; historical artwork is public domain by age. New York Public Library copy digitized by Google, distributed by HathiTrust and mirrored by Circuitous Root. A faithful scan of the historical page, not a modern digital typeface. [Rights basis](https://circuitousroot.com/artifice/letters/press/noncomptype/typography/bruce/index.html).
@@ -201,6 +201,7 @@ The fonts and editable font source data are available under your choice of the [
 - [MacKellar, Smiths & Jordan, 1885, printed p. 835](https://archive.org/details/cu31924032183760/page/n933/mode/1up) — Original United States printing published in 1885, public domain. [Rights basis](https://archive.org/details/cu31924032183760).
 - [The Cincinnati Type Foundry Co.’s Specimen and Price-List, 1870. New York Public Library copy, HathiTrust PDF page 227](https://hdl.handle.net/2027/nyp.33433000823397?urlappend=%3Bseq=227) — United States edition published in Cincinnati in 1870. The original printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000823397).
 - [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n181](https://archive.org/details/fifteenthbookofs00cincrich/page/n181/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 522, printed page 512.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=522) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

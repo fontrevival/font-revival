@@ -4,7 +4,7 @@
   "kind": "icons",
   "name": "Pony Commercial Cuts 1893",
   "style": "Regular",
-  "version": "1.009",
+  "version": "1.010",
   "postscript_name": "PonyCommercialCuts1893-Regular",
   "year": 1893,
   "designer": "Unrecorded",
@@ -13,7 +13,7 @@
   "copyright": "Copyright (c) 2026 Harold Lehmann",
   "description": "Pointing hands, advertising illustrations and an engraved divider from the Pony Specimen Book.",
   "observed": "The catalogue presents numbered trade cuts and manicule stock. A paired-scroll divider recurs in the later Babcock press advertisements.",
-  "reconstructed": "The full impressions use a common scalable design height within a maximum artwork span. The contours preserve the printed marks and linework.",
+  "reconstructed": "The full impressions use a common scalable design height within a maximum artwork span. The contours preserve the printed marks and linework. Join the interrupted sling and bring out the long barrels and powder horn in No. A624. Local monochrome repairs use the surviving lines and Chicago comparisons. The joins are estimates.",
   "sources": [
     {
       "file": "reference/pony-1893-p393.png",
@@ -323,6 +323,23 @@
       ],
       "pdf_page": null,
       "printed_page": 136
+    },
+    {
+      "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 524, printed page 514.",
+      "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=524",
+      "file": "reference/marder-luse-1890-hathi-524.png",
+      "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+      "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+      "sha256": "e1f13758beb42ed8dda80beba945b9695cc88ba2bfb9d8be92c33358ebd7317c",
+      "pixels": [
+        2456,
+        4086
+      ],
+      "pdf_page": 524,
+      "hathi_page": 524,
+      "image_object": 7330,
+      "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+      "printed_page": 514
     }
   ],
   "icons": [
@@ -517,7 +534,7 @@
     },
     {
       "id": "pony-1893-p395-cut-a624",
-      "name": "Crossed long guns and hunting accessories",
+      "name": "Crossed long guns with pistols and a powder horn",
       "specimen_number": "A624",
       "source_label": "No. A624",
       "source_index": 1,
@@ -527,7 +544,9 @@
       "codepoint": "E00A",
       "glyph": "uniE00A",
       "tags": [
-        "printing",
+        "guns",
+        "hunting",
+        "powder horn",
         "advertising cut"
       ],
       "recommended_min_px": 116

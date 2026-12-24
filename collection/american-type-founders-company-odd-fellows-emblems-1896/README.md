@@ -4,7 +4,7 @@ Odd Fellows and Red Men Emblems from the Philadelphia collective specimen. Origi
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**42 icon(s) · Version 1.002 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**42 icon(s) · Version 1.003 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/AmericanTypeFoundersCompanyOddFellowsEmblems1896-Regular.otf) · [TTF](fonts/AmericanTypeFoundersCompanyOddFellowsEmblems1896-Regular.ttf) · [WOFF2](web/AmericanTypeFoundersCompanyOddFellowsEmblems1896-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -102,7 +102,7 @@ The fonts and editable font source data are available under your choice of the [
 
 **Observed:** Individually numbered impressions on the historical engraved plates. Alternate body sizes, repeated devices, and earlier stock numbers are recorded for each design.
 
-**Interpreted or new:** Native ink is isolated with measured masks and traced with original proportions. Separate bands retain light engraving details.
+**Interpreted or new:** Native ink is isolated with measured masks and traced with original proportions. Separate bands retain light engraving details. Restore the full eye and rays above the Uniformed Patriarchs badge and separate the rods in the Odd Fellows centre. See the Chicago comparison records for the choice of impressions.
 
 - [American Type Founders Company Collective Specimen Book, printed p. 802, part 34 PDF page 4](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-34-emblems-publicdomain.pdf#page=4) — Original United States plate published in 1895/6, public domain. CircuitousRoot scan from the Garland facsimile. The original historical page is retained. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
 - [American Type Founders Company Collective Specimen Book, printed p. 803, part 34 PDF page 5](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-34-emblems-publicdomain.pdf#page=5) — Original United States plate published in 1895/6, public domain. CircuitousRoot scan from the Garland facsimile. The original historical page is retained. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
@@ -110,6 +110,8 @@ The fonts and editable font source data are available under your choice of the [
 - [Eleventh Book of Specimens, MacKellar, Smiths & Jordan (1878), newspaper cuts, p. 766](https://archive.org/details/eleventhbookofsp00mack/page/n667/mode/1up) — Original United States publication of 1878, public domain by age. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
 - [Eleventh Book of Specimens, MacKellar, Smiths & Jordan (1885), newspaper cuts, p. 766](https://archive.org/details/cu31924032183760/page/n851/mode/1up) — Original United States publication of 1885, public domain by age. [Rights basis](https://archive.org/details/cu31924032183760).
 - [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n153](https://archive.org/details/fifteenthbookofs00cincrich/page/n153/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 527, printed page 517.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=527) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 530, printed page 520.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=530) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

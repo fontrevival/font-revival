@@ -31,3 +31,27 @@ Recover the engraved shading of a fraternal emblem, thistle, roast, footwear, tw
 Restore the fine spokes and harness, sails, flower, bird plumage, tools, hydrant, barrel, soldier and building from the 1887 cast impressions. Compare the outlines and interior strokes in the Cast News Cuts on printed pages 175 and 176 of Palmer & Rey’s 1887 specimen. Read faint lines against the local paper and use separate levels for dark and pale ink. Use the long straight edges where present to correct tilt. Fit each drawing proportionally inside the established bounds.
 
 The comparison inventory in `palmer-rey-1887-comparisons.json` gives the previous recipe and the selected impression for each revised drawing. Earlier assignments and advances stay in place. Native coordinates precede the page turn. The tracing recipe includes any additional turn used to retain the catalogue orientation.
+
+## Newspaper cuts in the Chicago guide of 1890
+
+Compare the numbered cuts on printed pages 508–516 with the
+primary impressions. The Chicago examples often print more heavily.
+Use the dark edges to confirm the direction of a line and the
+lighter impression to separate fine details.
+
+No. 663 in Chicago. The MacKellar impression retains the light grooves along the barrels and stocks. Chicago confirms the two muzzle ends, the position of the central grip and the curves of both slings.
+
+No. 743 in Chicago. The four rings remain visible around almost the whole circumference. Fit their centres to the surviving arcs and follow the Chicago example for the open portions. Retain the light pinhole at the centre. Two slings cross below the rifles.
+
+No. 753 in Chicago. The book at the keyboard has a long central crease and a narrow right edge. Follow its top over the faint gap on the left. Recover the small fittings above the feet, avoiding the separate marks of the shadows.
+
+No. 807 in Chicago. The arm and the hand meet above the horizontal beam. The right pan hangs from three lines. Continue the sloping cord down from the near end of the beam. Chicago confirms the junction at the hair and the direction of each line.
+
+No. 870 in Chicago. Trace the thin upper edge of the trefoil and close the interrupted rings in the right arm and the foot. Measure the rays individually to recover short gaps between their ends and the edge of the cross. The upright and long bar give a correction of 0.68 degree.
+
+See `news-comparisons.json` for the crops and measurements. Apply
+the local corrections in the orientation of the drawing. The six
+numbers of the transform put each result into its earlier frame
+at a uniform scale. The outlines in `glyphs/` include the estimated
+joins, alignment and removal of isolated flecks. The advance and
+any separate tonal drawings keep their earlier values.

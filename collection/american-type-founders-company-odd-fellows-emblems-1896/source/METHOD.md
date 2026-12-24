@@ -11,3 +11,9 @@ The newspaper-impressions register records paired Philadelphia impressions, nati
 ## Cincinnati impressions of 1882
 
 Recover the hatching of the upper lid, iris and interlaced links below the eye. No. 1156 on printed page 119 of the Cincinnati Type Foundry specimen of 1882 has the same three large links and radiating strokes as the selected engraving. The revised outlines retain the original advances and character assignments. The records in `cincinnati-impressions.json` preserve the earlier recipes, catalogue numbers, source locations, native crops and observations for each comparison.
+
+## Chicago society emblems
+
+Restore the full eye and rays above the Uniformed Patriarchs badge and separate the rods in the Odd Fellows centre. No. 1216 on printed page 517. The rays above the eye are cut short in the earlier crop. Compare the full American Type Founders Company page above No. 3119A. The Chicago impression has distinct rays and a complete row of links below the tent. No. 1306 on printed page 520. Chicago calls this the center, opposite the corner with the letters F, L and T. Match the exposed ends and the three ties. Rotate the long rods through the median slope of their horizontal edges.
+
+The comparison inventory in `marder-luse-1890-comparisons.json` pairs the original citation and tracing settings with the selected Chicago impression. Native coordinates start at the upper left of each HathiTrust page image. Local thresholds separate the hatch lines from their shadows. Fit each drawing proportionally within its previous frame and keep its advance. The inventory records the axis, length and slope of the straight edges used to correct small tilts before the final fit.

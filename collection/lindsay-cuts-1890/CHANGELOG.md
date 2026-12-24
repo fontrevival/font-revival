@@ -1,5 +1,9 @@
 # Changes
 
+## 1.006
+
+- Identify the marked chest from the Chicago comparison and recover the fine upright strokes of its front panel.
+
 ## 1.005
 
 - Identify the top hat, bonnet, drawknife, cannon, fur muff, travelling trunk and soldier on the newspaper plate.

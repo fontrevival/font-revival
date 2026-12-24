@@ -345,7 +345,7 @@
         "separation": "native-mask-bands"
       },
       "file": "reference/atf-collective-1896-part34-page011.jpg",
-      "notes": "Individually numbered Railroad Men engraving. Native boundaries checked against the neighbouring stocks and prices."
+      "notes": "Individually numbered Railroad Men engraving. Native boundaries checked against the neighbouring stocks and prices. Monochrome outline in glyphs/. Continue the fine interlaced lines. Chicago shows the scrolls returning at the top and foot and the fine branches from the main curves. See society-comparisons.json."
     },
     "": {
       "box": [
@@ -1083,7 +1083,14 @@
         6308
       ],
       "rotation": 0,
-      "erase": [],
+      "erase": [
+        [
+          0,
+          675,
+          716,
+          698
+        ]
+      ],
       "height": 825,
       "y_min": 25,
       "center_vertical": true,
@@ -1108,7 +1115,8 @@
         "separation": "native-mask-bands"
       },
       "file": "reference/atf-collective-1896-part34-page011.jpg",
-      "notes": "Individually numbered Miscellaneous Society Emblems engraving. Native boundaries checked against the neighbouring stocks and prices."
+      "notes": "Exclude the broken line of type below the frame. Fit the four edges of the two rings to the surviving arcs. Compare the two Foresters heads on printed page 526 in the Chicago guide. The fitted monochrome drawing includes the measured frame. See foresters.json.",
+      "advance_width": 869
     }
   }
 }

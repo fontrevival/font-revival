@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "coordinates": "Pixels in the primary crop. Positive x runs to the right and positive y down. Each entry gives the weight and the centre lines of the short connections.",
+  "drawings": [
+    {
+      "id": "american-type-founders-company-1896-p809-general-cut-252b",
+      "number": "252B",
+      "primary_source_index": 0,
+      "native_box": [
+        2885,
+        1976,
+        3476,
+        2503
+      ],
+      "crop_rotation": 0,
+      "chicago": {
+        "number": 1271,
+        "source_index": 1,
+        "native_box": [
+          865,
+          428,
+          1140,
+          687
+        ]
+      },
+      "observation": "Continue the fine interlaced lines. Chicago shows the scrolls returning at the top and foot and the fine branches from the main curves.",
+      "transform": [
+        1.6590712492885544,
+        0,
+        0,
+        -1.6590712492885544,
+        0.35475682630294614,
+        864.3465751883513
+      ],
+      "settings": {
+        "monochrome_adaptive_threshold": {
+          "radius": 5,
+          "minimum": 63,
+          "maximum": 185,
+          "offset": 7
+        },
+        "component_min_area": 5,
+        "blur": 0.24,
+        "alphamax": 0.91,
+        "tolerance": 0.19,
+        "fill_holes": 2
+      },
+      "dark_strokes": [
+        [
+          3.43,
+          "M298 63 Q297 72 298 84 M325.5 42 Q322.5 32 331 30 M241.4 186L240.6 198 M240.7 271L241.7 286"
+        ]
+      ]
+    }
+  ]
+}

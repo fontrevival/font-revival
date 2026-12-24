@@ -242,39 +242,52 @@
       "notes": "Individually numbered Sons of Veterans engraving. Native boundaries checked against the neighbouring stocks and prices."
     },
     "": {
+      "file": "reference/marder-luse-1890-hathi-534.png",
       "box": [
-        3360,
-        3791,
-        4035,
-        5045
+        783,
+        1231,
+        1105,
+        1869
       ],
+      "threshold": 145,
       "rotation": 0,
       "erase": [],
-      "height": 825,
-      "y_min": 25,
-      "center_vertical": true,
-      "max_ink_dimension": 1350,
-      "bearings": [
-        40,
-        40
-      ],
-      "blur": 0.24,
-      "threshold": 138,
+      "blur": 0.26,
       "component_min_area": 3,
-      "fill_holes": 0,
-      "alphamax": 0.94,
-      "tolerance": 0.39,
-      "frame_threshold": 194,
+      "alphamax": 0.93,
+      "tolerance": 0.2,
+      "fill_holes": 1,
+      "advance_width": 487,
+      "height": 823.2012653667603,
+      "y_min": 25.79873463323979,
+      "bearings": [
+        41,
+        40.72745751406262
+      ],
+      "notes": "Compare Chicago Nos. 1251 and 1252. Use the second, with the darker arms of the cross, the figures in the central medallion, and the differently shaded stripes of the ribbon.",
+      "frame_threshold": 205,
       "multitone": {
         "thresholds": {
-          "primary": 60,
-          "secondary": 170,
-          "tertiary": 194
+          "primary": 84,
+          "secondary": 147,
+          "tertiary": 205
         },
         "separation": "native-mask-bands"
       },
-      "file": "reference/atf-collective-1896-part34-page008.jpg",
-      "notes": "Individually numbered Sons of Veterans engraving. Native boundaries checked against the neighbouring stocks and prices."
+      "monochrome_adaptive_threshold": {
+        "radius": 4,
+        "minimum": 66,
+        "maximum": 185,
+        "offset": 7
+      },
+      "post_trace_transform": [
+        1.0008251723761534,
+        0,
+        0,
+        1.0008251723761534,
+        2.2656902478647396,
+        -0.7005713473542414
+      ]
     },
     "": {
       "box": [

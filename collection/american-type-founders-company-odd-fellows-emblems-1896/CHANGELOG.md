@@ -1,5 +1,9 @@
 # Changes
 
+## 1.003
+
+- Restore the full eye and rays above the Uniformed Patriarchs badge and separate the rods in the Odd Fellows centre.
+
 ## 1.002
 
 - Recover the hatching of the upper lid, iris and interlaced links below the eye.

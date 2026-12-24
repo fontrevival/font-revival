@@ -1,5 +1,9 @@
 # Changes
 
+## 1.016
+
+- Square the chamfered L.S. seal and separate its border from the inset panel.
+
 ## 1.015
 
 - Read the interlaced script letters of the beaded seal as L and S.

@@ -4,7 +4,7 @@ Philadelphia newspaper engravings of animals, vehicles, plants and pointing hand
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**52 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**52 icon(s) · Version 1.002 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/MacKellarNewspaperVignettes1878-Regular.otf) · [TTF](fonts/MacKellarNewspaperVignettes1878-Regular.ttf) · [WOFF2](web/MacKellarNewspaperVignettes1878-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -102,7 +102,7 @@ The fonts and editable font source data are available under your choice of the [
 
 **Observed:** Issued as individually priced engravings on the same numbered plate in both printings of the Eleventh Book of Specimens.
 
-**Interpreted or new:** Each engraving follows an original ink impression. Local registration and paper correction compensate for the photographed leaf. Separately printed prices and stock numbers are excluded.
+**Interpreted or new:** Each engraving follows an original ink impression. Local registration and paper correction compensate for the photographed leaf. Separately printed prices and stock numbers are excluded. Square the double border of the L.S. seal and clear the fragments in its margin. Local monochrome repairs use the surviving lines and Chicago comparisons. The joins are estimates.
 
 - [Eleventh Book of Specimens, MacKellar, Smiths & Jordan (1878), printed p. 765](https://archive.org/details/eleventhbookofsp00mack/page/n665/mode/1up) — Original United States publication of 1878, public domain by age. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
 - [Eleventh Book of Specimens, MacKellar, Smiths & Jordan (1885), printed p. 765](https://archive.org/details/cu31924032183760/page/n849/mode/1up) — Original United States publication of 1885, public domain by age. [Rights basis](https://archive.org/details/cu31924032183760).
@@ -112,6 +112,7 @@ The fonts and editable font source data are available under your choice of the [
 - [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n139](https://archive.org/details/fifteenthbookofs00cincrich/page/n139/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
 - [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n154](https://archive.org/details/fifteenthbookofs00cincrich/page/n154/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
 - [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n171](https://archive.org/details/fifteenthbookofs00cincrich/page/n171/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 522, printed page 512.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=522) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

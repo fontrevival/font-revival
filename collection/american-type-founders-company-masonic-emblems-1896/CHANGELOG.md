@@ -1,5 +1,9 @@
 # Changes
 
+## 1.004
+
+- Restore fine hatching and lettering on the crosses and altars, a mounted knight and the Scottish Rite seal. Identify the pendant keystone and the skull and crossed bones.
+
 ## 1.003
 
 - Recover the armour and shaded figures of the mounted and standing knights.

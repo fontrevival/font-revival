@@ -4,7 +4,7 @@ Crosses, chalices, religious symbols and sacred figures from the ecclesiastical 
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**25 icon(s) · Version 1.002 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**25 icon(s) · Version 1.003 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/AmericanTypeFoundersCompanyEcclesiasticalCuts1896-Regular.otf) · [TTF](fonts/AmericanTypeFoundersCompanyEcclesiasticalCuts1896-Regular.ttf) · [WOFF2](web/AmericanTypeFoundersCompanyEcclesiasticalCuts1896-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -102,7 +102,7 @@ The fonts and editable font source data are available under your choice of the [
 
 **Observed:** Original numbered cuts, authentic lettering, and the available fine shading. The 1885 MacKellar devotional plates provide a stronger ink edge for the cuts identified in the source register.
 
-**Interpreted or new:** Native ink is isolated with measured masks and traced with original proportions. Separate bands retain light engraving details.
+**Interpreted or new:** Native ink is isolated with measured masks and traced with original proportions. Separate bands retain light engraving details. Rejoin the thin upper edge of the trefoil cross and align the shank. Local monochrome repairs use the surviving lines and Chicago comparisons. The joins are estimates.
 
 - [American Type Founders Company Collective Specimen Book, printed p. 787, part 32 PDF page 19](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-32-cuts-publicdomain.pdf#page=19) — Original United States plate published in 1895/6, public domain. CircuitousRoot scan from the Garland facsimile. The original historical page is retained. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
 - [MacKellar, Smiths & Jordan, Eleventh Book of Specimens, 1878, printed p. 943](https://archive.org/details/eleventhbookofsp00mack/page/n865/mode/1up) — Original United States printing published in 1878, public domain. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
@@ -110,6 +110,7 @@ The fonts and editable font source data are available under your choice of the [
 - [Eleventh Book of Specimens, MacKellar, Smiths & Jordan (1885), devotional cuts, p. 942](https://archive.org/details/cu31924032183760/page/n1049/mode/1up) — Original United States publication of 1885, public domain by age. [Rights basis](https://archive.org/details/cu31924032183760).
 - [Eleventh Book of Specimens, MacKellar, Smiths & Jordan (1885), devotional cuts, p. 943](https://archive.org/details/cu31924032183760/page/n1051/mode/1up) — Original United States publication of 1885, public domain by age. [Rights basis](https://archive.org/details/cu31924032183760).
 - [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n153](https://archive.org/details/fifteenthbookofs00cincrich/page/n153/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 525, printed page 515.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=525) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

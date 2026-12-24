@@ -1,5 +1,9 @@
 # Changes
 
+## 1.010
+
+- Join the interrupted sling and bring out the long barrels and powder horn in No. A624.
+
 ## 1.009
 
 - Identify the running jester and recover the pale seams and bells of the costume.

@@ -287,3 +287,14 @@ In hands-and-signs.json each entry gives the Boston crop, the
 comparison where applicable, and the transformation or local
 adjustments. Geometric and pen drawings in glyphs/ apply to the
 single ink. The ink-density layers retain the printed texture.
+
+## Society emblems in the Chicago guide
+
+Compare No. 1231 on printed page 521 with the primary source.
+Recover the hatching around the helmet and the lower return of the belt beneath the shield. The tail of the plume stops just short of the inner oval.
+
+See `society-comparisons.json` for the native measurements and
+the projection into the earlier frame. Keep the weight of the fine
+lines at the ends of each interruption. The corrections are in the
+monochrome outline under `glyphs/`. Retain the separate layers of
+the original shaded drawing.

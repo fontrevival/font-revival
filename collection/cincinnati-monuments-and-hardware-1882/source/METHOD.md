@@ -11,3 +11,19 @@ The two padlocks at the foot of printed page 135 have distinct bodies. No. 945 s
 Renderer-safe font outlines for the densest engravings are in truetype-glyphs. The complete original geometry remains in the monochrome SVG and tonal artwork.
 
 For the most detailed engravings, OpenType ccmp substitutes registered sections of the complete outline. Only the final section advances. The base glyph preserves the same spacing in applications without shaping.
+
+## Newspaper cuts in the Chicago guide of 1890
+
+Compare the numbered cuts on printed pages 508–516 with the
+primary impressions. The Chicago examples often print more heavily.
+Use the dark edges to confirm the direction of a line and the
+lighter impression to separate fine details.
+
+No. 744 in Chicago. The long guns cross above two shorter arms. Compare the loop of the lower sling with No. 744. Connect the fine lines from the barrels, the string on the powder horn and the narrow shaded edges where the ends survive.
+
+See `news-comparisons.json` for the crops and measurements. Apply
+the local corrections in the orientation of the drawing. The six
+numbers of the transform put each result into its earlier frame
+at a uniform scale. The outlines in `glyphs/` include the estimated
+joins, alignment and removal of isolated flecks. The advance and
+any separate tonal drawings keep their earlier values.
