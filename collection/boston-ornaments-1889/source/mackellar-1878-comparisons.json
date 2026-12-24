@@ -1,0 +1,247 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "boston-1889-p269-corner-62-left",
+      "codepoint": "E1AA",
+      "glyph": "uniE1AA",
+      "previous_primary": {
+        "source_index": 6,
+        "printed_page": 269,
+        "pdf_page": 277
+      },
+      "previous_recipe": {
+        "file": "reference/boston-269.jp2",
+        "box": [
+          1609,
+          1549,
+          1814,
+          1750
+        ],
+        "height": 1800,
+        "max_ink_dimension": 1800,
+        "center_vertical": true,
+        "y_min": 0,
+        "bearings": [
+          64,
+          64
+        ],
+        "paper_normalization_radius": 12,
+        "threshold": 230,
+        "frame_threshold": 230,
+        "blur": 0.3,
+        "component_min_area": 2,
+        "fill_holes": 0,
+        "tolerance": 0.15,
+        "notes": "Native scan crop measured against the page grid; catalogue label excluded. Observed orientation retained. Reviewed native contact sheets; recorded masks exclude nested neighbours and catalogue labels without changing ornamental linework. Retain pale hairlines in the monochrome edition at the reviewed lightest-ink threshold.",
+        "multitone": {
+          "thresholds": {
+            "primary": 180,
+            "secondary": 215,
+            "tertiary": 230
+          },
+          "notes": "Three disjoint regions interpret scan ink strengths after local paper correction; the printed page does not establish separately coloured inks."
+        }
+      },
+      "source_index": 6,
+      "native_box": [
+        1609,
+        1549,
+        1814,
+        1750
+      ],
+      "advance_width": 1928,
+      "original_bounds": [
+        63.915095179476864,
+        5,
+        1864,
+        1795.0405183549042
+      ],
+      "revised_bounds": [
+        69,
+        5,
+        1859,
+        1795
+      ],
+      "observation": "Restore the crossed curves and diagonal shading of the paired leaves of Boston corner No. 62. Compare the upper corners of page 78. Each shows the fine diagonal strokes, the small returns at the outline and the open spaces in the middle of the knot.",
+      "source_label": "corner-62-left",
+      "comparison": {
+        "edition": 1878,
+        "archive_leaf": 93,
+        "pdf_page": null,
+        "printed_page": 78,
+        "native_box": [
+          102,
+          212,
+          303,
+          411
+        ],
+        "rotation": 0,
+        "source_index": 42,
+        "source_label": "Upper left corner, printed page 78"
+      },
+      "measurements": {
+        "companion_box": [
+          2715,
+          236,
+          2945,
+          445
+        ],
+        "matched_arms": true,
+        "comparison_folio": 78,
+        "method": "Draw the matching arms in a common square and restore the engraved hairlines before fitting to the old advance.",
+        "hatch_step": 5.72,
+        "stroke": 1.03,
+        "section": "Five engraved leaf groups. The upper left ornament provides the common grid. The opposite impression supplies the reversed hand.",
+        "reflect_x": false,
+        "reflection_sum": 210,
+        "study_origin": [
+          102,
+          212
+        ],
+        "transform": [
+          9.557434890575202,
+          0,
+          0,
+          -9.557434890575202,
+          -46.71617229147898,
+          1910.6939790586694
+        ]
+      }
+    },
+    {
+      "id": "boston-1889-p269-corner-62-right",
+      "codepoint": "E1AB",
+      "glyph": "uniE1AB",
+      "previous_primary": {
+        "source_index": 25,
+        "printed_page": null,
+        "pdf_page": null,
+        "source_label": "MacKellar p. 593, Corner No. 134½",
+        "source_location": "1885 revised MacKellar specimen, printed p. 593, Cornell archive leaf n661"
+      },
+      "previous_recipe": {
+        "box": [
+          1396,
+          1293,
+          1581,
+          1465
+        ],
+        "rotation": 0,
+        "erase": [
+          [
+            173,
+            10,
+            185,
+            22
+          ],
+          [
+            175,
+            101,
+            185,
+            116
+          ]
+        ],
+        "height": 1800.0264649909084,
+        "y_min": -0.013506118301422898,
+        "center_vertical": false,
+        "bearings": [
+          63.839072993037476,
+          0
+        ],
+        "blur": 0.1,
+        "threshold": 146,
+        "component_min_area": 2,
+        "fill_holes": 0,
+        "alphamax": 0.86,
+        "tolerance": 0.17,
+        "frame_threshold": 217,
+        "multitone": {
+          "thresholds": {
+            "primary": 57,
+            "secondary": 105,
+            "tertiary": 217
+          },
+          "separation": "native-mask-bands"
+        },
+        "file": "reference/msj-1885-p593-leaf-0661.jp2",
+        "advance_width": 1921,
+        "ink_width": 1792.9109270069623,
+        "center": false,
+        "post_trace_transform": [
+          0.999851485089592,
+          0,
+          0,
+          0.9997590347419375,
+          0.025792188627676182,
+          0.3669212705686569
+        ]
+      },
+      "source_index": 25,
+      "native_box": [
+        1396,
+        1293,
+        1581,
+        1465
+      ],
+      "advance_width": 1921,
+      "original_bounds": [
+        63.83754159930882,
+        -0.016936134737605357,
+        1856.75,
+        1800.0174793804738
+      ],
+      "revised_bounds": [
+        64,
+        4,
+        1857,
+        1796
+      ],
+      "observation": "Restore the crossed curves and diagonal shading of the paired leaves of Boston corner No. 62. Compare the upper corners of page 78. Each shows the fine diagonal strokes, the small returns at the outline and the open spaces in the middle of the knot.",
+      "source_label": "MacKellar p. 593, Corner No. 134½",
+      "comparison": {
+        "edition": 1878,
+        "archive_leaf": 93,
+        "pdf_page": null,
+        "printed_page": 78,
+        "native_box": [
+          2715,
+          236,
+          2945,
+          445
+        ],
+        "rotation": 0,
+        "source_index": 42,
+        "source_label": "Upper right corner, printed page 78"
+      },
+      "measurements": {
+        "companion_box": [
+          102,
+          212,
+          303,
+          411
+        ],
+        "matched_arms": true,
+        "comparison_folio": 78,
+        "method": "Draw the matching arms in a common square and restore the engraved hairlines before fitting to the old advance.",
+        "hatch_step": 5.72,
+        "stroke": 1.03,
+        "section": "Five engraved leaf groups. The upper left ornament provides the common grid. The opposite impression supplies the reversed hand.",
+        "reflect_x": true,
+        "reflection_sum": 210,
+        "study_origin": [
+          102,
+          212
+        ],
+        "transform": [
+          9.57276922392555,
+          0,
+          0,
+          -9.57276922392555,
+          -37.69249899307238,
+          1912.295557113115
+        ]
+      }
+    }
+  ]
+}

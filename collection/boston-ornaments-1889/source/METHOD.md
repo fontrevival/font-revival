@@ -233,3 +233,15 @@ The measured contours in glyphs/ supersede both threshold studies
 and the earlier crop of No. 17 in mackellar-brass-dash-impressions.json.
 The three tone bands interpret the ink on the arms, rings and other
 details within the same contours. They do not imply multiple inks.
+
+## MacKellar impressions of 1878
+
+Restore the crossed curves and diagonal shading of the paired leaves of Boston corner No. 62. Compare the upper corners of page 78. Each shows the fine diagonal strokes, the small returns at the outline and the open spaces in the middle of the knot.
+
+Both hands share a square grid. The diagonal cuts reverse with the leaves. The monochrome silhouette combines the main strokes, fine curves and hatch lines. The three tones distinguish these elements in that order. Keep five decimal places at the shared edges before CFF conversion. The open areas between the strokes remain transparent.
+
+See `mackellar-1878-comparisons.json` for the earlier impressions
+and the transform to font units. Measure native boxes from the upper
+left of each leaf. Keep the original specimen numbers, advances
+and encoded positions. The fitted paths in `glyphs/` take precedence
+over the original threshold studies.

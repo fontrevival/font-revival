@@ -1,5 +1,9 @@
 # Changes
 
+## 1.020
+
+- Restore the crossed curves and diagonal shading of the paired leaves of Boston corner No. 62.
+
 ## 1.019
 
 - Restore the shaded bead of No. 72 and complete the two arms of No. 58 on Boston page 270.

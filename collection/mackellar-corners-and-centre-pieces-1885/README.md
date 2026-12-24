@@ -4,7 +4,7 @@ The individually priced decorative corners and centre pieces shown on two consec
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**96 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**96 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/MacKellarCornersAndCentrePieces1885-Regular.otf) · [TTF](fonts/MacKellarCornersAndCentrePieces1885-Regular.ttf) · [WOFF2](web/MacKellarCornersAndCentrePieces1885-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -102,12 +102,13 @@ The fonts and editable font source data are available under your choice of the [
 
 **Observed:** The foundry names both plate roles and says its prices are for sets of four. Ink joins and plain rule continue around the page frames. The same individually numbered stock is confirmed on both corresponding 1878 original plates.
 
-**Interpreted or new:** Each complete distinct engraved ornament was traced in the orientation shown on the original. The inventory relates existing same-stock pieces and opposite orientations.
+**Interpreted or new:** Each complete distinct engraved ornament was traced in the orientation shown on the original. The inventory relates existing same-stock pieces and opposite orientations. Each arm contains an open loop and a separate rule with a small scroll. The terminal at the junction wraps around the outer flower. Both arms follow the more legible strokes at the right of the 1878 page.
 
 - [MacKellar, Smiths & Jordan, 1885, p. 593. Corners and Centre Pieces.](https://archive.org/details/cu31924032183760/page/n661/mode/1up) — Original United States printing published in 1885, public domain. [Rights basis](https://archive.org/details/cu31924032183760).
 - [MacKellar, Smiths & Jordan, 1885, p. 594. Corners and Centre Pieces.](https://archive.org/details/cu31924032183760/page/n663/mode/1up) — Original United States printing published in 1885, public domain. [Rights basis](https://archive.org/details/cu31924032183760).
 - [MacKellar, Smiths & Jordan, Eleventh Book of Specimens, 1878, p. 593. Original corresponding plate.](https://archive.org/details/eleventhbookofsp00mack/page/n531/mode/1up) — Original United States printing published in 1878, public domain. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
 - [MacKellar, Smiths & Jordan, Eleventh Book of Specimens, 1878, p. 594. Original corresponding plate.](https://archive.org/details/eleventhbookofsp00mack/page/n533/mode/1up) — Original United States printing published in 1878, public domain. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
+- [Eleventh Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1878, archive n91, printed page 77](https://archive.org/details/eleventhbookofsp00mack/page/n91/mode/1up) — United States publication of 1878. Public domain by age. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

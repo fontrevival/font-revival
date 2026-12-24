@@ -4,7 +4,7 @@ MacKellar’s Combination Ornaments Series 6-7 in the 1896 American Type Founder
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**40 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**40 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/CollectiveMackellarCombination6and71896-Regular.otf) · [TTF](fonts/CollectiveMackellarCombination6and71896-Regular.ttf) · [WOFF2](web/CollectiveMackellarCombination6and71896-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -102,9 +102,10 @@ The fonts and editable font source data are available under your choice of the [
 
 **Observed:** The plate credits the MacKellar, Smiths & Jordan Foundry and supplies numbered individual sorts.
 
-**Interpreted or new:** The outlines retain the native pen lines, rules and engraved accents. The chart inventory records the matching numbered counterparts and composed showings.
+**Interpreted or new:** The outlines retain the native pen lines, rules and engraved accents. The chart inventory records the matching numbered counterparts and composed showings. The drawing follows the orientation on folio 637. The detached fleck in the open square comes from the printed number 18. The two tapered leaves and their hooks are separate from the plain interior rule on the 1878 page.
 
 - [American Type Founders, Specimens of Type. Part 28, PDF p. 30, printed folio 637](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-28-ornaments-and-borders-publicdomain.pdf#page=30) — Historical American Type Founders publication in the US public domain. Native leaf from CircuitousRoot’s public-domain scan of the Garland facsimile. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
+- [Eleventh Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1878, archive n89, printed page 76](https://archive.org/details/eleventhbookofsp00mack/page/n89/mode/1up) — United States publication of 1878. Public domain by age. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and
