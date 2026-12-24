@@ -600,7 +600,7 @@
       "id": "mackellar",
       "name": "MacKellar, Smiths & Jordan",
       "description": "Philadelphia foundry stock from MacKellar, Smiths & Jordan specimens and identified reissues by its American Type Founders Company branch.",
-      "icon_count": 4801,
+      "icon_count": 4821,
       "plates": [
         "american-type-founders-company-almanac-and-technical-signs-1896",
         "american-type-founders-company-almanac-cuts-1896",
@@ -735,6 +735,7 @@
         "mackellar-combination-borders-77-86-1878",
         "mackellar-combination-flourishes-1878",
         "mackellar-commercial-logotypes-1885",
+        "mackellar-compact-script-signs-1892",
         "mackellar-corners-and-centre-pieces-1885",
         "mackellar-curved-brass-corners-1885",
         "mackellar-devotional-cuts-1878",
@@ -786,6 +787,7 @@
         "mackellar-pointing-hands-1885",
         "mackellar-portrait-and-historical-cuts-1878",
         "mackellar-printers-and-publishing-cuts-1878",
+        "mackellar-queen-bess-initials-1892",
         "mackellar-railway-cuts-1878",
         "mackellar-ribbon-bands-1885",
         "mackellar-road-carriages-1878",
@@ -113946,15 +113948,15 @@
       "kind": "icons",
       "id": "american-type-founders-company-queen-bess-scrolls-1896",
       "name": "American Type Founders Company Queen-Bess Scrolls 1896",
-      "version": "1.000",
+      "version": "1.001",
       "style": "Regular",
       "postscript_name": "AmericanTypeFoundersCompanyQueenBessScrolls1896-Regular",
       "year": 1896,
       "designer": "Historical engravers where identified",
       "foundry": "MacKellar, Smiths & Jordan Foundry, American Type Founders Company",
       "description": "The five separately numbered scrolling ornaments cast for the Queen-Bess Script series.",
-      "observed": "Five 36-point numbered stock showings, with 24-, 18- and 12-point repeats on the same plate.",
-      "reconstructed": "Native ink is isolated with measured masks and traced with original proportions. Separate bands retain light engraving details.",
+      "observed": "Five scrolling ornaments accompany Queen-Bess Script on page 240 of the American Type Founders Company Collective Specimen Book and on page 49 of the 1892 MacKellar, Smiths & Jordan specimen. The numbers are repeated in the 12-, 18-, 24- and 36-point settings.",
+      "reconstructed": "The curves and tapered groups of short strokes follow the large 1892 impressions. The silhouettes preserve the breaks between branches and the open spiral ends. Three tones distinguish the stems, the shorter strokes and the lightest marks.",
       "license": "MIT OR OFL-1.1",
       "copyright": "Copyright (c) 2026 Harold Lehmann",
       "sample_text": "    ",
@@ -113974,17 +113976,40 @@
             7007
           ],
           "provider_pdf_sha256": "817cf43c473108735d5ee827a4506bfe526d726a155c95f51778cec638de971c"
+        },
+        {
+          "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n51, printed page 49",
+          "url": "https://archive.org/details/specimensofprint00mackrich/page/n51/mode/1up",
+          "file": "reference/mackellar-1892-n0051-upright.png",
+          "rights": "United States publication of 1892. Public domain by age.",
+          "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+          "sha256": "087a65ac0478f904711d10c23cd7796efe885a9460c98f5fd39a61df0636e9d2",
+          "pixels": [
+            3336,
+            5010
+          ],
+          "pdf_page": null,
+          "archive_leaf": 51,
+          "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0051.jp2",
+          "printed_page": 49,
+          "camera_sha256": "2ad274d6caea3f7a997a0e77286f8c7e647e1f6d98c7c320a79b77ab464a46d6",
+          "camera_pixels": [
+            5010,
+            3336
+          ],
+          "clockwise": 90,
+          "conversion": "Turn the original camera image clockwise by the signed angle in degrees, then retain the greyscale samples without scaling."
         }
       ],
       "icons": [
         {
           "id": "american-type-founders-company-1896-p240-queen-bess-scroll-no-1",
-          "name": "Compact upright scroll with ribbed saddle",
+          "name": "Upright double scroll with short ribs",
           "specimen_number": "1",
-          "printed_page": 240,
-          "pdf_page": 30,
-          "source_index": 0,
-          "source_label": "American Type Founders Company Collective Specimen, part 13, printed p. 240, Queen-Bess Script No. 1",
+          "printed_page": null,
+          "pdf_page": null,
+          "source_index": 1,
+          "source_label": "Queen-Bess Script, 36 point, No. 1",
           "tags": [
             "printing",
             "typographic ornaments",
@@ -113993,7 +114018,7 @@
           ],
           "codepoint": "E000",
           "glyph": "uniE000",
-          "recommended_min_px": 32,
+          "recommended_min_px": 72,
           "multitone_layers": [
             {
               "glyph": "uniE000.primary",
@@ -114010,16 +114035,23 @@
               "role": "tertiary",
               "opacity": 0.25
             }
-          ]
+          ],
+          "catalogue_location": {
+            "source_index": 0,
+            "printed_page": 240,
+            "pdf_page": 30,
+            "source_label": "American Type Founders Company Collective Specimen, part 13, printed p. 240, Queen-Bess Script No. 1"
+          },
+          "source_location": "MacKellar, Smiths & Jordan, 1892, archive n51, printed page 49, Queen-Bess Script, 36 point, No. 1"
         },
         {
           "id": "american-type-founders-company-1896-p240-queen-bess-scroll-no-2",
-          "name": "Drooping scroll with paired upper curls",
+          "name": "Paired arches above a descending spiral",
           "specimen_number": "2",
-          "printed_page": 240,
-          "pdf_page": 30,
-          "source_index": 0,
-          "source_label": "American Type Founders Company Collective Specimen, part 13, printed p. 240, Queen-Bess Script No. 2",
+          "printed_page": null,
+          "pdf_page": null,
+          "source_index": 1,
+          "source_label": "Queen-Bess Script, 36 point, No. 2",
           "tags": [
             "printing",
             "typographic ornaments",
@@ -114028,7 +114060,7 @@
           ],
           "codepoint": "E001",
           "glyph": "uniE001",
-          "recommended_min_px": 32,
+          "recommended_min_px": 112,
           "multitone_layers": [
             {
               "glyph": "uniE001.primary",
@@ -114045,16 +114077,23 @@
               "role": "tertiary",
               "opacity": 0.25
             }
-          ]
+          ],
+          "catalogue_location": {
+            "source_index": 0,
+            "printed_page": 240,
+            "pdf_page": 30,
+            "source_label": "American Type Founders Company Collective Specimen, part 13, printed p. 240, Queen-Bess Script No. 2"
+          },
+          "source_location": "MacKellar, Smiths & Jordan, 1892, archive n51, printed page 49, Queen-Bess Script, 36 point, No. 2"
         },
         {
           "id": "american-type-founders-company-1896-p240-queen-bess-scroll-no-3",
-          "name": "Crossbar scroll with left-facing upper curl",
+          "name": "Crosswise scroll with a high upper curl",
           "specimen_number": "3",
-          "printed_page": 240,
-          "pdf_page": 30,
-          "source_index": 0,
-          "source_label": "American Type Founders Company Collective Specimen, part 13, printed p. 240, Queen-Bess Script No. 3",
+          "printed_page": null,
+          "pdf_page": null,
+          "source_index": 1,
+          "source_label": "Queen-Bess Script, 36 point, No. 3",
           "tags": [
             "printing",
             "typographic ornaments",
@@ -114063,7 +114102,7 @@
           ],
           "codepoint": "E002",
           "glyph": "uniE002",
-          "recommended_min_px": 32,
+          "recommended_min_px": 112,
           "multitone_layers": [
             {
               "glyph": "uniE002.primary",
@@ -114080,16 +114119,23 @@
               "role": "tertiary",
               "opacity": 0.25
             }
-          ]
+          ],
+          "catalogue_location": {
+            "source_index": 0,
+            "printed_page": 240,
+            "pdf_page": 30,
+            "source_label": "American Type Founders Company Collective Specimen, part 13, printed p. 240, Queen-Bess Script No. 3"
+          },
+          "source_location": "MacKellar, Smiths & Jordan, 1892, archive n51, printed page 49, Queen-Bess Script, 36 point, No. 3"
         },
         {
           "id": "american-type-founders-company-1896-p240-queen-bess-scroll-no-4",
-          "name": "Tall scroll with branching right curls",
+          "name": "Branching scroll with a small loop and two long right arms",
           "specimen_number": "4",
-          "printed_page": 240,
-          "pdf_page": 30,
-          "source_index": 0,
-          "source_label": "American Type Founders Company Collective Specimen, part 13, printed p. 240, Queen-Bess Script No. 4",
+          "printed_page": null,
+          "pdf_page": null,
+          "source_index": 1,
+          "source_label": "Queen-Bess Script, 36 point, No. 4",
           "tags": [
             "printing",
             "typographic ornaments",
@@ -114098,7 +114144,7 @@
           ],
           "codepoint": "E003",
           "glyph": "uniE003",
-          "recommended_min_px": 32,
+          "recommended_min_px": 112,
           "multitone_layers": [
             {
               "glyph": "uniE003.primary",
@@ -114115,16 +114161,23 @@
               "role": "tertiary",
               "opacity": 0.25
             }
-          ]
+          ],
+          "catalogue_location": {
+            "source_index": 0,
+            "printed_page": 240,
+            "pdf_page": 30,
+            "source_label": "American Type Founders Company Collective Specimen, part 13, printed p. 240, Queen-Bess Script No. 4"
+          },
+          "source_location": "MacKellar, Smiths & Jordan, 1892, archive n51, printed page 49, Queen-Bess Script, 36 point, No. 4"
         },
         {
           "id": "american-type-founders-company-1896-p240-queen-bess-scroll-no-5",
-          "name": "Vertical spray with descending branches",
+          "name": "Upright spray with a long descending stem",
           "specimen_number": "5",
-          "printed_page": 240,
-          "pdf_page": 30,
-          "source_index": 0,
-          "source_label": "American Type Founders Company Collective Specimen, part 13, printed p. 240, Queen-Bess Script No. 5",
+          "printed_page": null,
+          "pdf_page": null,
+          "source_index": 1,
+          "source_label": "Queen-Bess Script, 36 point, No. 5",
           "tags": [
             "printing",
             "typographic ornaments",
@@ -114133,7 +114186,7 @@
           ],
           "codepoint": "E004",
           "glyph": "uniE004",
-          "recommended_min_px": 32,
+          "recommended_min_px": 112,
           "multitone_layers": [
             {
               "glyph": "uniE004.primary",
@@ -114150,7 +114203,14 @@
               "role": "tertiary",
               "opacity": 0.25
             }
-          ]
+          ],
+          "catalogue_location": {
+            "source_index": 0,
+            "printed_page": 240,
+            "pdf_page": 30,
+            "source_label": "American Type Founders Company Collective Specimen, part 13, printed p. 240, Queen-Bess Script No. 5"
+          },
+          "source_location": "MacKellar, Smiths & Jordan, 1892, archive n51, printed page 49, Queen-Bess Script, 36 point, No. 5"
         }
       ],
       "font_export_glyphs": "encoded",
@@ -114168,11 +114228,11 @@
         "tools": [
           "Potrace 1.16",
           "FontTools",
-          "Pillow"
+          "Pillow",
+          "skia-pathops 0.9.0"
         ],
-        "notes": "The native page JPEG was extracted intact from the supplied historical PDF."
+        "notes": "The native page JPEG was extracted intact from the supplied historical PDF. The upright 1892 reference preserves the camera image samples in greyscale."
       },
-      "credit_sha256": "26650f52600c8c2447f0d4896a7ad60aead79926aa225be7d5d92603880708f9",
       "characters": 6,
       "glyphs": 7
     },
@@ -466463,6 +466523,289 @@
     },
     {
       "schema_version": 1,
+      "id": "mackellar-compact-script-signs-1892",
+      "kind": "icons",
+      "name": "MacKellar Compact Script Signs 1892",
+      "style": "Regular",
+      "version": "1.000",
+      "year": 1892,
+      "postscript_name": "MacKellarCompactScriptSigns1892-Regular",
+      "foundry": "MacKellar, Smiths & Jordan",
+      "designer": "Historical engravers uncredited",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "description": "Ten commercial signs, raised endings and abbreviations in the narrow Compact Script.",
+      "observed": "The 1892 English and Script No. 2 settings appear under Compact Script in the index. The signs and endings appear on printed page 48. The smaller complete Mr and Mrs are on page 61 of the 1885 specimen.",
+      "reconstructed": "The thin lines and thicker strokes are drawn from the repeated settings. The complete Mc and separate raised endings supply missing strokes in the smaller Mr and Mrs. The right stroke of r continues across a gap in the later impression.",
+      "sources": [
+        {
+          "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n50, printed page 48",
+          "url": "https://archive.org/details/specimensofprint00mackrich/page/n50/mode/1up",
+          "file": "reference/mackellar-1892-n0050-upright.png",
+          "rights": "United States publication of 1892. Public domain by age.",
+          "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+          "sha256": "4854e137ed28971091177b8821d15389928c9abfeecbdde8e6181941d2fc80a5",
+          "pixels": [
+            3336,
+            5010
+          ],
+          "pdf_page": null,
+          "archive_leaf": 50,
+          "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0050.jp2",
+          "printed_page": 48,
+          "camera_sha256": "771adb74cde3ca4302ff3d488967ce06105717db1170ef8624475ddd248c7139",
+          "camera_pixels": [
+            5010,
+            3336
+          ],
+          "clockwise": 270,
+          "conversion": "Turn the original camera image clockwise by the signed angle in degrees, then retain the greyscale samples without scaling."
+        },
+        {
+          "title": "Compact Scripts, MacKellar, Smiths & Jordan, Philadelphia, 1885, archive n85, printed page 61",
+          "url": "https://archive.org/details/cu31924032183760/page/n85/mode/1up",
+          "rights_url": "https://archive.org/details/cu31924032183760",
+          "rights": "United States publication of 1885. Public domain by age. Cornell University copy.",
+          "archive_leaf": 85,
+          "pdf_page": null,
+          "archive_member": "cu31924032183760_jp2/cu31924032183760_0085.jp2",
+          "printed_page": 61,
+          "file": "reference/mackellar-1885-n0085.jp2",
+          "sha256": "cac34e72066bf91e641d58984d18558f7a7c436c528bd62168067feb6de56761",
+          "pixels": [
+            2780,
+            3802
+          ]
+        }
+      ],
+      "icons": [
+        {
+          "id": "mackellar-1892-compact-script-per",
+          "name": "Looped per sign",
+          "specimen_number": "per",
+          "source_label": "Compact Script, 24 point",
+          "tags": [
+            "compact script",
+            "commercial",
+            "writing",
+            "per"
+          ],
+          "codepoint": "E000",
+          "glyph": "uniE000",
+          "source_index": 0,
+          "printed_page": null,
+          "pdf_page": null,
+          "recommended_min_px": 74,
+          "source_location": "1892, archive n50, printed page 48"
+        },
+        {
+          "id": "mackellar-1892-compact-script-at",
+          "name": "Commercial at sign with an open oval",
+          "specimen_number": "@",
+          "source_label": "Compact Script, 24 point",
+          "tags": [
+            "compact script",
+            "commercial",
+            "writing",
+            "at"
+          ],
+          "codepoint": "E001",
+          "glyph": "uniE001",
+          "source_index": 0,
+          "printed_page": null,
+          "pdf_page": null,
+          "recommended_min_px": 74,
+          "source_location": "1892, archive n50, printed page 48"
+        },
+        {
+          "id": "mackellar-1892-compact-script-lb",
+          "name": "Pound-weight ligature with a long terminal loop",
+          "specimen_number": "lb",
+          "source_label": "Compact Script, 24 point",
+          "tags": [
+            "compact script",
+            "commercial",
+            "writing",
+            "lb"
+          ],
+          "codepoint": "E002",
+          "glyph": "uniE002",
+          "source_index": 0,
+          "printed_page": null,
+          "pdf_page": null,
+          "recommended_min_px": 74,
+          "source_location": "1892, archive n50, printed page 48"
+        },
+        {
+          "id": "mackellar-1892-compact-script-and-co",
+          "name": "Ampersand and Co. with a rising loop and open C",
+          "specimen_number": "& Co.",
+          "source_label": "Compact Script, 28 point",
+          "tags": [
+            "compact script",
+            "commercial",
+            "writing",
+            "and-co"
+          ],
+          "codepoint": "E003",
+          "glyph": "uniE003",
+          "source_index": 0,
+          "printed_page": null,
+          "pdf_page": null,
+          "recommended_min_px": 74,
+          "source_location": "1892, archive n50, printed page 48"
+        },
+        {
+          "id": "mackellar-1892-compact-script-c",
+          "name": "Raised c with two diagonal marks",
+          "specimen_number": "c",
+          "source_label": "Compact Script, 24 point",
+          "tags": [
+            "compact script",
+            "commercial",
+            "writing",
+            "c"
+          ],
+          "codepoint": "E004",
+          "glyph": "uniE004",
+          "source_index": 0,
+          "printed_page": null,
+          "pdf_page": null,
+          "recommended_min_px": 74,
+          "source_location": "1892, archive n50, printed page 48"
+        },
+        {
+          "id": "mackellar-1892-compact-script-r",
+          "name": "Raised r with two diagonal marks",
+          "specimen_number": "r",
+          "source_label": "Compact Script, 24 point",
+          "tags": [
+            "compact script",
+            "commercial",
+            "writing",
+            "r"
+          ],
+          "codepoint": "E005",
+          "glyph": "uniE005",
+          "source_index": 0,
+          "printed_page": null,
+          "pdf_page": null,
+          "recommended_min_px": 74,
+          "source_location": "1892, archive n50, printed page 48"
+        },
+        {
+          "id": "mackellar-1892-compact-script-rs",
+          "name": "Raised rs with two diagonal marks",
+          "specimen_number": "rs",
+          "source_label": "Compact Script, 24 point",
+          "tags": [
+            "compact script",
+            "commercial",
+            "writing",
+            "rs"
+          ],
+          "codepoint": "E006",
+          "glyph": "uniE006",
+          "source_index": 0,
+          "printed_page": null,
+          "pdf_page": null,
+          "recommended_min_px": 74,
+          "source_location": "1892, archive n50, printed page 48"
+        },
+        {
+          "id": "mackellar-1892-compact-script-mc",
+          "name": "Mc with a spiral entry and raised c",
+          "specimen_number": "Mc",
+          "source_label": "Compact Script, 24 point",
+          "tags": [
+            "compact script",
+            "commercial",
+            "writing",
+            "mc"
+          ],
+          "codepoint": "E007",
+          "glyph": "uniE007",
+          "source_index": 0,
+          "printed_page": null,
+          "pdf_page": null,
+          "recommended_min_px": 74,
+          "source_location": "1892, archive n50, printed page 48"
+        },
+        {
+          "id": "mackellar-1892-compact-script-mr",
+          "name": "Mr with a spiral entry and raised r",
+          "specimen_number": "Mr",
+          "source_label": "Compact Script, 18 point",
+          "tags": [
+            "compact script",
+            "commercial",
+            "writing",
+            "mr"
+          ],
+          "codepoint": "E008",
+          "glyph": "uniE008",
+          "source_index": 1,
+          "printed_page": null,
+          "pdf_page": null,
+          "recommended_min_px": 74,
+          "source_location": "1885, archive n85, printed page 61"
+        },
+        {
+          "id": "mackellar-1892-compact-script-mrs",
+          "name": "Mrs with a spiral entry and raised rs",
+          "specimen_number": "Mrs",
+          "source_label": "Compact Script, 18 point",
+          "tags": [
+            "compact script",
+            "commercial",
+            "writing",
+            "mrs"
+          ],
+          "codepoint": "E009",
+          "glyph": "uniE009",
+          "source_index": 1,
+          "printed_page": null,
+          "pdf_page": null,
+          "recommended_min_px": 74,
+          "source_location": "1885, archive n85, printed page 61"
+        }
+      ],
+      "sample_text": "         ",
+      "font_export_glyphs": "encoded",
+      "cff_charstring_chunk_bytes": 48000,
+      "compact_svg_paths": true,
+      "sprite_max_bytes": 8000000,
+      "web_bundle_max_bytes": 95000000,
+      "proof_source_image": {
+        "max_pixels": 800,
+        "jpeg_quality": 91
+      },
+      "proof_tone_image": {
+        "max_pixels": 490,
+        "jpeg_quality": 91
+      },
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "FontTools",
+          "Pillow",
+          "skia-pathops 0.9.0"
+        ],
+        "notes": "The inventory records the archive image numbers and the source boxes, in pixels from the top left, for the Philadelphia specimens of 1885 and 1892."
+      },
+      "proof_specimen_labels": true,
+      "characters": 11,
+      "glyphs": 12,
+      "web_bundle_parts": [
+        {
+          "file": "mackellar-compact-script-signs-1892-web.zip",
+          "bytes": 72515
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
       "kind": "icons",
       "id": "mackellar-corners-and-centre-pieces-1885",
       "name": "MacKellar Corners and Centre Pieces 1885",
@@ -498577,6 +498920,325 @@
       "proof_specimen_labels": true,
       "characters": 11,
       "glyphs": 12
+    },
+    {
+      "schema_version": 1,
+      "id": "mackellar-queen-bess-initials-1892",
+      "kind": "icons",
+      "name": "MacKellar Queen-Bess Initials 1892",
+      "style": "Regular",
+      "version": "1.000",
+      "year": 1892,
+      "postscript_name": "MacKellarQueenBessInitials1892-Regular",
+      "foundry": "MacKellar, Smiths & Jordan",
+      "designer": "Herman Ihlenburg",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "description": "Ten shaded Queen-Bess Script initials with curled details and a fine line following the shadow.",
+      "observed": "The decorated initials appear at the beginning of words in the 1885 and 1892 Philadelphia specimens. Compare the recurrence of A, M, P and S in the American Type Founders Company Collective Specimen Book on page 240.",
+      "reconstructed": "Curves follow the printed face, right-hand shadow and ornamental ground of each initial. Repeated letters supply the thin turns, particularly those of A. The larger separately numbered scrolls are excluded. Display height and spacing are digital.",
+      "sources": [
+        {
+          "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n51, printed page 49",
+          "url": "https://archive.org/details/specimensofprint00mackrich/page/n51/mode/1up",
+          "file": "reference/mackellar-1892-n0051-upright.png",
+          "rights": "United States publication of 1892. Public domain by age.",
+          "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+          "sha256": "087a65ac0478f904711d10c23cd7796efe885a9460c98f5fd39a61df0636e9d2",
+          "pixels": [
+            3336,
+            5010
+          ],
+          "pdf_page": null,
+          "archive_leaf": 51,
+          "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0051.jp2",
+          "printed_page": 49,
+          "camera_sha256": "2ad274d6caea3f7a997a0e77286f8c7e647e1f6d98c7c320a79b77ab464a46d6",
+          "camera_pixels": [
+            5010,
+            3336
+          ],
+          "clockwise": 90,
+          "conversion": "Turn the original camera image clockwise by the signed angle in degrees, then retain the greyscale samples without scaling."
+        },
+        {
+          "title": "Queen-Bess Script, MacKellar, Smiths & Jordan, Philadelphia, 1885, archive n89, printed page 62a",
+          "url": "https://archive.org/details/cu31924032183760/page/n89/mode/1up",
+          "rights_url": "https://archive.org/details/cu31924032183760",
+          "rights": "United States publication of 1885. Public domain by age. Cornell University copy.",
+          "archive_leaf": 89,
+          "pdf_page": null,
+          "archive_member": "cu31924032183760_jp2/cu31924032183760_0089.jp2",
+          "printed_folio": "62a",
+          "file": "reference/mackellar-1885-n0089.jp2",
+          "sha256": "b372a5dfa9572cae7711c5192331fa833583cb8b313e320bde110bd38729a72b",
+          "pixels": [
+            2780,
+            3802
+          ]
+        },
+        {
+          "title": "American Type Founders Company, Collective Specimen Book, printed page 240, part 13 PDF page 30",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-13-script-publicdomain.pdf#page=30",
+          "rights": "Original United States plate published in 1895/6, public domain. CircuitousRoot scan from the Garland facsimile. The original historical page is retained.",
+          "rights_url": "https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html",
+          "file": "reference/american-type-founders-company-1896-part-13-page-030.jpg",
+          "printed_page": 240,
+          "pdf_part": 13,
+          "pdf_page": 30,
+          "pixels": [
+            5080,
+            7007
+          ],
+          "sha256": "d6eaa628437720db8a531a3bef8ec75c1bef401293a41854b58b1b1283cf5308",
+          "provider_pdf_sha256": "817cf43c473108735d5ee827a4506bfe526d726a155c95f51778cec638de971c"
+        }
+      ],
+      "icons": [
+        {
+          "id": "mackellar-1892-queen-bess-initial-a",
+          "name": "Queen-Bess initial A",
+          "specimen_number": "A",
+          "source_label": "Queen-Bess Script, 36 point, Affectionate",
+          "tags": [
+            "initial",
+            "A",
+            "Queen-Bess Script",
+            "letter",
+            "penwork",
+            "scrollwork"
+          ],
+          "codepoint": "E000",
+          "glyph": "uniE000",
+          "source_index": 1,
+          "printed_page": null,
+          "pdf_page": null,
+          "recommended_min_px": 116,
+          "source_location": "1885, archive n89, printed page 62a"
+        },
+        {
+          "id": "mackellar-1892-queen-bess-initial-b",
+          "name": "Queen-Bess initial B",
+          "specimen_number": "B",
+          "source_label": "Queen-Bess Script, 36 point, Bullion",
+          "tags": [
+            "initial",
+            "B",
+            "Queen-Bess Script",
+            "letter",
+            "penwork",
+            "scrollwork"
+          ],
+          "codepoint": "E001",
+          "glyph": "uniE001",
+          "source_index": 0,
+          "printed_page": null,
+          "pdf_page": null,
+          "recommended_min_px": 116,
+          "source_location": "1892, archive n51, printed page 49"
+        },
+        {
+          "id": "mackellar-1892-queen-bess-initial-c",
+          "name": "Queen-Bess initial C",
+          "specimen_number": "C",
+          "source_label": "Queen-Bess Script, 18 point, Correspondents",
+          "tags": [
+            "initial",
+            "C",
+            "Queen-Bess Script",
+            "letter",
+            "penwork",
+            "scrollwork"
+          ],
+          "codepoint": "E002",
+          "glyph": "uniE002",
+          "source_index": 0,
+          "printed_page": null,
+          "pdf_page": null,
+          "recommended_min_px": 116,
+          "source_location": "1892, archive n51, printed page 49"
+        },
+        {
+          "id": "mackellar-1892-queen-bess-initial-d",
+          "name": "Queen-Bess initial D",
+          "specimen_number": "D",
+          "source_label": "Queen-Bess Script, 12 point, Dark",
+          "tags": [
+            "initial",
+            "D",
+            "Queen-Bess Script",
+            "letter",
+            "penwork",
+            "scrollwork"
+          ],
+          "codepoint": "E003",
+          "glyph": "uniE003",
+          "source_index": 0,
+          "printed_page": null,
+          "pdf_page": null,
+          "recommended_min_px": 116,
+          "source_location": "1892, archive n51, printed page 49"
+        },
+        {
+          "id": "mackellar-1892-queen-bess-initial-e",
+          "name": "Queen-Bess initial E",
+          "specimen_number": "E",
+          "source_label": "Queen-Bess Script, 24 point, Explained",
+          "tags": [
+            "initial",
+            "E",
+            "Queen-Bess Script",
+            "letter",
+            "penwork",
+            "scrollwork"
+          ],
+          "codepoint": "E004",
+          "glyph": "uniE004",
+          "source_index": 0,
+          "printed_page": null,
+          "pdf_page": null,
+          "recommended_min_px": 116,
+          "source_location": "1892, archive n51, printed page 49"
+        },
+        {
+          "id": "mackellar-1892-queen-bess-initial-m",
+          "name": "Queen-Bess initial M",
+          "specimen_number": "M",
+          "source_label": "Queen-Bess Script, 18 point, Mischievous",
+          "tags": [
+            "initial",
+            "M",
+            "Queen-Bess Script",
+            "letter",
+            "penwork",
+            "scrollwork"
+          ],
+          "codepoint": "E005",
+          "glyph": "uniE005",
+          "source_index": 0,
+          "printed_page": null,
+          "pdf_page": null,
+          "recommended_min_px": 116,
+          "source_location": "1892, archive n51, printed page 49"
+        },
+        {
+          "id": "mackellar-1892-queen-bess-initial-n",
+          "name": "Queen-Bess initial N",
+          "specimen_number": "N",
+          "source_label": "Queen-Bess Script, 36 point, National",
+          "tags": [
+            "initial",
+            "N",
+            "Queen-Bess Script",
+            "letter",
+            "penwork",
+            "scrollwork"
+          ],
+          "codepoint": "E006",
+          "glyph": "uniE006",
+          "source_index": 0,
+          "printed_page": null,
+          "pdf_page": null,
+          "recommended_min_px": 116,
+          "source_location": "1892, archive n51, printed page 49"
+        },
+        {
+          "id": "mackellar-1892-queen-bess-initial-p",
+          "name": "Queen-Bess initial P",
+          "specimen_number": "P",
+          "source_label": "Queen-Bess Script, 12 point, Prof.",
+          "tags": [
+            "initial",
+            "P",
+            "Queen-Bess Script",
+            "letter",
+            "penwork",
+            "scrollwork"
+          ],
+          "codepoint": "E007",
+          "glyph": "uniE007",
+          "source_index": 0,
+          "printed_page": null,
+          "pdf_page": null,
+          "recommended_min_px": 116,
+          "source_location": "1892, archive n51, printed page 49"
+        },
+        {
+          "id": "mackellar-1892-queen-bess-initial-r",
+          "name": "Queen-Bess initial R",
+          "specimen_number": "R",
+          "source_label": "Queen-Bess Script, 12 point, Realms",
+          "tags": [
+            "initial",
+            "R",
+            "Queen-Bess Script",
+            "letter",
+            "penwork",
+            "scrollwork"
+          ],
+          "codepoint": "E008",
+          "glyph": "uniE008",
+          "source_index": 0,
+          "printed_page": null,
+          "pdf_page": null,
+          "recommended_min_px": 116,
+          "source_location": "1892, archive n51, printed page 49"
+        },
+        {
+          "id": "mackellar-1892-queen-bess-initial-s",
+          "name": "Queen-Bess initial S",
+          "specimen_number": "S",
+          "source_label": "Queen-Bess Script, 24 point, Science",
+          "tags": [
+            "initial",
+            "S",
+            "Queen-Bess Script",
+            "letter",
+            "penwork",
+            "scrollwork"
+          ],
+          "codepoint": "E009",
+          "glyph": "uniE009",
+          "source_index": 0,
+          "printed_page": null,
+          "pdf_page": null,
+          "recommended_min_px": 116,
+          "source_location": "1892, archive n51, printed page 49"
+        }
+      ],
+      "sample_text": "         ",
+      "font_export_glyphs": "encoded",
+      "cff_charstring_chunk_bytes": 48000,
+      "compact_svg_paths": true,
+      "sprite_max_bytes": 8000000,
+      "web_bundle_max_bytes": 95000000,
+      "proof_source_image": {
+        "max_pixels": 800,
+        "jpeg_quality": 91
+      },
+      "proof_tone_image": {
+        "max_pixels": 490,
+        "jpeg_quality": 91
+      },
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "FontTools",
+          "Pillow",
+          "skia-pathops 0.9.0"
+        ],
+        "notes": "Coordinates follow each source image before any additional turns. The upright camera image of the 1892 book retains the original grey samples. The printed folio 62a belongs to the 1885 book."
+      },
+      "proof_specimen_labels": true,
+      "characters": 11,
+      "glyphs": 12,
+      "web_bundle_parts": [
+        {
+          "file": "mackellar-queen-bess-initials-1892-web.zip",
+          "bytes": 172415
+        }
+      ]
     },
     {
       "schema_version": 1,
@@ -817959,12 +818621,12 @@
     },
     {
       "id": "american-type-founders-company-1896-p240-queen-bess-scroll-no-1",
-      "name": "Compact upright scroll with ribbed saddle",
+      "name": "Upright double scroll with short ribs",
       "specimen_number": "1",
-      "printed_page": 240,
-      "pdf_page": 30,
-      "source_index": 0,
-      "source_label": "American Type Founders Company Collective Specimen, part 13, printed p. 240, Queen-Bess Script No. 1",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_index": 1,
+      "source_label": "Queen-Bess Script, 36 point, No. 1",
       "tags": [
         "printing",
         "typographic ornaments",
@@ -817973,7 +818635,7 @@
       ],
       "codepoint": "E000",
       "glyph": "uniE000",
-      "recommended_min_px": 32,
+      "recommended_min_px": 72,
       "multitone_layers": [
         {
           "glyph": "uniE000.primary",
@@ -817991,6 +818653,13 @@
           "opacity": 0.25
         }
       ],
+      "catalogue_location": {
+        "source_index": 0,
+        "printed_page": 240,
+        "pdf_page": 30,
+        "source_label": "American Type Founders Company Collective Specimen, part 13, printed p. 240, Queen-Bess Script No. 1"
+      },
+      "source_location": "MacKellar, Smiths & Jordan, 1892, archive n51, printed page 49, Queen-Bess Script, 36 point, No. 1",
       "advance_width": 451,
       "viewBox": "0 -940 451 1000",
       "aspect_ratio": 0.451,
@@ -818012,30 +818681,37 @@
       "sprite": "collection/american-type-founders-company-queen-bess-scrolls-1896/web/icons.svg#american-type-founders-company-1896-p240-queen-bess-scroll-no-1",
       "css_class": "fr-icon fr-american-type-founders-company-1896-p240-queen-bess-scroll-no-1",
       "source": {
-        "title": "American Type Founders Company Collective Specimen Book, printed p. 240, part 13 PDF page 30",
-        "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-13-script-publicdomain.pdf#page=30",
-        "rights_url": "https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html",
-        "rights": "Original United States plate published in 1895/6, public domain. CircuitousRoot scan from the Garland facsimile. The original historical page is retained.",
-        "file": "reference/atf-collective-1896-part13-page030.jpg",
-        "printed_page": 240,
-        "pdf_part": 13,
-        "pdf_page": 30,
-        "sha256": "d6eaa628437720db8a531a3bef8ec75c1bef401293a41854b58b1b1283cf5308",
+        "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n51, printed page 49",
+        "url": "https://archive.org/details/specimensofprint00mackrich/page/n51/mode/1up",
+        "file": "reference/mackellar-1892-n0051-upright.png",
+        "rights": "United States publication of 1892. Public domain by age.",
+        "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+        "sha256": "087a65ac0478f904711d10c23cd7796efe885a9460c98f5fd39a61df0636e9d2",
         "pixels": [
-          5080,
-          7007
+          3336,
+          5010
         ],
-        "provider_pdf_sha256": "817cf43c473108735d5ee827a4506bfe526d726a155c95f51778cec638de971c"
+        "pdf_page": null,
+        "archive_leaf": 51,
+        "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0051.jp2",
+        "printed_page": 49,
+        "camera_sha256": "2ad274d6caea3f7a997a0e77286f8c7e647e1f6d98c7c320a79b77ab464a46d6",
+        "camera_pixels": [
+          5010,
+          3336
+        ],
+        "clockwise": 90,
+        "conversion": "Turn the original camera image clockwise by the signed angle in degrees, then retain the greyscale samples without scaling."
       }
     },
     {
       "id": "american-type-founders-company-1896-p240-queen-bess-scroll-no-2",
-      "name": "Drooping scroll with paired upper curls",
+      "name": "Paired arches above a descending spiral",
       "specimen_number": "2",
-      "printed_page": 240,
-      "pdf_page": 30,
-      "source_index": 0,
-      "source_label": "American Type Founders Company Collective Specimen, part 13, printed p. 240, Queen-Bess Script No. 2",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_index": 1,
+      "source_label": "Queen-Bess Script, 36 point, No. 2",
       "tags": [
         "printing",
         "typographic ornaments",
@@ -818044,7 +818720,7 @@
       ],
       "codepoint": "E001",
       "glyph": "uniE001",
-      "recommended_min_px": 32,
+      "recommended_min_px": 112,
       "multitone_layers": [
         {
           "glyph": "uniE001.primary",
@@ -818062,6 +818738,13 @@
           "opacity": 0.25
         }
       ],
+      "catalogue_location": {
+        "source_index": 0,
+        "printed_page": 240,
+        "pdf_page": 30,
+        "source_label": "American Type Founders Company Collective Specimen, part 13, printed p. 240, Queen-Bess Script No. 2"
+      },
+      "source_location": "MacKellar, Smiths & Jordan, 1892, archive n51, printed page 49, Queen-Bess Script, 36 point, No. 2",
       "advance_width": 580,
       "viewBox": "0 -940 580 1000",
       "aspect_ratio": 0.58,
@@ -818083,30 +818766,37 @@
       "sprite": "collection/american-type-founders-company-queen-bess-scrolls-1896/web/icons.svg#american-type-founders-company-1896-p240-queen-bess-scroll-no-2",
       "css_class": "fr-icon fr-american-type-founders-company-1896-p240-queen-bess-scroll-no-2",
       "source": {
-        "title": "American Type Founders Company Collective Specimen Book, printed p. 240, part 13 PDF page 30",
-        "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-13-script-publicdomain.pdf#page=30",
-        "rights_url": "https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html",
-        "rights": "Original United States plate published in 1895/6, public domain. CircuitousRoot scan from the Garland facsimile. The original historical page is retained.",
-        "file": "reference/atf-collective-1896-part13-page030.jpg",
-        "printed_page": 240,
-        "pdf_part": 13,
-        "pdf_page": 30,
-        "sha256": "d6eaa628437720db8a531a3bef8ec75c1bef401293a41854b58b1b1283cf5308",
+        "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n51, printed page 49",
+        "url": "https://archive.org/details/specimensofprint00mackrich/page/n51/mode/1up",
+        "file": "reference/mackellar-1892-n0051-upright.png",
+        "rights": "United States publication of 1892. Public domain by age.",
+        "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+        "sha256": "087a65ac0478f904711d10c23cd7796efe885a9460c98f5fd39a61df0636e9d2",
         "pixels": [
-          5080,
-          7007
+          3336,
+          5010
         ],
-        "provider_pdf_sha256": "817cf43c473108735d5ee827a4506bfe526d726a155c95f51778cec638de971c"
+        "pdf_page": null,
+        "archive_leaf": 51,
+        "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0051.jp2",
+        "printed_page": 49,
+        "camera_sha256": "2ad274d6caea3f7a997a0e77286f8c7e647e1f6d98c7c320a79b77ab464a46d6",
+        "camera_pixels": [
+          5010,
+          3336
+        ],
+        "clockwise": 90,
+        "conversion": "Turn the original camera image clockwise by the signed angle in degrees, then retain the greyscale samples without scaling."
       }
     },
     {
       "id": "american-type-founders-company-1896-p240-queen-bess-scroll-no-3",
-      "name": "Crossbar scroll with left-facing upper curl",
+      "name": "Crosswise scroll with a high upper curl",
       "specimen_number": "3",
-      "printed_page": 240,
-      "pdf_page": 30,
-      "source_index": 0,
-      "source_label": "American Type Founders Company Collective Specimen, part 13, printed p. 240, Queen-Bess Script No. 3",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_index": 1,
+      "source_label": "Queen-Bess Script, 36 point, No. 3",
       "tags": [
         "printing",
         "typographic ornaments",
@@ -818115,7 +818805,7 @@
       ],
       "codepoint": "E002",
       "glyph": "uniE002",
-      "recommended_min_px": 32,
+      "recommended_min_px": 112,
       "multitone_layers": [
         {
           "glyph": "uniE002.primary",
@@ -818133,6 +818823,13 @@
           "opacity": 0.25
         }
       ],
+      "catalogue_location": {
+        "source_index": 0,
+        "printed_page": 240,
+        "pdf_page": 30,
+        "source_label": "American Type Founders Company Collective Specimen, part 13, printed p. 240, Queen-Bess Script No. 3"
+      },
+      "source_location": "MacKellar, Smiths & Jordan, 1892, archive n51, printed page 49, Queen-Bess Script, 36 point, No. 3",
       "advance_width": 645,
       "viewBox": "0 -940 645 1000",
       "aspect_ratio": 0.645,
@@ -818154,30 +818851,37 @@
       "sprite": "collection/american-type-founders-company-queen-bess-scrolls-1896/web/icons.svg#american-type-founders-company-1896-p240-queen-bess-scroll-no-3",
       "css_class": "fr-icon fr-american-type-founders-company-1896-p240-queen-bess-scroll-no-3",
       "source": {
-        "title": "American Type Founders Company Collective Specimen Book, printed p. 240, part 13 PDF page 30",
-        "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-13-script-publicdomain.pdf#page=30",
-        "rights_url": "https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html",
-        "rights": "Original United States plate published in 1895/6, public domain. CircuitousRoot scan from the Garland facsimile. The original historical page is retained.",
-        "file": "reference/atf-collective-1896-part13-page030.jpg",
-        "printed_page": 240,
-        "pdf_part": 13,
-        "pdf_page": 30,
-        "sha256": "d6eaa628437720db8a531a3bef8ec75c1bef401293a41854b58b1b1283cf5308",
+        "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n51, printed page 49",
+        "url": "https://archive.org/details/specimensofprint00mackrich/page/n51/mode/1up",
+        "file": "reference/mackellar-1892-n0051-upright.png",
+        "rights": "United States publication of 1892. Public domain by age.",
+        "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+        "sha256": "087a65ac0478f904711d10c23cd7796efe885a9460c98f5fd39a61df0636e9d2",
         "pixels": [
-          5080,
-          7007
+          3336,
+          5010
         ],
-        "provider_pdf_sha256": "817cf43c473108735d5ee827a4506bfe526d726a155c95f51778cec638de971c"
+        "pdf_page": null,
+        "archive_leaf": 51,
+        "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0051.jp2",
+        "printed_page": 49,
+        "camera_sha256": "2ad274d6caea3f7a997a0e77286f8c7e647e1f6d98c7c320a79b77ab464a46d6",
+        "camera_pixels": [
+          5010,
+          3336
+        ],
+        "clockwise": 90,
+        "conversion": "Turn the original camera image clockwise by the signed angle in degrees, then retain the greyscale samples without scaling."
       }
     },
     {
       "id": "american-type-founders-company-1896-p240-queen-bess-scroll-no-4",
-      "name": "Tall scroll with branching right curls",
+      "name": "Branching scroll with a small loop and two long right arms",
       "specimen_number": "4",
-      "printed_page": 240,
-      "pdf_page": 30,
-      "source_index": 0,
-      "source_label": "American Type Founders Company Collective Specimen, part 13, printed p. 240, Queen-Bess Script No. 4",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_index": 1,
+      "source_label": "Queen-Bess Script, 36 point, No. 4",
       "tags": [
         "printing",
         "typographic ornaments",
@@ -818186,7 +818890,7 @@
       ],
       "codepoint": "E003",
       "glyph": "uniE003",
-      "recommended_min_px": 32,
+      "recommended_min_px": 112,
       "multitone_layers": [
         {
           "glyph": "uniE003.primary",
@@ -818204,6 +818908,13 @@
           "opacity": 0.25
         }
       ],
+      "catalogue_location": {
+        "source_index": 0,
+        "printed_page": 240,
+        "pdf_page": 30,
+        "source_label": "American Type Founders Company Collective Specimen, part 13, printed p. 240, Queen-Bess Script No. 4"
+      },
+      "source_location": "MacKellar, Smiths & Jordan, 1892, archive n51, printed page 49, Queen-Bess Script, 36 point, No. 4",
       "advance_width": 623,
       "viewBox": "0 -940 623 1000",
       "aspect_ratio": 0.623,
@@ -818225,30 +818936,37 @@
       "sprite": "collection/american-type-founders-company-queen-bess-scrolls-1896/web/icons.svg#american-type-founders-company-1896-p240-queen-bess-scroll-no-4",
       "css_class": "fr-icon fr-american-type-founders-company-1896-p240-queen-bess-scroll-no-4",
       "source": {
-        "title": "American Type Founders Company Collective Specimen Book, printed p. 240, part 13 PDF page 30",
-        "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-13-script-publicdomain.pdf#page=30",
-        "rights_url": "https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html",
-        "rights": "Original United States plate published in 1895/6, public domain. CircuitousRoot scan from the Garland facsimile. The original historical page is retained.",
-        "file": "reference/atf-collective-1896-part13-page030.jpg",
-        "printed_page": 240,
-        "pdf_part": 13,
-        "pdf_page": 30,
-        "sha256": "d6eaa628437720db8a531a3bef8ec75c1bef401293a41854b58b1b1283cf5308",
+        "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n51, printed page 49",
+        "url": "https://archive.org/details/specimensofprint00mackrich/page/n51/mode/1up",
+        "file": "reference/mackellar-1892-n0051-upright.png",
+        "rights": "United States publication of 1892. Public domain by age.",
+        "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+        "sha256": "087a65ac0478f904711d10c23cd7796efe885a9460c98f5fd39a61df0636e9d2",
         "pixels": [
-          5080,
-          7007
+          3336,
+          5010
         ],
-        "provider_pdf_sha256": "817cf43c473108735d5ee827a4506bfe526d726a155c95f51778cec638de971c"
+        "pdf_page": null,
+        "archive_leaf": 51,
+        "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0051.jp2",
+        "printed_page": 49,
+        "camera_sha256": "2ad274d6caea3f7a997a0e77286f8c7e647e1f6d98c7c320a79b77ab464a46d6",
+        "camera_pixels": [
+          5010,
+          3336
+        ],
+        "clockwise": 90,
+        "conversion": "Turn the original camera image clockwise by the signed angle in degrees, then retain the greyscale samples without scaling."
       }
     },
     {
       "id": "american-type-founders-company-1896-p240-queen-bess-scroll-no-5",
-      "name": "Vertical spray with descending branches",
+      "name": "Upright spray with a long descending stem",
       "specimen_number": "5",
-      "printed_page": 240,
-      "pdf_page": 30,
-      "source_index": 0,
-      "source_label": "American Type Founders Company Collective Specimen, part 13, printed p. 240, Queen-Bess Script No. 5",
+      "printed_page": null,
+      "pdf_page": null,
+      "source_index": 1,
+      "source_label": "Queen-Bess Script, 36 point, No. 5",
       "tags": [
         "printing",
         "typographic ornaments",
@@ -818257,7 +818975,7 @@
       ],
       "codepoint": "E004",
       "glyph": "uniE004",
-      "recommended_min_px": 32,
+      "recommended_min_px": 112,
       "multitone_layers": [
         {
           "glyph": "uniE004.primary",
@@ -818275,6 +818993,13 @@
           "opacity": 0.25
         }
       ],
+      "catalogue_location": {
+        "source_index": 0,
+        "printed_page": 240,
+        "pdf_page": 30,
+        "source_label": "American Type Founders Company Collective Specimen, part 13, printed p. 240, Queen-Bess Script No. 5"
+      },
+      "source_location": "MacKellar, Smiths & Jordan, 1892, archive n51, printed page 49, Queen-Bess Script, 36 point, No. 5",
       "advance_width": 726,
       "viewBox": "0 -940 726 1000",
       "aspect_ratio": 0.726,
@@ -818296,20 +819021,27 @@
       "sprite": "collection/american-type-founders-company-queen-bess-scrolls-1896/web/icons.svg#american-type-founders-company-1896-p240-queen-bess-scroll-no-5",
       "css_class": "fr-icon fr-american-type-founders-company-1896-p240-queen-bess-scroll-no-5",
       "source": {
-        "title": "American Type Founders Company Collective Specimen Book, printed p. 240, part 13 PDF page 30",
-        "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-13-script-publicdomain.pdf#page=30",
-        "rights_url": "https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html",
-        "rights": "Original United States plate published in 1895/6, public domain. CircuitousRoot scan from the Garland facsimile. The original historical page is retained.",
-        "file": "reference/atf-collective-1896-part13-page030.jpg",
-        "printed_page": 240,
-        "pdf_part": 13,
-        "pdf_page": 30,
-        "sha256": "d6eaa628437720db8a531a3bef8ec75c1bef401293a41854b58b1b1283cf5308",
+        "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n51, printed page 49",
+        "url": "https://archive.org/details/specimensofprint00mackrich/page/n51/mode/1up",
+        "file": "reference/mackellar-1892-n0051-upright.png",
+        "rights": "United States publication of 1892. Public domain by age.",
+        "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+        "sha256": "087a65ac0478f904711d10c23cd7796efe885a9460c98f5fd39a61df0636e9d2",
         "pixels": [
-          5080,
-          7007
+          3336,
+          5010
         ],
-        "provider_pdf_sha256": "817cf43c473108735d5ee827a4506bfe526d726a155c95f51778cec638de971c"
+        "pdf_page": null,
+        "archive_leaf": 51,
+        "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0051.jp2",
+        "printed_page": 49,
+        "camera_sha256": "2ad274d6caea3f7a997a0e77286f8c7e647e1f6d98c7c320a79b77ab464a46d6",
+        "camera_pixels": [
+          5010,
+          3336
+        ],
+        "clockwise": 90,
+        "conversion": "Turn the original camera image clockwise by the signed angle in degrees, then retain the greyscale samples without scaling."
       }
     },
     {
@@ -1450637,6 +1451369,549 @@
       }
     },
     {
+      "id": "mackellar-1892-compact-script-per",
+      "name": "Looped per sign",
+      "specimen_number": "per",
+      "source_label": "Compact Script, 24 point",
+      "tags": [
+        "compact script",
+        "commercial",
+        "writing",
+        "per"
+      ],
+      "codepoint": "E000",
+      "glyph": "uniE000",
+      "source_index": 0,
+      "printed_page": null,
+      "pdf_page": null,
+      "recommended_min_px": 74,
+      "source_location": "1892, archive n50, printed page 48",
+      "advance_width": 643,
+      "viewBox": "0 -940 643 1000",
+      "aspect_ratio": 0.643,
+      "collection": "mackellar",
+      "plate": "mackellar-compact-script-signs-1892",
+      "type": "cuts",
+      "sections": [
+        "commercial-symbols"
+      ],
+      "page": "icons/mackellar-1892-compact-script-per.html",
+      "svg": "collection/mackellar-compact-script-signs-1892/svg/mackellar-1892-compact-script-per.svg",
+      "sprite": "collection/mackellar-compact-script-signs-1892/web/icons.svg#mackellar-1892-compact-script-per",
+      "css_class": "fr-icon fr-mackellar-1892-compact-script-per",
+      "source": {
+        "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n50, printed page 48",
+        "url": "https://archive.org/details/specimensofprint00mackrich/page/n50/mode/1up",
+        "file": "reference/mackellar-1892-n0050-upright.png",
+        "rights": "United States publication of 1892. Public domain by age.",
+        "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+        "sha256": "4854e137ed28971091177b8821d15389928c9abfeecbdde8e6181941d2fc80a5",
+        "pixels": [
+          3336,
+          5010
+        ],
+        "pdf_page": null,
+        "archive_leaf": 50,
+        "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0050.jp2",
+        "printed_page": 48,
+        "camera_sha256": "771adb74cde3ca4302ff3d488967ce06105717db1170ef8624475ddd248c7139",
+        "camera_pixels": [
+          5010,
+          3336
+        ],
+        "clockwise": 270,
+        "conversion": "Turn the original camera image clockwise by the signed angle in degrees, then retain the greyscale samples without scaling."
+      }
+    },
+    {
+      "id": "mackellar-1892-compact-script-at",
+      "name": "Commercial at sign with an open oval",
+      "specimen_number": "@",
+      "source_label": "Compact Script, 24 point",
+      "tags": [
+        "compact script",
+        "commercial",
+        "writing",
+        "at"
+      ],
+      "codepoint": "E001",
+      "glyph": "uniE001",
+      "source_index": 0,
+      "printed_page": null,
+      "pdf_page": null,
+      "recommended_min_px": 74,
+      "source_location": "1892, archive n50, printed page 48",
+      "advance_width": 798,
+      "viewBox": "0 -940 798 1000",
+      "aspect_ratio": 0.798,
+      "collection": "mackellar",
+      "plate": "mackellar-compact-script-signs-1892",
+      "type": "cuts",
+      "sections": [
+        "commercial-symbols"
+      ],
+      "page": "icons/mackellar-1892-compact-script-at.html",
+      "svg": "collection/mackellar-compact-script-signs-1892/svg/mackellar-1892-compact-script-at.svg",
+      "sprite": "collection/mackellar-compact-script-signs-1892/web/icons.svg#mackellar-1892-compact-script-at",
+      "css_class": "fr-icon fr-mackellar-1892-compact-script-at",
+      "source": {
+        "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n50, printed page 48",
+        "url": "https://archive.org/details/specimensofprint00mackrich/page/n50/mode/1up",
+        "file": "reference/mackellar-1892-n0050-upright.png",
+        "rights": "United States publication of 1892. Public domain by age.",
+        "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+        "sha256": "4854e137ed28971091177b8821d15389928c9abfeecbdde8e6181941d2fc80a5",
+        "pixels": [
+          3336,
+          5010
+        ],
+        "pdf_page": null,
+        "archive_leaf": 50,
+        "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0050.jp2",
+        "printed_page": 48,
+        "camera_sha256": "771adb74cde3ca4302ff3d488967ce06105717db1170ef8624475ddd248c7139",
+        "camera_pixels": [
+          5010,
+          3336
+        ],
+        "clockwise": 270,
+        "conversion": "Turn the original camera image clockwise by the signed angle in degrees, then retain the greyscale samples without scaling."
+      }
+    },
+    {
+      "id": "mackellar-1892-compact-script-lb",
+      "name": "Pound-weight ligature with a long terminal loop",
+      "specimen_number": "lb",
+      "source_label": "Compact Script, 24 point",
+      "tags": [
+        "compact script",
+        "commercial",
+        "writing",
+        "lb"
+      ],
+      "codepoint": "E002",
+      "glyph": "uniE002",
+      "source_index": 0,
+      "printed_page": null,
+      "pdf_page": null,
+      "recommended_min_px": 74,
+      "source_location": "1892, archive n50, printed page 48",
+      "advance_width": 1060,
+      "viewBox": "0 -940 1060 1000",
+      "aspect_ratio": 1.06,
+      "collection": "mackellar",
+      "plate": "mackellar-compact-script-signs-1892",
+      "type": "cuts",
+      "sections": [
+        "commercial-symbols"
+      ],
+      "page": "icons/mackellar-1892-compact-script-lb.html",
+      "svg": "collection/mackellar-compact-script-signs-1892/svg/mackellar-1892-compact-script-lb.svg",
+      "sprite": "collection/mackellar-compact-script-signs-1892/web/icons.svg#mackellar-1892-compact-script-lb",
+      "css_class": "fr-icon fr-mackellar-1892-compact-script-lb",
+      "source": {
+        "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n50, printed page 48",
+        "url": "https://archive.org/details/specimensofprint00mackrich/page/n50/mode/1up",
+        "file": "reference/mackellar-1892-n0050-upright.png",
+        "rights": "United States publication of 1892. Public domain by age.",
+        "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+        "sha256": "4854e137ed28971091177b8821d15389928c9abfeecbdde8e6181941d2fc80a5",
+        "pixels": [
+          3336,
+          5010
+        ],
+        "pdf_page": null,
+        "archive_leaf": 50,
+        "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0050.jp2",
+        "printed_page": 48,
+        "camera_sha256": "771adb74cde3ca4302ff3d488967ce06105717db1170ef8624475ddd248c7139",
+        "camera_pixels": [
+          5010,
+          3336
+        ],
+        "clockwise": 270,
+        "conversion": "Turn the original camera image clockwise by the signed angle in degrees, then retain the greyscale samples without scaling."
+      }
+    },
+    {
+      "id": "mackellar-1892-compact-script-and-co",
+      "name": "Ampersand and Co. with a rising loop and open C",
+      "specimen_number": "& Co.",
+      "source_label": "Compact Script, 28 point",
+      "tags": [
+        "compact script",
+        "commercial",
+        "writing",
+        "and-co"
+      ],
+      "codepoint": "E003",
+      "glyph": "uniE003",
+      "source_index": 0,
+      "printed_page": null,
+      "pdf_page": null,
+      "recommended_min_px": 74,
+      "source_location": "1892, archive n50, printed page 48",
+      "advance_width": 814,
+      "viewBox": "0 -940 814 1000",
+      "aspect_ratio": 0.814,
+      "collection": "mackellar",
+      "plate": "mackellar-compact-script-signs-1892",
+      "type": "cuts",
+      "sections": [
+        "word-pieces",
+        "commercial-symbols"
+      ],
+      "page": "icons/mackellar-1892-compact-script-and-co.html",
+      "svg": "collection/mackellar-compact-script-signs-1892/svg/mackellar-1892-compact-script-and-co.svg",
+      "sprite": "collection/mackellar-compact-script-signs-1892/web/icons.svg#mackellar-1892-compact-script-and-co",
+      "css_class": "fr-icon fr-mackellar-1892-compact-script-and-co",
+      "source": {
+        "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n50, printed page 48",
+        "url": "https://archive.org/details/specimensofprint00mackrich/page/n50/mode/1up",
+        "file": "reference/mackellar-1892-n0050-upright.png",
+        "rights": "United States publication of 1892. Public domain by age.",
+        "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+        "sha256": "4854e137ed28971091177b8821d15389928c9abfeecbdde8e6181941d2fc80a5",
+        "pixels": [
+          3336,
+          5010
+        ],
+        "pdf_page": null,
+        "archive_leaf": 50,
+        "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0050.jp2",
+        "printed_page": 48,
+        "camera_sha256": "771adb74cde3ca4302ff3d488967ce06105717db1170ef8624475ddd248c7139",
+        "camera_pixels": [
+          5010,
+          3336
+        ],
+        "clockwise": 270,
+        "conversion": "Turn the original camera image clockwise by the signed angle in degrees, then retain the greyscale samples without scaling."
+      }
+    },
+    {
+      "id": "mackellar-1892-compact-script-c",
+      "name": "Raised c with two diagonal marks",
+      "specimen_number": "c",
+      "source_label": "Compact Script, 24 point",
+      "tags": [
+        "compact script",
+        "commercial",
+        "writing",
+        "c"
+      ],
+      "codepoint": "E004",
+      "glyph": "uniE004",
+      "source_index": 0,
+      "printed_page": null,
+      "pdf_page": null,
+      "recommended_min_px": 74,
+      "source_location": "1892, archive n50, printed page 48",
+      "advance_width": 604,
+      "viewBox": "0 -940 604 1000",
+      "aspect_ratio": 0.604,
+      "collection": "mackellar",
+      "plate": "mackellar-compact-script-signs-1892",
+      "type": "cuts",
+      "sections": [
+        "word-pieces",
+        "commercial-symbols"
+      ],
+      "page": "icons/mackellar-1892-compact-script-c.html",
+      "svg": "collection/mackellar-compact-script-signs-1892/svg/mackellar-1892-compact-script-c.svg",
+      "sprite": "collection/mackellar-compact-script-signs-1892/web/icons.svg#mackellar-1892-compact-script-c",
+      "css_class": "fr-icon fr-mackellar-1892-compact-script-c",
+      "source": {
+        "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n50, printed page 48",
+        "url": "https://archive.org/details/specimensofprint00mackrich/page/n50/mode/1up",
+        "file": "reference/mackellar-1892-n0050-upright.png",
+        "rights": "United States publication of 1892. Public domain by age.",
+        "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+        "sha256": "4854e137ed28971091177b8821d15389928c9abfeecbdde8e6181941d2fc80a5",
+        "pixels": [
+          3336,
+          5010
+        ],
+        "pdf_page": null,
+        "archive_leaf": 50,
+        "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0050.jp2",
+        "printed_page": 48,
+        "camera_sha256": "771adb74cde3ca4302ff3d488967ce06105717db1170ef8624475ddd248c7139",
+        "camera_pixels": [
+          5010,
+          3336
+        ],
+        "clockwise": 270,
+        "conversion": "Turn the original camera image clockwise by the signed angle in degrees, then retain the greyscale samples without scaling."
+      }
+    },
+    {
+      "id": "mackellar-1892-compact-script-r",
+      "name": "Raised r with two diagonal marks",
+      "specimen_number": "r",
+      "source_label": "Compact Script, 24 point",
+      "tags": [
+        "compact script",
+        "commercial",
+        "writing",
+        "r"
+      ],
+      "codepoint": "E005",
+      "glyph": "uniE005",
+      "source_index": 0,
+      "printed_page": null,
+      "pdf_page": null,
+      "recommended_min_px": 74,
+      "source_location": "1892, archive n50, printed page 48",
+      "advance_width": 627,
+      "viewBox": "0 -940 627 1000",
+      "aspect_ratio": 0.627,
+      "collection": "mackellar",
+      "plate": "mackellar-compact-script-signs-1892",
+      "type": "cuts",
+      "sections": [
+        "word-pieces",
+        "commercial-symbols"
+      ],
+      "page": "icons/mackellar-1892-compact-script-r.html",
+      "svg": "collection/mackellar-compact-script-signs-1892/svg/mackellar-1892-compact-script-r.svg",
+      "sprite": "collection/mackellar-compact-script-signs-1892/web/icons.svg#mackellar-1892-compact-script-r",
+      "css_class": "fr-icon fr-mackellar-1892-compact-script-r",
+      "source": {
+        "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n50, printed page 48",
+        "url": "https://archive.org/details/specimensofprint00mackrich/page/n50/mode/1up",
+        "file": "reference/mackellar-1892-n0050-upright.png",
+        "rights": "United States publication of 1892. Public domain by age.",
+        "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+        "sha256": "4854e137ed28971091177b8821d15389928c9abfeecbdde8e6181941d2fc80a5",
+        "pixels": [
+          3336,
+          5010
+        ],
+        "pdf_page": null,
+        "archive_leaf": 50,
+        "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0050.jp2",
+        "printed_page": 48,
+        "camera_sha256": "771adb74cde3ca4302ff3d488967ce06105717db1170ef8624475ddd248c7139",
+        "camera_pixels": [
+          5010,
+          3336
+        ],
+        "clockwise": 270,
+        "conversion": "Turn the original camera image clockwise by the signed angle in degrees, then retain the greyscale samples without scaling."
+      }
+    },
+    {
+      "id": "mackellar-1892-compact-script-rs",
+      "name": "Raised rs with two diagonal marks",
+      "specimen_number": "rs",
+      "source_label": "Compact Script, 24 point",
+      "tags": [
+        "compact script",
+        "commercial",
+        "writing",
+        "rs"
+      ],
+      "codepoint": "E006",
+      "glyph": "uniE006",
+      "source_index": 0,
+      "printed_page": null,
+      "pdf_page": null,
+      "recommended_min_px": 74,
+      "source_location": "1892, archive n50, printed page 48",
+      "advance_width": 629,
+      "viewBox": "0 -940 629 1000",
+      "aspect_ratio": 0.629,
+      "collection": "mackellar",
+      "plate": "mackellar-compact-script-signs-1892",
+      "type": "cuts",
+      "sections": [
+        "word-pieces",
+        "commercial-symbols"
+      ],
+      "page": "icons/mackellar-1892-compact-script-rs.html",
+      "svg": "collection/mackellar-compact-script-signs-1892/svg/mackellar-1892-compact-script-rs.svg",
+      "sprite": "collection/mackellar-compact-script-signs-1892/web/icons.svg#mackellar-1892-compact-script-rs",
+      "css_class": "fr-icon fr-mackellar-1892-compact-script-rs",
+      "source": {
+        "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n50, printed page 48",
+        "url": "https://archive.org/details/specimensofprint00mackrich/page/n50/mode/1up",
+        "file": "reference/mackellar-1892-n0050-upright.png",
+        "rights": "United States publication of 1892. Public domain by age.",
+        "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+        "sha256": "4854e137ed28971091177b8821d15389928c9abfeecbdde8e6181941d2fc80a5",
+        "pixels": [
+          3336,
+          5010
+        ],
+        "pdf_page": null,
+        "archive_leaf": 50,
+        "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0050.jp2",
+        "printed_page": 48,
+        "camera_sha256": "771adb74cde3ca4302ff3d488967ce06105717db1170ef8624475ddd248c7139",
+        "camera_pixels": [
+          5010,
+          3336
+        ],
+        "clockwise": 270,
+        "conversion": "Turn the original camera image clockwise by the signed angle in degrees, then retain the greyscale samples without scaling."
+      }
+    },
+    {
+      "id": "mackellar-1892-compact-script-mc",
+      "name": "Mc with a spiral entry and raised c",
+      "specimen_number": "Mc",
+      "source_label": "Compact Script, 24 point",
+      "tags": [
+        "compact script",
+        "commercial",
+        "writing",
+        "mc"
+      ],
+      "codepoint": "E007",
+      "glyph": "uniE007",
+      "source_index": 0,
+      "printed_page": null,
+      "pdf_page": null,
+      "recommended_min_px": 74,
+      "source_location": "1892, archive n50, printed page 48",
+      "advance_width": 1420,
+      "viewBox": "0 -940 1420 1000",
+      "aspect_ratio": 1.42,
+      "collection": "mackellar",
+      "plate": "mackellar-compact-script-signs-1892",
+      "type": "cuts",
+      "sections": [
+        "word-pieces",
+        "commercial-symbols"
+      ],
+      "page": "icons/mackellar-1892-compact-script-mc.html",
+      "svg": "collection/mackellar-compact-script-signs-1892/svg/mackellar-1892-compact-script-mc.svg",
+      "sprite": "collection/mackellar-compact-script-signs-1892/web/icons.svg#mackellar-1892-compact-script-mc",
+      "css_class": "fr-icon fr-mackellar-1892-compact-script-mc",
+      "source": {
+        "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n50, printed page 48",
+        "url": "https://archive.org/details/specimensofprint00mackrich/page/n50/mode/1up",
+        "file": "reference/mackellar-1892-n0050-upright.png",
+        "rights": "United States publication of 1892. Public domain by age.",
+        "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+        "sha256": "4854e137ed28971091177b8821d15389928c9abfeecbdde8e6181941d2fc80a5",
+        "pixels": [
+          3336,
+          5010
+        ],
+        "pdf_page": null,
+        "archive_leaf": 50,
+        "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0050.jp2",
+        "printed_page": 48,
+        "camera_sha256": "771adb74cde3ca4302ff3d488967ce06105717db1170ef8624475ddd248c7139",
+        "camera_pixels": [
+          5010,
+          3336
+        ],
+        "clockwise": 270,
+        "conversion": "Turn the original camera image clockwise by the signed angle in degrees, then retain the greyscale samples without scaling."
+      }
+    },
+    {
+      "id": "mackellar-1892-compact-script-mr",
+      "name": "Mr with a spiral entry and raised r",
+      "specimen_number": "Mr",
+      "source_label": "Compact Script, 18 point",
+      "tags": [
+        "compact script",
+        "commercial",
+        "writing",
+        "mr"
+      ],
+      "codepoint": "E008",
+      "glyph": "uniE008",
+      "source_index": 1,
+      "printed_page": null,
+      "pdf_page": null,
+      "recommended_min_px": 74,
+      "source_location": "1885, archive n85, printed page 61",
+      "advance_width": 1420,
+      "viewBox": "0 -940 1420 1000",
+      "aspect_ratio": 1.42,
+      "collection": "mackellar",
+      "plate": "mackellar-compact-script-signs-1892",
+      "type": "cuts",
+      "sections": [
+        "word-pieces",
+        "commercial-symbols"
+      ],
+      "page": "icons/mackellar-1892-compact-script-mr.html",
+      "svg": "collection/mackellar-compact-script-signs-1892/svg/mackellar-1892-compact-script-mr.svg",
+      "sprite": "collection/mackellar-compact-script-signs-1892/web/icons.svg#mackellar-1892-compact-script-mr",
+      "css_class": "fr-icon fr-mackellar-1892-compact-script-mr",
+      "source": {
+        "title": "Compact Scripts, MacKellar, Smiths & Jordan, Philadelphia, 1885, archive n85, printed page 61",
+        "url": "https://archive.org/details/cu31924032183760/page/n85/mode/1up",
+        "rights_url": "https://archive.org/details/cu31924032183760",
+        "rights": "United States publication of 1885. Public domain by age. Cornell University copy.",
+        "archive_leaf": 85,
+        "pdf_page": null,
+        "archive_member": "cu31924032183760_jp2/cu31924032183760_0085.jp2",
+        "printed_page": 61,
+        "file": "reference/mackellar-1885-n0085.jp2",
+        "sha256": "cac34e72066bf91e641d58984d18558f7a7c436c528bd62168067feb6de56761",
+        "pixels": [
+          2780,
+          3802
+        ]
+      }
+    },
+    {
+      "id": "mackellar-1892-compact-script-mrs",
+      "name": "Mrs with a spiral entry and raised rs",
+      "specimen_number": "Mrs",
+      "source_label": "Compact Script, 18 point",
+      "tags": [
+        "compact script",
+        "commercial",
+        "writing",
+        "mrs"
+      ],
+      "codepoint": "E009",
+      "glyph": "uniE009",
+      "source_index": 1,
+      "printed_page": null,
+      "pdf_page": null,
+      "recommended_min_px": 74,
+      "source_location": "1885, archive n85, printed page 61",
+      "advance_width": 1420,
+      "viewBox": "0 -940 1420 1000",
+      "aspect_ratio": 1.42,
+      "collection": "mackellar",
+      "plate": "mackellar-compact-script-signs-1892",
+      "type": "cuts",
+      "sections": [
+        "word-pieces",
+        "commercial-symbols"
+      ],
+      "page": "icons/mackellar-1892-compact-script-mrs.html",
+      "svg": "collection/mackellar-compact-script-signs-1892/svg/mackellar-1892-compact-script-mrs.svg",
+      "sprite": "collection/mackellar-compact-script-signs-1892/web/icons.svg#mackellar-1892-compact-script-mrs",
+      "css_class": "fr-icon fr-mackellar-1892-compact-script-mrs",
+      "source": {
+        "title": "Compact Scripts, MacKellar, Smiths & Jordan, Philadelphia, 1885, archive n85, printed page 61",
+        "url": "https://archive.org/details/cu31924032183760/page/n85/mode/1up",
+        "rights_url": "https://archive.org/details/cu31924032183760",
+        "rights": "United States publication of 1885. Public domain by age. Cornell University copy.",
+        "archive_leaf": 85,
+        "pdf_page": null,
+        "archive_member": "cu31924032183760_jp2/cu31924032183760_0085.jp2",
+        "printed_page": 61,
+        "file": "reference/mackellar-1885-n0085.jp2",
+        "sha256": "cac34e72066bf91e641d58984d18558f7a7c436c528bd62168067feb6de56761",
+        "pixels": [
+          2780,
+          3802
+        ]
+      }
+    },
+    {
       "id": "mackellar-1885-p593-corner-117",
       "name": "Squared interlaced right-angle rule",
       "specimen_number": "No. 117",
@@ -1504272,6 +1505547,569 @@
         "url": "https://archive.org/details/eleventhbookofsp00mack/page/n777/mode/1up",
         "rights_url": "https://archive.org/details/eleventhbookofsp00mack",
         "rights": "Original United States printing published in 1878, public domain."
+      }
+    },
+    {
+      "id": "mackellar-1892-queen-bess-initial-a",
+      "name": "Queen-Bess initial A",
+      "specimen_number": "A",
+      "source_label": "Queen-Bess Script, 36 point, Affectionate",
+      "tags": [
+        "initial",
+        "A",
+        "Queen-Bess Script",
+        "letter",
+        "penwork",
+        "scrollwork"
+      ],
+      "codepoint": "E000",
+      "glyph": "uniE000",
+      "source_index": 1,
+      "printed_page": null,
+      "pdf_page": null,
+      "recommended_min_px": 116,
+      "source_location": "1885, archive n89, printed page 62a",
+      "advance_width": 702,
+      "viewBox": "0 -940 702 1000",
+      "aspect_ratio": 0.702,
+      "collection": "mackellar",
+      "plate": "mackellar-queen-bess-initials-1892",
+      "type": "initials",
+      "sections": [
+        "art-initials"
+      ],
+      "page": "icons/mackellar-1892-queen-bess-initial-a.html",
+      "svg": "collection/mackellar-queen-bess-initials-1892/svg/mackellar-1892-queen-bess-initial-a.svg",
+      "sprite": "collection/mackellar-queen-bess-initials-1892/web/icons.svg#mackellar-1892-queen-bess-initial-a",
+      "css_class": "fr-icon fr-mackellar-1892-queen-bess-initial-a",
+      "source": {
+        "title": "Queen-Bess Script, MacKellar, Smiths & Jordan, Philadelphia, 1885, archive n89, printed page 62a",
+        "url": "https://archive.org/details/cu31924032183760/page/n89/mode/1up",
+        "rights_url": "https://archive.org/details/cu31924032183760",
+        "rights": "United States publication of 1885. Public domain by age. Cornell University copy.",
+        "archive_leaf": 89,
+        "pdf_page": null,
+        "archive_member": "cu31924032183760_jp2/cu31924032183760_0089.jp2",
+        "printed_folio": "62a",
+        "file": "reference/mackellar-1885-n0089.jp2",
+        "sha256": "b372a5dfa9572cae7711c5192331fa833583cb8b313e320bde110bd38729a72b",
+        "pixels": [
+          2780,
+          3802
+        ]
+      }
+    },
+    {
+      "id": "mackellar-1892-queen-bess-initial-b",
+      "name": "Queen-Bess initial B",
+      "specimen_number": "B",
+      "source_label": "Queen-Bess Script, 36 point, Bullion",
+      "tags": [
+        "initial",
+        "B",
+        "Queen-Bess Script",
+        "letter",
+        "penwork",
+        "scrollwork"
+      ],
+      "codepoint": "E001",
+      "glyph": "uniE001",
+      "source_index": 0,
+      "printed_page": null,
+      "pdf_page": null,
+      "recommended_min_px": 116,
+      "source_location": "1892, archive n51, printed page 49",
+      "advance_width": 688,
+      "viewBox": "0 -940 688 1000",
+      "aspect_ratio": 0.688,
+      "collection": "mackellar",
+      "plate": "mackellar-queen-bess-initials-1892",
+      "type": "initials",
+      "sections": [
+        "art-initials"
+      ],
+      "page": "icons/mackellar-1892-queen-bess-initial-b.html",
+      "svg": "collection/mackellar-queen-bess-initials-1892/svg/mackellar-1892-queen-bess-initial-b.svg",
+      "sprite": "collection/mackellar-queen-bess-initials-1892/web/icons.svg#mackellar-1892-queen-bess-initial-b",
+      "css_class": "fr-icon fr-mackellar-1892-queen-bess-initial-b",
+      "source": {
+        "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n51, printed page 49",
+        "url": "https://archive.org/details/specimensofprint00mackrich/page/n51/mode/1up",
+        "file": "reference/mackellar-1892-n0051-upright.png",
+        "rights": "United States publication of 1892. Public domain by age.",
+        "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+        "sha256": "087a65ac0478f904711d10c23cd7796efe885a9460c98f5fd39a61df0636e9d2",
+        "pixels": [
+          3336,
+          5010
+        ],
+        "pdf_page": null,
+        "archive_leaf": 51,
+        "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0051.jp2",
+        "printed_page": 49,
+        "camera_sha256": "2ad274d6caea3f7a997a0e77286f8c7e647e1f6d98c7c320a79b77ab464a46d6",
+        "camera_pixels": [
+          5010,
+          3336
+        ],
+        "clockwise": 90,
+        "conversion": "Turn the original camera image clockwise by the signed angle in degrees, then retain the greyscale samples without scaling."
+      }
+    },
+    {
+      "id": "mackellar-1892-queen-bess-initial-c",
+      "name": "Queen-Bess initial C",
+      "specimen_number": "C",
+      "source_label": "Queen-Bess Script, 18 point, Correspondents",
+      "tags": [
+        "initial",
+        "C",
+        "Queen-Bess Script",
+        "letter",
+        "penwork",
+        "scrollwork"
+      ],
+      "codepoint": "E002",
+      "glyph": "uniE002",
+      "source_index": 0,
+      "printed_page": null,
+      "pdf_page": null,
+      "recommended_min_px": 116,
+      "source_location": "1892, archive n51, printed page 49",
+      "advance_width": 588,
+      "viewBox": "0 -940 588 1000",
+      "aspect_ratio": 0.588,
+      "collection": "mackellar",
+      "plate": "mackellar-queen-bess-initials-1892",
+      "type": "initials",
+      "sections": [
+        "art-initials"
+      ],
+      "page": "icons/mackellar-1892-queen-bess-initial-c.html",
+      "svg": "collection/mackellar-queen-bess-initials-1892/svg/mackellar-1892-queen-bess-initial-c.svg",
+      "sprite": "collection/mackellar-queen-bess-initials-1892/web/icons.svg#mackellar-1892-queen-bess-initial-c",
+      "css_class": "fr-icon fr-mackellar-1892-queen-bess-initial-c",
+      "source": {
+        "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n51, printed page 49",
+        "url": "https://archive.org/details/specimensofprint00mackrich/page/n51/mode/1up",
+        "file": "reference/mackellar-1892-n0051-upright.png",
+        "rights": "United States publication of 1892. Public domain by age.",
+        "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+        "sha256": "087a65ac0478f904711d10c23cd7796efe885a9460c98f5fd39a61df0636e9d2",
+        "pixels": [
+          3336,
+          5010
+        ],
+        "pdf_page": null,
+        "archive_leaf": 51,
+        "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0051.jp2",
+        "printed_page": 49,
+        "camera_sha256": "2ad274d6caea3f7a997a0e77286f8c7e647e1f6d98c7c320a79b77ab464a46d6",
+        "camera_pixels": [
+          5010,
+          3336
+        ],
+        "clockwise": 90,
+        "conversion": "Turn the original camera image clockwise by the signed angle in degrees, then retain the greyscale samples without scaling."
+      }
+    },
+    {
+      "id": "mackellar-1892-queen-bess-initial-d",
+      "name": "Queen-Bess initial D",
+      "specimen_number": "D",
+      "source_label": "Queen-Bess Script, 12 point, Dark",
+      "tags": [
+        "initial",
+        "D",
+        "Queen-Bess Script",
+        "letter",
+        "penwork",
+        "scrollwork"
+      ],
+      "codepoint": "E003",
+      "glyph": "uniE003",
+      "source_index": 0,
+      "printed_page": null,
+      "pdf_page": null,
+      "recommended_min_px": 116,
+      "source_location": "1892, archive n51, printed page 49",
+      "advance_width": 683,
+      "viewBox": "0 -940 683 1000",
+      "aspect_ratio": 0.683,
+      "collection": "mackellar",
+      "plate": "mackellar-queen-bess-initials-1892",
+      "type": "initials",
+      "sections": [
+        "art-initials"
+      ],
+      "page": "icons/mackellar-1892-queen-bess-initial-d.html",
+      "svg": "collection/mackellar-queen-bess-initials-1892/svg/mackellar-1892-queen-bess-initial-d.svg",
+      "sprite": "collection/mackellar-queen-bess-initials-1892/web/icons.svg#mackellar-1892-queen-bess-initial-d",
+      "css_class": "fr-icon fr-mackellar-1892-queen-bess-initial-d",
+      "source": {
+        "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n51, printed page 49",
+        "url": "https://archive.org/details/specimensofprint00mackrich/page/n51/mode/1up",
+        "file": "reference/mackellar-1892-n0051-upright.png",
+        "rights": "United States publication of 1892. Public domain by age.",
+        "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+        "sha256": "087a65ac0478f904711d10c23cd7796efe885a9460c98f5fd39a61df0636e9d2",
+        "pixels": [
+          3336,
+          5010
+        ],
+        "pdf_page": null,
+        "archive_leaf": 51,
+        "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0051.jp2",
+        "printed_page": 49,
+        "camera_sha256": "2ad274d6caea3f7a997a0e77286f8c7e647e1f6d98c7c320a79b77ab464a46d6",
+        "camera_pixels": [
+          5010,
+          3336
+        ],
+        "clockwise": 90,
+        "conversion": "Turn the original camera image clockwise by the signed angle in degrees, then retain the greyscale samples without scaling."
+      }
+    },
+    {
+      "id": "mackellar-1892-queen-bess-initial-e",
+      "name": "Queen-Bess initial E",
+      "specimen_number": "E",
+      "source_label": "Queen-Bess Script, 24 point, Explained",
+      "tags": [
+        "initial",
+        "E",
+        "Queen-Bess Script",
+        "letter",
+        "penwork",
+        "scrollwork"
+      ],
+      "codepoint": "E004",
+      "glyph": "uniE004",
+      "source_index": 0,
+      "printed_page": null,
+      "pdf_page": null,
+      "recommended_min_px": 116,
+      "source_location": "1892, archive n51, printed page 49",
+      "advance_width": 605,
+      "viewBox": "0 -940 605 1000",
+      "aspect_ratio": 0.605,
+      "collection": "mackellar",
+      "plate": "mackellar-queen-bess-initials-1892",
+      "type": "initials",
+      "sections": [
+        "art-initials"
+      ],
+      "page": "icons/mackellar-1892-queen-bess-initial-e.html",
+      "svg": "collection/mackellar-queen-bess-initials-1892/svg/mackellar-1892-queen-bess-initial-e.svg",
+      "sprite": "collection/mackellar-queen-bess-initials-1892/web/icons.svg#mackellar-1892-queen-bess-initial-e",
+      "css_class": "fr-icon fr-mackellar-1892-queen-bess-initial-e",
+      "source": {
+        "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n51, printed page 49",
+        "url": "https://archive.org/details/specimensofprint00mackrich/page/n51/mode/1up",
+        "file": "reference/mackellar-1892-n0051-upright.png",
+        "rights": "United States publication of 1892. Public domain by age.",
+        "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+        "sha256": "087a65ac0478f904711d10c23cd7796efe885a9460c98f5fd39a61df0636e9d2",
+        "pixels": [
+          3336,
+          5010
+        ],
+        "pdf_page": null,
+        "archive_leaf": 51,
+        "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0051.jp2",
+        "printed_page": 49,
+        "camera_sha256": "2ad274d6caea3f7a997a0e77286f8c7e647e1f6d98c7c320a79b77ab464a46d6",
+        "camera_pixels": [
+          5010,
+          3336
+        ],
+        "clockwise": 90,
+        "conversion": "Turn the original camera image clockwise by the signed angle in degrees, then retain the greyscale samples without scaling."
+      }
+    },
+    {
+      "id": "mackellar-1892-queen-bess-initial-m",
+      "name": "Queen-Bess initial M",
+      "specimen_number": "M",
+      "source_label": "Queen-Bess Script, 18 point, Mischievous",
+      "tags": [
+        "initial",
+        "M",
+        "Queen-Bess Script",
+        "letter",
+        "penwork",
+        "scrollwork"
+      ],
+      "codepoint": "E005",
+      "glyph": "uniE005",
+      "source_index": 0,
+      "printed_page": null,
+      "pdf_page": null,
+      "recommended_min_px": 116,
+      "source_location": "1892, archive n51, printed page 49",
+      "advance_width": 944,
+      "viewBox": "0 -940 944 1000",
+      "aspect_ratio": 0.944,
+      "collection": "mackellar",
+      "plate": "mackellar-queen-bess-initials-1892",
+      "type": "initials",
+      "sections": [
+        "art-initials"
+      ],
+      "page": "icons/mackellar-1892-queen-bess-initial-m.html",
+      "svg": "collection/mackellar-queen-bess-initials-1892/svg/mackellar-1892-queen-bess-initial-m.svg",
+      "sprite": "collection/mackellar-queen-bess-initials-1892/web/icons.svg#mackellar-1892-queen-bess-initial-m",
+      "css_class": "fr-icon fr-mackellar-1892-queen-bess-initial-m",
+      "source": {
+        "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n51, printed page 49",
+        "url": "https://archive.org/details/specimensofprint00mackrich/page/n51/mode/1up",
+        "file": "reference/mackellar-1892-n0051-upright.png",
+        "rights": "United States publication of 1892. Public domain by age.",
+        "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+        "sha256": "087a65ac0478f904711d10c23cd7796efe885a9460c98f5fd39a61df0636e9d2",
+        "pixels": [
+          3336,
+          5010
+        ],
+        "pdf_page": null,
+        "archive_leaf": 51,
+        "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0051.jp2",
+        "printed_page": 49,
+        "camera_sha256": "2ad274d6caea3f7a997a0e77286f8c7e647e1f6d98c7c320a79b77ab464a46d6",
+        "camera_pixels": [
+          5010,
+          3336
+        ],
+        "clockwise": 90,
+        "conversion": "Turn the original camera image clockwise by the signed angle in degrees, then retain the greyscale samples without scaling."
+      }
+    },
+    {
+      "id": "mackellar-1892-queen-bess-initial-n",
+      "name": "Queen-Bess initial N",
+      "specimen_number": "N",
+      "source_label": "Queen-Bess Script, 36 point, National",
+      "tags": [
+        "initial",
+        "N",
+        "Queen-Bess Script",
+        "letter",
+        "penwork",
+        "scrollwork"
+      ],
+      "codepoint": "E006",
+      "glyph": "uniE006",
+      "source_index": 0,
+      "printed_page": null,
+      "pdf_page": null,
+      "recommended_min_px": 116,
+      "source_location": "1892, archive n51, printed page 49",
+      "advance_width": 725,
+      "viewBox": "0 -940 725 1000",
+      "aspect_ratio": 0.725,
+      "collection": "mackellar",
+      "plate": "mackellar-queen-bess-initials-1892",
+      "type": "initials",
+      "sections": [
+        "art-initials"
+      ],
+      "page": "icons/mackellar-1892-queen-bess-initial-n.html",
+      "svg": "collection/mackellar-queen-bess-initials-1892/svg/mackellar-1892-queen-bess-initial-n.svg",
+      "sprite": "collection/mackellar-queen-bess-initials-1892/web/icons.svg#mackellar-1892-queen-bess-initial-n",
+      "css_class": "fr-icon fr-mackellar-1892-queen-bess-initial-n",
+      "source": {
+        "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n51, printed page 49",
+        "url": "https://archive.org/details/specimensofprint00mackrich/page/n51/mode/1up",
+        "file": "reference/mackellar-1892-n0051-upright.png",
+        "rights": "United States publication of 1892. Public domain by age.",
+        "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+        "sha256": "087a65ac0478f904711d10c23cd7796efe885a9460c98f5fd39a61df0636e9d2",
+        "pixels": [
+          3336,
+          5010
+        ],
+        "pdf_page": null,
+        "archive_leaf": 51,
+        "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0051.jp2",
+        "printed_page": 49,
+        "camera_sha256": "2ad274d6caea3f7a997a0e77286f8c7e647e1f6d98c7c320a79b77ab464a46d6",
+        "camera_pixels": [
+          5010,
+          3336
+        ],
+        "clockwise": 90,
+        "conversion": "Turn the original camera image clockwise by the signed angle in degrees, then retain the greyscale samples without scaling."
+      }
+    },
+    {
+      "id": "mackellar-1892-queen-bess-initial-p",
+      "name": "Queen-Bess initial P",
+      "specimen_number": "P",
+      "source_label": "Queen-Bess Script, 12 point, Prof.",
+      "tags": [
+        "initial",
+        "P",
+        "Queen-Bess Script",
+        "letter",
+        "penwork",
+        "scrollwork"
+      ],
+      "codepoint": "E007",
+      "glyph": "uniE007",
+      "source_index": 0,
+      "printed_page": null,
+      "pdf_page": null,
+      "recommended_min_px": 116,
+      "source_location": "1892, archive n51, printed page 49",
+      "advance_width": 643,
+      "viewBox": "0 -940 643 1000",
+      "aspect_ratio": 0.643,
+      "collection": "mackellar",
+      "plate": "mackellar-queen-bess-initials-1892",
+      "type": "initials",
+      "sections": [
+        "art-initials"
+      ],
+      "page": "icons/mackellar-1892-queen-bess-initial-p.html",
+      "svg": "collection/mackellar-queen-bess-initials-1892/svg/mackellar-1892-queen-bess-initial-p.svg",
+      "sprite": "collection/mackellar-queen-bess-initials-1892/web/icons.svg#mackellar-1892-queen-bess-initial-p",
+      "css_class": "fr-icon fr-mackellar-1892-queen-bess-initial-p",
+      "source": {
+        "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n51, printed page 49",
+        "url": "https://archive.org/details/specimensofprint00mackrich/page/n51/mode/1up",
+        "file": "reference/mackellar-1892-n0051-upright.png",
+        "rights": "United States publication of 1892. Public domain by age.",
+        "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+        "sha256": "087a65ac0478f904711d10c23cd7796efe885a9460c98f5fd39a61df0636e9d2",
+        "pixels": [
+          3336,
+          5010
+        ],
+        "pdf_page": null,
+        "archive_leaf": 51,
+        "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0051.jp2",
+        "printed_page": 49,
+        "camera_sha256": "2ad274d6caea3f7a997a0e77286f8c7e647e1f6d98c7c320a79b77ab464a46d6",
+        "camera_pixels": [
+          5010,
+          3336
+        ],
+        "clockwise": 90,
+        "conversion": "Turn the original camera image clockwise by the signed angle in degrees, then retain the greyscale samples without scaling."
+      }
+    },
+    {
+      "id": "mackellar-1892-queen-bess-initial-r",
+      "name": "Queen-Bess initial R",
+      "specimen_number": "R",
+      "source_label": "Queen-Bess Script, 12 point, Realms",
+      "tags": [
+        "initial",
+        "R",
+        "Queen-Bess Script",
+        "letter",
+        "penwork",
+        "scrollwork"
+      ],
+      "codepoint": "E008",
+      "glyph": "uniE008",
+      "source_index": 0,
+      "printed_page": null,
+      "pdf_page": null,
+      "recommended_min_px": 116,
+      "source_location": "1892, archive n51, printed page 49",
+      "advance_width": 727,
+      "viewBox": "0 -940 727 1000",
+      "aspect_ratio": 0.727,
+      "collection": "mackellar",
+      "plate": "mackellar-queen-bess-initials-1892",
+      "type": "initials",
+      "sections": [
+        "art-initials"
+      ],
+      "page": "icons/mackellar-1892-queen-bess-initial-r.html",
+      "svg": "collection/mackellar-queen-bess-initials-1892/svg/mackellar-1892-queen-bess-initial-r.svg",
+      "sprite": "collection/mackellar-queen-bess-initials-1892/web/icons.svg#mackellar-1892-queen-bess-initial-r",
+      "css_class": "fr-icon fr-mackellar-1892-queen-bess-initial-r",
+      "source": {
+        "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n51, printed page 49",
+        "url": "https://archive.org/details/specimensofprint00mackrich/page/n51/mode/1up",
+        "file": "reference/mackellar-1892-n0051-upright.png",
+        "rights": "United States publication of 1892. Public domain by age.",
+        "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+        "sha256": "087a65ac0478f904711d10c23cd7796efe885a9460c98f5fd39a61df0636e9d2",
+        "pixels": [
+          3336,
+          5010
+        ],
+        "pdf_page": null,
+        "archive_leaf": 51,
+        "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0051.jp2",
+        "printed_page": 49,
+        "camera_sha256": "2ad274d6caea3f7a997a0e77286f8c7e647e1f6d98c7c320a79b77ab464a46d6",
+        "camera_pixels": [
+          5010,
+          3336
+        ],
+        "clockwise": 90,
+        "conversion": "Turn the original camera image clockwise by the signed angle in degrees, then retain the greyscale samples without scaling."
+      }
+    },
+    {
+      "id": "mackellar-1892-queen-bess-initial-s",
+      "name": "Queen-Bess initial S",
+      "specimen_number": "S",
+      "source_label": "Queen-Bess Script, 24 point, Science",
+      "tags": [
+        "initial",
+        "S",
+        "Queen-Bess Script",
+        "letter",
+        "penwork",
+        "scrollwork"
+      ],
+      "codepoint": "E009",
+      "glyph": "uniE009",
+      "source_index": 0,
+      "printed_page": null,
+      "pdf_page": null,
+      "recommended_min_px": 116,
+      "source_location": "1892, archive n51, printed page 49",
+      "advance_width": 577,
+      "viewBox": "0 -940 577 1000",
+      "aspect_ratio": 0.577,
+      "collection": "mackellar",
+      "plate": "mackellar-queen-bess-initials-1892",
+      "type": "initials",
+      "sections": [
+        "art-initials"
+      ],
+      "page": "icons/mackellar-1892-queen-bess-initial-s.html",
+      "svg": "collection/mackellar-queen-bess-initials-1892/svg/mackellar-1892-queen-bess-initial-s.svg",
+      "sprite": "collection/mackellar-queen-bess-initials-1892/web/icons.svg#mackellar-1892-queen-bess-initial-s",
+      "css_class": "fr-icon fr-mackellar-1892-queen-bess-initial-s",
+      "source": {
+        "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n51, printed page 49",
+        "url": "https://archive.org/details/specimensofprint00mackrich/page/n51/mode/1up",
+        "file": "reference/mackellar-1892-n0051-upright.png",
+        "rights": "United States publication of 1892. Public domain by age.",
+        "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+        "sha256": "087a65ac0478f904711d10c23cd7796efe885a9460c98f5fd39a61df0636e9d2",
+        "pixels": [
+          3336,
+          5010
+        ],
+        "pdf_page": null,
+        "archive_leaf": 51,
+        "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0051.jp2",
+        "printed_page": 49,
+        "camera_sha256": "2ad274d6caea3f7a997a0e77286f8c7e647e1f6d98c7c320a79b77ab464a46d6",
+        "camera_pixels": [
+          5010,
+          3336
+        ],
+        "clockwise": 90,
+        "conversion": "Turn the original camera image clockwise by the signed angle in degrees, then retain the greyscale samples without scaling."
       }
     },
     {

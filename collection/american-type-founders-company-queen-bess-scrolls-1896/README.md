@@ -4,7 +4,7 @@ The five separately numbered scrolling ornaments cast for the Queen-Bess Script 
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**5 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**5 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/AmericanTypeFoundersCompanyQueenBessScrolls1896-Regular.otf) · [TTF](fonts/AmericanTypeFoundersCompanyQueenBessScrolls1896-Regular.ttf) · [WOFF2](web/AmericanTypeFoundersCompanyQueenBessScrolls1896-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -25,7 +25,7 @@ transparent background. Change `height` to resize it; the proportions are retain
 
 ```html
 <img src="collection/american-type-founders-company-queen-bess-scrolls-1896/svg/multitone/american-type-founders-company-1896-p240-queen-bess-scroll-no-1.svg"
-     alt="Compact upright scroll with ribbed saddle" height="96">
+     alt="Upright double scroll with short ribs" height="96">
 ```
 
 An `<img>` has its own colour context: page CSS cannot recolour its internal
@@ -53,7 +53,7 @@ and two strengths of red. Each colour and opacity can be changed independently.
     --fr-tertiary-opacity: 0.25;
   }
 </style>
-<svg class="revival-cut" role="img" aria-label="Compact upright scroll with ribbed saddle">
+<svg class="revival-cut" role="img" aria-label="Upright double scroll with short ribs">
   <use href="collection/american-type-founders-company-queen-bess-scrolls-1896/web/icons-multitone.svg#american-type-founders-company-1896-p240-queen-bess-scroll-no-1"></use>
 </svg>
 ```
@@ -78,7 +78,7 @@ the solid artwork; use the SVG examples above for three-tone artwork.
 <link rel="stylesheet" href="collection/american-type-founders-company-queen-bess-scrolls-1896/web/icons.css">
 <span class="fr-icon fr-american-type-founders-company-1896-p240-queen-bess-scroll-no-1" aria-hidden="true"
       style="font-size:96px;color:#a5422c"></span>
-<span>Compact upright scroll with ribbed saddle</span>
+<span>Upright double scroll with short ribs</span>
 ```
 
 The example hides a decorative icon from screen readers and supplies visible
@@ -89,7 +89,7 @@ Install the OTF or TTF for desktop use. The manifest lists each icon's Private U
 codepoint and recommended minimum display size. These codepoints are not ordinary
 text characters; IDs and codepoints are permanent within this collection.
 The example above uses U+E000 and is recommended from
-32 px. The 16–192 pt proofs show how detail holds up at different sizes.
+72 px. The 16–192 pt proofs show how detail holds up at different sizes.
 Keep the included LICENSE with redistributed assets.
 
 The fonts and editable font source data are available under your choice of the [MIT License](LICENSE) or [SIL Open Font License 1.1](OFL.txt) (`MIT OR OFL-1.1`), with no Reserved Font Names. See [font licensing](FONT-LICENSES.txt) for the scope and notices. Other original project files, including standalone artwork, code and documentation, use MIT.
@@ -100,11 +100,12 @@ The fonts and editable font source data are available under your choice of the [
 
 **Designer:** Historical engravers where identified
 
-**Observed:** Five 36-point numbered stock showings, with 24-, 18- and 12-point repeats on the same plate.
+**Observed:** Five scrolling ornaments accompany Queen-Bess Script on page 240 of the American Type Founders Company Collective Specimen Book and on page 49 of the 1892 MacKellar, Smiths & Jordan specimen. The numbers are repeated in the 12-, 18-, 24- and 36-point settings.
 
-**Interpreted or new:** Native ink is isolated with measured masks and traced with original proportions. Separate bands retain light engraving details.
+**Interpreted or new:** The curves and tapered groups of short strokes follow the large 1892 impressions. The silhouettes preserve the breaks between branches and the open spiral ends. Three tones distinguish the stems, the shorter strokes and the lightest marks.
 
 - [American Type Founders Company Collective Specimen Book, printed p. 240, part 13 PDF page 30](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-13-script-publicdomain.pdf#page=30) — Original United States plate published in 1895/6, public domain. CircuitousRoot scan from the Garland facsimile. The original historical page is retained. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
+- [Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n51, printed page 49](https://archive.org/details/specimensofprint00mackrich/page/n51/mode/1up) — United States publication of 1892. Public domain by age. [Rights basis](https://archive.org/details/specimensofprint00mackrich).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and
