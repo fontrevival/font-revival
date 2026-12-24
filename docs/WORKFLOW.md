@@ -58,6 +58,14 @@ For left-to-right type with contextual positioning, set
 the title and word samples before they are fitted to the PDF. Character
 inventories show the individual forms. Discretionary ligatures stay off.
 
+For joined scripts and ornamented letters, set `"preserve_truetype_origins": true`
+in `font.json` when a change in curve representation moves the ink. The build
+uses each quadratic outline’s control box to set the TrueType left sidebearing
+and retains the master’s advances. Validation checks the actual bounds against
+the CFF outlines, including unencoded alternates. Use
+`"deep_descenders": true` in `source/proof.json` for extra space between the
+sample lines and the size labels in the source comparison PDF.
+
 ## 3. Improve an existing family
 
 Save the current font before editing. For example:

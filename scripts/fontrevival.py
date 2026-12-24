@@ -141,6 +141,8 @@ def metadata(path, *, source_exists=Path.is_file):
         raise ValueError(f"{path.name}: CHANGELOG.md is required.")
     if m.get("kind", "typeface") not in ("typeface", "icons"):
         raise ValueError("font.json kind must be typeface or icons.")
+    if not isinstance(m.get("preserve_truetype_origins", False), bool):
+        raise ValueError("preserve_truetype_origins must be a boolean.")
     if m.get("kind") == "icons":
         validate_icon_metadata(path, m, source_exists=source_exists)
     if "character_set" in m:
@@ -396,8 +398,7 @@ def to_truetype(otf, preserve_origins=False, approximations=None):
             if preserve_origins:
                 # TrueType positions its control-point box using hmtx.lsb.
                 # CFF uses a tight curve bound, which can differ substantially.
-                # Register icon layers at their original coordinates instead of
-                # letting that difference translate each region independently.
+                # Keep icon layers and joining strokes at their CFF origins.
                 advance = font['hmtx'][name][0]
                 font['hmtx'][name] = (advance, glyph.xMin)
             font['OS/2'].usWinAscent = max(font['OS/2'].usWinAscent, glyph.yMax)
@@ -758,7 +759,8 @@ def source_review(path, m):
     profile = proof_profile(path)
     lines = recipe.get("review_words", [m["sample_text"], "AVATAR WAVY TYPE", "BANK QUARTZ 0123456789",
                                        "Mixed case maps to capitals." if capitals_only else "Quick jigs, waltzes & rhythms."])
-    for size, y, line in zip((64, 36, 24, 16), (430, 320, 225, 145), lines):
+    baselines = (430, 310, 200, 95) if profile.get("deep_descenders") is True else (430, 320, 225, 145)
+    for size, y, line in zip((64, 36, 24, 16), baselines, lines):
         c.setFont("Helvetica", 9)
         c.drawString(36, y+65, f"{size} pt maximum")
         fit_pdf(c, specimen_pdf_text(line, profile), fontname, size, 36, y, 770,
@@ -1565,7 +1567,8 @@ def build_family(path, reuse_artwork=False):
     decompositions = load_parts(path, font)
     delivery = font_delivery_master(font, m, approximations, decompositions)
     delivery.save(path / "fonts" / f"{ps}.otf")
-    ttf = to_truetype(delivery, preserve_origins=m.get("kind") == "icons", approximations=approximations)
+    keep_origins = m.get("kind") == "icons" or m.get("preserve_truetype_origins", False)
+    ttf = to_truetype(delivery, preserve_origins=keep_origins, approximations=approximations)
     ttf.save(path / "fonts" / f"{ps}.ttf")
     for flavor in ("woff", "woff2"):
         ttf.flavor = flavor
@@ -2330,6 +2333,8 @@ def validate_family(path):
     profile = sizing_profile(path)
     expected = None
     expected_icon_bounds = {}
+    check_origins = m.get("kind") != "icons" and m.get("preserve_truetype_origins", False)
+    expected_text_bounds = {}
     approximations, decompositions = {}, {}
     if any((path / 'source/truetype-glyphs').glob('*.json')) or (path / 'source/font-parts.json').exists():
         with load_source(path, m, encoded_only=m.get('font_export_glyphs') == 'encoded') as master:
@@ -2394,15 +2399,31 @@ def validate_family(path):
                 raise ValueError(f"{file}: missing {FONT_LICENSE} metadata. Run build.")
             if font['name'].getDebugName(1) != m['name'] or font['name'].getDebugName(5) != 'Version ' + m['version']:
                 raise ValueError(f"{file}: family/version metadata mismatch.")
-            # Registered icon layers have format-specific control-point LSBs;
-            # their actual ink bounds above and their advances must agree.
+            # Registered outlines have format-specific control-point LSBs.
+            # Compare advances here and actual ink positions separately.
             metrics = ({name: width for name, (width, _) in font["hmtx"].metrics.items()}
-                       if m.get("kind") == "icons" else font["hmtx"].metrics)
+                       if m.get("kind") == "icons" or check_origins else font["hmtx"].metrics)
             shape = (cmap, font.getGlyphOrder(), metrics)
             if expected is not None and shape != expected:
                 raise ValueError(f"{file}: formats have inconsistent characters or spacing.")
             expected = shape
             glyph_set = font.getGlyphSet()
+            if check_origins:
+                # Include unencoded contextual alternates and ligatures.
+                for name in font.getGlyphOrder():
+                    if "glyf" in font:
+                        glyph = font["glyf"][name]
+                        if glyph.numberOfContours and glyph.xMin != font["hmtx"][name][1]:
+                            raise ValueError(f"{file}: shifted TrueType origin for {name}.")
+                    ink = BoundsPen(glyph_set, ignoreSinglePoints=True)
+                    glyph_set[name].draw(ink)
+                    if ext == "otf":
+                        expected_text_bounds[name] = ink.bounds
+                    else:
+                        original = expected_text_bounds[name]
+                        if (bool(original) != bool(ink.bounds) or
+                                (original and any(abs(a - b) > 2 for a, b in zip(original, ink.bounds)))):
+                            raise ValueError(f"{file}: text glyph changed position during conversion: {name}.")
             for cp, glyph in cmap.items():
                 if 'glyf' in font:
                     drawing = font['glyf'][glyph]

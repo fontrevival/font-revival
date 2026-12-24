@@ -57,6 +57,43 @@ class WorkflowTests(unittest.TestCase):
             with self.subTest(value=value), self.assertRaises(ValueError):
                 revival.family_dir(value)
 
+    def test_preserve_truetype_origins_aligns_control_boxes_and_keeps_widths(self):
+        meta = revival.metadata(self.family)
+        path = self.family / "fonts/Johnson1892-Regular.ttf"
+        with TTFont(path) as old:
+            widths = {name: m[0] for name, m in old["hmtx"].metrics.items()}
+            # Curved stems can have an off-curve point to the left of the ink.
+            self.assertNotEqual(old["glyf"]["parenleft"].xMin, old["hmtx"]["parenleft"][1])
+        revival.write_json(self.family / "font.json", dict(meta, preserve_truetype_origins=True))
+        revival.build_family(self.family)
+        revival.validate_family(self.family)
+        for folder, ext in (("fonts", "ttf"), ("web", "woff"), ("web", "woff2")):
+            with self.subTest(ext=ext), TTFont(self.family / folder / f"{path.stem}.{ext}") as font:
+                for name, width in widths.items():
+                    advance, bearing = font["hmtx"][name]
+                    self.assertEqual(advance, width)
+                    if font["glyf"][name].numberOfContours:
+                        self.assertEqual(bearing, font["glyf"][name].xMin)
+        with TTFont(io.BytesIO(path.read_bytes())) as font:
+            width, bearing = font["hmtx"]["parenleft"]
+            font["hmtx"]["parenleft"] = width, bearing + 4
+            font.save(path)
+        with self.assertRaisesRegex(ValueError, "shifted TrueType origin"):
+            revival.validate_family(self.family)
+
+    def test_source_review_leaves_room_for_deep_descenders(self):
+        revival.write_json(self.family / "source/proof.json", {"deep_descenders": True})
+        revival.write_json(self.family / "source/tracing.json", {
+            "glyphs": {}, "review_characters": "", "review_words": ["Q", "Q", "Q", "Q"]
+        })
+        revival.write_json(self.family / "source/companions.json", {"glyphs": {}})
+        with patch.object(revival, "fit_pdf") as fit:
+            revival.source_review(self.family, revival.metadata(self.family))
+        baselines = [call.args[5] for call in fit.call_args_list]
+        self.assertEqual(len(baselines), 4)
+        for upper, lower, size in zip(baselines, baselines[1:], (64, 36, 24)):
+            self.assertGreater(upper - size * 0.45, lower + 65 + 9)
+
     def test_pdf_word_samples_fit_the_positioned_line(self):
         font = self.family / "fonts/Johnson1892-Regular.ttf"
         name = "johnson-kerning-test"
