@@ -35,3 +35,32 @@ paired curves and bead openings are fitted interpretations of the ink.
 The editable drawings in glyphs/ take precedence over the tracing
 settings for these numbers. The transform in each comparison maps
 the fitted coordinates to font units.
+
+## Additional impressions of the ornamental dashes in 1876
+
+Recover the fine strokes of eighteen ornamental brass dashes from the 1876 Handy Book and distinguish the six petals of No. 36. Compare the two Eleventh Book printings on page 34 and the later examples on page 21 in 1892. The Handy Book on page 21 shows the shading of No. 6 and the complete right arms of Nos. 25, 36, 37, 44 and 45.
+
+Use the measured drawings in `glyphs/` for these eighteen numbers.
+The original threshold studies remain available for comparison.
+The table `mackellar-1876-comparisons.json` identifies the pages,
+the former recipes and the measurements. The boxes use the original
+page coordinates before turning. The fields under `facsimiles` give
+the comparison boxes in 1878, 1885 and where applicable 1892.
+
+For each study turn the 1876 box anticlockwise through the recorded
+study angle. Measure grey values from the upper left pixel, using
+the 87th percentile of each column smoothed over eight pixels as
+paper. Weight the difference in excess of thirteen grey levels to
+the power of 1.3. The two axis samples are the weighted centres at
+each end between 1.5 and 12.8 per cent of the width. Measure the
+inclination from left to right, positive down the page. The midpoint
+lies on the line between these samples. Remove this tilt before fitting
+the paired arms. Use the listed final rotation for the reading direction.
+
+Follow the broadening and narrowing of each pen stroke. Preserve
+the spaces between the drops, the open stops and the shaded sides
+of the beads. The widths of the fine lines, the divisions of the
+hatching in Nos. 32 and 40 and the small pierced details in No. 45
+interpret the legible parts on both sides. The transform maps the
+centred paths to font coordinates. Each drawing keeps its advance.
+Use the SVG files at high magnification to see the smallest details.

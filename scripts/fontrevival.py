@@ -1096,8 +1096,8 @@ def icon_folio(m, icon):
     if icon["printed_page"] is not None:
         return icon["printed_page"]
     folio = m["sources"][icon["source_index"]].get("printed_folio")
-    if folio is not None and (not isinstance(folio, str) or not re.fullmatch(r"[A-Za-z0-9]+", folio)):
-        raise ValueError("A printed_folio must be a nonempty alphanumeric label.")
+    if folio is not None and (not isinstance(folio, str) or not re.fullmatch(r"[A-Za-z0-9]+|[0-9]+\*", folio)):
+        raise ValueError("A printed_folio must be alphanumeric or a number followed by an asterisk.")
     return folio
 
 

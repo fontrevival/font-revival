@@ -1,0 +1,2080 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "gpo-1904-two-point-waved-rule",
+      "codepoint": "E238",
+      "glyph": "uniE238",
+      "previous_primary": {
+        "source_index": 59,
+        "printed_page": 16,
+        "pdf_page": 32
+      },
+      "previous_recipe": {
+        "file": "reference/waved-rule-sampling-8.png",
+        "box": [
+          24,
+          24,
+          464,
+          128
+        ],
+        "threshold": 225,
+        "frame_threshold": 235,
+        "blur": 0,
+        "paper_normalization_radius": 0,
+        "component_min_area": 128,
+        "fill_holes": 0,
+        "tolerance": 0.15,
+        "alphamax": 1.334,
+        "height": 1800,
+        "max_ink_dimension": 1800,
+        "center_vertical": true,
+        "y_min": 0,
+        "bearings": [
+          64,
+          64
+        ],
+        "advance_width": 1928,
+        "multitone": {
+          "thresholds": {
+            "primary": 215,
+            "secondary": 225,
+            "tertiary": 235
+          },
+          "round_inputs": false
+        },
+        "post_trace_transform": [
+          0.9999960362231537,
+          0.0028155883898448564,
+          -0.0028155883898448564,
+          0.9999960362231537,
+          2.5378506317401595,
+          -2.7106598086488702
+        ],
+        "notes": "Three consecutive complete observed wave periods, native crop707,2899–762,2912. Bilinear8x sampling of the retained grayscale context permits subpixel contour fitting; it does not add scan detail. Smooth Potrace corner threshold1.334avoids native-grid cusps. Monochrome225retains the continuous fine stroke; tones215/225/235preserve ink variation. Rotate rigidly+0.161322degrees from the measured whole-strip slope; uniform proportions, no synthetic waveform, mirrored content, gap filling or forced seamless joins."
+      },
+      "source_index": 59,
+      "native_box": [
+        24,
+        24,
+        464,
+        128
+      ],
+      "advance_width": 1928,
+      "original_bounds": [
+        64,
+        792.7073742841711,
+        1865,
+        1008.2659863237109
+      ],
+      "revised_bounds": [
+        64,
+        802,
+        1865,
+        998
+      ],
+      "observation": "Compare No. 262 on page 17* in the 1876 Handy Book for the continuous line. Fit the two edges to the three complete waves in the Government Printing Office strip.",
+      "tracing_reference": "reference/waved-rule-sampling-8.png",
+      "tracing_sha256": "78d487fd7ea486545992cca02d74342a3ab9c698490334fc44fa5a2d5d70ebfc",
+      "source_label": "2-point waved rule, left comparison No.7",
+      "comparison": {
+        "edition": 1876,
+        "archive_leaf": 21,
+        "pdf_page": null,
+        "printed_page": 17,
+        "native_box": [
+          1940,
+          2202,
+          2382,
+          2224
+        ],
+        "rotation": 0,
+        "printed_folio": "17*",
+        "source_index": 84,
+        "source_label": "Brass Rule No. 262"
+      },
+      "measurements": {
+        "periods": 3,
+        "pitch": 600.3333333333334,
+        "working_file": "reference/waved-rule-sampling-8.png",
+        "working_box": [
+          24,
+          24,
+          464,
+          128
+        ],
+        "threshold": 225,
+        "slope": 0.0028155995502531623,
+        "height_knots": [
+          67.368386,
+          63.702035,
+          12.432226,
+          -43.329086,
+          -67.771397,
+          -52.301229,
+          -15.726643,
+          35.625709
+        ],
+        "width_knots": [
+          57.910758,
+          60.828361,
+          73.145906,
+          65.487288,
+          56.514316,
+          60.241313,
+          66.814115,
+          66.328356
+        ],
+        "residual_rms_native_pixels": 0.151,
+        "earlier_ink_areas": [
+          114199.2516,
+          69039.0336,
+          154047.7045
+        ],
+        "comparison_number": 262,
+        "comparison_bands": null,
+        "transform": [
+          1.0,
+          0,
+          0,
+          -1.0,
+          64.0,
+          902.4707196105817
+        ]
+      }
+    },
+    {
+      "id": "gpo-1904-double-rule-4point",
+      "codepoint": "E239",
+      "glyph": "uniE239",
+      "previous_primary": {
+        "source_index": 60,
+        "printed_page": 80,
+        "pdf_page": 167
+      },
+      "previous_recipe": {
+        "file": "reference/gpo-job-1897-leaf-167.png",
+        "box": [
+          75,
+          2385,
+          2185,
+          2440
+        ],
+        "threshold": 195,
+        "frame_threshold": 225,
+        "paper_normalization_radius": 48,
+        "blur": 0.3,
+        "component_min_area": 2,
+        "fill_holes": 0,
+        "tolerance": 0.15,
+        "height": 1800,
+        "max_ink_dimension": 1800,
+        "center_vertical": true,
+        "y_min": 0,
+        "bearings": [
+          64,
+          64
+        ],
+        "multitone": {
+          "thresholds": {
+            "primary": 175,
+            "secondary": 195,
+            "tertiary": 225
+          },
+          "round_inputs": false
+        },
+        "post_trace_transform": [
+          0.9999999833048696,
+          0.0001827300208274714,
+          -0.0001827300208274714,
+          0.9999999833048696,
+          0.16447311285044172,
+          -0.17613671446031276
+        ],
+        "notes": "Complete observed 4-point double-rule printing face. Uniform source proportions retained; rigid rotation of 0.0104697 degrees follows a least-squares fit to the heavier stroke centroid. No synthetic rectangles, independent axis stretching or filled source gaps. Local paper normalization with radius 48 removes uneven illumination around the historical rule without filling ink. Each parallel stroke remains independently outlined."
+      },
+      "source_index": 60,
+      "native_box": [
+        75,
+        2385,
+        2185,
+        2440
+      ],
+      "advance_width": 1928,
+      "original_bounds": [
+        64.37939124647568,
+        891,
+        1863,
+        908
+      ],
+      "revised_bounds": [
+        64,
+        891,
+        1863,
+        908
+      ],
+      "observation": "Compare No. 171 on page 17* in the 1876 Handy Book for the two parallel faces. Fit each to its mean weight and straighten both on a common axis. Turn the Philadelphia example half a turn for comparison.",
+      "tracing_reference": "reference/gpo-job-1897-leaf-167.png",
+      "tracing_sha256": "5971206bd8d0d66286dee07188c44e6ac3472790f711e34039cd375541737b7e",
+      "source_label": "4-point double rule",
+      "comparison": {
+        "edition": 1876,
+        "archive_leaf": 21,
+        "pdf_page": null,
+        "printed_page": 17,
+        "native_box": [
+          1387,
+          580,
+          1826,
+          601
+        ],
+        "rotation": 0,
+        "printed_folio": "17*",
+        "source_index": 84,
+        "source_label": "Brass Rule No. 171"
+      },
+      "measurements": {
+        "average_heights": [
+          [
+            4.1213,
+            2.0915
+          ],
+          [
+            3.2748,
+            0.8008
+          ],
+          [
+            5.8435,
+            2.8513
+          ]
+        ],
+        "fitted_heights": [
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            6,
+            3
+          ]
+        ],
+        "upper_edges": [
+          [
+            0,
+            15
+          ],
+          [
+            0,
+            15
+          ],
+          [
+            -1,
+            15
+          ]
+        ],
+        "earlier_ink_areas": [
+          11174.45,
+          7330.4383,
+          15638.4953
+        ],
+        "comparison_number": 171,
+        "comparison_bands": [
+          [
+            585,
+            587
+          ],
+          [
+            591,
+            596
+          ]
+        ],
+        "transform": [
+          1.0,
+          0,
+          0,
+          -1.0,
+          64.37939288886287,
+          908.0
+        ]
+      }
+    },
+    {
+      "id": "gpo-1904-double-rule-6point",
+      "codepoint": "E23A",
+      "glyph": "uniE23A",
+      "previous_primary": {
+        "source_index": 59,
+        "printed_page": 16,
+        "pdf_page": 32
+      },
+      "previous_recipe": {
+        "file": "reference/leaf-32.png",
+        "box": [
+          321,
+          3204,
+          1027,
+          3237
+        ],
+        "threshold": 215,
+        "frame_threshold": 235,
+        "paper_normalization_radius": 0,
+        "blur": 0.3,
+        "component_min_area": 2,
+        "fill_holes": 0,
+        "tolerance": 0.15,
+        "height": 1800,
+        "max_ink_dimension": 1800,
+        "center_vertical": true,
+        "y_min": 0,
+        "bearings": [
+          64,
+          64
+        ],
+        "multitone": {
+          "thresholds": {
+            "primary": 195,
+            "secondary": 215,
+            "tertiary": 235
+          },
+          "round_inputs": false
+        },
+        "post_trace_transform": [
+          0.9999878925733862,
+          0.004920844098111678,
+          -0.004920844098111678,
+          0.9999878925733862,
+          4.440431247556284,
+          -4.732797026627281
+        ],
+        "notes": "Complete observed 6-point double-rule printing face. Uniform source proportions retained; rigid rotation of 0.2819447 degrees follows a least-squares fit to the heavier stroke centroid. No synthetic rectangles, independent axis stretching or filled source gaps. Each parallel stroke remains independently outlined."
+      },
+      "source_index": 59,
+      "native_box": [
+        321,
+        3204,
+        1027,
+        3237
+      ],
+      "advance_width": 1928,
+      "original_bounds": [
+        64,
+        865.625,
+        1864,
+        934
+      ],
+      "revised_bounds": [
+        64,
+        866,
+        1864,
+        934
+      ],
+      "observation": "Compare No. 151 on page 17* in the 1876 Handy Book for the two parallel faces. Fit each to its mean weight and straighten both on a common axis. Turn the Philadelphia example half a turn for comparison.",
+      "tracing_reference": "reference/leaf-32.png",
+      "tracing_sha256": "e4603eee46f44483472def9fbf12ffd2d93e55fcd779780572ac309ac316f8d8",
+      "source_label": "6-point double rule",
+      "comparison": {
+        "edition": 1876,
+        "archive_leaf": 21,
+        "pdf_page": null,
+        "printed_page": 17,
+        "native_box": [
+          825,
+          1706,
+          1268,
+          1742
+        ],
+        "rotation": 0,
+        "printed_folio": "17*",
+        "source_index": 84,
+        "source_label": "Brass Rule No. 151"
+      },
+      "measurements": {
+        "average_heights": [
+          [
+            11.176,
+            5.7617
+          ],
+          [
+            10.5759,
+            3.482
+          ],
+          [
+            12.3524,
+            6.3891
+          ]
+        ],
+        "fitted_heights": [
+          [
+            11,
+            6
+          ],
+          [
+            10,
+            3
+          ],
+          [
+            12,
+            7
+          ]
+        ],
+        "upper_edges": [
+          [
+            0,
+            62.375
+          ],
+          [
+            0,
+            64.375
+          ],
+          [
+            0,
+            62.375
+          ]
+        ],
+        "earlier_ink_areas": [
+          30487.8,
+          25304.3625,
+          33734.7829
+        ],
+        "comparison_number": 151,
+        "comparison_bands": [
+          [
+            1711,
+            1713
+          ],
+          [
+            1733,
+            1737
+          ]
+        ],
+        "transform": [
+          1.0,
+          0,
+          0,
+          -1.0,
+          64.0,
+          934.0
+        ]
+      }
+    },
+    {
+      "id": "gpo-1904-double-rule-10point",
+      "codepoint": "E23B",
+      "glyph": "uniE23B",
+      "previous_primary": {
+        "source_index": 59,
+        "printed_page": 16,
+        "pdf_page": 32
+      },
+      "previous_recipe": {
+        "file": "reference/leaf-32.png",
+        "box": [
+          321,
+          3450,
+          1027,
+          3494
+        ],
+        "threshold": 225,
+        "frame_threshold": 235,
+        "paper_normalization_radius": 0,
+        "blur": 0.3,
+        "component_min_area": 2,
+        "fill_holes": 0,
+        "tolerance": 0.15,
+        "height": 1800,
+        "max_ink_dimension": 1800,
+        "center_vertical": true,
+        "y_min": 0,
+        "bearings": [
+          64,
+          64
+        ],
+        "multitone": {
+          "thresholds": {
+            "primary": 205,
+            "secondary": 225,
+            "tertiary": 235
+          },
+          "round_inputs": false
+        },
+        "post_trace_transform": [
+          0.9999820419999165,
+          0.0059929690202207096,
+          -0.0059929690202207096,
+          0.9999820419999165,
+          5.410983630279121,
+          -5.76105993541762
+        ],
+        "notes": "Complete observed 10-point double-rule printing face. Uniform source proportions retained; rigid rotation of 0.3433739 degrees follows a least-squares fit to the heavier stroke centroid. No synthetic rectangles, independent axis stretching or filled source gaps. Each parallel stroke remains independently outlined."
+      },
+      "source_index": 59,
+      "native_box": [
+        321,
+        3450,
+        1027,
+        3494
+      ],
+      "advance_width": 1928,
+      "original_bounds": [
+        64.34314575050762,
+        850.842141535994,
+        1864,
+        945.5555555555555
+      ],
+      "revised_bounds": [
+        64,
+        851,
+        1864,
+        946
+      ],
+      "observation": "Compare No. 155 on page 17* in the 1876 Handy Book for the two parallel faces. Fit each to its mean weight and straighten both on a common axis. Turn the Philadelphia example half a turn for comparison.",
+      "tracing_reference": "reference/leaf-32.png",
+      "tracing_sha256": "e4603eee46f44483472def9fbf12ffd2d93e55fcd779780572ac309ac316f8d8",
+      "source_label": "10-point double rule",
+      "comparison": {
+        "edition": 1876,
+        "archive_leaf": 21,
+        "pdf_page": null,
+        "printed_page": 17,
+        "native_box": [
+          825,
+          2008,
+          1268,
+          2057
+        ],
+        "rotation": 0,
+        "printed_folio": "17*",
+        "source_index": 84,
+        "source_label": "Brass Rule No. 155"
+      },
+      "measurements": {
+        "average_heights": [
+          [
+            12.9523,
+            4.7505
+          ],
+          [
+            12.2176,
+            3.4567
+          ],
+          [
+            13.8237,
+            5.2447
+          ]
+        ],
+        "fitted_heights": [
+          [
+            13,
+            5
+          ],
+          [
+            12,
+            3
+          ],
+          [
+            14,
+            6
+          ]
+        ],
+        "upper_edges": [
+          [
+            0,
+            89.71341401956158
+          ],
+          [
+            0,
+            90.71341401956158
+          ],
+          [
+            0,
+            89.71341401956158
+          ]
+        ],
+        "earlier_ink_areas": [
+          31858.9483,
+          28208.4726,
+          34316.5282
+        ],
+        "comparison_number": 155,
+        "comparison_bands": [
+          [
+            2012,
+            2014
+          ],
+          [
+            2047,
+            2053
+          ]
+        ],
+        "transform": [
+          0.9999999679701022,
+          0,
+          0,
+          -0.9999999679701022,
+          64.34317152088522,
+          945.5555555555557
+        ]
+      }
+    },
+    {
+      "id": "gpo-1904-double-rule-12point",
+      "codepoint": "E23C",
+      "glyph": "uniE23C",
+      "previous_primary": {
+        "source_index": 60,
+        "printed_page": 80,
+        "pdf_page": 167
+      },
+      "previous_recipe": {
+        "file": "reference/gpo-job-1897-leaf-167.png",
+        "box": [
+          75,
+          2770,
+          2185,
+          2860
+        ],
+        "threshold": 195,
+        "frame_threshold": 225,
+        "paper_normalization_radius": 48,
+        "blur": 0.3,
+        "component_min_area": 2,
+        "fill_holes": 0,
+        "tolerance": 0.15,
+        "height": 1800,
+        "max_ink_dimension": 1800,
+        "center_vertical": true,
+        "y_min": 0,
+        "bearings": [
+          64,
+          64
+        ],
+        "multitone": {
+          "thresholds": {
+            "primary": 175,
+            "secondary": 195,
+            "tertiary": 225
+          },
+          "round_inputs": false
+        },
+        "post_trace_transform": [
+          0.9999956573539021,
+          -0.002947078780320744,
+          0.002947078780320744,
+          0.9999956573539021,
+          -2.6481845914502062,
+          2.8448923257172964
+        ],
+        "notes": "Complete observed 12-point double-rule printing face. Uniform source proportions retained; rigid rotation of -0.1688554 degrees follows a least-squares fit to the heavier stroke centroid. No synthetic rectangles, independent axis stretching or filled source gaps. Local paper normalization with radius 48 removes uneven illumination around the historical rule without filling ink. The earlier witness preserves the solid broad band more clearly than the 1904 impression; its tiny lower hairline break is retained and flagged for a better witness."
+      },
+      "source_index": 60,
+      "native_box": [
+        75,
+        2770,
+        2185,
+        2860
+      ],
+      "advance_width": 1928,
+      "original_bounds": [
+        65,
+        874,
+        1864,
+        927
+      ],
+      "revised_bounds": [
+        65,
+        874,
+        1864,
+        927
+      ],
+      "observation": "Compare No. 180 on page 17* in the 1876 Handy Book for the two parallel faces. Fit each to its mean weight and straighten both on a common axis. Turn the Philadelphia example half a turn for comparison. Continue the lower hairline through the faint spot in the 1897 impression.",
+      "tracing_reference": "reference/gpo-job-1897-leaf-167.png",
+      "tracing_sha256": "5971206bd8d0d66286dee07188c44e6ac3472790f711e34039cd375541737b7e",
+      "source_label": "12-point double rule",
+      "comparison": {
+        "edition": 1876,
+        "archive_leaf": 21,
+        "pdf_page": null,
+        "printed_page": 17,
+        "native_box": [
+          1387,
+          1301,
+          1826,
+          1351
+        ],
+        "rotation": 0,
+        "printed_folio": "17*",
+        "source_index": 84,
+        "source_label": "Brass Rule No. 180"
+      },
+      "measurements": {
+        "average_heights": [
+          [
+            28.0899,
+            2.5028
+          ],
+          [
+            27.8993,
+            1.5717
+          ],
+          [
+            29.2141,
+            3.7009
+          ]
+        ],
+        "fitted_heights": [
+          [
+            28,
+            3
+          ],
+          [
+            27,
+            2
+          ],
+          [
+            29,
+            4
+          ]
+        ],
+        "upper_edges": [
+          [
+            0,
+            50
+          ],
+          [
+            0,
+            50
+          ],
+          [
+            0,
+            50
+          ]
+        ],
+        "lower_hairline": {
+          "native_box": [
+            828,
+            2844,
+            844,
+            2851
+          ],
+          "darkest_by_column": [
+            130,
+            135,
+            139,
+            145,
+            151,
+            158,
+            168,
+            189,
+            210,
+            217,
+            217,
+            202,
+            181,
+            160,
+            142,
+            138
+          ],
+          "paper_above": [
+            231.7,
+            231.7,
+            232.5,
+            232.7,
+            232.8,
+            232.8,
+            232.7,
+            232.3,
+            232.3,
+            232.5,
+            232.7,
+            232.8,
+            233.3,
+            233.3,
+            233.7,
+            233.8
+          ],
+          "paper_below": [
+            232.7,
+            232.8,
+            233.0,
+            233.0,
+            232.5,
+            232.3,
+            231.3,
+            230.5,
+            230.0,
+            230.2,
+            230.5,
+            231.2,
+            232.3,
+            232.3,
+            232.0,
+            232.0
+          ],
+          "interpretation": "Faint trace in the paper. Carry the continuous straight edge from the stronger parts on both sides."
+        },
+        "earlier_ink_areas": [
+          55036.15,
+          53018.2676,
+          59213.9773
+        ],
+        "comparison_number": 180,
+        "comparison_bands": [
+          [
+            1305,
+            1308
+          ],
+          [
+            1319,
+            1347
+          ]
+        ],
+        "transform": [
+          1.0,
+          0,
+          0,
+          -1.0,
+          65.0,
+          927.0
+        ]
+      }
+    },
+    {
+      "id": "gpo-1904-fine-dot-leader",
+      "codepoint": "E23D",
+      "glyph": "uniE23D",
+      "previous_primary": {
+        "source_index": 59,
+        "printed_page": 16,
+        "pdf_page": 32
+      },
+      "previous_recipe": {
+        "file": "reference/dots-leader-sampling-8.png",
+        "box": [
+          24,
+          24,
+          312,
+          120
+        ],
+        "threshold": 215,
+        "frame_threshold": 235,
+        "paper_normalization_radius": 0,
+        "blur": 0,
+        "component_min_area": 128,
+        "fill_holes": 0,
+        "tolerance": 0.15,
+        "alphamax": 1.334,
+        "height": 1800,
+        "max_ink_dimension": 1800,
+        "center_vertical": true,
+        "y_min": 0,
+        "bearings": [
+          64,
+          64
+        ],
+        "multitone": {
+          "thresholds": {
+            "primary": 195,
+            "secondary": 215,
+            "tertiary": 235
+          },
+          "round_inputs": false
+        },
+        "post_trace_transform": [
+          0.9999991175868226,
+          0.0013284673786555772,
+          -0.0013284673786555772,
+          0.9999991175868226,
+          1.1964712870929983,
+          -1.2798483811643564
+        ],
+        "notes": "Complete consecutive native marks, sampled eightfold with bilinear grayscale interpolation for subpixel contour fitting. The original scan remains authoritative; sampling adds no detail. Apply one rigid rotation from the fitted whole-run baseline. No filled gaps or independent-axis stretching."
+      },
+      "source_index": 59,
+      "native_box": [
+        24,
+        24,
+        312,
+        120
+      ],
+      "advance_width": 1928,
+      "original_bounds": [
+        93.12215865597065,
+        814.9860950453864,
+        1849.5134042674717,
+        980.8805178903541
+      ],
+      "revised_bounds": [
+        93,
+        820,
+        1850,
+        976
+      ],
+      "observation": "Compare No. 218 on page 17* in the 1876 Handy Book for the repeating marks. Level the centres and average the printed dots.",
+      "tracing_reference": "reference/dots-leader-sampling-8.png",
+      "tracing_sha256": "84aa3af54984cdd1a9f342598eaa6722dc471b1957c3b0292663bb5cf4873aac",
+      "source_label": "comparison-left-1-face",
+      "comparison": {
+        "edition": 1876,
+        "archive_leaf": 21,
+        "pdf_page": null,
+        "printed_page": 17,
+        "native_box": [
+          1940,
+          712,
+          2382,
+          723
+        ],
+        "rotation": 0,
+        "printed_folio": "17*",
+        "source_index": 84,
+        "source_label": "Brass Rule No. 218"
+      },
+      "measurements": {
+        "mark_bounds": [
+          [
+            -2.86102294921875e-06,
+            2.001742362976074,
+            206.98487854003906,
+            165.89439392089844
+          ],
+          [
+            500.3778381347656,
+            8.132761001586914,
+            737.77001953125,
+            158.98663330078125
+          ],
+          [
+            1038.0108642578125,
+            6.0984039306640625,
+            1238.3778076171875,
+            165.03140258789062
+          ],
+          [
+            1548.716064453125,
+            -2.47955322265625e-05,
+            1756.3912353515625,
+            164.0648193359375
+          ]
+        ],
+        "dimensions": [
+          [
+            213.1048,
+            156.1182
+          ],
+          [
+            165.7768,
+            108.7902
+          ],
+          [
+            265.9634,
+            208.9768
+          ]
+        ],
+        "shape": "ellipse",
+        "radius_fraction": null,
+        "centre_pitch": 514.4288171158871,
+        "earlier_ink_areas": [
+          104519.3485,
+          56658.2967,
+          174610.2562
+        ],
+        "comparison_number": 218,
+        "comparison_bands": null,
+        "transform": [
+          1.0000000058414882,
+          0,
+          0,
+          -1.0000000058414882,
+          93.12215865597068,
+          980.8805153569464
+        ]
+      }
+    },
+    {
+      "id": "gpo-1904-balanced-hyphen-rule",
+      "codepoint": "E23E",
+      "glyph": "uniE23E",
+      "previous_primary": {
+        "source_index": 59,
+        "printed_page": 16,
+        "pdf_page": 32
+      },
+      "previous_recipe": {
+        "file": "reference/balanced-leader-sampling-8.png",
+        "box": [
+          24,
+          24,
+          408,
+          120
+        ],
+        "threshold": 215,
+        "frame_threshold": 235,
+        "paper_normalization_radius": 0,
+        "blur": 0,
+        "component_min_area": 128,
+        "fill_holes": 0,
+        "tolerance": 0.15,
+        "alphamax": 1.334,
+        "height": 1800,
+        "max_ink_dimension": 1800,
+        "center_vertical": true,
+        "y_min": 0,
+        "bearings": [
+          64,
+          64
+        ],
+        "multitone": {
+          "thresholds": {
+            "primary": 195,
+            "secondary": 215,
+            "tertiary": 235
+          },
+          "round_inputs": false
+        },
+        "post_trace_transform": [
+          0.9999997872689734,
+          -0.0006522744881716197,
+          0.0006522744881716197,
+          0.9999997872689734,
+          -0.5868419666448529,
+          0.6289840645214326
+        ],
+        "notes": "Complete consecutive native marks, sampled eightfold with bilinear grayscale interpolation for subpixel contour fitting. The original scan remains authoritative; sampling adds no detail. Apply one rigid rotation from the fitted whole-run baseline. No filled gaps or independent-axis stretching."
+      },
+      "source_index": 59,
+      "native_box": [
+        24,
+        24,
+        408,
+        120
+      ],
+      "advance_width": 1928,
+      "original_bounds": [
+        91.41519510388414,
+        852.16942024493,
+        1837.130876605674,
+        958
+      ],
+      "revised_bounds": [
+        91,
+        861,
+        1837,
+        949
+      ],
+      "observation": "Compare No. 237 on page 17* in the 1876 Handy Book for the repeating dashes. Keep the observed gap and match the lengths in the strip.",
+      "tracing_reference": "reference/balanced-leader-sampling-8.png",
+      "tracing_sha256": "5991483aa490eb89e356cb763b3a12892afab57c0ef5c33fa77a31a4e2de462f",
+      "source_label": "assortment-dotted-1-right",
+      "comparison": {
+        "edition": 1876,
+        "archive_leaf": 21,
+        "pdf_page": null,
+        "printed_page": 17,
+        "native_box": [
+          1940,
+          1373,
+          2382,
+          1385
+        ],
+        "rotation": 0,
+        "printed_folio": "17*",
+        "source_index": 84,
+        "source_label": "Brass Rule No. 237"
+      },
+      "measurements": {
+        "mark_bounds": [
+          [
+            3.4570693969726562e-06,
+            6.734013557434082,
+            368.5111083984375,
+            104.90994262695312
+          ],
+          [
+            688.435302734375,
+            0.0,
+            1058.5848388671875,
+            105.83058166503906
+          ],
+          [
+            1390.5848388671875,
+            2.6862916946411133,
+            1745.7156982421875,
+            98.0
+          ]
+        ],
+        "dimensions": [
+          [
+            364.5995,
+            88.293
+          ],
+          [
+            336.1968,
+            59.8903
+          ],
+          [
+            396.1494,
+            119.8428
+          ]
+        ],
+        "shape": "bar",
+        "radius_fraction": 0.14,
+        "centre_pitch": 690.5592573426982,
+        "earlier_ink_areas": [
+          96181.25,
+          60223.7103,
+          141702.0814
+        ],
+        "comparison_number": 237,
+        "comparison_bands": null,
+        "transform": [
+          0.9999986876000481,
+          0,
+          0,
+          -0.9999986876000481,
+          91.41637080931446,
+          957.9999291247767
+        ]
+      }
+    },
+    {
+      "id": "gpo-1904-close-hyphen-leader",
+      "codepoint": "E23F",
+      "glyph": "uniE23F",
+      "previous_primary": {
+        "source_index": 59,
+        "printed_page": 16,
+        "pdf_page": 32
+      },
+      "previous_recipe": {
+        "file": "reference/close-leader-sampling-8.png",
+        "box": [
+          24,
+          24,
+          408,
+          120
+        ],
+        "threshold": 205,
+        "frame_threshold": 235,
+        "paper_normalization_radius": 0,
+        "blur": 0,
+        "component_min_area": 128,
+        "fill_holes": 0,
+        "tolerance": 0.15,
+        "alphamax": 1.334,
+        "height": 1800,
+        "max_ink_dimension": 1800,
+        "center_vertical": true,
+        "y_min": 0,
+        "bearings": [
+          64,
+          64
+        ],
+        "multitone": {
+          "thresholds": {
+            "primary": 185,
+            "secondary": 205,
+            "tertiary": 235
+          },
+          "round_inputs": false
+        },
+        "post_trace_transform": [
+          0.9999965263328912,
+          0.002635777333413557,
+          -0.002635777333413557,
+          0.9999965263328912,
+          2.3755482151651335,
+          -2.5377630490127103
+        ],
+        "notes": "Complete consecutive native marks, sampled eightfold with bilinear grayscale interpolation for subpixel contour fitting. The original scan remains authoritative; sampling adds no detail. Apply one rigid rotation from the fitted whole-run baseline. No filled gaps or independent-axis stretching."
+      },
+      "source_index": 59,
+      "native_box": [
+        24,
+        24,
+        408,
+        120
+      ],
+      "advance_width": 1928,
+      "original_bounds": [
+        99.90983005625053,
+        854.1134005455625,
+        1834,
+        943.2659863237109
+      ],
+      "revised_bounds": [
+        100,
+        859,
+        1834,
+        938
+      ],
+      "observation": "Compare No. 238 on page 17* in the 1876 Handy Book for the repeating dashes. Keep the observed gap and match the lengths in the strip.",
+      "tracing_reference": "reference/close-leader-sampling-8.png",
+      "tracing_sha256": "8114ce4d928aebb1a57daced7c3234080a4777383b4d86d03a1c1d9954bdabe4",
+      "source_label": "comparison-right-1-face",
+      "comparison": {
+        "edition": 1876,
+        "archive_leaf": 21,
+        "pdf_page": null,
+        "printed_page": 17,
+        "native_box": [
+          1940,
+          1434,
+          2382,
+          1451
+        ],
+        "rotation": 0,
+        "printed_folio": "17*",
+        "source_index": 84,
+        "source_label": "Brass Rule No. 238"
+      },
+      "measurements": {
+        "mark_bounds": [
+          [
+            1.6689300537109375e-06,
+            1.9281558990478516,
+            464.5314025878906,
+            89.152587890625
+          ],
+          [
+            628.0901489257812,
+            0.005861610174179077,
+            1088.1263427734375,
+            87.52376556396484
+          ],
+          [
+            1278.0902099609375,
+            4.887580871582031e-06,
+            1734.0902099609375,
+            82.92284393310547
+          ]
+        ],
+        "dimensions": [
+          [
+            460.1903,
+            79.5199
+          ],
+          [
+            444.4069,
+            63.7364
+          ],
+          [
+            490.3786,
+            109.7082
+          ]
+        ],
+        "shape": "bar",
+        "radius_fraction": 0.14,
+        "centre_pitch": 636.9504858441053,
+        "earlier_ink_areas": [
+          109463.7035,
+          84769.693,
+          160788.1422
+        ],
+        "comparison_number": 238,
+        "comparison_bands": null,
+        "transform": [
+          0.9999993656176867,
+          0,
+          0,
+          -0.9999993656176867,
+          99.91040183428117,
+          943.2659571941892
+        ]
+      }
+    },
+    {
+      "id": "gpo-1904-spaced-hyphen-leader",
+      "codepoint": "E240",
+      "glyph": "uniE240",
+      "previous_primary": {
+        "source_index": 59,
+        "printed_page": 16,
+        "pdf_page": 32
+      },
+      "previous_recipe": {
+        "file": "reference/spaced-leader-sampling-8.png",
+        "box": [
+          24,
+          24,
+          712,
+          120
+        ],
+        "threshold": 205,
+        "frame_threshold": 235,
+        "paper_normalization_radius": 0,
+        "blur": 0,
+        "component_min_area": 128,
+        "fill_holes": 0,
+        "tolerance": 0.15,
+        "alphamax": 1.334,
+        "height": 1800,
+        "max_ink_dimension": 1800,
+        "center_vertical": true,
+        "y_min": 0,
+        "bearings": [
+          64,
+          64
+        ],
+        "multitone": {
+          "thresholds": {
+            "primary": 185,
+            "secondary": 205,
+            "tertiary": 235
+          },
+          "round_inputs": false
+        },
+        "post_trace_transform": [
+          0.9999976342702994,
+          0.0021751905214330114,
+          -0.0021751905214330114,
+          0.9999976342702994,
+          1.9599520327210374,
+          -2.094754505930837
+        ],
+        "notes": "Complete consecutive native marks, sampled eightfold with bilinear grayscale interpolation for subpixel contour fitting. The original scan remains authoritative; sampling adds no detail. Apply one rigid rotation from the fitted whole-run baseline. No filled gaps or independent-axis stretching."
+      },
+      "source_index": 59,
+      "native_box": [
+        24,
+        24,
+        712,
+        120
+      ],
+      "advance_width": 1928,
+      "original_bounds": [
+        72.5,
+        855.5266522679193,
+        1858.0473750965557,
+        935.6875
+      ],
+      "revised_bounds": [
+        73,
+        861,
+        1858,
+        930
+      ],
+      "observation": "Compare No. 236 on page 17* in the 1876 Handy Book for the repeating dashes. Keep the observed gap and match the lengths in the strip.",
+      "tracing_reference": "reference/spaced-leader-sampling-8.png",
+      "tracing_sha256": "27f2db39861a9a5098c1e18be64a46ccf61a079c2a4d58ce216b11dd702669a7",
+      "source_label": "comparison-right-7-face",
+      "comparison": {
+        "edition": 1876,
+        "archive_leaf": 21,
+        "pdf_page": null,
+        "printed_page": 17,
+        "native_box": [
+          1940,
+          1307,
+          2382,
+          1319
+        ],
+        "rotation": 0,
+        "printed_folio": "17*",
+        "source_index": 84,
+        "source_label": "Brass Rule No. 236"
+      },
+      "measurements": {
+        "mark_bounds": [
+          [
+            0.0,
+            2.6875,
+            336.1875,
+            80.16085052490234
+          ],
+          [
+            748.45263671875,
+            0.0,
+            1082.0,
+            77.01959228515625
+          ],
+          [
+            1446.7740478515625,
+            2.3390307426452637,
+            1785.54736328125,
+            79.10453033447266
+          ]
+        ],
+        "dimensions": [
+          [
+            336.1708,
+            69.1307
+          ],
+          [
+            324.9349,
+            57.8948
+          ],
+          [
+            355.4813,
+            88.4412
+          ]
+        ],
+        "shape": "bar",
+        "radius_fraction": 0.14,
+        "centre_pitch": 724.688991096455,
+        "earlier_ink_areas": [
+          69477.9,
+          56266.9532,
+          93922.8277
+        ],
+        "comparison_number": 236,
+        "comparison_bands": null,
+        "transform": [
+          0.9999992131200486,
+          0,
+          0,
+          -0.9999992131200486,
+          72.50068440542952,
+          935.6874677121623
+        ]
+      }
+    },
+    {
+      "id": "gpo-1904-wide-fine-parallel-rule",
+      "codepoint": "E250",
+      "glyph": "uniE250",
+      "previous_primary": {
+        "source_index": 63,
+        "printed_page": 66,
+        "pdf_page": 137
+      },
+      "previous_recipe": {
+        "file": "reference/document-pair-18-sampling-4.png",
+        "box": [
+          12,
+          12,
+          512,
+          148
+        ],
+        "height": 1800,
+        "max_ink_dimension": 1800,
+        "center_vertical": true,
+        "y_min": 0,
+        "bearings": [
+          64,
+          64
+        ],
+        "advance_width": 1928,
+        "threshold": 205,
+        "frame_threshold": 235,
+        "paper_normalization_radius": 48,
+        "blur": 0,
+        "component_min_area": 16,
+        "fill_holes": 0,
+        "tolerance": 0.15,
+        "alphamax": 1.334,
+        "post_trace_transform": [
+          0.9999995960317836,
+          0.0008988527519366163,
+          -0.0008988527519366163,
+          0.9999995960317836,
+          0.8093569021035496,
+          -0.8661304814720552
+        ],
+        "multitone": {
+          "thresholds": {
+            "primary": 180,
+            "secondary": 205,
+            "tertiary": 235
+          },
+          "round_inputs": false
+        },
+        "notes": "Observed interior continuous-rule segment from Document Division No.18, printed66/archive137. The complete pair profile is preserved; crop boundaries are not claimed as isolated historical terminals. Fourfold bilinear native-context sampling, paper radius48sample pixels, threshold205 and disjoint tones180/205/235. One rigid rotation 0.051500476 degrees from both full-run centroid fits. Uniform scaling retains stroke widths and gap proportions; native edge irregularity remains."
+      },
+      "source_index": 63,
+      "native_box": [
+        12,
+        12,
+        512,
+        148
+      ],
+      "advance_width": 1928,
+      "original_bounds": [
+        66,
+        767.6515307716504,
+        1864.1955636935386,
+        1031
+      ],
+      "revised_bounds": [
+        66,
+        768,
+        1864,
+        1031
+      ],
+      "observation": "Compare No. 137 on page 17* in the 1876 Handy Book for the two parallel faces. Fit each to its mean weight and straighten both on a common axis.",
+      "tracing_reference": "reference/document-pair-18-sampling-4.png",
+      "tracing_sha256": "b462aa7e76b55f16f44a792201427f36d5fa983a5683d440fc9e079bea738475",
+      "source_label": "18",
+      "comparison": {
+        "edition": 1876,
+        "archive_leaf": 21,
+        "pdf_page": null,
+        "printed_page": 17,
+        "native_box": [
+          825,
+          874,
+          1268,
+          903
+        ],
+        "rotation": 0,
+        "printed_folio": "17*",
+        "source_index": 84,
+        "source_label": "Brass Rule No. 137"
+      },
+      "measurements": {
+        "average_heights": [
+          [
+            34.6398,
+            34.6398
+          ],
+          [
+            20.5174,
+            20.5174
+          ],
+          [
+            59.3781,
+            59.3781
+          ]
+        ],
+        "fitted_heights": [
+          [
+            35,
+            35
+          ],
+          [
+            21,
+            21
+          ],
+          [
+            59,
+            59
+          ]
+        ],
+        "upper_edges": [
+          [
+            0,
+            228.3484692283496
+          ],
+          [
+            7,
+            235.3484692283496
+          ],
+          [
+            -12,
+            216.3484692283496
+          ]
+        ],
+        "earlier_ink_areas": [
+          124578.1,
+          73788.7365,
+          213546.9567
+        ],
+        "comparison_number": 137,
+        "comparison_bands": [
+          [
+            878,
+            880
+          ],
+          [
+            897,
+            899
+          ]
+        ],
+        "transform": [
+          0.9999999582444532,
+          0,
+          0,
+          -0.9999999582444532,
+          66.00004106877611,
+          1031.0
+        ]
+      }
+    },
+    {
+      "id": "gpo-1904-light-unequal-double-rule",
+      "codepoint": "E251",
+      "glyph": "uniE251",
+      "previous_primary": {
+        "source_index": 63,
+        "printed_page": 66,
+        "pdf_page": 137
+      },
+      "previous_recipe": {
+        "file": "reference/document-pair-19-sampling-4.png",
+        "box": [
+          12,
+          12,
+          508,
+          148
+        ],
+        "height": 1800,
+        "max_ink_dimension": 1800,
+        "center_vertical": true,
+        "y_min": 0,
+        "bearings": [
+          64,
+          64
+        ],
+        "advance_width": 1928,
+        "threshold": 205,
+        "frame_threshold": 235,
+        "paper_normalization_radius": 48,
+        "blur": 0,
+        "component_min_area": 16,
+        "fill_holes": 0,
+        "tolerance": 0.15,
+        "alphamax": 1.334,
+        "post_trace_transform": [
+          0.9999995554947615,
+          0.0009428734164862227,
+          -0.0009428734164862227,
+          0.9999995554947615,
+          0.8490145778874754,
+          -0.908529918778072
+        ],
+        "multitone": {
+          "thresholds": {
+            "primary": 180,
+            "secondary": 205,
+            "tertiary": 235
+          },
+          "round_inputs": false
+        },
+        "notes": "Observed interior continuous-rule segment from Document Division No.19, printed66/archive137. The complete pair profile is preserved; crop boundaries are not claimed as isolated historical terminals. Fourfold bilinear native-context sampling, paper radius48sample pixels, threshold205 and disjoint tones180/205/235. One rigid rotation 0.054022675 degrees from both full-run centroid fits. Uniform scaling retains stroke widths and gap proportions; native edge irregularity remains."
+      },
+      "source_index": 63,
+      "native_box": [
+        12,
+        12,
+        508,
+        148
+      ],
+      "advance_width": 1928,
+      "original_bounds": [
+        64,
+        767,
+        1864,
+        1037.3923048454133
+      ],
+      "revised_bounds": [
+        64,
+        767,
+        1864,
+        1037
+      ],
+      "observation": "Compare No. 148 on page 17* in the 1876 Handy Book for the two parallel faces. Fit each to its mean weight and straighten both on a common axis. Turn the Philadelphia example half a turn for comparison.",
+      "tracing_reference": "reference/document-pair-19-sampling-4.png",
+      "tracing_sha256": "c7e90526d1a0a2d97a9d2878a4040add29b0d197c8454a9d211a820a9f1c9ed0",
+      "source_label": "19",
+      "comparison": {
+        "edition": 1876,
+        "archive_leaf": 21,
+        "pdf_page": null,
+        "printed_page": 17,
+        "native_box": [
+          825,
+          1545,
+          1268,
+          1571
+        ],
+        "rotation": 0,
+        "printed_folio": "17*",
+        "source_index": 84,
+        "source_label": "Brass Rule No. 148"
+      },
+      "measurements": {
+        "average_heights": [
+          [
+            48.6634,
+            30.5505
+          ],
+          [
+            34.5019,
+            14.8386
+          ],
+          [
+            72.6478,
+            54.6567
+          ]
+        ],
+        "fitted_heights": [
+          [
+            49,
+            31
+          ],
+          [
+            35,
+            15
+          ],
+          [
+            73,
+            55
+          ]
+        ],
+        "upper_edges": [
+          [
+            0,
+            239.39230484541326
+          ],
+          [
+            7,
+            247.39230484541326
+          ],
+          [
+            -12,
+            227.39230484541326
+          ]
+        ],
+        "earlier_ink_areas": [
+          142585.0122,
+          88812.9734,
+          229148.1485
+        ],
+        "comparison_number": 148,
+        "comparison_bands": [
+          [
+            1549,
+            1551
+          ],
+          [
+            1563,
+            1567
+          ]
+        ],
+        "transform": [
+          1.0,
+          0,
+          0,
+          -1.0,
+          64.0,
+          1037.3923041561052
+        ]
+      }
+    },
+    {
+      "id": "gpo-1904-heavy-double-rule-narrow-gap",
+      "codepoint": "E252",
+      "glyph": "uniE252",
+      "previous_primary": {
+        "source_index": 63,
+        "printed_page": 66,
+        "pdf_page": 137
+      },
+      "previous_recipe": {
+        "file": "reference/document-pair-22-sampling-4.png",
+        "box": [
+          12,
+          12,
+          828,
+          188
+        ],
+        "height": 1800,
+        "max_ink_dimension": 1800,
+        "center_vertical": true,
+        "y_min": 0,
+        "bearings": [
+          64,
+          64
+        ],
+        "advance_width": 1928,
+        "threshold": 205,
+        "frame_threshold": 235,
+        "paper_normalization_radius": 48,
+        "blur": 0,
+        "component_min_area": 16,
+        "fill_holes": 0,
+        "tolerance": 0.15,
+        "alphamax": 1.334,
+        "post_trace_transform": [
+          0.999999700017782,
+          -0.000774573654306546,
+          0.000774573654306546,
+          0.999999700017782,
+          -0.6968271060178227,
+          0.7469589867476998
+        ],
+        "multitone": {
+          "thresholds": {
+            "primary": 180,
+            "secondary": 205,
+            "tertiary": 235
+          },
+          "round_inputs": false
+        },
+        "notes": "Observed interior continuous-rule segment from Document Division No.22, printed66/archive137. The complete pair profile is preserved; crop boundaries are not claimed as isolated historical terminals. Fourfold bilinear native-context sampling, paper radius48sample pixels, threshold205 and disjoint tones180/205/235. One rigid rotation -0.044379806 degrees from both full-run centroid fits. Uniform scaling retains stroke widths and gap proportions; native edge irregularity remains."
+      },
+      "source_index": 63,
+      "native_box": [
+        12,
+        12,
+        828,
+        188
+      ],
+      "advance_width": 1928,
+      "original_bounds": [
+        64,
+        766,
+        1864,
+        1037.138438763306
+      ],
+      "revised_bounds": [
+        64,
+        766,
+        1864,
+        1037
+      ],
+      "observation": "Compare No. 159 on page 17* in the 1876 Handy Book for the two parallel faces. Fit each to its mean weight and straighten both on a common axis. Turn the Philadelphia example half a turn for comparison.",
+      "tracing_reference": "reference/document-pair-22-sampling-4.png",
+      "tracing_sha256": "38602b607b4266fd1ac716f641e62de252bc9fb3176716ca344332c56d930750",
+      "source_label": "22",
+      "comparison": {
+        "edition": 1876,
+        "archive_leaf": 21,
+        "pdf_page": null,
+        "printed_page": 17,
+        "native_box": [
+          825,
+          2228,
+          1268,
+          2251
+        ],
+        "rotation": 0,
+        "printed_folio": "17*",
+        "source_index": 84,
+        "source_label": "Brass Rule No. 159"
+      },
+      "measurements": {
+        "average_heights": [
+          [
+            55.2293,
+            21.2054
+          ],
+          [
+            48.2873,
+            11.6369
+          ],
+          [
+            70.3165,
+            34.9164
+          ]
+        ],
+        "fitted_heights": [
+          [
+            55,
+            21
+          ],
+          [
+            48,
+            12
+          ],
+          [
+            70,
+            35
+          ]
+        ],
+        "upper_edges": [
+          [
+            0,
+            250.1384387633061
+          ],
+          [
+            4,
+            254.1384387633061
+          ],
+          [
+            -8,
+            243.1384387633061
+          ]
+        ],
+        "earlier_ink_areas": [
+          137582.5005,
+          107863.5624,
+          189419.1783
+        ],
+        "comparison_number": 159,
+        "comparison_bands": [
+          [
+            2232,
+            2234
+          ],
+          [
+            2242,
+            2246
+          ]
+        ],
+        "transform": [
+          1.0,
+          0,
+          0,
+          -1.0,
+          64.0,
+          1037.1384332488406
+        ]
+      }
+    },
+    {
+      "id": "gpo-1904-heavy-double-rule-medium-gap",
+      "codepoint": "E253",
+      "glyph": "uniE253",
+      "previous_primary": {
+        "source_index": 63,
+        "printed_page": 66,
+        "pdf_page": 137
+      },
+      "previous_recipe": {
+        "file": "reference/document-pair-23-sampling-4.png",
+        "box": [
+          12,
+          12,
+          972,
+          212
+        ],
+        "height": 1800,
+        "max_ink_dimension": 1800,
+        "center_vertical": true,
+        "y_min": 0,
+        "bearings": [
+          64,
+          64
+        ],
+        "advance_width": 1928,
+        "threshold": 205,
+        "frame_threshold": 235,
+        "paper_normalization_radius": 48,
+        "blur": 0,
+        "component_min_area": 16,
+        "fill_holes": 0,
+        "tolerance": 0.15,
+        "alphamax": 1.334,
+        "post_trace_transform": [
+          0.9999990188713125,
+          -0.0014008056297745899,
+          0.0014008056297745899,
+          0.9999990188713125,
+          -1.2597792587423506,
+          1.351259642921491
+        ],
+        "multitone": {
+          "thresholds": {
+            "primary": 180,
+            "secondary": 205,
+            "tertiary": 235
+          },
+          "round_inputs": false
+        },
+        "notes": "Observed interior continuous-rule segment from Document Division No.23, printed66/archive137. The complete pair profile is preserved; crop boundaries are not claimed as isolated historical terminals. Fourfold bilinear native-context sampling, paper radius48sample pixels, threshold205 and disjoint tones180/205/235. One rigid rotation -0.080260277 degrees from both full-run centroid fits. Uniform scaling retains stroke widths and gap proportions; native edge irregularity remains."
+      },
+      "source_index": 63,
+      "native_box": [
+        12,
+        12,
+        972,
+        212
+      ],
+      "advance_width": 1928,
+      "original_bounds": [
+        64,
+        768.6061230866019,
+        1864,
+        1033.75
+      ],
+      "revised_bounds": [
+        64,
+        769,
+        1864,
+        1034
+      ],
+      "observation": "Compare No. 150 on page 17* in the 1876 Handy Book for the two parallel faces. Fit each to its mean weight and straighten both on a common axis. Turn the Philadelphia example half a turn for comparison.",
+      "tracing_reference": "reference/document-pair-23-sampling-4.png",
+      "tracing_sha256": "d9168890e4dbda94f95a0931bf4d7322cf20f0aecc8a319820a36bba436d37b4",
+      "source_label": "23",
+      "comparison": {
+        "edition": 1876,
+        "archive_leaf": 21,
+        "pdf_page": null,
+        "printed_page": 17,
+        "native_box": [
+          825,
+          1623,
+          1268,
+          1654
+        ],
+        "rotation": 0,
+        "printed_folio": "17*",
+        "source_index": 84,
+        "source_label": "Brass Rule No. 150"
+      },
+      "measurements": {
+        "average_heights": [
+          [
+            46.8254,
+            18.2255
+          ],
+          [
+            39.6861,
+            11.0058
+          ],
+          [
+            61.0472,
+            30.8652
+          ]
+        ],
+        "fitted_heights": [
+          [
+            47,
+            18
+          ],
+          [
+            40,
+            11
+          ],
+          [
+            61,
+            31
+          ]
+        ],
+        "upper_edges": [
+          [
+            0,
+            247.14387691339812
+          ],
+          [
+            4,
+            251.14387691339812
+          ],
+          [
+            -7,
+            241.14387691339812
+          ]
+        ],
+        "earlier_ink_areas": [
+          117091.5,
+          91245.4921,
+          165442.3356
+        ],
+        "comparison_number": 150,
+        "comparison_bands": [
+          [
+            1627,
+            1630
+          ],
+          [
+            1645,
+            1649
+          ]
+        ],
+        "transform": [
+          0.9999999492069712,
+          0,
+          0,
+          -0.9999999492069712,
+          64.00004571372585,
+          1033.75
+        ]
+      }
+    }
+  ]
+}

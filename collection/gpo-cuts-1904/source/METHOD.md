@@ -407,18 +407,12 @@ and narrow acute angle use complete native jobroom impressions. Weak joins and
 broken arcs elsewhere remain source gaps; they are not reconstructed. Plain
 minus lengths and small-dot ink spread do not create duplicate identities.
 
-The two-point waved rule on printed page 16 is retained as three consecutive
-complete periods. The original JP2 and full grayscale PNG are preserved. Its
-fine stroke spans about two native pixels; `prepare_wave_sampling.py` creates an
-explicitly labelled eightfold bilinear working crop for subpixel fitting. This
-interpolation adds no source detail. Threshold 225 retains the connected stroke;
-215, 225 and 235 define the disjoint tone regions. The smooth Potrace corner
-threshold of 1.334 avoids introducing sharp corners at native pixel steps.
-A rigid rotation of +0.1613215 degrees corrects the measured whole-strip drift.
-No sinusoid, mirrored period, stretched axis or filled gap replaces the printing.
-The observed variation and unequal terminal sections remain visible; this strip
-is not a perfected seamless tile. `waved-rule-review.json` records the exact
-native crop, derivation, measurements and comparisons to existing wave designs.
+The Office wave has three periods on printed page 16. The native
+JP2 and grayscale PNG remain available. The eightfold bilinear crop
+from `prepare_wave_sampling.py` supports fractional edge measurements.
+See `waved-rule-review.json` for the observed pitch, native box and
+original threshold study. The fitted line follows the three cycles
+together, as described in the 1876 comparison below.
 
 Four unequal double-rule faces preserve the observed line-weight and gap
 proportions of the labelled four-, six-, ten- and twelve-point specimens.
@@ -427,9 +421,9 @@ the six- and ten-point drawings use 1904 printed page 16. Full native scans
 and both later matching impressions remain in the source inventory.
 The mixed-rule-review.json record gives the source choice and rigid rotation.
 A 48-pixel local paper normalization supports the earlier unevenly lit page.
-The complete strips retain uniform scale and source edge variation. The small
-break in the twelve-point lower hairline and its slight bow are preserved;
-no invented rectangles or filled gaps replace the historical impression.
+The fitted profiles keep the mean weights of both strokes. The lower
+hairline in the twelve-point specimen runs through a light patch
+near column 836 of the 1897 scan.
 At small display sizes these long, fine strips lose their separate lines;
 the recommended minimum is 512 pixels for the four- and twelve-point strips
 and 256 pixels for the six- and ten-point strips. Printed point sizes describe
@@ -440,18 +434,10 @@ relationships. The specimens show many arbitrary stock lengths and metal body
 sizes; these remain individual witnesses of the same repeated constructions.
 The leader-review.json record accounts for 33 impressions from the 1897, 1900
 and 1904 GPO books, with native width, pitch and baseline measurements.
-Four consecutive dots and three consecutive hyphens per pattern retain the
-native mark variation. The original 1904 page supplies the clearest selected
-runs. The wider-spaced strip uses three cleaner later marks from the twelve-point
-specimen, avoiding an uneven ink shoulder in an earlier trial run.
-Eightfold bilinear grayscale sampling supports subpixel fitting without adding
-scan detail. The prepare_leader_sampling.py script reproduces every derived
-crop. The tracing recipes retain exact thresholds and one rigid rotation from
-the complete run's measured baseline. No copied marks, synthetic circles or
-rectangles, independent-axis stretching or filled gaps replace the source.
-The 64-pixel minimum preserves useful mark separation. Repeated layout still
-needs the observed native phase; the stripped glyph bearings do not themselves
-encode a seamless tiling interval.
+The selected runs show four consecutive dots or three hyphens.
+The script `prepare_leader_sampling.py` reproduces the study crops.
+Use the fitted marks at 64 pixels or larger for reliable separation.
+Set the repeat by the pitch in the comparison file.
 
 The half-blunt and single-rule corners retain the complete long-armed shapes
 printed under their respective brass-rule headings. Eleven existing Boston
@@ -518,7 +504,7 @@ native-detail comparisons distinguish these profiles from the existing pairs.
 The revived interior segments preserve the complete two-stroke construction.
 Their cropped ends are not presented as isolated historical terminals; full
 face/body context remains on the retained page. Fourfold bilinear sampling and
-one rigid rotation retain native proportions and edge variation. See
+one rigid rotation precede the final paired fit. See
 document-paired-rule-review.json for source boxes and comparison evidence.
 Document rule 24 is a further witness of the existing Job Room six-point
 profile, despite its eight-point body label. The clearer Job Room drawing
@@ -697,3 +683,49 @@ earlier rigid turns. They pair the lobes, close the pinholes and retain
 the measured differences in depth and stroke weight. Three tone layers
 represent the dark body, the edge within the silhouette and a light
 outer fringe. The fitted tone boundaries interpret the printed edge.
+
+## Brass rules and leaders compared with the Handy Book of 1876
+
+Straighten eight pairs of rules, recover the faint lower hairline on the broad band, and level the wave and four sets of leaders. MacKellar, Smiths & Jordan printed parallel strokes and regularly spaced dots, dashes and waves on page 17* of the 1876 Handy Book. These samples help identify the construction. Each drawing keeps the proportions of its own Government Printing Office example.
+
+The catalogue identifies the Government Printing Office impressions.
+Use the original recipes in `mackellar-1876-comparisons.json` to study
+the observed ink and the paths in `glyphs/` for the fitted drawings.
+The companion page is the Library of Congress copy, archive n21.
+The numbers on that page describe stock in Philadelphia. They do
+not identify a common piece of metal. The unequal pairs show the
+heavier stroke below in Philadelphia and above in the Office examples.
+
+Each record gives the old area of the single ink, dark centre and
+complete outside profile in square font units. Apply the listed
+transform after fitting, then round the coordinates. The three tones
+show the centre, the rest of the printed shape and a light outer edge.
+They interpret ink density. The previous page boxes and the comparison
+boxes both start at the upper left, before any rotation. A sampling
+file has its own box. Its review file identifies the original pixels.
+
+For each pair divide the old area of each stroke by the full width.
+Average the two equal hairlines of Document No. 18. Round the three
+widths for each stroke to whole units and keep at least one unit
+between successive weights. The recorded heights and upper edges
+are in the order single ink, centre, complete profile. Keep both ends
+square. The faint stretch on page 80 of the 1897 book is measured
+across the lower hairline. Even at its weakest, the minimum grey
+value in each column falls below the surrounding paper. Continue
+the line through those columns at its mean thickness.
+
+For the leaders take the mean of the printed widths and divide the
+remaining span equally between the centres. Match the ink area with
+four small ovals or three straight bars. The slight rounding at each
+end is an interpretation of the printed corners. Offset width and
+height equally for the lighter and darker boundaries until the areas
+agree with their respective studies.
+
+For the wave take the mean vertical position of the pixels darker
+than 225 in each column of the eightfold study. Subtract the measured
+slope and the mean height. Fit a periodic cubic spline by least
+squares with eight knots equally spaced over one of the three cycles.
+The recorded vertical widths at these knots follow the local slope
+to keep an even pen weight, scaled for the area of the complete strip.
+Use the area ratios for the two other widths. The original sidebearings
+are still present. To repeat an edge, align the ink ends directly.

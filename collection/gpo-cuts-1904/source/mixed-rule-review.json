@@ -26,7 +26,6 @@
         1863.0,
         907.84375
       ],
-      "quality_todo": "Compare later matching witnesses for finer and more even native hairlines; preserve observed line-width variation.",
       "source_index": 60,
       "original_file": "reference/gpo-job-1897-leaf-167.jp2",
       "original_sha256": "581d1df2f7bd4b2e67333971d51e8d7a1c3156dea3e9339e713ec230389ea90e",
@@ -73,7 +72,8 @@
       },
       "identity_reason": "Different line-weight and gap proportions from the existing Baltimore pairs; neither arbitrary stock length nor the printed body size alone defines this design. The four-point pair has a narrower gap relative to its heavier line than the six- and ten-point pairs. The six- and ten-point faces retain different gap-to-stroke proportions. The twelve-point form combines a broad solid band and a much finer lower rule with a wider relative gap than the closest Baltimore heavy/fine examples.",
       "recommended_min_px": 512,
-      "quality_selection": "The 1897 impression has a complete fine lower stroke; the corresponding 1904 impression has larger weak-ink breaks."
+      "quality_selection": "The 1897 impression has a complete fine lower stroke; the corresponding 1904 impression has larger weak-ink breaks.",
+      "earlier_quality_note": "Compare later matching witnesses for finer and more even native hairlines; preserve observed line-width variation."
     },
     {
       "id": "gpo-1904-double-rule-6point",
@@ -99,7 +99,6 @@
         1864.1562503201067,
         934.421875
       ],
-      "quality_todo": "Compare later matching witnesses for finer and more even native hairlines; preserve observed line-width variation.",
       "source_index": 59,
       "original_file": "reference/leaf-32.jp2",
       "original_sha256": "8d09e0173d201e14881633b83af6c9f3be515c794a4f4bdba395a0430f8f5a2f",
@@ -146,7 +145,8 @@
       },
       "identity_reason": "Different line-weight and gap proportions from the existing Baltimore pairs; neither arbitrary stock length nor the printed body size alone defines this design. The four-point pair has a narrower gap relative to its heavier line than the six- and ten-point pairs. The six- and ten-point faces retain different gap-to-stroke proportions. The twelve-point form combines a broad solid band and a much finer lower rule with a wider relative gap than the closest Baltimore heavy/fine examples.",
       "recommended_min_px": 256,
-      "quality_selection": "The complete 1904 pair retains both source strokes. No clearer exact counterpart was established in the compared 1897, Census 1900, document 1904, Boston or Baltimore specimens."
+      "quality_selection": "The complete 1904 pair retains both source strokes. No clearer exact counterpart was established in the compared 1897, Census 1900, document 1904, Boston or Baltimore specimens.",
+      "earlier_quality_note": "Compare later matching witnesses for finer and more even native hairlines; preserve observed line-width variation."
     },
     {
       "id": "gpo-1904-double-rule-10point",
@@ -172,7 +172,6 @@
         1863.828125,
         945.390625
       ],
-      "quality_todo": "Compare later matching witnesses for finer and more even native hairlines; preserve observed line-width variation.",
       "source_index": 59,
       "original_file": "reference/leaf-32.jp2",
       "original_sha256": "8d09e0173d201e14881633b83af6c9f3be515c794a4f4bdba395a0430f8f5a2f",
@@ -219,7 +218,8 @@
       },
       "identity_reason": "Different line-weight and gap proportions from the existing Baltimore pairs; neither arbitrary stock length nor the printed body size alone defines this design. The four-point pair has a narrower gap relative to its heavier line than the six- and ten-point pairs. The six- and ten-point faces retain different gap-to-stroke proportions. The twelve-point form combines a broad solid band and a much finer lower rule with a wider relative gap than the closest Baltimore heavy/fine examples.",
       "recommended_min_px": 256,
-      "quality_selection": "The complete 1904 pair retains both source strokes. No clearer exact counterpart was established in the compared 1897, Census 1900, document 1904, Boston or Baltimore specimens."
+      "quality_selection": "The complete 1904 pair retains both source strokes. No clearer exact counterpart was established in the compared 1897, Census 1900, document 1904, Boston or Baltimore specimens.",
+      "earlier_quality_note": "Compare later matching witnesses for finer and more even native hairlines; preserve observed line-width variation."
     },
     {
       "id": "gpo-1904-double-rule-12point",
@@ -245,7 +245,6 @@
         1864.0001840628681,
         926.640625
       ],
-      "quality_todo": "Seek an intact matching lower hairline at the small native break near source x833–836; preserve the source contour until then.",
       "source_index": 60,
       "original_file": "reference/gpo-job-1897-leaf-167.jp2",
       "original_sha256": "581d1df2f7bd4b2e67333971d51e8d7a1c3156dea3e9339e713ec230389ea90e",
@@ -292,9 +291,11 @@
       },
       "identity_reason": "Different line-weight and gap proportions from the existing Baltimore pairs; neither arbitrary stock length nor the printed body size alone defines this design. The four-point pair has a narrower gap relative to its heavier line than the six- and ten-point pairs. The six- and ten-point faces retain different gap-to-stroke proportions. The twelve-point form combines a broad solid band and a much finer lower rule with a wider relative gap than the closest Baltimore heavy/fine examples.",
       "recommended_min_px": 512,
-      "quality_selection": "The 1897 broad band has substantially fewer white printing defects. Its tiny lower-hairline break near native x833–836 and mild source bow remain visible."
+      "quality_selection": "The 1897 broad band has substantially fewer white printing defects. Its tiny lower-hairline break near native x833–836 and mild source bow remain visible.",
+      "earlier_quality_note": "Seek an intact matching lower hairline at the small native break near source x833–836; preserve the source contour until then."
     }
   ],
   "comparison_limits": "Document No24 is an additional corresponding profile of the Jobroom6-point design; Nos18/19/22/23 have distinct measured profiles. See document-paired-rule-review.json for native measurements and source choices.",
-  "proof": "specimens/mixed-rule-review.pdf"
+  "proof": "specimens/mixed-rule-review.pdf",
+  "use": "Original threshold study. Its measurements, proof and earlier quality observations precede the fitted drawings in mackellar-1876-comparisons.json."
 }

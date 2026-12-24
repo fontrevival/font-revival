@@ -701,9 +701,12 @@ class IconWorkflowTests(unittest.TestCase):
         page = revival.icon_detail(m, record, [])
         self.assertIn('Specimen PDF page 30 (printed p. xxiii)', page)
         self.assertNotIn('unnumbered leaf', page)
-        m['sources'][-1]['printed_folio'] = '<bad label>'
-        with self.assertRaisesRegex(ValueError, 'printed_folio'):
-            revival.icon_folio(m, icon)
+        m['sources'][-1]['printed_folio'] = '11*'
+        self.assertIn('printed p. 11*', revival.icon_detail(m, record, []))
+        for invalid in ('<bad label>', '', '*', '11**', '*11', 'x*'):
+            m['sources'][-1]['printed_folio'] = invalid
+            with self.assertRaisesRegex(ValueError, 'printed_folio'):
+                revival.icon_folio(m, icon)
 
     def test_proof_can_show_original_orientation_after_turning_to_measure(self):
         page = Image.new('L', (6, 6))

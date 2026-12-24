@@ -32,7 +32,6 @@
         1849.5113907650061,
         980.9258028492925
       ],
-      "quality_todo": "Seek a sharper matching historical impression during the remaining surveys. Retain native mark and spacing variation; no synthetic circles, rectangles, duplicated marks or forced seamless endpoints.",
       "source_index": 59,
       "archive_leaf": 32,
       "printed_page": 16,
@@ -88,7 +87,8 @@
         ],
         "notes": "Complete consecutive native marks, sampled eightfold with bilinear grayscale interpolation for subpixel contour fitting. The original scan remains authoritative; sampling adds no detail. Apply one rigid rotation from the fitted whole-run baseline. No filled gaps or independent-axis stretching."
       },
-      "recommended_min_px": 64
+      "recommended_min_px": 64,
+      "earlier_quality_note": "Seek a sharper matching historical impression during the remaining surveys. Retain native mark and spacing variation; no synthetic circles, rectangles, duplicated marks or forced seamless endpoints."
     },
     {
       "id": "gpo-1904-balanced-hyphen-rule",
@@ -118,7 +118,6 @@
         1837.129730565588,
         958.0054135012074
       ],
-      "quality_todo": "Seek a sharper matching historical impression during the remaining surveys. Retain native mark and spacing variation; no synthetic circles, rectangles, duplicated marks or forced seamless endpoints.",
       "source_index": 59,
       "archive_leaf": 32,
       "printed_page": 16,
@@ -174,7 +173,8 @@
         ],
         "notes": "Complete consecutive native marks, sampled eightfold with bilinear grayscale interpolation for subpixel contour fitting. The original scan remains authoritative; sampling adds no detail. Apply one rigid rotation from the fitted whole-run baseline. No filled gaps or independent-axis stretching."
       },
-      "recommended_min_px": 64
+      "recommended_min_px": 64,
+      "earlier_quality_note": "Seek a sharper matching historical impression during the remaining surveys. Retain native mark and spacing variation; no synthetic circles, rectangles, duplicated marks or forced seamless endpoints."
     },
     {
       "id": "gpo-1904-close-hyphen-leader",
@@ -204,7 +204,6 @@
         1833.9847256472008,
         943.1671035868194
       ],
-      "quality_todo": "Seek a sharper matching historical impression during the remaining surveys. Retain native mark and spacing variation; no synthetic circles, rectangles, duplicated marks or forced seamless endpoints.",
       "source_index": 59,
       "archive_leaf": 32,
       "printed_page": 16,
@@ -260,7 +259,8 @@
         ],
         "notes": "Complete consecutive native marks, sampled eightfold with bilinear grayscale interpolation for subpixel contour fitting. The original scan remains authoritative; sampling adds no detail. Apply one rigid rotation from the fitted whole-run baseline. No filled gaps or independent-axis stretching."
       },
-      "recommended_min_px": 64
+      "recommended_min_px": 64,
+      "earlier_quality_note": "Seek a sharper matching historical impression during the remaining surveys. Retain native mark and spacing variation; no synthetic circles, rectangles, duplicated marks or forced seamless endpoints."
     },
     {
       "id": "gpo-1904-spaced-hyphen-leader",
@@ -290,7 +290,6 @@
         1858.0660419419946,
         935.6353019726819
       ],
-      "quality_todo": "Seek a sharper matching historical impression during the remaining surveys. Retain native mark and spacing variation; no synthetic circles, rectangles, duplicated marks or forced seamless endpoints.",
       "source_index": 59,
       "archive_leaf": 32,
       "printed_page": 16,
@@ -346,7 +345,8 @@
         ],
         "notes": "Complete consecutive native marks, sampled eightfold with bilinear grayscale interpolation for subpixel contour fitting. The original scan remains authoritative; sampling adds no detail. Apply one rigid rotation from the fitted whole-run baseline. No filled gaps or independent-axis stretching."
       },
-      "recommended_min_px": 64
+      "recommended_min_px": 64,
+      "earlier_quality_note": "Seek a sharper matching historical impression during the remaining surveys. Retain native mark and spacing variation; no synthetic circles, rectangles, duplicated marks or forced seamless endpoints."
     }
   ],
   "witness_count": 33,
@@ -1634,5 +1634,6 @@
       "duplicate_of": "gpo-1904-close-hyphen-leader"
     }
   ],
-  "proof": "specimens/leader-review.pdf"
+  "proof": "specimens/leader-review.pdf",
+  "use": "Original threshold study. Its measurements, proof and earlier quality observations precede the fitted drawings in mackellar-1876-comparisons.json."
 }

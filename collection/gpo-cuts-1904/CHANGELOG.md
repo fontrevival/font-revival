@@ -1,5 +1,9 @@
 # Changes
 
+## 1.011
+
+- Straighten eight pairs of rules, recover the faint lower hairline on the broad band, and level the wave and four sets of leaders.
+
 ## 1.010
 
 - Repair the fine strokes of thirteen brass braces on page 17 and level each pair of lobes.
