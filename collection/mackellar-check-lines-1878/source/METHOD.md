@@ -30,3 +30,34 @@ rule edges whose endpoints are recorded for that word.
 An angle is positive when the line descends to the right on the
 page. Turn the drawing through its negative about the crop centre
 before applying the transform into font units with y upwards.
+
+## Graphotype signs
+
+Compare the figures and the Dr on page 52 with the numbered
+settings on page 728. In both Eleventh Books the smaller pound
+sign has a single high arch. On the larger sign the stroke makes a
+second turn inside the arch. The smaller one is No. 60 and the
+larger No. 62. No. 59 has two parallel strokes through the dollar
+sign. The speck below it in the 1885 copy is absent from the other
+impressions. No. 66 repeats the large Dr from page 33 of the 1876
+Handy Book. Its upper loop reaches down beside the letter.
+
+The finer impression on page 52 of the 1878 book supplies the
+curves. See `graphotype-comparisons.json` for measured crops and
+the transform into font units. The original threshold studies and
+catalogue positions refer to page 728. The drawings in `glyphs/`
+retain the advances and fit inside those frames.
+
+The bar measurements use pixel coordinates from the upper left
+of each crop. In a seven-row band about each centre, fit a line to
+samples darker than 196 on a locally stretched grey scale. Omit the
+central nine pixels on either side of the midpoint to exclude the
+stem. Positive angles slope down to the right. Rotate No. 62 around
+the crop centre by the negative mean angle before fitting. The two
+measurements of No. 60 straddle zero. Draw both sets of bars level.
+
+For the dollar sign and Dr, measure the bottoms of the figures 1,
+2, 3, 5, 6, 8 and 0. Each recorded interval ends just after its last
+column. The bottom is one row past the last sample darker than 211.
+Fit a straight line to the midpoints and bottom coordinates. Turn
+both drawings by the opposite angle about their crop centres.

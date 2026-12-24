@@ -2,7 +2,7 @@
   "schema_version": 1,
   "kind": "icons",
   "id": "mackellar-check-lines-1878",
-  "version": "1.001",
+  "version": "1.002",
   "name": "MacKellar Check Lines 1878",
   "style": "Regular",
   "year": 1878,
@@ -12,8 +12,8 @@
   "license": "MIT OR OFL-1.1",
   "copyright": "Copyright (c) 2026 Harold Lehmann",
   "description": "Individually engraved and numbered check line stock for nineteenth-century stationery.",
-  "observed": "The original MacKellar catalogue preserves complete individual showings of the included stock. The source inventory records the later impressions and order sizes identified in the existing library. The flourished initials of Excelsior Script appear in Nos. 74–76, 78, 80, 81, 83, 84 and 89.",
-  "reconstructed": "The clearest native outlines preserve the engraved detail. The inventory cross-references related dimensions, reflections and prior stock. The curves in the Excelsior lettering follow the 1878 impressions with faint crossings checked against the 1885 printing. Thin connections between surviving strokes are approximate.",
+  "observed": "The original MacKellar catalogue preserves complete individual showings of the included stock. The source inventory records the later impressions and order sizes identified in the existing library. The flourished initials of Excelsior Script appear in Nos. 74–76, 78, 80, 81, 83, 84 and 89. The Graphotype settings on page 52 show the designs of Check Lines Nos. 59, 60, 62 and 66. The Canon Dr also occurs on page 33 of the 1876 Handy Book.",
+  "reconstructed": "The clearest native outlines preserve the engraved detail. The inventory cross-references related dimensions, reflections and prior stock. The curves in the Excelsior lettering follow the 1878 impressions with faint crossings checked against the 1885 printing. Thin connections between surviving strokes are approximate. Fine strokes in four Graphotype signs follow the lighter impression on page 52 of the 1878 book, including the loop at the foot of Dr. The exact weight of faint segments is approximate.",
   "sources": [
     {
       "file": "reference/msj-1878-p728-n633.jp2",
@@ -42,6 +42,54 @@
       "url": "https://archive.org/details/cu31924032183760/page/n813/mode/1up",
       "rights_url": "https://archive.org/details/cu31924032183760",
       "rights": "United States original published in 1885, public domain."
+    },
+    {
+      "title": "Eleventh Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1878, archive n49, printed page 52",
+      "url": "https://archive.org/details/eleventhbookofsp00mack/page/n49/mode/1up",
+      "rights_url": "https://archive.org/details/eleventhbookofsp00mack",
+      "rights": "United States publication of 1878. Public domain by age.",
+      "archive_leaf": 49,
+      "printed_page": 52,
+      "archive_member": "eleventhbookofsp00mack_jp2/eleventhbookofsp00mack_0049.jp2",
+      "pdf_page": null,
+      "file": "reference/mackellar-1878-n0049.jp2",
+      "sha256": "9fc5d7d5040d1e93120ad96f8f057db58a0f423b46c4f9a909a8e9b62a22bed8",
+      "pixels": [
+        3158,
+        4247
+      ]
+    },
+    {
+      "title": "The Printers’ Handy Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1876, archive n35, printed page 33",
+      "url": "https://archive.org/details/printershandyboo00mack/page/n35/mode/1up",
+      "rights_url": "https://archive.org/details/printershandyboo00mack",
+      "rights": "United States publication of 1876. Public domain by age.",
+      "archive_leaf": 35,
+      "printed_page": 33,
+      "archive_member": "printershandyboo00mack_jp2/printershandyboo00mack_0035.jp2",
+      "pdf_page": null,
+      "file": "reference/mackellar-1876-n0035.jp2",
+      "sha256": "d218d5bba375fd320cc6862cebaa6b91fcd6903426e89cad6e9749acfdd5ff98",
+      "pixels": [
+        2696,
+        3686
+      ]
+    },
+    {
+      "title": "Eleventh Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1885, archive n55, printed page 52",
+      "url": "https://archive.org/details/cu31924032183760/page/n55/mode/1up",
+      "rights_url": "https://archive.org/details/cu31924032183760",
+      "rights": "United States publication of 1885. Public domain by age.",
+      "archive_leaf": 55,
+      "printed_page": 52,
+      "archive_member": "cu31924032183760_jp2/cu31924032183760_0055.jp2",
+      "pdf_page": null,
+      "file": "reference/mackellar-1885-n0055.jp2",
+      "sha256": "82b261961609b4f9fcddd69a8f7b10592e9f2fca056200cfcbd2130347669d48",
+      "pixels": [
+        2780,
+        3802
+      ]
     }
   ],
   "icons": [
@@ -155,7 +203,7 @@
     },
     {
       "id": "mackellar-1878-p728-check-line-66",
-      "name": "Dr. in script with a descending figure-eight capital",
+      "name": "Graphotype Dr with a high loop on the left",
       "specimen_number": "66",
       "codepoint": "E007",
       "glyph": "uniE007",
@@ -167,7 +215,11 @@
       "tags": [
         "letterpress",
         "engraving",
-        "check-line"
+        "check-line",
+        "Graphotype",
+        "debtor",
+        "script",
+        "abbreviation"
       ],
       "recommended_min_px": 86
     },
@@ -344,7 +396,7 @@
     },
     {
       "id": "mackellar-1878-p728-check-line-60",
-      "name": "Pound sign with a small ending curl and close horizontal rules",
+      "name": "Pound sign with a single high loop and two bars",
       "specimen_number": "60",
       "codepoint": "E011",
       "glyph": "uniE011",
@@ -356,13 +408,16 @@
       "tags": [
         "letterpress",
         "engraving",
-        "check-line"
+        "check-line",
+        "Graphotype",
+        "pound sterling",
+        "currency"
       ],
       "recommended_min_px": 86
     },
     {
       "id": "mackellar-1878-p728-check-line-62",
-      "name": "Pound sign with a broad loop and double horizontal rules",
+      "name": "Pound sign with a small loop inside the upper bowl",
       "specimen_number": "62",
       "codepoint": "E012",
       "glyph": "uniE012",
@@ -374,7 +429,10 @@
       "tags": [
         "letterpress",
         "engraving",
-        "check-line"
+        "check-line",
+        "Graphotype",
+        "pound sterling",
+        "currency"
       ],
       "recommended_min_px": 86
     },
@@ -497,7 +555,7 @@
     },
     {
       "id": "mackellar-1878-p728-check-line-59",
-      "name": "Narrow dollar sign with two strokes and a curled exit",
+      "name": "Dollar sign with two oblique strokes and round terminals",
       "specimen_number": "59",
       "codepoint": "E018",
       "glyph": "uniE018",
@@ -509,7 +567,10 @@
       "tags": [
         "letterpress",
         "engraving",
-        "check-line"
+        "check-line",
+        "Graphotype",
+        "dollar",
+        "currency"
       ],
       "recommended_min_px": 86
     },

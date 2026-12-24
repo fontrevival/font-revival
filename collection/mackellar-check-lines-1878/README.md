@@ -4,7 +4,7 @@ Individually engraved and numbered check line stock for nineteenth-century stati
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**47 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**47 icon(s) · Version 1.002 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/MacKellarCheckLines1878-Regular.otf) · [TTF](fonts/MacKellarCheckLines1878-Regular.ttf) · [WOFF2](web/MacKellarCheckLines1878-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -100,12 +100,15 @@ The fonts and editable font source data are available under your choice of the [
 
 **Designer:** Excelsior Script by Alexander Kay. Original engravers uncredited.
 
-**Observed:** The original MacKellar catalogue preserves complete individual showings of the included stock. The source inventory records the later impressions and order sizes identified in the existing library. The flourished initials of Excelsior Script appear in Nos. 74–76, 78, 80, 81, 83, 84 and 89.
+**Observed:** The original MacKellar catalogue preserves complete individual showings of the included stock. The source inventory records the later impressions and order sizes identified in the existing library. The flourished initials of Excelsior Script appear in Nos. 74–76, 78, 80, 81, 83, 84 and 89. The Graphotype settings on page 52 show the designs of Check Lines Nos. 59, 60, 62 and 66. The Canon Dr also occurs on page 33 of the 1876 Handy Book.
 
-**Interpreted or new:** The clearest native outlines preserve the engraved detail. The inventory cross-references related dimensions, reflections and prior stock. The curves in the Excelsior lettering follow the 1878 impressions with faint crossings checked against the 1885 printing. Thin connections between surviving strokes are approximate.
+**Interpreted or new:** The clearest native outlines preserve the engraved detail. The inventory cross-references related dimensions, reflections and prior stock. The curves in the Excelsior lettering follow the 1878 impressions with faint crossings checked against the 1885 printing. Thin connections between surviving strokes are approximate. Fine strokes in four Graphotype signs follow the lighter impression on page 52 of the 1878 book, including the loop at the foot of Dr. The exact weight of faint segments is approximate.
 
 - [MacKellar, Smiths & Jordan, 1878, p. 728, Check Lines.](https://archive.org/details/eleventhbookofsp00mack/page/n633/mode/1up) — United States original published in 1878, public domain. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
 - [MacKellar, Smiths & Jordan, 1885, p. 728, Check Lines.](https://archive.org/details/cu31924032183760/page/n813/mode/1up) — United States original published in 1885, public domain. [Rights basis](https://archive.org/details/cu31924032183760).
+- [Eleventh Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1878, archive n49, printed page 52](https://archive.org/details/eleventhbookofsp00mack/page/n49/mode/1up) — United States publication of 1878. Public domain by age. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
+- [The Printers’ Handy Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1876, archive n35, printed page 33](https://archive.org/details/printershandyboo00mack/page/n35/mode/1up) — United States publication of 1876. Public domain by age. [Rights basis](https://archive.org/details/printershandyboo00mack).
+- [Eleventh Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1885, archive n55, printed page 52](https://archive.org/details/cu31924032183760/page/n55/mode/1up) — United States publication of 1885. Public domain by age. [Rights basis](https://archive.org/details/cu31924032183760).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and
