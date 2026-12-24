@@ -12664,6 +12664,164 @@
     },
     {
       "schema_version": 1,
+      "id": "stylus-1883",
+      "name": "Stylus 1883",
+      "style": "Regular",
+      "version": "1.000",
+      "postscript_name": "Stylus1883-Regular",
+      "year": 1883,
+      "designer": "Herman Ihlenburg",
+      "foundry": "MacKellar, Smiths & Jordan, Philadelphia",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "character_style": "mixed-case",
+      "sample_text": "The Ransacking of Country Cupboards",
+      "preserve_truetype_origins": true,
+      "description": "A light, sloping script by Herman Ihlenburg. Its capitals have wide loops and fine cross strokes with dotted ends. The low turns of n and k echo the flourishes under the capitals.",
+      "observed": "The Philadelphia settings show the short body, long descending strokes, two bars of the hyphen and fine dash. The San Francisco book gives Æ, both currency signs and the z. Later settings supply details of j, q and x. Ihlenburg’s signed plate supplies Q, X, Y and Z and shows both Th and Wh.",
+      "reconstructed": "The small patent image leaves the hairlines and terminals of Q, X, Y and Z indistinct. Their weight and most of the spiral in Q follow the printed O. The two h combinations use the separate letters fitted to the evidence. Spacing and automatic selection of ligatures are editorial.",
+      "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789Æ.,:;’'“”\"&$£—-",
+      "character_set_notes": "A–Z, a–z, 0–9, Æ, ampersand, dollar and pound signs, full stop, comma, colon, semicolon, apostrophe, double quotes, hyphen, em dash and space. Straight keys repeat the printed closing marks. Standard ligatures set Th and Wh.",
+      "sources": [
+        {
+          "title": "Herman Ihlenburg, Design for a Font of Printing-Type, United States design patent 13,859, April 17, 1883, drawing and specification",
+          "file": "reference/D013859.pdf",
+          "rights": "United States design patent drawing published in the nineteenth century. Public domain by age.",
+          "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D013859",
+          "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D013859",
+          "pdf_sha256": "2d1f11b969c078926a3397ec5c9edb0776f23d8c7af699434bbab48d4dbb7387",
+          "png_method": "Unscaled monochrome bitmap extracted with pdfimages -png",
+          "pdf_page": 1,
+          "sha256": "2d1f11b969c078926a3397ec5c9edb0776f23d8c7af699434bbab48d4dbb7387",
+          "pixels": [
+            2560,
+            3300
+          ],
+          "selected_plate": "reference/D013859-000.png",
+          "selected_plate_sha256": "02826bcb43bf9e2ddcb9a449cebeea37cf944bf415e5a5af7dccf6b27f687d15"
+        },
+        {
+          "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n58, printed page 54",
+          "url": "https://archive.org/details/specimensofprint00mackrich/page/n58/mode/1up",
+          "file": "reference/mackellar-1892-n0058-upright.png",
+          "rights": "United States publication of 1892. Public domain by age.",
+          "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+          "sha256": "d97c8aadbf82760d4476dbb19a6ba7cc81b88308f94bbc6bae36caa902526b09",
+          "pixels": [
+            3336,
+            5010
+          ],
+          "pdf_page": null,
+          "archive_leaf": 58,
+          "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0058.jp2",
+          "printed_page": 54,
+          "camera_sha256": "e1e9800c2181b819b809c58c44480b7aa76a66ac45d8219676d77bb50ca8bfad",
+          "camera_pixels": [
+            5010,
+            3336
+          ],
+          "clockwise": 270,
+          "conversion": "Turn the original camera image clockwise by the signed angle in degrees, then retain the greyscale samples without scaling."
+        },
+        {
+          "title": "Eleventh Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1885, archive n95, printed page 62d",
+          "url": "https://archive.org/details/cu31924032183760/page/n95/mode/1up",
+          "rights_url": "https://archive.org/details/cu31924032183760",
+          "rights": "United States publication of 1885. Public domain by age.",
+          "archive_leaf": 95,
+          "archive_member": "cu31924032183760_jp2/cu31924032183760_0095.jp2",
+          "pdf_page": null,
+          "file": "reference/mackellar-1885-n0095.jp2",
+          "sha256": "8db327b1387c158723a0278b9f8d7bd137dde3a52ccc0fcb8be03409a6135dd5",
+          "pixels": [
+            2780,
+            3802
+          ],
+          "printed_folio": "62d"
+        },
+        {
+          "title": "Palmer & Rey, Third Revised Specimen Book, San Francisco, 1887, archive n150, printed page 140",
+          "url": "https://archive.org/details/thirdrevisedspec00palmrich/page/n150/mode/1up",
+          "file": "reference/palmer-rey-1887-n0150-upright.png",
+          "rights": "United States publication of 1887. Public domain by age.",
+          "rights_url": "https://archive.org/details/thirdrevisedspec00palmrich",
+          "sha256": "6be4029892900ea43029a0776416c207cb9352e6ad6f1308024a16cc452c9ca5",
+          "pixels": [
+            3336,
+            5010
+          ],
+          "pdf_page": 150,
+          "archive_leaf": 150,
+          "archive_member": "thirdrevisedspec00palmrich_raw_jp2/thirdrevisedspec00palmrich_raw_0150.jp2",
+          "camera_sha256": "9baa3ece152d5b6dc27c1dd147fc7017d09f015e79c400fbeb82ffe9bbdf35b5",
+          "camera_pixels": [
+            5010,
+            3336
+          ],
+          "clockwise": -90,
+          "conversion": "Turn the original camera image 90 degrees counterclockwise. Retain the greyscale samples without scaling.",
+          "printed_page": 140
+        },
+        {
+          "title": "American Type Founders Company, Specimens of Type, 1896, part 15, printed page 252, PDF page 1",
+          "file": "reference/american-type-founders-company-1896-p252.jpg",
+          "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-15-publicdomain.pdf#page=1",
+          "rights": "United States public domain printing of 1896. The reference is a photograph of an original specimen page in the Garland facsimile.",
+          "rights_url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-15-publicdomain.pdf",
+          "printed_page": 252,
+          "pdf_part": 15,
+          "pdf_page": 1,
+          "pdf_sha256": "7fa9fa630fd985924bd28fed39d96fae2108985a417d2069273d12efeccc98cb",
+          "sha256": "9ba1e0ceee7b7baf49a1294a19998175672f56ef4ae0533c959b5e36d2e42dc6",
+          "pixels": [
+            5080,
+            7007
+          ]
+        },
+        {
+          "title": "American Type Founders Company, A Desk Book of Printing Types, 1898, archive n554, printed page 564",
+          "archive_member": "deskbookofprinti00amer_jp2/deskbookofprinti00amer_0554.jp2",
+          "archive_leaf": 554,
+          "printed_page": 564,
+          "url": "https://archive.org/details/deskbookofprinti00amer/page/n554/mode/1up",
+          "rights_url": "https://archive.org/details/deskbookofprinti00amer",
+          "rights": "United States publication of 1898. Public domain by age.",
+          "file": "reference/american-type-founders-company-desk-1898-n0554.jp2",
+          "sha256": "efa003256c1d47f43f7c29310ca0ebb27027f4f2b2d71bdec3b52349be0bcc9d",
+          "pixels": [
+            2016,
+            3660
+          ]
+        },
+        {
+          "title": "American Type Founders Company, Desk Book, New York Public Library copy, 1898, archive n504, printed page 487",
+          "archive_member": "atf-1898-hathi-nyp-33433006348316-png_jp2/atf-1898-hathi-nyp-33433006348316-png_0504.jp2",
+          "archive_leaf": 504,
+          "printed_page": 487,
+          "url": "https://archive.org/details/ATF1898DeskBook/page/n504/mode/1up",
+          "rights_url": "https://archive.org/details/ATF1898DeskBook",
+          "rights": "United States publication of 1898. Public domain by age.",
+          "file": "reference/american-type-founders-company-desk-nypl-1898-n0504.jp2",
+          "sha256": "4986eefb700164473ebbe733a82dde65f01479f70850b3745e0d83f5fa0e4e81",
+          "pixels": [
+            6462,
+            9476
+          ]
+        }
+      ],
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "fontTools",
+          "skia-pathops 0.9.0"
+        ],
+        "notes": "One scalable drawing for the printed sizes. The date follows Ihlenburg’s design patent of April 17, 1883."
+      },
+      "characters": 78,
+      "glyphs": 81
+    },
+    {
+      "schema_version": 1,
       "id": "title-black-1881",
       "name": "Title Black 1881",
       "postscript_name": "TitleBlack1881-Regular",
