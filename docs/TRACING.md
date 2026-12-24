@@ -41,6 +41,10 @@ Each family prepared with the tracer keeps:
   or 270 degrees), applied after cropping and before cleanup. Erasure rectangles
   use coordinates in that rotated crop. Historical comparison proofs show the
   same upright orientation without applying the tracing cleanup to the scan.
+  When a later drawing uses another impression, add a `review_crops` entry
+  for that character with `file`, `box` and optional `rotation`. The proof
+  shows this crop and labels the letter as redrawn. The file must be listed
+  in the family's sources. Keep the original `glyphs` recipe for retracing.
 - `source/companions.json`: explicit SVG paths in font units with y up, or
   transforms referencing a traced character or preceding companion. These supply
   companion characters and documented repairs. An entry for a traced character

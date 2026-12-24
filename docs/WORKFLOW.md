@@ -63,8 +63,21 @@ in `font.json` when a change in curve representation moves the ink. The build
 uses each quadratic outline’s control box to set the TrueType left sidebearing
 and retains the master’s advances. Validation checks the actual bounds against
 the CFF outlines, including unencoded alternates. Use
-`"deep_descenders": true` in `source/proof.json` for extra space between the
-sample lines and the size labels in the source comparison PDF.
+`"deep_descenders": true` in `source/proof.json` to fit the character grid
+between the scans and captions and leave extra space between the sample
+lines and size labels in the source review PDF. The revision comparison
+PDF fits its three lines to the combined vertical bounds of both fonts.
+
+For a face with closely spaced horizontal engraving, compare the desktop
+and web fonts at several sizes. If automatic hinting closes the stripes
+or erases them, set `"preserve_engraved_rules": true` in `font.json`.
+The TrueType build requests smoothing without grid fitting and inserts
+collinear points along long horizontal edges of separate contours up to
+eight thousandths of an em high. The points keep neighbouring rules
+distinct in renderers that apply their own hinting. Both web formats
+carry the OTF’s CFF outlines. Validation compares the three CFF tables
+byte for byte. Check the printed pattern and the converted outlines at
+the same scale in a desktop renderer and in the browser.
 
 ## 3. Improve an existing family
 

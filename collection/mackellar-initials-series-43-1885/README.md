@@ -4,7 +4,7 @@ MacKellar’s complete Forty-Third Series white-lined initials with integral hor
 
 ![MacKellar Forty-Third Series Initials 1885 specimen](specimens/preview.png)
 
-**1885 · Regular · Version 1.000 · 27 characters · Capitals only · MIT or SIL OFL 1.1**
+**1885 · Regular · Version 1.001 · 27 characters · Capitals only · MIT or SIL OFL 1.1**
 
 [OTF](fonts/MacKellarInitialsSeries431885-Regular.otf) · [TTF](fonts/MacKellarInitialsSeries431885-Regular.ttf) · [WOFF2](web/MacKellarInitialsSeries431885-Regular.woff2) · [PDF specimen](specimens/specimen.pdf) · [Changes](CHANGELOG.md)
 
@@ -19,14 +19,15 @@ and use `font-family: "MacKellar Forty-Third Series Initials 1885"`. Designed fo
 
 **Foundry:** MacKellar, Smiths & Jordan, Philadelphia
 
-**Observed:** The 1885 plate supplies nineteen independently printed capitals plus J, M, S and T in original compositions. The isolated original C, D and H from 1892 agree with registration 24024 and the 1885 examples.
+**Observed:** The Eleventh Book shows the full alphabet, including letters in the names MacKellar, Smiths and Jordan. The 1892 Compact Book gives A–H separately. Its larger image resolves the horizontal engraved lines inside the shaded stems and mortise extensions.
 
-**Reconstructed:** Digital spacing and baseline alignment. Recorded masking removes the smaller companion type from four original compositions and preserves the extensions cast with the initials.
+**Reconstructed:** The shaded fields follow the individual impressions. The closely spaced horizontal lines are reconstructed from their measured spacing. Short joins restore interrupted hairlines. Sidebearings and alignment follow the digital edition.
 
 ## Sources
 
 1. [MacKellar, Smiths & Jordan, Ornamental Initial Letters, 1885, printed p. 748](https://archive.org/details/cu31924032183760/page/n835/mode/1up) — Original United States foundry specimen of 1885 or 1892, public domain by age. Native JP2. [Rights basis](https://archive.org/metadata/cu31924032183760).
 2. [MacKellar, Smiths & Jordan, Ornamental Initial Letters, 1892, printed p. 481](https://archive.org/details/specimensofprint00mackrich/page/n389/mode/1up) — Original United States foundry specimen of 1885 or 1892, public domain by age. Native JP2. [Rights basis](https://archive.org/metadata/specimensofprint00mackrich).
+3. [Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n389, printed page 481](https://archive.org/details/specimensofprint00mackrich/page/n389/mode/1up) — United States publication of 1892. Public domain by age. [Rights basis](https://archive.org/details/specimensofprint00mackrich).
 
 Source images are in `reference/`; the source record is [font.json](font.json).
 Historical reference material retains the rights status recorded there.

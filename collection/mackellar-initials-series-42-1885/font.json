@@ -3,14 +3,14 @@
   "id": "mackellar-initials-series-42-1885",
   "name": "MacKellar Forty-Second Series Initials 1885",
   "postscript_name": "MacKellarInitialsSeries421885-Regular",
-  "version": "1.000",
+  "version": "1.001",
   "style": "Regular",
   "year": 1885,
   "designer": "Historical engraver uncredited",
   "foundry": "MacKellar, Smiths & Jordan, Philadelphia",
   "description": "MacKellar’s complete Forty-Second Series decorative initials with engraved figures, flowers, birds and scrolls.",
-  "observed": "The 1885 full 26-letter original shows separate illustrations surrounding each high-contrast capital. The partial 1892 showing confirms the matching series.",
-  "reconstructed": "Digital spacing and alignment of the capital bodies preserve the original long illustrated descenders.",
+  "observed": "The Eleventh Book shows all 26 letters. The Compact Book repeats A and B on page 480. American Type Founders Company shows the same pair as Series 442 on page 709.",
+  "reconstructed": "The engraved details of A and B combine three impressions. The main curves and feet are drawn through the surviving edge positions. Corrections to tilted stems and scan distortion retain the capital bodies, the illustrated descenders and the original digital advances.",
   "character_style": "capitals-only",
   "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZ",
   "character_set_notes": "Complete original capital initials A–Z.",
@@ -47,6 +47,44 @@
       "url": "https://archive.org/details/specimensofprint00mackrich/page/n388/mode/1up",
       "rights_url": "https://archive.org/metadata/specimensofprint00mackrich",
       "rights": "Original United States foundry specimen of 1885 or 1892, public domain by age. Native JP2."
+    },
+    {
+      "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n388, printed page 480",
+      "url": "https://archive.org/details/specimensofprint00mackrich/page/n388/mode/1up",
+      "file": "reference/mackellar-1892-n0388-upright.png",
+      "rights": "United States publication of 1892. Public domain by age.",
+      "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+      "sha256": "c5bff3fce5fb6d1e7b6c05b0fa3c25c5dc3d1f1a53e4d623af143584ec7330c7",
+      "pixels": [
+        3336,
+        5010
+      ],
+      "archive_leaf": 388,
+      "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0388.jp2",
+      "printed_page": 480,
+      "camera_sha256": "147463eee64c8be533395eae7bbff6ba24085cc9b263cb2a910ebd4eeb823aad",
+      "camera_pixels": [
+        5010,
+        3336
+      ],
+      "clockwise": 270,
+      "conversion": "Turn the original camera image clockwise by the signed angle in degrees, then retain the greyscale samples without scaling."
+    },
+    {
+      "title": "American Type Founders Company, Specimens of Type, 1896, part 30, printed page 709, PDF page 5",
+      "rights": "Original United States printing of 1896. Public domain by age. The reference reproduces an original specimen leaf from the facsimile.",
+      "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-30-initials-publicdomain.pdf#page=5",
+      "rights_url": "https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html",
+      "printed_page": 709,
+      "pdf_part": 30,
+      "pdf_page": 5,
+      "pdf_sha256": "cb54363d521131c310fc1ed0e5bb420f6b20417ceaab307d4cbcd998430ee5bc",
+      "pixels": [
+        5096,
+        7019
+      ],
+      "sha256": "3c63642b4354049806bb4fec7b908aee9c0dcf96a2fd013bf6f35ea4c0ee6e6f",
+      "file": "reference/american-type-founders-company-1896-p709.jpg"
     }
   ],
   "revival": {
@@ -56,6 +94,7 @@
       "Potrace 1.16",
       "fontTools"
     ],
-    "notes": "Each engraving is traced from an identified native original."
-  }
+    "notes": "See source/impressions.json for comparative measurements and source/glyphs for the individual drawings."
+  },
+  "preserve_truetype_origins": true
 }

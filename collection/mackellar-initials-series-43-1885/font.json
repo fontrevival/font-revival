@@ -3,14 +3,14 @@
   "id": "mackellar-initials-series-43-1885",
   "name": "MacKellar Forty-Third Series Initials 1885",
   "postscript_name": "MacKellarInitialsSeries431885-Regular",
-  "version": "1.000",
+  "version": "1.001",
   "style": "Regular",
   "year": 1885,
   "designer": "Historical engraver uncredited",
   "foundry": "MacKellar, Smiths & Jordan, Philadelphia",
   "description": "MacKellar’s complete Forty-Third Series white-lined initials with integral horizontal mortise extensions.",
-  "observed": "The 1885 plate supplies nineteen independently printed capitals plus J, M, S and T in original compositions. The isolated original C, D and H from 1892 agree with registration 24024 and the 1885 examples.",
-  "reconstructed": "Digital spacing and baseline alignment. Recorded masking removes the smaller companion type from four original compositions and preserves the extensions cast with the initials.",
+  "observed": "The Eleventh Book shows the full alphabet, including letters in the names MacKellar, Smiths and Jordan. The 1892 Compact Book gives A–H separately. Its larger image resolves the horizontal engraved lines inside the shaded stems and mortise extensions.",
+  "reconstructed": "The shaded fields follow the individual impressions. The closely spaced horizontal lines are reconstructed from their measured spacing. Short joins restore interrupted hairlines. Sidebearings and alignment follow the digital edition.",
   "character_style": "capitals-only",
   "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZ",
   "character_set_notes": "Complete original capital initials A–Z.",
@@ -47,6 +47,28 @@
       "url": "https://archive.org/details/specimensofprint00mackrich/page/n389/mode/1up",
       "rights_url": "https://archive.org/metadata/specimensofprint00mackrich",
       "rights": "Original United States foundry specimen of 1885 or 1892, public domain by age. Native JP2."
+    },
+    {
+      "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n389, printed page 481",
+      "url": "https://archive.org/details/specimensofprint00mackrich/page/n389/mode/1up",
+      "file": "reference/mackellar-1892-n0389-upright.png",
+      "rights": "United States publication of 1892. Public domain by age.",
+      "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+      "sha256": "13aedcdc4f15ed4c4f41bbf9f39463eb0a400620ad811b7971d4fd8a092eaca9",
+      "pixels": [
+        3336,
+        5010
+      ],
+      "archive_leaf": 389,
+      "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0389.jp2",
+      "printed_page": 481,
+      "camera_sha256": "2a77f679ad2c474525caaa4442545af6c854f50ca2b26cc1d27abe54adcfcb61",
+      "camera_pixels": [
+        5010,
+        3336
+      ],
+      "clockwise": 90,
+      "conversion": "Turn the original camera image clockwise by the signed angle in degrees, then retain the greyscale samples without scaling."
     }
   ],
   "revival": {
@@ -56,6 +78,8 @@
       "Potrace 1.16",
       "fontTools"
     ],
-    "notes": "Each engraving is traced from an identified native original."
-  }
+    "notes": "The first eight letters use the camera image of page 481. The rest use page 748 of the 1885 specimen. See source/impressions.json for measurements and source/glyphs for the complete drawings."
+  },
+  "preserve_truetype_origins": true,
+  "preserve_engraved_rules": true
 }

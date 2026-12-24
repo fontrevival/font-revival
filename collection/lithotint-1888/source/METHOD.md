@@ -57,3 +57,12 @@ python collection/lithotint-1888/source/lithotint_ink.py workspace/Lithotint1888
 Regular builds use `font.ttx`. The source windows in `tracing.json` are
 in native pixels before rotation. The positioned paths are recorded in
 `companions.json`.
+
+## Rendering the tint
+
+The web fonts carry the same CFF outlines as the OpenType version.
+In TrueType the long horizontal sides of the engraving are divided
+into short collinear segments. Their positions, widths and separation
+stay the same. The additional points help keep the lines distinct in
+renderers that apply automatic hinting. Compare the fine rules inside
+O, B and the figures at several sizes.

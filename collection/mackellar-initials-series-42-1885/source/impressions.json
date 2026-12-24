@@ -1,0 +1,499 @@
+{
+  "coordinates": "Source boxes are in pixels from the upper left of the reading image. Registration maps pixel centres in the 1892 box to those in each other box. Angles in degrees describe the tilt of each axis in the source, clockwise positive. For A and B reflect the image vertically. For the other initials start with the font outlines. Apply a shear of minus the tangent of the vertical angle in x and the tangent of the horizontal angle in y. The fit and straight edges are then given in font coordinates. The finished curves, including hand repairs, are in glyphs/.",
+  "letters": {
+    "A": {
+      "file": "reference/mackellar-1892-n0388-upright.png",
+      "box": [
+        1034,
+        2128,
+        1404,
+        2674
+      ],
+      "registration": [
+        {
+          "file": "reference/mackellar-1885-initials-p747-n833.jp2",
+          "box": [
+            368,
+            765,
+            665,
+            1229
+          ],
+          "affine": [
+            [
+              0.58617599,
+              0.00085588,
+              19.9067643
+            ],
+            [
+              -0.00155293,
+              0.58799942,
+              53.81757855
+            ]
+          ],
+          "correlation": 0.9645
+        },
+        {
+          "file": "reference/american-type-founders-company-1896-p709.jpg",
+          "box": [
+            3303,
+            3896,
+            3734,
+            4537
+          ],
+          "affine": [
+            [
+              1.19038905,
+              -0.00380891,
+              -7.95315268
+            ],
+            [
+              -0.00678354,
+              1.17974508,
+              -2.45891116
+            ]
+          ],
+          "correlation": 0.9601
+        }
+      ],
+      "vertical": 0.16,
+      "horizontal": 0,
+      "fit": [
+        2.239971,
+        0.0,
+        0.0,
+        2.243324,
+        -31.018048,
+        737.546323
+      ],
+      "axes": [
+        {
+          "axis": "y",
+          "from_value": 1.0,
+          "to_value": -3.0,
+          "rule": 2,
+          "span": [
+            538,
+            696
+          ]
+        },
+        {
+          "axis": "y",
+          "from_value": 240.0,
+          "to_value": 239.66748046875,
+          "rule": 240,
+          "span": [
+            512,
+            238
+          ]
+        }
+      ],
+      "recut": "Level both feet at 2 units. Smooth the approach to the apex, retaining the printed width of the tip."
+    },
+    "B": {
+      "file": "reference/mackellar-1892-n0388-upright.png",
+      "box": [
+        1450,
+        2131,
+        1812,
+        2760
+      ],
+      "registration": [
+        {
+          "file": "reference/mackellar-1885-initials-p747-n833.jp2",
+          "box": [
+            699,
+            765,
+            981,
+            1229
+          ],
+          "affine": [
+            [
+              0.5858176,
+              0.01161406,
+              24.93281032
+            ],
+            [
+              -0.00889024,
+              0.58895333,
+              51.48161564
+            ]
+          ],
+          "correlation": 0.96782
+        },
+        {
+          "file": "reference/american-type-founders-company-1896-p709.jpg",
+          "box": [
+            3822,
+            3898,
+            4248,
+            4612
+          ],
+          "affine": [
+            [
+              1.18973613,
+              0.01660762,
+              -13.18431553
+            ],
+            [
+              -0.01816994,
+              1.18002282,
+              -7.5057018
+            ]
+          ],
+          "correlation": 0.95877
+        }
+      ],
+      "vertical": 0.65,
+      "horizontal": 0.64,
+      "fit": [
+        2.218847,
+        0.0,
+        0.0,
+        2.230938,
+        -28.185807,
+        742.240571
+      ],
+      "axes": [
+        {
+          "axis": "x",
+          "from_value": 174.0,
+          "to_value": 172.0,
+          "rule": 176,
+          "span": [
+            597,
+            86
+          ]
+        },
+        {
+          "axis": "y",
+          "from_value": 4.0,
+          "to_value": 3.0,
+          "rule": 2,
+          "span": [
+            102,
+            446
+          ]
+        },
+        {
+          "axis": "y",
+          "from_value": 683.0,
+          "to_value": 685.0,
+          "rule": 686,
+          "span": [
+            445,
+            108
+          ]
+        },
+        {
+          "axis": "x",
+          "from_value": 255.0,
+          "to_value": 256.0,
+          "rule": 253,
+          "span": [
+            369,
+            619
+          ]
+        },
+        {
+          "axis": "x",
+          "from_value": 256.0,
+          "to_value": 256.0,
+          "rule": 252,
+          "span": [
+            45,
+            349
+          ]
+        }
+      ],
+      "recut": "Rejoin the upper and lower bowls with smooth curves following the ink. Keep the cross, ribbons and vase."
+    },
+    "F": {
+      "file": "reference/mackellar-1885-initials-p747-n833.jp2",
+      "box": [
+        2127,
+        765,
+        2431,
+        1229
+      ],
+      "vertical": 0.92,
+      "horizontal": 0.02,
+      "fit": [
+        1.004027,
+        0.0,
+        0.0,
+        0.99995,
+        5.525637,
+        0.098415
+      ],
+      "axes": [
+        {
+          "axis": "y",
+          "from_value": 689.0,
+          "to_value": 689.0,
+          "rule": 690,
+          "span": [
+            770,
+            258
+          ]
+        }
+      ],
+      "recut": "Set the stem sides at 339 and 424 units. Leave room for the floral sprays and bow."
+    },
+    "I": {
+      "file": "reference/mackellar-1885-initials-p747-n833.jp2",
+      "box": [
+        1133,
+        1240,
+        1411,
+        1720
+      ],
+      "vertical": 0.67,
+      "horizontal": 0.24,
+      "fit": [
+        0.998433,
+        0.0,
+        0.0,
+        1.000179,
+        3.904278,
+        -1.70601
+      ],
+      "axes": [
+        {
+          "axis": "x",
+          "from_value": 376.0,
+          "to_value": 375.0,
+          "rule": 376,
+          "span": [
+            411,
+            53
+          ]
+        },
+        {
+          "axis": "x",
+          "from_value": 457.0,
+          "to_value": 459.0,
+          "rule": 456,
+          "span": [
+            122,
+            437
+          ]
+        },
+        {
+          "axis": "y",
+          "from_value": 679.0,
+          "to_value": 678.0,
+          "rule": 680,
+          "span": [
+            492,
+            337
+          ]
+        }
+      ]
+    },
+    "J": {
+      "file": "reference/mackellar-1885-initials-p747-n833.jp2",
+      "box": [
+        1468,
+        1240,
+        1713,
+        1720
+      ],
+      "vertical": 1.06,
+      "horizontal": -1.03,
+      "fit": [
+        0.996846,
+        0.0,
+        0.0,
+        0.99496,
+        -2.862289,
+        5.257382
+      ],
+      "axes": [
+        {
+          "axis": "x",
+          "from_value": 451.0,
+          "to_value": 450.0,
+          "rule": 451,
+          "span": [
+            395,
+            125
+          ]
+        },
+        {
+          "axis": "x",
+          "from_value": 381.0,
+          "to_value": 379.0,
+          "rule": 382,
+          "span": [
+            143,
+            381
+          ]
+        },
+        {
+          "axis": "x",
+          "from_value": 420.0,
+          "to_value": 419.0,
+          "rule": 416,
+          "span": [
+            382,
+            198
+          ]
+        },
+        {
+          "axis": "x",
+          "from_value": 435.0,
+          "to_value": 435.0,
+          "rule": 434,
+          "span": [
+            385,
+            192
+          ]
+        },
+        {
+          "axis": "x",
+          "from_value": 439.0,
+          "to_value": 443.0,
+          "rule": 442,
+          "span": [
+            194,
+            370
+          ]
+        }
+      ]
+    },
+    "L": {
+      "file": "reference/mackellar-1885-initials-p747-n833.jp2",
+      "box": [
+        2134,
+        1240,
+        2424,
+        1720
+      ],
+      "vertical": 0.76,
+      "horizontal": -0.52,
+      "fit": [
+        1.007188,
+        0.0,
+        0.0,
+        1.000626,
+        1.036126,
+        3.062317
+      ],
+      "axes": [
+        {
+          "axis": "x",
+          "from_value": 221.0,
+          "to_value": 221.0,
+          "rule": 221,
+          "span": [
+            525,
+            291
+          ]
+        }
+      ]
+    },
+    "N": {
+      "file": "reference/mackellar-1885-initials-p747-n833.jp2",
+      "box": [
+        853,
+        1763,
+        1145,
+        2212
+      ],
+      "vertical": 0.56,
+      "horizontal": 0.19,
+      "fit": [
+        1.0028,
+        0.0,
+        0.0,
+        0.998979,
+        -0.414145,
+        -1.240317
+      ],
+      "axes": [
+        {
+          "axis": "x",
+          "from_value": 202.0,
+          "to_value": 200.0,
+          "rule": 202,
+          "span": [
+            618,
+            133
+          ]
+        },
+        {
+          "axis": "x",
+          "from_value": 715.0,
+          "to_value": 714.3561401367188,
+          "rule": 717,
+          "span": [
+            -2,
+            302
+          ]
+        },
+        {
+          "axis": "x",
+          "from_value": 218.0,
+          "to_value": 220.0,
+          "rule": 219,
+          "span": [
+            448,
+            606
+          ]
+        },
+        {
+          "axis": "x",
+          "from_value": 698.0,
+          "to_value": 697.0,
+          "rule": 700,
+          "span": [
+            362,
+            112
+          ]
+        }
+      ],
+      "recut": "Straighten the right stem at 714 units and keep a narrow opening at the frond."
+    },
+    "T": {
+      "file": "reference/mackellar-1885-initials-p747-n833.jp2",
+      "box": [
+        1155,
+        2236,
+        1487,
+        2714
+      ],
+      "vertical": 0.51,
+      "horizontal": 0.06,
+      "fit": [
+        0.999788,
+        0.0,
+        0.0,
+        1.000205,
+        -1.857573,
+        -0.341796
+      ],
+      "axes": [
+        {
+          "axis": "y",
+          "from_value": 690.0,
+          "to_value": 690.0,
+          "rule": 690,
+          "span": [
+            762,
+            183
+          ]
+        },
+        {
+          "axis": "x",
+          "from_value": 505.0,
+          "to_value": 506.0,
+          "rule": 505,
+          "span": [
+            170,
+            401
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -30,8 +30,10 @@ from fontTools.pens.svgPathPen import SVGPathPen
 from fontTools.pens.t2CharStringPen import T2CharStringPen
 from fontTools.pens.ttGlyphPen import TTGlyphPen
 from fontTools.svgLib.path import parse_path
-from fontTools.ttLib import TTFont
+from fontTools.ttLib import TTFont, newTable
+from fontTools.ttLib.tables._g_l_y_f import GlyphCoordinates, flagOnCurve
 from fontTools.ttLib.tables.otBase import USE_HARFBUZZ_REPACKER
+from fontTools.ttLib.tables.ttProgram import Program
 from PIL import Image, ImageDraw, ImageFont
 from reportlab.lib.colors import HexColor
 from reportlab.lib.utils import ImageReader
@@ -147,6 +149,8 @@ def metadata(path, *, source_exists=Path.is_file):
         raise ValueError("font.json kind must be typeface or icons.")
     if not isinstance(m.get("preserve_truetype_origins", False), bool):
         raise ValueError("preserve_truetype_origins must be a boolean.")
+    if not isinstance(m.get("preserve_engraved_rules", False), bool):
+        raise ValueError("preserve_engraved_rules must be a boolean.")
     if m.get("kind") == "icons":
         validate_icon_metadata(path, m, source_exists=source_exists)
     if "character_set" in m:
@@ -362,7 +366,44 @@ def truetype_approximations(path, font):
     return result
 
 
-def to_truetype(otf, preserve_origins=False, approximations=None):
+def subdivide_engraved_rules(glyph, units):
+    """Keep long sides of fine horizontal rules distinct under light auto-hinting."""
+    if glyph.numberOfContours <= 0:
+        return
+    points, flags, ends = GlyphCoordinates(), bytearray(), []
+    start = 0
+    limit = max(1, round(units / 100))
+    for end in glyph.endPtsOfContours:
+        # Only small, separate contours qualify. Leave the enclosing engraving,
+        # curves and diagonals alone, including the ends of clipped rules.
+        ys = [glyph.coordinates[i][1] for i in range(start, end + 1)]
+        thin = 0 < max(ys) - min(ys) <= 0.008 * units
+        for i in range(start, end + 1):
+            x, y = glyph.coordinates[i]
+            points.append((x, y))
+            flags.append(glyph.flags[i])
+            j = i + 1 if i < end else start
+            x2, y2 = glyph.coordinates[j]
+            if thin and y == y2 and glyph.flags[i] & glyph.flags[j] & flagOnCurve:
+                # Collinear on-curve points preserve the exact area and extents.
+                parts = math.ceil(abs(x2 - x) / limit)
+                for k in range(1, parts):
+                    points.append((x + round((x2 - x) * k / parts), y))
+                    flags.append(flagOnCurve)
+        ends.append(len(points) - 1)
+        start = end + 1
+    glyph.coordinates, glyph.flags, glyph.endPtsOfContours = points, flags, ends
+
+
+def engraving_program():
+    # Enable monochrome dropout control at all sizes. Inhibit grid fitting so
+    # native TrueType renderers preserve the original widths of the fine lines.
+    program = Program()
+    program.fromAssembly(["PUSHW[ ]", "511", "SCANCTRL[ ]", "PUSHB[ ]", "1 1", "INSTCTRL[ ]"])
+    return program
+
+
+def to_truetype(otf, preserve_origins=False, approximations=None, preserve_rules=False):
     font = copy.deepcopy(otf)
     glyph_set = font.getGlyphSet()
     glyphs = {}
@@ -375,6 +416,8 @@ def to_truetype(otf, preserve_origins=False, approximations=None):
         else:
             glyph_set[name].draw(converter)
         glyphs[name] = pen.glyph()
+        if preserve_rules:
+            subdivide_engraved_rules(glyphs[name], font["head"].unitsPerEm)
     # Resolve components after every referenced glyph has been converted.
     for name, glyph in glyphs.items():
         coordinates, contours, _ = glyph.getCoordinates(glyphs)
@@ -389,6 +432,13 @@ def to_truetype(otf, preserve_origins=False, approximations=None):
     builder.isTTF = True
     builder.setupGlyf(glyphs)
     builder.setupMaxp()
+    if preserve_rules:
+        font["prep"] = newTable("prep")
+        font["prep"].program = engraving_program()
+        font["maxp"].maxStackElements = 2
+        font["gasp"] = newTable("gasp")
+        font["gasp"].version = 1
+        font["gasp"].gaspRange = {0xFFFF: 0x0A}  # Grayscale and symmetric smoothing.
     old_post = font["post"]
     builder.setupPost(keepGlyphNames=True, italicAngle=old_post.italicAngle,
                       underlinePosition=old_post.underlinePosition,
@@ -595,10 +645,17 @@ def fit_wide_proof_glyphs(path):
     return proof_profile(path).get("fit_wide_glyphs") is True
 
 
+def proof_extents(font):
+    """Conservative vertical distances from the baseline, measured in ems."""
+    head = font["head"]
+    return max(0, head.yMax) / head.unitsPerEm, max(0, -head.yMin) / head.unitsPerEm
+
+
 def register_pdf_font(name, file):
     # ReportLab caches faces by the internal PostScript name. Two revisions of
     # the same family otherwise render as the first face in a comparison proof.
     with TTFont(file, recalcTimestamp=False) as font:
+        extents = proof_extents(font)
         unique_name = font["name"].getDebugName(6) + "-" + digest(Path(file))[:12]
         font["name"].removeNames(nameID=6)
         font["name"].setName(unique_name, 6, 3, 1, 0x409)
@@ -606,6 +663,7 @@ def register_pdf_font(name, file):
         font.save(stream)
     stream.seek(0)
     pdfmetrics.registerFont(PDFont(name, stream))
+    return extents
 
 
 def specimen_pdf_text(text, profile):
@@ -710,6 +768,12 @@ def source_review(path, m):
         return
     recipe = json.loads(manifest.read_text())
     entries = recipe["glyphs"]
+    # A later pen drawing can use a different impression while the original
+    # tracing recipe remains reproducible.
+    review_crops = recipe.get("review_crops", {})
+    for ch, crop in review_crops.items():
+        if crop["file"] not in {source["file"] for source in m["sources"]}:
+            raise ValueError(f"Undocumented review crop for {ch!r}")
     companions = path / "source" / "companions.json"
     drawings = ({} if recipe.get("mode") == "glyph-revision" and not companions.exists()
                 else json.loads(companions.read_text())["glyphs"])
@@ -717,7 +781,13 @@ def source_review(path, m):
     chars = recipe.get("review_characters", "ABCDEFGHIJKLMNOPQRSTUVWXYZ" +
                        ("" if capitals_only else "abcdefghijklmnopqrstuvwxyz") + "0123456789&$")
     fontname = m["id"] + "-source-review"
-    register_pdf_font(fontname, path / "fonts" / f'{m["postscript_name"]}.ttf')
+    above, below = register_pdf_font(fontname, path / "fonts" / f'{m["postscript_name"]}.ttf')
+    profile = proof_profile(path)
+    glyph_size = 53
+    if profile.get("deep_descenders") is True:
+        # The scan ends 60 points above the baseline. The next 9 pt
+        # caption starts 42 points below it. Leave four points of air.
+        glyph_size *= min(1, 56 / max(1, 53 * above), 29 / max(1, 53 * below))
     c = canvas.Canvas(str(path / "specimens" / "source-review.pdf"), pagesize=(842, 595), invariant=1)
     c.setTitle(m["name"] + " | Historical source review")
     c.setAuthor(COPYRIGHT_HOLDER)
@@ -738,8 +808,9 @@ def source_review(path, m):
                 label = ch
             except UnicodeEncodeError:
                 label = f"U+{ord(ch):04X}"
-            c.drawString(x, y, label + (" / redrawn" if ch in drawings else " / traced"))
-            entry = entries.get(ch)
+            redrawn = ch in drawings or ch in review_crops
+            c.drawString(x, y, label + (" / redrawn" if redrawn else " / traced"))
+            entry = review_crops.get(ch, entries.get(ch))
             if entry:
                 file = path / entry["file"]
                 if file not in images:
@@ -753,14 +824,13 @@ def source_review(path, m):
                 c.setFont("Helvetica", 8)
                 c.drawString(x, y-35, "Inferred companion")
             if fit_wide:
-                fit_pdf(c, ch, fontname, 53, x, y-122, 90)
+                fit_pdf(c, ch, fontname, glyph_size, x, y-122, 90)
             else:
-                c.setFont(fontname, 53)
+                c.setFont(fontname, glyph_size)
                 c.drawString(x, y-122, ch)
         c.showPage()
     c.setFont("Helvetica", 14)
     c.drawString(36, 555, m["name"] + " / Words and spacing")
-    profile = proof_profile(path)
     lines = recipe.get("review_words", [m["sample_text"], "AVATAR WAVY TYPE", "BANK QUARTZ 0123456789",
                                        "Mixed case maps to capitals." if capitals_only else "Quick jigs, waltzes & rhythms."])
     baselines = (430, 310, 200, 95) if profile.get("deep_descenders") is True else (430, 320, 225, 145)
@@ -1581,11 +1651,16 @@ def build_family(path, reuse_artwork=False):
     delivery = font_delivery_master(font, m, approximations, decompositions)
     delivery.save(path / "fonts" / f"{ps}.otf")
     keep_origins = m.get("kind") == "icons" or m.get("preserve_truetype_origins", False)
-    ttf = to_truetype(delivery, preserve_origins=keep_origins, approximations=approximations)
+    engraved = m.get("preserve_engraved_rules", False)
+    ttf = to_truetype(delivery, preserve_origins=keep_origins, approximations=approximations,
+                      preserve_rules=engraved)
     ttf.save(path / "fonts" / f"{ps}.ttf")
+    # Some browsers apply automatic hinting even when the TrueType program
+    # requests otherwise. Keep fine engraving in the same CFF as the OTF.
+    webfont = copy.deepcopy(delivery) if engraved else ttf
     for flavor in ("woff", "woff2"):
-        ttf.flavor = flavor
-        ttf.save(path / "web" / f"{ps}.{flavor}")
+        webfont.flavor = flavor
+        webfont.save(path / "web" / f"{ps}.{flavor}")
     (path / "web" / "font.css").write_text(
         f'@font-face {{\n  font-family: "{m["name"]}";\n'
         f'  src: url("./{ps}.woff2") format("woff2"),\n'
@@ -2360,6 +2435,16 @@ def validate_family(path):
     for folder, ext in [("fonts", "otf"), ("fonts", "ttf"), ("web", "woff"), ("web", "woff2")]:
         file = path / folder / f'{m["postscript_name"]}.{ext}'
         with TTFont(file, checkChecksums=2) as font:
+            if m.get("preserve_engraved_rules"):
+                if ext == "otf":
+                    engraved_cff = font.reader["CFF "]
+                elif ext == "ttf" and (
+                        "glyf" not in font or "prep" not in font or "gasp" not in font or
+                        font["maxp"].maxStackElements < 2 or font["gasp"].gaspRange != {0xFFFF: 0x0A} or
+                        font["prep"].program.getBytecode() != engraving_program().getBytecode()):
+                    raise ValueError(f"{file}: missing engraved rule rendering settings.")
+                elif folder == "web" and ("CFF " not in font or font.reader["CFF "] != engraved_cff):
+                    raise ValueError(f"{file}: engraved web outlines differ from OTF.")
             if decompositions:
                 from font_parts import validate_parts
                 validate_parts(font, decompositions)
@@ -2591,10 +2676,19 @@ def comparison(args):
     after = path / "fonts" / f'{m["postscript_name"]}.ttf'
     samples = (("Before", Path(args.before), getattr(args, "before_text", None) or args.text),
                ("After", after, args.text))
+    above = below = 0
     for _, file, sample in samples:
         with TTFont(file) as font:
             if any(ord(ch) not in font.getBestCmap() for ch in sample):
                 raise ValueError(f"Comparison text contains characters absent from {file}.")
+            ascent, descent = proof_extents(font)
+            above, below = max(above, ascent), max(below, descent)
+    # Share one vertical scale across the two revisions. Keep all three
+    # sizes in proportion, with six points clear between successive lines.
+    rows = [(84, 112), (36, 183), (20, 226)]
+    scale = min(1, 100 / max(1, rows[0][0] * above), 34 / max(1, rows[-1][0] * below))
+    for (size, offset), (next_size, next_offset) in zip(rows, rows[1:]):
+        scale = min(scale, (next_offset - offset - 6) / max(1, size * below + next_size * above))
     output = Path(args.output)
     output.parent.mkdir(parents=True, exist_ok=True)
     c = canvas.Canvas(str(output), pagesize=(842, 595), invariant=1)
@@ -2605,8 +2699,8 @@ def comparison(args):
         register_pdf_font(name, file)
         top = 550 - index * 280
         c.setFont("Helvetica", 11); c.drawString(40, top, m["name"] + " / " + label)
-        for size, offset in [(84, 112), (36, 183), (20, 226)]:
-            fit_pdf(c, sample, name, size, 40, top - offset, 762,
+        for size, offset in rows:
+            fit_pdf(c, sample, name, size * scale, 40, top - offset, 762,
                     shape=proof_profile(path).get("shape_pdf_samples") is True)
     c.save()
     print(f"Wrote {output}")

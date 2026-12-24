@@ -4,7 +4,7 @@ Wavy display letters with a fine horizontal tint, a close black shadow and curli
 
 ![Lithotint 1888 specimen](specimens/preview.png)
 
-**1888 · Regular · Version 1.000 · 74 characters · MIT or SIL OFL 1.1**
+**1888 · Regular · Version 1.001 · 74 characters · MIT or SIL OFL 1.1**
 
 [OTF](fonts/Lithotint1888-Regular.otf) · [TTF](fonts/Lithotint1888-Regular.ttf) · [WOFF2](web/Lithotint1888-Regular.woff2) · [PDF specimen](specimens/specimen.pdf) · [Changes](CHANGELOG.md)
 

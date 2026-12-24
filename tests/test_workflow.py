@@ -96,6 +96,69 @@ class WorkflowTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "shifted TrueType origin"):
             revival.validate_family(self.family)
 
+    def test_engraved_rules_keep_closed_edges_and_skip_curves(self):
+        # Include a closing horizontal edge and a clipped end with a control point.
+        pen = revival.TTGlyphPen({})
+        pen.moveTo((40, 101))
+        pen.lineTo((40, 104))
+        pen.lineTo((0, 104))
+        pen.lineTo((0, 101))
+        pen.closePath()
+        pen.moveTo((0, 150))
+        pen.qCurveTo((30, 150), (41, 152))
+        pen.lineTo((0, 150))
+        pen.closePath()
+        pen.moveTo((0, 300))
+        pen.lineTo((50, 300))
+        pen.lineTo((0, 360))
+        pen.closePath()
+        glyph = pen.glyph()
+        original = list(glyph.coordinates)
+        flags = list(glyph.flags)
+        revival.subdivide_engraved_rules(glyph, 1000)
+        self.assertEqual(list(glyph.coordinates[:10]), [
+            (40, 101), (40, 104), (30, 104), (20, 104), (10, 104), (0, 104),
+            (0, 101), (10, 101), (20, 101), (30, 101)])
+        self.assertEqual(list(glyph.coordinates[10:]), original[4:])
+        self.assertEqual(list(glyph.flags[10:]), flags[4:])
+        self.assertEqual(glyph.endPtsOfContours, [9, 12, 15])
+        revival.subdivide_engraved_rules(glyph, 1000)
+        self.assertEqual(glyph.endPtsOfContours, [9, 12, 15])
+
+    def test_engraved_rules_use_native_controls_and_matching_web_outlines(self):
+        meta = revival.metadata(self.family)
+        with revival.load_source(self.family, meta) as source:
+            default = revival.to_truetype(source)
+            self.assertNotIn("prep", default)
+            self.assertNotIn("gasp", default)
+        revival.write_json(self.family / "font.json", dict(meta, preserve_engraved_rules="yes"))
+        with self.assertRaisesRegex(ValueError, "preserve_engraved_rules"):
+            revival.metadata(self.family)
+        revival.write_json(self.family / "font.json", dict(meta, preserve_engraved_rules=True))
+        revival.build_family(self.family)
+        revival.validate_family(self.family)
+        name = meta["postscript_name"]
+        with TTFont(self.family / "fonts" / f"{name}.otf") as font:
+            outlines = font.reader["CFF "]
+        for ext in ("woff", "woff2"):
+            with self.subTest(ext=ext), TTFont(self.family / "web" / f"{name}.{ext}") as font:
+                self.assertEqual(font.reader["CFF "], outlines)
+                self.assertEqual(font["hmtx"].metrics, default["hmtx"].metrics)
+        path = self.family / "fonts" / f"{name}.ttf"
+        with TTFont(io.BytesIO(path.read_bytes())) as font:
+            self.assertEqual(font["gasp"].gaspRange, {65535: 10})
+            self.assertEqual(font["prep"].program.getBytecode(), bytes.fromhex("B8 01 FF 85 B1 01 01 8E"))
+            self.assertEqual(font["hmtx"].metrics, default["hmtx"].metrics)
+            font.flavor = "woff"
+            font.save(self.family / "web" / f"{name}.woff")
+            with self.assertRaisesRegex(ValueError, "engraved web outlines"):
+                revival.validate_family(self.family)
+            font.flavor = None
+            del font["prep"]
+            font.save(path)
+        with self.assertRaisesRegex(ValueError, "missing engraved rule"):
+            revival.validate_family(self.family)
+
     def test_source_review_leaves_room_for_deep_descenders(self):
         revival.write_json(self.family / "source/proof.json", {"deep_descenders": True})
         revival.write_json(self.family / "source/tracing.json", {
@@ -108,6 +171,31 @@ class WorkflowTests(unittest.TestCase):
         self.assertEqual(len(baselines), 4)
         for upper, lower, size in zip(baselines, baselines[1:], (64, 36, 24)):
             self.assertGreater(upper - size * 0.45, lower + 65 + 9)
+
+    def test_illustrated_capitals_clear_proof_labels_and_other_samples(self):
+        revival.write_json(self.family / "source/proof.json", {"deep_descenders": True})
+        revival.write_json(self.family / "source/tracing.json", {
+            "glyphs": {}, "review_characters": "A", "review_words": []
+        })
+        revival.write_json(self.family / "source/companions.json", {"glyphs": {}})
+        m = revival.metadata(self.family)
+        with patch.object(revival, "proof_extents", return_value=(0.975, 0.683)), \
+                patch.object(revival.canvas.Canvas, "setFont") as font:
+            revival.source_review(self.family, m)
+        size, = [call.args[1] for call in font.call_args_list if call.args[0].endswith("-source-review")]
+        self.assertLessEqual(size * 0.683, 29.001)
+        self.assertGreater(size, 40)
+
+        before = self.family / "fonts/Johnson1892-Regular.ttf"
+        args = Namespace(id="johnson-1892", before=before, text="A", output=self.root / "proof.pdf")
+        with patch.object(revival, "proof_extents", side_effect=[(0.975, 0.1), (0.7, 0.683)] * 2), \
+                patch.object(revival, "fit_pdf") as draw:
+            revival.comparison(args)
+        lines = [(call.args[3], call.args[5]) for call in draw.call_args_list]
+        self.assertEqual(len(lines), 6)
+        self.assertEqual([s for s, _ in lines[:3]], [s for s, _ in lines[3:]])
+        for (s, y), (t, z) in zip(lines, lines[1:]):
+            self.assertGreaterEqual(y - 0.683 * s - z - 0.975 * t, 5.999)
 
     def test_pdf_word_samples_fit_the_positioned_line(self):
         font = self.family / "fonts/Johnson1892-Regular.ttf"
@@ -361,6 +449,24 @@ class WorkflowTests(unittest.TestCase):
         with patch.object(revival, 'ImageReader', side_effect=capture):
             revival.source_review(self.family, revival.metadata(self.family))
         self.assertEqual(observed, [((3, 2), (255, 0, 0))])
+
+    def test_source_proof_pairs_pen_drawing_with_its_later_impression(self):
+        filename = 'reference/impression.png'
+        Image.new('RGB', (9, 7), 'white').save(self.family / filename)
+        recipe = {'review_characters': 'AB',
+                  'glyphs': {ch: {'file': filename, 'box': [0, 0, 2, 3]} for ch in 'AB'},
+                  'review_crops': {'A': {'file': filename, 'box': [2, 0, 9, 6], 'rotation': 90}}}
+        manifest = self.family / 'source/tracing.json'
+        revival.write_json(manifest, recipe)
+        revival.write_json(self.family / 'source/companions.json', {'glyphs': {}})
+        m = revival.metadata(self.family)
+        with self.assertRaisesRegex(ValueError, 'Undocumented review crop'):
+            revival.source_review(self.family, m)
+        m['sources'].append({'file': filename})
+        with patch.object(revival.canvas.Canvas, 'drawImage') as draw:
+            revival.source_review(self.family, m)
+        self.assertEqual([call.args[0].getSize() for call in draw.call_args_list], [(6, 7), (2, 3)])
+        self.assertEqual(json.loads(manifest.read_text()), recipe)
 
     def test_catalog_render_is_read_only(self):
         revival.build_catalog()

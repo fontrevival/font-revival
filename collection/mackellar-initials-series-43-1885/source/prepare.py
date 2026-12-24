@@ -1,4 +1,4 @@
-"""Reproduce the directly observed Roman, small capitals and alternate figures from the native crop records."""
+"""Reproduce the initial engraving study for Series 43 from the specimen crops. The collection build then applies the letter drawings in glyphs/."""
 import argparse
 import json
 from pathlib import Path
