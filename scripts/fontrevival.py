@@ -1955,7 +1955,11 @@ def icon_browse_fonts(collections):
 
 
 def icon_font_span(m, record):
-    return (f'<span class="grid-icon" aria-hidden="true" style="font-family:\'browse-{m["id"]}\'">'
+    # The browse font and SVG share a one-em frame. Only wide sorts need
+    # their horizontal advance to limit the preview inside a narrow column.
+    ratio = record['aspect_ratio']
+    advance = f';--icon-advance:{ratio:.8f}'.rstrip('0').rstrip('.') if ratio > 1 else ''
+    return (f'<span class="grid-icon" aria-hidden="true" style="font-family:\'browse-{m["id"]}\'{advance}">'
             f'&#x{record["codepoint"]};</span>')
 
 
@@ -2149,8 +2153,13 @@ def iter_icon_catalog_outputs(collections, brand_styles=(), *, load_artwork=Fals
 <details open data-label="Foundries"><summary>Foundries</summary><fieldset><legend class="sr-only">Foundries</legend><div class="filter-options">{collection_options}</div></fieldset></details>
 <details id="plate-filters" data-label="Specimen plates" hidden><summary>Specimen plates</summary><fieldset><legend class="sr-only">Specimen plates</legend><div class="filter-options section-options">{plate_options}</div></fieldset></details>
 <details data-label="Categories"><summary>Categories</summary><label class="sr-only" for="section-search">Find a category</label><input class="section-search" id="section-search" type="search" placeholder="Find a category" autocomplete="off"><fieldset><legend class="sr-only">Categories</legend><div class="filter-options section-options">{section_options}</div></fieldset></details>'''
-    first = next(((m, r) for m, records in collections for r in records), None)
-    hero = f'<span class="hero-face">{icon_font_span(*first)}</span>' if first else ''
+    # Streamed input records lack measurements. The catalogue has the same
+    # advance and codepoint that were used to render the first tile.
+    hero = ''
+    if icons:
+        first = icons[0]
+        first_plate = next(m for m, _ in collections if m['id'] == first['plate'])
+        hero = f'<span class="hero-face">{icon_font_span(first_plate, first)}</span>'
     template = (ROOT / 'site/icons.template.html').read_text()
     for token, replacement in {'@@ICON_TILES@@': '\n'.join(tiles), '@@ICON_FILTERS@@': filters,
                                '@@SITE_CSS@@': shared_css, '@@SITE_HEADER@@': site_header('icons'), '@@BRAND_FONTS@@': '\n'.join(brand_styles),

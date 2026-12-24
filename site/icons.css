@@ -1,4 +1,9 @@
 @import url("controls.css");
+/* Fit wide logotypes and rules to the same frame as their SVGs. */
+.icon-tile,.hero-art .hero-face,.art{container-type:inline-size}
+.icon-grid .icon-tile{padding-inline:11px}
+@media(max-width:650px){.icon-grid .icon-tile{padding-inline:7px}}
+.grid-icon{font-size:min(1em,calc(100cqi / var(--icon-advance,1)))}
 /* The typeface index already declares these webfonts in its generated styles. */
 @font-face {
   font-family: "palmer-rey-scotch-roman-no-17-1884";

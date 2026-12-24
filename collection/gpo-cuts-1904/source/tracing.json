@@ -2704,7 +2704,7 @@
       "component_min_area": 2,
       "fill_holes": 0,
       "tolerance": 0.15,
-      "notes": "Native faint contours retained with reviewed monochrome threshold 195; existing source breaks are not filled. Uniform scaling preserves proportions. No unobserved content reconstructed.",
+      "notes": "Remove the isolated spot above the index. Complete the fine outline at the back of the hand and where the thumb approaches the middle finger.",
       "multitone": {
         "thresholds": {
           "primary": 110,
@@ -2713,7 +2713,33 @@
         },
         "separation": "native-mask-bands",
         "round_inputs": false
-      }
+      },
+      "erase": [
+        [
+          154,
+          4,
+          168,
+          17
+        ]
+      ],
+      "rule_joins": [
+        [
+          105,
+          38,
+          116,
+          34,
+          2
+        ],
+        [
+          216,
+          63,
+          224,
+          64,
+          2
+        ]
+      ],
+      "rule_join_tone": 169,
+      "advance_width": 1928
     },
     "": {
       "file": "reference/leaf-176.png",
@@ -2809,7 +2835,7 @@
       "component_min_area": 2,
       "fill_holes": 0,
       "tolerance": 0.15,
-      "notes": "Native faint contours retained with reviewed monochrome threshold 195; existing source breaks are not filled. Uniform scaling preserves proportions. No unobserved content reconstructed.",
+      "notes": "Continue the fine edge of the extended finger through the four short breaks. Preserve the break beside the thumb, also present in the Chicago print.",
       "multitone": {
         "thresholds": {
           "primary": 110,
@@ -2818,7 +2844,47 @@
         },
         "separation": "native-mask-bands",
         "round_inputs": false
-      }
+      },
+      "erase": [
+        [
+          319,
+          0,
+          343,
+          21
+        ]
+      ],
+      "rule_joins": [
+        [
+          114,
+          16,
+          122,
+          16,
+          2
+        ],
+        [
+          134,
+          15,
+          142,
+          15,
+          2
+        ],
+        [
+          150,
+          15,
+          158,
+          15,
+          2
+        ],
+        [
+          186,
+          14,
+          194,
+          14,
+          2
+        ]
+      ],
+      "rule_join_tone": 140,
+      "advance_width": 1928
     },
     "": {
       "file": "reference/leaf-177.png",
@@ -2842,9 +2908,9 @@
       "frame_threshold": 210,
       "blur": 0.3,
       "component_min_area": 2,
-      "fill_holes": 0,
+      "fill_holes": 9,
       "tolerance": 0.15,
-      "notes": "Complete observed engraving; separate caption excluded. Uniform scaling preserves proportions. No unobserved content reconstructed.",
+      "notes": "Close the pinholes inside the solid hand. The thin breaks between fingers, the nail and the entire cuff remain open.",
       "multitone": {
         "thresholds": {
           "primary": 110,
@@ -2853,7 +2919,22 @@
         },
         "separation": "native-mask-bands",
         "round_inputs": false
-      }
+      },
+      "erase": [
+        [
+          14,
+          119,
+          18,
+          123
+        ],
+        [
+          409,
+          9,
+          421,
+          18
+        ]
+      ],
+      "advance_width": 1928
     },
     "": {
       "file": "reference/leaf-177.png",
@@ -2879,7 +2960,7 @@
       "component_min_area": 2,
       "fill_holes": 0,
       "tolerance": 0.15,
-      "notes": "Native faint contours retained with reviewed monochrome threshold 195; existing source breaks are not filled. Uniform scaling preserves proportions. No unobserved content reconstructed.",
+      "notes": "Remove the small white spot from the palm. Keep the tiny opening at the nail and the open folds behind the hand.",
       "multitone": {
         "thresholds": {
           "primary": 110,
@@ -2888,7 +2969,26 @@
         },
         "separation": "native-mask-bands",
         "round_inputs": false
-      }
+      },
+      "repeat_ink": [
+        [
+          280,
+          88,
+          288,
+          97,
+          269,
+          88
+        ]
+      ],
+      "erase": [
+        [
+          465,
+          155,
+          468,
+          158
+        ]
+      ],
+      "advance_width": 1928
     },
     "": {
       "file": "reference/leaf-177.png",
@@ -3017,9 +3117,9 @@
       "frame_threshold": 210,
       "blur": 0.3,
       "component_min_area": 2,
-      "fill_holes": 0,
+      "fill_holes": 10,
       "tolerance": 0.15,
-      "notes": "Complete observed engraving; separate caption excluded. Uniform scaling preserves proportions. No unobserved content reconstructed.",
+      "notes": "Close the light specks in the solid wrist of the larger pointing hand. Retain the narrow divisions of the fingers and cuff.",
       "multitone": {
         "thresholds": {
           "primary": 110,
@@ -3028,7 +3128,26 @@
         },
         "separation": "native-mask-bands",
         "round_inputs": false
-      }
+      },
+      "repeat_ink": [
+        [
+          312,
+          182,
+          347,
+          206,
+          260,
+          186
+        ]
+      ],
+      "erase": [
+        [
+          486,
+          313,
+          495,
+          319
+        ]
+      ],
+      "advance_width": 1928
     },
     "": {
       "file": "reference/leaf-177.png",
@@ -3052,9 +3171,9 @@
       "frame_threshold": 210,
       "blur": 0.3,
       "component_min_area": 2,
-      "fill_holes": 0,
+      "fill_holes": 9,
       "tolerance": 0.15,
-      "notes": "Complete observed engraving; separate caption excluded. Uniform scaling preserves proportions. No unobserved content reconstructed.",
+      "notes": "Clean the broken ink in the palm and fingers. Keep the light skips at the end of the nail.",
       "multitone": {
         "thresholds": {
           "primary": 110,
@@ -3063,7 +3182,42 @@
         },
         "separation": "native-mask-bands",
         "round_inputs": false
-      }
+      },
+      "repeat_ink": [
+        [
+          533,
+          152,
+          553,
+          172,
+          559,
+          154
+        ],
+        [
+          391,
+          163,
+          407,
+          180,
+          379,
+          166
+        ],
+        [
+          335,
+          125,
+          350,
+          138,
+          306,
+          127
+        ],
+        [
+          579,
+          71,
+          592,
+          85,
+          590,
+          75
+        ]
+      ],
+      "advance_width": 1928
     },
     "": {
       "file": "reference/leaf-177.png",
@@ -20231,7 +20385,7 @@
       ],
       "threshold": 215,
       "frame_threshold": 225,
-      "notes": "Complete native sign, isolated from surrounding labels. No analytic reconstruction, reflection, smoothing redraw or inferred Unicode assignment. Full-source and same-page counterpart review determines the selected impression. Printed meanings are retained separately from unlabelled forms; see sign-components.json.",
+      "notes": "Tonal shapes follow the scan. Monochrome drawing in glyphs/. Follow the rule ends, spacing and dot centres of the Washington impression. Compare the same sign in the row on page 476 of the Chicago guide.",
       "multitone": {
         "thresholds": {
           "primary": 215,
@@ -20265,7 +20419,7 @@
       ],
       "threshold": 215,
       "frame_threshold": 225,
-      "notes": "Complete native sign, isolated from surrounding labels. No analytic reconstruction, reflection, smoothing redraw or inferred Unicode assignment. Full-source and same-page counterpart review determines the selected impression. Printed meanings are retained separately from unlabelled forms; see sign-components.json.",
+      "notes": "Tonal shapes follow the scan. Monochrome drawing in glyphs/. Follow the rule ends, spacing and dot centres of the Washington impression. Compare the same sign in the row on page 476 of the Chicago guide.",
       "multitone": {
         "thresholds": {
           "primary": 215,
@@ -20435,7 +20589,7 @@
       ],
       "threshold": 195,
       "frame_threshold": 225,
-      "notes": "Complete native sign, isolated from surrounding labels. No analytic reconstruction, reflection, smoothing redraw or inferred Unicode assignment. Full-source and same-page counterpart review determines the selected impression. Printed meanings are retained separately from unlabelled forms; see sign-components.json.",
+      "notes": "Tonal shapes follow the scan. Monochrome drawing in glyphs/. Follow the rule ends, spacing and dot centres of the Washington impression. Compare the same sign in the row on page 476 of the Chicago guide.",
       "multitone": {
         "thresholds": {
           "primary": 195,
@@ -20469,7 +20623,7 @@
       ],
       "threshold": 195,
       "frame_threshold": 225,
-      "notes": "Complete native sign, isolated from surrounding labels. No analytic reconstruction, reflection, smoothing redraw or inferred Unicode assignment. Full-source and same-page counterpart review determines the selected impression. Printed meanings are retained separately from unlabelled forms; see sign-components.json.",
+      "notes": "Tonal shapes follow the scan. Monochrome drawing in glyphs/. Follow the rule ends, spacing and dot centres of the Washington impression. Compare the same sign in the row on page 476 of the Chicago guide.",
       "multitone": {
         "thresholds": {
           "primary": 195,
@@ -20503,7 +20657,7 @@
       ],
       "threshold": 195,
       "frame_threshold": 225,
-      "notes": "Complete native sign, isolated from surrounding labels. No analytic reconstruction, reflection, smoothing redraw or inferred Unicode assignment. Full-source and same-page counterpart review determines the selected impression. Printed meanings are retained separately from unlabelled forms; see sign-components.json.",
+      "notes": "Tonal shapes follow the scan. Monochrome drawing in glyphs/. Follow the rule ends, spacing and dot centres of the Washington impression. Compare the same sign in the row on page 476 of the Chicago guide.",
       "multitone": {
         "thresholds": {
           "primary": 195,
@@ -20537,7 +20691,7 @@
       ],
       "threshold": 205,
       "frame_threshold": 225,
-      "notes": "Complete native sign, isolated from surrounding labels. No analytic reconstruction, reflection, smoothing redraw or inferred Unicode assignment. Full-source and same-page counterpart review determines the selected impression. Printed meanings are retained separately from unlabelled forms; see sign-components.json.",
+      "notes": "Tonal shapes follow the scan. Monochrome drawing in glyphs/. Follow the rule ends, spacing and dot centres of the Washington impression. Compare the same sign in the row on page 476 of the Chicago guide.",
       "multitone": {
         "thresholds": {
           "primary": 205,
@@ -20851,7 +21005,7 @@
         },
         "round_inputs": false
       },
-      "notes": "Complete native geometric sign. Four dots form a nearly square grid around the rule, with dot-center pitch about 0.44 of the bar length. The six-point and legend witnesses repeat the construction within their native pixel uncertainty. All six Boston proportion variants have a visibly rectangular dot grid or different pitch; none matches both axes and the bar length. Measured proportions guide identity only; the drawing follows historical ink with uniform scaling. No analytic shape, invented stroke or geometric squaring is substituted. Tone regions are vector differences of nested traced contours."
+      "notes": "Tonal shapes follow the scan. Monochrome drawing in glyphs/. Follow the rule ends, spacing and dot centres of the Washington impression. Compare the same sign in the row on page 476 of the Chicago guide."
     },
     "": {
       "file": "reference/leaf-34.png",
@@ -20884,7 +21038,7 @@
         },
         "round_inputs": false
       },
-      "notes": "Complete native geometric sign. Four dots form a nearly square grid with center pitch about 0.31 of the bar length, leaving distinctly longer outer rule portions. This differs from the balanced and wide GPO settings and all six reviewed Boston proportion variants. Measured proportions guide identity only; the drawing follows historical ink with uniform scaling. No analytic shape, invented stroke or geometric squaring is substituted. Tone regions are vector differences of nested traced contours."
+      "notes": "Tonal shapes follow the scan. Monochrome drawing in glyphs/. Follow the rule ends, spacing and dot centres of the Washington impression. Compare the same sign in the row on page 476 of the Chicago guide."
     },
     "": {
       "file": "reference/leaf-34.png",
@@ -20917,7 +21071,7 @@
         },
         "round_inputs": false
       },
-      "notes": "Complete native geometric sign. Four dots form a nearly square grid with horizontal center pitch about 0.54 and vertical pitch about 0.56 of the bar length. The short outer rule portions distinguish it from the balanced and close settings. The Boston eight-point form has substantially greater vertical than horizontal dot spacing. Measured proportions guide identity only; the drawing follows historical ink with uniform scaling. No analytic shape, invented stroke or geometric squaring is substituted. Tone regions are vector differences of nested traced contours."
+      "notes": "Tonal shapes follow the scan. Monochrome drawing in glyphs/. Follow the rule ends, spacing and dot centres of the Washington impression. Compare the same sign in the row on page 476 of the Chicago guide."
     },
     "": {
       "file": "reference/leaf-34.png",
@@ -20950,7 +21104,7 @@
         },
         "round_inputs": false
       },
-      "notes": "Complete native geometric sign. The complete six-point triangle has native bounds 23 by 24 pixels, repeated in the astronomical row and both legends. Its side slopes differ from the broader Boston triangles and the more elongated Boston eleven-point small triangle (21 by 26 at the dark-ink threshold). The selected algebraic impression has continuous sides and base; the weaker legend impressions are references only. Measured proportions guide identity only; the drawing follows historical ink with uniform scaling. No analytic shape, invented stroke or geometric squaring is substituted. Tone regions are vector differences of nested traced contours."
+      "notes": "Tonal shapes follow the scan. Monochrome drawing in glyphs/. Follow the rule ends, spacing and dot centres of the Washington impression. Compare the same sign in the row on page 476 of the Chicago guide."
     },
     "": {
       "file": "reference/leaf-34.png",
@@ -21049,7 +21203,7 @@
         },
         "round_inputs": false
       },
-      "notes": "The two twelve-point GPO impressions have centre separation about0.37of stroke length, wider than the reviewed Boston settings. The document-division twelve-point row independently repeats the wide separation. The cleaner algebraic impression avoids paper flecks between the repeated mathematical impression. Trace native ink with uniform scaling; no invented stroke or analytic geometry. Tone regions are differences of nested vector contours."
+      "notes": "Tonal shapes follow the scan. Monochrome drawing in glyphs/. Follow the rule ends, spacing and dot centres of the Washington impression. Compare the same sign in the row on page 476 of the Chicago guide."
     },
     "": {
       "file": "reference/leaf-34.png",
@@ -21082,7 +21236,7 @@
         },
         "round_inputs": false
       },
-      "notes": "The broad angle measures52by43nativepixels, differing from the nearly equal-width/height Boston angles. The document-division twelve-point counterpart measures60by48 and repeats the wider opening. Both native arms and the meeting point are complete. Trace native ink with uniform scaling; no invented stroke or analytic geometry. Tone regions are differences of nested vector contours."
+      "notes": "Tonal shapes follow the scan. Monochrome drawing in glyphs/. Follow the rule ends, spacing and dot centres of the Washington impression. Compare the same sign in the row on page 476 of the Chicago guide."
     },
     "": {
       "file": "reference/leaf-34.png",
@@ -21115,7 +21269,7 @@
         },
         "round_inputs": false
       },
-      "notes": "The legend shows a complete upright cross separated from the lower bar by a clear gap persisting throughout the threshold comparison. All seven Boston plus-minus forms have an attached descending stem. The document-division eight-point row also prints a separated lower bar, but its broader proportions are recorded as related evidence rather than an exact counterpart. Trace native ink with uniform scaling; no invented stroke or analytic geometry. Tone regions are differences of nested vector contours."
+      "notes": "Tonal shapes follow the scan. Monochrome drawing in glyphs/. Follow the rule ends, spacing and dot centres of the Washington impression. Compare the same sign in the row on page 476 of the Chicago guide."
     },
     "": {
       "file": "reference/leaf-34.png",
@@ -21148,7 +21302,7 @@
         },
         "round_inputs": false
       },
-      "notes": "The native13by23pixel angle is substantially narrower than the reviewed Boston counterparts. Threshold225retains its observed faint sloping arm and complete foot without geometric reconstruction. The document-division six-point miscellaneous row independently shows the same narrow construction; its blurred impression is inferior as a drawing source. Trace native ink with uniform scaling; no invented stroke or analytic geometry. Tone regions are differences of nested vector contours."
+      "notes": "Tonal shapes follow the scan. Monochrome drawing in glyphs/. Follow the rule ends, spacing and dot centres of the Washington impression. Compare the same sign in the row on page 476 of the Chicago guide."
     },
     "": {
       "file": "reference/waved-rule-sampling-8.png",

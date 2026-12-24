@@ -70,3 +70,40 @@ legend also identifies the seven-point open barred round form as a scruple.
 ## Solid circles
 
 On page 255 the small solid circles in each row have continuous interiors. The monochrome threshold left an eight-pixel opening in the seven-point impression and a two-pixel opening in the nine-point one. Close those enclosed patches at the source scale. Neither change reaches the circumference. The same prints have continuous centres at all three thresholds used for the tonal drawings.
+
+## Measurements on page 255
+
+The straight rules in the Boston specimen are often only one or
+two pixels thick. The print on page 476 in the Chicago guide helps
+identify joins where the ink in Boston fades. Measure each Boston
+showing separately. Use the 86th percentile of the crop as paper
+and find the extent above 34 percent of the darkest local ink,
+with a minimum of 18 steps of grey. Estimate the rule weight from
+the integrated ink divided by the length of the strokes. For the
+dotted bars, take samples on the left clear of the dots.
+
+Level the rules and align matching ends. The sides of the open
+brackets differ in length. The square with extended rules retains
+the protruding ends. The steep, short strokes and tapering arms in
+the long angled signs vary in slope. Keep the spacing of the dots
+from each individual example. Close the gap at the apex of the
+ten-point triangle and the interruption in the lower stroke of the
+eleven-point less-than sign.
+
+## Commercial and crochet signs
+
+The open forms of the commercial at sign turn back on the left.
+The longer forms continue below the bowl. Follow the different
+endings and inclinations. The very small loops at the right of
+the commercial five and five-and-a-half point sorts are estimates.
+
+Read the two rows of crochet type by number. No. 1 has six short
+horizontal strokes and No. 3 has sixteen small dots. The number
+of light strokes inside Nos. 4 and 5 is estimated from the surviving
+lines. Use a twenty-unit square with slightly projecting corners.
+Keep the open areas clear between the bars and in the triangles.
+The half with palest ink in No. 16 is left open.
+
+The measurements in rules-and-symbols.json are relative to each
+native crop. The paths in glyphs/ carry these repairs in the single
+ink only. The printed tone layers and all advances are retained.

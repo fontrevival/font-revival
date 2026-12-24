@@ -1,5 +1,9 @@
 # Changes
 
+## 1.018
+
+- Align the fine rules in Combination, Santa Claus and Grimaldi ornaments. Separate the ten free dots and restore the short upturn and one, two and four waves of the fine border.
+
 ## 1.017
 
 - Clarify the small openings in both hands of corners 103, 106, 108 and 109.

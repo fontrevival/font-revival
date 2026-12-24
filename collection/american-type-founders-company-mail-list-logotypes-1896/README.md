@@ -4,7 +4,7 @@ Roman and sans mail-list date words and titles from two independently numbered m
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**41 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**41 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/AmericanTypeFoundersCompanyMailListLogotypes1896-Regular.otf) · [TTF](fonts/AmericanTypeFoundersCompanyMailListLogotypes1896-Regular.ttf) · [WOFF2](web/AmericanTypeFoundersCompanyMailListLogotypes1896-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -102,9 +102,10 @@ The fonts and editable font source data are available under your choice of the [
 
 **Observed:** Twelve original Roman months and eleven other casts in No. 33, followed by the twelve months and six abbreviations of original Sans No. 42.
 
-**Interpreted or new:** No. 33 was scanned sideways and is presented upright at its original letter proportions. Upright Expires and No. 42 keep their original printed direction. Original compact co-printing remains visible where native sorts touch.
+**Interpreted or new:** The horizontal and turned logotypes keep their period spellings. Repeated letters and clearer examples on Chicago page 475 guide the restored counters and the separation of adjacent strokes. The finest details are approximate.
 
 - [American Type Founders Collective Specimen (1896), Mail List Logotypes Nos. 33 and 42, p. 581](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-24-mail-list-super-sub-fractions-publicdomain.pdf#page=1) — Historical United States publication in the public domain by age. Original page JPEG retained. [Rights basis](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-24-mail-list-super-sub-fractions-publicdomain.pdf).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 485, printed page 475.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=485) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

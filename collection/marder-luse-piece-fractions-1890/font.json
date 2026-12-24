@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "marder-luse-piece-fractions-1890",
+  "kind": "typeface",
+  "name": "Marder Luse Piece Fractions 1890",
+  "postscript_name": "MarderLusePieceFractions1890-Regular",
+  "year": 1890,
+  "version": "1.000",
+  "style": "Regular",
+  "designer": "Uncredited in the specimen",
+  "foundry": "Marder, Luse & Co., Chicago",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "character_set": " 1234567890 ",
+  "sample_text": "1234567890",
+  "sources": [
+    {
+      "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 488, printed page 478.",
+      "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=488",
+      "file": "reference/marder-luse-1890-hathi-488.png",
+      "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+      "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+      "sha256": "9815ef43bc0ea312e6614f8f2c5000973fe43a80b40a4c8039d9aa689a167d27",
+      "pixels": [
+        2456,
+        4086
+      ],
+      "pdf_page": 488,
+      "hathi_page": 488,
+      "image_object": 6826,
+      "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+      "printed_page": 478
+    }
+  ],
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "FontTools",
+      "Skia PathOps"
+    ],
+    "notes": "Draw the ten separate figures and compare their terminals with the printed settings on the same page."
+  },
+  "description": "Composing figures for stacked fractions, with a choice of bars above or below the numerals.",
+  "observed": "Page 478 shows all ten figures plain and with bars. The Bourgeois example has bars below the digits. The other five examples have bars above.",
+  "reconstructed": "The largest plain row supplies the proportions. Repeated figures supply broken strokes. The rules follow a common straight line on the half-em cells. Their thickness and clearance are approximate.",
+  "character_set_notes": "All ten plain figures and both barred sets. Use dnom or ss01 for bars above, numr or ss02 for bars below. Compose the two lines separately. The figure space is a full cell and the word space is half a cell."
+}

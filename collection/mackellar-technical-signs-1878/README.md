@@ -4,7 +4,7 @@ Individually printed algebraic and technical signs, including indexed radicals, 
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**23 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**23 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/MacKellarTechnicalSigns1878-Regular.otf) · [TTF](fonts/MacKellarTechnicalSigns1878-Regular.ttf) · [WOFF2](web/MacKellarTechnicalSigns1878-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -102,10 +102,11 @@ The fonts and editable font source data are available under your choice of the [
 
 **Observed:** The two original copies print these signs together on p. 717. The expanded charts provide engraved forms omitted from the revised 1892 algebraic selection.
 
-**Interpreted or new:** The clearest native outlines preserve the engraved detail. The inventory cross-references related dimensions, reflections and prior stock.
+**Interpreted or new:** The clearest native outlines preserve the engraved detail. The inventory cross-references related dimensions, reflections and prior stock. The outlines in glyphs/ follow the two impressions on page 717, including the upright index on the first radical. See signs.json for comparisons with the three Chicago settings and for the positions of all the signs.
 
 - [MacKellar, Smiths & Jordan, 1878, p. 717, Algebraic and Medical Signs.](https://archive.org/details/eleventhbookofsp00mack/page/n619/mode/1up) — Original United States printing published in 1878, public domain. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
 - [MacKellar, Smiths & Jordan, 1885, p. 717, Algebraic and Medical Signs.](https://archive.org/details/cu31924032183760/page/n797/mode/1up) — Original United States printing published in 1885, public domain. [Rights basis](https://archive.org/details/cu31924032183760).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 486, printed page 476.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=486) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

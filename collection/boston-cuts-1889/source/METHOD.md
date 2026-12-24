@@ -252,3 +252,38 @@ No. 2528 shows one high boot and two smaller pieces. Only the centre has a compl
 Restore fine hatching and open detail in the railway cuts, wheeled vehicles, buildings and other Boston newspaper illustrations. Compare the outlines and interior strokes in the Cast News Cuts on printed pages 175 and 176 of Palmer & Rey’s 1887 specimen. Read faint lines against the local paper and use separate levels for dark and pale ink. Use the long straight edges where present to correct tilt. Fit each drawing proportionally inside the established bounds.
 
 The comparison inventory in `palmer-rey-1887-comparisons.json` gives the previous recipe and the selected impression for each revised drawing. Earlier assignments and advances stay in place. Native coordinates precede the page turn. The tracing recipe includes any additional turn used to retain the catalogue orientation.
+
+## Pointing hands
+
+The small pointing hands on page 480 of the Chicago guide show
+how the engraved shading runs across the sleeves. Measure the
+repeat on each Boston print. Follow both diagonals and leave
+the lozenges open. On striped sleeves follow the bow of the
+original ribs. Trace the outlines of the hands separately,
+keeping the break at each curved finger crease. The fine strokes
+at the folds in the two small outline hands are approximate.
+
+## Five-point stars
+
+Match the sizes individually by their stock numbers and relative
+widths. Take the upper tip and the two side points as references.
+Normalise the ten corners from each impression by width and height.
+For each corner use 68 percent of the Boston position and 32 percent
+of its Chicago counterpart. Average the right and left sides and
+level the arms. Round each tip on the scale of that print.
+The larger Boston stars already have good edges.
+
+## Script initials
+
+The flowing Ms include pale returns lost at the threshold of the
+original trace. Follow the grey line at the entrance, the bottom
+of the swash and the turns at the top of the stem. In two examples
+the thinnest parts are estimated between adjacent fragments.
+Chicago No. 114 shows the return in Boston No. 4091 joining the
+lower loop. Continue it across the short gap. Remove isolated
+spots and fill small pinholes in the heavier strokes.
+
+In hands-and-signs.json each entry gives the Boston crop, the
+comparison where applicable, and the transformation or local
+adjustments. Geometric and pen drawings in glyphs/ apply to the
+single ink. The ink-density layers retain the printed texture.

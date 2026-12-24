@@ -1,5 +1,9 @@
 # Changes
 
+## 1.004
+
+- Restore straight rules and aligned dots in 105 mathematical and geometric signs, the loops of ten at signs and the details of seventeen crochet pieces.
+
 ## 1.003
 
 - Close the pinholes inside the seven-point and nine-point solid circles on the symbol plate.

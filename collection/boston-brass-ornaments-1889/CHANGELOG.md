@@ -1,5 +1,13 @@
 # Changes
 
+## 1.005
+
+- Square the graduated rails, hatches and teeth and refit the thin and heavy waves. Identify No. 305 by its fine connecting strokes.
+
+## 1.004
+
+- Level the rules in both dash series on page 55. Separate the beads, tips and end strokes, and distinguish the drops of Brass No. 5 and the arrows of Job No. 60.
+
 ## 1.003
 
 - Revive the cusped No. 13 brass dash. Resolve the related No. 18 and No. 59 wedges from their native comparisons.

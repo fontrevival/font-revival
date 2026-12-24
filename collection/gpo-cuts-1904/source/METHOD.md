@@ -616,3 +616,36 @@ at the original positions, leaving narrow clearances where the
 rules approach the black strokes. Their widths and the smallest
 interior clearances are approximate. The original three tonal
 layers are unchanged.
+
+## Pointing hands
+
+The Chicago guide of 1890 shows the same engravings on printed
+page 480 as Nos. 1074, 1075, 1078 and 1079. Compare the unbroken
+outlines at the backs of the hands and the solid ink between the
+finger divisions. Keep the break under the thumb in the small
+left-pointing example, which occurs in both copies. Preserve the
+open shading and nails of the Washington engravings.
+
+In the two larger hands with bent forefingers, follow the
+Washington impressions for the separate rounded tips and cuffs.
+Close isolated white spots in the dark parts without crossing
+the shading. The adjustments in hands-and-signs.json apply to
+the native crops with the upper left as origin. Small donor
+rectangles come from solid areas of the same hand. The same
+changes apply before thresholding the three ink densities.
+
+## Mathematical and algebraic signs
+
+On page 18 the legend illustrates equivalence with two opposed
+arcs. Follow the short, straight ends at both sides and the two
+dots of difference beside the bar. Measure the printed centre of
+each dot and average across rows and columns within its own sign.
+Use the compact rectangular dots of the proportion in the legend
+and rounded dots in the numbered rows. The Chicago impressions on
+page 476 show the relation of the dots to the bars and the direction
+of the thin strokes. Retain the original spacing in each showing.
+
+For the remaining small signs fit straight strokes through the
+surviving ends and intersections. The paths in glyphs/ and their
+crop transformations in hands-and-signs.json apply to single ink.
+The layers retain the varying density of the original impressions.

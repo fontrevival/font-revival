@@ -7843,6 +7843,55 @@
     },
     {
       "schema_version": 1,
+      "id": "marder-luse-box-figures-1890",
+      "kind": "typeface",
+      "name": "Marder Luse Box Figures 1890",
+      "postscript_name": "MarderLuseBoxFigures1890-Regular",
+      "year": 1890,
+      "version": "1.000",
+      "style": "Regular",
+      "designer": "Uncredited in the specimen",
+      "foundry": "Marder, Luse & Co., Chicago",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "character_set": " 1234567890 ",
+      "sample_text": "98 32 25 275",
+      "sources": [
+        {
+          "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 485, printed page 475.",
+          "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=485",
+          "file": "reference/marder-luse-1890-hathi-485.png",
+          "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+          "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+          "sha256": "c49a7fc566abbca98fc702f49eafac259587358a39a87d9653de04cbc2abc6ae",
+          "pixels": [
+            2454,
+            4086
+          ],
+          "pdf_page": 485,
+          "hathi_page": 485,
+          "image_object": 6784,
+          "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+          "printed_page": 475
+        }
+      ],
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "FontTools",
+          "Skia PathOps"
+        ],
+        "notes": "Draw the ten separate figures and compare their terminals with the printed settings on the same page."
+      },
+      "description": "Compact figures for post-office box numbers, with a short foot on 1 and a heavy curved 7.",
+      "observed": "The complete row of ten small figures on page 475 accompanies the mailing combinations. The same digits follow Box in the address settings for 98, 32, 25 and 275.",
+      "reconstructed": "Level the baselines and follow the repeated figures in the settings. The open spaces in the 4, 6 and 9 and the widths of the thinnest strokes are approximate. The box numbers give the quarter-em spacing.",
+      "character_set_notes": "The complete ten-figure series for post-office boxes, with word and figure spaces. The names, dates and titles are separate material on the page.",
+      "characters": 12,
+      "glyphs": 13
+    },
+    {
+      "schema_version": 1,
       "id": "marder-luse-circular-gothic-1889",
       "name": "Marder Luse Circular Gothic 1889",
       "style": "Regular",
@@ -7937,6 +7986,55 @@
       },
       "characters": 76,
       "glyphs": 77
+    },
+    {
+      "schema_version": 1,
+      "id": "marder-luse-piece-fractions-1890",
+      "kind": "typeface",
+      "name": "Marder Luse Piece Fractions 1890",
+      "postscript_name": "MarderLusePieceFractions1890-Regular",
+      "year": 1890,
+      "version": "1.000",
+      "style": "Regular",
+      "designer": "Uncredited in the specimen",
+      "foundry": "Marder, Luse & Co., Chicago",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "character_set": " 1234567890 ",
+      "sample_text": "1234567890",
+      "sources": [
+        {
+          "title": "Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 488, printed page 478.",
+          "url": "https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=488",
+          "file": "reference/marder-luse-1890-hathi-488.png",
+          "rights": "Original 1890 Chicago printing in the public domain in the United States.",
+          "rights_url": "https://catalog.hathitrust.org/Record/000772993",
+          "sha256": "9815ef43bc0ea312e6614f8f2c5000973fe43a80b40a4c8039d9aa689a167d27",
+          "pixels": [
+            2456,
+            4086
+          ],
+          "pdf_page": 488,
+          "hathi_page": 488,
+          "image_object": 6826,
+          "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
+          "printed_page": 478
+        }
+      ],
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "FontTools",
+          "Skia PathOps"
+        ],
+        "notes": "Draw the ten separate figures and compare their terminals with the printed settings on the same page."
+      },
+      "description": "Composing figures for stacked fractions, with a choice of bars above or below the numerals.",
+      "observed": "Page 478 shows all ten figures plain and with bars. The Bourgeois example has bars below the digits. The other five examples have bars above.",
+      "reconstructed": "The largest plain row supplies the proportions. Repeated figures supply broken strokes. The rules follow a common straight line on the half-em cells. Their thickness and clearance are approximate.",
+      "character_set_notes": "All ten plain figures and both barred sets. Use dnom or ss01 for bars above, numr or ss02 for bars below. Compose the two lines separately. The figure space is a full cell and the word space is half a cell.",
+      "characters": 12,
+      "glyphs": 33
     },
     {
       "schema_version": 1,

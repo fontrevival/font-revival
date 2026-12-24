@@ -1,5 +1,9 @@
 # Changes
 
+## 1.009
+
+- Rejoin the pointing fingers and remove spots in six hands. Restore the straight edges and dot alignment of fourteen signs.
+
 ## 1.008
 
 - Recover the ruled ground of check headings 1-J and 2-J.

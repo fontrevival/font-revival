@@ -1,0 +1,32 @@
+languagesystem DFLT dflt;
+languagesystem latn dflt;
+
+@Digits = [one two three four five six seven eight nine zero];
+@Above = [one.above two.above three.above four.above five.above six.above seven.above eight.above nine.above zero.above];
+@Below = [one.below two.below three.below four.below five.below six.below seven.below eight.below nine.below zero.below];
+
+lookup Overbar {
+    sub @Digits by @Above;
+} Overbar;
+lookup Underbar {
+    sub @Digits by @Below;
+} Underbar;
+
+feature dnom {
+    lookup Overbar;
+} dnom;
+feature numr {
+    lookup Underbar;
+} numr;
+feature ss01 {
+    featureNames {
+        name "Denominators with bars above";
+    };
+    lookup Overbar;
+} ss01;
+feature ss02 {
+    featureNames {
+        name "Numerators with bars below";
+    };
+    lookup Underbar;
+} ss02;

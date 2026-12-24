@@ -4,7 +4,7 @@ Distinct repeat profiles from the Ryan brass rule tables.
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**30 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**30 icon(s) · Version 1.002 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/RyanBrassRules1894-Regular.otf) · [TTF](fonts/RyanBrassRules1894-Regular.ttf) · [WOFF2](web/RyanBrassRules1894-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -102,10 +102,13 @@ The fonts and editable font source data are available under your choice of the [
 
 **Observed:** Complete independent impressions from the Library of Congress copy of John Ryan Foundry’s 1894 specimen. The inventory links the original leaves, crop boxes and historical settings.
 
-**Interpreted or new:** Outline traces of the native ink preserve cast proportions and ornamental detail. Thresholds and removal of adjacent item numerals are recorded in the source recipes.
+**Interpreted or new:** Outline traces of the native ink preserve cast proportions and ornamental detail. Thresholds and removal of adjacent item numerals are recorded in the source recipes. In nine profiles the observed spacings determine level lines, regular dashes, continuous waves and the square turns of the white fret. Very thin strokes and the incomplete ends have estimated widths. Average the corresponding edges in the repeating brass runs. Fine line weights, worn turns and the corners of the printed strokes are approximate.
 
 - [Latest and Standard Faces in Type, printed p. 12](https://archive.org/details/lateststandardfa00ryan/page/n18/mode/1up) — United States edition, 1894, public domain. Library of Congress copy and scan. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
 - [Latest and Standard Faces in Type, printed p. 13](https://archive.org/details/lateststandardfa00ryan/page/n19/mode/1up) — United States edition, 1894, public domain. Library of Congress copy and scan. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 500, printed page 490.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=500) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 499, printed page 489.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=499) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 501, printed page 491.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=501) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

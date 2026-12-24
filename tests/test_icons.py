@@ -482,6 +482,19 @@ class IconWorkflowTests(unittest.TestCase):
             viewbox = list(map(int, svg.getroot().attrib["viewBox"].split()))
             self.assertEqual(viewbox, [0, -1900, font["hmtx"]["uniE000"][0], 2048])
 
+    def test_wide_icon_previews_share_the_svg_proportions(self):
+        m = revival.metadata(self.family)
+        with TTFont(self.family / "fonts/BostonCuts1889-Regular.otf") as font:
+            first = revival.icon_records(m, font)[0]
+        for ratio in (0.75, 1, 1.25, 2.968):
+            with self.subTest(ratio=ratio):
+                span = revival.icon_font_span(m, first | {"aspect_ratio": ratio})
+                if ratio > 1:
+                    self.assertIn(f'--icon-advance:{ratio}"', span)
+                else:
+                    self.assertNotIn('--icon-advance', span)
+                self.assertIn(f'&#x{first["codepoint"]};', span)
+
     def test_compact_grid_links_to_complete_local_detail_pages(self):
         m = revival.metadata(self.family)
         with TTFont(self.family / "fonts/BostonCuts1889-Regular.otf") as font:

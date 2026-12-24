@@ -5,8 +5,8 @@
   "identity_note": "Represented construction links preserve similar stock forms without asserting identical physical matrices, diameter, width, or pitch.",
   "summary": {
     "included": 104,
-    "represented-construction": 142,
-    "needs-source-or-quality-review": 2
+    "represented-construction": 143,
+    "needs-source-or-quality-review": 1
   },
   "items": [
     {
@@ -137,7 +137,7 @@
     {
       "id": "boston-1889-p55-brass-dash-5",
       "label": "brass-dash-5",
-      "name": "Three beads between outward arrowheads, brass dash No. 5",
+      "name": "Bead and two tapered drops between outward arrowheads, brass dash No. 5",
       "archive_leaf": 61,
       "pdf_page": 61,
       "printed_page": 55,
@@ -948,7 +948,7 @@
     {
       "id": "boston-1889-p55-job-dash-60",
       "label": "job-dash-60",
-      "name": "Three pointed beads between long blunt shoulders, job dash No. 60",
+      "name": "Bead and two outward points between long blunt shoulders, job dash No. 60",
       "archive_leaf": 61,
       "pdf_page": 61,
       "printed_page": 55,
@@ -1817,7 +1817,7 @@
     {
       "id": "boston-1889-p52-brass-rule-305",
       "label": "brass-rule-305",
-      "name": "Interrupted shallow arch, No. 305",
+      "name": "Shallow wave with fine connecting flats, No. 305",
       "archive_leaf": 58,
       "pdf_page": 58,
       "printed_page": 52,
@@ -1834,10 +1834,14 @@
         "repeat",
         "border"
       ],
-      "status": "needs-source-or-quality-review",
-      "identity_review": "The regular gaps in the small arch shape might be intentional. Seek a clear full printing face before choosing a trace.",
-      "identity_comparators": [],
-      "source_url": "https://archive.org/details/specimenbookfrom00unse/page/n58/mode/1up"
+      "status": "represented-construction",
+      "identity_review": "The thin flat portions remain visible between the heavier slopes at the centre of the run. Compare the fuller connections of MacKellar, Smiths & Jordan No. 476 on p. 19 and Chicago No. 370 on p. 488. Retain the pitch of this impression as a stock measurement.",
+      "identity_comparators": [
+        "american-type-founders-company-collective-1896-p12-brass-rule-476"
+      ],
+      "source_url": "https://archive.org/details/specimenbookfrom00unse/page/n58/mode/1up",
+      "comparison_target": "american-type-founders-company-collective-1896-p12-brass-rule-476",
+      "canonical_id": "american-type-founders-company-collective-1896-p12-brass-rule-476"
     },
     {
       "id": "boston-1889-p52-brass-rule-306",
@@ -6535,7 +6539,6 @@
   },
   "related_stock_index": "source/stock-variants.json",
   "remaining_source_gaps": [
-    "boston-1889-p52-brass-rule-305",
     "boston-1889-p56-circle-j"
   ]
 }

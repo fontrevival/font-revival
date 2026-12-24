@@ -4,7 +4,7 @@ Eight patterned brass-rule profiles from the Philadelphia stock in the 1896 Coll
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**8 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**8 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/AmericanTypeFoundersCompanyPatternedBrassRules1896-Regular.otf) · [TTF](fonts/AmericanTypeFoundersCompanyPatternedBrassRules1896-Regular.ttf) · [WOFF2](web/AmericanTypeFoundersCompanyPatternedBrassRules1896-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -102,10 +102,12 @@ The fonts and editable font source data are available under your choice of the [
 
 **Observed:** The stock numbers match the original 1892 Brass Rules printing and the 1896 reprint.
 
-**Interpreted or new:** Each outline traces a measured run of the original repeating design. The catalogue shows rule strips for cutting to length.
+**Interpreted or new:** The runs retain the observed numbers of marks and the original advances. Repeated profiles are averaged to level the rails, restore the teeth and maintain clear spaces between the individual bars. The exact rounding of worn tips and the turns of the small waves are approximate.
 
 - [MacKellar, Smiths & Jordan 1892, printed folio 19, Brass Rules](https://archive.org/details/specimensofprint00mackrich/page/n21/mode/1up) — Original 1892 printing in the United States public domain. Native Internet Archive JP2. [Rights basis](https://archive.org/details/specimensofprint00mackrich).
 - [American Type Founders, 1896, part 3 PDF 6, printed folio 12, Specimens of Brass Rules](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-03-furniture-rule-music-greek-hebrew-publicdomain.pdf#page=6) — Original 1896 American specimen in the US public domain. Native CircuitousRoot scan leaf. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 498, printed page 488.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=498) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 500, printed page 490.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=500) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

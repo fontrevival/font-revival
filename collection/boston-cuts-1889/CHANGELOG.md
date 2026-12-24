@@ -1,5 +1,9 @@
 # Changes
 
+## 1.018
+
+- Restore the shading and outlines in eighteen hands. Level twelve stars and repair the fine returns and ink in the script initials.
+
 ## 1.017
 
 - Restore fine hatching and open detail in the railway cuts, wheeled vehicles, buildings and other Boston newspaper illustrations.

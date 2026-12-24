@@ -4,7 +4,7 @@ Engraved wave, scallop, slotted and diamond repetition patterns from the numbere
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**10 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**10 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/PonyBrassRulePatterns1893-Regular.otf) · [TTF](fonts/PonyBrassRulePatterns1893-Regular.ttf) · [WOFF2](web/PonyBrassRulePatterns1893-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -25,7 +25,7 @@ transparent background. Change `height` to resize it; the proportions are retain
 
 ```html
 <img src="collection/pony-brass-rule-patterns-1893/svg/pony-1893-p363-rule-270.svg"
-     alt="Brass Rule No. 270. Paired intertwined waves with heavier upper rule" height="96">
+     alt="Brass Rule No. 270. Opposed waves with a heavier upper stroke" height="96">
 ```
 
 An `<img>` has its own colour context: page CSS cannot recolour its internal
@@ -53,7 +53,7 @@ and two strengths of red. Each colour and opacity can be changed independently.
     --fr-tertiary-opacity: 0.25;
   }
 </style>
-<svg class="revival-cut" role="img" aria-label="Brass Rule No. 270. Paired intertwined waves with heavier upper rule">
+<svg class="revival-cut" role="img" aria-label="Brass Rule No. 270. Opposed waves with a heavier upper stroke">
   <use href="collection/pony-brass-rule-patterns-1893/web/icons.svg#pony-1893-p363-rule-270"></use>
 </svg>
 ```
@@ -78,7 +78,7 @@ the solid artwork; use the SVG examples above for three-tone artwork.
 <link rel="stylesheet" href="collection/pony-brass-rule-patterns-1893/web/icons.css">
 <span class="fr-icon fr-pony-1893-p363-rule-270" aria-hidden="true"
       style="font-size:96px;color:#a5422c"></span>
-<span>Brass Rule No. 270. Paired intertwined waves with heavier upper rule</span>
+<span>Brass Rule No. 270. Opposed waves with a heavier upper stroke</span>
 ```
 
 The example hides a decorative icon from screen readers and supplies visible
@@ -102,13 +102,15 @@ The fonts and editable font source data are available under your choice of the [
 
 **Observed:** The original numbered designs and their source crop locations are recorded in the inventory.
 
-**Interpreted or new:** The historical impressions supply the outlines and proportions. Digital tracing sets margins and smooths sampling edges.
+**Interpreted or new:** The historical impressions supply the outlines and proportions. Digital tracing sets margins and smooths sampling edges. Average the corresponding edges in the repeating brass runs. Fine line weights, worn turns and the corners of the printed strokes are approximate.
 
 - [Pony Specimen Book and Price List (1893–1894), printed p. 363, numbered ornament stock](https://books.google.com.au/books?id=WQdQAAAAYAAJ&focus=viewport&pg=PA363) — Nineteenth-century United States publication in the public domain. New York Public Library copy digitized by Google Books. [Rights basis](https://catalog.hathitrust.org/Record/008609009).
 - [Pony Specimen Book and Price List (1893–1894), printed p. 364, numbered ornament stock](https://books.google.com.au/books?id=WQdQAAAAYAAJ&focus=viewport&pg=PA364) — Nineteenth-century United States publication in the public domain. New York Public Library copy digitized by Google Books. [Rights basis](https://catalog.hathitrust.org/Record/008609009).
 - [Pony Specimen Book and Price List (1893–1894), printed p. 365, numbered ornament stock](https://books.google.com.au/books?id=WQdQAAAAYAAJ&focus=viewport&pg=PA365) — Nineteenth-century United States publication in the public domain. New York Public Library copy digitized by Google Books. [Rights basis](https://catalog.hathitrust.org/Record/008609009).
 - [Pony Specimen Book and Price List (1893–1894), printed p. 366, numbered ornament stock](https://books.google.com.au/books?id=WQdQAAAAYAAJ&focus=viewport&pg=PA366) — Nineteenth-century United States publication in the public domain. New York Public Library copy digitized by Google Books. [Rights basis](https://catalog.hathitrust.org/Record/008609009).
 - [Pony Specimen Book and Price List (1893–1894), printed p. 367, numbered ornament stock](https://books.google.com.au/books?id=WQdQAAAAYAAJ&focus=viewport&pg=PA367) — Nineteenth-century United States publication in the public domain. New York Public Library copy digitized by Google Books. [Rights basis](https://catalog.hathitrust.org/Record/008609009).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 499, printed page 489.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=499) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
+- [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 500, printed page 490.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=500) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

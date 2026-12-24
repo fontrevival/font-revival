@@ -180,3 +180,26 @@ the diameters of the rings are approximate. Fit each single-ink
 drawing to its earlier frame. The comparisons and measurements are
 in `electrotyped-corners.json`. The three tonal drawings follow the
 original prints.
+
+## Rule ends and the fine wave border
+
+Compare the thin rules with both ends of the heavy stroke. The
+fine lines in the triple rule on page 262 are weak in several
+places. The column and heading widths in Marder, Luse & Co.
+confirm the construction with square ends. Check all four
+strokes on the longer dotted rule. Between the two heavier
+strokes ten faint dots have individual positions. In the two
+Grimaldi strips the spots meet a separate fine rule. Keep the
+unequal intervals between them.
+
+On page 268 the four fine border pieces under the setting show
+the short turn and three lengths of the same small wave. Count
+one, two and four open waves respectively and fit their crests
+at the common pitch of 29.12 pixels. Compare the continuous edge
+of Chicago Nos. 364 and 365. The widths and the contact of the
+small dots with the rule are estimates from the Boston sheet.
+
+The observations in rule-measures.json identify the boxes,
+comparisons and placement of each path. The outlines in glyphs/
+are rounded to whole font units for the single ink impression.
+The density layers keep the original surface of the print.
