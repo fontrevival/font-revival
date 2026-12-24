@@ -4,7 +4,7 @@ Word pieces, setting dividers, floral terminals and joining ornaments printed al
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**61 icon(s) · Version 1.004 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**61 icon(s) · Version 1.005 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/BostonDisplayOrnaments1889-Regular.otf) · [TTF](fonts/BostonDisplayOrnaments1889-Regular.ttf) · [WOFF2](web/BostonDisplayOrnaments1889-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -100,9 +100,9 @@ The fonts and editable font source data are available under your choice of the [
 
 **Designer:** Ornament designers uncredited in the consulted specimen
 
-**Observed:** 61 distinct source ornaments with native locators and identified foundries. The collection includes independent terminal and divider impressions from Boston’s type settings.
+**Observed:** 61 distinct source ornaments with native locators and identified foundries. The collection includes independent terminal and divider impressions from Boston’s type settings. The Madisonian setting on page 81 shows the hooked dash twice. The Philadelphia specimen of 1876 shows it in two sizes.
 
-**Interpreted or new:** Source contours use reviewed ink thresholds, native crop areas and uniform scaling. Recorded speck cleanup excludes neighbouring sorts. Fitting the parts individually makes the collection usable as a set of display ornaments.
+**Interpreted or new:** Source contours use reviewed ink thresholds, native crop areas and uniform scaling. Recorded speck cleanup excludes neighbouring sorts. Fitting the parts individually makes the collection usable as a set of display ornaments. The profile of the Madisonian dash follows the larger impression after Fourth of July Oration. The fine terminal is fitted to the curve shared by the Philadelphia and Boston examples.
 
 - [Boston Type Foundry specimen (1889), Introduction set in the Kismet face sold by Boston Type Foundry; unnumbered introduction, PDF p. 9, archive leaf 9](https://archive.org/details/specimenbookfrom00unse/page/n9/mode/1up) — 1889 United States publication, public domain by age. Native image from the Library of Congress copy digitized for Internet Archive. [Rights basis](https://archive.org/metadata/specimenbookfrom00unse).
 - [Boston Type Foundry specimen (1889), Our Type Bodies; printed p. 5, PDF p. 11, archive leaf 11](https://archive.org/details/specimenbookfrom00unse/page/n11/mode/1up) — 1889 United States publication, public domain by age. Native image from the Library of Congress copy digitized for Internet Archive. [Rights basis](https://archive.org/metadata/specimenbookfrom00unse).
@@ -138,6 +138,9 @@ The fonts and editable font source data are available under your choice of the [
 - [American Type Founders Company Collective Specimen Book (1896), Aesthetic No. 2, printed p. 331](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-smallpart-221-aesthetic-no-2-dickinson-type-foundery-publicdomain.pdf) — United States specimen published in 1896, public domain by age. Original historical leaf in the CircuitousRoot Garland facsimile scan. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
 - [American Type Founders Company Collective Specimen Book (1896), Moxon, printed p. 345](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-smallpart-227-the-jagged-series-and-the-moxon-series-dickinson-type-foundery-publicdomain.pdf) — United States specimen published in 1896, public domain by age. Original historical leaf in the CircuitousRoot Garland facsimile scan. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
 - [Palmer & Rey, New Specimen Book, 1884, archive leaf n140](https://archive.org/details/newspecimenbook00palmrich/page/n140/mode/1up) — Printed in San Francisco in 1884. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/newspecimenbook00palmrich).
+- [The Printers’ Handy Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1876, archive n43, printed page 38](https://archive.org/details/printershandyboo00mack/page/n43/mode/1up) — United States publication of 1876. Public domain by age. [Rights basis](https://archive.org/details/printershandyboo00mack).
+- [Eleventh Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1878, archive n85, printed page 73](https://archive.org/details/eleventhbookofsp00mack/page/n85/mode/1up) — United States publication of 1878. Public domain by age. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
+- [Eleventh Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1885, archive n121, printed page 73](https://archive.org/details/cu31924032183760/page/n121/mode/1up) — United States publication of 1885. Public domain by age. [Rights basis](https://archive.org/details/cu31924032183760).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

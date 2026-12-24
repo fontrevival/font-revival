@@ -1,5 +1,9 @@
 # Changes
 
+## 1.005
+
+- Refine the Madisonian dash from the larger settings on Philadelphia pages 38 and 73.
+
 ## 1.004
 
 - Restore the triangular rules and the fine pinheads of two Æsthetic word ornaments.
