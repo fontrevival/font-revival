@@ -600,7 +600,7 @@
       "id": "mackellar",
       "name": "MacKellar, Smiths & Jordan",
       "description": "Philadelphia foundry stock from MacKellar, Smiths & Jordan specimens and identified reissues by its American Type Founders Company branch.",
-      "icon_count": 4821,
+      "icon_count": 4832,
       "plates": [
         "american-type-founders-company-almanac-and-technical-signs-1896",
         "american-type-founders-company-almanac-cuts-1896",
@@ -744,6 +744,7 @@
         "mackellar-dressmaking-and-retail-cuts-1878",
         "mackellar-eagle-emblems-1885",
         "mackellar-engraved-frames-1885",
+        "mackellar-excelsior-flourished-initials-1892",
         "mackellar-farm-and-horse-cuts-1885",
         "mackellar-figural-head-and-tail-pieces-1885",
         "mackellar-figural-pointers-1885",
@@ -104451,14 +104452,14 @@
       "id": "american-type-founders-company-pacific-handy-logotypes-1896",
       "name": "American Type Founders Company Pacific Handy Logotypes 1896",
       "style": "Regular",
-      "version": "1.002",
+      "version": "1.003",
       "year": 1896,
       "postscript_name": "AmericanTypeFoundersCompanyPacificHandyLogotypes1896-Regular",
       "foundry": "American Type Founders Company, San Francisco",
-      "designer": "Historical lettering artists and engravers uncredited",
+      "designer": "Excelsior Script by Alexander Kay. Other lettering artists and engravers uncredited.",
       "description": "Engraved commercial words, abbreviations and script initials from the four Handy Logotypes groups in the Pacific Coast Blue Book.",
-      "observed": "The two original plates show 68 numbered impressions in Groups A through D. The inventory links recurring impressions to their existing design IDs.",
-      "reconstructed": "The single-color outlines follow the printed lettering, shadows, internal rules and hatching. Each crop isolates the stock from its number and price. Compare the 1890 Chicago logotypes. Use their continuous turns to follow the faint edges in the single-ink Bought of lettering. Short connections through the weak parts of the original impressions are approximate.",
+      "observed": "The two original plates show 68 numbered impressions in Groups A through D. The inventory links recurring impressions to their existing design IDs. No. 566 repeats the flourished M of Check Line No. 69 in the 1878 MacKellar book.",
+      "reconstructed": "The single-color outlines follow the printed lettering, shadows, internal rules and hatching. Each crop isolates the stock from its number and price. Compare the 1890 Chicago logotypes. Use their continuous turns to follow the faint edges in the single-ink Bought of lettering. Short connections through the weak parts of the original impressions are approximate. The width of the fine strokes in No. 566 follows the larger 1896 impression. Thin connections between surviving strokes are approximate.",
       "copyright": "Copyright (c) 2026 Harold Lehmann",
       "license": "MIT OR OFL-1.1",
       "sample_text": "                                                ",
@@ -105808,7 +105809,7 @@
         },
         {
           "id": "american-type-founders-company-pacific-1896-p553-logotype-566",
-          "name": "M with entwined spiral swashes above and below",
+          "name": "Excelsior flourished initial M",
           "source_index": 1,
           "codepoint": "E02F",
           "glyph": "uniE02F",
@@ -105822,7 +105823,13 @@
             "commercial",
             "lettering",
             "logotype",
-            "billhead"
+            "billhead",
+            "Excelsior Script",
+            "penmanship",
+            "initial",
+            "letter",
+            "M",
+            "flourish"
           ]
         },
         {
@@ -437047,18 +437054,18 @@
       "schema_version": 1,
       "kind": "icons",
       "id": "mackellar-billhead-logotypes-1878",
-      "version": "1.000",
+      "version": "1.001",
       "name": "MacKellar Billhead Logotypes 1878",
       "style": "Regular",
       "year": 1878,
       "postscript_name": "MacKellarBillheadLogotypes1878-Regular",
       "foundry": "MacKellar, Smiths & Jordan, Philadelphia",
-      "designer": "Original engravers uncredited",
+      "designer": "Excelsior Script by Alexander Kay. Original engravers uncredited.",
       "license": "MIT OR OFL-1.1",
       "copyright": "Copyright (c) 2026 Harold Lehmann",
       "description": "Individually engraved and numbered billhead logotype stock for nineteenth-century stationery.",
-      "observed": "The original MacKellar catalogue preserves complete individual showings of the included stock. The source inventory records the later impressions and order sizes identified in the existing library.",
-      "reconstructed": "The clearest native outlines preserve the engraved detail. The inventory cross-references related dimensions, reflections and prior stock.",
+      "observed": "The original MacKellar catalogue preserves complete individual showings of the included stock. The source inventory records the later impressions and order sizes identified in the existing library. No. 86 opens with the flourished B of Excelsior Script.",
+      "reconstructed": "The clearest native outlines preserve the engraved detail. The inventory cross-references related dimensions, reflections and prior stock. The curves in the Excelsior lettering follow the 1878 impressions with faint crossings checked against the 1885 printing. Thin connections between surviving strokes are approximate.",
       "sources": [
         {
           "file": "reference/msj-1878-p725-n627.jp2",
@@ -437168,17 +437175,26 @@
           "specimen_number": "86",
           "codepoint": "E005",
           "glyph": "uniE005",
-          "source_index": 1,
+          "source_index": 0,
           "pdf_page": null,
           "printed_page": null,
-          "source_label": "MacKellar, Smiths & Jordan, 1885, p. 725, No. 86",
-          "source_location": "1885 specimen, printed p. 725, archive leaf n805",
+          "source_label": "MacKellar, Smiths & Jordan, 1878, p. 725, No. 86",
+          "source_location": "1878 specimen, printed p. 725, archive leaf n627",
           "tags": [
             "letterpress",
             "engraving",
-            "billhead-logotype"
+            "billhead-logotype",
+            "Excelsior Script",
+            "penmanship"
           ],
-          "recommended_min_px": 100
+          "recommended_min_px": 100,
+          "catalogue_location": {
+            "source_index": 1,
+            "printed_page": null,
+            "pdf_page": null,
+            "source_label": "MacKellar, Smiths & Jordan, 1885, p. 725, No. 86",
+            "source_location": "1885 specimen, printed p. 725, archive leaf n805"
+          }
         },
         {
           "id": "mackellar-1878-p725-billhead-logotype-88",
@@ -443953,18 +443969,18 @@
       "schema_version": 1,
       "kind": "icons",
       "id": "mackellar-check-lines-1878",
-      "version": "1.000",
+      "version": "1.001",
       "name": "MacKellar Check Lines 1878",
       "style": "Regular",
       "year": 1878,
       "postscript_name": "MacKellarCheckLines1878-Regular",
       "foundry": "MacKellar, Smiths & Jordan, Philadelphia",
-      "designer": "Original engravers uncredited",
+      "designer": "Excelsior Script by Alexander Kay. Original engravers uncredited.",
       "license": "MIT OR OFL-1.1",
       "copyright": "Copyright (c) 2026 Harold Lehmann",
       "description": "Individually engraved and numbered check line stock for nineteenth-century stationery.",
-      "observed": "The original MacKellar catalogue preserves complete individual showings of the included stock. The source inventory records the later impressions and order sizes identified in the existing library.",
-      "reconstructed": "The clearest native outlines preserve the engraved detail. The inventory cross-references related dimensions, reflections and prior stock.",
+      "observed": "The original MacKellar catalogue preserves complete individual showings of the included stock. The source inventory records the later impressions and order sizes identified in the existing library. The flourished initials of Excelsior Script appear in Nos. 74–76, 78, 80, 81, 83, 84 and 89.",
+      "reconstructed": "The clearest native outlines preserve the engraved detail. The inventory cross-references related dimensions, reflections and prior stock. The curves in the Excelsior lettering follow the 1878 impressions with faint crossings checked against the 1885 printing. Thin connections between surviving strokes are approximate.",
       "sources": [
         {
           "file": "reference/msj-1878-p728-n633.jp2",
@@ -444218,17 +444234,26 @@
           "specimen_number": "74",
           "codepoint": "E00D",
           "glyph": "uniE00D",
-          "source_index": 1,
+          "source_index": 0,
           "pdf_page": null,
           "printed_page": null,
-          "source_label": "MacKellar, Smiths & Jordan, 1885, p. 728, No. 74",
-          "source_location": "1885 specimen, printed p. 728, archive leaf n813",
+          "source_label": "MacKellar, Smiths & Jordan, 1878, p. 728, No. 74",
+          "source_location": "1878 specimen, printed p. 728, archive leaf n633",
           "tags": [
             "letterpress",
             "engraving",
-            "check-line"
+            "check-line",
+            "Excelsior Script",
+            "penmanship"
           ],
-          "recommended_min_px": 86
+          "recommended_min_px": 86,
+          "catalogue_location": {
+            "source_index": 1,
+            "printed_page": null,
+            "pdf_page": null,
+            "source_label": "MacKellar, Smiths & Jordan, 1885, p. 728, No. 74",
+            "source_location": "1885 specimen, printed p. 728, archive leaf n813"
+          }
         },
         {
           "id": "mackellar-1878-p728-check-line-12",
@@ -444326,17 +444351,26 @@
           "specimen_number": "75",
           "codepoint": "E013",
           "glyph": "uniE013",
-          "source_index": 1,
+          "source_index": 0,
           "pdf_page": null,
           "printed_page": null,
-          "source_label": "MacKellar, Smiths & Jordan, 1885, p. 728, No. 75",
-          "source_location": "1885 specimen, printed p. 728, archive leaf n813",
+          "source_label": "MacKellar, Smiths & Jordan, 1878, p. 728, No. 75",
+          "source_location": "1878 specimen, printed p. 728, archive leaf n633",
           "tags": [
             "letterpress",
             "engraving",
-            "check-line"
+            "check-line",
+            "Excelsior Script",
+            "penmanship"
           ],
-          "recommended_min_px": 86
+          "recommended_min_px": 86,
+          "catalogue_location": {
+            "source_index": 1,
+            "printed_page": null,
+            "pdf_page": null,
+            "source_label": "MacKellar, Smiths & Jordan, 1885, p. 728, No. 75",
+            "source_location": "1885 specimen, printed p. 728, archive leaf n813"
+          }
         },
         {
           "id": "mackellar-1878-p728-check-line-76",
@@ -444344,17 +444378,26 @@
           "specimen_number": "76",
           "codepoint": "E014",
           "glyph": "uniE014",
-          "source_index": 1,
+          "source_index": 0,
           "pdf_page": null,
           "printed_page": null,
-          "source_label": "MacKellar, Smiths & Jordan, 1885, p. 728, No. 76",
-          "source_location": "1885 specimen, printed p. 728, archive leaf n813",
+          "source_label": "MacKellar, Smiths & Jordan, 1878, p. 728, No. 76",
+          "source_location": "1878 specimen, printed p. 728, archive leaf n633",
           "tags": [
             "letterpress",
             "engraving",
-            "check-line"
+            "check-line",
+            "Excelsior Script",
+            "penmanship"
           ],
-          "recommended_min_px": 86
+          "recommended_min_px": 86,
+          "catalogue_location": {
+            "source_index": 1,
+            "printed_page": null,
+            "pdf_page": null,
+            "source_label": "MacKellar, Smiths & Jordan, 1885, p. 728, No. 76",
+            "source_location": "1885 specimen, printed p. 728, archive leaf n813"
+          }
         },
         {
           "id": "mackellar-1878-p728-check-line-77",
@@ -444380,17 +444423,26 @@
           "specimen_number": "78",
           "codepoint": "E016",
           "glyph": "uniE016",
-          "source_index": 1,
+          "source_index": 0,
           "pdf_page": null,
           "printed_page": null,
-          "source_label": "MacKellar, Smiths & Jordan, 1885, p. 728, No. 78",
-          "source_location": "1885 specimen, printed p. 728, archive leaf n813",
+          "source_label": "MacKellar, Smiths & Jordan, 1878, p. 728, No. 78",
+          "source_location": "1878 specimen, printed p. 728, archive leaf n633",
           "tags": [
             "letterpress",
             "engraving",
-            "check-line"
+            "check-line",
+            "Excelsior Script",
+            "penmanship"
           ],
-          "recommended_min_px": 86
+          "recommended_min_px": 86,
+          "catalogue_location": {
+            "source_index": 1,
+            "printed_page": null,
+            "pdf_page": null,
+            "source_label": "MacKellar, Smiths & Jordan, 1885, p. 728, No. 78",
+            "source_location": "1885 specimen, printed p. 728, archive leaf n813"
+          }
         },
         {
           "id": "mackellar-1878-p728-check-line-14",
@@ -444470,17 +444522,26 @@
           "specimen_number": "80",
           "codepoint": "E01B",
           "glyph": "uniE01B",
-          "source_index": 1,
+          "source_index": 0,
           "pdf_page": null,
           "printed_page": null,
-          "source_label": "MacKellar, Smiths & Jordan, 1885, p. 728, No. 80",
-          "source_location": "1885 specimen, printed p. 728, archive leaf n813",
+          "source_label": "MacKellar, Smiths & Jordan, 1878, p. 728, No. 80",
+          "source_location": "1878 specimen, printed p. 728, archive leaf n633",
           "tags": [
             "letterpress",
             "engraving",
-            "check-line"
+            "check-line",
+            "Excelsior Script",
+            "penmanship"
           ],
-          "recommended_min_px": 86
+          "recommended_min_px": 86,
+          "catalogue_location": {
+            "source_index": 1,
+            "printed_page": null,
+            "pdf_page": null,
+            "source_label": "MacKellar, Smiths & Jordan, 1885, p. 728, No. 80",
+            "source_location": "1885 specimen, printed p. 728, archive leaf n813"
+          }
         },
         {
           "id": "mackellar-1878-p728-check-line-82",
@@ -444506,17 +444567,26 @@
           "specimen_number": "81",
           "codepoint": "E01D",
           "glyph": "uniE01D",
-          "source_index": 1,
+          "source_index": 0,
           "pdf_page": null,
           "printed_page": null,
-          "source_label": "MacKellar, Smiths & Jordan, 1885, p. 728, No. 81",
-          "source_location": "1885 specimen, printed p. 728, archive leaf n813",
+          "source_label": "MacKellar, Smiths & Jordan, 1878, p. 728, No. 81",
+          "source_location": "1878 specimen, printed p. 728, archive leaf n633",
           "tags": [
             "letterpress",
             "engraving",
-            "check-line"
+            "check-line",
+            "Excelsior Script",
+            "penmanship"
           ],
-          "recommended_min_px": 86
+          "recommended_min_px": 86,
+          "catalogue_location": {
+            "source_index": 1,
+            "printed_page": null,
+            "pdf_page": null,
+            "source_label": "MacKellar, Smiths & Jordan, 1885, p. 728, No. 81",
+            "source_location": "1885 specimen, printed p. 728, archive leaf n813"
+          }
         },
         {
           "id": "mackellar-1878-p728-check-line-83",
@@ -444524,17 +444594,26 @@
           "specimen_number": "83",
           "codepoint": "E01E",
           "glyph": "uniE01E",
-          "source_index": 1,
+          "source_index": 0,
           "pdf_page": null,
           "printed_page": null,
-          "source_label": "MacKellar, Smiths & Jordan, 1885, p. 728, No. 83",
-          "source_location": "1885 specimen, printed p. 728, archive leaf n813",
+          "source_label": "MacKellar, Smiths & Jordan, 1878, p. 728, No. 83",
+          "source_location": "1878 specimen, printed p. 728, archive leaf n633",
           "tags": [
             "letterpress",
             "engraving",
-            "check-line"
+            "check-line",
+            "Excelsior Script",
+            "penmanship"
           ],
-          "recommended_min_px": 86
+          "recommended_min_px": 86,
+          "catalogue_location": {
+            "source_index": 1,
+            "printed_page": null,
+            "pdf_page": null,
+            "source_label": "MacKellar, Smiths & Jordan, 1885, p. 728, No. 83",
+            "source_location": "1885 specimen, printed p. 728, archive leaf n813"
+          }
         },
         {
           "id": "mackellar-1878-p728-check-line-84",
@@ -444542,17 +444621,26 @@
           "specimen_number": "84",
           "codepoint": "E01F",
           "glyph": "uniE01F",
-          "source_index": 1,
+          "source_index": 0,
           "pdf_page": null,
           "printed_page": null,
-          "source_label": "MacKellar, Smiths & Jordan, 1885, p. 728, No. 84",
-          "source_location": "1885 specimen, printed p. 728, archive leaf n813",
+          "source_label": "MacKellar, Smiths & Jordan, 1878, p. 728, No. 84",
+          "source_location": "1878 specimen, printed p. 728, archive leaf n633",
           "tags": [
             "letterpress",
             "engraving",
-            "check-line"
+            "check-line",
+            "Excelsior Script",
+            "penmanship"
           ],
-          "recommended_min_px": 86
+          "recommended_min_px": 86,
+          "catalogue_location": {
+            "source_index": 1,
+            "printed_page": null,
+            "pdf_page": null,
+            "source_label": "MacKellar, Smiths & Jordan, 1885, p. 728, No. 84",
+            "source_location": "1885 specimen, printed p. 728, archive leaf n813"
+          }
         },
         {
           "id": "mackellar-1878-p728-check-line-43",
@@ -444632,17 +444720,26 @@
           "specimen_number": "89",
           "codepoint": "E024",
           "glyph": "uniE024",
-          "source_index": 1,
+          "source_index": 0,
           "pdf_page": null,
           "printed_page": null,
-          "source_label": "MacKellar, Smiths & Jordan, 1885, p. 728, No. 89",
-          "source_location": "1885 specimen, printed p. 728, archive leaf n813",
+          "source_label": "MacKellar, Smiths & Jordan, 1878, p. 728, No. 89",
+          "source_location": "1878 specimen, printed p. 728, archive leaf n633",
           "tags": [
             "letterpress",
             "engraving",
-            "check-line"
+            "check-line",
+            "Excelsior Script",
+            "penmanship"
           ],
-          "recommended_min_px": 86
+          "recommended_min_px": 86,
+          "catalogue_location": {
+            "source_index": 1,
+            "printed_page": null,
+            "pdf_page": null,
+            "source_label": "MacKellar, Smiths & Jordan, 1885, p. 728, No. 89",
+            "source_location": "1885 specimen, printed p. 728, archive leaf n813"
+          }
         },
         {
           "id": "mackellar-1878-p728-check-line-52",
@@ -472544,6 +472641,420 @@
       "otf_uses_truetype_approximations": true,
       "characters": 20,
       "glyphs": 21
+    },
+    {
+      "schema_version": 1,
+      "id": "mackellar-excelsior-flourished-initials-1892",
+      "kind": "icons",
+      "name": "MacKellar Excelsior Flourished Initials 1892",
+      "style": "Regular",
+      "version": "1.000",
+      "year": 1892,
+      "postscript_name": "MacKellarExcelsiorFlourishedInitials1892-Regular",
+      "foundry": "MacKellar, Smiths & Jordan",
+      "designer": "Alexander Kay",
+      "license": "MIT OR OFL-1.1",
+      "copyright": "Copyright (c) 2026 Harold Lehmann",
+      "description": "Eleven script initials with intersecting hairlines, shaded strokes and sweeping lower loops.",
+      "observed": "The two sets of capitals in the 42-point script on page 50a of the Compact Book of Specimens include flourished A, C and P. The earlier Four-Line Small Pica has the same A and P with H, I and N. Look for B, D, O, R and T at the start of words in the billhead and check lines.",
+      "reconstructed": "Each outline follows the changing width of the strokes in the printed initial. Repeated impressions supply fine details at the crossings. The page tilt is removed. Surrounding letters, type sizes and word spacing are excluded.",
+      "sources": [
+        {
+          "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n53, printed page 50a",
+          "url": "https://archive.org/details/specimensofprint00mackrich/page/n53/mode/1up",
+          "file": "reference/mackellar-1892-n0053-upright.png",
+          "rights": "United States publication of 1892. Public domain by age.",
+          "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+          "sha256": "19c9f5c72e45ef7c615acc180cebafee893a06377d55849aca6374ee3793421f",
+          "pixels": [
+            3336,
+            5010
+          ],
+          "pdf_page": null,
+          "archive_leaf": 53,
+          "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0053.jp2",
+          "printed_folio": "50a",
+          "camera_sha256": "9cb312bd52cf0750254eedd4255051d645428923c912014af6a0700cf2b8fd3c",
+          "camera_pixels": [
+            5010,
+            3336
+          ],
+          "clockwise": 90,
+          "conversion": "Turn the original camera image clockwise by the signed angle in degrees, then retain the greyscale samples without scaling."
+        },
+        {
+          "title": "The Printers’ Handy Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1876, archive n39, printed page 36",
+          "file": "reference/mackellar-1876-n0039.jp2",
+          "url": "https://archive.org/details/printershandyboo00mack/page/n39/mode/1up",
+          "rights_url": "https://archive.org/details/printershandyboo00mack",
+          "rights": "United States publication of 1876. Public domain by age. Library of Congress copy.",
+          "archive_leaf": 39,
+          "archive_member": "printershandyboo00mack_jp2/printershandyboo00mack_0039.jp2",
+          "pixels": [
+            2696,
+            3686
+          ],
+          "sha256": "5d08b17b8c804e236e720ccec100a671b73c8636e12b5f52895a08b0a5ae8588",
+          "pdf_page": null,
+          "printed_page": 36
+        },
+        {
+          "file": "reference/msj-1878-p725-n627.jp2",
+          "title": "Card and Billhead Logotypes, Eleventh Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1878, archive n627, printed page 725",
+          "archive_leaf": 627,
+          "printed_page": 725,
+          "sha256": "c6e8f4975a40962b0080b2ae1567c407d84e75e3393a93fe2484ea66e3d8f37f",
+          "pixels": [
+            3150,
+            4271
+          ],
+          "url": "https://archive.org/details/eleventhbookofsp00mack/page/n627/mode/1up",
+          "rights_url": "https://archive.org/details/eleventhbookofsp00mack",
+          "rights": "United States original published in 1878, public domain.",
+          "pdf_page": null,
+          "archive_member": "eleventhbookofsp00mack_jp2/eleventhbookofsp00mack_0627.jp2"
+        },
+        {
+          "file": "reference/msj-1878-p728-n633.jp2",
+          "title": "Check Lines, Eleventh Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1878, archive n633, printed page 728",
+          "archive_leaf": 633,
+          "printed_page": 728,
+          "sha256": "1358fa3650b00b34c933c4ee9ad490b8bca9ad5a89c5007c672e0645fef952e6",
+          "pixels": [
+            3150,
+            4271
+          ],
+          "url": "https://archive.org/details/eleventhbookofsp00mack/page/n633/mode/1up",
+          "rights_url": "https://archive.org/details/eleventhbookofsp00mack",
+          "rights": "United States original published in 1878, public domain.",
+          "pdf_page": null,
+          "archive_member": "eleventhbookofsp00mack_jp2/eleventhbookofsp00mack_0633.jp2"
+        },
+        {
+          "file": "reference/msj-1878-p53-n51.jp2",
+          "title": "Excelsior Scripts, Eleventh Book of Specimens, MacKellar, Smiths & Jordan, 1878, printed page 53",
+          "archive_leaf": 51,
+          "printed_page": 53,
+          "sha256": "3c867f9b750b2346af5bcf771c24c4d5c1e317f2db5f9be0838d2203c4d5c1c3",
+          "pixels": [
+            3158,
+            4247
+          ],
+          "url": "https://archive.org/details/eleventhbookofsp00mack/page/n51/mode/1up",
+          "rights_url": "https://archive.org/details/eleventhbookofsp00mack",
+          "rights": "United States original published in 1878, public domain.",
+          "pdf_page": null,
+          "archive_member": "eleventhbookofsp00mack_jp2/eleventhbookofsp00mack_0051.jp2"
+        },
+        {
+          "title": "Excelsior Scripts, MacKellar, Smiths & Jordan, 1885, printed page 53",
+          "url": "https://archive.org/details/cu31924032183760/page/n57/mode/1up",
+          "rights_url": "https://archive.org/details/cu31924032183760",
+          "archive_member": "cu31924032183760_jp2/cu31924032183760_0057.jp2",
+          "archive_leaf": 57,
+          "printed_page": 53,
+          "rights": "United States publication of 1885. Public domain by age. Cornell University copy.",
+          "sha256": "2fa1ca4687f9b6325c749750dee0640288216394f5a0a1b34ac29a6b3323eb93",
+          "file": "reference/msj-1885-p53-n57.jp2",
+          "pixels": [
+            2780,
+            3802
+          ],
+          "pdf_page": null
+        },
+        {
+          "file": "reference/msj-1885-p728-n813.jp2",
+          "title": "MacKellar, Smiths & Jordan, 1885, p. 728, Check Lines.",
+          "archive_leaf": 813,
+          "printed_page": 728,
+          "sha256": "7788ceb43510a0fa139c4a04113967ae8f28361db2a5d912c5a23d790d7fdb2b",
+          "pixels": [
+            2780,
+            3802
+          ],
+          "url": "https://archive.org/details/cu31924032183760/page/n813/mode/1up",
+          "rights_url": "https://archive.org/details/cu31924032183760",
+          "rights": "United States original published in 1885, public domain.",
+          "pdf_page": null
+        }
+      ],
+      "icons": [
+        {
+          "id": "mackellar-1892-excelsior-initial-a",
+          "name": "Excelsior flourished initial A",
+          "specimen_number": "A",
+          "source_label": "42 Point Script, Assures",
+          "tags": [
+            "letter",
+            "initial",
+            "A",
+            "Excelsior Script",
+            "penmanship",
+            "flourish"
+          ],
+          "codepoint": "E000",
+          "glyph": "uniE000",
+          "source_index": 0,
+          "printed_page": null,
+          "pdf_page": null,
+          "recommended_min_px": 150,
+          "credit": "Alexander Kay",
+          "source_location": "1892, archive n53, printed page 50a"
+        },
+        {
+          "id": "mackellar-1892-excelsior-initial-b",
+          "name": "Excelsior flourished initial B",
+          "specimen_number": "B",
+          "source_label": "Card and Billhead Logotypes, No. 86, Bought of",
+          "tags": [
+            "letter",
+            "initial",
+            "B",
+            "Excelsior Script",
+            "penmanship",
+            "flourish"
+          ],
+          "codepoint": "E001",
+          "glyph": "uniE001",
+          "source_index": 2,
+          "printed_page": null,
+          "pdf_page": null,
+          "recommended_min_px": 150,
+          "credit": "Alexander Kay",
+          "source_location": "1878, archive n627, printed page 725"
+        },
+        {
+          "id": "mackellar-1892-excelsior-initial-c",
+          "name": "Excelsior flourished initial C",
+          "specimen_number": "C",
+          "source_label": "42 Point Script, Coast",
+          "tags": [
+            "letter",
+            "initial",
+            "C",
+            "Excelsior Script",
+            "penmanship",
+            "flourish"
+          ],
+          "codepoint": "E002",
+          "glyph": "uniE002",
+          "source_index": 0,
+          "printed_page": null,
+          "pdf_page": null,
+          "recommended_min_px": 150,
+          "credit": "Alexander Kay",
+          "source_location": "1892, archive n53, printed page 50a"
+        },
+        {
+          "id": "mackellar-1892-excelsior-initial-d",
+          "name": "Excelsior flourished initial D",
+          "specimen_number": "D",
+          "source_label": "Check Lines, No. 74, Dr.",
+          "tags": [
+            "letter",
+            "initial",
+            "D",
+            "Excelsior Script",
+            "penmanship",
+            "flourish"
+          ],
+          "codepoint": "E003",
+          "glyph": "uniE003",
+          "source_index": 3,
+          "printed_page": null,
+          "pdf_page": null,
+          "recommended_min_px": 150,
+          "credit": "Alexander Kay",
+          "source_location": "1878, archive n633, printed page 728"
+        },
+        {
+          "id": "mackellar-1892-excelsior-initial-h",
+          "name": "Excelsior flourished initial H",
+          "specimen_number": "H",
+          "source_label": "Four-Line Small Pica Script, Humbugs",
+          "tags": [
+            "letter",
+            "initial",
+            "H",
+            "Excelsior Script",
+            "penmanship",
+            "flourish"
+          ],
+          "codepoint": "E004",
+          "glyph": "uniE004",
+          "source_index": 1,
+          "printed_page": null,
+          "pdf_page": null,
+          "recommended_min_px": 150,
+          "credit": "Alexander Kay",
+          "source_location": "1876, archive n39, printed page 36"
+        },
+        {
+          "id": "mackellar-1892-excelsior-initial-i",
+          "name": "Excelsior flourished initial I",
+          "specimen_number": "I",
+          "source_label": "Four-Line Small Pica Script, Institute",
+          "tags": [
+            "letter",
+            "initial",
+            "I",
+            "Excelsior Script",
+            "penmanship",
+            "flourish"
+          ],
+          "codepoint": "E005",
+          "glyph": "uniE005",
+          "source_index": 1,
+          "printed_page": null,
+          "pdf_page": null,
+          "recommended_min_px": 150,
+          "credit": "Alexander Kay",
+          "source_location": "1876, archive n39, printed page 36"
+        },
+        {
+          "id": "mackellar-1892-excelsior-initial-n",
+          "name": "Excelsior flourished initial N",
+          "specimen_number": "N",
+          "source_label": "Four-Line Small Pica Script, National",
+          "tags": [
+            "letter",
+            "initial",
+            "N",
+            "Excelsior Script",
+            "penmanship",
+            "flourish"
+          ],
+          "codepoint": "E006",
+          "glyph": "uniE006",
+          "source_index": 1,
+          "printed_page": null,
+          "pdf_page": null,
+          "recommended_min_px": 150,
+          "credit": "Alexander Kay",
+          "source_location": "1876, archive n39, printed page 36"
+        },
+        {
+          "id": "mackellar-1892-excelsior-initial-o",
+          "name": "Excelsior flourished initial O",
+          "specimen_number": "O",
+          "source_label": "Check Lines, No. 84, or Order",
+          "tags": [
+            "letter",
+            "initial",
+            "O",
+            "Excelsior Script",
+            "penmanship",
+            "flourish"
+          ],
+          "codepoint": "E007",
+          "glyph": "uniE007",
+          "source_index": 3,
+          "printed_page": null,
+          "pdf_page": null,
+          "recommended_min_px": 150,
+          "credit": "Alexander Kay",
+          "source_location": "1878, archive n633, printed page 728"
+        },
+        {
+          "id": "mackellar-1892-excelsior-initial-p",
+          "name": "Excelsior flourished initial P",
+          "specimen_number": "P",
+          "source_label": "42 Point Script, Protection",
+          "tags": [
+            "letter",
+            "initial",
+            "P",
+            "Excelsior Script",
+            "penmanship",
+            "flourish"
+          ],
+          "codepoint": "E008",
+          "glyph": "uniE008",
+          "source_index": 0,
+          "printed_page": null,
+          "pdf_page": null,
+          "recommended_min_px": 150,
+          "credit": "Alexander Kay",
+          "source_location": "1892, archive n53, printed page 50a"
+        },
+        {
+          "id": "mackellar-1892-excelsior-initial-r",
+          "name": "Excelsior flourished initial R",
+          "specimen_number": "R",
+          "source_label": "Check Lines, No. 89, Received",
+          "tags": [
+            "letter",
+            "initial",
+            "R",
+            "Excelsior Script",
+            "penmanship",
+            "flourish"
+          ],
+          "codepoint": "E009",
+          "glyph": "uniE009",
+          "source_index": 3,
+          "printed_page": null,
+          "pdf_page": null,
+          "recommended_min_px": 150,
+          "credit": "Alexander Kay",
+          "source_location": "1878, archive n633, printed page 728"
+        },
+        {
+          "id": "mackellar-1892-excelsior-initial-t",
+          "name": "Excelsior flourished initial T",
+          "specimen_number": "T",
+          "source_label": "Check Lines, No. 76, To",
+          "tags": [
+            "letter",
+            "initial",
+            "T",
+            "Excelsior Script",
+            "penmanship",
+            "flourish"
+          ],
+          "codepoint": "E00A",
+          "glyph": "uniE00A",
+          "source_index": 3,
+          "printed_page": null,
+          "pdf_page": null,
+          "recommended_min_px": 150,
+          "credit": "Alexander Kay",
+          "source_location": "1878, archive n633, printed page 728"
+        }
+      ],
+      "sample_text": "          ",
+      "font_export_glyphs": "encoded",
+      "cff_charstring_chunk_bytes": 48000,
+      "compact_svg_paths": true,
+      "sprite_max_bytes": 8000000,
+      "web_bundle_max_bytes": 95000000,
+      "proof_source_image": {
+        "max_pixels": 800,
+        "jpeg_quality": 91
+      },
+      "proof_tone_image": {
+        "max_pixels": 490,
+        "jpeg_quality": 91
+      },
+      "revival": {
+        "author": "Harold Lehmann",
+        "tools": [
+          "Potrace 1.16",
+          "FontTools",
+          "Pillow",
+          "skia-pathops 0.9.0"
+        ],
+        "notes": "The two Philadelphia books are identified by edition and printed page. Positions refer to the upright 1892 camera image and the 1876 Library of Congress leaf. Coordinates begin at the upper left."
+      },
+      "proof_specimen_labels": true,
+      "characters": 12,
+      "glyphs": 13,
+      "web_bundle_parts": [
+        {
+          "file": "mackellar-excelsior-flourished-initials-1892-web.zip",
+          "bytes": 92783
+        }
+      ]
     },
     {
       "schema_version": 1,
@@ -617465,6 +617976,10 @@
       "label": "Seals"
     },
     {
+      "id": "art-initials",
+      "label": "Decorated letters and figures"
+    },
+    {
       "id": "pin-nail-and-screw-heads",
       "label": "Pin, nail and screw heads"
     },
@@ -617515,10 +618030,6 @@
     {
       "id": "dancing-skating-and-masquerade",
       "label": "Dancing, skating and masquerade"
-    },
-    {
-      "id": "art-initials",
-      "label": "Decorated letters and figures"
     },
     {
       "id": "punctuation-and-reference-marks",
@@ -805413,7 +805924,7 @@
     },
     {
       "id": "american-type-founders-company-pacific-1896-p553-logotype-566",
-      "name": "M with entwined spiral swashes above and below",
+      "name": "Excelsior flourished initial M",
       "source_index": 1,
       "codepoint": "E02F",
       "glyph": "uniE02F",
@@ -805427,7 +805938,13 @@
         "commercial",
         "lettering",
         "logotype",
-        "billhead"
+        "billhead",
+        "Excelsior Script",
+        "penmanship",
+        "initial",
+        "letter",
+        "M",
+        "flourish"
       ],
       "advance_width": 960,
       "viewBox": "0 -940 960 1000",
@@ -805436,7 +805953,9 @@
       "plate": "american-type-founders-company-pacific-handy-logotypes-1896",
       "type": "cuts",
       "sections": [
-        "word-pieces"
+        "art-initials",
+        "word-pieces",
+        "ornamental-flourishes"
       ],
       "page": "icons/american-type-founders-company-pacific-1896-p553-logotype-566.html",
       "svg": "collection/american-type-founders-company-pacific-handy-logotypes-1896/svg/american-type-founders-company-pacific-1896-p553-logotype-566.svg",
@@ -1385566,17 +1386085,26 @@
       "specimen_number": "86",
       "codepoint": "E005",
       "glyph": "uniE005",
-      "source_index": 1,
+      "source_index": 0,
       "pdf_page": null,
       "printed_page": null,
-      "source_label": "MacKellar, Smiths & Jordan, 1885, p. 725, No. 86",
-      "source_location": "1885 specimen, printed p. 725, archive leaf n805",
+      "source_label": "MacKellar, Smiths & Jordan, 1878, p. 725, No. 86",
+      "source_location": "1878 specimen, printed p. 725, archive leaf n627",
       "tags": [
         "letterpress",
         "engraving",
-        "billhead-logotype"
+        "billhead-logotype",
+        "Excelsior Script",
+        "penmanship"
       ],
       "recommended_min_px": 100,
+      "catalogue_location": {
+        "source_index": 1,
+        "printed_page": null,
+        "pdf_page": null,
+        "source_label": "MacKellar, Smiths & Jordan, 1885, p. 725, No. 86",
+        "source_location": "1885 specimen, printed p. 725, archive leaf n805"
+      },
       "advance_width": 1786,
       "viewBox": "0 -1920 1786 2048",
       "aspect_ratio": 0.8720703125,
@@ -1385592,18 +1386120,18 @@
       "sprite": "collection/mackellar-billhead-logotypes-1878/web/icons.svg#mackellar-1878-p725-billhead-logotype-86",
       "css_class": "fr-icon fr-mackellar-1878-p725-billhead-logotype-86",
       "source": {
-        "file": "reference/msj-1885-p725-n805.jp2",
-        "title": "MacKellar, Smiths & Jordan, 1885, p. 725, Card and Billhead Logotypes.",
-        "archive_leaf": 805,
+        "file": "reference/msj-1878-p725-n627.jp2",
+        "title": "MacKellar, Smiths & Jordan, 1878, p. 725, Card and Billhead Logotypes.",
+        "archive_leaf": 627,
         "printed_page": 725,
-        "sha256": "f6a813e4bf27b2b0f084c70987008f8d9ad158c3b4f45152b2feccb28aaf1d9d",
+        "sha256": "c6e8f4975a40962b0080b2ae1567c407d84e75e3393a93fe2484ea66e3d8f37f",
         "pixels": [
-          2780,
-          3802
+          3150,
+          4271
         ],
-        "url": "https://archive.org/details/cu31924032183760/page/n805/mode/1up",
-        "rights_url": "https://archive.org/details/cu31924032183760",
-        "rights": "United States original published in 1885, public domain."
+        "url": "https://archive.org/details/eleventhbookofsp00mack/page/n627/mode/1up",
+        "rights_url": "https://archive.org/details/eleventhbookofsp00mack",
+        "rights": "United States original published in 1878, public domain."
       }
     },
     {
@@ -1398926,17 +1399454,26 @@
       "specimen_number": "74",
       "codepoint": "E00D",
       "glyph": "uniE00D",
-      "source_index": 1,
+      "source_index": 0,
       "pdf_page": null,
       "printed_page": null,
-      "source_label": "MacKellar, Smiths & Jordan, 1885, p. 728, No. 74",
-      "source_location": "1885 specimen, printed p. 728, archive leaf n813",
+      "source_label": "MacKellar, Smiths & Jordan, 1878, p. 728, No. 74",
+      "source_location": "1878 specimen, printed p. 728, archive leaf n633",
       "tags": [
         "letterpress",
         "engraving",
-        "check-line"
+        "check-line",
+        "Excelsior Script",
+        "penmanship"
       ],
       "recommended_min_px": 86,
+      "catalogue_location": {
+        "source_index": 1,
+        "printed_page": null,
+        "pdf_page": null,
+        "source_label": "MacKellar, Smiths & Jordan, 1885, p. 728, No. 74",
+        "source_location": "1885 specimen, printed p. 728, archive leaf n813"
+      },
       "advance_width": 1786,
       "viewBox": "0 -1920 1786 2048",
       "aspect_ratio": 0.8720703125,
@@ -1398953,18 +1399490,18 @@
       "sprite": "collection/mackellar-check-lines-1878/web/icons.svg#mackellar-1878-p728-check-line-74",
       "css_class": "fr-icon fr-mackellar-1878-p728-check-line-74",
       "source": {
-        "file": "reference/msj-1885-p728-n813.jp2",
-        "title": "MacKellar, Smiths & Jordan, 1885, p. 728, Check Lines.",
-        "archive_leaf": 813,
+        "file": "reference/msj-1878-p728-n633.jp2",
+        "title": "MacKellar, Smiths & Jordan, 1878, p. 728, Check Lines.",
+        "archive_leaf": 633,
         "printed_page": 728,
-        "sha256": "7788ceb43510a0fa139c4a04113967ae8f28361db2a5d912c5a23d790d7fdb2b",
+        "sha256": "1358fa3650b00b34c933c4ee9ad490b8bca9ad5a89c5007c672e0645fef952e6",
         "pixels": [
-          2780,
-          3802
+          3150,
+          4271
         ],
-        "url": "https://archive.org/details/cu31924032183760/page/n813/mode/1up",
-        "rights_url": "https://archive.org/details/cu31924032183760",
-        "rights": "United States original published in 1885, public domain."
+        "url": "https://archive.org/details/eleventhbookofsp00mack/page/n633/mode/1up",
+        "rights_url": "https://archive.org/details/eleventhbookofsp00mack",
+        "rights": "United States original published in 1878, public domain."
       }
     },
     {
@@ -1399208,17 +1399745,26 @@
       "specimen_number": "75",
       "codepoint": "E013",
       "glyph": "uniE013",
-      "source_index": 1,
+      "source_index": 0,
       "pdf_page": null,
       "printed_page": null,
-      "source_label": "MacKellar, Smiths & Jordan, 1885, p. 728, No. 75",
-      "source_location": "1885 specimen, printed p. 728, archive leaf n813",
+      "source_label": "MacKellar, Smiths & Jordan, 1878, p. 728, No. 75",
+      "source_location": "1878 specimen, printed p. 728, archive leaf n633",
       "tags": [
         "letterpress",
         "engraving",
-        "check-line"
+        "check-line",
+        "Excelsior Script",
+        "penmanship"
       ],
       "recommended_min_px": 86,
+      "catalogue_location": {
+        "source_index": 1,
+        "printed_page": null,
+        "pdf_page": null,
+        "source_label": "MacKellar, Smiths & Jordan, 1885, p. 728, No. 75",
+        "source_location": "1885 specimen, printed p. 728, archive leaf n813"
+      },
       "advance_width": 1786,
       "viewBox": "0 -1920 1786 2048",
       "aspect_ratio": 0.8720703125,
@@ -1399235,18 +1399781,18 @@
       "sprite": "collection/mackellar-check-lines-1878/web/icons.svg#mackellar-1878-p728-check-line-75",
       "css_class": "fr-icon fr-mackellar-1878-p728-check-line-75",
       "source": {
-        "file": "reference/msj-1885-p728-n813.jp2",
-        "title": "MacKellar, Smiths & Jordan, 1885, p. 728, Check Lines.",
-        "archive_leaf": 813,
+        "file": "reference/msj-1878-p728-n633.jp2",
+        "title": "MacKellar, Smiths & Jordan, 1878, p. 728, Check Lines.",
+        "archive_leaf": 633,
         "printed_page": 728,
-        "sha256": "7788ceb43510a0fa139c4a04113967ae8f28361db2a5d912c5a23d790d7fdb2b",
+        "sha256": "1358fa3650b00b34c933c4ee9ad490b8bca9ad5a89c5007c672e0645fef952e6",
         "pixels": [
-          2780,
-          3802
+          3150,
+          4271
         ],
-        "url": "https://archive.org/details/cu31924032183760/page/n813/mode/1up",
-        "rights_url": "https://archive.org/details/cu31924032183760",
-        "rights": "United States original published in 1885, public domain."
+        "url": "https://archive.org/details/eleventhbookofsp00mack/page/n633/mode/1up",
+        "rights_url": "https://archive.org/details/eleventhbookofsp00mack",
+        "rights": "United States original published in 1878, public domain."
       }
     },
     {
@@ -1399255,17 +1399801,26 @@
       "specimen_number": "76",
       "codepoint": "E014",
       "glyph": "uniE014",
-      "source_index": 1,
+      "source_index": 0,
       "pdf_page": null,
       "printed_page": null,
-      "source_label": "MacKellar, Smiths & Jordan, 1885, p. 728, No. 76",
-      "source_location": "1885 specimen, printed p. 728, archive leaf n813",
+      "source_label": "MacKellar, Smiths & Jordan, 1878, p. 728, No. 76",
+      "source_location": "1878 specimen, printed p. 728, archive leaf n633",
       "tags": [
         "letterpress",
         "engraving",
-        "check-line"
+        "check-line",
+        "Excelsior Script",
+        "penmanship"
       ],
       "recommended_min_px": 86,
+      "catalogue_location": {
+        "source_index": 1,
+        "printed_page": null,
+        "pdf_page": null,
+        "source_label": "MacKellar, Smiths & Jordan, 1885, p. 728, No. 76",
+        "source_location": "1885 specimen, printed p. 728, archive leaf n813"
+      },
       "advance_width": 1786,
       "viewBox": "0 -1920 1786 2048",
       "aspect_ratio": 0.8720703125,
@@ -1399282,18 +1399837,18 @@
       "sprite": "collection/mackellar-check-lines-1878/web/icons.svg#mackellar-1878-p728-check-line-76",
       "css_class": "fr-icon fr-mackellar-1878-p728-check-line-76",
       "source": {
-        "file": "reference/msj-1885-p728-n813.jp2",
-        "title": "MacKellar, Smiths & Jordan, 1885, p. 728, Check Lines.",
-        "archive_leaf": 813,
+        "file": "reference/msj-1878-p728-n633.jp2",
+        "title": "MacKellar, Smiths & Jordan, 1878, p. 728, Check Lines.",
+        "archive_leaf": 633,
         "printed_page": 728,
-        "sha256": "7788ceb43510a0fa139c4a04113967ae8f28361db2a5d912c5a23d790d7fdb2b",
+        "sha256": "1358fa3650b00b34c933c4ee9ad490b8bca9ad5a89c5007c672e0645fef952e6",
         "pixels": [
-          2780,
-          3802
+          3150,
+          4271
         ],
-        "url": "https://archive.org/details/cu31924032183760/page/n813/mode/1up",
-        "rights_url": "https://archive.org/details/cu31924032183760",
-        "rights": "United States original published in 1885, public domain."
+        "url": "https://archive.org/details/eleventhbookofsp00mack/page/n633/mode/1up",
+        "rights_url": "https://archive.org/details/eleventhbookofsp00mack",
+        "rights": "United States original published in 1878, public domain."
       }
     },
     {
@@ -1399349,17 +1399904,26 @@
       "specimen_number": "78",
       "codepoint": "E016",
       "glyph": "uniE016",
-      "source_index": 1,
+      "source_index": 0,
       "pdf_page": null,
       "printed_page": null,
-      "source_label": "MacKellar, Smiths & Jordan, 1885, p. 728, No. 78",
-      "source_location": "1885 specimen, printed p. 728, archive leaf n813",
+      "source_label": "MacKellar, Smiths & Jordan, 1878, p. 728, No. 78",
+      "source_location": "1878 specimen, printed p. 728, archive leaf n633",
       "tags": [
         "letterpress",
         "engraving",
-        "check-line"
+        "check-line",
+        "Excelsior Script",
+        "penmanship"
       ],
       "recommended_min_px": 86,
+      "catalogue_location": {
+        "source_index": 1,
+        "printed_page": null,
+        "pdf_page": null,
+        "source_label": "MacKellar, Smiths & Jordan, 1885, p. 728, No. 78",
+        "source_location": "1885 specimen, printed p. 728, archive leaf n813"
+      },
       "advance_width": 1786,
       "viewBox": "0 -1920 1786 2048",
       "aspect_ratio": 0.8720703125,
@@ -1399376,18 +1399940,18 @@
       "sprite": "collection/mackellar-check-lines-1878/web/icons.svg#mackellar-1878-p728-check-line-78",
       "css_class": "fr-icon fr-mackellar-1878-p728-check-line-78",
       "source": {
-        "file": "reference/msj-1885-p728-n813.jp2",
-        "title": "MacKellar, Smiths & Jordan, 1885, p. 728, Check Lines.",
-        "archive_leaf": 813,
+        "file": "reference/msj-1878-p728-n633.jp2",
+        "title": "MacKellar, Smiths & Jordan, 1878, p. 728, Check Lines.",
+        "archive_leaf": 633,
         "printed_page": 728,
-        "sha256": "7788ceb43510a0fa139c4a04113967ae8f28361db2a5d912c5a23d790d7fdb2b",
+        "sha256": "1358fa3650b00b34c933c4ee9ad490b8bca9ad5a89c5007c672e0645fef952e6",
         "pixels": [
-          2780,
-          3802
+          3150,
+          4271
         ],
-        "url": "https://archive.org/details/cu31924032183760/page/n813/mode/1up",
-        "rights_url": "https://archive.org/details/cu31924032183760",
-        "rights": "United States original published in 1885, public domain."
+        "url": "https://archive.org/details/eleventhbookofsp00mack/page/n633/mode/1up",
+        "rights_url": "https://archive.org/details/eleventhbookofsp00mack",
+        "rights": "United States original published in 1878, public domain."
       }
     },
     {
@@ -1399584,17 +1400148,26 @@
       "specimen_number": "80",
       "codepoint": "E01B",
       "glyph": "uniE01B",
-      "source_index": 1,
+      "source_index": 0,
       "pdf_page": null,
       "printed_page": null,
-      "source_label": "MacKellar, Smiths & Jordan, 1885, p. 728, No. 80",
-      "source_location": "1885 specimen, printed p. 728, archive leaf n813",
+      "source_label": "MacKellar, Smiths & Jordan, 1878, p. 728, No. 80",
+      "source_location": "1878 specimen, printed p. 728, archive leaf n633",
       "tags": [
         "letterpress",
         "engraving",
-        "check-line"
+        "check-line",
+        "Excelsior Script",
+        "penmanship"
       ],
       "recommended_min_px": 86,
+      "catalogue_location": {
+        "source_index": 1,
+        "printed_page": null,
+        "pdf_page": null,
+        "source_label": "MacKellar, Smiths & Jordan, 1885, p. 728, No. 80",
+        "source_location": "1885 specimen, printed p. 728, archive leaf n813"
+      },
       "advance_width": 1786,
       "viewBox": "0 -1920 1786 2048",
       "aspect_ratio": 0.8720703125,
@@ -1399611,18 +1400184,18 @@
       "sprite": "collection/mackellar-check-lines-1878/web/icons.svg#mackellar-1878-p728-check-line-80",
       "css_class": "fr-icon fr-mackellar-1878-p728-check-line-80",
       "source": {
-        "file": "reference/msj-1885-p728-n813.jp2",
-        "title": "MacKellar, Smiths & Jordan, 1885, p. 728, Check Lines.",
-        "archive_leaf": 813,
+        "file": "reference/msj-1878-p728-n633.jp2",
+        "title": "MacKellar, Smiths & Jordan, 1878, p. 728, Check Lines.",
+        "archive_leaf": 633,
         "printed_page": 728,
-        "sha256": "7788ceb43510a0fa139c4a04113967ae8f28361db2a5d912c5a23d790d7fdb2b",
+        "sha256": "1358fa3650b00b34c933c4ee9ad490b8bca9ad5a89c5007c672e0645fef952e6",
         "pixels": [
-          2780,
-          3802
+          3150,
+          4271
         ],
-        "url": "https://archive.org/details/cu31924032183760/page/n813/mode/1up",
-        "rights_url": "https://archive.org/details/cu31924032183760",
-        "rights": "United States original published in 1885, public domain."
+        "url": "https://archive.org/details/eleventhbookofsp00mack/page/n633/mode/1up",
+        "rights_url": "https://archive.org/details/eleventhbookofsp00mack",
+        "rights": "United States original published in 1878, public domain."
       }
     },
     {
@@ -1399678,17 +1400251,26 @@
       "specimen_number": "81",
       "codepoint": "E01D",
       "glyph": "uniE01D",
-      "source_index": 1,
+      "source_index": 0,
       "pdf_page": null,
       "printed_page": null,
-      "source_label": "MacKellar, Smiths & Jordan, 1885, p. 728, No. 81",
-      "source_location": "1885 specimen, printed p. 728, archive leaf n813",
+      "source_label": "MacKellar, Smiths & Jordan, 1878, p. 728, No. 81",
+      "source_location": "1878 specimen, printed p. 728, archive leaf n633",
       "tags": [
         "letterpress",
         "engraving",
-        "check-line"
+        "check-line",
+        "Excelsior Script",
+        "penmanship"
       ],
       "recommended_min_px": 86,
+      "catalogue_location": {
+        "source_index": 1,
+        "printed_page": null,
+        "pdf_page": null,
+        "source_label": "MacKellar, Smiths & Jordan, 1885, p. 728, No. 81",
+        "source_location": "1885 specimen, printed p. 728, archive leaf n813"
+      },
       "advance_width": 1786,
       "viewBox": "0 -1920 1786 2048",
       "aspect_ratio": 0.8720703125,
@@ -1399705,18 +1400287,18 @@
       "sprite": "collection/mackellar-check-lines-1878/web/icons.svg#mackellar-1878-p728-check-line-81",
       "css_class": "fr-icon fr-mackellar-1878-p728-check-line-81",
       "source": {
-        "file": "reference/msj-1885-p728-n813.jp2",
-        "title": "MacKellar, Smiths & Jordan, 1885, p. 728, Check Lines.",
-        "archive_leaf": 813,
+        "file": "reference/msj-1878-p728-n633.jp2",
+        "title": "MacKellar, Smiths & Jordan, 1878, p. 728, Check Lines.",
+        "archive_leaf": 633,
         "printed_page": 728,
-        "sha256": "7788ceb43510a0fa139c4a04113967ae8f28361db2a5d912c5a23d790d7fdb2b",
+        "sha256": "1358fa3650b00b34c933c4ee9ad490b8bca9ad5a89c5007c672e0645fef952e6",
         "pixels": [
-          2780,
-          3802
+          3150,
+          4271
         ],
-        "url": "https://archive.org/details/cu31924032183760/page/n813/mode/1up",
-        "rights_url": "https://archive.org/details/cu31924032183760",
-        "rights": "United States original published in 1885, public domain."
+        "url": "https://archive.org/details/eleventhbookofsp00mack/page/n633/mode/1up",
+        "rights_url": "https://archive.org/details/eleventhbookofsp00mack",
+        "rights": "United States original published in 1878, public domain."
       }
     },
     {
@@ -1399725,17 +1400307,26 @@
       "specimen_number": "83",
       "codepoint": "E01E",
       "glyph": "uniE01E",
-      "source_index": 1,
+      "source_index": 0,
       "pdf_page": null,
       "printed_page": null,
-      "source_label": "MacKellar, Smiths & Jordan, 1885, p. 728, No. 83",
-      "source_location": "1885 specimen, printed p. 728, archive leaf n813",
+      "source_label": "MacKellar, Smiths & Jordan, 1878, p. 728, No. 83",
+      "source_location": "1878 specimen, printed p. 728, archive leaf n633",
       "tags": [
         "letterpress",
         "engraving",
-        "check-line"
+        "check-line",
+        "Excelsior Script",
+        "penmanship"
       ],
       "recommended_min_px": 86,
+      "catalogue_location": {
+        "source_index": 1,
+        "printed_page": null,
+        "pdf_page": null,
+        "source_label": "MacKellar, Smiths & Jordan, 1885, p. 728, No. 83",
+        "source_location": "1885 specimen, printed p. 728, archive leaf n813"
+      },
       "advance_width": 1786,
       "viewBox": "0 -1920 1786 2048",
       "aspect_ratio": 0.8720703125,
@@ -1399752,18 +1400343,18 @@
       "sprite": "collection/mackellar-check-lines-1878/web/icons.svg#mackellar-1878-p728-check-line-83",
       "css_class": "fr-icon fr-mackellar-1878-p728-check-line-83",
       "source": {
-        "file": "reference/msj-1885-p728-n813.jp2",
-        "title": "MacKellar, Smiths & Jordan, 1885, p. 728, Check Lines.",
-        "archive_leaf": 813,
+        "file": "reference/msj-1878-p728-n633.jp2",
+        "title": "MacKellar, Smiths & Jordan, 1878, p. 728, Check Lines.",
+        "archive_leaf": 633,
         "printed_page": 728,
-        "sha256": "7788ceb43510a0fa139c4a04113967ae8f28361db2a5d912c5a23d790d7fdb2b",
+        "sha256": "1358fa3650b00b34c933c4ee9ad490b8bca9ad5a89c5007c672e0645fef952e6",
         "pixels": [
-          2780,
-          3802
+          3150,
+          4271
         ],
-        "url": "https://archive.org/details/cu31924032183760/page/n813/mode/1up",
-        "rights_url": "https://archive.org/details/cu31924032183760",
-        "rights": "United States original published in 1885, public domain."
+        "url": "https://archive.org/details/eleventhbookofsp00mack/page/n633/mode/1up",
+        "rights_url": "https://archive.org/details/eleventhbookofsp00mack",
+        "rights": "United States original published in 1878, public domain."
       }
     },
     {
@@ -1399772,17 +1400363,26 @@
       "specimen_number": "84",
       "codepoint": "E01F",
       "glyph": "uniE01F",
-      "source_index": 1,
+      "source_index": 0,
       "pdf_page": null,
       "printed_page": null,
-      "source_label": "MacKellar, Smiths & Jordan, 1885, p. 728, No. 84",
-      "source_location": "1885 specimen, printed p. 728, archive leaf n813",
+      "source_label": "MacKellar, Smiths & Jordan, 1878, p. 728, No. 84",
+      "source_location": "1878 specimen, printed p. 728, archive leaf n633",
       "tags": [
         "letterpress",
         "engraving",
-        "check-line"
+        "check-line",
+        "Excelsior Script",
+        "penmanship"
       ],
       "recommended_min_px": 86,
+      "catalogue_location": {
+        "source_index": 1,
+        "printed_page": null,
+        "pdf_page": null,
+        "source_label": "MacKellar, Smiths & Jordan, 1885, p. 728, No. 84",
+        "source_location": "1885 specimen, printed p. 728, archive leaf n813"
+      },
       "advance_width": 1786,
       "viewBox": "0 -1920 1786 2048",
       "aspect_ratio": 0.8720703125,
@@ -1399799,18 +1400399,18 @@
       "sprite": "collection/mackellar-check-lines-1878/web/icons.svg#mackellar-1878-p728-check-line-84",
       "css_class": "fr-icon fr-mackellar-1878-p728-check-line-84",
       "source": {
-        "file": "reference/msj-1885-p728-n813.jp2",
-        "title": "MacKellar, Smiths & Jordan, 1885, p. 728, Check Lines.",
-        "archive_leaf": 813,
+        "file": "reference/msj-1878-p728-n633.jp2",
+        "title": "MacKellar, Smiths & Jordan, 1878, p. 728, Check Lines.",
+        "archive_leaf": 633,
         "printed_page": 728,
-        "sha256": "7788ceb43510a0fa139c4a04113967ae8f28361db2a5d912c5a23d790d7fdb2b",
+        "sha256": "1358fa3650b00b34c933c4ee9ad490b8bca9ad5a89c5007c672e0645fef952e6",
         "pixels": [
-          2780,
-          3802
+          3150,
+          4271
         ],
-        "url": "https://archive.org/details/cu31924032183760/page/n813/mode/1up",
-        "rights_url": "https://archive.org/details/cu31924032183760",
-        "rights": "United States original published in 1885, public domain."
+        "url": "https://archive.org/details/eleventhbookofsp00mack/page/n633/mode/1up",
+        "rights_url": "https://archive.org/details/eleventhbookofsp00mack",
+        "rights": "United States original published in 1878, public domain."
       }
     },
     {
@@ -1400007,17 +1400607,26 @@
       "specimen_number": "89",
       "codepoint": "E024",
       "glyph": "uniE024",
-      "source_index": 1,
+      "source_index": 0,
       "pdf_page": null,
       "printed_page": null,
-      "source_label": "MacKellar, Smiths & Jordan, 1885, p. 728, No. 89",
-      "source_location": "1885 specimen, printed p. 728, archive leaf n813",
+      "source_label": "MacKellar, Smiths & Jordan, 1878, p. 728, No. 89",
+      "source_location": "1878 specimen, printed p. 728, archive leaf n633",
       "tags": [
         "letterpress",
         "engraving",
-        "check-line"
+        "check-line",
+        "Excelsior Script",
+        "penmanship"
       ],
       "recommended_min_px": 86,
+      "catalogue_location": {
+        "source_index": 1,
+        "printed_page": null,
+        "pdf_page": null,
+        "source_label": "MacKellar, Smiths & Jordan, 1885, p. 728, No. 89",
+        "source_location": "1885 specimen, printed p. 728, archive leaf n813"
+      },
       "advance_width": 1786,
       "viewBox": "0 -1920 1786 2048",
       "aspect_ratio": 0.8720703125,
@@ -1400034,18 +1400643,18 @@
       "sprite": "collection/mackellar-check-lines-1878/web/icons.svg#mackellar-1878-p728-check-line-89",
       "css_class": "fr-icon fr-mackellar-1878-p728-check-line-89",
       "source": {
-        "file": "reference/msj-1885-p728-n813.jp2",
-        "title": "MacKellar, Smiths & Jordan, 1885, p. 728, Check Lines.",
-        "archive_leaf": 813,
+        "file": "reference/msj-1878-p728-n633.jp2",
+        "title": "MacKellar, Smiths & Jordan, 1878, p. 728, Check Lines.",
+        "archive_leaf": 633,
         "printed_page": 728,
-        "sha256": "7788ceb43510a0fa139c4a04113967ae8f28361db2a5d912c5a23d790d7fdb2b",
+        "sha256": "1358fa3650b00b34c933c4ee9ad490b8bca9ad5a89c5007c672e0645fef952e6",
         "pixels": [
-          2780,
-          3802
+          3150,
+          4271
         ],
-        "url": "https://archive.org/details/cu31924032183760/page/n813/mode/1up",
-        "rights_url": "https://archive.org/details/cu31924032183760",
-        "rights": "United States original published in 1885, public domain."
+        "url": "https://archive.org/details/eleventhbookofsp00mack/page/n633/mode/1up",
+        "rights_url": "https://archive.org/details/eleventhbookofsp00mack",
+        "rights": "United States original published in 1878, public domain."
       }
     },
     {
@@ -1462657,6 +1463266,599 @@
           3150,
           4271
         ]
+      }
+    },
+    {
+      "id": "mackellar-1892-excelsior-initial-a",
+      "name": "Excelsior flourished initial A",
+      "specimen_number": "A",
+      "source_label": "42 Point Script, Assures",
+      "tags": [
+        "letter",
+        "initial",
+        "A",
+        "Excelsior Script",
+        "penmanship",
+        "flourish"
+      ],
+      "codepoint": "E000",
+      "glyph": "uniE000",
+      "source_index": 0,
+      "printed_page": null,
+      "pdf_page": null,
+      "recommended_min_px": 150,
+      "credit": "Alexander Kay",
+      "source_location": "1892, archive n53, printed page 50a",
+      "advance_width": 1261,
+      "viewBox": "0 -940 1261 1000",
+      "aspect_ratio": 1.261,
+      "collection": "mackellar",
+      "plate": "mackellar-excelsior-flourished-initials-1892",
+      "type": "initials",
+      "sections": [
+        "art-initials",
+        "ornamental-flourishes"
+      ],
+      "page": "icons/mackellar-1892-excelsior-initial-a.html",
+      "svg": "collection/mackellar-excelsior-flourished-initials-1892/svg/mackellar-1892-excelsior-initial-a.svg",
+      "sprite": "collection/mackellar-excelsior-flourished-initials-1892/web/icons.svg#mackellar-1892-excelsior-initial-a",
+      "css_class": "fr-icon fr-mackellar-1892-excelsior-initial-a",
+      "source": {
+        "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n53, printed page 50a",
+        "url": "https://archive.org/details/specimensofprint00mackrich/page/n53/mode/1up",
+        "file": "reference/mackellar-1892-n0053-upright.png",
+        "rights": "United States publication of 1892. Public domain by age.",
+        "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+        "sha256": "19c9f5c72e45ef7c615acc180cebafee893a06377d55849aca6374ee3793421f",
+        "pixels": [
+          3336,
+          5010
+        ],
+        "pdf_page": null,
+        "archive_leaf": 53,
+        "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0053.jp2",
+        "printed_folio": "50a",
+        "camera_sha256": "9cb312bd52cf0750254eedd4255051d645428923c912014af6a0700cf2b8fd3c",
+        "camera_pixels": [
+          5010,
+          3336
+        ],
+        "clockwise": 90,
+        "conversion": "Turn the original camera image clockwise by the signed angle in degrees, then retain the greyscale samples without scaling."
+      }
+    },
+    {
+      "id": "mackellar-1892-excelsior-initial-b",
+      "name": "Excelsior flourished initial B",
+      "specimen_number": "B",
+      "source_label": "Card and Billhead Logotypes, No. 86, Bought of",
+      "tags": [
+        "letter",
+        "initial",
+        "B",
+        "Excelsior Script",
+        "penmanship",
+        "flourish"
+      ],
+      "codepoint": "E001",
+      "glyph": "uniE001",
+      "source_index": 2,
+      "printed_page": null,
+      "pdf_page": null,
+      "recommended_min_px": 150,
+      "credit": "Alexander Kay",
+      "source_location": "1878, archive n627, printed page 725",
+      "advance_width": 1409,
+      "viewBox": "0 -940 1409 1000",
+      "aspect_ratio": 1.409,
+      "collection": "mackellar",
+      "plate": "mackellar-excelsior-flourished-initials-1892",
+      "type": "initials",
+      "sections": [
+        "art-initials",
+        "ornamental-flourishes"
+      ],
+      "page": "icons/mackellar-1892-excelsior-initial-b.html",
+      "svg": "collection/mackellar-excelsior-flourished-initials-1892/svg/mackellar-1892-excelsior-initial-b.svg",
+      "sprite": "collection/mackellar-excelsior-flourished-initials-1892/web/icons.svg#mackellar-1892-excelsior-initial-b",
+      "css_class": "fr-icon fr-mackellar-1892-excelsior-initial-b",
+      "source": {
+        "file": "reference/msj-1878-p725-n627.jp2",
+        "title": "Card and Billhead Logotypes, Eleventh Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1878, archive n627, printed page 725",
+        "archive_leaf": 627,
+        "printed_page": 725,
+        "sha256": "c6e8f4975a40962b0080b2ae1567c407d84e75e3393a93fe2484ea66e3d8f37f",
+        "pixels": [
+          3150,
+          4271
+        ],
+        "url": "https://archive.org/details/eleventhbookofsp00mack/page/n627/mode/1up",
+        "rights_url": "https://archive.org/details/eleventhbookofsp00mack",
+        "rights": "United States original published in 1878, public domain.",
+        "pdf_page": null,
+        "archive_member": "eleventhbookofsp00mack_jp2/eleventhbookofsp00mack_0627.jp2"
+      }
+    },
+    {
+      "id": "mackellar-1892-excelsior-initial-c",
+      "name": "Excelsior flourished initial C",
+      "specimen_number": "C",
+      "source_label": "42 Point Script, Coast",
+      "tags": [
+        "letter",
+        "initial",
+        "C",
+        "Excelsior Script",
+        "penmanship",
+        "flourish"
+      ],
+      "codepoint": "E002",
+      "glyph": "uniE002",
+      "source_index": 0,
+      "printed_page": null,
+      "pdf_page": null,
+      "recommended_min_px": 150,
+      "credit": "Alexander Kay",
+      "source_location": "1892, archive n53, printed page 50a",
+      "advance_width": 943,
+      "viewBox": "0 -940 943 1000",
+      "aspect_ratio": 0.943,
+      "collection": "mackellar",
+      "plate": "mackellar-excelsior-flourished-initials-1892",
+      "type": "initials",
+      "sections": [
+        "art-initials",
+        "ornamental-flourishes"
+      ],
+      "page": "icons/mackellar-1892-excelsior-initial-c.html",
+      "svg": "collection/mackellar-excelsior-flourished-initials-1892/svg/mackellar-1892-excelsior-initial-c.svg",
+      "sprite": "collection/mackellar-excelsior-flourished-initials-1892/web/icons.svg#mackellar-1892-excelsior-initial-c",
+      "css_class": "fr-icon fr-mackellar-1892-excelsior-initial-c",
+      "source": {
+        "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n53, printed page 50a",
+        "url": "https://archive.org/details/specimensofprint00mackrich/page/n53/mode/1up",
+        "file": "reference/mackellar-1892-n0053-upright.png",
+        "rights": "United States publication of 1892. Public domain by age.",
+        "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+        "sha256": "19c9f5c72e45ef7c615acc180cebafee893a06377d55849aca6374ee3793421f",
+        "pixels": [
+          3336,
+          5010
+        ],
+        "pdf_page": null,
+        "archive_leaf": 53,
+        "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0053.jp2",
+        "printed_folio": "50a",
+        "camera_sha256": "9cb312bd52cf0750254eedd4255051d645428923c912014af6a0700cf2b8fd3c",
+        "camera_pixels": [
+          5010,
+          3336
+        ],
+        "clockwise": 90,
+        "conversion": "Turn the original camera image clockwise by the signed angle in degrees, then retain the greyscale samples without scaling."
+      }
+    },
+    {
+      "id": "mackellar-1892-excelsior-initial-d",
+      "name": "Excelsior flourished initial D",
+      "specimen_number": "D",
+      "source_label": "Check Lines, No. 74, Dr.",
+      "tags": [
+        "letter",
+        "initial",
+        "D",
+        "Excelsior Script",
+        "penmanship",
+        "flourish"
+      ],
+      "codepoint": "E003",
+      "glyph": "uniE003",
+      "source_index": 3,
+      "printed_page": null,
+      "pdf_page": null,
+      "recommended_min_px": 150,
+      "credit": "Alexander Kay",
+      "source_location": "1878, archive n633, printed page 728",
+      "advance_width": 1104,
+      "viewBox": "0 -940 1104 1000",
+      "aspect_ratio": 1.104,
+      "collection": "mackellar",
+      "plate": "mackellar-excelsior-flourished-initials-1892",
+      "type": "initials",
+      "sections": [
+        "art-initials",
+        "ornamental-flourishes"
+      ],
+      "page": "icons/mackellar-1892-excelsior-initial-d.html",
+      "svg": "collection/mackellar-excelsior-flourished-initials-1892/svg/mackellar-1892-excelsior-initial-d.svg",
+      "sprite": "collection/mackellar-excelsior-flourished-initials-1892/web/icons.svg#mackellar-1892-excelsior-initial-d",
+      "css_class": "fr-icon fr-mackellar-1892-excelsior-initial-d",
+      "source": {
+        "file": "reference/msj-1878-p728-n633.jp2",
+        "title": "Check Lines, Eleventh Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1878, archive n633, printed page 728",
+        "archive_leaf": 633,
+        "printed_page": 728,
+        "sha256": "1358fa3650b00b34c933c4ee9ad490b8bca9ad5a89c5007c672e0645fef952e6",
+        "pixels": [
+          3150,
+          4271
+        ],
+        "url": "https://archive.org/details/eleventhbookofsp00mack/page/n633/mode/1up",
+        "rights_url": "https://archive.org/details/eleventhbookofsp00mack",
+        "rights": "United States original published in 1878, public domain.",
+        "pdf_page": null,
+        "archive_member": "eleventhbookofsp00mack_jp2/eleventhbookofsp00mack_0633.jp2"
+      }
+    },
+    {
+      "id": "mackellar-1892-excelsior-initial-h",
+      "name": "Excelsior flourished initial H",
+      "specimen_number": "H",
+      "source_label": "Four-Line Small Pica Script, Humbugs",
+      "tags": [
+        "letter",
+        "initial",
+        "H",
+        "Excelsior Script",
+        "penmanship",
+        "flourish"
+      ],
+      "codepoint": "E004",
+      "glyph": "uniE004",
+      "source_index": 1,
+      "printed_page": null,
+      "pdf_page": null,
+      "recommended_min_px": 150,
+      "credit": "Alexander Kay",
+      "source_location": "1876, archive n39, printed page 36",
+      "advance_width": 1164,
+      "viewBox": "0 -940 1164 1000",
+      "aspect_ratio": 1.164,
+      "collection": "mackellar",
+      "plate": "mackellar-excelsior-flourished-initials-1892",
+      "type": "initials",
+      "sections": [
+        "art-initials",
+        "ornamental-flourishes"
+      ],
+      "page": "icons/mackellar-1892-excelsior-initial-h.html",
+      "svg": "collection/mackellar-excelsior-flourished-initials-1892/svg/mackellar-1892-excelsior-initial-h.svg",
+      "sprite": "collection/mackellar-excelsior-flourished-initials-1892/web/icons.svg#mackellar-1892-excelsior-initial-h",
+      "css_class": "fr-icon fr-mackellar-1892-excelsior-initial-h",
+      "source": {
+        "title": "The Printers’ Handy Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1876, archive n39, printed page 36",
+        "file": "reference/mackellar-1876-n0039.jp2",
+        "url": "https://archive.org/details/printershandyboo00mack/page/n39/mode/1up",
+        "rights_url": "https://archive.org/details/printershandyboo00mack",
+        "rights": "United States publication of 1876. Public domain by age. Library of Congress copy.",
+        "archive_leaf": 39,
+        "archive_member": "printershandyboo00mack_jp2/printershandyboo00mack_0039.jp2",
+        "pixels": [
+          2696,
+          3686
+        ],
+        "sha256": "5d08b17b8c804e236e720ccec100a671b73c8636e12b5f52895a08b0a5ae8588",
+        "pdf_page": null,
+        "printed_page": 36
+      }
+    },
+    {
+      "id": "mackellar-1892-excelsior-initial-i",
+      "name": "Excelsior flourished initial I",
+      "specimen_number": "I",
+      "source_label": "Four-Line Small Pica Script, Institute",
+      "tags": [
+        "letter",
+        "initial",
+        "I",
+        "Excelsior Script",
+        "penmanship",
+        "flourish"
+      ],
+      "codepoint": "E005",
+      "glyph": "uniE005",
+      "source_index": 1,
+      "printed_page": null,
+      "pdf_page": null,
+      "recommended_min_px": 150,
+      "credit": "Alexander Kay",
+      "source_location": "1876, archive n39, printed page 36",
+      "advance_width": 1005,
+      "viewBox": "0 -940 1005 1000",
+      "aspect_ratio": 1.005,
+      "collection": "mackellar",
+      "plate": "mackellar-excelsior-flourished-initials-1892",
+      "type": "initials",
+      "sections": [
+        "art-initials",
+        "ornamental-flourishes"
+      ],
+      "page": "icons/mackellar-1892-excelsior-initial-i.html",
+      "svg": "collection/mackellar-excelsior-flourished-initials-1892/svg/mackellar-1892-excelsior-initial-i.svg",
+      "sprite": "collection/mackellar-excelsior-flourished-initials-1892/web/icons.svg#mackellar-1892-excelsior-initial-i",
+      "css_class": "fr-icon fr-mackellar-1892-excelsior-initial-i",
+      "source": {
+        "title": "The Printers’ Handy Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1876, archive n39, printed page 36",
+        "file": "reference/mackellar-1876-n0039.jp2",
+        "url": "https://archive.org/details/printershandyboo00mack/page/n39/mode/1up",
+        "rights_url": "https://archive.org/details/printershandyboo00mack",
+        "rights": "United States publication of 1876. Public domain by age. Library of Congress copy.",
+        "archive_leaf": 39,
+        "archive_member": "printershandyboo00mack_jp2/printershandyboo00mack_0039.jp2",
+        "pixels": [
+          2696,
+          3686
+        ],
+        "sha256": "5d08b17b8c804e236e720ccec100a671b73c8636e12b5f52895a08b0a5ae8588",
+        "pdf_page": null,
+        "printed_page": 36
+      }
+    },
+    {
+      "id": "mackellar-1892-excelsior-initial-n",
+      "name": "Excelsior flourished initial N",
+      "specimen_number": "N",
+      "source_label": "Four-Line Small Pica Script, National",
+      "tags": [
+        "letter",
+        "initial",
+        "N",
+        "Excelsior Script",
+        "penmanship",
+        "flourish"
+      ],
+      "codepoint": "E006",
+      "glyph": "uniE006",
+      "source_index": 1,
+      "printed_page": null,
+      "pdf_page": null,
+      "recommended_min_px": 150,
+      "credit": "Alexander Kay",
+      "source_location": "1876, archive n39, printed page 36",
+      "advance_width": 1232,
+      "viewBox": "0 -940 1232 1000",
+      "aspect_ratio": 1.232,
+      "collection": "mackellar",
+      "plate": "mackellar-excelsior-flourished-initials-1892",
+      "type": "initials",
+      "sections": [
+        "art-initials",
+        "ornamental-flourishes"
+      ],
+      "page": "icons/mackellar-1892-excelsior-initial-n.html",
+      "svg": "collection/mackellar-excelsior-flourished-initials-1892/svg/mackellar-1892-excelsior-initial-n.svg",
+      "sprite": "collection/mackellar-excelsior-flourished-initials-1892/web/icons.svg#mackellar-1892-excelsior-initial-n",
+      "css_class": "fr-icon fr-mackellar-1892-excelsior-initial-n",
+      "source": {
+        "title": "The Printers’ Handy Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1876, archive n39, printed page 36",
+        "file": "reference/mackellar-1876-n0039.jp2",
+        "url": "https://archive.org/details/printershandyboo00mack/page/n39/mode/1up",
+        "rights_url": "https://archive.org/details/printershandyboo00mack",
+        "rights": "United States publication of 1876. Public domain by age. Library of Congress copy.",
+        "archive_leaf": 39,
+        "archive_member": "printershandyboo00mack_jp2/printershandyboo00mack_0039.jp2",
+        "pixels": [
+          2696,
+          3686
+        ],
+        "sha256": "5d08b17b8c804e236e720ccec100a671b73c8636e12b5f52895a08b0a5ae8588",
+        "pdf_page": null,
+        "printed_page": 36
+      }
+    },
+    {
+      "id": "mackellar-1892-excelsior-initial-o",
+      "name": "Excelsior flourished initial O",
+      "specimen_number": "O",
+      "source_label": "Check Lines, No. 84, or Order",
+      "tags": [
+        "letter",
+        "initial",
+        "O",
+        "Excelsior Script",
+        "penmanship",
+        "flourish"
+      ],
+      "codepoint": "E007",
+      "glyph": "uniE007",
+      "source_index": 3,
+      "printed_page": null,
+      "pdf_page": null,
+      "recommended_min_px": 150,
+      "credit": "Alexander Kay",
+      "source_location": "1878, archive n633, printed page 728",
+      "advance_width": 968,
+      "viewBox": "0 -940 968 1000",
+      "aspect_ratio": 0.968,
+      "collection": "mackellar",
+      "plate": "mackellar-excelsior-flourished-initials-1892",
+      "type": "initials",
+      "sections": [
+        "art-initials",
+        "ornamental-flourishes"
+      ],
+      "page": "icons/mackellar-1892-excelsior-initial-o.html",
+      "svg": "collection/mackellar-excelsior-flourished-initials-1892/svg/mackellar-1892-excelsior-initial-o.svg",
+      "sprite": "collection/mackellar-excelsior-flourished-initials-1892/web/icons.svg#mackellar-1892-excelsior-initial-o",
+      "css_class": "fr-icon fr-mackellar-1892-excelsior-initial-o",
+      "source": {
+        "file": "reference/msj-1878-p728-n633.jp2",
+        "title": "Check Lines, Eleventh Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1878, archive n633, printed page 728",
+        "archive_leaf": 633,
+        "printed_page": 728,
+        "sha256": "1358fa3650b00b34c933c4ee9ad490b8bca9ad5a89c5007c672e0645fef952e6",
+        "pixels": [
+          3150,
+          4271
+        ],
+        "url": "https://archive.org/details/eleventhbookofsp00mack/page/n633/mode/1up",
+        "rights_url": "https://archive.org/details/eleventhbookofsp00mack",
+        "rights": "United States original published in 1878, public domain.",
+        "pdf_page": null,
+        "archive_member": "eleventhbookofsp00mack_jp2/eleventhbookofsp00mack_0633.jp2"
+      }
+    },
+    {
+      "id": "mackellar-1892-excelsior-initial-p",
+      "name": "Excelsior flourished initial P",
+      "specimen_number": "P",
+      "source_label": "42 Point Script, Protection",
+      "tags": [
+        "letter",
+        "initial",
+        "P",
+        "Excelsior Script",
+        "penmanship",
+        "flourish"
+      ],
+      "codepoint": "E008",
+      "glyph": "uniE008",
+      "source_index": 0,
+      "printed_page": null,
+      "pdf_page": null,
+      "recommended_min_px": 150,
+      "credit": "Alexander Kay",
+      "source_location": "1892, archive n53, printed page 50a",
+      "advance_width": 1132,
+      "viewBox": "0 -940 1132 1000",
+      "aspect_ratio": 1.132,
+      "collection": "mackellar",
+      "plate": "mackellar-excelsior-flourished-initials-1892",
+      "type": "initials",
+      "sections": [
+        "art-initials",
+        "ornamental-flourishes"
+      ],
+      "page": "icons/mackellar-1892-excelsior-initial-p.html",
+      "svg": "collection/mackellar-excelsior-flourished-initials-1892/svg/mackellar-1892-excelsior-initial-p.svg",
+      "sprite": "collection/mackellar-excelsior-flourished-initials-1892/web/icons.svg#mackellar-1892-excelsior-initial-p",
+      "css_class": "fr-icon fr-mackellar-1892-excelsior-initial-p",
+      "source": {
+        "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n53, printed page 50a",
+        "url": "https://archive.org/details/specimensofprint00mackrich/page/n53/mode/1up",
+        "file": "reference/mackellar-1892-n0053-upright.png",
+        "rights": "United States publication of 1892. Public domain by age.",
+        "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+        "sha256": "19c9f5c72e45ef7c615acc180cebafee893a06377d55849aca6374ee3793421f",
+        "pixels": [
+          3336,
+          5010
+        ],
+        "pdf_page": null,
+        "archive_leaf": 53,
+        "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0053.jp2",
+        "printed_folio": "50a",
+        "camera_sha256": "9cb312bd52cf0750254eedd4255051d645428923c912014af6a0700cf2b8fd3c",
+        "camera_pixels": [
+          5010,
+          3336
+        ],
+        "clockwise": 90,
+        "conversion": "Turn the original camera image clockwise by the signed angle in degrees, then retain the greyscale samples without scaling."
+      }
+    },
+    {
+      "id": "mackellar-1892-excelsior-initial-r",
+      "name": "Excelsior flourished initial R",
+      "specimen_number": "R",
+      "source_label": "Check Lines, No. 89, Received",
+      "tags": [
+        "letter",
+        "initial",
+        "R",
+        "Excelsior Script",
+        "penmanship",
+        "flourish"
+      ],
+      "codepoint": "E009",
+      "glyph": "uniE009",
+      "source_index": 3,
+      "printed_page": null,
+      "pdf_page": null,
+      "recommended_min_px": 150,
+      "credit": "Alexander Kay",
+      "source_location": "1878, archive n633, printed page 728",
+      "advance_width": 1194,
+      "viewBox": "0 -940 1194 1000",
+      "aspect_ratio": 1.194,
+      "collection": "mackellar",
+      "plate": "mackellar-excelsior-flourished-initials-1892",
+      "type": "initials",
+      "sections": [
+        "art-initials",
+        "ornamental-flourishes"
+      ],
+      "page": "icons/mackellar-1892-excelsior-initial-r.html",
+      "svg": "collection/mackellar-excelsior-flourished-initials-1892/svg/mackellar-1892-excelsior-initial-r.svg",
+      "sprite": "collection/mackellar-excelsior-flourished-initials-1892/web/icons.svg#mackellar-1892-excelsior-initial-r",
+      "css_class": "fr-icon fr-mackellar-1892-excelsior-initial-r",
+      "source": {
+        "file": "reference/msj-1878-p728-n633.jp2",
+        "title": "Check Lines, Eleventh Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1878, archive n633, printed page 728",
+        "archive_leaf": 633,
+        "printed_page": 728,
+        "sha256": "1358fa3650b00b34c933c4ee9ad490b8bca9ad5a89c5007c672e0645fef952e6",
+        "pixels": [
+          3150,
+          4271
+        ],
+        "url": "https://archive.org/details/eleventhbookofsp00mack/page/n633/mode/1up",
+        "rights_url": "https://archive.org/details/eleventhbookofsp00mack",
+        "rights": "United States original published in 1878, public domain.",
+        "pdf_page": null,
+        "archive_member": "eleventhbookofsp00mack_jp2/eleventhbookofsp00mack_0633.jp2"
+      }
+    },
+    {
+      "id": "mackellar-1892-excelsior-initial-t",
+      "name": "Excelsior flourished initial T",
+      "specimen_number": "T",
+      "source_label": "Check Lines, No. 76, To",
+      "tags": [
+        "letter",
+        "initial",
+        "T",
+        "Excelsior Script",
+        "penmanship",
+        "flourish"
+      ],
+      "codepoint": "E00A",
+      "glyph": "uniE00A",
+      "source_index": 3,
+      "printed_page": null,
+      "pdf_page": null,
+      "recommended_min_px": 150,
+      "credit": "Alexander Kay",
+      "source_location": "1878, archive n633, printed page 728",
+      "advance_width": 1138,
+      "viewBox": "0 -940 1138 1000",
+      "aspect_ratio": 1.138,
+      "collection": "mackellar",
+      "plate": "mackellar-excelsior-flourished-initials-1892",
+      "type": "initials",
+      "sections": [
+        "art-initials",
+        "ornamental-flourishes"
+      ],
+      "page": "icons/mackellar-1892-excelsior-initial-t.html",
+      "svg": "collection/mackellar-excelsior-flourished-initials-1892/svg/mackellar-1892-excelsior-initial-t.svg",
+      "sprite": "collection/mackellar-excelsior-flourished-initials-1892/web/icons.svg#mackellar-1892-excelsior-initial-t",
+      "css_class": "fr-icon fr-mackellar-1892-excelsior-initial-t",
+      "source": {
+        "file": "reference/msj-1878-p728-n633.jp2",
+        "title": "Check Lines, Eleventh Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1878, archive n633, printed page 728",
+        "archive_leaf": 633,
+        "printed_page": 728,
+        "sha256": "1358fa3650b00b34c933c4ee9ad490b8bca9ad5a89c5007c672e0645fef952e6",
+        "pixels": [
+          3150,
+          4271
+        ],
+        "url": "https://archive.org/details/eleventhbookofsp00mack/page/n633/mode/1up",
+        "rights_url": "https://archive.org/details/eleventhbookofsp00mack",
+        "rights": "United States original published in 1878, public domain.",
+        "pdf_page": null,
+        "archive_member": "eleventhbookofsp00mack_jp2/eleventhbookofsp00mack_0633.jp2"
       }
     },
     {

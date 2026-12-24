@@ -1,5 +1,9 @@
 # Changes
 
+## 1.003
+
+- Identify No. 566 as the flourished M of Excelsior Script and follow its fine strokes through the lower crossings.
+
 ## 1.002
 
 - Recover thin rules and curled strokes in the single-ink Bought of logotypes.

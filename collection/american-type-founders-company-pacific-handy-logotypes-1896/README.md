@@ -4,7 +4,7 @@ Engraved commercial words, abbreviations and script initials from the four Handy
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**49 icon(s) · Version 1.002 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**49 icon(s) · Version 1.003 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/AmericanTypeFoundersCompanyPacificHandyLogotypes1896-Regular.otf) · [TTF](fonts/AmericanTypeFoundersCompanyPacificHandyLogotypes1896-Regular.ttf) · [WOFF2](web/AmericanTypeFoundersCompanyPacificHandyLogotypes1896-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -98,11 +98,11 @@ The fonts and editable font source data are available under your choice of the [
 
 **Foundry:** American Type Founders Company, San Francisco
 
-**Designer:** Historical lettering artists and engravers uncredited
+**Designer:** Excelsior Script by Alexander Kay. Other lettering artists and engravers uncredited.
 
-**Observed:** The two original plates show 68 numbered impressions in Groups A through D. The inventory links recurring impressions to their existing design IDs.
+**Observed:** The two original plates show 68 numbered impressions in Groups A through D. The inventory links recurring impressions to their existing design IDs. No. 566 repeats the flourished M of Check Line No. 69 in the 1878 MacKellar book.
 
-**Interpreted or new:** The single-color outlines follow the printed lettering, shadows, internal rules and hatching. Each crop isolates the stock from its number and price. Compare the 1890 Chicago logotypes. Use their continuous turns to follow the faint edges in the single-ink Bought of lettering. Short connections through the weak parts of the original impressions are approximate.
+**Interpreted or new:** The single-color outlines follow the printed lettering, shadows, internal rules and hatching. Each crop isolates the stock from its number and price. Compare the 1890 Chicago logotypes. Use their continuous turns to follow the faint edges in the single-ink Bought of lettering. Short connections through the weak parts of the original impressions are approximate. The width of the fine strokes in No. 566 follows the larger 1896 impression. Thin connections between surviving strokes are approximate.
 
 - [Handy Logotypes, Pacific Coast Blue Book, 1896, printed p. 552](https://archive.org/details/pacificcoastblue00amerrich/page/n556/mode/1up) — Original United States catalogue printed in 1896, public domain by age. [Rights basis](https://archive.org/details/pacificcoastblue00amerrich).
 - [Handy Logotypes, Pacific Coast Blue Book, 1896, printed p. 553](https://archive.org/details/pacificcoastblue00amerrich/page/n557/mode/1up) — Original United States catalogue printed in 1896, public domain by age. [Rights basis](https://archive.org/details/pacificcoastblue00amerrich).
