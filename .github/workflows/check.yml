@@ -76,10 +76,10 @@ jobs:
             /collection/trinal-1888/
       - uses: actions/setup-python@v5
         with:
-          python-version: '3.12'
+          python-version-file: '.python-version'
           cache: pip
       - run: sudo apt-get update && sudo apt-get install -y libcairo2
-      - run: python -m pip install -r requirements.txt
+      - run: python -m pip install -r requirements-display.txt
       - run: python -m unittest discover -s tests
       - name: Load tracing metadata for gallery generation
         if: needs.plan.outputs.gallery == 'true'
@@ -102,6 +102,7 @@ jobs:
             /LICENSE
             /OFL.txt
             /FONT-LICENSES.txt
+            /.python-version
             /requirements.txt
             /scripts/
             /site/
@@ -109,7 +110,7 @@ jobs:
             ${{ matrix.paths }}
       - uses: actions/setup-python@v5
         with:
-          python-version: '3.12'
+          python-version-file: '.python-version'
           cache: pip
       - run: sudo apt-get update && sudo apt-get install -y libcairo2
       - run: python -m pip install -r requirements.txt

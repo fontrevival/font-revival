@@ -5,19 +5,33 @@ existing FreeType path. The A8 surface preserves transparent antialiased ink.
 """
 import ctypes
 import ctypes.util
+import sys
 from functools import lru_cache
+from pathlib import Path
 
 from fontTools.pens.basePen import BasePen
 from fontTools.svgLib.path import parse_path
 from PIL import Image
 
 
+def renderer_path():
+    if sys.prefix != sys.base_prefix:
+        local = Path(sys.prefix) / 'lib' / 'font-revival' / 'libcairo.so.2'
+        if local.is_file():
+            return str(local)
+    return ctypes.util.find_library('cairo')
+
+
 @lru_cache(maxsize=1)
 def cairo():
-    file = ctypes.util.find_library('cairo')
+    file = renderer_path()
     if not file:
         raise RuntimeError('Dense-outline rasterization requires Cairo 1.18.0 (libcairo2).')
+    # Load the matching pixel backend before Cairo resolves its shared libraries.
+    pixman = Path(file).with_name('libpixman-1.so.0')
+    backend = ctypes.CDLL(str(pixman)) if pixman.is_absolute() and pixman.is_file() else None
     lib = ctypes.CDLL(file)
+    lib._pixel_backend = backend
     ptr, integer, real = ctypes.c_void_p, ctypes.c_int, ctypes.c_double
     signatures = {
         'cairo_version_string': (ctypes.c_char_p, []),

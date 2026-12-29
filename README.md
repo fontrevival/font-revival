@@ -368,12 +368,12 @@ for the scope of this choice; standalone artwork, CSS, code and documentation us
 
 ## Build the collection
 
-Use Python 3.12. After installing the pinned dependencies, builds run offline.
+Use Python 3.14. After installing the pinned dependencies, builds run offline.
 
 ```sh
 git clone https://github.com/fontrevival/font-revival.git
 cd font-revival
-python3 -m venv .venv
+python3.14 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 python scripts/fontrevival.py build

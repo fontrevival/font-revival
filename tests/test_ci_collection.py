@@ -19,7 +19,7 @@ class CollectionSelectionTests(unittest.TestCase):
         self.assertEqual(plan, {'full': False, 'families': ['first-1880'], 'gallery': False, 'tests': True})
 
     def test_shared_tools_and_manual_audits_select_every_family(self):
-        for path in ('scripts/fontrevival.py', 'scripts/svg_paths.py', 'requirements.txt',
+        for path in ('scripts/fontrevival.py', 'scripts/svg_paths.py', 'requirements.txt', '.python-version',
                      'LICENSE', 'OFL.txt', 'FONT-LICENSES.txt', '.github/workflows/check.yml'):
             with self.subTest(path=path):
                 plan = ci.select_checks([path], self.families)
@@ -27,6 +27,12 @@ class CollectionSelectionTests(unittest.TestCase):
                 self.assertTrue(plan['gallery'])
                 self.assertEqual(plan['families'], self.families)
         self.assertTrue(ci.select_checks([], self.families, full=True)['full'])
+
+    def test_preparation_dependencies_run_tests_without_rebuilding_families(self):
+        for path in ('requirements-display.txt', 'requirements-tracing.txt'):
+            with self.subTest(path=path):
+                self.assertEqual(ci.select_checks([path], self.families),
+                                 {'full': False, 'families': [], 'gallery': False, 'tests': True})
 
     def test_gallery_edits_do_not_rebuild_unaffected_fonts(self):
         for path in ('site/shared.css', 'icons/example.html', 'catalog.json'):

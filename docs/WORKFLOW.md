@@ -191,6 +191,6 @@ split web bundle carries all three notices.
 `check` verifies character coverage, nonempty outlines, spacing across formats,
 reviewed character sizing limits, license metadata, checksums, and a clean rebuild
 in a temporary directory. It also prints advisory size outliers for visual review.
-Python 3.12 and `requirements.txt` define the reference environment used by CI.
+Python 3.14 and `requirements.txt` define the reference environment used by CI.
 Rendering may differ with platform font rasterizers; use the Linux CI environment
 for byte-for-byte comparisons. Source files and outputs are committed together.

@@ -7,7 +7,7 @@ reviewed OTF as `source/font.ttx`, the editable master used by release builds.
 
 ## Requirements
 
-Use Python 3.12, the pinned `requirements.txt`, and **Potrace 1.16**. The reference
+Use Python 3.14, the pinned `requirements.txt`, and **Potrace 1.16**. The reference
 Linux tool packages are Ubuntu 24.04 `potrace=1.16-2build1` and
 `libpotrace0=1.16-2build1`. Potrace is required for tracing; release builds and
 checks use the committed master without retracing. The script checks the
@@ -138,8 +138,11 @@ measurements of the specimen, not automatic letter-size normalisation.
 review this in words, especially for italic overhangs. The final sort in a row
 uses explicit bearings because it has no following origin to measure.
 
-`requirements-display.txt` pins NumPy 1.26.4 and SciPy 1.11.4 for this optional
+`requirements-display.txt` pins NumPy 2.4.4 and SciPy 1.17.1 for this optional
 preparation step. Normal builds and checks do not require either package.
+Individual method notes record the original preparation environment. When
+repeating a historical extraction, compare selected crop boxes and contours
+with the recorded evidence before replacing a master.
 
 ## Revising selected glyphs
 
@@ -243,6 +246,12 @@ Icon families with `font_export_glyphs: "encoded"` or a
 for full-detail tonal PNGs. Cairo renders the master's vector contours with
 nonzero winding and antialiasing, supporting outlines that exceed font-renderer
 limits. Other icon families use FreeType.
+
+On Linux with a different system Cairo, place the trusted, architecture-matched
+reference libraries `libcairo.so.2` and `libpixman-1.so.0` from Ubuntu 24.04
+in `.venv/lib/font-revival/`. Run the collection with `.venv/bin/python`.
+The renderer checks the Cairo version before use. This setup leaves the system
+libraries unchanged. Keep native binaries outside the repository's tracked files.
 
 ### Caption cleanup and orientation
 

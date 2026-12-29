@@ -15,7 +15,8 @@ ROOT = Path(__file__).resolve().parents[1]
 def select_checks(changed, available, full=False):
     changed, available = set(changed), set(available)
     full = full or any(
-        path in ('LICENSE', 'OFL.txt', 'FONT-LICENSES.txt', 'requirements.txt', '.github/workflows/check.yml', 'tests/test_tracing.py')
+        path in ('LICENSE', 'OFL.txt', 'FONT-LICENSES.txt', 'requirements.txt', '.python-version',
+                 '.github/workflows/check.yml', 'tests/test_tracing.py')
         or path.startswith('scripts/') and path != 'scripts/build_site.py'
         for path in changed)
     touched = {path.split('/')[1] for path in changed
@@ -29,7 +30,8 @@ def select_checks(changed, available, full=False):
             or len(path.split('/')) > 3 and path.split('/')[2] in ('fonts', 'web', 'svg', 'downloads'))
         for path in changed)
     tests = full or bool(touched) or gallery or any(
-        path.startswith(('tests/', 'scripts/')) for path in changed)
+        path in ('requirements-display.txt', 'requirements-tracing.txt')
+        or path.startswith(('tests/', 'scripts/')) for path in changed)
     return {'full': full, 'families': sorted(selected), 'gallery': gallery, 'tests': tests}
 
 
