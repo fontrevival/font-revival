@@ -1,0 +1,9 @@
+# MacKellar French Face 1876
+
+The Handy Book identifies the Fourth Uniform Series as French Face. Several different Romans share the John Bull passage. Read the body number with the series heading. The earlier Lightface has a Q tail that curls back through the bowl. In the French Face it bends just beneath the bowl. Look also at the hook in the lower loop of g.
+
+The Pica No. 12 in the 1892 Compact Book on page 149 supplies the full capitals, lining figures and most of the lowercase. In this impression a diagonal of W breaks. The same letter is intact in the Small Pica No. 11 on page 145. The x in “dexterous” on page 55 of the Handy Book completes the lowercase. The verses on that page supply the marks in “wife!”, “fill’d”, “birth;” and “earth:”. The small capitals come from the Pica No. 12 on page 105 of the 1878 Eleventh Book. The same page shows æ in “vigiliæ”, ë in “fringëd” and the curled question mark after “eludet”. Look for the paired f forms in “finem” and “effrenata”. The i is dotless beside f. The two cross strokes are separate in this impression. Use `dlig` for the optional fi and ff forms. Rotate these 1878 crops clockwise a quarter turn.
+
+Read each rectangle in inventory.json against the cited reference. The rectangles exclude the last coordinate on each axis. The recipe in tracing.json specifies the enlargement, contrast, softening and selection of ink components used to resolve the thin strokes. The small rotation after tracing follows the line of type. The figures share a width. The two small-cap substitutions use the same separately printed alphabet. All the body sizes share a digital scale.
+
+Run `PYTHONPATH=scripts python collection/mackellar-french-face-1876/source/prepare.py --output workspace/FrenchFace.otf` from the project root to reproduce the import font.

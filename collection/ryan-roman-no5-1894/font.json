@@ -3,7 +3,7 @@
   "id": "ryan-roman-no5-1894",
   "name": "Ryan Roman No. 5 1894",
   "style": "Regular",
-  "version": "1.000",
+  "version": "1.001",
   "postscript_name": "RyanRomanNo5-1894-Regular",
   "year": 1894,
   "designer": "Unidentified in the consulted specimen",
@@ -12,41 +12,53 @@
   "license": "MIT OR OFL-1.1",
   "copyright": "Copyright (c) 2026 Harold Lehmann",
   "sample_text": "A quiet garden near the river",
-  "observed": "The Pica No. 5 shows all three original alphabets. The corresponding Brevier showing supplies the complete original lining figure stock. Agate provides the sharper 2 and Pica prose supplies the comma.",
-  "reconstructed": "Digital metrics and spacing register the directly observed forms. Space has a digital advance.",
+  "observed": "The Ryan Pica No. 5 supplies the capitals, small capitals and lowercase on page 39, with a comma after lawgiver. The Brevier line on page 30 supplies the figures except for the clearer Agate 2 on page 26.",
+  "reconstructed": "The left stroke of A follows the faint print. Two narrow gaps separate the head serifs in w and small-cap W. Baseline alignment and spacing are editorial.",
   "sources": [
     {
       "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 39, Pica No. 5",
       "url": "https://archive.org/details/lateststandardfa00ryan/page/n45/mode/1up",
       "file": "reference/ryan-1894-leaf-45.jp2",
       "rights": "1894 United States publication, public domain by age. Original Internet Archive JP2 member.",
-      "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+      "rights_url": "https://archive.org/metadata/lateststandardfa00ryan",
+      "archive_leaf": 45,
+      "printed_page": 39,
+      "sha256": "906e7c2611e8be557cfca559caa53d32642706c6f26e176cc922d655930b62ce"
     },
     {
       "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 30, Brevier No. 5",
       "url": "https://archive.org/details/lateststandardfa00ryan/page/n36/mode/1up",
       "file": "reference/ryan-1894-leaf-36.jp2",
       "rights": "1894 United States publication, public domain by age. Original Internet Archive JP2 member.",
-      "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+      "rights_url": "https://archive.org/metadata/lateststandardfa00ryan",
+      "archive_leaf": 36,
+      "printed_page": 30,
+      "sha256": "bf4e3e0759cd03897d2995132a520996de4304d9bc3cf9687f6efc61aeefa1e1"
     },
     {
       "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 26, Agate No. 5, Nonpareil No. 5",
       "url": "https://archive.org/details/lateststandardfa00ryan/page/n32/mode/1up",
       "file": "reference/ryan-1894-leaf-32.jp2",
       "rights": "1894 United States publication, public domain by age. Original Internet Archive JP2 member.",
-      "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+      "rights_url": "https://archive.org/metadata/lateststandardfa00ryan",
+      "archive_leaf": 32,
+      "printed_page": 26,
+      "sha256": "8d01534432b96fb4d87161bced226576525c59902c4d80566d8dd22b0bd301ec"
     },
     {
       "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 36, Small Pica No. 5",
       "url": "https://archive.org/details/lateststandardfa00ryan/page/n42/mode/1up",
       "file": "reference/ryan-1894-leaf-42.jp2",
       "rights": "1894 United States publication, public domain by age. Original Internet Archive JP2 member.",
-      "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+      "rights_url": "https://archive.org/metadata/lateststandardfa00ryan",
+      "archive_leaf": 42,
+      "printed_page": 36,
+      "sha256": "05c6ef77b4722810e7621a61357853e9d5a13420332c675cf023b33945ba8ec5"
     }
   ],
   "character_style": "mixed-case",
   "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz1234567890,",
-  "character_set_notes": "The complete directly witnessed upper and lower alphabets, ten figures and listed punctuation are encoded. OpenType links the separately printed small capitals.",
+  "character_set_notes": "A–Z, a–z, 0–9, comma and space. The original small capitals use smcp and c2sc.",
   "revival": {
     "author": "Harold Lehmann",
     "tools": [
@@ -55,5 +67,6 @@
       "fontTools 4.64.0"
     ],
     "notes": "Exact original crop boxes, cleanup and row alignment are documented in source/."
-  }
+  },
+  "preserve_truetype_origins": true
 }

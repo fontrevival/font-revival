@@ -3,7 +3,7 @@
   "id": "ryan-roman-no11-1894",
   "name": "Ryan Roman No. 11 1894",
   "style": "Regular",
-  "version": "1.000",
+  "version": "1.001",
   "postscript_name": "RyanRomanNo11-1894-Regular",
   "year": 1894,
   "designer": "Unidentified in the consulted specimen",
@@ -12,34 +12,130 @@
   "license": "MIT OR OFL-1.1",
   "copyright": "Copyright (c) 2026 Harold Lehmann",
   "sample_text": "A quiet garden near the river.",
-  "observed": "The Long Primer specimen supplies both complete alphabets, a separate small-cap alphabet and ten figures. The period comes from an adjacent passage.",
-  "reconstructed": "Digital metrics and spacing register the directly observed forms. Space has a digital advance.",
+  "observed": "The Ryan Long Primer on page 34 supplies the small capitals. The matching Philadelphia Lightface settings preserve the full Y and give a clearer reading of both cases and the figures. The small-cap W comes from the 1878 Pica and the lowercase x from dexterous in the 1876 Handy Book.",
+  "reconstructed": "Letter shapes and punctuation follow the printed examples. The restored right arm gives capital Y a wider advance. The two apostrophes share a drawing. Scale, baseline and spacing are editorial.",
   "sources": [
     {
       "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 34, Long Primer No. 11",
       "url": "https://archive.org/details/lateststandardfa00ryan/page/n40/mode/1up",
       "file": "reference/ryan-1894-leaf-40.jp2",
       "rights": "1894 United States publication, public domain by age. Original Internet Archive JP2 member.",
-      "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+      "rights_url": "https://archive.org/metadata/lateststandardfa00ryan",
+      "archive_leaf": 40,
+      "printed_page": 34,
+      "sha256": "8b37ebade1c0f0e79433e467d2a3297d393a5e8ff47651a6cb2731480f1e1272"
     },
     {
       "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 27, Nonpareil No. 11",
       "url": "https://archive.org/details/lateststandardfa00ryan/page/n33/mode/1up",
       "file": "reference/ryan-1894-leaf-33.jp2",
       "rights": "1894 United States publication, public domain by age. Original Internet Archive JP2 member.",
-      "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+      "rights_url": "https://archive.org/metadata/lateststandardfa00ryan",
+      "archive_leaf": 33,
+      "printed_page": 27,
+      "sha256": "cc9742869d93c5bab7f385e13da4267aaa81b42aa36b9203f47e1bdcd8843814"
     },
     {
       "title": "John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 30, Minion No. 11",
       "url": "https://archive.org/details/lateststandardfa00ryan/page/n36/mode/1up",
       "file": "reference/ryan-1894-leaf-36.jp2",
       "rights": "1894 United States publication, public domain by age. Original Internet Archive JP2 member.",
-      "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+      "rights_url": "https://archive.org/metadata/lateststandardfa00ryan",
+      "archive_leaf": 36,
+      "printed_page": 30,
+      "sha256": "bf4e3e0759cd03897d2995132a520996de4304d9bc3cf9687f6efc61aeefa1e1"
+    },
+    {
+      "title": "The Printers’ Handy Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1876, archive n79, printed page 52",
+      "url": "https://archive.org/details/printershandyboo00mack/page/n79/mode/1up",
+      "rights_url": "https://archive.org/details/printershandyboo00mack",
+      "rights": "United States publication of 1876. Public domain by age.",
+      "file": "reference/mackellar-1876-n0079.jp2",
+      "archive_leaf": 79,
+      "archive_member": "printershandyboo00mack_jp2/printershandyboo00mack_0079.jp2",
+      "pdf_page": null,
+      "sha256": "f9f874729b582ecaef5aca01fdab6bd57114046e30f9e98623205b7b8ec9e76d",
+      "pixels": [
+        2696,
+        3686
+      ],
+      "printed_page": 52
+    },
+    {
+      "title": "Eleventh Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1878, archive n125, printed page 103",
+      "url": "https://archive.org/details/eleventhbookofsp00mack/page/n125/mode/1up",
+      "rights_url": "https://archive.org/details/eleventhbookofsp00mack",
+      "rights": "United States publication of 1878. Public domain by age.",
+      "file": "reference/mackellar-1878-n0125.jp2",
+      "archive_leaf": 125,
+      "archive_member": "eleventhbookofsp00mack_jp2/eleventhbookofsp00mack_0125.jp2",
+      "pdf_page": null,
+      "sha256": "c3f0f2b62ec53b6c07689c882b513acbf9ef46d9a0dff857d6575e0e4cb2096c",
+      "pixels": [
+        3088,
+        4232
+      ],
+      "printed_page": 103
+    },
+    {
+      "title": "Compact Book of Specimens, twentieth issue, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n124, printed page 140",
+      "url": "https://archive.org/details/specimensofprint00mackrich/page/n124/mode/1up",
+      "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+      "rights": "United States publication of 1892. Public domain by age.",
+      "file": "reference/mackellar-1892-n0124-upright.png",
+      "archive_leaf": 124,
+      "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0124.jp2",
+      "pdf_page": null,
+      "sha256": "4246033c70d505cdb4c5cc4d630f8b3281f975eff12a6163cd33d15ea96b5e25",
+      "pixels": [
+        3336,
+        5010
+      ],
+      "camera_sha256": "abb63753c57b5bdec7fca9c2b97580f659dabd01cdbfab20d780b4e10131e972",
+      "camera_pixels": [
+        5010,
+        3336
+      ],
+      "clockwise": 270,
+      "conversion": "Turn the original camera image clockwise through the specified angle and preserve its greyscale samples without rescaling.",
+      "printed_page": 140
+    },
+    {
+      "title": "Eleventh Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1878, archive n123, printed page 102",
+      "url": "https://archive.org/details/eleventhbookofsp00mack/page/n123/mode/1up",
+      "rights_url": "https://archive.org/details/eleventhbookofsp00mack",
+      "rights": "United States publication of 1878. Public domain by age.",
+      "file": "reference/mackellar-1878-n0123.jp2",
+      "archive_leaf": 123,
+      "archive_member": "eleventhbookofsp00mack_jp2/eleventhbookofsp00mack_0123.jp2",
+      "pdf_page": null,
+      "sha256": "8672b5943314bdfc8520f4414ce68eddf1bab223ffcf715dcd11342fa896938d",
+      "pixels": [
+        3088,
+        4232
+      ],
+      "printed_page": 102
+    },
+    {
+      "title": "Eleventh Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1878, archive n121, printed page 101",
+      "url": "https://archive.org/details/eleventhbookofsp00mack/page/n121/mode/1up",
+      "rights_url": "https://archive.org/details/eleventhbookofsp00mack",
+      "rights": "United States publication of 1878. Public domain by age.",
+      "file": "reference/mackellar-1878-n0121.jp2",
+      "archive_leaf": 121,
+      "archive_member": "eleventhbookofsp00mack_jp2/eleventhbookofsp00mack_0121.jp2",
+      "pdf_page": null,
+      "sha256": "2fa09498872176cce981774802a39b88cc1b10edb61d2970a01d316d3e32c65c",
+      "pixels": [
+        3088,
+        4232
+      ],
+      "printed_page": 101
     }
   ],
   "character_style": "mixed-case",
-  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz1234567890.",
-  "character_set_notes": "The complete directly witnessed upper and lower alphabets, ten figures and listed punctuation are encoded. OpenType links the separately printed small capitals.",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz1234567890.,;-æ?’'",
+  "character_set_notes": "A–Z, a–z, 0–9, æ, space, period, comma, semicolon, question mark, hyphen and both apostrophes. Use smcp and c2sc for the printed small capitals. The small Æ follows æ under smcp. Use dlig for ff, fi, fl and ffi.",
   "revival": {
     "author": "Harold Lehmann",
     "tools": [
@@ -48,5 +144,6 @@
       "fontTools 4.64.0"
     ],
     "notes": "Exact original crop boxes, cleanup and row alignment are documented in source/."
-  }
+  },
+  "preserve_truetype_origins": true
 }

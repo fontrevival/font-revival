@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "notes": "Gothic Condensed No. 5. Capitals at 700, flat lowercase at 480.",
+  "rules": [
+    {
+      "characters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "y_max": [
+        699,
+        707
+      ],
+      "notes": "Six units of overshoot on round capitals."
+    },
+    {
+      "characters": "Q",
+      "y_min": [
+        -145,
+        -143
+      ],
+      "notes": "Tail turns back towards the baseline."
+    },
+    {
+      "characters": "bdfhijkl",
+      "y_max": [
+        699,
+        706
+      ],
+      "notes": "Dots and ascenders reach cap height."
+    },
+    {
+      "characters": "t",
+      "y_max": [
+        641,
+        643
+      ],
+      "notes": "The top of t sits a little below the tops of the dots."
+    },
+    {
+      "characters": "acegmnopqrsuvwxyz",
+      "y_max": [
+        479,
+        487
+      ],
+      "notes": "Six units of overshoot on the rounded shoulders."
+    },
+    {
+      "characters": "gjpqy",
+      "y_min": [
+        -226,
+        -207
+      ],
+      "notes": "The hook of j descends below p and q."
+    },
+    {
+      "characters": "1234567890",
+      "y_max": [
+        699,
+        707
+      ],
+      "advance_width": [
+        432,
+        432
+      ],
+      "notes": "Tabular figures running from 1 to 0 on the 22-point line."
+    }
+  ]
+}

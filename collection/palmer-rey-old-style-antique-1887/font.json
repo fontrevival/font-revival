@@ -5,17 +5,17 @@
   "style": "Regular",
   "postscript_name": "PalmerReyOldStyleAntique1887-Regular",
   "year": 1887,
-  "version": "1.001",
+  "version": "1.002",
   "designer": "Uncredited in the specimen",
   "foundry": "Palmer & Rey",
   "description": "A broad slab serif with a long foot on the L, a descending J and old-style figures.",
-  "observed": "Palmer & Rey printed Old Style Antique in seven sizes. The Great Primer setting reads “EVERY MAN WILL BE THY Friend if thou hast wherewith to spend 8”. The Government Printing Office shows four complete alphabets under the same name. The Chicago guide of 1890 shows the hyphen in HIGH-PRESSURE and a large x in Exhibition.",
-  "reconstructed": "The 1897 sheet supplies J, Q, X, Z, j, q and z as well as the clearer C, G, K, P, g, y and 0 through 2. Marder, Luse & Co. supply M, b, t, x, 3, 4 and the hyphen. The remaining printed characters come from Palmer & Rey. The books agree on the foot of L, the curl of t and the heights of the low figures. Vertical alignment, spacing and pair adjustments are editorial.",
+  "observed": "Palmer & Rey printed seven sizes on page 118. The 1897 government specimen includes four complete alphabets. MacKellar, Smiths & Jordan show the joined fi in “Confidence” on page 78. The 1898 Desk Book repeats the join in “Scientifically” under Old Style Antique No. 40.",
+  "reconstructed": "The 1887 letter proportions and old-style figure levels govern the setting. The 1897 government alphabet supplies missing sorts. Marder, Luse & Co. supply M, b, 3 and the hyphen. Large settings in the 1892, 1896 and 1898 books clarify flat feet, bowls, the spur of G and the descending loop of g. Alignment, spacing, kerning and optional ligature substitution are editorial.",
   "license": "MIT OR OFL-1.1",
   "copyright": "Copyright (c) 2026 Harold Lehmann",
   "character_style": "mixed-case",
   "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,;’-'",
-  "character_set_notes": "Both cases, all ten figures, space, period, comma, semicolon, hyphen and apostrophe. The two apostrophe positions share an outline.",
+  "character_set_notes": "Both cases, all ten figures, space, period, comma, semicolon, hyphen and apostrophe. The two apostrophe positions share an outline. The printed fi join is available through the dlig feature.",
   "sample_text": "Old Style Antique",
   "sources": [
     {
@@ -65,6 +65,83 @@
       "image_object": 3046,
       "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
       "printed_page": 212
+    },
+    {
+      "title": "Compact Book of Specimens, twentieth issue, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n75, printed page 79",
+      "url": "https://archive.org/details/specimensofprint00mackrich/page/n75/mode/1up",
+      "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+      "rights": "United States publication of 1892. Public domain by age.",
+      "file": "reference/mackellar-1892-n0075-upright.png",
+      "archive_leaf": 75,
+      "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0075.jp2",
+      "pdf_page": null,
+      "sha256": "49bfcf163510c024dbb9b8a0a6352c424a2792c76767b8043ef51d09b1339707",
+      "pixels": [
+        3336,
+        5010
+      ],
+      "camera_sha256": "a669815e648382000f05cb6b8a9937a28e060fa5ba6addc7a8046d1bce96f304",
+      "camera_pixels": [
+        5010,
+        3336
+      ],
+      "clockwise": 90,
+      "conversion": "Turn the original camera image clockwise through the specified angle and preserve its greyscale samples without rescaling.",
+      "printed_page": 79
+    },
+    {
+      "title": "American Type Founders Company, Specimens of Type, 1896, part 8, printed page 112, PDF page 33",
+      "file": "reference/american-type-founders-company-1896-p112.jpg",
+      "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-08-publicdomain.pdf#page=33",
+      "rights_url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-08-publicdomain.pdf",
+      "rights": "United States public domain printing of 1896. The reference reproduces an original specimen page from the Garland facsimile.",
+      "printed_page": 112,
+      "pdf_part": 8,
+      "pdf_page": 33,
+      "pdf_sha256": "a5bddac55cdb7580a983a895f8c70d16dfe8e092938246082d771e113aa389d0",
+      "sha256": "4ac87cb4dfc9ba81a161deb21c7add4126831d2316666d55ab18089fd57e1a2e",
+      "pixels": [
+        5080,
+        7007
+      ]
+    },
+    {
+      "title": "American Type Founders Company, A Desk Book of Printing Types, 1898, archive n164, printed page 138",
+      "archive_member": "deskbookofprinti00amer_jp2/deskbookofprinti00amer_0164.jp2",
+      "archive_leaf": 164,
+      "printed_page": 138,
+      "url": "https://archive.org/details/deskbookofprinti00amer/page/n164/mode/1up",
+      "rights_url": "https://archive.org/details/deskbookofprinti00amer",
+      "rights": "United States publication of 1898. Public domain by age.",
+      "file": "reference/american-type-founders-company-desk-1898-n0164.jp2",
+      "sha256": "ab8acb110a3dc87e1b6e45d75bbca631c8f25f5043f074adfc95ff6189d562aa",
+      "pixels": [
+        1995,
+        3660
+      ]
+    },
+    {
+      "title": "Compact Book of Specimens, twentieth issue, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n74, printed page 78",
+      "url": "https://archive.org/details/specimensofprint00mackrich/page/n74/mode/1up",
+      "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+      "rights": "United States publication of 1892. Public domain by age.",
+      "file": "reference/mackellar-1892-n0074-upright.png",
+      "archive_leaf": 74,
+      "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0074.jp2",
+      "pdf_page": null,
+      "sha256": "a84df6fa545bc2b1615664b064ec2ad5311ecd435772fbc19cef8a60439e9f10",
+      "pixels": [
+        3336,
+        5010
+      ],
+      "camera_sha256": "9c07b1ef1f4d3c63b59d0feaf1050c2b8866efeb17ec444a21695e762ed8a7f5",
+      "camera_pixels": [
+        5010,
+        3336
+      ],
+      "clockwise": 270,
+      "conversion": "Turn the original camera image clockwise through the specified angle and preserve its greyscale samples without rescaling.",
+      "printed_page": 78
     }
   ],
   "revival": {

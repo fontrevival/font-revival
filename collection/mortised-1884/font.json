@@ -3,7 +3,7 @@
   "id": "mortised-1884",
   "name": "Mortised 1884",
   "style": "Regular",
-  "version": "1.000",
+  "version": "1.001",
   "postscript_name": "Mortised1884-Regular",
   "year": 1884,
   "designer": "Herman Ihlenburg",
@@ -12,22 +12,38 @@
   "license": "MIT OR OFL-1.1",
   "copyright": "Copyright (c) 2026 Harold Lehmann",
   "sample_text": "VANISHMENT",
-  "observed": "A–Z and six alternate widths in the Ryan specimen and original design patent. The native ATF witness supplies improved impressions of all ten printed figures.",
-  "reconstructed": "Digital spacing, alignment and alternate-width mapping. Each letter and figure is directly traced.",
+  "observed": "The 1892 Compact Book and John Ryan Foundry specimen show the same capitals, figures and six alternate widths. The design patent supplies the large forms of B, G, U and Z. The Desk Book repeats the figures.",
+  "reconstructed": "The drawings follow the printed outlines with regularized baselines, reinforced hairlines and interpreted figure terminals. The two widths are mapped to a stylistic set. Spacing is editorial.",
   "sources": [
     {
       "title": "Latest and Standard Faces in Type, John Ryan Foundry (1894), Mortised, printed p. 94, archive leaf 100",
       "url": "https://archive.org/details/lateststandardfa00ryan/page/n100/mode/1up",
       "file": "reference/ryan-1894-leaf-100.jp2",
       "rights": "1894 United States publication, public domain by age. This copy retains the original Internet Archive JP2 member.",
-      "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+      "rights_url": "https://archive.org/metadata/lateststandardfa00ryan",
+      "pixels": [
+        2413,
+        3816
+      ],
+      "archive_leaf": 100,
+      "archive_member": "lateststandardfa00ryan_jp2/lateststandardfa00ryan_0100.jp2",
+      "printed_page": 94,
+      "sha256": "20e256337943268ce4801702d6e348cfb240cee9bf96525aa1ddc5aa2270918a"
     },
     {
       "title": "Latest and Standard Faces in Type, John Ryan Foundry (1894), Mortised, printed p. 95, archive leaf 101",
       "url": "https://archive.org/details/lateststandardfa00ryan/page/n101/mode/1up",
       "file": "reference/ryan-1894-leaf-101.jp2",
       "rights": "1894 United States publication, public domain by age. This copy retains the original Internet Archive JP2 member.",
-      "rights_url": "https://archive.org/metadata/lateststandardfa00ryan"
+      "rights_url": "https://archive.org/metadata/lateststandardfa00ryan",
+      "pixels": [
+        2413,
+        3816
+      ],
+      "archive_leaf": 101,
+      "archive_member": "lateststandardfa00ryan_jp2/lateststandardfa00ryan_0101.jp2",
+      "printed_page": 95,
+      "sha256": "c92d19ae5d6ee4fd770144bd2632e5990115ee3f316d31a87907de9e2b23d0cc"
     },
     {
       "title": "U.S. design patent D15,556, Herman Ihlenburg, November 18, 1884",
@@ -37,11 +53,78 @@
       "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D015556"
     },
     {
-      "title": "American Type Founders Desk Book (1898), New York Public Library copy, Mortised Series, printed p. 375, archive leaf 388",
+      "title": "American Type Founders Company Desk Book (1898), New York Public Library copy, Mortised Series, printed p. 375, archive leaf 388",
       "url": "https://archive.org/details/ATF1898DeskBook/page/n388/mode/1up",
       "file": "reference/atf-desk-nypl-1898-leaf-388.jp2",
       "rights": "1898 United States publication, digitized from the New York Public Library copy, marked public domain.",
-      "rights_url": "https://archive.org/metadata/ATF1898DeskBook"
+      "rights_url": "https://archive.org/metadata/ATF1898DeskBook",
+      "pixels": [
+        10663,
+        15563
+      ],
+      "archive_leaf": 388,
+      "archive_member": "atf-1898-hathi-nyp-33433006348316-png_jp2/atf-1898-hathi-nyp-33433006348316-png_0388.jp2",
+      "printed_page": 375,
+      "sha256": "75d2803ffeea3b3db009f8c4dce3a9a9ee8140c5b192ea495979362602ede899"
+    },
+    {
+      "title": "Compact Book of Specimens, twentieth issue, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n164, printed page 178",
+      "url": "https://archive.org/details/specimensofprint00mackrich/page/n164/mode/1up",
+      "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+      "rights": "United States publication of 1892. Public domain by age.",
+      "file": "reference/mackellar-1892-n0164-upright.png",
+      "archive_leaf": 164,
+      "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0164.jp2",
+      "pdf_page": null,
+      "sha256": "ecbf6777c7cb490ae0a4dd117f4fbcb5401b0b4833ecd7cdb6497fc5638538cf",
+      "pixels": [
+        3336,
+        5010
+      ],
+      "camera_sha256": "e029f52416fb7569516f82d1a2721fa8654c9bbc0ba11754cca1e72c1056a744",
+      "camera_pixels": [
+        5010,
+        3336
+      ],
+      "clockwise": 270,
+      "conversion": "Turn the original camera image clockwise through the specified angle and preserve its greyscale samples without rescaling.",
+      "printed_page": 178
+    },
+    {
+      "title": "Compact Book of Specimens, twentieth issue, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n165, printed page 179",
+      "url": "https://archive.org/details/specimensofprint00mackrich/page/n165/mode/1up",
+      "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+      "rights": "United States publication of 1892. Public domain by age.",
+      "file": "reference/mackellar-1892-n0165-upright.png",
+      "archive_leaf": 165,
+      "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0165.jp2",
+      "pdf_page": null,
+      "sha256": "78d2361c8fd6ef3b4036e0518a8956856d5075ebb3be1cadac6b63e668087e20",
+      "pixels": [
+        3336,
+        5010
+      ],
+      "camera_sha256": "55b01c36441e84e12a640b2b32c465db047d1646594e03d0f9ef3fddf49eb49e",
+      "camera_pixels": [
+        5010,
+        3336
+      ],
+      "clockwise": 90,
+      "conversion": "Turn the original camera image clockwise through the specified angle and preserve its greyscale samples without rescaling.",
+      "printed_page": 179
+    },
+    {
+      "title": "Herman Ihlenburg, U.S. design patent D15,556, first plate, 1884. Image from the patent PDF.",
+      "url": "https://patentimages.storage.googleapis.com/pdfs/USD15556.pdf",
+      "file": "reference/usd15556-plate.png",
+      "rights": "U.S. federal patent from 1884, public domain.",
+      "rights_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D015556",
+      "pdf_page": 1,
+      "sha256": "57c27620c336b36d3dfdb0aa37fdf1b18a46045993959d8690d895ea48296cd4",
+      "pixels": [
+        2560,
+        3300
+      ]
     }
   ],
   "character_style": "capitals-only",
@@ -52,8 +135,9 @@
     "tools": [
       "Potrace 1.16",
       "Pillow 12.3.0",
+      "skia-pathops 0.9.0",
       "fontTools 4.64.0"
     ],
-    "notes": "Direct original impressions with outline, spacing and vertical placement calibrated to the large Ryan display setting."
+    "notes": "The revision follows the large display capitals on page 179 of the Compact Book. The smaller settings on page 178 include the figures."
   }
 }

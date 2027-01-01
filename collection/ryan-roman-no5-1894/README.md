@@ -4,7 +4,7 @@ A text Roman with a rounded capital Q, broad W and complete true small capitals.
 
 ![Ryan Roman No. 5 1894 specimen](specimens/preview.png)
 
-**1894 · Regular · Version 1.000 · 64 characters · MIT or SIL OFL 1.1**
+**1894 · Regular · Version 1.001 · 64 characters · MIT or SIL OFL 1.1**
 
 [OTF](fonts/RyanRomanNo5-1894-Regular.otf) · [TTF](fonts/RyanRomanNo5-1894-Regular.ttf) · [WOFF2](web/RyanRomanNo5-1894-Regular.woff2) · [PDF specimen](specimens/specimen.pdf) · [Changes](CHANGELOG.md)
 
@@ -19,9 +19,9 @@ and use `font-family: "Ryan Roman No. 5 1894"`. Designed for display sizes.
 
 **Foundry:** John Ryan Foundry, Baltimore
 
-**Observed:** The Pica No. 5 shows all three original alphabets. The corresponding Brevier showing supplies the complete original lining figure stock. Agate provides the sharper 2 and Pica prose supplies the comma.
+**Observed:** The Ryan Pica No. 5 supplies the capitals, small capitals and lowercase on page 39, with a comma after lawgiver. The Brevier line on page 30 supplies the figures except for the clearer Agate 2 on page 26.
 
-**Reconstructed:** Digital metrics and spacing register the directly observed forms. Space has a digital advance.
+**Reconstructed:** The left stroke of A follows the faint print. Two narrow gaps separate the head serifs in w and small-cap W. Baseline alignment and spacing are editorial.
 
 ## Sources
 

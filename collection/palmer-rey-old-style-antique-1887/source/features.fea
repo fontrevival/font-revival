@@ -214,3 +214,7 @@ feature kern {
     pos quoteright o -46;
     pos quoteright s -46;
 } kern;
+
+feature dlig {
+    sub f i by f_i;
+} dlig;

@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "farmer-gothic-1897",
+  "name": "Farmer Gothic 1897",
+  "style": "Regular",
+  "version": "1.000",
+  "postscript_name": "FarmerGothic1897-Regular",
+  "year": 1897,
+  "designer": "Uncredited in the specimens",
+  "foundry": "A. D. Farmer & Son (attributed by the Government Printing Office)",
+  "description": "Broad Gothic capitals with a curved leg on R, a shallow tail on Q and a compact, closely joined lowercase.",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "sample_text": "Job Division Type",
+  "observed": "Page 44 of the Government Printing Office Job Division book shows nine Gothic alphabets marked A D F. The first two include both cases and all ten figures. The larger settings show the fine joins in a, b and d.",
+  "reconstructed": "I used the largest example of each letter, from the 12-point W to the 48-point A. I used the clearer figures of John Ryan’s matching 18-point Gothic No. 4, with the larger 36-point setting for 1. I aligned and spaced the characters for use together.",
+  "sources": [
+    {
+      "title": "United States Government Printing Office, Specimens of the Job Division Type, 1897, archive n97, printed page 44",
+      "archive_member": "specimensofjobdi00unit_jp2/specimensofjobdi00unit_0097.jp2",
+      "archive_leaf": 97,
+      "printed_page": 44,
+      "url": "https://archive.org/details/specimensofjobdi00unit/page/n97/mode/1up",
+      "rights_url": "https://archive.org/details/specimensofjobdi00unit",
+      "rights": "United States Government Printing Office publication of 1897. Public domain.",
+      "file": "reference/gpo-job-1897-n0097.jp2",
+      "sha256": "d3b073100782c71cc1cbd67a7004c738c285319e971e15eabcccccf9fe5a814f",
+      "pixels": [
+        2674,
+        3813
+      ],
+      "metadata_page": "87"
+    },
+    {
+      "title": "John Ryan Foundry, Baltimore, 1894, archive n165, printed page 159",
+      "url": "https://archive.org/details/lateststandardfa00ryan/page/n165/mode/1up",
+      "rights_url": "https://archive.org/details/lateststandardfa00ryan",
+      "rights": "United States publication of 1894. Public domain by age.",
+      "file": "reference/ryan-1894-n0165.jp2",
+      "archive_leaf": 165,
+      "archive_member": "lateststandardfa00ryan_jp2/lateststandardfa00ryan_0165.jp2",
+      "pdf_page": null,
+      "sha256": "3dc7ec80ff2ba0266cfb9071642731baf362122856d79d8bf0887c511f01e5d7",
+      "pixels": [
+        2413,
+        3816
+      ],
+      "printed_page": 159
+    }
+  ],
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "skia-pathops 0.9.0",
+      "fontTools 4.64.0"
+    ],
+    "notes": "The date is that of the Job Division book. The printed initials identify the supplier. The original designer and cutting date are unknown."
+  },
+  "character_style": "mixed-case",
+  "preserve_truetype_origins": true,
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz1234567890",
+  "character_set_notes": "Capitals, lowercase, ten tabular lining figures and space. The specimen shows no punctuation in these cases."
+}

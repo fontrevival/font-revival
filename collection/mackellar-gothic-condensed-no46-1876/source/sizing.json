@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "notes": "Gothic Condensed No. 46. Single capital height for all five sources.",
+  "rules": [
+    {
+      "characters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "y_max": [
+        699,
+        707
+      ],
+      "notes": "Six units of overshoot on round capitals."
+    },
+    {
+      "characters": "Q",
+      "y_min": [
+        -211,
+        -209
+      ],
+      "notes": "The hook returns under the right side of Q."
+    },
+    {
+      "characters": "1234567890",
+      "y_max": [
+        699,
+        707
+      ],
+      "advance_width": [
+        414,
+        414
+      ],
+      "notes": "Full height tabular figures."
+    },
+    {
+      "characters": ",",
+      "y_max": [
+        133,
+        135
+      ],
+      "y_min": [
+        -157,
+        -155
+      ],
+      "notes": "Comma in the Two-Line Long Primer example."
+    },
+    {
+      "characters": "’",
+      "y_max": [
+        699,
+        701
+      ],
+      "notes": "Apostrophe at the capital line."
+    },
+    {
+      "characters": "-",
+      "y_max": [
+        325,
+        327
+      ],
+      "notes": "Short hyphen in HOME-CONTENTED."
+    }
+  ]
+}

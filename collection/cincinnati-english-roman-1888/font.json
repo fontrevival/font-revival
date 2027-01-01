@@ -5,17 +5,17 @@
   "style": "Regular",
   "postscript_name": "CincinnatiEnglishRoman1888-Regular",
   "year": 1888,
-  "version": "1.000",
+  "version": "1.001",
   "designer": "Uncredited in the foundry specimen",
   "foundry": "Cincinnati Type Foundry",
   "description": "A compact book roman with a looped Q, a curled foot on the R and separately cut small capitals.",
-  "observed": "On page 17 the Cincinnati Type Foundry printed two related settings, English No. 2 and Three-Line Nonpareil No. 4. Both include complete alphabets, small capitals and lining figures. The Latin text shows the joined ff in effrenata and the æ in præsidium.",
-  "reconstructed": "One scalable family combines the two settings. English supplies M, N, W, 4, the question mark and small capital B. The larger setting supplies the rest. Separation of touching serifs, alignment, side bearings, the shared digit width and kerning are editorial.",
+  "observed": "The English and Three-Line Nonpareil settings on Cincinnati page 17 of 1888 supply the complete alphabets. Compare Cincinnati page 14 of 1882 and the Scotch-Face settings in the MacKellar, Smiths & Jordan books of 1876, 1878 and 1892. Great Primer on page 150 of 1892 preserves the thin strokes of the letters and figures.",
+  "reconstructed": "All characters follow printed forms. Fine strokes, some joins, diagonals and small marks are fitted to the impressions listed in the inventory. The space, assignment of straight quotes, alignment, side bearings, common figure advance and kerning are editorial.",
   "license": "MIT OR OFL-1.1",
   "copyright": "Copyright (c) 2026 Harold Lehmann",
   "character_style": "mixed-case",
-  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789,?æ",
-  "character_set_notes": "Both letter cases, ten figures, space, æ, comma and question mark. OpenType features provide the 26 printed small capitals and the ff ligature.",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789,?æ.:;!-—’“”$&()¶'\"",
+  "character_set_notes": "Both letter cases, ten figures, space, æ, period, comma, colon, semicolon, question and exclamation marks, ampersand, dollar and paragraph signs, parentheses, hyphen, em dash, apostrophe and double quotation marks. OpenType provides all 26 small capitals and the ff, fi, fl and ffi ligatures.",
   "sample_text": "Cincinnati English Roman",
   "sources": [
     {
@@ -51,6 +51,157 @@
       "image_object": 405,
       "source_pdf_sha256": "aaa22dc16066947c5a113c87973515d4eeb6f0cd4386b05d64339d3112647e53",
       "printed_page": 17
+    },
+    {
+      "title": "Compact Book of Specimens, twentieth issue, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n134, printed page 150",
+      "url": "https://archive.org/details/specimensofprint00mackrich/page/n134/mode/1up",
+      "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+      "rights": "United States publication of 1892. Public domain by age.",
+      "file": "reference/mackellar-1892-n0134-upright.png",
+      "archive_leaf": 134,
+      "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0134.jp2",
+      "pdf_page": null,
+      "sha256": "57f74d1771def4c3627833979ace284f8bf8f478fe717607e3a414018b3a5653",
+      "pixels": [
+        3336,
+        5010
+      ],
+      "camera_sha256": "9299df7b1d9a460d22b620739b595613f1f192dc52e431f7cee064be5b5b2c56",
+      "camera_pixels": [
+        5010,
+        3336
+      ],
+      "clockwise": 270,
+      "conversion": "Turn the original camera image clockwise through the specified angle and preserve its greyscale samples without rescaling.",
+      "printed_page": 150
+    },
+    {
+      "title": "Cincinnati Type Foundry, Fifteenth Book of Specimens, Compact Edition, 1882, archive n44, printed page 14",
+      "url": "https://archive.org/details/fifteenthbookofs00cincrich/page/n44/mode/1up",
+      "rights_url": "https://archive.org/details/fifteenthbookofs00cincrich",
+      "rights": "United States publication of 1882. Public domain by age.",
+      "file": "reference/cincinnati-1882-n0044.jp2",
+      "archive_leaf": 44,
+      "archive_member": "fifteenthbookofs00cincrich_jp2/fifteenthbookofs00cincrich_0044.jp2",
+      "pdf_page": null,
+      "sha256": "b836466a944a3d0315d55b32dcdef8314f6ffd88f10cfe8dd07d539f52406d94",
+      "pixels": [
+        2372,
+        3990
+      ],
+      "printed_page": 14
+    },
+    {
+      "title": "Eleventh Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1878, archive n145, printed page 116",
+      "url": "https://archive.org/details/eleventhbookofsp00mack/page/n145/mode/1up",
+      "rights_url": "https://archive.org/details/eleventhbookofsp00mack",
+      "rights": "United States publication of 1878. Public domain by age.",
+      "file": "reference/mackellar-1878-n0145.jp2",
+      "archive_leaf": 145,
+      "archive_member": "eleventhbookofsp00mack_jp2/eleventhbookofsp00mack_0145.jp2",
+      "pdf_page": null,
+      "sha256": "7da15889696ccf079f1a8b6dacdc5a9a671d0e0f89bb1f06b9111ff80dded29d",
+      "pixels": [
+        3088,
+        4232
+      ],
+      "printed_page": 116
+    },
+    {
+      "title": "Eleventh Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1878, archive n143, printed page 115",
+      "url": "https://archive.org/details/eleventhbookofsp00mack/page/n143/mode/1up",
+      "rights_url": "https://archive.org/details/eleventhbookofsp00mack",
+      "rights": "United States publication of 1878. Public domain by age.",
+      "file": "reference/mackellar-1878-n0143.jp2",
+      "archive_leaf": 143,
+      "archive_member": "eleventhbookofsp00mack_jp2/eleventhbookofsp00mack_0143.jp2",
+      "pdf_page": null,
+      "sha256": "c7c6cfd06dd601c8d55d99f5d7ffada22a85153d1874bef3b2c67f1fcf4dbca0",
+      "pixels": [
+        3088,
+        4232
+      ],
+      "printed_page": 115
+    },
+    {
+      "title": "Eleventh Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1878, archive n141, printed page 114",
+      "url": "https://archive.org/details/eleventhbookofsp00mack/page/n141/mode/1up",
+      "rights_url": "https://archive.org/details/eleventhbookofsp00mack",
+      "rights": "United States publication of 1878. Public domain by age.",
+      "file": "reference/mackellar-1878-n0141.jp2",
+      "archive_leaf": 141,
+      "archive_member": "eleventhbookofsp00mack_jp2/eleventhbookofsp00mack_0141.jp2",
+      "pdf_page": null,
+      "sha256": "e8889fc85fb3605ebf58a3612d161fe5f8778b99e397a24341aa9fc4a1cf7f0a",
+      "pixels": [
+        3088,
+        4232
+      ],
+      "printed_page": 114
+    },
+    {
+      "title": "Eleventh Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1878, archive n137, printed page 112",
+      "url": "https://archive.org/details/eleventhbookofsp00mack/page/n137/mode/1up",
+      "rights_url": "https://archive.org/details/eleventhbookofsp00mack",
+      "rights": "United States publication of 1878. Public domain by age.",
+      "file": "reference/mackellar-1878-n0137.jp2",
+      "archive_leaf": 137,
+      "archive_member": "eleventhbookofsp00mack_jp2/eleventhbookofsp00mack_0137.jp2",
+      "pdf_page": null,
+      "sha256": "9d5a76ca5a8b2293be0f1d9ab251aca63d9b633414c970125a5526cfccb5c46e",
+      "pixels": [
+        3088,
+        4232
+      ],
+      "printed_page": 112
+    },
+    {
+      "title": "The Printers’ Handy Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1876, archive n93, printed page 61",
+      "url": "https://archive.org/details/printershandyboo00mack/page/n93/mode/1up",
+      "rights_url": "https://archive.org/details/printershandyboo00mack",
+      "rights": "United States publication of 1876. Public domain by age.",
+      "file": "reference/mackellar-1876-n0093.jp2",
+      "archive_leaf": 93,
+      "archive_member": "printershandyboo00mack_jp2/printershandyboo00mack_0093.jp2",
+      "pdf_page": null,
+      "sha256": "ae2ff0fa74a007c11f162c52c8311ff6c00294cf738028a2918b58a5f0b0dc3b",
+      "pixels": [
+        2696,
+        3686
+      ],
+      "printed_page": 61
+    },
+    {
+      "title": "The Printers’ Handy Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1876, archive n89, printed page 59",
+      "url": "https://archive.org/details/printershandyboo00mack/page/n89/mode/1up",
+      "rights_url": "https://archive.org/details/printershandyboo00mack",
+      "rights": "United States publication of 1876. Public domain by age.",
+      "file": "reference/mackellar-1876-n0089.jp2",
+      "archive_leaf": 89,
+      "archive_member": "printershandyboo00mack_jp2/printershandyboo00mack_0089.jp2",
+      "pdf_page": null,
+      "sha256": "48eb9a32d3a9dcc9290a8f4d3c2817ff139b5e8e55f2b65120f8201f8b604d09",
+      "pixels": [
+        2696,
+        3686
+      ],
+      "printed_page": 59
+    },
+    {
+      "title": "Eleventh Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1878, archive n133, printed page 110",
+      "url": "https://archive.org/details/eleventhbookofsp00mack/page/n133/mode/1up",
+      "rights_url": "https://archive.org/details/eleventhbookofsp00mack",
+      "rights": "United States publication of 1878. Public domain by age.",
+      "file": "reference/mackellar-1878-n0133.jp2",
+      "archive_leaf": 133,
+      "archive_member": "eleventhbookofsp00mack_jp2/eleventhbookofsp00mack_0133.jp2",
+      "pdf_page": null,
+      "sha256": "28355ac3b00a1bcf64fba5e48b92130c4f46cd82d316b8439d902c923c3aff10",
+      "pixels": [
+        3088,
+        4232
+      ],
+      "printed_page": 110
     }
   ],
   "revival": {
@@ -60,6 +211,7 @@
       "Potrace 1.16",
       "FontTools"
     ],
-    "notes": "The two PDF image objects are parallel encodings of the same printed page. The inventory gives the body, image and native crop for each drawing."
-  }
+    "notes": "The two 1888 image objects show the same printed page. Greyscale images in the other four editions preserve the hairlines. Compare the Q loop, the leg of R, the crossbar of 4 and the row of small capitals."
+  },
+  "preserve_truetype_origins": true
 }

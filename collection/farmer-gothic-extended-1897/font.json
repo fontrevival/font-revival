@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "farmer-gothic-extended-1897",
+  "name": "Farmer Gothic Extended 1897",
+  "style": "Regular",
+  "version": "1.000",
+  "postscript_name": "FarmerGothicExtended1897-Regular",
+  "year": 1897,
+  "designer": "Uncredited in the specimen",
+  "foundry": "A. D. Farmer & Son (attributed by the Government Printing Office)",
+  "description": "Wide capitals with a low crossbar on A, a loop inside Q and a curved leg on R.",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "sample_text": "GOTHIC EXTENDED",
+  "observed": "The 1897 Job Division specimen labels Gothic Extended “Caps and figures” on page 45. The twelve-point case shows A through Y and all ten figures. The ten-point alphabet includes Z.",
+  "reconstructed": "I drew the capitals and figures from the two largest settings and levelled each line. The figures keep their different widths. I set the spacing and added pair kerning.",
+  "sources": [
+    {
+      "title": "United States Government Printing Office, Specimens of the Job Division Type, 1897, archive n99, printed page 45",
+      "archive_member": "specimensofjobdi00unit_jp2/specimensofjobdi00unit_0099.jp2",
+      "archive_leaf": 99,
+      "printed_page": 45,
+      "url": "https://archive.org/details/specimensofjobdi00unit/page/n99/mode/1up",
+      "rights_url": "https://archive.org/details/specimensofjobdi00unit",
+      "rights": "United States Government Printing Office publication of 1897. Public domain.",
+      "file": "reference/gpo-job-1897-n0099.jp2",
+      "sha256": "d18f2df883fcda985f2352264dc85d419bbe9c9beabf9cb88046786bf1cb036c",
+      "pixels": [
+        2674,
+        3813
+      ],
+      "metadata_page": "89"
+    }
+  ],
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "skia-pathops 0.9.0",
+      "fontTools 4.64.0"
+    ],
+    "notes": "The date is that of the Job Division book. The printed initials identify the supplier. The original designer and cutting date are unknown."
+  },
+  "character_style": "capitals-only",
+  "preserve_truetype_origins": true,
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890",
+  "character_set_notes": "All 26 capitals, ten proportional lining figures and space. The cases on page 45 contain no lowercase or punctuation."
+}

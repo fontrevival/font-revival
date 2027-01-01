@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "notes": "Farmer Gothic. Flat capitals reach 700 and lowercase 470.",
+  "rules": [
+    {
+      "characters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "y_max": [
+        699,
+        714
+      ],
+      "notes": "The capitals overshoot most on S."
+    },
+    {
+      "characters": "Q",
+      "y_min": [
+        -170,
+        -166
+      ],
+      "notes": "The 18-point tail bends to the right below the bowl."
+    },
+    {
+      "characters": "bdfhijkl",
+      "y_max": [
+        699,
+        701
+      ],
+      "notes": "Dots and ascenders reach cap height."
+    },
+    {
+      "characters": "t",
+      "y_max": [
+        608,
+        610
+      ],
+      "notes": "The t stops well below the caps."
+    },
+    {
+      "characters": "acegmnopqrsuvwxyz",
+      "y_max": [
+        469,
+        487
+      ],
+      "notes": "The g has a high ear and the shoulders of m and n overshoot."
+    },
+    {
+      "characters": "gjpqy",
+      "y_min": [
+        -226,
+        -191
+      ],
+      "notes": "The g loop and j hook stop short of p and q."
+    },
+    {
+      "characters": "1234567890",
+      "y_max": [
+        695,
+        711
+      ],
+      "advance_width": [
+        612,
+        612
+      ],
+      "notes": "The ten lining figures have a shared width."
+    }
+  ]
+}

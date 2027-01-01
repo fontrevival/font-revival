@@ -5,18 +5,18 @@
   "name": "American Type Founders Company Ronaldson Old Style 1896",
   "postscript_name": "AmericanTypeFoundersCompanyRonaldsonOldStyle1896-Regular",
   "year": 1896,
-  "version": "1.001",
+  "version": "1.002",
   "style": "Regular",
   "designer": "Uncredited in the consulted specimens",
   "foundry": "MacKellar, Smiths & Jordan Foundry, shown by American Type Founders Company",
   "license": "MIT OR OFL-1.1",
   "copyright": "Copyright (c) 2026 Harold Lehmann",
-  "description": "The historical named Ronaldson No. 72 book Roman with angled wedge serifs, curved Q and old-style figures.",
-  "observed": "The 1897 New York p. 100 supplies the original 12-point standing capitals and regular body. Collective pp. 37 and 86 provide directly witnessed j, x and z. The Pacific Coast Blue Book p. 191 prints the stronger matching ten-figure 18-point Ronaldson row.",
-  "reconstructed": "The original body sizes use a single digital scale and spacing. Lowercase supplements are fitted to directly measured x-height.",
-  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,;’-",
+  "description": "Ronaldson Old Style No. 72 with angled wedge serifs, a swept Q and old-style figures. Includes small capitals, accented letters, five discretionary ligatures and two cases of miniature type.",
+  "observed": "The 1892 Compact Book gives the standing capitals, regular prose, ct and fi. The 1896 collective specimen supplies j, x, z, small capitals and the colon. The Pacific Coast figures come from page 191. The 1885, 1897 and 1900 specimens add signs and punctuation. The 1904 Government Printing Office specimen supplies the accented sorts, ff, fl, ffi, superiors and inferiors.",
+  "reconstructed": "Digital spacing, registration and substitutions. Each accent is fitted to its registered base. The miniature letters and figures, three ligatures and the dollar sign have pen-fitted outlines. Some fine details are approximate at scan resolution.",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,;’-—:&“”!$ÁÀÄÃÅÉÈÊÍÖÕÜÇÑáàâäāãåăéèêëēĕíìîïīĭóòôöōõŏúùûüūŭçñ",
   "sample_text": "American Printing Types",
-  "character_set_notes": "The full historical Roman uppercase, lowercase and figures with five directly witnessed punctuation signs.",
+  "character_set_notes": "Both Latin cases and ten figures, 49 accented characters and 12 signs and punctuation marks. OpenType features provide 26 small capitals, 15 accented small capitals, five joined forms and all 36 lowercase letters and digits in both superior and inferior positions.",
   "sources": [
     {
       "title": "Specimens of Modern Printing Types (1897), Ronaldson Old Style No. 72, p. 100, archive leaf 144",
@@ -29,7 +29,9 @@
         5010,
         3336
       ],
-      "role": "12-point chart and original prose"
+      "role": "Original 12-point case and text for comparison with the 1892 printings.",
+      "printed_page": 100,
+      "archive_leaf": 144
     },
     {
       "title": "American Type Founders Company Collective Specimen (1896), Ronaldson Old Style No. 72, p. 86",
@@ -42,7 +44,8 @@
         5080,
         7007
       ],
-      "role": "9-point j in subject"
+      "role": "9-point j in subject",
+      "printed_page": 86
     },
     {
       "title": "American Type Founders Company Collective Specimen (1896), Roman synopsis, 12-point Old Style No. 72, p. 37",
@@ -55,7 +58,8 @@
         5080,
         7007
       ],
-      "role": "12-point x and z in Mexico and Mendoza"
+      "role": "12-point x and z in Mexico and Mendoza",
+      "printed_page": 37
     },
     {
       "title": "Pacific Coast Blue Book (1896), Ronaldson, p. 191, archive leaf 195",
@@ -67,6 +71,150 @@
       "printed_page": 191,
       "archive_leaf": 195,
       "role": "More clearly printed independent ten-figure stock from the 18-point Ronaldson setting."
+    },
+    {
+      "title": "Compact Book of Specimens, twentieth issue, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n85, printed page 93",
+      "url": "https://archive.org/details/specimensofprint00mackrich/page/n85/mode/1up",
+      "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+      "rights": "United States publication of 1892. Public domain by age.",
+      "file": "reference/mackellar-1892-n0085-upright.png",
+      "archive_leaf": 85,
+      "pdf_page": null,
+      "sha256": "c13159fd38993a616a6f3496c3457e27555021b5a552f031a08c8f5c142845e7",
+      "pixels": [
+        3336,
+        5010
+      ],
+      "clockwise": 90,
+      "printed_page": 93,
+      "role": "Pica Old Style No. 4. Capitals C and O."
+    },
+    {
+      "title": "Compact Book of Specimens, twentieth issue, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n101, printed page 113",
+      "url": "https://archive.org/details/specimensofprint00mackrich/page/n101/mode/1up",
+      "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+      "rights": "United States publication of 1892. Public domain by age.",
+      "file": "reference/mackellar-1892-n0101-upright.png",
+      "archive_leaf": 101,
+      "pdf_page": null,
+      "sha256": "3738f34b29866b7569dddad0a6fb24b14a0f2ebc41ab23116098b6af6320bafa",
+      "pixels": [
+        3336,
+        5010
+      ],
+      "clockwise": 90,
+      "printed_page": 113,
+      "role": "12-point Old Style No. 8. Standing alphabet, text, stops and ligatures."
+    },
+    {
+      "title": "Eleventh Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1885, archive n159, printed page 99a",
+      "url": "https://archive.org/details/cu31924032183760/page/n159/mode/1up",
+      "rights_url": "https://archive.org/details/cu31924032183760",
+      "rights": "United States publication of 1885. Public domain by age.",
+      "file": "reference/mackellar-1885-n0159.jp2",
+      "archive_leaf": 159,
+      "pdf_page": null,
+      "sha256": "c4b0ef7df4dd6c3b0a5212f36cfb597c9bf3802b6cc4c889e805d6cb294870ac",
+      "pixels": [
+        2780,
+        3802
+      ],
+      "printed_folio": "99a",
+      "role": "Long Primer Ronaldson Old Style. Ampersand and both double quotation marks."
+    },
+    {
+      "title": "American Type Founders Company, Specimens of Type, 1896, part 8, printed page 87, PDF page 16",
+      "file": "reference/american-type-founders-company-1896-p87.jpg",
+      "url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-08-publicdomain.pdf#page=16",
+      "rights_url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-08-publicdomain.pdf",
+      "rights": "United States public domain printing of 1896. The reference reproduces an original specimen page from the Garland facsimile.",
+      "printed_page": 87,
+      "pdf_part": 8,
+      "pdf_page": 16,
+      "sha256": "d116666a6d1677bd164d2359bdb8196bcdcdb274cce743c864df12040d3b35aa",
+      "pixels": [
+        5080,
+        7007
+      ],
+      "role": "10 and 11-point Ronaldson small capitals and 12-point colon."
+    },
+    {
+      "title": "American Type Founders Company, Specimens of Printing Types, New York, 1897, archive n140, printed page 96a",
+      "archive_leaf": 140,
+      "url": "https://archive.org/details/specimensofprint00amerrich/page/n140/mode/1up",
+      "rights_url": "https://archive.org/details/specimensofprint00amerrich",
+      "rights": "United States publication of 1897. Public domain by age.",
+      "file": "reference/american-type-founders-company-new-york-1897-n0140.jp2",
+      "sha256": "dd1465e66f4bdb591ae838ba1174a8a6c0c89812e5ff6942ebe1b85f532e7558",
+      "pixels": [
+        2170,
+        3484
+      ],
+      "printed_folio": "96a",
+      "role": "15-point Old Style No. 72, exclamation point."
+    },
+    {
+      "title": "American Type Founders Company, Desk Book of Type Specimens, 1900, University of Michigan copy, printed page 488, PDF page 540",
+      "printed_page": 488,
+      "pdf_page": 540,
+      "url": "https://archive.org/download/ATF1900DeskBook/atf-1900-desk-book-google-hathi-mich-mdp-39015001988578.pdf#page=540",
+      "rights": "United States publication of 1900. Public domain by age.",
+      "rights_url": "https://archive.org/details/ATF1900DeskBook",
+      "file": "reference/american-type-founders-company-desk-1900-p488.png",
+      "sha256": "ae27166882aaec25745d7b0f937ee719cb70f1ef3e8f2f2981c649deb85f25d5",
+      "pixels": [
+        1623,
+        2499
+      ],
+      "role": "Season ticket, first dollar sign."
+    },
+    {
+      "title": "United States Government Printing Office, Specimen Book of Type, 1904, archive n101, printed page 48",
+      "archive_leaf": 101,
+      "printed_page": 48,
+      "url": "https://archive.org/details/specimenbookofty00unit_0/page/n101/mode/1up",
+      "rights_url": "https://archive.org/details/specimenbookofty00unit_0",
+      "rights": "United States Government Printing Office publication of 1904. Public domain.",
+      "file": "reference/gpo-document-1904-n0101.jp2",
+      "sha256": "e61cecd8af72ffb48b3bdf6c45abc08e08c565d96985ba705ba9db804bf003d5",
+      "pixels": [
+        2802,
+        4107
+      ],
+      "metadata_page": "48",
+      "role": "8-point Ronaldson Old Style No. 8, ff, fl and ffi."
+    },
+    {
+      "title": "United States Government Printing Office, Specimen Book of Type, 1904, archive n109, printed page 52",
+      "archive_leaf": 109,
+      "printed_page": 52,
+      "url": "https://archive.org/details/specimenbookofty00unit_0/page/n109/mode/1up",
+      "rights_url": "https://archive.org/details/specimenbookofty00unit_0",
+      "rights": "United States Government Printing Office publication of 1904. Public domain.",
+      "file": "reference/gpo-document-1904-n0109.jp2",
+      "sha256": "496f37e0de1b13ba030e17779c1314b61e1eb397ed1684c4d919f4005e27b398",
+      "pixels": [
+        2802,
+        4107
+      ],
+      "metadata_page": "52",
+      "role": "11-point Ronaldson superiors and inferiors."
+    },
+    {
+      "title": "United States Government Printing Office, Specimen Book of Type, 1904, archive n115, printed page 55",
+      "archive_leaf": 115,
+      "printed_page": 55,
+      "url": "https://archive.org/details/specimenbookofty00unit_0/page/n115/mode/1up",
+      "rights_url": "https://archive.org/details/specimenbookofty00unit_0",
+      "rights": "United States Government Printing Office publication of 1904. Public domain.",
+      "file": "reference/gpo-document-1904-n0115.jp2",
+      "sha256": "8a259bcf6d393ffa5e83aa746bbf1f9578008030c939a414661f42c48d934b85",
+      "pixels": [
+        2802,
+        4107
+      ],
+      "metadata_page": "55",
+      "role": "Roman and small capital accent sorts."
     }
   ],
   "revival": {
@@ -76,6 +224,7 @@
       "Pillow",
       "FontTools"
     ],
-    "notes": "The original 12-point figure spacing and unaligned figure heights are retained. Larger Pacific impressions preserve the ten digit outlines."
-  }
+    "notes": "Use smcp and c2sc for small capitals, dlig for ct, fi, ff, fl and ffi, sups for superiors and subs for inferiors. Only the small capital form of Ó appears in the accent rows."
+  },
+  "preserve_truetype_origins": true
 }

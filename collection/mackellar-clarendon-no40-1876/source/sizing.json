@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "notes": "Clarendon. Flat capitals at 700, lowercase line at 480.",
+  "rules": [
+    {
+      "characters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "y_max": [
+        699,
+        708
+      ],
+      "notes": "Flat serifs reach 700. Curved capitals overshoot slightly."
+    },
+    {
+      "characters": "Q",
+      "y_min": [
+        -111,
+        -109
+      ],
+      "notes": "The tail crosses the baseline."
+    },
+    {
+      "characters": "bdfhijklﬀﬁﬂ",
+      "y_max": [
+        699,
+        710
+      ],
+      "notes": "Ascenders and dots at capital height."
+    },
+    {
+      "characters": "t",
+      "y_max": [
+        651,
+        655
+      ],
+      "notes": "The head rises just short of the capital line."
+    },
+    {
+      "characters": "acegmnopqrsuvwxyz",
+      "y_max": [
+        478,
+        490
+      ],
+      "notes": "Lowercase tops reach 480 with overshoot."
+    },
+    {
+      "characters": "gjy",
+      "y_min": [
+        -223,
+        -210
+      ],
+      "notes": "Curved descenders below the flat feet of p and q."
+    },
+    {
+      "characters": "pq",
+      "y_min": [
+        -202,
+        -198
+      ],
+      "notes": "The two straight descenders have square feet."
+    },
+    {
+      "characters": "1234567890",
+      "y_max": [
+        697,
+        709
+      ],
+      "advance_width": [
+        550,
+        550
+      ],
+      "notes": "Lining figures on a common width."
+    },
+    {
+      "characters": ".",
+      "y_max": [
+        151,
+        155
+      ],
+      "notes": "Oval point."
+    },
+    {
+      "characters": ",",
+      "y_min": [
+        -145,
+        -141
+      ],
+      "notes": "Curving tail."
+    },
+    {
+      "characters": "-",
+      "y_max": [
+        266,
+        270
+      ],
+      "notes": "Short horizontal stroke at the middle of the lowercase."
+    },
+    {
+      "characters": "’",
+      "y_max": [
+        697,
+        704
+      ],
+      "notes": "The highest point reaches the capital line."
+    }
+  ]
+}

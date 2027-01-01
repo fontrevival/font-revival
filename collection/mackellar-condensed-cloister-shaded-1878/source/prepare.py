@@ -1,34 +1,28 @@
-"""Reproduce the directly observed Roman, small capitals and alternate figures from the native crop records."""
+"""Assemble the measured Condensed Cloister Shaded curves into the CFF master for import."""
 import argparse
 import json
 from pathlib import Path
 
-from PIL import Image
-from trace_specimen import assemble, require_potrace, trace
+from trace_specimen import assemble
 
 
-def main():
+def prepare(family, output):
+    source = family / "source"
+    tracing = json.loads((source / "tracing.json").read_text())
+    companions = json.loads((source / "companions.json").read_text())
+    curves = json.loads((source / "cloister.json").read_text())
+    if set(curves) != set(tracing["glyphs"]):
+        raise ValueError("Expected a source impression for each drawing")
+    # Retain the order of the first 40 glyphs, including the space.
+    drawings = {ch: curves[ch] for ch in curves if ch not in ".,"}
+    drawings.update(companions["glyphs"])
+    drawings.update({ch: curves[ch] for ch in ".,"})
+    assemble(family, drawings, companions["aliases"], output,
+             (source / "features.fea").read_text(), tracing["font_metrics"])
+
+
+if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--output",required=True,type=Path)
-    parser.add_argument("--potrace",default="potrace")
+    parser.add_argument("--output", required=True, type=Path)
     args = parser.parse_args()
-    require_potrace(args.potrace)
-    family=Path(__file__).resolve().parents[1]
-    source=family/"source"
-    recipe=json.loads((source/"tracing.json").read_text())
-    companions=json.loads((source/"companions.json").read_text())
-    files={entry["file"] for group in ("glyphs","small_capitals","extra_glyphs") for entry in recipe[group].values()}
-    images={}
-    for file in files:
-        with Image.open(family/file) as native:
-            images[file]=native.convert("L")
-    regular={letter:trace(images[entry["file"]],entry,args.potrace) for letter,entry in recipe["glyphs"].items()}
-    small={name:trace(images[entry["file"]],entry,args.potrace) for name,entry in recipe["small_capitals"].items()}
-    regular.update(companions["glyphs"])
-    small.update({name:trace(images[entry["file"]],entry,args.potrace) for name,entry in recipe["extra_glyphs"].items()})
-    assemble(family,regular,companions["aliases"],args.output,
-             (source/"features.fea").read_text(),recipe["font_metrics"],small)
-
-
-if __name__=="__main__":
-    main()
+    prepare(Path(__file__).resolve().parents[1], args.output)

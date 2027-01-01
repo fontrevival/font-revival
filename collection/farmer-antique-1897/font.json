@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "farmer-antique-1897",
+  "name": "Farmer Antique 1897",
+  "style": "Regular",
+  "version": "1.000",
+  "postscript_name": "FarmerAntique1897-Regular",
+  "year": 1897,
+  "designer": "Uncredited in the specimens",
+  "foundry": "A. D. Farmer & Son (attributed from the mark A D F)",
+  "description": "A light, wide slab serif with a looped Q, a long curl on R and short descenders. Includes the fi and fl ligatures.",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "sample_text": "The Love of Money",
+  "observed": "The 1897 Job Division book of the United States Government Printing Office shows the alphabets on page 34. The seven cases carry the mark A D F. In 1904 the Job Room book shows the same cases together on page 48. The two zeros in 50 and 10 complete the figures. The fi of first and fl of flesh show the two joined forms.",
+  "reconstructed": "One display alphabet follows the larger settings, with Q, the last letters of the alphabet and several figures drawn from smaller sizes. I corrected line slope, unified the weights and fitted the letters to a common baseline. Spacing, kerning and the equal advances of the figures are editorial.",
+  "sources": [
+    {
+      "title": "United States Government Printing Office, Specimens of the Job Division Type, 1897, archive n77, printed page 34",
+      "archive_member": "specimensofjobdi00unit_jp2/specimensofjobdi00unit_0077.jp2",
+      "archive_leaf": 77,
+      "printed_page": 34,
+      "url": "https://archive.org/details/specimensofjobdi00unit/page/n77/mode/1up",
+      "rights_url": "https://archive.org/details/specimensofjobdi00unit",
+      "rights": "United States Government Printing Office publication of 1897. Public domain.",
+      "file": "reference/gpo-job-1897-n0077.jp2",
+      "sha256": "d4209c67ebd1f796c9f07340480fa437386b61138e73cfb1879f3045bf42162f",
+      "pixels": [
+        2674,
+        3813
+      ],
+      "metadata_page": "67"
+    },
+    {
+      "title": "United States Government Printing Office, Job Room Type Faces, 1904, archive n64, printed page 48",
+      "archive_member": "123459_1904_jp2/123459_1904_0064.jp2",
+      "archive_leaf": 64,
+      "printed_page": 48,
+      "url": "https://archive.org/details/123459_1904/page/n64/mode/1up",
+      "rights_url": "https://archive.org/details/123459_1904",
+      "rights": "United States Government Printing Office publication of 1904. Public domain.",
+      "file": "reference/gpo-jobroom-1904-n0064.jp2",
+      "sha256": "7ebfe1e52bf3448355695e0e5a181ee677fbcf8d1feb5d587f7069b8d1dea464",
+      "pixels": [
+        2850,
+        3878
+      ],
+      "metadata_page": "48"
+    }
+  ],
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "skia-pathops 0.9.0",
+      "fontTools 4.64.0"
+    ],
+    "notes": "The date is that of the Job Division specimen. The case marks suggest the supplier. Neither the designer nor the date of cutting is known."
+  },
+  "character_style": "mixed-case",
+  "preserve_truetype_origins": true,
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz1234567890.,;-ﬁﬂ",
+  "character_set_notes": "Capitals, lowercase, lining figures, period, comma, semicolon, hyphen, fi and fl ligatures and space."
+}

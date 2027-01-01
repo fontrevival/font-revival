@@ -55,7 +55,10 @@ feature c2sc {
     sub Z by Z.sc;
 } c2sc;
 feature liga {
+    sub f f i by f_f_i;
     sub f f by f_f;
+    sub f i by f_i;
+    sub f l by f_l;
 } liga;
 feature kern {
     pos A C -79;
@@ -3065,7 +3068,7 @@ feature kern {
     pos P.sc Y.sc -37;
     pos P.sc Z.sc -25;
     pos P.sc f_f -21;
-    pos Q.sc A -48;
+    pos Q.sc A -47;
     pos Q.sc B -17;
     pos Q.sc E -16;
     pos Q.sc F -16;
@@ -3100,7 +3103,7 @@ feature kern {
     pos Q.sc U.sc -30;
     pos Q.sc V.sc -52;
     pos Q.sc W.sc -47;
-    pos Q.sc X.sc -53;
+    pos Q.sc X.sc -41;
     pos Q.sc Y.sc -51;
     pos Q.sc f_f -13;
     pos R.sc B -18;

@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "notes": "The triangular serifs have level tops and feet.",
+  "rules": [
+    {
+      "characters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "y_max": [
+        699,
+        718
+      ],
+      "notes": "The curved tops overshoot the flat serifs."
+    },
+    {
+      "characters": "J",
+      "y_min": [
+        -209,
+        -207
+      ],
+      "notes": "The hook descends below the line."
+    },
+    {
+      "characters": "Q",
+      "y_min": [
+        -160,
+        -156
+      ],
+      "notes": "The tail curves back into the bowl."
+    },
+    {
+      "characters": "W",
+      "advance_width": [
+        1189,
+        1231
+      ],
+      "notes": "The low middle serif separates two wide branches."
+    },
+    {
+      "characters": "1234567890",
+      "y_max": [
+        689,
+        734
+      ],
+      "notes": "4 has a low curved head and 5 has a raised tip."
+    }
+  ]
+}

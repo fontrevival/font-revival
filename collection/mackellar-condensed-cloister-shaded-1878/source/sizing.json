@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "notes": "Cap height is measured on the heavy strokes and excludes the separate shade below the line.",
+  "rules": [
+    {
+      "characters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "y_max": [
+        699,
+        718
+      ],
+      "notes": "The curved tops overshoot the flat serifs."
+    },
+    {
+      "characters": "J",
+      "y_min": [
+        -264,
+        -262
+      ],
+      "notes": "The hairline follows the curve below J in JARDINIERES."
+    },
+    {
+      "characters": "Q",
+      "y_min": [
+        -161,
+        -158
+      ],
+      "notes": "The tail turns into the bowl."
+    },
+    {
+      "characters": "X",
+      "advance_width": [
+        690,
+        690
+      ],
+      "notes": "Use the undistorted second X in the line beginning EXHAUSTING."
+    },
+    {
+      "characters": "1234567890",
+      "y_max": [
+        682,
+        728
+      ],
+      "notes": "1 has a low head and 5 has an upturned flag."
+    }
+  ]
+}

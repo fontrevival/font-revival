@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "notes": "Bruce capitals and small capitals. Lowercase keys use the small-capital sorts.",
+  "rules": [
+    {
+      "characters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "y_max": [
+        699,
+        711
+      ],
+      "notes": "The rounded capitals overshoot the flat tops."
+    },
+    {
+      "characters": "Q",
+      "y_min": [
+        -180,
+        -176
+      ],
+      "notes": "The broad tail sits below the baseline."
+    },
+    {
+      "characters": "abcdefghijklmnopqrstuvwxyz",
+      "y_max": [
+        573,
+        583
+      ],
+      "notes": "The separate small capitals have flat tops at 574 and overshoots on curves."
+    },
+    {
+      "characters": "q",
+      "y_min": [
+        -130,
+        -126
+      ],
+      "notes": "The small capital Q has a shorter tail."
+    },
+    {
+      "characters": ".,",
+      "y_max": [
+        107,
+        115
+      ],
+      "notes": "Stops follow the small-capital setting on page 128."
+    }
+  ]
+}

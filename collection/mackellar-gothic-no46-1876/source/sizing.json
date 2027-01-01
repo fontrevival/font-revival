@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "notes": "Gothic No. 46. Capitals at 700 and flat lowercase at 460.",
+  "rules": [
+    {
+      "characters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "y_max": [
+        699,
+        711
+      ],
+      "notes": "The round capitals overshoot by up to ten units."
+    },
+    {
+      "characters": "Q",
+      "y_min": [
+        -181,
+        -179
+      ],
+      "notes": "Forked tail in UNCONQUERABLENESS."
+    },
+    {
+      "characters": "bdfhijkl",
+      "y_max": [
+        695,
+        704
+      ],
+      "notes": "Dots and ascenders rise to the cap line."
+    },
+    {
+      "characters": "t",
+      "y_max": [
+        619,
+        621
+      ],
+      "notes": "The t stops short of the ascenders."
+    },
+    {
+      "characters": "acegmnopqrsuvwxyz",
+      "y_max": [
+        459,
+        492
+      ],
+      "notes": "Extra height on the rounded letters and on the ear of g."
+    },
+    {
+      "characters": "gjpqy",
+      "y_min": [
+        -242,
+        -197
+      ],
+      "notes": "The broad lower loop of g extends below the hook of j."
+    },
+    {
+      "characters": "1234567890",
+      "y_max": [
+        699,
+        711
+      ],
+      "advance_width": [
+        644,
+        644
+      ],
+      "notes": "The larger lining figures share a common width."
+    },
+    {
+      "characters": ".,",
+      "y_max": [
+        121,
+        145
+      ],
+      "notes": "Taller head on the comma."
+    },
+    {
+      "characters": ",",
+      "y_min": [
+        -119,
+        -116
+      ],
+      "notes": "Slanting tail in Pirouette, Wheelwrights."
+    },
+    {
+      "characters": "’&",
+      "y_max": [
+        699,
+        709
+      ],
+      "notes": "Apostrophe and ampersand align with the capitals."
+    },
+    {
+      "characters": "-",
+      "y_max": [
+        299,
+        301
+      ],
+      "notes": "Short bar in HEART-MONGERING."
+    },
+    {
+      "characters": ":",
+      "y_max": [
+        459,
+        461
+      ],
+      "notes": "The colon reaches the lowercase line."
+    }
+  ]
+}

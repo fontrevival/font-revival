@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "notes": "Compare the alphabet and figure rows in the 1900 Government Printing Office specimen on printed page 11.",
+  "rules": [
+    {
+      "characters": "68",
+      "y_max": [
+        685,
+        718
+      ],
+      "notes": "The ascender figures rise to the capital line."
+    },
+    {
+      "characters": "34579",
+      "y_min": [
+        -219,
+        -180
+      ],
+      "notes": "These figures descend below the other figures in the same row."
+    },
+    {
+      "characters": "0123456789",
+      "advance_width": [
+        620,
+        620
+      ],
+      "notes": "The figure row uses one common advance."
+    }
+  ]
+}

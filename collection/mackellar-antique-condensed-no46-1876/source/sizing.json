@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "notes": "Antique Condensed capitals. Cap line 700.",
+  "rules": [
+    {
+      "characters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "y_max": [
+        699,
+        708
+      ],
+      "notes": "The curved capitals overshoot slightly."
+    },
+    {
+      "characters": "Q",
+      "y_min": [
+        -126,
+        -122
+      ],
+      "notes": "The tail turns up below the bowl."
+    },
+    {
+      "characters": "1234567890",
+      "y_max": [
+        699,
+        708
+      ],
+      "advance_width": [
+        345,
+        345
+      ],
+      "notes": "Tabular figures."
+    },
+    {
+      "characters": "’'",
+      "y_max": [
+        699,
+        701
+      ],
+      "notes": "The apostrophe reaches the capital line."
+    }
+  ]
+}

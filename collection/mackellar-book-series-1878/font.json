@@ -4,7 +4,7 @@
   "name": "MacKellar Book Series 1878",
   "style": "Regular",
   "postscript_name": "MacKellarBookSeries1878-Regular",
-  "version": "1.000",
+  "version": "1.001",
   "year": 1878,
   "designer": "Unidentified in the original specimen",
   "foundry": "MacKellar, Smiths & Jordan, Philadelphia",
@@ -12,11 +12,11 @@
   "license": "MIT OR OFL-1.1",
   "copyright": "Copyright (c) 2026 Harold Lehmann",
   "sample_text": "The earth is frozen hard and white.",
-  "observed": "Both complete letter cases, ten figures and a separate complete small-cap alphabet appear in the original Book Series. The 1878 colour photography restores thin strokes missing from the 1885 scan. The specimens document Pica No. 11 and Small Pica No. 10 together.",
-  "reconstructed": "Digital advance spacing, scan-level alignment and scaling across two historically named bodies. The straight-key apostrophe maps to the original curved sort.",
+  "observed": "The Sixth Uniform Series appears in the 1876 Handy Book, the 1878 and 1885 Eleventh Books and the 1892 Compact Book. On page 148 of the Compact Book, Pica No. 11 shows a complete Roman capital line, including X, Y and Z, and the ten figures. The Handy Book supplies x in “dexterous”. The small capitals come from page 68 of the Handy Book and page 121 of the 1878 Eleventh Book.",
+  "reconstructed": "The fine strokes of x, æ, the fl ligature, nine small capitals, the ampersand, dollar sign, parentheses, dashes, full stop and colon are fitted to printed examples. The two keyboard quotes share the corresponding right quotation marks. Digital scale, spacing and alignment are editorial.",
   "character_style": "mixed-case",
-  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789æ.,-;:?!’—'",
-  "character_set_notes": "Original A–Z, a–z, all ten figures, æ and witnessed punctuation. OpenType features access the separately cast small capitals.",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789æ.,-;:?!’—'()&$“”\"",
+  "character_set_notes": "A–Z, a–z, 0–9, æ, space, punctuation, ampersand and dollar sign. The printed small capitals are available through smcp and c2sc. The discretionary ligatures are ff, fi, fl and ffi.",
   "sources": [
     {
       "title": "MacKellar, Smiths & Jordan, Eleventh Book, Book Series, printed p. 121, 1878 Library of Congress copy",
@@ -45,6 +45,100 @@
         3802
       ],
       "rights": "Original United States foundry specimen, public domain by age. Native Internet Archive JP2."
+    },
+    {
+      "title": "Compact Book of Specimens, twentieth issue, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n121, printed page 137",
+      "url": "https://archive.org/details/specimensofprint00mackrich/page/n121/mode/1up",
+      "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+      "rights": "United States publication of 1892. Public domain by age.",
+      "file": "reference/mackellar-1892-n0121-upright.png",
+      "archive_leaf": 121,
+      "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0121.jp2",
+      "pdf_page": null,
+      "sha256": "53535d7399d0f55f51bdd381739a373b4ee70ceec495a13dcb9b7277e033d4ea",
+      "pixels": [
+        3336,
+        5010
+      ],
+      "camera_sha256": "29540ec1657095b47d0e819f991ec54723794f2cf493c5cac29d592455cbd7e9",
+      "camera_pixels": [
+        5010,
+        3336
+      ],
+      "clockwise": 90,
+      "conversion": "Turn the original camera image clockwise through the specified angle and preserve its greyscale samples without rescaling.",
+      "printed_page": 137
+    },
+    {
+      "title": "Compact Book of Specimens, twentieth issue, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n132, printed page 148",
+      "url": "https://archive.org/details/specimensofprint00mackrich/page/n132/mode/1up",
+      "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+      "rights": "United States publication of 1892. Public domain by age.",
+      "file": "reference/mackellar-1892-n0132-upright.png",
+      "archive_leaf": 132,
+      "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0132.jp2",
+      "pdf_page": null,
+      "sha256": "5594095ef9ee7098970ce045c196572c7a5ad98e230af24769272bf59692200a",
+      "pixels": [
+        3336,
+        5010
+      ],
+      "camera_sha256": "68e156cb50e64ed416127808815853f3e6e1e28924fb510ff154ec0cf30aa40a",
+      "camera_pixels": [
+        5010,
+        3336
+      ],
+      "clockwise": 270,
+      "conversion": "Turn the original camera image clockwise through the specified angle and preserve its greyscale samples without rescaling.",
+      "printed_page": 148
+    },
+    {
+      "title": "The Printers’ Handy Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1876, archive n101, printed page 65",
+      "url": "https://archive.org/details/printershandyboo00mack/page/n101/mode/1up",
+      "rights_url": "https://archive.org/details/printershandyboo00mack",
+      "rights": "United States publication of 1876. Public domain by age.",
+      "file": "reference/mackellar-1876-n0101.jp2",
+      "archive_leaf": 101,
+      "archive_member": "printershandyboo00mack_jp2/printershandyboo00mack_0101.jp2",
+      "pdf_page": null,
+      "sha256": "0187351d5f09acc0207fb5ee3c3d8485573eefaced19b74d80f780f9855fa972",
+      "pixels": [
+        2696,
+        3686
+      ],
+      "printed_page": 65
+    },
+    {
+      "title": "The Printers’ Handy Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1876, archive n105, printed page 68",
+      "url": "https://archive.org/details/printershandyboo00mack/page/n105/mode/1up",
+      "rights_url": "https://archive.org/details/printershandyboo00mack",
+      "rights": "United States publication of 1876. Public domain by age.",
+      "file": "reference/mackellar-1876-n0105.jp2",
+      "archive_leaf": 105,
+      "archive_member": "printershandyboo00mack_jp2/printershandyboo00mack_0105.jp2",
+      "pdf_page": null,
+      "sha256": "d0d6c36dfdbdda170c0bb23d751d780899b507b800fa13905141b09c85ab1ef2",
+      "pixels": [
+        2696,
+        3686
+      ],
+      "printed_page": 68
+    },
+    {
+      "title": "Eleventh Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1878, archive n151, printed page 120",
+      "url": "https://archive.org/details/eleventhbookofsp00mack/page/n151/mode/1up",
+      "rights_url": "https://archive.org/details/eleventhbookofsp00mack",
+      "rights": "United States publication of 1878. Public domain by age.",
+      "file": "reference/mackellar-1878-n0151.jp2",
+      "archive_leaf": 151,
+      "archive_member": "eleventhbookofsp00mack_jp2/eleventhbookofsp00mack_0151.jp2",
+      "pdf_page": null,
+      "sha256": "c70d89da8ad50649dbb9654a71d118526c9447f3c9f321735fe6e7ba6cf0ea0c",
+      "pixels": [
+        3088,
+        4232
+      ],
+      "printed_page": 120
     }
   ],
   "revival": {
@@ -54,6 +148,7 @@
       "Potrace 1.16",
       "fontTools"
     ],
-    "notes": "A complete letter pair and figure repertory traced from an exact originally printed Sixth Uniform Series setting."
-  }
+    "notes": "The body numbers identify the printed sources. One scalable family combines matching impressions from the Book Series."
+  },
+  "preserve_truetype_origins": true
 }

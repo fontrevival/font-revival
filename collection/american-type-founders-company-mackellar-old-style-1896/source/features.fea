@@ -1,0 +1,11 @@
+@capitals = [A B C D E F G H I J K L M N O P Q R S T U V W X Y Z];
+@letters = [a b c d e f g h i j k l m n o p q r s t u v w x y z];
+@small = [a.sc b.sc c.sc d.sc e.sc f.sc g.sc h.sc i.sc j.sc k.sc l.sc m.sc n.sc o.sc p.sc q.sc r.sc s.sc t.sc u.sc v.sc w.sc x.sc y.sc z.sc];
+feature smcp { sub @letters by @small; } smcp;
+feature c2sc { sub @capitals by @small; } c2sc;
+feature dlig {
+    sub f f i by f_f_i;
+    sub f f l by f_f_l;
+    sub f i by f_i;
+    sub f f by f_f;
+} dlig;

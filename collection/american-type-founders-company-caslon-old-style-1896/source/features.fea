@@ -1,0 +1,22 @@
+@uppercase = [A B C D E F G H I J K L M N O P Q R S T U V W X Y Z];
+@lowercase = [a b c d e f g h i j k l m n o p q r s t u v w x y z];
+@smallcap = [a.sc b.sc c.sc d.sc e.sc f.sc g.sc h.sc i.sc j.sc k.sc l.sc m.sc n.sc o.sc p.sc q.sc r.sc s.sc t.sc u.sc v.sc w.sc x.sc y.sc z.sc];
+
+feature smcp { sub @lowercase by @smallcap; } smcp;
+feature c2sc { sub @uppercase by @smallcap; } c2sc;
+
+feature dlig {
+    sub longs longs i by longs_longs_i;
+    sub longs longs l by longs_longs_l;
+    sub c t by c_t;
+    sub longs longs by longs_longs;
+    sub longs b by longs_b;
+    sub longs h by longs_h;
+    sub longs i by longs_i;
+    sub longs k by longs_k;
+    sub longs l by longs_l;
+    sub longs t by longs_t;
+    sub f i by f_i;
+    sub f f by f_f;
+    sub f l by f_l;
+} dlig;

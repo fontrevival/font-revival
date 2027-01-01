@@ -3,12 +3,12 @@
   "id": "american-type-founders-company-caslon-old-style-1896",
   "name": "American Type Founders Company Caslon Old Style 1896",
   "style": "Regular",
-  "version": "1.000",
+  "version": "1.001",
   "postscript_name": "AmericanTypeFoundersCompanyCaslonOldStyle1896-Regular",
   "year": 1896,
   "designer": "Uncredited in the specimen",
   "foundry": "MacKellar, Smiths & Jordan Foundry, Philadelphia, shown by American Type Founders Company",
-  "description": "The American Type Founders Company Caslon book series, with a curled Q, compact lowercase and original old-style figures.",
+  "description": "Caslon Old Style No. 71 with a curled Q, old-style figures, a full set of small capitals and optional historical ligatures.",
   "license": "MIT OR OFL-1.1",
   "copyright": "Copyright (c) 2026 Harold Lehmann",
   "sample_text": "Inventors seek exact knowledge",
@@ -26,12 +26,26 @@
       "file": "reference/atf-1896-collective-p34.jpg",
       "rights": "Original American Type Founders specimen published in the United States in 1896, public domain by age.",
       "rights_url": "https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-04-synopsis-of-roman-faces-publicdomain.pdf"
+    },
+    {
+      "title": "Eleventh Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1878, archive n99, printed page 88",
+      "file": "reference/mackellar-1878-n0099.jp2",
+      "url": "https://archive.org/details/eleventhbookofsp00mack/page/n99/mode/1up",
+      "rights": "United States publication of 1878. Public domain by age.",
+      "rights_url": "https://archive.org/details/eleventhbookofsp00mack"
+    },
+    {
+      "title": "American Type Founders Company, Desk Book, New York Public Library copy, 1898, archive n140, printed page 127",
+      "file": "reference/american-type-founders-company-desk-nypl-1898-n0140.jp2",
+      "url": "https://archive.org/details/ATF1898DeskBook/page/n140/mode/1up",
+      "rights": "United States publication of 1898. Public domain by age.",
+      "rights_url": "https://archive.org/details/ATF1898DeskBook"
     }
   ],
-  "observed": "Both complete Latin cases, ten figures and the original punctuation sorts .,- from printed p. 82. The 8-point specimen on p. 82 supplies q in quarrel and the 12-point row gives the clean Q. The matched 10-point Synopsis setting on p. 34 supplies x in Mexico.",
-  "reconstructed": "Digital space, sidebearings and baseline registration.",
-  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,-",
-  "character_set_notes": "Two complete Latin alphabets, the ten observed figures and the separately witnessed signs shown in the source review.",
+  "observed": "Printed page 82 of the 1896 collective specimen supplies both cases, all 26 small capitals, figures, punctuation and the fi and ff joins. The synopsis on page 34 supplies x. The 1878 Eleventh Book gives the ampersand and fl on page 88. The 1898 Desk Book supplies the 10-point q, semicolon and apostrophe, the long s and ten joined forms on page 127.",
+  "reconstructed": "Digital space, sidebearings, baseline registration and OpenType substitutions.",
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,-ſ&:;’",
+  "character_set_notes": "Both Latin cases, the ten figures, the long s, ampersand and observed punctuation. Small capitals and discretionary ligatures are available through OpenType features.",
   "character_style": "mixed-case",
   "revival": {
     "author": "Harold Lehmann",
@@ -40,6 +54,6 @@
       "Pillow 12.3.0",
       "fontTools 4.64.0"
     ],
-    "notes": "Word-level cut coordinates and original stock-row alignment are retained."
+    "notes": "Enable smcp and c2sc for small capitals and dlig for joined forms. Enter ſ explicitly for the long s."
   }
 }

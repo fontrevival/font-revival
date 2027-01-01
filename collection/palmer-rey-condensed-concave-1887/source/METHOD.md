@@ -2,7 +2,7 @@
 
 Palmer & Rey gave this face two names. Their 1884 specimen calls it Condensed Concave. Their 1887 book sets its nine bodies under Concave Condensed on printed page 66. The same pointed shoulders, narrow bowls and diamond crossbars recur in both books. Compare the R in PRISMATIC with the earlier R in NORCROSS.
 
-The largest settings on page 66 supply 21 capitals. The narrow Q in the 1890 Marder, Luse & Co. setting of LIFE QUARREL has a curled foot. Compare the Q in QUESTIONS on page 358* of MacKellar, Smiths & Jordan. The Marder impression has a clearer tail and larger counter. The Z comes from GAZE in the 1889 Marder specimen. The consecutive figures come from the 18-point setting in the American Type Founders Company specimen on page 187. A single native crop contains the words INSTRUCTIONS IN CALISTHENICS and the full figure line below.
+The largest settings on page 66 supply twelve of the final capitals. The narrow Q in the 1890 Marder, Luse & Co. setting of LIFE QUARREL has a curled foot. Compare the Q in QUESTIONS on page 358* of MacKellar, Smiths & Jordan. The Marder impression has a clearer tail and larger counter. The Z comes from GAZE in the 1889 Marder specimen. The consecutive figures come from the 18-point setting in the American Type Founders Company specimen on page 187. A single native crop contains the words INSTRUCTIONS IN CALISTHENICS and the full figure line below.
 
 The ampersand appears between MORNINGWALK and CHEERFULFACE. The apostrophe is in BROKER’S on the 1884 Palmer & Rey sheet. That sheet supplies the separate stem and dot after NEW DEAL. Both apostrophe encodings use one drawing.
 
@@ -17,3 +17,27 @@ To reproduce the traced master from the collection root, run the command below w
     python scripts/trace_specimen.py palmer-rey-condensed-concave-1887 --output /tmp/condensed-concave.otf
 
 The editable master is `source/font.ttx`.
+
+## NOTIONS and HUM CLUB
+
+On page 260 of the 1897 American Type Founders Company specimen,
+compare the two Ns and both Os of NOTIONS. Use the first of each.
+Keep the deep channels in T and the unequal bowls of S. The I
+has a slightly wider foot than head. Use the first U of HUM CLUB
+and check the curve at its base against the second.
+
+The crossbar of H in MEAN HOUR projects above and below the
+narrow bridge. The B and first E of NOBLE HORSES have much
+sharper corners than the smaller setting of BRAVE OLD KNIGHTS.
+For F follow the first line of CONFERENCES on page 187 of the
+1896 specimen. Its upper arm is distinct from that of E.
+
+The American Type Founders Company impressions are upright. Measure
+the median slope between the bottoms of letters in each line and
+level the drawing before fitting the curves to the original ink
+width and cap height. The angles in the inventory are in degrees
+counterclockwise. Coordinates start at the upper left. The boxes
+in `review_crops` show the unaltered impressions. The original
+tracing recipes and the previous inventory entries remain available
+for comparison. The build applies the pen drawings in `source/glyphs`
+to the master in `source/font.ttx`.

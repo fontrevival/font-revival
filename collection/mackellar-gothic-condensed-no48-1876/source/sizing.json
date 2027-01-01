@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "notes": "Gothic Condensed No. 48. One capital alphabet and tabular figures.",
+  "rules": [
+    {
+      "characters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "y_max": [
+        699,
+        707
+      ],
+      "notes": "Six units of overshoot on round capitals."
+    },
+    {
+      "characters": "Q",
+      "y_min": [
+        -107,
+        -105
+      ],
+      "notes": "Forked tail in SQUADS."
+    },
+    {
+      "characters": "1234567890",
+      "y_max": [
+        699,
+        707
+      ],
+      "advance_width": [
+        432,
+        432
+      ],
+      "notes": "Full height tabular figures."
+    },
+    {
+      "characters": ",",
+      "y_max": [
+        129,
+        131
+      ],
+      "y_min": [
+        -120,
+        -118
+      ],
+      "notes": "Comma after BAKERS."
+    },
+    {
+      "characters": "’",
+      "y_max": [
+        699,
+        701
+      ],
+      "notes": "Apostrophe at the capital line."
+    },
+    {
+      "characters": "-",
+      "y_max": [
+        413,
+        415
+      ],
+      "notes": "Short hyphen in MELODEON-MAKER."
+    },
+    {
+      "characters": "&",
+      "y_max": [
+        705,
+        707
+      ],
+      "notes": "Ampersand in TRUSTIE & HAMMERHARD."
+    }
+  ]
+}

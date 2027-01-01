@@ -4,7 +4,7 @@ Light serif capitals and flowing figures from the twelve-point Celtic No. 2 cut,
 
 ![Celtic No. 2 1897 specimen](specimens/preview.png)
 
-**1897 · Regular · Version 1.001 · 39 characters · Capitals only · MIT or SIL OFL 1.1**
+**1897 · Regular · Version 1.002 · 39 characters · Capitals only · MIT or SIL OFL 1.1**
 
 [OTF](fonts/CelticNo21897-Regular.otf) · [TTF](fonts/CelticNo21897-Regular.ttf) · [WOFF2](web/CelticNo21897-Regular.woff2) · [PDF specimen](specimens/specimen.pdf) · [Changes](CHANGELOG.md)
 
@@ -19,9 +19,9 @@ and use `font-family: "Celtic No. 2 1897"`. Designed for display sizes.
 
 **Foundry:** Farmer, as credited in the Government Printing Office document specimen
 
-**Observed:** All 26 capitals, ten figures and period are directly observed in the labelled twelve-point Celtic No. 2 cut. The 1897 GPO specimen supplies QUVWXYZ; the 1900 census specimen supplies A–P and all ten figures; the 1904 document specimen supplies RST and period, and explicitly attributes the cut to Farmer. Exact crops, comparisons and measurements accompany the sources. The assembled business card on job-room printed page39 (archive leaf55) supplies the ampersand; matching native letter construction and measured physical size identify the twelve-point setting.
+**Observed:** MacKellar’s Handy Book of 1876 shows Pica Celtic No. 2 on page 149. The 1892 Compact Book repeats DESIGNERS on page 235. The 1897 Government Printing Office specimen supplies Q and U–Z. The census specimen gives A–P and all ten figures. The 1904 document specimen names Farmer and supplies R, S, T and the period. The card on page 39 of Job Room Type Faces supplies the ampersand.
 
-**Reconstructed:** No letter or figure forms are invented. Spacing, digital metrics, paper illumination correction and measured scan rotation are modern preparation choices.
+**Reconstructed:** The revised R and S follow the twelve-point line in the Compact Book. The curves preserve the proportions and spacing of the base master. Scale, alignment and spacing are editorial.
 
 ## Sources
 
@@ -29,6 +29,8 @@ and use `font-family: "Celtic No. 2 1897"`. Designed for display sizes.
 2. [Specimens of type faces, brass, rule, etc (1900), Celtic No. 2; printed p. 1, archive leaf 3](https://archive.org/details/specimensoftypef00unit_0/page/n3/mode/1up) — 1900 United States publication, public domain by age. Library of Congress scan hosted by Internet Archive; institutional metadata and exact historical JP2 retained. No modern digital typeface was traced. [Rights basis](https://archive.org/metadata/specimensoftypef00unit_0).
 3. [Specimen book of type (1904), Celtic No. 2; printed p. 39, archive leaf 83](https://archive.org/details/specimenbookofty00unit_0/page/n83/mode/1up) — 1904 United States publication, public domain by age. Library of Congress scan hosted by Internet Archive; institutional metadata and exact historical JP2 retained. No modern digital typeface was traced. [Rights basis](https://archive.org/metadata/specimenbookofty00unit_0).
 4. [Job room type faces (1904), Celtic No. 2; printed p.39, archive leaf55; assembled card ampersand](https://archive.org/details/123459_1904/page/n55/mode/1up) — 1904 United States publication, public domain by age. Historical native scan retained for comparison; no modern digital typeface used. [Rights basis](https://archive.org/metadata/123459_1904).
+5. [The Printers’ Handy Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1876, archive n217, printed page 149](https://archive.org/details/printershandyboo00mack/page/n217/mode/1up) — United States publication of 1876. Public domain by age. [Rights basis](https://archive.org/details/printershandyboo00mack).
+6. [Compact Book of Specimens, twentieth issue, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n205, printed page 235](https://archive.org/details/specimensofprint00mackrich/page/n205/mode/1up) — United States publication of 1892. Public domain by age. [Rights basis](https://archive.org/details/specimensofprint00mackrich).
 
 Source images are in `reference/`; the source record is [font.json](font.json).
 Historical reference material retains the rights status recorded there.

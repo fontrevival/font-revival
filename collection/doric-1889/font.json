@@ -3,7 +3,7 @@
   "id": "doric-1889",
   "name": "Doric 1889",
   "style": "Regular",
-  "version": "1.005",
+  "version": "1.006",
   "postscript_name": "Doric1889-Regular",
   "year": 1889,
   "designer": "Unidentified in the consulted historical specimen",
@@ -12,8 +12,8 @@
   "license": "MIT OR OFL-1.1",
   "copyright": "Copyright (c) 2026 Harold Lehmann",
   "sample_text": "Comical Tenors",
-  "observed": "Directly traced characters: 0123456789ABCDEFGHILMNOQRSTUVYacdehiklmnoqrstuv. Printed page 138, PDF page 144. Larger impressions anchor the master; smaller optical sizes supply additional characters. Crops are retained for separately labelled small-source reconstructions as well. Additional directly traced impressions supply JKbfgj. Exact editions, pages, crops, scale anchors and cleanup are recorded in source/tracing.json and reference/specimen-restoration-sources.json. The Pacific p. 410–411 showings supply original ¾, ⅞ and lowercase y. MacKellar, Smiths & Jordan’s 1885 Doric specimen supplies native impressions of P, W, p and w. The Doric settings on page 251 of the Chicago guide for 1890 supply ¼ and ½.",
-  "reconstructed": "Inferred companion letters and figures: XZxz. Separate two ink contacts in ½. Punctuation and remaining symbols are new project drawings. Both historical cases are retained. Spacing and harmonisation of optical sizes are modern choices. The 1889 suffix dates the source, not a claim of first release.",
+  "observed": "Both alphabets and all ten figures have printed sources. Boston’s page 138 anchors the family. MacKellar’s 1876 and 1878 books supply punctuation and the 1885 edition supplies P, W, p and w. The 1892 Compact Book supplies X. The Government Printing Office prints the eight-point MacKellar alphabet with Z and z on page 69 in 1897. The Pacific Coast book supplies x and y. American Line page 700 shows the complete run of nine fractions.",
+  "reconstructed": "The fitted curves follow the original impressions. Body alignment, spacing and the harmonisation of different metal sizes are editorial. The remaining project punctuation, symbols and digital spaces are identified in source/companions.json. The year in the family name dates the Boston specimen.",
   "sources": [
     {
       "title": "Specimen book from the Boston type foundry (1889), Doric; printed p. 138, one-based PDF page 144, Internet Archive leaf 144",
@@ -24,48 +24,79 @@
       "sha256": "8fac71ba5560cd5c4a75cede025c1fff63920c940c9681f4f312a73c16e4cc01"
     },
     {
-      "title": "GPO Job Division 1897, printed p. 75, leaf 157",
+      "title": "United States Government Printing Office, Specimens of the Job Division Type, 1897, archive n157, printed page 75, Doric",
       "url": "https://archive.org/details/specimensofjobdi00unit/page/n157/mode/1up",
       "file": "reference/gpo1897-leaf-157.jp2",
       "rights": "1897 US publication, public domain by age. Historical scan and institutional metadata retained; no modern digital font used. Native JP2 page.",
       "rights_url": "https://archive.org/metadata/specimensofjobdi00unit",
-      "sha256": "f71fb8d53bea3604e173a43adc0d3c43085406ef2af4151712b92d5111f14611"
+      "sha256": "f71fb8d53bea3604e173a43adc0d3c43085406ef2af4151712b92d5111f14611",
+      "archive_leaf": 157,
+      "archive_member": "specimensofjobdi00unit_jp2/specimensofjobdi00unit_0157.jp2",
+      "pixels": [
+        2674,
+        3813
+      ],
+      "printed_page": 75
     },
     {
-      "title": "ATF 1898, leaf 226",
+      "title": "American Type Founders Company, A Desk Book of Printing Types, 1898, archive n226, printed page 200, Doric",
       "url": "https://archive.org/details/deskbookofprinti00amer/page/n226/mode/1up",
       "file": "reference/atf1898-leaf-226.jp2",
       "rights": "1898 US publication, public domain by age. Historical scan and institutional metadata retained; no modern digital font used. Native JP2 page.",
       "rights_url": "https://archive.org/metadata/deskbookofprinti00amer",
-      "sha256": "904e34c1034449eeff8e7cec29d408331c6a0e6c7cd9b407c67eb12cfbe1d1e8"
+      "sha256": "904e34c1034449eeff8e7cec29d408331c6a0e6c7cd9b407c67eb12cfbe1d1e8",
+      "archive_leaf": 226,
+      "archive_member": "deskbookofprinti00amer_jp2/deskbookofprinti00amer_0226.jp2",
+      "pixels": [
+        1995,
+        3660
+      ],
+      "printed_page": 200
     },
     {
-      "title": "ATF 1898, leaf 227",
+      "title": "American Type Founders Company, A Desk Book of Printing Types, 1898, archive n227, printed page 201, Doric",
       "url": "https://archive.org/details/deskbookofprinti00amer/page/n227/mode/1up",
       "file": "reference/atf1898-leaf-227.jp2",
       "rights": "1898 US publication, public domain by age. Historical scan and institutional metadata retained; no modern digital font used. Native JP2 page.",
       "rights_url": "https://archive.org/metadata/deskbookofprinti00amer",
-      "sha256": "32026740e5a88758db6942d32bb8ef07434677fb927414f73e39de7c5fa9ffd0"
+      "sha256": "32026740e5a88758db6942d32bb8ef07434677fb927414f73e39de7c5fa9ffd0",
+      "archive_leaf": 227,
+      "archive_member": "deskbookofprinti00amer_jp2/deskbookofprinti00amer_0227.jp2",
+      "pixels": [
+        1995,
+        3703
+      ],
+      "printed_page": 201
     },
     {
-      "title": "ATF Pacific Coast Blue Book (1896), Doric, p. 410, archive leaf 414",
+      "title": "American Type Founders Company, Pacific Coast Blue Book, San Francisco, 1896, archive n414, printed page 410, Doric",
       "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n414/mode/1up",
       "rights_url": "https://archive.org/metadata/pacificcoastblue00amerrich",
       "rights": "Original United States publication in the public domain by age. University of California Libraries copy, digitized by Internet Archive.",
       "printed_page": 410,
       "archive_leaf": 414,
       "file": "reference/atf-pacific-1896-doric-p410-leaf414.jp2",
-      "sha256": "b03a1904ee3fdff5e8e9f7160580613305b73e3a58a95e8bbbd0550e635334b1"
+      "sha256": "b03a1904ee3fdff5e8e9f7160580613305b73e3a58a95e8bbbd0550e635334b1",
+      "archive_member": "pacificcoastblue00amerrich_jp2/pacificcoastblue00amerrich_0414.jp2",
+      "pixels": [
+        2320,
+        4004
+      ]
     },
     {
-      "title": "ATF Pacific Coast Blue Book (1896), Doric, p. 411, archive leaf 415",
+      "title": "American Type Founders Company, Pacific Coast Blue Book, San Francisco, 1896, archive n415, printed page 411, Doric",
       "url": "https://archive.org/details/pacificcoastblue00amerrich/page/n415/mode/1up",
       "rights_url": "https://archive.org/metadata/pacificcoastblue00amerrich",
       "rights": "Original United States publication in the public domain by age. University of California Libraries copy, digitized by Internet Archive.",
       "printed_page": 411,
       "archive_leaf": 415,
       "file": "reference/atf-pacific-1896-doric-p411-leaf415.jp2",
-      "sha256": "a77107c98e222a77723929ba04f13cc7b8932b6c2102923772fd418dcba96a94"
+      "sha256": "a77107c98e222a77723929ba04f13cc7b8932b6c2102923772fd418dcba96a94",
+      "archive_member": "pacificcoastblue00amerrich_jp2/pacificcoastblue00amerrich_0415.jp2",
+      "pixels": [
+        2320,
+        4004
+      ]
     },
     {
       "title": "MacKellar, Smiths & Jordan, Eleventh Book of Specimens, revised 1885, Dorics, printed p. 214",
@@ -97,6 +128,109 @@
       "image_object": 3620,
       "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
       "printed_page": 251
+    },
+    {
+      "title": "The Printers’ Handy Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1876, archive n189, printed page 126",
+      "url": "https://archive.org/details/printershandyboo00mack/page/n189/mode/1up",
+      "rights_url": "https://archive.org/details/printershandyboo00mack",
+      "rights": "United States publication of 1876. Public domain by age.",
+      "file": "reference/mackellar-1876-n0189.jp2",
+      "archive_leaf": 189,
+      "archive_member": "printershandyboo00mack_jp2/printershandyboo00mack_0189.jp2",
+      "pdf_page": null,
+      "sha256": "3dec8e309fb6ffa9d67a7a936c15ac91c07030bbcb75f1deca4b790b7deca23a",
+      "pixels": [
+        2696,
+        3686
+      ],
+      "printed_page": 126
+    },
+    {
+      "title": "Eleventh Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1878, archive n257, printed page 214",
+      "url": "https://archive.org/details/eleventhbookofsp00mack/page/n257/mode/1up",
+      "rights_url": "https://archive.org/details/eleventhbookofsp00mack",
+      "rights": "United States publication of 1878. Public domain by age.",
+      "file": "reference/mackellar-1878-n0257.jp2",
+      "archive_leaf": 257,
+      "archive_member": "eleventhbookofsp00mack_jp2/eleventhbookofsp00mack_0257.jp2",
+      "pdf_page": null,
+      "sha256": "1059b3852c4dd62574cb81cdd9eb0dc707ecadbbd0a78332919d90ebb21fe320",
+      "pixels": [
+        3088,
+        4232
+      ],
+      "printed_page": 214
+    },
+    {
+      "title": "Compact Book of Specimens, twentieth issue, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n216, printed page 248",
+      "url": "https://archive.org/details/specimensofprint00mackrich/page/n216/mode/1up",
+      "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+      "rights": "United States publication of 1892. Public domain by age.",
+      "file": "reference/mackellar-1892-n0216-upright.png",
+      "archive_leaf": 216,
+      "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0216.jp2",
+      "pdf_page": null,
+      "sha256": "6994dce0a157b5a40e18ed0960b59ecff978669ff8da34bc29d02a01ac3f3db1",
+      "pixels": [
+        3336,
+        5010
+      ],
+      "camera_sha256": "0440e7b01636a3c04b91f92f584a7bb9691b0d0c29214bbcad5e24118a86908f",
+      "camera_pixels": [
+        5010,
+        3336
+      ],
+      "clockwise": 270,
+      "conversion": "Turn the original camera image clockwise through the specified angle and preserve its greyscale samples without rescaling.",
+      "printed_page": 248
+    },
+    {
+      "title": "United States Government Printing Office, Specimens of the Job Division Type, 1897, archive n145, printed page 69",
+      "archive_member": "specimensofjobdi00unit_jp2/specimensofjobdi00unit_0145.jp2",
+      "archive_leaf": 145,
+      "printed_page": 69,
+      "url": "https://archive.org/details/specimensofjobdi00unit/page/n145/mode/1up",
+      "rights_url": "https://archive.org/details/specimensofjobdi00unit",
+      "rights": "United States Government Printing Office publication of 1897. Public domain.",
+      "file": "reference/gpo-job-1897-n0145.jp2",
+      "sha256": "387c1852926757e71547c3f6bed70c9b5e8b6ab45b560c3a331467bdcc68fa9f",
+      "pixels": [
+        2674,
+        3813
+      ],
+      "metadata_page": "135"
+    },
+    {
+      "title": "United States Government Printing Office, Job Room Type Faces, 1904, archive n105, printed page 89",
+      "archive_member": "123459_1904_jp2/123459_1904_0105.jp2",
+      "archive_leaf": 105,
+      "printed_page": 89,
+      "url": "https://archive.org/details/123459_1904/page/n105/mode/1up",
+      "rights_url": "https://archive.org/details/123459_1904",
+      "rights": "United States Government Printing Office publication of 1904. Public domain.",
+      "file": "reference/gpo-jobroom-1904-n0105.jp2",
+      "sha256": "9551c60f128ad037d20c7092d89d4c909313a83b42eeb4d78e5bfc0299dace59",
+      "pixels": [
+        2903,
+        3878
+      ],
+      "metadata_page": "89"
+    },
+    {
+      "title": "American Type Founders Company, American Line Type Book, 1906, archive n648, printed page 700",
+      "archive_member": "americanlinetype00daysrich_jp2/americanlinetype00daysrich_0648.jp2",
+      "archive_leaf": 648,
+      "printed_page": 700,
+      "url": "https://archive.org/details/americanlinetype00daysrich/page/n648/mode/1up",
+      "rights_url": "https://archive.org/details/americanlinetype00daysrich",
+      "rights": "United States publication of 1906. Public domain by age.",
+      "file": "reference/american-type-founders-company-american-line-1906-n0648.jp2",
+      "sha256": "b8adc42fe09d469d8246ac39288b642193c1c52d768ebfc5771d4277b5ebe718",
+      "pixels": [
+        2098,
+        3880
+      ],
+      "metadata_page": 696
     }
   ],
   "revival": {
@@ -106,6 +240,6 @@
       "Potrace 1.16",
       "fontTools 4.64.0"
     ],
-    "notes": "Reviewed transcriptions and exact native crops are retained in source/rows.json, selections.json and tracing.json. New companions are recorded separately with construction notes. Ordinary cap bodies and baseline slope are measured independently for each row. Optical-size differences are retained and reconstructions are explicitly labelled."
+    "notes": "Select individual impressions from the Boston, Chicago, MacKellar, American Type Founders Company and Government Printing Office specimens. The base recipes are in source/tracing.json. The upright revisions in source/glyphs use the measurements in source/doric.json."
   }
 }

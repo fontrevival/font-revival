@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "notes": "Farmer Gothic No. 5. Lowercase input selects small capitals.",
+  "rules": [
+    {
+      "characters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "y_max": [
+        699,
+        708
+      ],
+      "notes": "Full capitals with seven units of optical overshoot on curves."
+    },
+    {
+      "characters": "Q",
+      "y_min": [
+        -103,
+        -99
+      ],
+      "notes": "The hooked tail falls below the bowl."
+    },
+    {
+      "characters": "abcdefghijklmnopqrstuvwxyz",
+      "y_max": [
+        559,
+        567
+      ],
+      "notes": "Small capitals have a flat height of 560."
+    },
+    {
+      "characters": "q",
+      "y_min": [
+        -73,
+        -69
+      ],
+      "notes": "The smaller hook is shorter."
+    },
+    {
+      "characters": "1234567890",
+      "y_max": [
+        699,
+        708
+      ],
+      "advance_width": [
+        402,
+        700
+      ],
+      "notes": "Lining figures with proportional widths."
+    },
+    {
+      "characters": ".",
+      "y_max": [
+        114,
+        116
+      ],
+      "notes": "Period following PRINTERS."
+    },
+    {
+      "characters": "-",
+      "y_max": [
+        290,
+        292
+      ],
+      "notes": "Hyphen at the height of the small capitals in the setting on page 18."
+    }
+  ]
+}

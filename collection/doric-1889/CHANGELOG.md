@@ -1,5 +1,12 @@
 # Changes
 
+## 1.006
+
+- Replace the inferred X, Z, x and z with observed Doric letters.
+- Restore eight punctuation and symbol drawings from the specimens.
+- Add ⅓ ⅔ ⅛ ⅜ ⅝ and revise ½ ¼ ¾ ⅞ from the full Doric line of 1906.
+- Retain all letter advances and adjust spacing for the wider historical marks and the common fraction body.
+
 ## 1.005
 
 - Add the quarter and half from the Doric fractions in the Chicago specimen.

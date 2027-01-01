@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "notes": "The capitals carry individual swashes beneath the line.",
+  "rules": [
+    {
+      "characters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "y_max": [
+        699,
+        714
+      ],
+      "y_min": [
+        -300,
+        -20
+      ],
+      "notes": "The swash is part of each capital."
+    },
+    {
+      "characters": "bdfhkl",
+      "y_max": [
+        689,
+        719
+      ],
+      "notes": "Ascenders reach the height of a capital."
+    },
+    {
+      "characters": "agmnopqesuvwxz",
+      "y_max": [
+        480,
+        510
+      ],
+      "notes": "The lowercase bowls and shoulders rise slightly above the slabs."
+    },
+    {
+      "characters": "1234567890",
+      "y_max": [
+        699,
+        722
+      ],
+      "notes": "The figures stand at cap height."
+    }
+  ]
+}

@@ -4,7 +4,7 @@ Reversed-contrast slab serif with thin uprights, heavy horizontal serifs and com
 
 ![French Clarendon 1894 specimen](specimens/preview.png)
 
-**1894 · Regular · Version 1.002 · 70 characters · MIT or SIL OFL 1.1**
+**1894 · Regular · Version 1.003 · 71 characters · MIT or SIL OFL 1.1**
 
 [OTF](fonts/FrenchClarendon1894-Regular.otf) · [TTF](fonts/FrenchClarendon1894-Regular.ttf) · [WOFF2](web/FrenchClarendon1894-Regular.woff2) · [PDF specimen](specimens/specimen.pdf) · [Changes](CHANGELOG.md)
 
@@ -17,20 +17,29 @@ and use `font-family: "French Clarendon 1894"`. Designed for display sizes.
 
 **Designer:** Uncredited in the consulted specimens
 
-**Foundry:** John Ryan Foundry and Marder, Luse & Co., specimen sellers. Also shown by American Type Founders, branch B4.
+**Foundry:** John Ryan Foundry and Marder, Luse & Co., specimen sellers. Also shown by American Type Founders Company, branch B4.
 
-**Observed:** Both full Latin cases and all ten figures come from the named original French Clarendon. Ryan’s 1894 pages establish the family. The 1896 specimen of the American Type Founders Company supplies the original lowercase q in Picturesque, and the GPO 1904 source supplies j and x. The 1889 Marder, Luse & Co. original supplies a witnessed exclamation mark, question mark and hyphen. The Chicago guide for 1890 supplies F, M, 3, 4, 5 and 8.
+**Observed:** The Q in MOQUETTE on John Ryan’s page 195 has a short loop. QUOIN on page 392 of the Pacific Coast Blue Book has a deeper tail. MacKellar prints q in Picturesque in 1876. The American Type Founders Company prints a clear lowercase x in Examination in 1896.
 
-**Reconstructed:** Repair two small breaks in k and y and separate the serifs of x. Baseline placement and spacing are editorial.
+**Reconstructed:** I levelled the rows and fitted the letters to the existing widths. I interpreted the small question mark in the 1889 Chicago book at the weight of the larger letters. The pair spacing is new.
 
 ## Sources
 
-1. [John Ryan Foundry, Latest and Standard Faces in Type (1894), French Clarendon, printed p. 195, archive leaf 201](https://archive.org/details/lateststandardfa00ryan/page/n201/mode/1up) — Original United States publication in the public domain by age; native scan retained. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
-2. [John Ryan Foundry, Latest and Standard Faces in Type (1894), French Clarendon, printed p. 196, archive leaf 202](https://archive.org/details/lateststandardfa00ryan/page/n202/mode/1up) — Original United States publication in the public domain by age; native scan retained. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
-3. [American Type Founders Collective Specimen (1896), French Clarendon No. 40, printed p. 190, part 12 PDF leaf 4](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-12-publicdomain.pdf) — Original United States publication in the public domain by age; native scan retained. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/).
-4. [Government Printing Office Specimens of Job Room Type (1904), French Clarendon, printed p. 128, archive leaf 144](https://archive.org/details/123459_1904/page/n144/mode/1up) — Original United States publication in the public domain by age; native scan retained. [Rights basis](https://archive.org/metadata/123459_1904).
+1. [John Ryan Foundry, Baltimore, 1894, archive n201, printed page 195](https://archive.org/details/lateststandardfa00ryan/page/n201/mode/1up) — United States publication of 1894. Public domain by age. [Rights basis](https://archive.org/details/lateststandardfa00ryan).
+2. [John Ryan Foundry, Baltimore, 1894, archive n202, printed page 196](https://archive.org/details/lateststandardfa00ryan/page/n202/mode/1up) — United States publication of 1894. Public domain by age. [Rights basis](https://archive.org/details/lateststandardfa00ryan).
+3. [American Type Founders Company, Specimens of Type, 1896, part 12, printed page 190, PDF page 4](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-12-display-publicdomain.pdf#page=4) — United States public domain printing of 1896. The reference reproduces an original specimen page from the Garland facsimile. [Rights basis](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-12-display-publicdomain.pdf).
+4. [United States Government Printing Office, Job Room Type Faces, 1904, archive n144, printed page 128](https://archive.org/details/123459_1904/page/n144/mode/1up) — United States Government Printing Office publication of 1904. Public domain. [Rights basis](https://archive.org/details/123459_1904).
 5. [Marder, Luse & Co. (1889), French Clarendon, printed p. 34](https://babel.hathitrust.org/cgi/pt?id=nyp.33433000824080&seq=40) — Historical Chicago specimen published March 1889. Public domain by age. New York Public Library copy. [Rights basis](https://babel.hathitrust.org/cgi/pt?id=nyp.33433000824080).
-6. [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 283, printed page 275.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=283) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
+6. [The Printers’ Handy Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1876, archive n257, printed page 176](https://archive.org/details/printershandyboo00mack/page/n257/mode/1up) — United States publication of 1876. Public domain by age. [Rights basis](https://archive.org/details/printershandyboo00mack).
+7. [Cincinnati Type Foundry, Fifteenth Book of Specimens, Compact Edition, 1882, archive n58, printed page 28](https://archive.org/details/fifteenthbookofs00cincrich/page/n58/mode/1up) — United States publication of 1882. Public domain by age. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
+8. [Eleventh Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1885, archive n417, printed page 355](https://archive.org/details/cu31924032183760/page/n417/mode/1up) — United States publication of 1885. Public domain by age. [Rights basis](https://archive.org/details/cu31924032183760).
+9. [Compact Book of Specimens, twentieth issue, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n207, printed page 237](https://archive.org/details/specimensofprint00mackrich/page/n207/mode/1up) — United States publication of 1892. Public domain by age. [Rights basis](https://archive.org/details/specimensofprint00mackrich).
+10. [American Type Founders Company, Pacific Coast Blue Book, San Francisco, 1896, archive n396, printed page 392](https://archive.org/details/pacificcoastblue00amerrich/page/n396/mode/1up) — United States publication of 1896. Public domain by age. [Rights basis](https://archive.org/details/pacificcoastblue00amerrich).
+11. [American Type Founders Company, Pacific Coast Blue Book, San Francisco, 1896, archive n397, printed page 393](https://archive.org/details/pacificcoastblue00amerrich/page/n397/mode/1up) — United States publication of 1896. Public domain by age. [Rights basis](https://archive.org/details/pacificcoastblue00amerrich).
+12. [American Type Founders Company, Specimens of Type, Borders, Ornaments, Brass Rules and Cuts, Brigham Young University copy, 1897, archive n242, printed page 240](https://archive.org/details/specimensoftypeb00amer/page/n242/mode/1up) — United States publication of 1897. Public domain by age. [Rights basis](https://archive.org/details/specimensoftypeb00amer).
+13. [American Type Founders Company, Specimens of Type, Borders, Ornaments, Brass Rules and Cuts, Brigham Young University copy, 1897, archive n243, printed page 241](https://archive.org/details/specimensoftypeb00amer/page/n243/mode/1up) — United States publication of 1897. Public domain by age. [Rights basis](https://archive.org/details/specimensoftypeb00amer).
+14. [American Type Founders Company, Desk Book, New York Public Library copy, 1898, archive n233, printed page 220](https://archive.org/details/ATF1898DeskBook/page/n233/mode/1up) — United States publication of 1898. Public domain by age. [Rights basis](https://archive.org/details/ATF1898DeskBook).
+15. [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 283, printed page 275.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=283) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
 
 Source images are in `reference/`; the source record is [font.json](font.json).
 Historical reference material retains the rights status recorded there.

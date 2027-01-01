@@ -37,3 +37,28 @@ diamond on both sides of the crossbar, as in the Palmer & Rey setting.
 The larger H of HAROLD has a pendant point on one side only. The five
 capital outlines retain the widths and vertical positions of the
 Palmer & Rey letters. The boxes on the Chicago pages need no rotation.
+
+## RECORD and BENCH
+
+Compare the last letter of RECORD with the D of GOLD PINS. Both
+have a nearly level crown and a point just above mid-height. The
+American Type Founders Company impression on page 258 of the 1897
+specimen separates the inside corners from the straight parts of
+the counter. The E of BENCH has a short middle arm. Follow the
+small inward turn at the tip of the lower arm.
+
+The figure after BENCH 4 has a rising flag, a sharply defined
+left corner and a pronounced point on the bowl. Fit its outline
+to the width of the Cincinnati figure in AMERICAN GROCERS, 35.
+The R in RECORD has a more pronounced flare at the foot than
+the R in HONORED HERO. Retain the Palmer & Rey form.
+
+The American Type Founders Company impressions are upright. Measure
+the median slope between the bottoms of letters in each line and
+level the drawing before fitting the curves to the original ink
+width and cap height. The angles in the inventory are in degrees
+counterclockwise. Coordinates start at the upper left. The boxes
+in `review_crops` show the unaltered impressions. The original
+tracing recipes and the previous inventory entries remain available
+for comparison. The build applies the pen drawings in `source/glyphs`
+to the master in `source/font.ttx`.

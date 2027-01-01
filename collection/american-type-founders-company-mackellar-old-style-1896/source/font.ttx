@@ -70,22 +70,59 @@
     <GlyphID id="64" name="comma"/>
     <GlyphID id="65" name="colon"/>
     <GlyphID id="66" name="space"/>
+    <GlyphID id="67" name="semicolon"/>
+    <GlyphID id="68" name="ampersand"/>
+    <GlyphID id="69" name="question"/>
+    <GlyphID id="70" name="quoteright"/>
+    <GlyphID id="71" name="hyphen"/>
+    <GlyphID id="72" name="quotedblleft"/>
+    <GlyphID id="73" name="quotedblright"/>
+    <GlyphID id="74" name="a.sc"/>
+    <GlyphID id="75" name="b.sc"/>
+    <GlyphID id="76" name="c.sc"/>
+    <GlyphID id="77" name="d.sc"/>
+    <GlyphID id="78" name="e.sc"/>
+    <GlyphID id="79" name="f.sc"/>
+    <GlyphID id="80" name="g.sc"/>
+    <GlyphID id="81" name="h.sc"/>
+    <GlyphID id="82" name="i.sc"/>
+    <GlyphID id="83" name="j.sc"/>
+    <GlyphID id="84" name="k.sc"/>
+    <GlyphID id="85" name="l.sc"/>
+    <GlyphID id="86" name="m.sc"/>
+    <GlyphID id="87" name="n.sc"/>
+    <GlyphID id="88" name="o.sc"/>
+    <GlyphID id="89" name="p.sc"/>
+    <GlyphID id="90" name="q.sc"/>
+    <GlyphID id="91" name="r.sc"/>
+    <GlyphID id="92" name="s.sc"/>
+    <GlyphID id="93" name="t.sc"/>
+    <GlyphID id="94" name="u.sc"/>
+    <GlyphID id="95" name="v.sc"/>
+    <GlyphID id="96" name="w.sc"/>
+    <GlyphID id="97" name="x.sc"/>
+    <GlyphID id="98" name="y.sc"/>
+    <GlyphID id="99" name="z.sc"/>
+    <GlyphID id="100" name="f_i"/>
+    <GlyphID id="101" name="f_f"/>
+    <GlyphID id="102" name="f_f_i"/>
+    <GlyphID id="103" name="f_f_l"/>
   </GlyphOrder>
 
   <head>
     <!-- Most of this table will be recalculated by the compiler -->
     <tableVersion value="1.0"/>
-    <fontRevision value="1.0"/>
-    <checkSumAdjustment value="0xac7b1af5"/>
+    <fontRevision value="1.001"/>
+    <checkSumAdjustment value="0xda9ef835"/>
     <magicNumber value="0x5f0f3cf5"/>
     <flags value="00000000 00000011"/>
     <unitsPerEm value="1000"/>
     <created value="Thu Jan  1 00:00:00 2026"/>
     <modified value="Thu Jan  1 00:00:00 2026"/>
     <xMin value="27"/>
-    <yMin value="-253"/>
-    <xMax value="1027"/>
-    <yMax value="739"/>
+    <yMin value="-226"/>
+    <xMax value="1028"/>
+    <yMax value="718"/>
     <macStyle value="00000000 00000000"/>
     <lowestRecPPEM value="3"/>
     <fontDirectionHint value="2"/>
@@ -101,7 +138,7 @@
     <advanceWidthMax value="1060"/>
     <minLeftSideBearing value="28"/>
     <minRightSideBearing value="26"/>
-    <xMaxExtent value="1028"/>
+    <xMaxExtent value="1029"/>
     <caretSlopeRise value="1"/>
     <caretSlopeRun value="0"/>
     <caretOffset value="0"/>
@@ -110,19 +147,19 @@
     <reserved2 value="0"/>
     <reserved3 value="0"/>
     <metricDataFormat value="0"/>
-    <numberOfHMetrics value="67"/>
+    <numberOfHMetrics value="104"/>
   </hhea>
 
   <maxp>
     <tableVersion value="0x5000"/>
-    <numGlyphs value="67"/>
+    <numGlyphs value="104"/>
   </maxp>
 
   <OS_2>
     <!-- The fields 'usFirstCharIndex' and 'usLastCharIndex'
          will be recalculated by the compiler -->
     <version value="3"/>
-    <xAvgCharWidth value="578"/>
+    <xAvgCharWidth value="562"/>
     <usWeightClass value="400"/>
     <usWidthClass value="5"/>
     <fsType value="00000000 00000000"/>
@@ -149,14 +186,14 @@
       <bMidline value="0"/>
       <bXHeight value="0"/>
     </panose>
-    <ulUnicodeRange1 value="00000000 00000000 00000000 00000001"/>
+    <ulUnicodeRange1 value="10000000 00000000 00000000 00000001"/>
     <ulUnicodeRange2 value="00000000 00000000 00000000 00000000"/>
     <ulUnicodeRange3 value="00000000 00000000 00000000 00000000"/>
     <ulUnicodeRange4 value="00000000 00000000 00000000 00000000"/>
     <achVendID value="????"/>
     <fsSelection value="00000000 00000000"/>
     <usFirstCharIndex value="32"/>
-    <usLastCharIndex value="122"/>
+    <usLastCharIndex value="8221"/>
     <sTypoAscender value="880"/>
     <sTypoDescender value="-250"/>
     <sTypoLineGap value="100"/>
@@ -168,7 +205,7 @@
     <sCapHeight value="700"/>
     <usDefaultChar value="0"/>
     <usBreakChar value="32"/>
-    <usMaxContext value="0"/>
+    <usMaxContext value="3"/>
   </OS_2>
 
   <name>
@@ -182,13 +219,13 @@
       Regular
     </namerecord>
     <namerecord nameID="3" platformID="3" platEncID="1" langID="0x409">
-      AmericanTypeFoundersCompanyMacKellarOldStyle1896-Regular;1.000
+      AmericanTypeFoundersCompanyMacKellarOldStyle1896-Regular;1.001
     </namerecord>
     <namerecord nameID="4" platformID="3" platEncID="1" langID="0x409">
       American Type Founders Company MacKellar Old Style 1896 Regular
     </namerecord>
     <namerecord nameID="5" platformID="3" platEncID="1" langID="0x409">
-      Version 1.000
+      Version 1.001
     </namerecord>
     <namerecord nameID="6" platformID="3" platEncID="1" langID="0x409">
       AmericanTypeFoundersCompanyMacKellarOldStyle1896-Regular
@@ -372,7 +409,11 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <tableVersion version="0"/>
     <cmap_format_4 platformID="0" platEncID="3" language="0">
       <map code="0x20" name="space"/><!-- SPACE -->
+      <map code="0x22" name="quotedblright"/><!-- QUOTATION MARK -->
+      <map code="0x26" name="ampersand"/><!-- AMPERSAND -->
+      <map code="0x27" name="quoteright"/><!-- APOSTROPHE -->
       <map code="0x2c" name="comma"/><!-- COMMA -->
+      <map code="0x2d" name="hyphen"/><!-- HYPHEN-MINUS -->
       <map code="0x2e" name="period"/><!-- FULL STOP -->
       <map code="0x30" name="zero"/><!-- DIGIT ZERO -->
       <map code="0x31" name="one"/><!-- DIGIT ONE -->
@@ -385,6 +426,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       <map code="0x38" name="eight"/><!-- DIGIT EIGHT -->
       <map code="0x39" name="nine"/><!-- DIGIT NINE -->
       <map code="0x3a" name="colon"/><!-- COLON -->
+      <map code="0x3b" name="semicolon"/><!-- SEMICOLON -->
+      <map code="0x3f" name="question"/><!-- QUESTION MARK -->
       <map code="0x41" name="A"/><!-- LATIN CAPITAL LETTER A -->
       <map code="0x42" name="B"/><!-- LATIN CAPITAL LETTER B -->
       <map code="0x43" name="C"/><!-- LATIN CAPITAL LETTER C -->
@@ -437,10 +480,17 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       <map code="0x78" name="x"/><!-- LATIN SMALL LETTER X -->
       <map code="0x79" name="y"/><!-- LATIN SMALL LETTER Y -->
       <map code="0x7a" name="z"/><!-- LATIN SMALL LETTER Z -->
+      <map code="0x2019" name="quoteright"/><!-- RIGHT SINGLE QUOTATION MARK -->
+      <map code="0x201c" name="quotedblleft"/><!-- LEFT DOUBLE QUOTATION MARK -->
+      <map code="0x201d" name="quotedblright"/><!-- RIGHT DOUBLE QUOTATION MARK -->
     </cmap_format_4>
     <cmap_format_4 platformID="3" platEncID="1" language="0">
       <map code="0x20" name="space"/><!-- SPACE -->
+      <map code="0x22" name="quotedblright"/><!-- QUOTATION MARK -->
+      <map code="0x26" name="ampersand"/><!-- AMPERSAND -->
+      <map code="0x27" name="quoteright"/><!-- APOSTROPHE -->
       <map code="0x2c" name="comma"/><!-- COMMA -->
+      <map code="0x2d" name="hyphen"/><!-- HYPHEN-MINUS -->
       <map code="0x2e" name="period"/><!-- FULL STOP -->
       <map code="0x30" name="zero"/><!-- DIGIT ZERO -->
       <map code="0x31" name="one"/><!-- DIGIT ONE -->
@@ -453,6 +503,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       <map code="0x38" name="eight"/><!-- DIGIT EIGHT -->
       <map code="0x39" name="nine"/><!-- DIGIT NINE -->
       <map code="0x3a" name="colon"/><!-- COLON -->
+      <map code="0x3b" name="semicolon"/><!-- SEMICOLON -->
+      <map code="0x3f" name="question"/><!-- QUESTION MARK -->
       <map code="0x41" name="A"/><!-- LATIN CAPITAL LETTER A -->
       <map code="0x42" name="B"/><!-- LATIN CAPITAL LETTER B -->
       <map code="0x43" name="C"/><!-- LATIN CAPITAL LETTER C -->
@@ -505,6 +557,9 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       <map code="0x78" name="x"/><!-- LATIN SMALL LETTER X -->
       <map code="0x79" name="y"/><!-- LATIN SMALL LETTER Y -->
       <map code="0x7a" name="z"/><!-- LATIN SMALL LETTER Z -->
+      <map code="0x2019" name="quoteright"/><!-- RIGHT SINGLE QUOTATION MARK -->
+      <map code="0x201c" name="quotedblleft"/><!-- LEFT DOUBLE QUOTATION MARK -->
+      <map code="0x201d" name="quotedblright"/><!-- RIGHT DOUBLE QUOTATION MARK -->
     </cmap_format_4>
   </cmap>
 
@@ -524,7 +579,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <major value="1"/>
     <minor value="0"/>
     <CFFFont name="AmericanTypeFoundersCompanyMacKellarOldStyle1896-Regular">
-      <version value="1.000"/>
+      <version value="1.001"/>
       <Notice value="Copyright (c) 2026 Harold Lehmann. Historical design: Uncredited in the specimen."/>
       <Copyright value="Copyright (c) 2026 Harold Lehmann"/>
       <FullName value="American Type Founders Company MacKellar Old Style 1896 Regular"/>
@@ -537,7 +592,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       <PaintType value="0"/>
       <CharstringType value="2"/>
       <FontMatrix value="0.001 0 0 0.001 0 0"/>
-      <FontBBox value="27 -253 1027 739"/>
+      <FontBBox value="27 -226 1028 718"/>
       <StrokeWidth value="0"/>
       <!-- charset is dumped separately as the 'GlyphOrder' element -->
       <Encoding name="StandardEncoding"/>
@@ -561,1185 +616,2008 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
           endchar
         </CharString>
         <CharString name="A">
-          791 369 694 rmoveto
-          -6 -4 -14 -30 -12 -32 -12 -33 -23 -62 -16 -43 -16 -43 -19 -52 -6 -20 rrcurveto
-          -21 -6 -8 -17 -4 hhcurveto
-          -4 -4 -10 -14 -14 -4 -20 -6 -10 hvcurveto
-          -5 -11 -9 -18 -6 -11 rrcurveto
-          -5 -11 -5 -15 -8 vvcurveto
-          -8 -4 -7 -5 vhcurveto
-          -5 -5 -7 -9 -7 -7 -14 -8 -9 hvcurveto
-          -8 -8 -5 -11 3 -5 rrcurveto
-          -5 4 -4 -4 -8 hhcurveto
-          -7 -16 -10 -14 -13 hvcurveto
-          -12 -13 -15 -10 -5 1 -6 1 -8 -7 -6 -9 -20 -29 33 -21 61 0 76 1 118 8 5 6 11 11 -19 26 -31 20 -18 11 -17 17 -2 9 -4 23 8 48 15 25 rrcurveto
-          11 19 83 1 rlineto
-          44 38 -4 -4 1 hvcurveto
-          1 -4 11 -12 12 -9 14 -12 8 -20 3 -31 rrcurveto
-          6 -46 -36 -17 rlineto
-          -38 -19 -9 -28 29 -8 42 -12 253 6 18 12 24 18 -13 26 -37 7 rrcurveto
-          -15 4 -14 6 5 vvcurveto
-          5 -10 4 -11 -16 -3 5 14 3 vhcurveto
-          12 3 -3 8 -6 hhcurveto
-          -13 -33 65 25 7 -7 16 -7 12 hvcurveto
-          -9 12 -26 65 -23 66 -24 67 -29 77 -11 30 -11 28 -11 38 -3 17 -7 43 -35 23 -30 -18 rrcurveto
-          4 -245 rmoveto
-          3 -10 10 -26 10 -21 rrcurveto
-          -94 41 -6 -20 -70 hhcurveto
-          -83 -5 22 124 56 hvcurveto
-          20 44 14 8 10 -27 rrcurveto
+          791 368 692 rmoveto
+          -5 -10 -9 -21 -4 -16 -5 -16 -6 -20 -4 -9 -12 -24 -2 -8 -3 -21 -2 -11 -10 -32 -10 -28 -11 -28 -10 -29 -2 -8 -2 -8 -6 -14 -5 -9 rrcurveto
+          -6 -12 -3 -9 -12 vvcurveto
+          -10 -1 -7 -3 -3 vhcurveto
+          -8 -6 -5 -11 -6 -28 -4 -14 -5 -15 -4 -5 rrcurveto
+          -3 -5 -4 -7 0 -6 -5 -20 -10 -32 -5 -10 -3 -6 -3 -11 -2 -7 -1 -7 -4 -12 -5 -6 -5 -7 -7 -11 -3 -7 -10 -20 -49 -31 -32 -7 -11 -3 -9 -4 -4 -5 rrcurveto
+          -7 -7 6 -7 rlineto
+          -10 10 12 0 116 hhcurveto
+          115 1 7 1 14 vvcurveto
+          6 -16 10 -9 -3 -5 2 4 -4 vhcurveto
+          -3 3 -9 6 -7 4 -17 10 -23 22 -2 10 -4 13 9 46 9 19 rrcurveto
+          4 9 5 13 1 7 rrcurveto
+          30 6 11 2 120 hhcurveto
+          58 38 -2 -1 4 hvcurveto
+          8 -5 11 -21 12 -35 5 -17 8 -22 4 -10 19 -53 -15 -27 -53 -9 rrcurveto
+          -31 -5 -5 -2 -7 vvcurveto
+          -13 6 -1 162 1 vhcurveto
+          144 12 1 4 5 hvcurveto
+          11 12 -11 9 -35 5 -27 5 -24 12 -16 18 -14 14 -41 85 -13 42 -7 23 -15 39 -15 34 -4 10 -6 18 -3 13 rrcurveto
+          -3 12 -5 14 -2 4 -5 7 -13 37 -11 35 -3 10 -4 10 -2 1 -1 1 -6 15 -5 17 -5 17 -8 22 -4 8 -4 9 -7 19 -5 15 -33 109 -17 22 -23 -39 rrcurveto
+          1 -186 rmoveto
+          3 -8 3 -7 -3 vvcurveto
+          -2 3 -7 3 -8 vhcurveto
+          4 -7 7 -18 5 -16 6 -15 8 -20 4 -9 5 -10 6 -13 2 -8 2 -8 5 -15 4 -12 14 -37 -5 -9 -29 -1 -11 -1 -34 -1 -33 -1 rrcurveto
+          -59 -2 -8 11 rlineto
+          -10 12 1 32 12 22 7 13 10 27 13 38 4 13 6 19 4 10 3 10 4 14 2 8 3 25 26 6 10 -22 rrcurveto
           endchar
         </CharString>
         <CharString name="B">
-          673 71 686 rmoveto
-          -53 -8 3 -26 56 -21 73 -28 0 3 -13 -396 rrcurveto
-          -3 -106 -29 -27 rlineto
-          -16 -15 -21 -15 -10 -4 -25 -10 10 -18 34 -10 16 -4 95 -2 101 2 rrcurveto
-          183 4 43 18 125 56 40 132 -85 71 rlinecurve
-          16 -20 -20 14 -5 hhcurveto
-          -5 -14 9 9 -14 hvcurveto
-          -24 20 21 20 rlineto
-          12 10 22 21 16 15 36 34 23 72 -13 38 -14 41 -55 49 -53 18 -49 17 -287 12 -81 -11 rrcurveto
-          319 -50 rmoveto
-          7 19 -12 -17 19 hvcurveto
-          33 -29 1 -67 rlineto
-          -92 -16 -24 -72 -14 vhcurveto
-          -98 -21 -13 16 2 130 rrcurveto
-          1 89 24 27 20 20 11 4 23 -4 rlinecurve
-          -3 15 18 -3 6 hhcurveto
-          16 -323 rmoveto
-          61 -26 22 -42 -9 -73 -9 -78 -27 -28 -68 -6 -81 -7 -8 10 -11 122 rrcurveto
-          -9 99 16 24 14 23 43 -4 22 -2 30 -6 14 -6 rlinecurve
+          673 53 699 rmoveto
+          -15 -1 -8 -9 4 -9 4 -8 21 -5 16 2 25 4 41 -28 15 -30 1 -4 3 -30 1 -34 1 -42 2 -24 3 -7 4 -9 -1 -5 -4 -20 -4 -18 0 -11 1 -21 rrcurveto
+          3 -36 -1 -220 -4 -21 -7 -45 -28 -28 -55 -14 -24 -7 -9 -6 6 -6 4 -4 28 -1 271 -2 107 -1 35 5 23 16 6 4 11 5 7 2 17 5 36 22 6 10 rrcurveto
+          2 4 6 7 5 4 33 29 9 76 -23 48 -13 27 -22 27 -19 11 -8 5 -11 7 -5 5 -6 4 -13 7 -11 2 -10 3 -15 6 -8 4 -25 13 2 7 40 19 rrcurveto
+          17 8 17 11 6 6 6 6 9 8 5 3 12 7 18 22 3 11 1 5 3 10 3 6 12 25 -3 54 -16 32 -19 36 -67 46 -57 16 -14 4 -344 3 -42 -3 rrcurveto
+          343 -34 rmoveto
+          50 -16 28 -22 7 -30 2 -7 3 -11 2 -6 rrcurveto
+          17 -43 -11 -76 -27 -30 -9 -10 -30 -24 -14 -7 -7 -4 -42 -6 -19 0 -73 1 -3 3 -2 89 -1 29 -1 43 -1 24 -2 53 3 13 20 24 21 26 36 4 53 -17 rrcurveto
+          -2 -328 rmoveto
+          23 -6 32 -12 12 -9 33 -22 0 0 10 -27 rrcurveto
+          17 -44 -1 -82 -19 -33 -13 -24 -17 -22 -7 -2 -4 -1 -9 -5 -7 -5 -21 -13 -22 -3 -49 4 -83 8 -5 12 3 166 3 107 1 7 16 7 11 5 73 -1 23 -5 rrcurveto
           endchar
         </CharString>
         <CharString name="C">
-          668 528 684 rmoveto
-          -35 -35 -5 -1 -42 19 rrcurveto
-          22 -48 -58 13 -44 hhcurveto
-          -70 -97 -69 -73 -34 hvcurveto
-          -49 -111 -11 -36 -2 -57 -1 -60 12 -67 17 -26 rrcurveto
-          7 -11 6 -18 -9 vvcurveto
-          -24 42 -69 14 5 8 -8 -11 3 vhcurveto
-          3 -11 10 -12 11 -4 10 -4 14 -9 6 -6 rrcurveto
-          -7 7 13 -6 8 hhcurveto
-          8 4 -5 -5 -3 hvcurveto
-          -6 -4 9 -4 16 hhcurveto
-          15 51 -1 -2 49 hvcurveto
-          47 -1 38 2 4 vvcurveto
-          4 20 9 25 6 vhcurveto
-          30 8 29 17 29 29 71 68 -20 37 -83 -44 -66 -36 -66 -15 -50 8 rrcurveto
-          -54 7 -71 46 24 vvcurveto
-          9 -7 11 -8 3 vhcurveto
-          -8 4 -7 7 6 vvcurveto
-          5 -12 29 -15 31 vhcurveto
-          -27 55 0 216 25 44 rlineto
-          35 62 32 21 58 -3 65 -3 38 -18 39 -49 rrcurveto
-          36 -45 41 -80 -25 vvcurveto
-          -22 27 -16 21 6 vhcurveto
-          20 6 -6 130 -9 191 -8 18 -54 -53 rlinecurve
+          668 546 701 rmoveto
+          -6 -6 -8 -9 -4 -7 -20 -33 -20 -3 -48 23 -83 41 -68 8 -52 -23 rrcurveto
+          -35 -17 -45 -30 -18 -19 -36 -40 -9 -15 -20 -49 -3 -8 -7 -12 -4 -8 -7 -11 -2 -7 -1 -22 -1 -15 -4 -23 -4 -13 -7 -25 -4 -56 5 -10 2 -3 5 -21 5 -22 rrcurveto
+          5 -25 7 -25 7 -14 5 -12 7 -16 2 -6 2 -8 9 -14 8 -10 9 -10 9 -12 3 -5 16 -25 31 -31 16 -9 7 -3 13 -8 10 -6 rrcurveto
+          -13 20 59 -20 16 hhcurveto
+          5 15 -2 -2 12 hvcurveto
+          84 -12 127 40 44 52 11 12 11 12 4 2 rrcurveto
+          17 11 2 26 -15 4 rrcurveto
+          -6 2 -15 -5 -4 vvcurveto
+          -13 -85 -43 -33 -4 vhcurveto
+          -11 -1 -16 -2 -10 -3 -25 -5 -65 4 -25 8 -81 28 -56 65 -31 104 -5 19 -6 19 -2 4 -15 38 -1 141 15 37 4 13 7 19 4 11 15 40 35 38 31 11 rrcurveto
+          59 20 86 -15 42 -37 6 -6 13 -11 10 -9 21 -18 -1 1 22 -44 9 -18 11 -21 4 -7 4 -8 5 -11 2 -6 6 -23 13 -31 6 -5 7 -6 15 4 3 8 4 13 -2 70 -5 54 rrcurveto
+          -4 34 -3 47 24 vvcurveto
+          48 -1 -1 5 -14 hhcurveto
+          -5 -8 -4 -5 -6 hvcurveto
           endchar
         </CharString>
         <CharString name="D">
-          731 46 675 rmoveto
-          -6 -17 25 -25 26 -1 rrcurveto
-          8 15 -8 -11 10 hvcurveto
-          17 -19 rlineto
-          -165 vlineto
-          -1 -201 -5 -116 -10 -22 -8 -17 -24 -13 -12 8 -5 2 -14 -9 -12 -13 -41 -44 21 -5 210 1 rrcurveto
-          188 2 52 20 rlineto
-          96 37 26 27 62 119 39 78 5 50 -25 97 -33 128 -88 92 -119 29 rrcurveto
-          6 -24 -98 5 -96 hhcurveto
-          -173 hlineto
-          -6 -15 rlineto
-          393 -51 rmoveto
-          42 -19 39 -44 8 -39 20 -97 4 -40 -5 -47 rrcurveto
-          -4 -30 -2 -37 -15 vvcurveto
-          -33 -25 -90 -17 -22 vhcurveto
-          -39 -52 -124 -25 -33 37 -10 10 -4 11 3 3 4 4 -2 8 -5 7 -9 12 -8 55 2 44 1 30 1 211 -1 7 -1 4 0 29 1 31 rrcurveto
-          1 57 26 24 32 29 48 2 57 -25 rlinecurve
+          731 48 695 rmoveto
+          -7 -3 -6 -5 -1 -2 -4 -5 15 -12 13 -3 49 -8 28 -12 16 -19 rrcurveto
+          9 -10 2 -74 4 -132 -3 -304 -5 -16 rlinecurve
+          -5 -15 -15 -21 -9 -3 -4 -2 -10 -4 -10 -4 -11 -4 -15 -3 -11 0 -33 -2 -8 -15 24 -13 11 -5 27 0 110 5 36 2 37 0 10 -1 10 -2 36 -1 35 1 rrcurveto
+          63 hlineto
+          38 11 rlineto
+          80 24 69 54 35 66 4 7 6 10 5 5 5 6 5 10 2 7 rrcurveto
+          1 8 5 14 3 11 15 53 4 101 -11 47 -12 47 -26 64 -16 15 -3 4 -7 8 -5 7 -31 43 -72 52 -38 6 -7 1 -14 4 -11 3 -29 10 -354 2 -19 -8 rrcurveto
+          368 -32 rmoveto
+          25 -4 28 -12 14 -12 rrcurveto
+          -5 5 6 -4 1 hhcurveto
+          13 34 -49 -38 13 hvcurveto
+          20 -57 11 -151 -10 -78 -2 -11 -2 -24 -2 -17 -4 -34 -14 -33 -27 -36 -32 -42 -50 -20 -69 1 -66 1 -8 4 -18 37 rrcurveto
+          -11 22 -1 67 rlineto
+          -1 37 -1 39 10 vvcurveto
+          2 59 -1 30 -3 10 -2 8 0 10 2 13 2 12 1 33 -1 31 -5 138 10 39 40 19 29 14 22 1 52 -8 rrcurveto
           endchar
         </CharString>
         <CharString name="E">
-          712 100 684 rmoveto
-          -67 -3 3 -16 rlineto
-          2 -9 16 -13 17 -6 18 -5 25 -15 12 -12 rrcurveto
-          21 -22 0 -457 -17 -27 rlineto
-          -10 -13 -23 -19 -18 -9 -36 -17 -15 -23 19 -12 9 -5 431 -3 163 4 rrcurveto
-          31 1 5 21 -17 71 -8 36 -6 36 1 10 5 59 -8 53 -14 6 -24 9 -15 -28 -20 -95 -18 -81 -60 -41 -109 -5 -61 -3 -21 3 -9 11 -20 23 -4 216 18 19 rrcurveto
-          15 15 36 -15 rlineto
-          20 -9 17 -8 -1 vvcurveto
-          10 -15 24 -57 -9 vvcurveto
-          -7 8 -15 10 -12 vhcurveto
-          18 -22 12 16 16 19 8 286 -15 29 rlinecurve
-          -17 32 -19 -14 -17 -60 -19 -68 -17 -19 -48 -3 -57 -4 -3 6 5 106 5 108 10 27 38 8 48 10 108 -26 37 -30 33 -26 21 -46 -6 -31 rrcurveto
-          -7 -1 3 -5 5 hhcurveto
-          5 8 -15 -17 3 hvcurveto
-          11 -48 34 -13 44 vvcurveto
-          10 4 9 6 5 3 4 5 -4 vhcurveto
-          -3 5 2 7 6 4 17 9 -6 15 -18 -7 rrcurveto
-          -17 -7 12 16 rlineto
-          9 12 1 5 -9 3 -7 3 0 19 7 54 9 54 0 22 -9 9 -8 11 -48 3 -193 -3 -130 -1 -138 -2 -36 -2 rrcurveto
+          712 55 699 rmoveto
+          -36 -8 10 -21 42 -8 rrcurveto
+          41 -8 17 -7 9 -13 rrcurveto
+          -7 4 4 -5 1 hhcurveto
+          15 6 -70 -182 hvcurveto
+          -1 -231 -3 -30 -21 -32 rrcurveto
+          -19 -13 -38 -19 -28 hhcurveto
+          -13 -17 -12 -10 -12 15 -7 24 2 hvcurveto
+          20 2 225 4 63 -1 334 -2 -28 -4 -17 51 -24 74 2 -12 -1 76 0 38 1 37 1 8 4 20 -8 10 -15 -7 -8 -3 -2 -3 -2 -13 -18 -107 -30 -73 -32 -19 rrcurveto
+          -9 -4 -9 -7 -4 -3 -39 -37 -163 -2 -30 36 -8 9 -2 33 -1 118 -1 138 -4 -10 57 -5 42 -4 13 -5 11 -17 5 -7 8 -10 5 -6 17 -18 15 -39 8 -47 rrcurveto
+          2 -10 11 2 6 10 4 9 -1 265 -4 49 rrcurveto
+          -4 38 -18 4 -36 vvcurveto
+          -30 -18 -45 -28 -36 vhcurveto
+          -18 -24 -16 -6 -44 -3 -50 -2 0 1 2 134 1 90 1 12 5 12 21 47 62 8 119 -31 39 -11 27 -18 11 -23 3 -5 6 -10 6 -7 rrcurveto
+          5 -7 6 -13 2 -8 2 -8 5 -12 4 -7 6 -9 2 -8 2 -20 2 -26 8 -22 10 -5 11 -7 2 8 -4 45 -4 52 3 68 7 25 8 27 5 26 -2 8 rrcurveto
+          12 -3 -9 2 -74 hhcurveto
+          -38 -37 1 1 -8 hvcurveto
+          -8 1 -55 0 -60 -2 -96 -2 -148 2 -38 5 rrcurveto
+          -8 -11 0 -1 -6 hvcurveto
           endchar
         </CharString>
         <CharString name="F">
-          683 104 697 rmoveto
-          -32 -2 -31 -5 -5 -5 rrcurveto
-          -11 -11 22 -29 20 hhcurveto
-          8 19 -8 -11 15 hvcurveto
-          23 -16 6 -13 1 -29 4 -254 -3 -153 -10 -16 -3 -5 -3 -13 -1 -9 rrcurveto
-          -1 -10 -1 -15 -1 -8 0 -8 -19 -14 -20 -8 -39 -16 -19 -22 17 -11 13 -8 256 0 42 8 42 8 11 37 -39 0 -45 1 -22 29 -11 70 -6 36 -3 54 2 29 rrcurveto
-          3 53 31 3 rlineto
-          41 4 35 -31 27 -65 23 -59 21 -10 15 39 12 32 -10 290 -14 17 rrcurveto
-          -11 14 -26 -8 -18 vvcurveto
-          -6 -7 -19 -8 -15 vhcurveto
-          -8 -16 -7 -20 -9 vvcurveto
-          -37 -68 -31 -36 20 vhcurveto
-          -22 11 2 72 3 118 1 6 22 22 rlinecurve
-          20 20 69 -5 rlineto
-          38 -4 38 -6 10 -3 44 -16 30 -49 34 -111 16 -50 18 -18 13 21 5 7 12 163 3 84 1 40 rcurveline
-          -243 hlineto
-          -134 -136 -1 -2 -33 hvcurveto
+          683 605 696 rmoveto
+          -1 -4 -49 -1 -56 hhcurveto
+          -79 -1 -322 -1 -42 -1 rrcurveto
+          -8 -12 -9 -8 -7 12 -4 35 -4 hvcurveto
+          32 -4 1 0 13 -13 rrcurveto
+          26 -27 8 -42 0 -132 1 -278 0 -21 -6 -20 rrcurveto
+          -3 -11 -2 -13 -5 vvcurveto
+          -20 -29 -23 -42 -13 vhcurveto
+          -44 -14 -12 -10 20 -9 14 -6 314 1 13 6 16 7 -14 11 -45 15 -53 18 -5 3 -10 27 -7 17 -5 182 6 34 3 21 30 6 50 -8 rrcurveto
+          39 -6 35 -38 10 -48 6 -27 10 -29 5 -6 5 -6 13 -1 2 6 1 4 -4 117 -3 43 -2 19 0 30 2 24 3 34 0 12 -5 23 -2 17 -2 17 1 10 rrcurveto
+          3 25 -14 1 -4 -26 -1 -7 -4 -11 -3 -5 -3 -7 -3 -10 -1 -6 -7 -40 -38 -56 -25 -7 -46 -12 -26 1 -15 15 -13 13 -2 20 2 104 rrcurveto
+          1 38 1 38 8 vvcurveto
+          33 30 16 68 4 vhcurveto
+          37 2 59 -7 14 -8 9 -4 13 -7 19 -9 rrcurveto
+          21 -10 31 -39 10 -30 5 -15 8 -20 4 -10 4 -11 5 -20 2 -17 4 -40 3 -10 5 -1 8 -2 2 9 2 88 2 66 2 24 4 13 24 82 -9 25 -47 -15 rrcurveto
           endchar
         </CharString>
         <CharString name="G">
-          745 223 685 rmoveto
-          -69 -36 -31 -37 -56 -114 -22 -46 -4 -15 -7 -72 -6 -54 17 -94 17 -23 7 -7 17 -29 14 -27 rrcurveto
-          -80 45 102 -61 91 hhcurveto
-          20 42 9 11 31 hvcurveto
-          32 10 51 13 33 6 32 5 28 6 2 3 3 1 4 22 2 23 3 29 10 20 19 15 rrcurveto
-          25 24 -22 -7 rlineto
-          -15 -4 -7 3 -5 15 -9 33 13 24 35 12 46 15 14 20 -25 12 rrcurveto
-          -27 16 -259 -2 -14 -15 -22 -21 9 -13 40 -7 23 -4 19 -9 7 -11 16 -31 -5 -69 -21 -35 -17 -27 -6 -5 -21 1 -3 1 -10 -7 -7 -9 rrcurveto
-          -38 -37 -131 42 51 vvcurveto
-          9 -4 8 -5 -5 -9 13 16 -6 vhcurveto
-          17 -5 -2 12 1 hhcurveto
-          3 -3 12 16 -6 hvcurveto
-          -13 32 1 180 15 71 21 104 71 63 73 -21 rrcurveto
-          67 -19 71 -55 2 -35 0 -4 5 -7 7 -4 5 -4 15 -28 12 -31 22 -61 26 -23 19 22 12 15 4 238 -11 29 -9 24 -33 -5 -23 -27 -24 -31 -10 1 -64 35 -53 29 rcurveline
-          -67 hlineto
-          -51 -1 -26 -6 -33 -18 rrcurveto
+          745 281 707 rmoveto
+          -45 -3 -79 -53 -24 -43 rrcurveto
+          -4 -8 -12 -15 -9 -11 rrcurveto
+          -18 -21 -26 -49 -13 vvcurveto
+          -4 -4 -11 -5 -9 vhcurveto
+          -24 -48 -6 -117 20 -54 2 -7 6 -17 5 -14 5 -14 6 -15 3 -4 3 -4 6 -11 4 -8 4 -8 7 -11 4 -4 5 -4 6 -9 3 -6 9 -18 55 -55 14 -5 rrcurveto
+          6 -2 10 -5 6 -4 45 -30 79 -14 33 15 rrcurveto
+          4 8 10 3 4 hhcurveto
+          14 29 9 8 10 hvcurveto
+          16 12 29 7 47 2 65 4 -4 -6 2 107 2 113 4 9 62 12 34 7 5 2 3 9 4 12 -4 1 -105 1 -56 1 -68 1 -28 1 rrcurveto
+          -64 2 -11 -2 -15 vvcurveto
+          -13 5 -2 39 -6 vhcurveto
+          41 -7 20 -11 9 -22 rrcurveto
+          15 -36 -14 -97 -23 -22 -7 -6 -7 -8 -3 -5 -17 -27 -79 -15 -62 12 -32 6 -3 2 -41 36 rrcurveto
+          -12 11 -24 33 7 vvcurveto
+          1 -3 10 -4 9 vhcurveto
+          -23 57 -8 246 20 40 3 5 4 18 3 18 3 18 5 19 2 4 3 5 6 13 5 10 rrcurveto
+          35 76 81 24 86 -38 rrcurveto
+          -4 10 9 -3 2 hhcurveto
+          2 5 -5 -4 4 hvcurveto
+          3 -6 9 -7 6 -4 15 -9 18 -20 11 -20 4 -8 9 -14 6 -9 19 -27 16 -36 8 -32 rrcurveto
+          -32 8 10 -18 10 hhcurveto
+          14 2 20 99 -4 hvcurveto
+          -2 42 -1 52 22 vvcurveto
+          1 31 -1 13 -4 8 -7 20 -15 -6 -14 -28 -21 -42 -29 -2 -47 35 -5 4 -20 11 -19 9 rrcurveto
+          -36 17 -38 -1 rlineto
+          -21 -26 -1 -1 -12 hvcurveto
           endchar
         </CharString>
         <CharString name="H">
-          846 78 695 rmoveto
-          -45 -8 -1 -24 44 -15 18 -5 23 -15 11 -10 21 -21 rcurveline
-          -132 vlineto
-          -240 -4 -104 -9 -6 vhcurveto
-          -5 -3 -2 -7 3 -5 rrcurveto
-          -11 7 -59 -37 -24 hhcurveto
-          -24 -7 -16 -17 17 hvcurveto
-          10 -9 33 -5 69 -1 rrcurveto
-          53 -1 51 -2 8 -1 7 -1 28 3 27 4 54 10 6 18 -43 22 -45 23 -12 35 -5 110 -3 88 8 16 50 2 22 0 26 0 8 -1 8 -1 40 -2 41 -1 rrcurveto
-          74 -2 -2 -101 -1 -68 -4 -37 -10 -11 rlinecurve
-          -36 -29 -22 -18 -13 hhcurveto
-          -18 2 -37 -7 19 hvcurveto
-          33 -13 263 7 19 14 rrcurveto
-          19 14 -13 16 rlineto
-          9 -7 -17 6 -12 hhcurveto
-          -37 -27 44 61 37 4 16 9 9 -1 3 6 -10 hvcurveto
-          -10 7 -3 37 122 vvcurveto
-          191 10 33 61 23 vhcurveto
-          40 16 11 19 -23 14 -19 12 -237 1 -35 -11 -40 -12 -1 -10 36 -23 rrcurveto
-          54 -35 6 -15 1 -93 0 -116 1 0 -149 2 -93 2 -29 3 -7 12 -9 15 3 123 11 50 6 26 11 7 60 20 24 8 -3 27 -26 10 -24 9 -206 1 -54 -8 rrcurveto
+          846 459 697 rmoveto
+          -12 -12 12 -19 22 -3 73 -11 19 -27 2 -96 2 -128 -1 -7 -23 -11 -13 -6 -194 -2 -41 5 rrcurveto
+          -41 6 2 -4 117 vvcurveto
+          116 6 23 38 11 vhcurveto
+          75 21 -1 -1 -4 15 -2 9 rcurveline
+          -84 hlineto
+          -45 1 -73 0 -42 1 -92 2 -17 -4 11 -19 rrcurveto
+          -6 3 25 -9 13 hhcurveto
+          12 31 -17 -12 14 hvcurveto
+          24 -22 1 -10 1 -262 0 -254 2 14 -28 -28 -18 -18 -6 -3 -44 -13 rrcurveto
+          -28 -7 -8 -6 6 -9 7 -12 16 -2 55 3 52 4 96 1 73 -2 rrcurveto
+          44 6 1 13 9 -6 4 -19 3 hvcurveto
+          -51 9 -31 32 -10 53 -6 37 4 157 8 6 10 9 35 1 141 -2 11 0 24 0 19 1 41 1 14 -4 4 -16 rrcurveto
+          1 -6 1 -43 -1 -48 -1 -149 -5 -11 -75 -25 -36 -12 -8 -10 19 -7 7 -3 160 -2 90 2 rrcurveto
+          8 21 -1 -1 18 hvcurveto
+          35 -3 6 2 13 vvcurveto
+          12 -12 7 -31 7 vhcurveto
+          -76 17 -5 9 -3 99 -9 349 1 66 15 27 rrcurveto
+          28 15 35 25 24 hhcurveto
+          17 23 12 9 1 hvcurveto
+          2 15 -12 2 -110 -3 -95 -2 -83 2 -33 4 -10 2 -6 -1 -2 -3 rrcurveto
           endchar
         </CharString>
         <CharString name="I">
-          414 101 697 rmoveto
-          -31 -3 -29 -6 -3 -4 rrcurveto
-          -12 -13 17 -26 20 hhcurveto
-          10 19 -8 -10 13 hvcurveto
-          23 -19 0 -506 -30 -28 -17 -15 -22 -18 -11 -6 rlinecurve
-          -38 -24 38 -10 135 -2 73 -1 71 2 13 5 34 12 -7 31 -40 14 -39 14 -6 13 -6 79 -7 99 3 309 9 22 9 24 31 20 35 5 12 2 9 10 2 14 3 22 rcurveline
-          -98 hlineto
-          -54 -51 2 1 -8 hvcurveto
-          -7 2 -32 -1 -30 -3 rrcurveto
+          414 329 699 rmoveto
+          -2 -65 -1 -77 vhcurveto
+          -150 -1 -3 -1 -9 vvcurveto
+          -9 11 -5 34 -9 vhcurveto
+          71 -18 1 -5 -1 -287 0 -96 0 -80 2 -2 rrcurveto
+          2 -3 -7 -53 -7 -35 -4 -24 -5 -3 -46 -16 -42 -14 -13 -7 4 -9 3 -9 14 -3 34 3 18 1 70 1 68 1 78 0 48 1 6 2 14 6 -5 11 -18 4 rrcurveto
+          -15 3 -55 20 -7 5 -17 11 -4 17 -6 96 -3 40 1 317 2 39 5 61 6 7 65 18 19 5 18 7 3 2 6 7 -4 13 -8 2 -9 2 -29 1 -3 -2 rrcurveto
           endchar
         </CharString>
         <CharString name="J">
-          567 208 690 rmoveto
-          -10 -15 23 -31 30 -10 48 -17 4 -19 -5 -194 -7 -267 -4 -39 -26 -29 -41 -44 -71 19 21 49 rrcurveto
-          66 29 -23 63 -55 hhcurveto
-          -63 -44 -77 -63 27 hvcurveto
-          63 -146 233 15 75 155 rrcurveto
-          25 52 -1 200 rlineto
-          -1 237 5 24 56 25 47 20 4 21 -42 9 -50 10 -240 -3 -7 -11 rrcurveto
+          567 226 699 rmoveto
+          -29 -3 -5 -5 13 -13 7 -6 25 -10 8 0 19 -1 29 -20 7 -18 5 -12 4 -55 2 -66 0 -9 -1 -23 -1 -19 -1 -20 0 -30 2 -17 rrcurveto
+          3 -24 -1 -14 -3 -25 -3 -20 -1 -17 2 -7 10 -46 -11 -132 -17 -39 -10 -23 -37 -22 -34 -3 -61 -5 -40 57 35 41 35 40 -19 59 -51 10 -24 5 -37 -32 -10 -34 rrcurveto
+          -19 -71 63 -84 83 -16 45 -9 77 15 24 21 6 6 12 10 9 7 30 22 25 33 6 24 2 7 4 13 4 10 6 16 1 6 1 109 1 63 1 54 1 2 rrcurveto
+          0 2 0 32 -2 38 -3 68 4 78 9 24 9 23 25 15 49 11 16 4 12 9 -4 6 -8 13 -29 1 -97 -8 -25 -3 -16 1 -10 2 -18 4 -77 2 -27 -2 rrcurveto
           endchar
         </CharString>
         <CharString name="K">
-          854 133 694 rmoveto
-          -60 -4 -24 -7 -15 vvcurveto
-          -7 10 -9 13 -3 vhcurveto
-          40 -11 25 -29 7 -40 10 -67 -5 -239 -14 -153 rrcurveto
-          -2 -21 -34 -25 -27 -1 -27 0 -23 -36 16 -16 16 -16 279 2 30 16 25 14 -10 17 -44 24 -31 17 -15 33 -7 71 -3 37 3 18 10 11 18 16 28 -10 20 -31 rrcurveto
-          -11 6 8 -9 4 hhcurveto
-          5 11 -7 -10 11 hvcurveto
-          116 -108 -2 3 -44 -30 rrcurveto
-          -69 -46 39 -13 202 3 130 3 29 3 10 13 16 21 -7 9 -53 23 -25 11 -31 19 -11 13 rrcurveto
-          14 -13 -14 11 -4 hhcurveto
-          -7 -40 35 110 -117 hvcurveto
-          23 -24 -25 18 -5 hhcurveto
-          -6 -8 12 14 -3 hvcurveto
-          -5 21 6 10 36 33 23 21 37 35 21 20 45 43 56 42 33 17 28 14 6 4 40 34 rrcurveto
-          29 24 -20 16 -16 13 -27 1 -121 -4 rlinecurve
-          -185 -6 -11 -6 71 -60 28 -24 10 -16 -1 -18 -4 -41 -195 -185 -24 16 -9 5 -4 31 1 75 2 126 12 29 56 19 42 14 2 3 -15 22 -9 14 -122 6 -119 -8 rrcurveto
+          854 682 698 rmoveto
+          -1 -22 -61 -1 -52 hhcurveto
+          -98 -3 -1 -14 -4 hvcurveto
+          -2 -8 10 -9 23 -10 40 -17 32 -28 3 -22 3 -20 -31 -38 -76 -70 -17 -15 -18 -19 -5 -7 -5 -7 -11 -11 -9 -5 -8 -6 -16 -13 -12 -10 -34 -28 -23 -14 -12 1 -11 1 rcurveline
+          33 vlineto
+          19 -1 54 -1 47 vhcurveto
+          -2 86 0 1 7 28 12 43 18 18 43 8 rrcurveto
+          14 3 15 10 7 vvcurveto
+          11 -20 4 -45 -2 vhcurveto
+          -52 -2 -19 1 -88 2 -78 3 -14 -1 -14 -12 -6 -5 0 -1 4 -5 rrcurveto
+          -5 5 39 -12 12 hhcurveto
+          18 35 -27 -17 4 hvcurveto
+          -3 3 -12 2 -10 vhcurveto
+          2 -13 1 -65 -163 vvcurveto
+          -223 vlineto
+          -7 -26 rlineto
+          -6 -18 -4 -11 -6 -5 -9 -8 -46 -20 -22 -4 rrcurveto
+          -9 -2 -3 -3 -3 -7 -8 -19 15 -5 54 3 20 1 65 1 61 -1 117 -1 7 1 2 14 1 9 -9 5 -38 11 -41 12 -3 2 -10 21 -12 23 -3 25 2 69 rrcurveto
+          1 60 14 15 rlineto
+          27 27 15 -6 63 -62 20 -18 23 -22 10 -8 38 -30 65 -69 2 -13 rrcurveto
+          -19 4 -23 -13 -38 hhcurveto
+          -12 -29 -14 -6 -10 -13 0 227 -1 hvcurveto
+          161 -1 9 1 -6 18 rrcurveto
+          12 -4 -10 6 -15 hhcurveto
+          -30 -50 29 41 -41 hvcurveto
+          -5 5 -11 9 -8 6 -8 7 -23 20 -19 19 -19 19 -19 18 -5 4 -5 3 -16 17 -16 16 rrcurveto
+          -14 17 -22 20 -12 9 -48 39 -16 17 0 19 -1 7 20 22 12 6 5 2 14 13 12 12 12 11 15 15 7 6 7 6 18 16 15 15 80 79 32 23 72 36 21 10 20 10 4 2 rrcurveto
+          6 3 2 3 10 vvcurveto
+          20 -8 1 -87 -4 vhcurveto
           endchar
         </CharString>
         <CharString name="L">
-          673 53 686 rmoveto
-          -18 -15 13 -26 22 hhcurveto
-          38 28 -29 -48 10 hvcurveto
-          10 -47 -2 -238 -11 -104 rrcurveto
-          -62 -7 -21 -42 -25 hhcurveto
-          -23 -37 -27 -17 -22 28 -3 286 -2 hvcurveto
-          216 -2 63 2 8 10 7 8 1 21 -5 30 -8 51 -3 24 -9 94 rrcurveto
-          89 -7 -6 19 -16 hhcurveto
-          -18 -16 -27 -42 -4 hvcurveto
-          -4 -34 -2 -8 -28 -70 rrcurveto
-          -71 -28 -50 -32 -77 hhcurveto
-          -62 1 -3 278 -8 hvcurveto
-          -6 242 4 19 71 32 53 24 11 15 -24 17 -23 18 -311 0 -14 -19 rrcurveto
+          673 59 699 rmoveto
+          -18 -3 -3 -3 -1 -8 0 -11 9 -4 30 -3 56 -7 22 -22 6 -58 2 -16 2 -24 2 -14 rrcurveto
+          3 -18 0 -13 -3 -20 -4 -29 -2 -261 4 -22 1 -9 -1 -9 -2 -6 -2 -5 -2 -11 0 -9 -3 -37 -23 -23 -53 -16 rrcurveto
+          -42 -14 -4 -2 -9 vvcurveto
+          -14 1 0 223 2 vhcurveto
+          118 1 131 0 44 -1 56 -1 24 1 3 3 7 6 2 15 -5 8 rrcurveto
+          -14 21 -12 49 -2 45 -1 24 -2 31 -1 14 -2 19 1 20 3 29 6 47 -2 5 -17 -4 -11 -4 -1 -4 -5 -53 -7 -96 -40 -83 -55 -36 -47 -31 -79 -7 -46 24 -32 17 1 -11 1 297 rrcurveto
+          285 -2 -22 28 28 vhcurveto
+          17 17 36 5 rlineto
+          44 6 4 2 -1 13 -1 17 -9 1 -98 -2 -46 0 -41 -2 -2 -1 -2 -1 -12 1 -13 2 -31 4 -68 2 -17 -2 rrcurveto
           endchar
         </CharString>
         <CharString name="M">
-          887 89 708 rmoveto
-          -67 -8 -9 -46 62 -18 67 -21 3 -11 3 -218 rrcurveto
-          1 -107 -3 -89 -5 -3 -4 -3 -2 -7 4 -5 12 -18 -29 -47 -38 -23 -43 -26 -15 -28 18 -18 17 -17 222 2 21 17 27 22 -7 17 -43 22 -59 30 -8 28 2 173 rrcurveto
-          1 100 4 49 7 2 7 2 5 -4 -1 -7 -1 -7 10 -26 10 -25 12 -24 19 -55 13 -44 44 -161 26 -81 13 -10 22 -17 19 17 13 48 7 26 12 31 7 14 7 14 24 71 23 73 rrcurveto
-          123 39 25 64 9 hhcurveto
-          9 -5 -312 -39 -10 hvcurveto
-          -12 -44 -47 -20 rlineto
-          -85 -38 27 -17 143 -3 168 -5 41 3 17 17 20 21 -6 10 -56 26 rrcurveto
-          -46 21 -7 40 -13 66 1 325 12 44 rlinecurve
-          12 40 49 21 rlineto
-          28 12 22 15 8 vvcurveto
-          30 -27 7 -113 -3 vhcurveto
-          -111 -3 -19 -31 rlineto
-          -10 -18 -15 -36 -6 -25 -24 -82 -22 -62 -31 -74 rrcurveto
-          -31 -72 -17 22 rlineto
-          -10 12 -9 24 -2 17 -2 15 -17 54 -17 49 -18 48 -13 51 3 12 rrcurveto
-          12 2 -2 10 -4 hhcurveto
-          -5 -3 11 12 42 -27 12 -97 4 hvcurveto
-          -49 2 -52 0 -17 -2 rrcurveto
+          887 45 698 rmoveto
+          -9 -4 -3 -4 -11 vvcurveto
+          -11 7 -4 27 -3 vhcurveto
+          46 -6 22 -14 14 -33 8 -18 1 -4 1 -48 rrcurveto
+          -28 2 -71 2 -59 vhcurveto
+          1 -59 1 -51 -4 vvcurveto
+          -1 -87 -2 -62 -1 -8 -5 -23 -28 -23 -50 -25 -32 -15 -5 -9 17 -8 18 -8 217 0 10 8 15 13 -13 15 -31 7 rrcurveto
+          -17 4 -7 3 -16 14 -42 35 0 3 -2 158 -1 10 1 35 1 32 2 37 -1 28 -1 10 -2 9 -1 12 2 10 7 40 3 62 -3 15 -3 12 0 3 4 7 rrcurveto
+          5 8 9 -11 rlineto
+          16 -18 5 -10 -14 vvcurveto
+          -15 13 -40 24 -59 vhcurveto
+          6 -13 7 -23 2 -15 3 -17 4 -13 4 -7 5 -7 4 -11 1 -10 rrcurveto
+          1 -9 7 -26 7 -23 8 -23 7 -24 1 -7 1 -7 4 -11 3 -7 3 -6 5 -18 3 -14 3 -15 6 -20 4 -11 4 -10 5 -15 1 -7 4 -32 8 -11 14 6 rrcurveto
+          10 4 3 5 3 16 2 15 34 92 8 15 8 14 4 14 5 31 3 21 3 10 6 8 4 5 5 12 2 9 1 9 5 14 4 9 5 8 5 15 3 10 rrcurveto
+          3 9 5 15 4 7 4 8 5 17 3 14 3 13 5 18 4 8 4 8 6 13 4 9 rrcurveto
+          20 7 21 33 4 hhcurveto
+          7 4 -25 -19 -3 hvcurveto
+          -1 -9 0 -31 -29 vvcurveto
+          4 -142 -3 -179 -6 -19 -7 -24 -17 -18 -22 -6 -52 -17 -14 -9 12 -9 5 -4 22 -1 139 1 rrcurveto
+          161 hlineto
+          7 7 8 7 -8 8 rlineto
+          -6 5 -14 5 -29 7 -46 11 -10 6 -6 19 rrcurveto
+          -4 14 -7 85 30 vvcurveto
+          1 12 0 41 37 vvcurveto
+          1 306 -1 -10 20 32 15 23 21 11 34 5 rrcurveto
+          29 4 15 20 -20 9 -11 4 -201 -2 -13 -5 rrcurveto
+          -9 -3 -9 -16 -11 vvcurveto
+          -4 -4 -10 -5 -9 vhcurveto
+          -5 -10 -5 -16 -2 -10 -1 -9 -7 -22 -5 -16 -6 -16 -7 -21 -1 -9 -2 -9 -5 -17 -5 -11 -5 -11 -8 -22 -5 -16 -5 -17 -7 -18 -2 -7 rrcurveto
+          -3 -7 -2 -10 -7 vvcurveto
+          -7 -5 -13 -8 -15 vhcurveto
+          -12 -22 -1 -5 -1 -26 rrcurveto
+          -2 -29 -13 -5 -17 -6 -4 3 -6 24 rlinecurve
+          -6 24 -10 26 -5 6 -5 5 -8 29 -12 54 -5 20 -8 28 -5 15 -5 15 -6 20 -3 11 -2 11 -7 21 -4 15 -5 14 -9 31 -8 24 -20 71 11 -5 -130 2 -56 1 -50 2 -7 1 rrcurveto
+          -7 -9 0 -2 -4 hvcurveto
           endchar
         </CharString>
         <CharString name="N">
-          790 78 700 rmoveto
-          -44 -6 rlineto
-          -23 vlineto
-          -20 7 -7 27 -7 vhcurveto
-          19 -5 26 -15 12 -14 rrcurveto
-          23 -26 -4 -218 rlineto
-          -4 -242 -2 -11 -63 -29 -41 -21 -13 -25 24 -17 16 -13 57 -3 142 3 74 1 6 3 6 30 3 18 -14 10 -80 36 rrcurveto
-          -33 16 -9 42 1 157 0 83 5 73 5 5 6 6 16 -14 23 -30 43 -58 21 -27 24 -29 rrcurveto
-          26 -31 69 -102 -6 vvcurveto
-          -4 8 -11 9 -10 vhcurveto
-          9 -10 19 -24 14 -21 rrcurveto
-          -72 50 21 -21 23 hhcurveto
-          32 6 29 123 -2 hvcurveto
-          -5 264 5 153 12 20 3 6 26 16 26 13 49 26 15 30 -31 12 -33 13 -223 -7 -19 -14 rrcurveto
-          -18 -14 12 -25 rlineto
-          -14 6 13 -12 9 hhcurveto
-          28 43 -41 -33 5 hvcurveto
-          8 -45 1 -206 -8 -7 -8 -8 -27 32 -78 104 rrcurveto
-          -61 80 -38 54 6 vvcurveto
-          5 -6 9 -50 58 vhcurveto
-          -12 15 -10 15 4 vvcurveto
-          21 -121 18 -76 -11 vhcurveto
+          790 675 698 rmoveto
+          -23 -1 -56 -1 -44 -1 rrcurveto
+          -81 -7 -1 -10 -4 27 -18 22 -10 hvcurveto
+          79 -36 2 -4 4 -102 5 -105 -1 -157 -5 -6 -7 -9 -10 3 -14 15 -7 8 -11 12 -6 7 rrcurveto
+          -7 7 -5 7 2 vvcurveto
+          2 -4 7 -4 5 vhcurveto
+          -5 6 -11 15 -8 14 -14 24 -8 11 -31 35 rrcurveto
+          -7 9 -12 16 -6 10 -13 19 -11 15 -18 21 -6 7 -7 11 -4 7 -3 7 -5 7 -1 1 -2 1 -8 12 -8 14 -15 26 -17 22 -24 25 -7 8 -10 13 -6 8 rrcurveto
+          -14 22 1 0 -100 1 -111 2 -10 -3 21 -25 6 -8 7 -3 18 -5 rrcurveto
+          33 -8 36 -21 -10 vvcurveto
+          -2 3 -4 4 -3 vhcurveto
+          15 -14 -1 6 1 -245 1 -127 -1 -110 -1 -7 -5 -23 -40 -30 -56 -20 -25 -9 -3 -16 22 -6 rrcurveto
+          -2 9 61 -2 88 hhcurveto
+          44 65 5 4 6 hvcurveto
+          20 12 -16 12 -72 25 -18 6 -9 5 -8 8 rrcurveto
+          -21 23 -10 15 8 vvcurveto
+          5 1 54 -1 62 vhcurveto
+          273 0 12 6 6 vhcurveto
+          6 6 23 -12 9 -16 rrcurveto
+          -6 4 4 -5 2 hhcurveto
+          1 7 -9 -12 8 hvcurveto
+          7 -11 15 -20 10 -12 rrcurveto
+          11 -12 11 -14 3 -6 4 -5 6 -11 4 -7 11 -19 16 -21 20 -24 10 -12 11 -13 3 -6 3 -5 8 -11 5 -6 11 -13 11 -15 26 -41 9 -15 13 -17 6 -7 rrcurveto
+          6 -7 11 -14 6 -11 6 -11 9 -14 6 -6 12 -14 19 -27 5 -10 rrcurveto
+          -15 7 21 -18 9 hhcurveto
+          18 6 11 32 -3 hvcurveto
+          -1 15 -1 45 -1 40 0 41 -2 50 -2 20 -2 21 0 28 1 15 1 14 1 65 1 66 1 94 1 27 4 9 rrcurveto
+          19 8 56 35 22 hhcurveto
+          22 20 26 11 -13 hvcurveto
+          -8 6 2 0 -72 -3 rrcurveto
           endchar
         </CharString>
         <CharString name="O">
-          722 324 712 rmoveto
-          -5 -3 -20 -4 -20 -3 -20 -4 -25 -9 -11 -10 -11 -9 -28 -24 -23 -18 -23 -19 -24 -31 -8 -16 rrcurveto
-          -18 -7 -13 -15 -9 hhcurveto
-          -7 -5 -4 -5 3 hvcurveto
-          4 -5 -8 -25 -11 -27 -17 -36 -4 -28 1 -57 rrcurveto
-          3 -96 2 -26 6 -6 7 -6 20 -32 22 -41 22 -43 65 -58 54 -27 40 -21 122 -19 8 13 rrcurveto
-          4 3 9 4 9 hhcurveto
-          32 87 49 38 33 hvcurveto
-          66 73 42 89 3 73 3 67 -19 80 -38 69 -27 52 -82 84 -45 23 -38 19 -95 17 -23 -9 rrcurveto
-          104 -81 rmoveto
-          31 -23 26 -30 8 -24 2 -11 9 -22 7 -16 12 -28 18 -110 -3 -35 -17 -205 -47 -78 -108 -1 -31 0 -30 6 -15 10 rrcurveto
-          -34 21 -34 42 -1 21 0 8 -5 11 -5 3 -6 4 -2 6 3 5 2 4 -3 23 -8 26 -18 61 5 151 22 69 19 58 45 56 34 7 50 10 51 -4 23 -15 rrcurveto
+          722 323 706 rmoveto
+          -32 -4 -31 -8 -13 -9 rrcurveto
+          -4 -3 -9 -4 -6 -2 -36 -12 -65 -62 -22 -44 -5 -8 -6 -10 -4 -5 -18 -19 -29 -67 -9 -43 -4 -18 8 -111 6 -11 4 -6 3 -11 1 -8 1 -7 12 -27 13 -25 rrcurveto
+          23 -45 42 -41 rlineto
+          75 -75 37 -20 85 -12 54 -7 86 23 41 32 34 26 59 63 10 20 4 8 6 8 3 4 8 9 21 49 8 27 rrcurveto
+          4 13 5 18 2 8 7 18 -3 72 -7 27 -2 9 -5 20 -4 15 -3 15 -5 14 -3 3 -2 2 -8 15 -6 16 -41 92 -112 92 -83 8 -35 3 -10 0 -40 -5 rrcurveto
+          67 -33 rmoveto
+          101 -15 44 -59 19 -145 4 -27 4 -29 1 -9 1 -9 0 -12 -1 -7 rrcurveto
+          -2 -7 0 -10 2 -7 2 -12 -3 -33 -4 -7 -1 -2 -1 -15 0 -17 1 -36 -11 -49 -13 -21 -4 -8 -6 -12 -2 -7 -26 -86 -127 -32 -98 54 -31 17 -29 26 -4 16 rrcurveto
+          -1 4 -5 15 -6 12 -12 28 -10 37 -4 38 -8 75 -1 15 1 44 3 72 13 79 19 51 8 22 36 38 23 12 14 7 33 10 17 2 26 4 5 0 33 -5 rrcurveto
           endchar
         </CharString>
         <CharString name="P">
-          672 45 686 rmoveto
-          -20 -20 6 -16 29 -7 41 -8 27 -28 9 -41 12 -55 -5 -345 -13 -49 rrcurveto
-          -11 -41 -37 -11 rlineto
-          -48 -16 -8 -9 15 -19 19 -21 319 -1 8 22 9 22 -19 17 -43 14 -24 7 -17 11 -4 12 -13 39 -1 145 13 9 7 6 30 3 30 -2 31 -1 27 2 3 5 rrcurveto
-          3 5 7 1 5 -4 14 -9 102 41 29 25 44 39 16 35 2 63 2 38 -4 26 -9 8 -7 7 -10 14 -7 9 -13 18 -44 30 -48 23 -36 17 -402 6 -16 -16 rrcurveto
-          336 -53 rmoveto
-          4 3 21 -3 19 -6 32 -11 23 -25 3 -32 1 -3 3 -7 5 -4 rrcurveto
-          -11 11 -2 -41 -12 hhcurveto
-          -7 0 -6 -13 6 hvcurveto
-          13 -23 -32 -52 -44 -25 -42 -24 -77 -2 -17 23 -14 19 -4 175 12 19 rrcurveto
-          3 6 4 12 7 vvcurveto
-          8 7 6 9 -2 vhcurveto
-          8 -1 10 6 4 8 4 12 6 1 15 -9 11 -5 13 -3 4 3 rrcurveto
+          672 44 696 rmoveto
+          -20 -9 8 -11 34 -7 79 -19 5 -6 1 -92 5 -446 -1 -14 -17 -27 -14 -21 -7 -4 -40 -6 rrcurveto
+          -31 -5 -12 -5 -10 vvcurveto
+          -13 9 -2 73 1 vhcurveto
+          38 1 72 1 51 1 rrcurveto
+          97 4 1 14 10 -1 1 -46 8 hvcurveto
+          -39 7 -3 1 -8 10 rrcurveto
+          -20 25 0 3 -3 104 -4 138 -5 -8 100 -1 85 -1 42 9 65 35 72 38 49 113 -34 48 -4 6 -8 14 -6 12 -24 48 -47 33 -74 21 -30 8 -373 4 -18 -8 rrcurveto
+          348 -27 rmoveto
+          25 -4 45 -19 4 -9 2 -3 6 -8 6 -7 9 -8 5 -10 9 -28 rrcurveto
+          11 -35 -3 -43 -4 -46 -9 -31 -14 -21 rlinecurve
+          -21 -29 -100 -31 -37 10 -8 3 -7 0 -8 -3 -14 -4 -26 11 -4 12 -4 9 1 236 3 18 3 16 10 11 12 3 5 1 10 4 7 3 14 6 38 1 34 -5 rrcurveto
           endchar
         </CharString>
         <CharString name="Q">
-          763 337 703 rmoveto
-          -77 -15 -51 -24 -45 -44 -74 -74 -39 -85 -9 -109 -4 -51 13 -82 15 -14 rrcurveto
-          4 -6 4 -11 -9 vvcurveto
-          -18 117 -123 43 -29 vhcurveto
-          15 -9 12 -11 -4 vvcurveto
-          -5 -25 -10 -29 -10 vhcurveto
-          -153 -47 -56 -60 57 -56 35 -36 32 10 60 65 rrcurveto
-          39 37 25 20 16 hhcurveto
-          12 54 -27 -32 52 hvcurveto
-          -45 72 32 -14 29 hhcurveto
-          66 46 21 45 37 hvcurveto
-          23 19 21 19 7 hhcurveto
-          14 17 71 16 -11 hvcurveto
-          -6 11 -48 -17 -12 vvcurveto
-          -7 -61 -18 -49 -8 vhcurveto
-          -26 -4 -108 12 -34 11 rrcurveto
-          -17 6 21 18 rlineto
-          10 12 18 9 8 hhcurveto
-          9 16 7 8 11 hvcurveto
-          8 9 15 6 6 hhcurveto
-          24 90 91 45 22 hvcurveto
-          10 20 18 26 11 13 rrcurveto
-          19 23 2 100 1 101 -33 71 rlineto
-          -37 77 -62 66 -69 34 -66 33 -25 4 -71 -13 rrcurveto
-          99 -74 rmoveto
-          38 -15 14 -13 16 -33 rrcurveto
-          31 -61 12 -72 -5 -91 -6 -112 -6 -36 -30 -63 -40 -83 -74 -28 -88 38 rrcurveto
-          -40 17 -27 33 34 vvcurveto
-          8 -7 10 -7 7 vhcurveto
-          -11 9 -1 7 7 9 8 9 -2 16 -11 30 -17 51 -2 57 15 87 16 97 23 45 54 35 56 34 22 2 62 -28 rrcurveto
+          763 329 708 rmoveto
+          -25 -4 -27 -8 -20 -10 rrcurveto
+          -5 -10 -10 -4 -3 hhcurveto
+          -2 -8 -5 -5 -8 hvcurveto
+          -8 -6 -12 -8 -8 -4 rrcurveto
+          -7 -3 -6 -4 -2 vvcurveto
+          -1 -7 -5 -7 -5 vhcurveto
+          -15 -11 -38 -45 -15 -27 -6 -10 -7 -12 -4 -4 -37 -54 -17 -129 19 -75 13 -47 31 -64 21 -22 rrcurveto
+          9 -8 6 -8 -1 vvcurveto
+          -4 38 -39 4 2 10 -8 -9 11 vhcurveto
+          23 -21 56 -29 25 -4 rrcurveto
+          19 -4 6 -3 -8 vvcurveto
+          -7 -9 -5 -10 -14 -113 -40 -19 -41 vhcurveto
+          -11 -22 -20 -9 -1 hhcurveto
+          -5 -28 -21 -6 -4 hvcurveto
+          -6 -8 -8 -27 -13 vvcurveto
+          -28 43 -19 30 15 vhcurveto
+          15 6 43 44 8 15 4 6 10 11 8 7 rrcurveto
+          48 37 35 -2 51 -42 10 -8 13 -10 7 -3 7 -4 12 -7 7 -6 117 -79 109 15 82 107 9 11 8 13 1 4 2 11 4 8 8 9 6 7 0 2 -3 7 rrcurveto
+          -4 8 -10 -8 rlineto
+          -5 -4 -11 -7 -7 -4 -8 -5 -10 -6 -4 -3 -16 -12 -10 -2 -54 -2 -72 -3 -95 8 -31 11 rrcurveto
+          5 -14 -14 2 -13 hhcurveto
+          -32 -18 11 10 13 hvcurveto
+          6 5 27 10 29 8 14 4 15 5 5 3 4 3 13 5 12 5 13 4 15 8 7 4 rrcurveto
+          6 5 10 4 4 2 5 1 10 6 8 6 rrcurveto
+          7 9 7 5 2 hhcurveto
+          3 72 70 14 11 hvcurveto
+          17 22 23 34 2 7 1 4 6 15 5 14 40 101 -22 165 -62 68 -4 5 -7 9 -4 6 -12 20 -64 57 -31 18 -50 30 -70 14 -59 -8 rrcurveto
+          73 -37 rmoveto
+          100 -16 54 -84 9 -153 6 -102 -17 -130 -27 -53 -4 -8 -5 -12 -2 -6 rrcurveto
+          -3 -9 -11 -12 -31 -30 -6 -5 -9 -6 -7 -3 -7 -3 -12 -5 -9 -4 -33 -15 -119 19 -20 24 -4 5 -10 12 -10 11 -21 23 -12 25 -10 37 -10 35 -9 50 3 4 rrcurveto
+          1 2 -1 25 -2 29 -2 41 0 20 3 25 2 19 3 28 1 17 2 17 4 19 3 6 2 7 6 18 6 16 13 39 11 17 27 23 50 41 45 12 62 -10 rrcurveto
           endchar
         </CharString>
         <CharString name="R">
-          788 57 694 rmoveto
-          -38 -13 11 -25 49 -16 23 -7 24 -15 5 -10 12 -23 17 -314 -8 -14 -4 -5 -4 -36 -2 -38 -3 -83 -15 -27 -52 -14 -43 -11 -6 -8 24 -20 11 -9 52 -4 118 -1 rrcurveto
-          165 -1 3 18 rlineto
-          4 21 -26 21 -38 8 -33 7 -14 40 -6 109 -5 106 4 7 62 -15 86 -22 9 -11 27 -134 rrcurveto
-          6 -29 5 -34 -13 vvcurveto
-          -13 11 -23 13 -13 vhcurveto
-          23 -26 112 3 113 3 3 22 3 21 -45 12 rlineto
-          9 -37 -47 30 23 hhcurveto
-          3 -6 15 16 -11 hvcurveto
-          -11 18 -13 26 -6 13 -6 13 -17 27 -16 20 -16 20 -11 20 4 4 rrcurveto
-          3 3 -3 2 -9 hhcurveto
-          -14 -33 30 13 3 18 8 24 7 hvcurveto
-          48 13 68 64 31 vvcurveto
-          11 4 17 5 9 vhcurveto
-          23 44 -51 76 -80 41 rrcurveto
-          -45 23 -133 3 rlineto
-          -73 2 -95 2 -41 2 -43 1 -45 -3 -14 -4 rrcurveto
-          397 -71 rmoveto
-          36 -24 17 -49 -6 -58 -6 -56 -29 -34 -47 -5 -16 -2 -18 -5 -4 -3 rrcurveto
-          -3 -3 -20 -3 -21 hhcurveto
-          -49 -7 14 99 hvcurveto
-          -1 105 7 28 25 12 29 11 83 -9 30 -18 rrcurveto
+          788 38 697 rmoveto
+          -4 -3 -1 -5 -10 vvcurveto
+          -7 15 -6 28 -4 vhcurveto
+          43 -7 17 -16 14 -47 rrcurveto
+          6 -22 0 -4 -127 vvcurveto
+          -1 -71 0 -98 -49 vvcurveto
+          -1 -86 -2 -30 -10 -19 -5 -10 -42 -25 -15 -2 -21 -3 -22 -13 2 -8 1 -10 32 -3 97 3 45 1 64 1 33 0 58 1 2 0 7 7 rrcurveto
+          7 7 -6 6 rlineto
+          -5 4 -9 3 -22 3 -35 5 0 0 -17 20 -18 19 -5 11 -3 23 -4 23 -1 129 4 5 rrcurveto
+          1 2 0 13 13 vvcurveto
+          33 1 1 44 3 vhcurveto
+          34 2 1 0 20 -9 11 -5 13 -5 4 -1 34 -11 33 -51 6 -48 1 -10 3 -16 3 -10 3 -10 5 -27 2 -23 rrcurveto
+          -90 10 23 -18 100 hhcurveto
+          34 4 -1 -7 14 hvcurveto
+          15 -8 14 8 rlineto
+          5 8 9 3 8 hhcurveto
+          18 16 7 9 -1 hvcurveto
+          -1 7 -8 3 -36 8 -51 12 -32 25 -17 41 -49 117 -48 63 -59 25 -30 13 7 7 61 20 61 20 15 7 13 14 6 7 9 9 6 4 rrcurveto
+          15 12 20 43 4 28 3 22 0 1 -9 20 -5 11 -6 16 -2 8 -4 8 -6 10 -6 5 -6 5 -10 9 -6 6 -19 18 -49 24 -40 11 -27 8 -402 5 -9 -7 rrcurveto
+          405 -44 rmoveto
+          32 -17 11 -10 19 -31 5 -10 5 -58 -3 -23 -11 -85 -34 -33 -86 -7 -128 -10 9 -8 0 127 1 183 -4 -5 119 1 rrcurveto
+          39 hlineto
+          26 -14 rlineto
           endchar
         </CharString>
         <CharString name="S">
-          575 139 672 rmoveto
-          -138 -79 3 -206 139 -71 25 -12 32 -11 16 -1 55 -3 113 -43 32 -30 rrcurveto
-          33 -30 -5 -38 -5 -45 -13 -17 -48 -23 rlinecurve
-          -36 -19 -53 15 rlineto
-          -59 18 -47 30 20 vvcurveto
-          7 -6 7 -8 3 vhcurveto
-          -15 6 -20 34 -21 49 -23 55 -40 -3 -11 -60 rrcurveto
-          -4 -27 -3 -128 2 -52 3 -48 30 -2 32 46 28 40 29 6 31 -27 40 -37 6 -3 72 -8 128 -15 102 95 7 140 4 95 -56 71 -105 26 -180 45 -36 13 -24 23 rrcurveto
-          -24 24 7 45 6 35 7 14 23 16 rlinecurve
-          31 24 71 8 27 -14 32 -17 42 -53 28 -59 26 -53 34 -27 19 18 13 13 7 191 -12 31 -10 22 -36 -1 -21 -24 -22 -26 -9 1 -58 30 -67 33 -57 -1 -63 -36 rrcurveto
+          575 183 706 rmoveto
+          -45 -9 -4 -1 -27 -24 rrcurveto
+          -67 -59 -17 -49 15 -87 7 -43 2 -4 15 -26 36 -59 49 -25 120 -20 12 -2 15 -3 4 -1 4 -2 21 -6 22 -6 96 -25 49 -51 -12 -60 -7 -37 -14 -30 -16 -14 rrcurveto
+          -24 -22 -91 -24 -26 8 -6 1 -12 3 -10 1 -27 3 -13 9 -51 42 -26 22 -28 32 -3 11 -1 3 -5 7 -4 5 -7 8 -4 10 -24 55 -13 32 -9 5 -15 -17 -8 -9 rcurveline
+          -75 vlineto
+          -42 2 -45 1 -14 vhcurveto
+          3 -19 0 -9 -3 -10 rrcurveto
+          -9 -34 28 -17 14 31 23 51 41 8 50 -35 18 -13 17 -8 16 -5 12 -5 16 -5 5 -3 30 -15 68 0 30 15 5 3 10 4 8 2 66 19 55 87 1 88 rrcurveto
+          1 40 -13 35 rlineto
+          -28 71 -52 42 -77 14 -14 2 -27 7 -20 5 -20 5 -27 6 -13 3 -103 19 -49 38 -4 61 -5 79 71 58 92 -8 43 -3 17 -8 22 -25 rrcurveto
+          10 -12 14 -16 7 -7 8 -7 11 -15 6 -11 6 -11 8 -12 2 -2 7 -5 10 -23 3 -18 5 -25 21 -27 13 4 11 3 1 4 -1 70 rrcurveto
+          36 0 52 -1 27 vhcurveto
+          55 -1 5 -16 -10 -2 -2 -26 -17 vhcurveto
+          -18 -30 -18 -1 -50 26 -66 33 -42 8 -53 -10 rrcurveto
           endchar
         </CharString>
         <CharString name="T">
-          684 69 696 rmoveto
-          -36 -5 -6 -17 11 -54 5 -28 6 -39 2 -22 8 -91 5 -34 5 -6 16 -15 19 26 12 50 7 31 9 27 5 3 rrcurveto
-          4 3 4 11 11 vvcurveto
-          21 41 46 37 21 vhcurveto
-          24 13 14 -19 rlineto
-          18 -25 0 -401 -18 -8 -9 -3 0 -2 10 0 17 -1 -2 -54 -17 -34 -10 -18 -18 -13 -28 -9 -37 -11 -22 -23 13 -13 6 -6 179 -10 40 3 rrcurveto
-          14 35 2 1 30 hvcurveto
-          55 1 3 21 2 16 -7 9 -22 9 rlinecurve
-          -17 7 -14 9 5 vvcurveto
-          5 -9 4 -12 -14 -5 5 9 3 vhcurveto
-          3 7 -2 10 -5 6 -8 8 -7 369 6 104 rrcurveto
-          12 1 8 5 24 hhcurveto
-          56 39 -57 -102 16 hvcurveto
-          11 -67 34 -39 19 36 6 9 6 45 3 47 2 46 5 48 3 14 9 34 -2 37 -12 13 -9 9 -503 6 -59 -8 rrcurveto
+          684 48 699 rmoveto
+          -18 -8 -2 -29 16 -22 3 -5 4 -14 1 -12 2 -13 5 -28 3 -22 rrcurveto
+          5 -28 2 -27 -34 vvcurveto
+          -43 0 -6 5 -4 vhcurveto
+          11 -7 13 30 7 48 3 21 5 17 14 33 25 62 11 15 29 15 6 3 9 6 4 3 rrcurveto
+          10 9 34 7 12 -5 21 -8 2 -12 -1 -254 0 -5 0 -61 1 -71 2 -140 -2 -16 -17 -25 -9 -12 -30 -14 -27 -4 -35 -5 -20 -15 11 -11 6 -6 33 -4 24 3 rrcurveto
+          1 13 70 1 72 hhcurveto
+          135 9 1 11 16 -14 7 -44 8 hvcurveto
+          -44 8 -6 6 -12 45 rrcurveto
+          -7 25 -2 458 6 37 6 35 17 7 46 -14 rrcurveto
+          54 -17 65 -123 -85 vvcurveto
+          -20 5 -10 8 13 4 8 32 vhcurveto
+          1 66 7 74 7 19 7 21 10 51 -1 8 -1 5 -4 6 -4 4 -11 8 8 0 -337 -2 -108 0 -100 0 -14 1 -14 1 -15 0 -3 -1 rrcurveto
           endchar
         </CharString>
         <CharString name="U">
-          749 514 709 rmoveto
-          -80 -5 -12 -36 69 -33 13 -5 20 -23 11 -20 17 -39 rcurveline
-          -142 vlineto
-          -1 -79 -2 -78 -3 -16 -10 -57 -20 -63 -13 -15 -17 -21 -90 -28 -27 7 rrcurveto
-          12 -47 -61 72 37 hhcurveto
-          6 -3 6 8 -11 hvcurveto
-          -14 10 -4 16 -1 48 0 33 3 28 4 3 4 2 -1 19 -5 19 rrcurveto
-          -5 21 -4 66 61 vvcurveto
-          111 vlineto
-          30 29 rlineto
-          15 17 19 13 7 hhcurveto
-          24 12 26 15 -15 hvcurveto
-          -11 12 -32 2 -121 -2 -82 -2 -71 -6 -5 -5 -16 -15 16 -23 32 -7 44 -9 19 -36 -1 -71 -3 -159 1 -159 4 -32 2 -20 -2 -19 -6 -3 rrcurveto
-          -8 -12 0 -16 13 hhcurveto
-          6 17 -15 -18 16 hvcurveto
-          16 -18 40 -30 33 -17 rrcurveto
-          61 -32 66 4 rlineto
-          49 4 29 8 36 21 58 35 4 3 32 59 rrcurveto
-          28 48 -1 218 0 217 25 21 rlineto
-          11 14 15 8 6 hhcurveto
-          12 24 31 15 16 -86 17 -26 -10 hvcurveto
-          -13 -5 -12 0 -5 3 -5 4 -26 2 -29 -2 rrcurveto
+          749 65 698 rmoveto
+          -35 -3 -8 -14 27 -11 6 -3 15 -4 13 -3 62 -16 3 -12 -2 -230 -1 -207 2 -36 20 -39 5 -10 7 -16 4 -9 rrcurveto
+          14 -33 49 -35 55 -16 49 -15 97 2 26 17 4 3 10 4 9 3 12 4 12 8 19 17 26 24 4 5 6 22 1 7 4 9 4 4 3 4 5 14 2 13 rrcurveto
+          3 13 3 12 1 2 1 1 1 40 1 47 1 48 1 68 1 36 1 45 0 36 -3 31 -6 83 4 7 84 43 29 15 5 7 -9 13 -4 5 -6 0 -117 1 rrcurveto
+          -123 1 -7 -7 rlineto
+          -18 -15 16 -12 73 -28 20 -8 20 -19 4 -13 4 -17 3 -306 -3 -69 -2 -42 -4 -14 -15 -33 -27 -57 -48 -28 -77 -4 rrcurveto
+          -27 -1 -30 14 rlineto
+          -65 32 -10 14 -13 93 -6 37 0 40 2 202 2 128 0 5 6 17 rrcurveto
+          16 7 21 22 9 hhcurveto
+          2 6 3 5 5 hvcurveto
+          4 6 8 3 6 hhcurveto
+          24 16 9 13 -3 hvcurveto
+          -3 13 -7 0 -129 1 -67 1 -60 0 -5 1 rrcurveto
+          -5 -14 -1 -1 -12 hvcurveto
           endchar
         </CharString>
         <CharString name="V">
-          790 584 709 rmoveto
-          -29 -1 -34 -3 -12 -3 -35 -8 6 -33 39 -23 57 -34 1 -16 -47 -142 rrcurveto
-          -131 -44 -32 -69 -20 hhcurveto
-          -13 -57 130 129 -45 hvcurveto
-          -34 97 3 28 46 18 31 12 11 25 -18 13 -23 15 -274 -8 -20 -17 rrcurveto
-          -14 -17 12 -26 26 hhcurveto
-          19 72 -75 -21 -10 4 -12 5 -4 hvcurveto
-          9 -10 51 -124 -12 vvcurveto
-          -3 10 -27 14 -29 vhcurveto
-          14 -30 11 -30 -7 vvcurveto
-          -8 3 -10 5 -5 vhcurveto
-          6 -5 6 -18 3 -18 6 -29 35 -95 28 -55 7 -16 14 -10 16 -1 rrcurveto
-          25 -3 17 37 9 20 13 27 5 12 rlinecurve
-          5 10 2 14 -3 5 -2 5 5 17 11 16 rrcurveto
-          10 16 9 19 6 vvcurveto
-          8 6 20 8 17 vhcurveto
-          7 17 9 31 4 19 3 21 10 19 9 5 8 5 8 16 1 14 9 78 67 137 43 27 47 29 22 28 -14 13 -14 14 -80 10 -75 -4 rrcurveto
+          790 507 697 rmoveto
+          -6 -3 -4 -5 -1 -5 -5 -16 6 -5 38 -20 rrcurveto
+          69 -37 3 -10 -32 -79 -3 -8 -3 -10 -1 -6 -4 -20 -26 -71 -13 -28 -8 -15 -10 -24 -5 -13 -8 -22 -3 -7 -16 -38 -3 -9 -5 -12 -3 -5 -19 -48 -16 11 -35 87 rrcurveto
+          -6 14 -10 24 -6 14 -6 15 -9 20 -5 9 rrcurveto
+          -9 18 -17 47 7 vvcurveto
+          2 -3 7 -3 6 vhcurveto
+          -4 7 -7 18 -5 15 -5 16 -6 17 -3 5 -15 24 -6 50 10 18 8 17 4 3 34 8 28 6 12 7 -4 9 -3 9 -22 1 -143 1 rrcurveto
+          -143 1 -9 -8 rlineto
+          -15 -14 6 -9 25 -4 49 -9 31 -26 16 -47 4 -12 6 -14 3 -5 rrcurveto
+          3 -5 5 -10 2 -6 2 -7 7 -16 6 -13 6 -13 8 -20 3 -12 4 -12 6 -15 4 -6 8 -11 15 -36 7 -25 3 -8 5 -14 5 -11 5 -10 5 -14 1 -5 rrcurveto
+          1 -6 5 -11 5 -9 rrcurveto
+          4 -8 4 -9 -3 vvcurveto
+          -3 4 -10 5 -9 vhcurveto
+          5 -10 7 -18 4 -14 4 -13 7 -18 5 -8 4 -9 8 -20 6 -17 6 -16 8 -24 5 -13 9 -27 7 -8 16 -2 17 -2 8 16 36 113 5 15 6 17 2 5 rrcurveto
+          2 5 5 15 5 13 4 14 7 17 4 8 5 8 6 17 4 13 3 13 7 17 4 8 4 8 5 13 3 9 2 8 6 12 3 7 4 6 6 16 4 12 rrcurveto
+          9 35 1 4 12 29 6 15 11 28 6 19 21 63 27 32 53 29 31 15 3 3 4 8 7 19 -21 4 -89 -1 -37 0 -46 1 -19 1 -27 2 -9 -1 -8 -3 rrcurveto
           endchar
         </CharString>
         <CharString name="W">
-          1060 528 706 rmoveto
-          -65 -4 -59 -6 -6 -4 -24 -15 11 -17 36 -10 rrcurveto
-          37 -9 19 -50 rlineto
-          21 -56 -2 -13 -55 -153 -47 -135 -11 3 -49 162 -11 40 -13 39 -4 5 -4 6 -9 31 -7 35 -14 66 3 7 43 22 rrcurveto
-          11 6 11 14 10 vvcurveto
-          20 vlineto
-          -113 3 rlineto
-          -117 3 -72 -9 -5 -17 -2 -6 21 -20 28 -21 rrcurveto
-          26 -20 22 -23 -9 vvcurveto
-          -8 7 -17 8 -13 vhcurveto
-          9 -13 8 -19 3 -9 1 -11 13 -42 15 -40 rrcurveto
-          14 -41 22 -71 13 -46 12 -47 20 -62 12 -30 rrcurveto
-          11 -29 10 -33 -10 vvcurveto
-          -28 47 -42 16 14 vhcurveto
-          15 11 60 161 44 147 rrcurveto
-          48 15 16 38 4 hhcurveto
-          12 78 -251 -139 31 hvcurveto
-          6 -24 12 -8 24 5 29 5 17 30 17 71 11 47 22 63 19 35 rrcurveto
-          4 10 4 15 8 vvcurveto
-          19 37 112 18 32 vhcurveto
-          7 13 14 43 12 37 15 53 13 23 22 16 rrcurveto
-          12 17 15 10 4 hhcurveto
-          8 36 41 8 4 -6 9 -8 6 hvcurveto
-          -17 15 -225 1 -14 -14 rrcurveto
-          -10 -10 10 -40 12 hhcurveto
-          18 42 -51 -20 1 hvcurveto
-          1 -29 -4 -16 -37 -101 -18 -47 -17 -52 -5 -19 -5 -19 -10 -21 -8 -8 rrcurveto
-          -14 -14 -12 21 rlineto
-          -6 11 -4 17 1 10 1 9 -7 26 -10 21 -9 22 -10 27 -2 11 -2 10 -10 49 -12 48 rrcurveto
-          -22 88 20 16 rlineto
-          11 9 17 12 10 6 15 10 2 5 -9 14 -13 22 9 -1 -143 -6 rrcurveto
+          1060 101 699 rmoveto
+          -1 -2 -9 -1 -10 hhcurveto
+          -21 -22 -8 -8 -4 hvcurveto
+          -3 -8 16 -10 34 -11 37 -11 16 -13 7 -25 2 -7 6 -12 4 -8 15 -23 37 -103 10 -47 2 -9 6 -14 4 -7 4 -8 5 -10 1 -6 rrcurveto
+          2 -6 4 -15 5 -12 10 -27 21 -66 6 -26 3 -10 5 -16 5 -9 5 -10 5 -17 2 -13 2 -13 3 -15 4 -7 7 -13 7 -24 2 -15 6 -35 37 -21 9 27 rrcurveto
+          1 2 4 11 5 10 4 11 6 15 1 9 2 9 4 12 3 7 3 6 5 16 3 13 3 13 8 26 7 19 7 19 7 20 1 7 1 6 3 12 2 7 rrcurveto
+          3 8 4 14 3 11 3 11 6 18 6 13 5 12 6 17 3 8 rrcurveto
+          19 6 23 45 3 hhcurveto
+          5 21 -49 -32 9 hvcurveto
+          23 -81 7 -24 6 -12 3 -6 5 -14 3 -11 2 -11 4 -12 2 -4 2 -4 6 -21 5 -22 6 -21 7 -24 3 -7 rrcurveto
+          3 -8 5 -18 3 -15 9 -38 12 -12 18 9 10 4 16 40 6 29 5 24 2 8 17 42 6 16 6 18 1 7 2 7 2 9 2 3 2 3 5 14 3 15 rrcurveto
+          4 14 7 19 3 8 17 41 13 35 3 15 2 9 6 14 4 9 5 9 5 15 2 9 2 9 6 13 5 7 4 7 5 13 1 7 3 19 24 69 9 15 rrcurveto
+          15 25 42 34 28 9 18 6 2 1 1 8 2 20 -3 1 -74 1 rrcurveto
+          -37 -53 2 1 -29 hvcurveto
+          -56 2 -10 -1 -12 vvcurveto
+          -8 22 -20 23 -13 vhcurveto
+          43 -25 20 -32 -13 -24 -1 -4 -3 -14 -3 -14 -2 -15 -6 -20 -5 -11 -5 -10 -7 -21 -5 -16 -4 -15 -9 -26 -7 -16 rrcurveto
+          -9 -17 -8 -23 -3 -18 -4 -16 -6 -19 -4 -8 -4 -7 -4 -12 -2 -8 rrcurveto
+          -18 -5 -14 -29 -4 hhcurveto
+          -5 -10 20 35 -12 hvcurveto
+          -6 18 -10 28 -6 15 -6 16 -7 21 -3 11 -3 11 -6 18 -4 13 -3 12 -7 24 -4 18 -4 17 -6 20 -3 8 rrcurveto
+          -3 7 -5 16 -3 13 -3 13 -5 21 -4 12 -13 39 14 20 46 10 28 6 8 12 -16 9 -7 4 -237 3 -15 -4 -19 -5 5 -22 22 -4 39 -7 20 -14 9 -26 rrcurveto
+          3 -7 7 -14 6 -9 15 -24 -1 -15 -18 -57 -8 -24 -9 -26 -4 -8 -3 -7 -5 -17 -3 -13 -3 -13 -7 -22 -5 -13 -5 -13 -11 -31 -9 -26 -11 -32 -6 -16 -7 -7 rrcurveto
+          -8 -9 -6 7 -3 4 -6 13 -4 13 rlinecurve
+          -4 13 -10 29 -9 24 -8 24 -12 33 -5 17 -6 18 -6 15 -1 2 -2 2 -3 11 -4 12 -3 12 -6 23 -5 14 -10 35 -15 54 -4 18 -6 29 23 24 39 5 rrcurveto
+          21 2 5 3 10 vvcurveto
+          15 0 0 -122 2 vhcurveto
+          -42 -46 2 1 -14 hvcurveto
+          -14 1 -12 0 -1 -1 rrcurveto
           endchar
         </CharString>
         <CharString name="X">
-          911 156 707 rmoveto
-          -44 -3 -40 -6 -7 -4 -21 -12 19 -23 42 -12 21 -6 33 -19 17 -16 rrcurveto
-          42 -42 100 -133 -14 vvcurveto
-          -6 14 -15 16 -12 vhcurveto
-          29 -23 -14 -28 rlineto
-          -8 -16 -17 -20 -12 -8 -13 -8 -7 -9 3 -2 2 -3 -28 -35 -39 -41 -70 -77 -61 -35 -68 -4 -18 -2 3 -31 20 -17 rrcurveto
-          23 -18 286 1 23 19 22 19 -3 5 -48 31 -48 30 -14 23 19 16 7 5 15 19 10 19 rrcurveto
-          51 29 27 29 22 hhcurveto
-          18 48 -42 -15 -4 13 -19 14 -19 hvcurveto
-          16 -18 15 -23 4 -10 7 -20 -25 -22 -37 -9 -31 -7 -15 -24 17 -17 6 -5 79 -5 113 -2 rrcurveto
-          188 -3 16 14 rlineto
-          8 8 5 12 -1 5 -5 13 -41 22 -34 7 rrcurveto
-          -27 6 -78 65 18 vvcurveto
-          6 -26 32 -32 34 vhcurveto
-          -32 34 -34 44 -10 21 -10 19 -12 19 -4 1 -21 10 21 30 80 81 60 60 46 38 42 19 rrcurveto
-          42 21 18 15 14 vvcurveto
-          26 -22 4 -151 1 vhcurveto
-          -110 1 -27 -3 -12 -13 rrcurveto
-          -16 -15 17 -26 8 -14 12 -9 4 2 rlinecurve
-          13 8 37 -36 -19 vvcurveto
-          -10 -11 -20 -15 -16 vhcurveto
-          -52 -57 -10 -11 -5 vvcurveto
-          -13 -14 5 -10 17 vhcurveto
-          -6 11 -20 23 -20 20 -69 69 -4 30 58 20 40 13 6 23 -33 12 -30 12 -132 5 -96 -6 rrcurveto
+          911 534 700 rmoveto
+          -27 -1 -2 -1 -3 -7 -6 -12 5 -9 18 -9 26 -13 43 -28 9 -11 15 -18 -7 -21 -36 -37 -13 -13 -14 -16 -3 -6 -3 -7 -14 -14 -13 -12 rrcurveto
+          -32 -29 -5 0 -21 23 rrcurveto
+          -20 21 -32 40 3 vvcurveto
+          1 -11 14 -12 15 vhcurveto
+          -28 31 -21 29 8 vvcurveto
+          20 1 39 24 33 hhcurveto
+          23 13 16 8 -15 hvcurveto
+          -13 6 -155 2 -26 -5 -12 -3 -12 -1 -3 1 -6 2 -88 7 -29 -1 -20 0 -14 -7 -2 -11 -1 -10 11 -5 34 -5 27 -5 12 -4 41 -19 4 -2 9 -12 8 -11 rrcurveto
+          18 -26 22 -29 8 -5 3 -3 7 -8 4 -7 4 -8 7 -8 3 -1 3 -2 7 -9 5 -10 6 -9 10 -14 7 -9 19 -20 28 -35 10 -16 5 -8 8 -11 5 -7 rrcurveto
+          18 -24 -2 -10 -33 -37 rrcurveto
+          -18 -16 -14 -15 -1 hhcurveto
+          -1 -3 -3 -5 -3 hvcurveto
+          -52 -32 -137 -131 -22 hhcurveto
+          -2 -11 -5 -6 -11 hvcurveto
+          -11 -6 -17 -5 -8 -1 rrcurveto
+          -17 -3 -19 -14 -10 vvcurveto
+          -14 22 -4 48 3 vhcurveto
+          69 5 132 2 19 -3 21 -3 29 3 8 6 9 7 -6 7 -32 16 -16 8 -15 8 -3 3 -3 2 -9 6 -8 5 -22 12 -13 16 2 13 2 10 24 36 21 24 rrcurveto
+          89 77 15 15 13 hhcurveto
+          10 32 -25 -15 8 hvcurveto
+          2 -5 5 -7 5 -5 rrcurveto
+          4 -5 13 -17 11 -16 12 -15 15 -22 9 -11 21 -27 22 -43 -4 -7 -7 -13 -19 -7 -53 -11 -29 -6 -7 -4 -1 -9 0 -13 10 -2 75 4 38 1 37 2 6 -1 rrcurveto
+          6 36 0 39 hhcurveto
+          39 48 -2 -2 19 hvcurveto
+          32 -3 6 1 9 4 rrcurveto
+          23 12 -12 19 -34 3 -56 6 -48 36 -62 81 -7 9 -10 13 -5 6 -6 7 -7 11 -4 6 -3 6 -7 9 -5 5 -6 6 -9 11 -7 10 -13 20 -11 15 -21 23 rrcurveto
+          -54 63 -3 17 39 37 rrcurveto
+          10 9 4 6 6 vvcurveto
+          5 3 6 5 4 vhcurveto
+          22 18 17 17 6 9 3 5 8 8 7 5 7 5 11 11 7 10 14 20 19 16 21 11 7 4 11 6 5 4 5 3 12 6 9 3 9 3 8 4 1 1 1 2 13 7 15 7 rrcurveto
+          30 13 8 6 8 vvcurveto
+          9 -8 1 -131 1 vhcurveto
+          -70 1 -59 1 -2 1 rrcurveto
+          -1 -15 0 -16 hhcurveto
           endchar
         </CharString>
         <CharString name="Y">
-          812 105 706 rmoveto
-          -83 -5 -12 -25 63 -30 56 -27 19 -23 45 -83 20 -38 26 -44 10 -17 66 -108 37 -104 -16 -30 rrcurveto
-          -12 -7 0 -7 7 hhcurveto
-          5 5 -8 -10 hvcurveto
-          -20 -38 -41 -19 -23 -36 -23 -17 -5 vhcurveto
-          -7 -27 24 -16 25 14 13 7 25 2 20 -3 41 -7 2 0 123 1 96 1 22 10 -12 37 -3 11 -19 14 -18 6 -43 14 -28 38 16 21 8 9 1 11 -8 21 rrcurveto
-          -10 27 22 18 rlineto
-          15 19 1 3 -14 hhcurveto
-          -20 -1 3 24 12 hvcurveto
-          45 89 10 19 11 13 rrcurveto
-          8 8 6 15 8 vvcurveto
-          9 3 9 5 2 vhcurveto
-          4 2 13 20 12 25 rrcurveto
-          45 23 59 73 16 hhcurveto
-          14 1 38 36 15 vvcurveto
-          8 -6 11 -7 6 vhcurveto
-          -16 13 -234 -5 -15 -14 -16 -17 13 -22 45 -27 rrcurveto
-          29 -19 10 -13 -19 vvcurveto
-          -26 -72 -142 -35 -43 vhcurveto
-          -19 -24 -25 24 rlineto
-          -14 14 -12 19 9 vvcurveto
-          10 -4 8 -6 -5 -5 6 8 8 -3 8 -4 2 vhcurveto
-          -4 2 -18 29 -18 35 -41 80 2 30 47 14 41 14 10 27 -33 7 -30 7 -165 4 -64 -3 rrcurveto
+          812 518 698 rmoveto
+          -27 -8 2 -8 36 -22 83 -50 18 -34 -36 -38 -4 -4 -6 -11 -4 -8 -3 -9 -5 -10 -3 -3 -3 -3 -5 -11 -3 -9 -3 -9 -6 -14 -5 -6 rrcurveto
+          -4 -7 -7 -10 -2 -6 -3 -6 -9 -14 -9 -12 -8 -12 -9 -17 -3 -9 -9 -24 -4 -7 -7 -4 -9 -6 -14 1 -3 5 -2 2 -7 13 -8 14 -7 14 -10 16 -5 7 rrcurveto
+          -4 7 -6 12 -3 7 -3 8 -6 11 -5 5 rrcurveto
+          -5 6 -4 6 2 vvcurveto
+          3 -4 6 -4 6 vhcurveto
+          -5 6 -7 13 -3 9 -4 10 -6 10 -3 3 -3 3 -4 9 -3 8 -3 8 -6 12 -5 7 -10 15 -11 32 -2 22 -2 21 15 12 37 6 rrcurveto
+          37 6 12 10 -17 12 rrcurveto
+          4 -7 -10 1 -62 hhcurveto
+          -71 -67 0 1 -68 hvcurveto
+          -33 -2 0 -8 -8 hvcurveto
+          -11 -11 2 -8 17 -5 7 -2 16 -4 13 -4 12 -4 14 -5 4 -2 17 -8 37 -44 15 -30 4 -9 10 -19 8 -14 7 -14 12 -23 7 -15 7 -15 10 -19 6 -8 rrcurveto
+          5 -8 8 -13 3 -7 4 -7 5 -9 2 -2 2 -3 10 -21 10 -22 10 -23 11 -22 3 -5 3 -4 4 -10 3 -8 3 -7 6 -13 5 -7 13 -22 7 -40 -5 -30 rrcurveto
+          -1 -14 -1 -17 1 -8 4 -42 -30 -25 -61 -5 rrcurveto
+          -31 -2 -5 -3 -11 vvcurveto
+          -16 5 -2 50 1 vhcurveto
+          25 1 75 0 66 1 rrcurveto
+          130 4 1 14 10 -13 7 -17 -66 -20 31 102 2 hvcurveto
+          1 82 3 15 35 54 rrcurveto
+          5 8 5 9 1 vvcurveto
+          2 4 9 6 9 vhcurveto
+          6 10 8 18 5 12 6 13 10 21 7 12 7 13 13 26 9 18 38 81 41 50 47 22 34 16 16 21 -16 6 rrcurveto
+          1 -4 -49 2 -57 hhcurveto
+          -56 -53 1 1 -8 hvcurveto
+          -8 1 -13 -1 -7 -2 rrcurveto
           endchar
         </CharString>
         <CharString name="Z">
-          659 123 695 rmoveto
-          -12 -2 -12 -9 -2 -8 -5 -28 11 -217 8 -7 rrcurveto
-          10 -9 37 32 17 vvcurveto
-          7 7 10 8 7 vhcurveto
-          8 7 4 8 -3 3 -3 3 3 7 6 8 rrcurveto
-          7 6 2 6 -3 hhcurveto
-          -4 7 14 16 12 hvcurveto
-          25 36 57 28 69 8 rrcurveto
-          51 7 6 -18 7 -24 -79 -119 -160 -207 rlinecurve
-          -30 -40 -25 -35 -3 vvcurveto
-          -3 -20 -29 -24 -32 vhcurveto
-          -77 -105 7 -28 102 4 rrcurveto
-          35 2 25 -3 -6 vvcurveto
-          -6 7 -4 9 8 5 4 5 -3 vhcurveto
-          -8 12 69 8 26 -9 10 -4 72 -3 75 1 148 1 27 9 -12 44 rrcurveto
-          12 -3 2 8 8 hhcurveto
-          9 -2 6 13 -11 hvcurveto
-          -18 18 4 28 19 -11 rrcurveto
-          5 -4 3 5 8 vvcurveto
-          8 -5 7 -7 -13 -1 63 88 10 vhcurveto
-          1 9 -7 13 -9 6 -22 14 -26 -25 -22 -62 rrcurveto
-          -9 -26 -20 -37 -17 -20 -16 -21 -18 -23 -7 -9 -29 -39 -155 -28 -11 32 -5 14 26 47 50 67 rrcurveto
-          22 28 17 27 4 vvcurveto
-          9 62 85 71 90 vhcurveto
-          21 28 24 33 7 13 6 13 21 30 19 23 35 46 6 27 -20 16 -12 9 -415 4 -55 -9 rrcurveto
+          659 112 700 rmoveto
+          -24 -3 -6 -16 13 -32 rrcurveto
+          8 -21 4 -70 -6 -41 rrcurveto
+          -74 -9 1 -23 14 hhcurveto
+          11 13 22 34 10 hvcurveto
+          35 110 43 44 100 25 51 13 82 -2 8 -14 2 -5 -10 -19 -20 -26 -3 -4 -7 -11 -5 -10 -4 -9 -9 -14 -6 -8 -5 -8 -10 -14 -6 -11 -6 -10 -10 -13 -5 -5 rrcurveto
+          -5 -6 -7 -10 -2 -6 -2 -6 -8 -11 -6 -7 -6 -7 -10 -12 -6 -8 -6 -8 -11 -13 -6 -7 -7 -8 -6 -9 -1 -4 -1 -4 -7 -11 -8 -10 -7 -9 -14 -19 -11 -14 rrcurveto
+          -10 -15 -12 -16 -3 -6 -4 -7 -7 -10 -5 -5 -14 -17 -17 -27 -5 -13 -2 -6 -7 -11 -6 -8 -47 -54 -11 -13 -7 -15 -5 -10 -8 -13 -6 -8 -11 -15 -2 -9 7 -9 rrcurveto
+          5 -6 7 0 204 -2 rrcurveto
+          115 101 -1 7 hhcurveto
+          7 29 1 1 28 hvcurveto
+          76 1 9 6 -14 42 -16 50 0 93 16 78 10 47 -6 11 -22 -22 -9 -9 -5 -7 -3 -16 -3 -11 -9 -21 -7 -14 rrcurveto
+          -7 -15 -5 -13 -2 vvcurveto
+          -3 -4 -8 -4 -8 vhcurveto
+          -4 -8 -4 -11 -2 -5 -1 -5 -7 -10 -6 -7 -7 -6 -11 -12 -7 -8 rrcurveto
+          -42 -48 -69 -22 -101 -1 -57 0 -15 2 -4 9 -2 5 20 41 16 21 5 8 8 10 3 5 3 5 10 15 10 13 10 12 11 16 4 7 3 7 11 15 10 12 rrcurveto
+          26 31 11 17 11 19 4 9 13 19 11 14 10 14 15 21 8 12 8 12 11 17 5 8 36 51 14 18 17 22 10 14 12 16 5 6 15 23 12 15 18 21 45 52 -2 29 -49 -4 rrcurveto
+          -2 -12 -13 0 -5 hhcurveto
+          -4 -69 1 1 -79 hvcurveto
+          -79 1 -96 1 -38 1 rrcurveto
+          -37 -37 0 -7 hhcurveto
           endchar
         </CharString>
         <CharString name="a">
-          504 154 456 rmoveto
-          -16 -6 -18 -10 -4 -7 rrcurveto
-          -7 -4 -9 -5 -7 hhcurveto
-          -16 -1 -31 -64 -33 vvcurveto
-          1 -37 38 -27 40 8 36 7 9 22 -9 54 rrcurveto
-          -6 38 30 13 rlineto
-          17 7 25 2 14 -3 39 -10 31 -79 -23 -32 rrcurveto
-          -16 -11 -49 -19 -28 hhcurveto
-          -26 -80 -38 -29 -34 hvcurveto
-          -59 -50 19 -96 75 -27 49 -18 34 4 65 30 rrcurveto
-          54 26 39 -27 32 -22 14 -4 29 5 rlinecurve
-          12 60 27 74 -57 hhcurveto
-          -41 -3 13 170 117 -6 18 -46 32 hvcurveto
-          -36 25 -107 9 -51 -19 rrcurveto
-          134 -286 rmoveto
-          -4 -87 -75 -52 -50 50 -21 21 1 38 23 29 16 20 63 31 26 1 rrcurveto
-          23 hlineto
-          -2 -51 rlineto
+          504 200 477 rmoveto
+          -46 -2 -16 -4 -14 -13 -5 -5 -9 -6 -5 -3 -5 -3 -13 -11 -10 -10 -23 -24 -13 -44 7 -32 9 -41 37 -20 30 21 28 20 3 17 -18 48 rrcurveto
+          43 -16 33 31 61 hhcurveto
+          24 9 -4 -20 23 hvcurveto
+          23 -21 3 -10 -58 vvcurveto
+          -50 vlineto
+          -8 -6 rlineto
+          -5 -5 -7 -2 -11 hhcurveto
+          -8 -9 -1 -2 -4 hvcurveto
+          -3 -2 -24 -7 -26 -7 -84 -23 -46 -30 -23 -44 -6 -13 -7 -53 2 -19 3 -18 5 -7 30 -27 rrcurveto
+          32 -27 99 2 41 29 rrcurveto
+          7 9 8 5 2 hhcurveto
+          2 7 6 8 6 hvcurveto
+          11 13 7 4 13 -2 2 0 6 -7 5 -9 19 -32 15 -9 41 -3 rrcurveto
+          43 -5 42 35 39 vvcurveto
+          17 -20 1 -13 -15 vhcurveto
+          -15 -18 -26 4 -8 20 -4 8 -1 8 -9 60 -2 16 0 30 2 45 4 121 -1 27 -10 24 -22 50 -53 20 -98 -5 rrcurveto
+          94 -252 rmoveto
+          6 -8 1 -3 -2 -40 rrcurveto
+          -3 -70 -13 -33 -28 -10 -6 -2 -11 -6 -8 -5 -29 -20 -61 13 -15 30 -14 29 14 56 27 23 27 22 7 4 16 4 9 3 10 4 2 2 17 15 45 4 9 -12 rrcurveto
+          endchar
+        </CharString>
+        <CharString name="a.sc">
+          548 245 457 rmoveto
+          -18 -27 -12 -32 -18 vvcurveto
+          -10 -2 -6 -5 -10 vhcurveto
+          -3 -6 -3 -8 -3 vvcurveto
+          -2 -2 -6 -1 -5 vhcurveto
+          -2 -4 -2 -9 -1 -6 -1 -5 -5 -16 -6 -14 rrcurveto
+          -5 -13 -4 -13 -2 vvcurveto
+          -1 -10 -21 -11 -23 vhcurveto
+          -11 -23 -11 -23 -1 -6 -2 -6 -4 -10 -4 -7 rrcurveto
+          -4 -6 -3 -6 -1 vvcurveto
+          -11 -36 -39 -15 -7 vhcurveto
+          -21 -46 3 -28 48 hhcurveto
+          92 2 26 1 10 3 20 5 2 10 -15 12 -28 23 -2 1 -6 15 rrcurveto
+          -4 9 -3 10 3 vvcurveto
+          9 7 23 5 5 vhcurveto
+          13 14 33 9 65 4 rrcurveto
+          15 2 10 -10 rlineto
+          8 -8 4 -7 11 -23 21 -44 -2 -14 -26 -16 -41 -25 3 -7 53 -3 19 -1 20 -3 5 -1 rrcurveto
+          -1 5 8 0 4 hhcurveto
+          1 4 18 1 19 hhcurveto
+          67 1 31 14 -26 17 -4 2 -7 3 -4 1 -21 4 -33 36 -6 26 -2 5 -4 9 -4 7 rrcurveto
+          -12 20 -28 58 -3 12 -3 7 -7 21 -8 18 -7 19 -8 22 -3 8 -3 8 -5 14 -4 7 -7 15 -6 15 -11 42 -9 31 -5 9 -14 14 -18 16 -3 0 -17 -26 rrcurveto
+          8 -168 rmoveto
+          4 -3 6 -9 5 -6 4 -6 6 -8 4 -4 9 -11 3 -21 -6 -23 -2 -10 -17 -9 -12 1 -39 5 -17 14 4 24 9 59 20 28 19 -21 rrcurveto
+          endchar
+        </CharString>
+        <CharString name="ampersand">
+          789 348 701 rmoveto
+          -23 -5 -54 -45 -4 -17 -1 -5 -3 -8 -3 -5 -14 -22 -15 -66 5 -15 rrcurveto
+          2 -6 1 -17 -14 vvcurveto
+          -18 2 -16 4 -15 vhcurveto
+          9 -33 -14 -20 -38 -8 -9 -2 -11 -4 -5 -4 -118 -82 -42 -80 30 -88 rrcurveto
+          -17 7 36 -49 7 hhcurveto
+          2 8 -7 -8 10 hvcurveto
+          31 -29 54 -11 47 12 47 12 39 16 16 15 55 51 6 2 43 -36 rrcurveto
+          -41 49 42 -18 48 hhcurveto
+          58 56 35 48 17 hvcurveto
+          12 33 -14 14 -19 -25 rrcurveto
+          -26 -35 -43 -10 -37 19 -42 21 -13 8 -20 18 -42 37 -8 38 27 29 4 4 7 11 5 10 11 24 36 41 19 9 22 11 48 0 23 -12 rrcurveto
+          43 -22 33 22 51 vvcurveto
+          24 0 0 -13 15 vhcurveto
+          -13 16 -4 2 -30 7 -23 5 -9 -2 -37 -19 -44 -23 -35 -39 -50 -83 rrcurveto
+          -24 -14 -19 -22 -6 hhcurveto
+          -7 -17 22 22 -11 hvcurveto
+          -5 11 -10 17 -7 8 -14 18 -1 2 -8 30 -13 48 2 4 66 30 23 10 31 31 17 31 13 23 rcurveline
+          32 vlineto
+          30 -1 2 -9 19 vhcurveto
+          -32 61 -62 31 -61 -15 rrcurveto
+          59 -33 rmoveto
+          34 -13 6 -6 8 -32 rrcurveto
+          7 -26 -7 -23 rlineto
+          -4 -12 -3 -15 -5 vvcurveto
+          -22 -28 -35 -36 -22 vhcurveto
+          -22 -14 -5 -1 -9 6 rrcurveto
+          -21 15 -19 59 48 vvcurveto
+          52 23 42 34 10 vhcurveto
+          15 4 1 0 26 -10 rrcurveto
+          -139 -320 rmoveto
+          8 -5 26 -43 -10 vvcurveto
+          -2 3 -8 5 -7 vhcurveto
+          5 -7 5 -12 2 -6 6 -15 17 -32 12 -18 rrcurveto
+          12 -17 16 -33 -8 vvcurveto
+          -23 -47 -37 -36 -5 vhcurveto
+          -64 -9 -59 30 -19 51 -30 80 0 -3 14 40 17 50 25 30 36 16 25 11 8 0 13 -8 rrcurveto
           endchar
         </CharString>
         <CharString name="b">
-          536 137 704 rmoveto
-          -16 -13 -30 -18 -21 -11 -49 -24 -6 -17 35 -14 16 -5 16 -10 3 -6 12 -19 -3 -35 -12 -4 rrcurveto
-          -3 -8 2 -3 10 hhcurveto
-          17 -1 2 -85 rlineto
-          2 -104 -1 -67 -6 -134 -3 -55 0 -52 3 -7 9 -21 30 8 20 27 rrcurveto
-          20 26 42 -20 rlineto
-          77 -38 42 3 77 48 75 46 39 136 -37 85 -51 119 -102 48 -93 -53 -20 -12 -21 -5 -4 3 -4 4 -2 65 2 75 3 167 -8 21 -57 -45 rrcurveto
-          206 -320 rmoveto
-          26 -17 8 -12 9 -47 14 -67 0 -26 -16 -69 -9 -44 -8 -13 -23 -11 -36 -18 -21 -1 -32 15 -27 12 -4 7 -20 76 -28 106 50 126 71 3 rrcurveto
-          7 21 -9 -11 18 hvcurveto
+          536 167 715 rmoveto
+          -3 -1 -11 -10 -12 -12 rrcurveto
+          -21 -22 -38 -12 rlineto
+          -46 -14 -7 -3 -1 -8 -1 -8 6 -4 20 -3 44 -6 16 -31 -1 -83 rrcurveto
+          -13 0 -118 1 -130 vhcurveto
+          -246 2 0 0 12 hhcurveto
+          6 2 2 35 24 hvcurveto
+          9 12 9 11 3 2 8 4 20 -11 18 -18 20 -21 6 -3 39 -7 36 -6 6 0 34 12 53 19 43 42 23 56 rrcurveto
+          19 43 1 4 2 33 1 43 -4 32 -14 28 rrcurveto
+          -5 12 -5 12 2 vvcurveto
+          9 -22 28 -24 24 vhcurveto
+          -34 33 -38 17 -37 -2 -51 -3 -40 -21 -28 -39 -8 -11 -5 -2 -6 7 -5 6 0 4 3 101 5 224 0 1 -6 6 -6 6 -4 1 -8 -3 rrcurveto
+          164 -315 rmoveto
+          31 -9 22 -18 8 -23 3 -8 5 -13 4 -9 22 -49 -3 -152 -25 -47 -12 -24 -49 -28 -25 3 rrcurveto
+          -32 4 -27 8 -8 7 -4 3 -8 6 -5 3 -6 3 -5 5 -2 7 -2 6 -3 6 -3 3 -17 14 -10 111 11 65 6 37 23 55 11 4 3 1 7 5 6 5 11 10 33 16 10 1 rrcurveto
+          3 14 -4 -4 13 hvcurveto
+          endchar
+        </CharString>
+        <CharString name="b.sc">
+          489 46 466 rmoveto
+          -19 -8 0 -8 22 -8 6 -3 8 -4 4 -4 5 -3 8 -5 6 -3 12 -7 6 -8 4 -16 1 -6 3 -11 2 -7 2 -7 3 -12 0 -6 rrcurveto
+          1 -7 1 -12 2 -7 1 -12 0 -5 -3 -13 -2 -11 -1 -13 0 -16 1 -42 -5 -74 -3 -11 -3 -7 0 -7 0 -5 3 -16 -17 -27 -17 -7 -5 -2 -7 -4 -4 -3 rrcurveto
+          -4 -2 -7 -3 -4 -1 -18 -6 -5 -12 11 -7 9 -7 3 0 18 3 18 4 14 -1 35 -5 10 -1 10 -1 2 0 36 7 1 0 26 -2 22 -2 6 0 11 3 rrcurveto
+          10 3 5 0 10 -2 20 -4 36 5 18 8 9 4 9 4 3 1 39 9 34 33 9 37 5 22 0 2 -5 19 -10 31 -19 25 -27 18 -16 11 -6 15 6 11 rrcurveto
+          3 5 15 18 13 13 10 12 4 5 2 12 1 4 3 8 3 5 15 27 -10 32 -32 25 -33 26 -22 9 -42 3 -14 1 -22 2 -15 1 -14 2 -35 1 -28 0 -28 1 -40 0 -22 1 rrcurveto
+          -37 -1 0 -5 -13 hvcurveto
+          245 -25 rmoveto
+          28 -11 2 -2 12 -18 rrcurveto
+          18 -28 5 -46 -12 -31 -7 -17 -25 -20 -23 -6 -36 -9 -30 4 -13 14 -10 11 -1 6 0 32 -1 76 1 3 2 11 5 16 20 16 19 4 19 4 5 0 22 -9 rrcurveto
+          -2 -216 rmoveto
+          43 -17 9 -7 12 -24 6 -13 1 -3 -1 -11 -1 -6 1 -10 1 -6 rrcurveto
+          2 -10 0 -1 -6 -10 -4 -7 -3 -9 -2 -5 -4 -13 -20 -21 -18 -8 -13 -6 -1 0 -24 1 -45 1 -11 11 -10 52 -1 10 -1 30 2 51 rrcurveto
+          18 15 16 19 vhcurveto
+          5 1 7 0 3 1 13 3 8 -1 18 -7 rrcurveto
           endchar
         </CharString>
         <CharString name="c">
-          453 173 469 rmoveto
-          -49 -16 -62 -70 -20 -62 -29 -87 18 -107 50 -45 11 -10 7 -13 -3 -3 rrcurveto
-          -5 -3 7 -4 10 hhcurveto
-          11 13 -6 -6 4 hvcurveto
-          4 -7 12 -8 11 -1 67 -12 44 -1 35 11 rrcurveto
-          47 15 67 65 29 vvcurveto
-          29 -27 6 -26 -25 vhcurveto
-          -28 -27 -83 -11 -41 17 -32 13 -53 69 10 16 4 5 -3 13 -6 10 -18 27 22 96 29 32 rrcurveto
-          25 26 40 -7 rlineto
-          44 -8 16 -21 -54 vvcurveto
-          -54 59 -24 35 39 vhcurveto
-          21 24 -1 45 -23 38 -35 60 -101 32 -80 -23 rrcurveto
+          453 193 474 rmoveto
+          -14 -3 -13 -4 -3 -3 -3 -2 -8 -6 -9 -4 -22 -13 -23 -22 -20 -28 -17 -24 -5 -10 -18 -54 -15 -44 2 -78 19 -38 rrcurveto
+          4 -7 5 -15 4 -10 7 -20 44 -51 17 -7 4 -3 11 -6 8 -4 43 -28 74 -7 48 18 44 17 34 25 10 21 4 7 6 11 5 6 20 24 -16 9 -24 -22 rrcurveto
+          -18 -17 -66 -29 -28 -4 -59 -7 -86 66 -11 60 -2 10 -5 17 -4 11 -12 27 -1 16 4 36 6 46 13 41 14 16 6 8 8 11 4 5 5 8 6 4 9 2 rrcurveto
+          7 2 18 6 14 4 24 8 3 0 7 -5 5 -3 9 -4 6 -3 23 -10 3 -4 8 -15 rrcurveto
+          7 -15 1 -6 -35 vvcurveto
+          -57 11 -21 30 14 28 21 13 5 vhcurveto
+          6 16 -6 50 -10 12 -4 6 -7 10 -3 7 -4 7 -11 12 -13 10 -54 43 -39 10 -64 -11 rrcurveto
+          endchar
+        </CharString>
+        <CharString name="c.sc">
+          459 355 464 rmoveto
+          -25 -23 -3 0 -39 14 -24 9 -22 6 -27 4 -12 1 -30 -7 -12 -8 -7 -4 -8 -4 -5 -2 rrcurveto
+          -31 -11 -60 -73 -5 -34 -1 -5 -3 -8 -3 -6 rrcurveto
+          -3 -7 -2 -7 -9 vvcurveto
+          -6 -1 -14 -2 -10 vhcurveto
+          -2 -12 -1 -7 2 -6 rrcurveto
+          1 -3 1 -11 -9 vvcurveto
+          -10 1 -10 3 -7 vhcurveto
+          2 -7 3 -10 1 -7 4 -22 12 -27 10 -9 9 -8 9 -11 16 -23 17 -23 22 -16 28 -10 47 -17 31 -6 17 4 6 2 12 2 9 0 rrcurveto
+          9 1 9 2 2 1 3 2 6 2 6 1 rrcurveto
+          5 7 2 1 3 hvcurveto
+          3 6 2 2 5 hvcurveto
+          20 5 43 33 9 18 7 13 0 4 -6 5 -7 4 -5 -2 -21 -10 -19 -9 -24 -8 -23 -4 -10 -2 -13 -3 -6 -1 -10 -2 -2 1 -9 4 rrcurveto
+          -5 3 -9 3 -6 0 -6 1 -13 4 -11 6 -11 5 -15 7 -9 3 -15 6 0 0 -3 10 -2 7 -3 7 -5 4 -12 11 -14 22 -7 15 -3 8 -3 9 -2 3 -8 16 -3 19 3 18 rrcurveto
+          1 10 2 25 21 vvcurveto
+          38 vlineto
+          11 27 rlineto
+          28 75 23 11 79 -19 27 -7 20 -15 13 -25 rrcurveto
+          5 -11 10 -15 9 -10 3 -4 4 -8 2 -5 3 -11 18 -28 7 -5 10 -6 12 4 7 13 5 9 1 70 -4 16 -2 8 0 8 1 9 1 10 -1 4 -3 6 -3 4 -2 7 -1 4 rrcurveto
+          12 -2 -11 10 -11 hhcurveto
+          -7 -3 -2 -12 -13 hvcurveto
           endchar
         </CharString>
         <CharString name="colon">
-          216 67 435 rmoveto
-          -27 -15 -8 -13 -31 vvcurveto
-          -89 121 -19 28 84 vhcurveto
-          22 69 -70 51 -66 -37 rrcurveto
-          -19 -320 rmoveto
-          -58 -64 79 -92 76 42 51 29 7 78 -47 20 -43 20 -38 -5 -27 -28 rrcurveto
+          216 70 456 rmoveto
+          -20 -11 -4 -3 -9 -21 -9 -20 0 -6 11 -25 5 -9 27 -27 11 -5 13 -5 34 4 20 9 21 11 22 43 -5 23 -3 15 -20 26 -10 3 -31 9 -31 -1 -22 -10 rrcurveto
+          22 -320 rmoveto
+          -21 -4 -7 -3 -16 -17 -16 -17 -1 -2 -3 -16 rrcurveto
+          -30 -4 30 -47 22 hhcurveto
+          3 11 -2 -2 8 hvcurveto
+          18 -5 4 1 19 9 32 15 9 17 2 41 rrcurveto
+          1 25 -7 11 -16 22 -32 10 -36 -6 rlinecurve
           endchar
         </CharString>
         <CharString name="comma">
-          210 67 145 rmoveto
-          -46 -15 -5 -50 38 -70 21 -39 3 -12 -10 -6 rrcurveto
-          -10 -6 0 -4 8 -6 8 -5 -4 -15 -18 -30 -30 -52 -2 -29 27 -9 23 -7 44 28 9 29 3 11 12 18 10 12 38 41 9 132 -32 43 -16 22 -60 25 -20 -6 rrcurveto
+          210 67 113 rmoveto
+          -19 -5 -20 -20 -15 vvcurveto
+          -13 20 -31 19 -18 vhcurveto
+          28 -25 8 -16 -1 -27 0 -28 -6 -22 -8 -10 -4 -4 -4 -6 -1 -4 -1 -3 -12 -12 -13 -12 rrcurveto
+          -27 -31 0 -16 31 hhcurveto
+          12 4 2 12 14 hvcurveto
+          26 23 25 24 3 vvcurveto
+          2 6 11 7 12 vhcurveto
+          35 56 11 85 -23 36 -26 42 -35 16 -42 -10 rrcurveto
           endchar
         </CharString>
         <CharString name="d">
-          546 364 720 rmoveto
-          -18 -13 -36 -15 -28 -7 rrcurveto
-          -27 -6 -28 -7 -7 -2 -31 -9 25 -29 43 -8 67 -13 11 -15 0 -73 -1 -84 -8 -10 -39 33 -20 17 -20 7 -12 -1 -12 -3 -26 -4 -21 -4 -74 -12 -71 -112 -3 -108 -1 -54 4 -19 23 -43 rrcurveto
-          -75 39 47 -32 69 hhcurveto
-          33 31 6 10 15 hvcurveto
-          24 16 34 -17 rlineto
-          46 -23 108 6 15 28 8 15 -5 8 -33 20 rrcurveto
-          -38 24 -7 77 rlineto
-          -3 43 -2 123 1 109 3 269 0 -1 -23 6 -11 3 -22 -8 -19 -13 rrcurveto
-          -89 -316 rmoveto
-          34 -23 15 -40 7 -76 rrcurveto
-          -107 11 -34 -65 -70 hhcurveto
-          -47 -32 33 58 -11 hvcurveto
-          -30 156 71 124 86 -60 rrcurveto
+          546 393 716 rmoveto
+          -10 -2 -8 -8 -13 -18 -13 -20 -54 -15 -36 6 rrcurveto
+          -23 3 -12 -10 rlineto
+          -27 -34 14 -13 65 hhcurveto
+          40 hlineto
+          16 -15 15 -15 3 -55 rlineto
+          3 -64 0 -49 -3 -19 -3 -22 -6 1 -25 25 -25 26 -24 11 -36 5 -39 5 -6 -1 -34 -17 -47 -24 -29 -34 -27 -67 -18 -43 -1 -89 18 -34 2 -5 5 -12 3 -8 rrcurveto
+          11 -32 38 -43 25 -10 9 -3 10 -6 4 -4 rrcurveto
+          -8 10 39 -15 13 hhcurveto
+          34 59 30 25 16 hvcurveto
+          14 22 10 -6 5 -34 5 -29 -6 2 87 1 83 1 4 1 -4 16 -2 6 -6 5 -28 13 -28 14 -7 4 -3 7 -15 41 -4 39 4 59 rrcurveto
+          4 54 0 2 -5 27 -3 18 0 14 3 40 3 39 0 16 -3 18 -3 16 0 11 2 14 2 11 1 34 -1 45 -1 50 0 29 3 16 6 40 -13 20 -30 -6 rrcurveto
+          -123 -321 rmoveto
+          35 -15 21 -33 13 -61 7 -33 0 -93 -8 -27 -21 -76 -53 -34 -65 23 -31 10 -32 39 -4 31 -1 9 -4 12 -2 5 -6 15 0 83 6 21 rrcurveto
+          3 8 2 11 5 vvcurveto
+          71 79 56 61 -27 vhcurveto
+          endchar
+        </CharString>
+        <CharString name="d.sc">
+          560 146 470 rmoveto
+          -21 -1 -27 -2 -13 -1 rrcurveto
+          -1 -12 -17 -1 -8 hhcurveto
+          -13 -7 -3 -5 -6 11 -8 23 -8 hvcurveto
+          27 -10 14 -11 7 -15 3 -6 3 -68 -2 -30 -1 -6 1 -13 2 -10 2 -13 0 -11 -1 -8 rrcurveto
+          -2 -17 0 -22 1 -44 2 -56 -2 -11 -19 -23 -9 -11 -5 -3 -20 -10 -33 -16 -2 -9 31 -3 9 0 13 -2 9 -1 17 -2 54 -4 7 1 2 0 15 2 16 1 rrcurveto
+          15 1 20 3 8 2 13 3 9 1 32 -1 35 0 3 0 19 6 35 10 17 7 17 13 10 7 11 7 3 2 rrcurveto
+          8 4 10 11 5 vvcurveto
+          2 4 7 6 6 vhcurveto
+          5 6 7 8 1 3 2 4 4 5 3 4 3 4 4 9 2 6 rrcurveto
+          2 7 3 8 2 4 15 29 6 30 -5 16 rrcurveto
+          -2 5 -2 9 6 vvcurveto
+          12 -13 43 -12 24 vhcurveto
+          -4 10 -5 11 -2 6 -3 7 -7 9 -17 17 -27 27 -12 8 -26 8 -10 3 -11 4 -3 1 -12 7 -21 6 -16 3 -19 3 -100 1 -60 -2 rrcurveto
+          165 -37 rmoveto
+          36 -9 7 -3 12 -12 rrcurveto
+          17 -17 25 -38 -11 vvcurveto
+          -2 1 -6 1 -5 vhcurveto
+          2 -4 3 -11 1 -8 1 -9 2 -10 0 -3 1 -4 -1 -12 -2 -12 rrcurveto
+          -2 -12 -1 -21 -22 vvcurveto
+          -37 -3 -23 -7 -12 vhcurveto
+          -2 -3 -4 -9 -4 -9 -20 -41 -24 -19 -44 -9 -51 -10 -34 16 -10 40 -2 11 -3 34 1 14 rrcurveto
+          5 0 10 8 7 0 24 21 vvcurveto
+          36 0 4 -4 6 vhcurveto
+          -8 13 -1 12 4 10 4 8 0 7 1 31 rrcurveto
+          37 vlineto
+          7 15 rlineto
+          9 19 13 13 12 3 5 0 8 2 7 2 16 3 -1 1 32 -9 rrcurveto
           endchar
         </CharString>
         <CharString name="e">
-          461 187 459 rmoveto
-          -93 -50 -47 -61 -17 -89 -11 -58 34 -100 47 -50 83 -86 151 7 69 93 rrcurveto
-          41 30 9 36 -19 hhcurveto
-          -6 -30 -14 -17 -31 hvcurveto
-          -92 -52 -78 23 -37 92 -13 28 -1 12 10 7 7 4 61 3 69 -1 71 -1 60 4 8 6 18 15 -3 46 -23 29 rrcurveto
-          -11 14 -10 15 5 vvcurveto
-          5 -13 18 -16 17 vhcurveto
-          -45 50 -92 32 -39 -23 rrcurveto
-          100 -68 rmoveto
-          32 -28 9 -53 -23 -19 -22 -18 -120 3 -12 18 -28 43 58 68 68 7 rrcurveto
-          7 17 -9 -12 14 hvcurveto
+          461 178 473 rmoveto
+          -51 -22 -58 -60 -17 -49 -4 -12 -7 -17 -5 -9 rrcurveto
+          -7 -15 -1 -5 -37 vvcurveto
+          -88 20 -48 61 -62 vhcurveto
+          34 -34 -1 0 50 -14 63 -18 47 6 54 37 rrcurveto
+          19 13 30 32 8 vvcurveto
+          3 7 10 7 11 vhcurveto
+          16 20 1 4 -7 8 rrcurveto
+          -8 8 -8 -4 -8 -16 -7 -14 -24 -20 -25 -13 -39 -20 -77 -3 -26 18 -7 4 -12 8 -8 4 -29 17 -19 33 -13 56 -13 58 1 0 130 -2 52 -1 59 -2 20 -1 rrcurveto
+          37 -2 14 3 4 9 2 7 -13 44 -6 7 -2 3 -5 8 -3 9 -7 19 -30 51 -11 10 -21 21 -10 9 -11 8 -7 4 -7 5 -1 2 -8 14 -80 8 -25 -11 rrcurveto
+          101 -39 rmoveto
+          29 -16 12 -16 10 -41 10 -40 -6 -17 -29 -19 -12 -8 -144 -2 -14 7 -17 10 -5 21 10 27 3 9 4 13 1 8 5 29 35 31 43 13 26 7 10 -1 29 -15 rrcurveto
+          endchar
+        </CharString>
+        <CharString name="e.sc">
+          529 354 470 rmoveto
+          -1 -69 -2 -85 hhcurveto
+          -85 -1 -71 -1 -2 -1 -12 -8 19 -13 27 -5 19 -2 23 -12 4 -8 11 -24 4 -74 -2 -147 rrcurveto
+          -2 -87 -11 -22 rlineto
+          -15 -27 -9 -7 -35 -5 -30 -4 -6 -2 3 -7 2 -7 24 -6 17 3 rrcurveto
+          1 9 76 0 84 hhcurveto
+          174 69 0 3 8 hvcurveto
+          10 2 1 12 -5 22 rrcurveto
+          -5 22 -3 67 4 28 rrcurveto
+          20 3 -3 14 -8 hhcurveto
+          -6 -8 -19 -14 -18 -24 -50 -18 -18 hvcurveto
+          -39 -41 -35 -12 -68 2 -73 3 1 -1 -5 97 -6 105 5 10 53 -7 39 -5 20 -19 21 -55 13 -36 7 18 -3 61 -3 49 0 12 1 18 rrcurveto
+          21 2 -5 59 -3 hhcurveto
+          -2 -2 -5 -6 -3 hvcurveto
+          -11 -37 -23 -35 -19 -10 -14 -7 -45 1 -12 8 rrcurveto
+          -10 6 -2 62 -4 102 6 10 80 4 rlinecurve
+          65 3 27 -10 38 -41 21 -24 19 -37 9 -35 3 -12 10 1 -1 12 -1 24 7 93 4 11 12 33 -10 7 -63 -2 -26 0 -26 1 -9 1 -7 1 -8 0 -1 -1 rrcurveto
           endchar
         </CharString>
         <CharString name="eight">
-          515 190 666 rmoveto
-          -46 -7 -68 -61 -9 -41 -3 -16 -7 -16 -4 -2 rrcurveto
-          -6 -10 20 -99 11 hhcurveto
-          4 4 -6 -8 -8 14 -21 17 -17 hvcurveto
-          31 -32 -44 -37 rlineto
-          -55 -47 -17 -38 6 -58 7 -57 24 -31 68 -37 155 -83 188 94 6 165 rrcurveto
-          22 1 -3 20 -4 hhcurveto
-          -4 -6 11 14 -4 hvcurveto
-          -3 13 -22 30 -24 21 -50 46 -3 13 30 27 43 37 27 56 -6 34 -16 85 -131 62 -117 -22 rrcurveto
-          100 -50 rmoveto
-          -5 7 -5 8 16 21 -34 -10 -9 vhcurveto
-          -3 -3 2 -3 5 hhcurveto
-          16 8 -35 -21 -10 hvcurveto
-          -5 -10 -12 -25 -9 -20 -21 -44 -13 -1 -69 33 -61 29 -14 23 9 57 rrcurveto
-          6 42 42 21 rlineto
-          44 22 42 6 -17 vvcurveto
-          -13 -329 rmoveto
-          78 -35 39 -77 -28 -68 -37 -88 -156 2 -36 90 -27 67 8 43 48 51 29 30 36 5 46 -20 rrcurveto
+          515 244 702 rmoveto
+          -62 -4 -16 -7 -50 -44 -35 -32 -22 -52 -1 -52 rrcurveto
+          0 -53 40 -64 53 -32 17 -10 -5 -17 -25 -11 rrcurveto
+          -18 -8 -75 -74 -10 vvcurveto
+          -2 -2 -11 -4 -10 vhcurveto
+          -7 -20 -1 -36 5 -24 7 -31 61 -67 28 -8 8 -2 11 -5 5 -3 28 -21 106 -7 41 16 20 8 33 18 9 9 4 3 11 8 8 5 rrcurveto
+          18 11 13 15 9 21 4 9 6 11 4 6 15 25 1 88 -14 20 -4 5 -6 13 -3 10 -9 24 -53 55 -27 13 -23 11 -3 16 19 15 47 35 39 56 3 38 7 70 -103 89 -84 -4 rrcurveto
+          -7 -13 -1 -1 -8 hvcurveto
+          53 -41 rmoveto
+          29 -11 24 -18 15 -25 24 -37 -10 -77 -33 -41 -4 -5 -5 -8 -3 -4 -3 -5 -10 -8 -9 -4 rrcurveto
+          -18 -9 -16 6 rlineto
+          -21 8 -61 32 -24 17 -33 23 -15 41 13 34 3 7 5 15 5 11 11 30 8 9 27 11 47 18 21 2 33 -12 rrcurveto
+          -27 -348 rmoveto
+          17 -9 20 -8 6 -3 7 -2 6 -3 3 -3 2 -3 7 -5 6 -3 27 -14 28 -38 8 -34 8 -33 -26 -67 -29 -22 rrcurveto
+          -22 -28 -43 -13 -39 hhcurveto
+          -41 -57 31 34 -23 hvcurveto
+          -23 35 -8 63 15 29 20 39 20 30 17 14 34 31 15 1 51 -25 rrcurveto
           endchar
         </CharString>
         <CharString name="f">
-          429 259 698 rmoveto
-          -95 -23 -37 -44 -12 -107 -8 -84 0 1 -43 -14 -46 -16 -3 -46 45 8 4 1 13 -4 10 -6 rrcurveto
-          20 -11 -2 -138 -3 -138 -21 -16 -12 -10 -17 -12 -10 -7 rlinecurve
-          -21 -34 39 -11 111 hhcurveto
-          119 16 9 39 -47 hvcurveto
-          -42 36 -9 30 107 vvcurveto
-          109 10 34 32 65 11 61 7 -64 vhcurveto
-          -38 5 -7 34 rlineto
-          -10 48 18 102 20 16 9 7 17 4 11 -1 16 -3 3 -8 1 -39 rrcurveto
-          -56 2 15 -20 37 hhcurveto
-          32 26 38 45 53 -83 55 -59 -14 hvcurveto
+          429 237 712 rmoveto
+          -66 -19 -38 -64 -11 -113 rrcurveto
+          -89 -8 1 3 -37 hhcurveto
+          -39 -11 -5 -17 hvcurveto
+          -18 11 -6 35 29 2 0 -7 7 vhcurveto
+          9 -9 -1 3 -52 vvcurveto
+          -1 -22 0 -55 -1 -45 0 -107 -2 -12 -19 -22 -10 -12 -8 -6 -9 -4 -29 -10 -4 -4 7 -10 4 -6 5 0 75 0 43 -1 51 -1 18 -1 32 -2 1 0 4 7 rrcurveto
+          10 15 -6 9 -28 9 -45 14 -9 20 0 78 1 105 -1 59 -2 12 -7 38 10 11 45 3 45 2 13 10 -9 24 -5 12 -3 0 -41 2 -45 1 -3 2 1 36 rrcurveto
+          4 158 6 30 36 17 19 9 7 1 18 -7 27 -9 7 -19 -12 -31 -26 -63 50 -45 46 44 38 36 -17 81 -50 25 -8 4 -12 7 -6 3 -16 9 -45 2 -27 -8 rrcurveto
+          endchar
+        </CharString>
+        <CharString name="f.sc">
+          513 62 468 rmoveto
+          -40 -10 -4 -9 29 -11 46 -16 13 -20 2 -58 2 -52 4 -59 2 -5 rrcurveto
+          4 -6 -2 -38 -5 -26 -1 -9 -2 -20 -1 -15 -2 -26 0 -3 -6 -7 rrcurveto
+          -3 -4 -2 -4 -1 vvcurveto
+          -5 -23 -20 -15 -7 vhcurveto
+          -19 -11 -5 -4 -8 vvcurveto
+          -7 13 -7 14 20 96 2 2 20 vhcurveto
+          30 1 25 0 12 -2 11 -2 16 5 3 7 5 9 -14 12 -21 4 -14 3 -21 9 -8 8 -2 2 -6 10 -6 12 rrcurveto
+          -10 21 2 29 rlineto
+          1 15 0 20 1 8 -1 18 8 19 8 5 8 4 28 -5 21 -10 rrcurveto
+          19 -10 23 -26 -13 vvcurveto
+          -5 15 -26 4 -3 vhcurveto
+          4 -2 0 0 8 7 rrcurveto
+          7 5 0 2 1 13 2 32 -1 36 -2 40 rrcurveto
+          -2 23 -1 30 13 vvcurveto
+          24 -1 -3 9 -8 hhcurveto
+          -6 -11 -12 -14 -6 hvcurveto
+          -2 -8 -8 -12 -6 -9 -6 -9 -6 -10 -2 -3 rrcurveto
+          -11 -4 -29 -17 -13 hhcurveto
+          -6 -16 6 3 -5 hvcurveto
+          -1 1 -4 7 -4 6 -6 12 0 1 0 33 1 75 7 22 30 15 23 12 49 -1 25 -12 4 -2 8 -3 5 0 rrcurveto
+          19 -3 6 -5 16 -24 3 -4 7 -10 6 -8 11 -16 5 -13 9 -30 9 -32 21 -8 2 27 1 5 1 10 2 6 3 11 2 12 5 51 1 12 2 15 2 7 rrcurveto
+          7 28 -5 9 -23 4 -16 3 -42 -2 -21 -3 -11 -2 -6 0 -10 2 -9 1 -10 1 -8 -1 -35 -3 -13 0 -29 2 -30 2 -3 0 -16 -4 -15 -3 -5 -1 -9 2 rrcurveto
+          1 -6 -16 1 -13 hhcurveto
+          -13 -19 2 1 -9 hvcurveto
+          -19 4 -3 0 -13 -4 rrcurveto
+          endchar
+        </CharString>
+        <CharString name="f_f">
+          719 287 714 rmoveto
+          -52 -8 -18 -9 -33 -32 rrcurveto
+          -40 -38 -19 -55 -82 vvcurveto
+          -42 -14 -16 -40 -28 -12 -7 -15 -16 9 -5 28 -2 vhcurveto
+          32 -1 15 -4 5 -9 6 -10 0 -269 -6 -14 -8 -21 -11 -10 -21 -10 rrcurveto
+          -32 -14 -4 -2 -1 -5 -2 -11 18 -4 38 3 20 1 43 1 35 0 86 -1 14 6 -40 19 -47 23 -2 8 -4 129 -3 164 1 21 18 9 15 8 137 -1 12 -8 rrcurveto
+          12 -8 0 -4 -139 vvcurveto
+          -168 -4 -20 -39 -9 vhcurveto
+          -26 -7 -16 -14 11 -7 1 -1 41 -1 49 -1 rrcurveto
+          48 47 -2 -1 10 hvcurveto
+          37 -6 16 3 15 vvcurveto
+          12 -13 8 -24 4 vhcurveto
+          -31 5 -5 5 -12 30 -9 25 rcurveline
+          131 vlineto
+          72 1 62 1 3 vhcurveto
+          12 4 19 5 42 hhcurveto
+          42 7 2 18 22 -12 5 -55 hvcurveto
+          -60 1 4 -7 3 94 2 61 1 14 5 11 3 7 4 11 1 7 rrcurveto
+          18 5 37 34 14 hhcurveto
+          16 24 -13 -15 11 hvcurveto
+          10 -14 0 0 -11 -30 rrcurveto
+          -9 -27 3 -17 17 -15 57 -53 58 85 -45 70 -43 68 -107 11 -59 -59 -29 -27 -15 -4 -16 18 -14 15 -24 16 -17 6 -10 4 -12 5 -4 2 -9 5 -4 0 -24 -4 rrcurveto
+          36 -39 rmoveto
+          25 -20 5 -16 -12 -28 -12 -29 10 -27 30 -17 rrcurveto
+          27 -14 0 -1 -38 vvcurveto
+          -32 -1 -3 -6 -8 vhcurveto
+          -8 -9 rlineto
+          -46 hlineto
+          -26 -29 -1 -2 -9 hvcurveto
+          -26 -3 -30 6 -8 10 -6 8 0 4 1 64 2 94 5 18 32 36 23 26 32 3 27 -21 rrcurveto
+          endchar
+        </CharString>
+        <CharString name="f_f_i">
+          872 282 711 rmoveto
+          -49 -9 -61 -50 -8 -40 rrcurveto
+          -1 -6 -5 -16 -6 -13 -8 -20 -3 -12 -3 -33 -7 -72 0 -1 -42 -7 -47 -7 -2 0 -5 -5 -6 -6 1 -15 6 -5 3 -3 15 -2 20 -1 38 -2 13 -6 5 -15 rrcurveto
+          4 -15 0 -213 -5 -42 -5 -46 -12 -14 -41 -9 -29 -6 -6 -6 17 -8 8 -3 16 0 47 1 76 2 24 -1 21 -4 33 -6 14 21 -30 11 -21 8 -15 16 -8 22 rrcurveto
+          -12 33 0 245 12 26 6 12 13 4 36 -1 18 -1 32 -1 23 0 23 -1 19 -2 4 -2 12 -6 8 -22 -1 -28 0 -160 -4 -80 -8 -25 -4 -13 -26 -20 -18 -6 rrcurveto
+          -17 -5 -6 -6 6 -7 6 -7 192 -1 16 7 17 7 -7 9 -26 7 -43 11 -6 35 5 209 2 82 2 13 16 6 rrcurveto
+          2 4 36 1 40 hhcurveto
+          106 -8 15 -184 -4 hvcurveto
+          -2 -89 -2 -51 -3 -8 -5 -16 -19 -17 -23 -10 -44 -19 15 -8 79 1 rrcurveto
+          33 1 48 -1 26 -1 44 -2 3 0 6 6 11 11 -8 8 -30 7 -47 11 0 -4 -3 167 -1 73 0 64 1 5 2 5 0 17 -1 16 -2 28 -1 2 -9 9 rrcurveto
+          -11 11 -34 -2 rlineto
+          -85 -5 -124 2 -4 6 -6 8 0 104 6 28 11 50 13 25 29 21 rrcurveto
+          18 14 33 -1 rlineto
+          57 -2 23 -29 -21 -40 -6 -12 0 -5 5 -16 rrcurveto
+          13 -44 55 -14 16 37 3 6 5 10 3 6 22 43 -49 70 -62 16 -62 16 -56 -15 -54 -45 -31 -26 -9 1 -26 32 -9 12 -24 15 -27 10 -17 6 -31 0 -32 -6 rrcurveto
+          75 -43 rmoveto
+          17 -20 1 -10 -11 -21 -18 -33 9 -28 31 -15 28 -13 7 -13 -6 -30 -2 -9 -2 -12 -1 -5 -1 -6 -4 -9 -4 -5 -8 -10 rcurveline
+          -70 hlineto
+          -106 -11 3 36 5 hvcurveto
+          1 11 1 27 22 vvcurveto
+          1 68 14 42 32 29 rrcurveto
+          17 18 2 1 37 hhcurveto
+          26 1 14 -18 rlineto
+          endchar
+        </CharString>
+        <CharString name="f_f_l">
+          863 577 715 rmoveto
+          -38 -3 -39 -18 -21 -22 -27 -28 -7 -2 -20 18 rrcurveto
+          7 -8 -7 6 -2 hhcurveto
+          -1 -8 4 5 -7 hvcurveto
+          -13 9 -21 10 -28 11 -12 4 -4 0 -18 -3 -11 -2 -16 -3 -9 -2 -26 -4 -12 -8 -42 -36 rrcurveto
+          -8 -6 -6 -10 -5 -11 -3 -9 -6 -11 -3 -5 -8 -11 -11 -42 -8 -52 -12 -70 2 3 -34 -3 rrcurveto
+          -35 -2 -12 -7 -16 vvcurveto
+          -17 12 -6 36 41 -3 10 -139 3 vhcurveto
+          2 -150 0 1 -9 -29 -11 -30 -5 -6 -27 -8 rrcurveto
+          -25 -7 -4 -3 -9 vvcurveto
+          -12 7 -3 16 4 vhcurveto
+          10 2 34 1 59 -1 rrcurveto
+          94 -2 15 2 10 vvcurveto
+          4 -7 5 -23 11 vhcurveto
+          -47 23 0 3 1 228 1 104 -3 -5 76 1 27 0 32 1 11 1 rrcurveto
+          38 5 17 -24 -5 -47 -1 -13 -2 -59 0 -60 -1 -143 -1 -3 -55 -22 -28 -12 11 -14 34 5 rrcurveto
+          1 6 43 0 45 hhcurveto
+          48 37 2 2 5 hvcurveto
+          11 5 -3 8 -16 5 -16 6 -23 18 -6 11 -7 15 -4 57 2 59 3 64 0 7 -2 60 rrcurveto
+          -2 49 4 13 14 5 15 5 136 -3 10 -5 16 -8 3 -14 -3 -40 -2 -19 0 -35 2 -26 1 -26 1 -23 -1 -1 -1 -1 -1 -24 0 -27 -2 -75 -10 -25 -34 -11 rrcurveto
+          -22 -7 -11 -5 -6 vvcurveto
+          -7 3 0 51 -2 vhcurveto
+          -1 26 23 -2 1 hhcurveto
+          3 -2 129 5 6 3 rrcurveto
+          8 3 -2 14 -10 5 -4 2 -11 3 -9 2 -38 7 -11 17 -2 52 -1 17 -1 15 0 2 -1 1 -1 127 -1 153 -1 241 0 38 -4 4 -6 6 -114 2 -43 -4 rrcurveto
+          -236 -40 rmoveto
+          28 -15 4 -17 -16 -38 -16 -36 8 -19 39 -22 rrcurveto
+          15 -8 2 -8 -6 -31 -9 -54 5 3 -95 -1 -82 0 -16 2 -7 13 -5 10 0 23 5 12 2 5 2 26 0 28 1 81 11 23 54 29 12 7 46 -4 18 -9 rrcurveto
+          280 -1 rmoveto
+          32 -17 3 -7 -14 -34 -16 -37 6 -33 28 -27 9 -8 1 -21 -6 -29 -6 -29 0 0 -83 -2 -84 -3 -7 1 -6 18 -7 21 6 142 9 18 25 50 62 21 48 -24 rrcurveto
+          endchar
+        </CharString>
+        <CharString name="f_i">
+          589 323 714 rmoveto
+          -3 -7 -13 -2 -9 hhcurveto
+          -42 -59 -41 -48 -28 hvcurveto
+          -17 -29 -17 -75 1 -38 rrcurveto
+          1 -43 -6 -6 -52 -3 -33 -3 -13 -6 2 -15 1 -9 8 -2 41 -2 47 -3 2 -2 -1 -41 0 -17 1 -27 2 -16 2 -19 1 -18 -3 -19 -1 -15 0 -27 1 -18 rrcurveto
+          1 -25 0 -13 -3 -11 rrcurveto
+          -2 -9 -2 -17 -11 vvcurveto
+          -29 -17 -18 -35 -9 vhcurveto
+          -22 -5 -6 -7 8 -8 6 -6 2 0 47 2 27 2 45 0 27 -1 rrcurveto
+          52 -2 20 2 9 vvcurveto
+          5 -5 2 -17 5 vhcurveto
+          -16 5 -23 20 -7 14 -9 23 -6 233 7 49 3 21 4 1 89 1 108 1 -3 2 1 -66 1 -23 0 -23 0 -5 rrcurveto
+          1 -36 -5 -116 -4 -27 -7 -51 -12 -17 -31 -10 -16 -5 -1 -6 14 -4 17 -3 191 3 4 3 7 8 -10 8 -22 5 -52 13 -5 22 1 179 1 31 0 50 -1 33 rrcurveto
+          -1 58 -10 7 rlineto
+          -10 6 -3 0 -18 -2 -11 -1 -17 -1 -9 1 rrcurveto
+          -9 -43 0 1 -43 hvcurveto
+          -77 1 -9 10 rlineto
+          -21 24 14 140 27 34 38 47 17 9 40 -3 53 -5 23 -34 -25 -36 -16 -23 10 -34 27 -11 14 -6 27 3 10 9 33 31 -3 51 -37 43 -25 30 -68 20 -32 -11 rrcurveto
           endchar
         </CharString>
         <CharString name="five">
-          486 363 453 rmoveto
-          -14 -12 -25 -1 -76 4 rrcurveto
-          -96 6 -24 -23 -24 -21 -1 -65 rlineto
-          -35 -4 -52 -4 -28 vhcurveto
-          -6 -50 15 -66 17 8 5 2 20 10 21 10 rrcurveto
-          38 17 45 -13 rlineto
-          36 -11 12 -11 20 -35 56 -104 -36 -113 -98 -27 -38 -10 -24 5 -27 23 -19 16 -4 40 14 8 19 12 -1 44 -19 23 -24 31 -32 0 -30 -31 rrcurveto
-          -22 -23 5 -48 rlineto
-          6 -62 31 -44 55 -23 121 -52 141 67 47 132 rrcurveto
-          149 54 -113 153 -164 hhcurveto
-          -46 -15 18 40 12 hvcurveto
-          7 21 25 4 108 -5 67 -3 26 17 15 58 rrcurveto
-          6 24 5 25 4 vvcurveto
-          16 -41 -3 -22 -16 vhcurveto
+          486 397 480 rmoveto
+          -5 -4 -6 -4 -3 -3 -12 -14 -6 -1 -81 1 rrcurveto
+          -180 4 14 2 -38 vvcurveto
+          -13 -2 -22 -2 -15 vhcurveto
+          -1 -15 -3 -48 -2 -43 -2 -43 -2 -44 -1 -11 rrcurveto
+          -21 -2 4 -15 7 hhcurveto
+          2 12 6 9 13 hvcurveto
+          67 45 88 -14 35 -61 6 -10 8 -13 3 -4 11 -12 11 -63 -2 -33 -3 -48 -15 -39 -24 -24 rrcurveto
+          -41 -41 -51 -14 -57 16 -27 7 -5 2 -18 17 -22 19 -1 35 20 13 21 14 5 20 -10 35 -6 25 -7 6 -19 3 -26 4 -27 -16 -15 -27 -10 -19 6 -45 17 -32 rrcurveto
+          48 -92 83 -31 111 35 14 4 15 6 4 4 5 4 8 5 5 2 rrcurveto
+          24 12 56 65 14 vvcurveto
+          2 4 9 5 10 vhcurveto
+          40 85 -23 121 -68 54 -10 9 -13 10 -6 5 -9 7 -12 5 -37 13 -19 6 -73 3 -17 -5 -31 -8 -9 13 3 48 rrcurveto
+          2 35 5 17 11 4 8 3 149 -2 36 -3 26 -2 8 3 4 16 2 7 5 14 4 9 4 10 2 10 -1 4 -1 6 2 6 4 7 15 25 -13 16 -24 -14 rrcurveto
           endchar
         </CharString>
         <CharString name="four">
-          513 307 462 rmoveto
-          -46 -45 -22 -29 -16 vvcurveto
-          -7 -9 -13 -11 -10 vhcurveto
-          -10 -10 -9 -14 -6 vvcurveto
-          -6 -18 -26 -22 -24 vhcurveto
-          -21 -25 -18 -26 -8 vvcurveto
-          -8 -7 -12 -7 -7 vhcurveto
-          -19 -15 -55 -96 -17 vvcurveto
-          -26 36 -11 83 -2 vhcurveto
-          45 -1 43 -5 7 -6 rrcurveto
-          7 -6 5 -29 -42 vvcurveto
-          -67 13 -48 20 -2 vhcurveto
-          24 -3 37 6 10 8 rrcurveto
-          5 5 4 33 -1 37 -3 91 7 16 49 8 41 6 24 25 -13 22 -4 5 -22 8 -23 4 -22 4 -22 7 -4 6 -5 9 -1 234 5 48 4 40 -8 39 -15 19 rrcurveto
-          -18 22 -34 -34 rlineto
-          -43 -190 rmoveto
-          -3 -9 1 -12 6 -7 8 -9 0 -6 -8 -5 -6 -3 0 -8 3 -6 10 -16 -7 -92 -11 -14 -13 -16 -85 -1 -15 15 -11 11 24 54 44 63 rrcurveto
-          10 14 8 16 4 vvcurveto
-          11 32 32 11 4 1 -7 -9 -3 vhcurveto
+          513 322 492 rmoveto
+          -15 -18 -30 -42 -8 -16 rrcurveto
+          -5 -9 -10 -16 -7 -11 -8 -10 -9 -14 -3 -7 -4 -8 -11 -16 -10 -13 -11 -13 -11 -16 -3 -6 -9 -18 -43 -64 -10 -10 -5 -6 -7 -10 -4 -8 -7 -15 -4 -5 -23 -33 rrcurveto
+          -28 -39 -11 -36 12 -11 7 -6 -9 0 131 1 90 1 11 -2 6 -15 1 -4 1 -43 -1 -51 0 -86 0 -6 5 -5 15 -14 60 6 4 16 1 4 0 37 -1 40 rrcurveto
+          -3 120 1 0 68 2 53 2 4 1 -3 22 -3 23 -16 7 -38 -4 -13 -1 -16 0 -7 1 -26 5 2 -17 1 226 0 195 0 7 -6 6 -7 9 -21 0 -7 -7 rrcurveto
+          -47 -162 rmoveto
+          -4 2 -9 2 -7 vhcurveto
+          5 -14 0 -17 -1 -84 -1 -63 0 -7 3 -16 rrcurveto
+          -31 4 -22 -9 -74 hhcurveto
+          -86 -21 12 34 28 hvcurveto
+          6 7 8 12 3 7 3 8 7 11 6 6 rrcurveto
+          6 6 5 7 2 vvcurveto
+          5 23 39 10 12 vhcurveto
+          5 6 4 5 2 vvcurveto
+          1 5 8 6 7 vhcurveto
+          7 8 6 10 1 4 rrcurveto
+          10 2 36 39 7 hhcurveto
+          3 2 -2 -5 hvcurveto
           endchar
         </CharString>
         <CharString name="g">
-          589 175 435 rmoveto
-          -73 -35 -46 -116 36 -62 8 -13 10 -21 7 -12 rrcurveto
-          12 -21 -36 -34 rlineto
-          -27 -25 -7 -15 2 -16 3 -13 2 -15 0 -4 1 -4 11 -13 14 -13 rrcurveto
-          23 -23 -43 -30 rlineto
-          -62 -44 3 -43 71 -42 65 -39 58 -14 81 -1 rrcurveto
-          78 hlineto
-          49 25 rlineto
-          54 29 48 59 1 40 0 33 -36 53 -40 23 rrcurveto
-          -21 12 -56 13 -79 11 -101 12 -24 6 -2 14 -2 21 15 5 89 6 40 2 44 8 14 7 35 17 66 89 -6 20 rrcurveto
-          22 -6 26 26 28 hhcurveto
-          11 19 7 8 10 hvcurveto
-          8 10 5 7 -5 hhcurveto
-          -4 1 5 6 5 hvcurveto
-          8 7 0 12 -5 15 rrcurveto
-          13 -5 0 10 3 hhcurveto
-          4 -9 7 8 -16 hvcurveto
-          -40 22 -30 -3 -30 -29 -30 -28 -1 0 -21 18 -40 33 -116 13 -51 -24 rrcurveto
-          145 -75 rmoveto
-          24 -35 -6 -54 rlineto
-          -11 -88 -56 -36 -56 47 -45 37 9 138 49 20 38 17 30 -10 24 -36 rrcurveto
-          18 -407 rmoveto
-          67 -18 17 -13 -4 -32 -5 -40 -67 -29 -80 3 -106 6 -44 52 55 57 33 33 44 4 90 -23 rrcurveto
+          589 483 475 rmoveto
+          -17 -5 -15 -16 -5 -17 -9 -30 -3 0 -43 23 -18 9 -27 14 -15 7 rrcurveto
+          -27 12 -47 -1 -52 -1 -29 -8 -17 -16 rlinecurve
+          -5 -4 -9 -7 -7 -4 -70 -45 -9 -114 61 -59 24 -24 7 -11 -6 -8 -5 -8 -4 -2 -13 -3 -36 -10 -30 -40 3 -33 3 -38 9 -8 57 -20 35 -12 0 -6 -31 -12 rrcurveto
+          -59 -23 -46 -36 -24 vvcurveto
+          -29 55 -48 48 -12 vhcurveto
+          11 -3 15 -6 8 -4 rrcurveto
+          33 -16 98 -8 51 11 52 10 9 3 8 5 4 3 10 5 8 2 rrcurveto
+          39 14 42 62 47 vvcurveto
+          45 -46 49 -50 10 vhcurveto
+          -10 2 -25 6 -21 5 -37 8 -49 8 -39 4 -77 8 -21 6 -10 17 -10 16 2 8 15 13 21 18 5 0 71 3 rrcurveto
+          76 3 14 3 43 23 64 35 16 33 1 99 0 65 1 5 12 5 12 5 12 -9 1 -16 1 -22 3 -5 13 -9 43 -31 30 59 -33 48 -19 27 -19 8 -26 -8 rrcurveto
+          -195 -32 rmoveto
+          56 -17 20 -41 -2 -88 0 -45 -1 -1 -9 -14 -5 -8 -7 -12 -4 -6 rrcurveto
+          -24 -14 -12 -5 -42 hhcurveto
+          -51 -13 6 34 -19 hvcurveto
+          -19 34 1 -2 62 vvcurveto
+          1 58 12 23 21 43 41 18 46 -15 rlinecurve
+          1 -456 rmoveto
+          12 -2 14 -5 6 -3 5 -2 15 -3 14 -1 14 -1 15 -3 3 -2 4 -2 11 -4 10 -3 28 -7 16 -22 3 -34 rrcurveto
+          2 -19 -17 -19 rlineto
+          -22 -26 -25 -13 -48 -10 -59 -12 -6 0 -36 7 -73 16 -17 8 -23 30 -33 44 30 62 67 23 24 9 33 1 33 -7 rrcurveto
+          endchar
+        </CharString>
+        <CharString name="g.sc">
+          530 188 473 rmoveto
+          -8 -2 -15 -10 -12 -9 -12 -10 -13 -10 -5 -2 -11 -6 -14 -15 -18 -28 -26 -38 -7 -13 -4 -18 -2 -10 -4 -13 -3 -6 -9 -17 1 -17 12 -75 rrcurveto
+          13 -76 75 -81 79 -22 29 -8 59 10 33 18 22 12 30 6 26 -2 26 -2 1 2 -1 56 -2 70 7 14 42 14 21 7 3 2 1 8 1 12 -2 0 -121 -2 rrcurveto
+          -92 -2 -19 -1 -6 -4 -17 -11 13 -10 37 -5 30 -4 7 -4 9 -16 21 -41 -27 -62 -46 -18 -59 -22 -70 38 -17 62 -28 106 6 133 36 48 16 22 1 1 26 11 rrcurveto
+          28 12 38 1 16 -11 5 -3 10 -6 9 -4 21 -11 23 -20 9 -16 4 -7 9 -14 6 -11 6 -12 8 -16 3 -10 6 -19 14 -16 7 3 5 2 4 67 -4 12 rrcurveto
+          -1 4 -2 27 29 vvcurveto
+          54 -1 -1 7 -13 hhcurveto
+          -8 -4 -4 -16 -11 hvcurveto
+          -15 -22 -18 -2 -22 17 rrcurveto
+          5 -5 -6 3 -3 hhcurveto
+          -3 -11 5 5 -11 hvcurveto
+          -24 12 -55 4 -26 -9 rrcurveto
           endchar
         </CharString>
         <CharString name="h">
-          548 147 687 rmoveto
-          -15 -13 -29 -13 -20 -4 -59 -12 -3 -14 45 -46 rrcurveto
-          41 -40 -5 -217 rlineto
-          -3 -119 -4 -104 -3 -8 -4 -7 -16 -15 -15 -9 -33 -18 -5 -23 24 -9 19 -8 115 0 48 8 45 7 3 23 -40 30 rrcurveto
-          -28 20 -7 83 rlineto
-          -8 98 11 42 42 36 41 34 40 -1 20 -38 31 -59 -7 -198 -34 -20 -9 -5 -14 -11 -9 -6 rrcurveto
-          -17 -12 20 -15 rlineto
-          28 -21 169 5 15 22 8 13 -5 10 -23 21 rrcurveto
-          -32 28 -3 141 -4 141 -36 32 -50 42 -56 8 -53 -27 rlinecurve
-          -12 -22 -23 -8 -5 hhcurveto
-          -7 -2 49 92 2 hvcurveto
-          110 -1 32 -10 4 vhcurveto
-          -19 6 2 1 -31 -26 rrcurveto
+          548 170 714 rmoveto
+          -4 -2 -11 -11 -11 -12 -21 -22 -6 -3 -54 -14 rrcurveto
+          -22 -6 -13 -7 -7 vvcurveto
+          -10 12 -7 16 17 15 -6 -12 12 vhcurveto
+          17 -17 3 -27 -1 -132 rrcurveto
+          -57 0 -63 1 -22 vhcurveto
+          -21 0 -55 -2 -47 vhcurveto
+          -2 -85 -8 -13 rlineto
+          -10 -16 -8 -5 -23 -5 -21 -5 -7 -4 1 -10 2 -11 8 -2 44 3 23 2 42 0 28 0 57 -2 10 2 4 7 4 7 -8 10 -12 3 rrcurveto
+          -11 2 -27 19 -3 7 -9 23 -4 199 8 30 8 26 27 35 25 12 73 38 46 -39 1 -101 0 -22 0 -52 1 -43 1 -87 0 0 -17 -25 -11 -15 -3 -2 -18 -6 rrcurveto
+          -23 -9 -6 -5 7 -8 7 -7 196 0 7 8 9 9 -12 10 -26 6 -4 1 -10 6 -6 7 -16 16 0 -5 -3 169 -2 125 0 8 -6 13 -6 15 -31 33 -14 8 rrcurveto
+          -44 24 -76 -12 -39 -38 -17 -18 -13 -8 -3 3 -4 4 -2 20 2 14 1 8 0 16 -1 12 -2 13 0 53 2 66 3 121 0 -1 -12 7 -9 5 1 0 -7 -4 rrcurveto
+          endchar
+        </CharString>
+        <CharString name="h.sc">
+          597 412 470 rmoveto
+          -10 -1 -14 -2 -7 -1 rrcurveto
+          -1 -7 -13 -1 -8 hhcurveto
+          -15 -14 -5 -5 -3 9 -7 13 -7 hvcurveto
+          12 -8 22 -21 7 -10 8 -13 3 -31 -3 -30 -5 -47 -2 -3 -24 -10 -16 -7 rcurveline
+          -34 hlineto
+          1 -18 -27 -1 -16 hhcurveto
+          -42 -3 -9 6 -13 37 -6 19 0 1 2 16 2 9 1 13 1 7 2 24 13 30 12 11 2 2 7 5 7 3 42 21 -27 14 -76 -4 -15 0 -19 0 -9 1 rrcurveto
+          -10 1 -9 0 -6 -2 rrcurveto
+          -1 -6 -10 -1 -6 hhcurveto
+          -14 -29 -8 -5 -5 hvcurveto
+          -3 -3 0 0 5 -4 rrcurveto
+          -2 2 4 -2 2 hhcurveto
+          2 9 -3 -4 10 hvcurveto
+          16 -6 1 -1 6 -11 3 -6 5 -8 2 -4 5 -7 3 -52 -2 -33 0 -12 1 -39 2 -36 3 -66 0 -1 -4 -19 rrcurveto
+          -3 -10 -2 -15 -7 vvcurveto
+          -29 -21 -27 -37 -19 vhcurveto
+          -23 -12 6 -9 32 -1 12 -1 23 -1 16 -1 23 -2 12 0 16 1 rrcurveto
+          11 2 24 1 18 1 40 1 5 1 3 6 3 7 -4 5 -15 7 -8 4 -8 4 -3 1 -2 2 -6 3 -6 3 rrcurveto
+          -17 9 -6 10 25 vvcurveto
+          67 3 23 8 18 vhcurveto
+          7 16 1 1 6 1 4 1 11 2 11 1 rrcurveto
+          2 11 10 2 3 hhcurveto
+          2 7 1 2 6 hvcurveto
+          10 3 2 0 20 -3 19 -3 3 0 11 3 rrcurveto
+          19 4 14 -3 7 -12 9 -13 2 -49 -6 -20 -5 -14 -1 -4 5 -9 5 -9 -3 -15 -10 -20 -8 -17 0 0 -14 -6 rrcurveto
+          -16 -8 -18 -16 -7 vvcurveto
+          -3 2 -2 7 -3 vhcurveto
+          10 -3 3 0 86 1 rrcurveto
+          1 32 35 0 11 hhcurveto
+          16 5 1 4 9 hvcurveto
+          22 10 -2 11 -28 11 -24 9 -9 10 -8 28 -7 20 -1 7 1 14 rrcurveto
+          0 9 -1 24 -1 19 -3 46 0 1 4 18 3 14 0 1 -3 10 -4 15 1 61 6 17 rrcurveto
+          2 7 2 9 4 vvcurveto
+          11 4 7 10 9 vhcurveto
+          15 15 17 9 13 3 32 5 -5 23 -33 -1 -9 0 -15 1 -11 2 -25 4 -47 1 -23 -2 rrcurveto
+          endchar
+        </CharString>
+        <CharString name="hyphen">
+          378 61 274 rmoveto
+          -18 -6 -5 -9 -25 vvcurveto
+          -47 8 -2 155 5 vhcurveto
+          121 3 9 12 rlineto
+          15 20 -5 39 -20 7 -12 5 -234 2 -14 -4 rrcurveto
           endchar
         </CharString>
         <CharString name="i">
-          288 102 696 rmoveto
-          -21 -30 2 -42 23 -24 59 -59 91 83 -46 69 -21 34 -64 2 -23 -33 rrcurveto
-          20 -258 rmoveto
-          -15 -14 -17 -9 -6 2 rrcurveto
-          -15 5 -41 -37 -17 vvcurveto
-          -8 16 -13 18 -7 vhcurveto
-          25 -10 10 -11 1 -16 0 -12 2 -39 2 -36 1 -36 -2 -33 -5 -3 -5 -3 -2 -12 3 -12 rrcurveto
-          4 -16 -7 -14 -23 -24 -38 -39 6 -21 50 -2 88 -4 76 5 8 9 12 12 -21 48 -16 -3 -27 -5 -8 53 1 161 1 89 -3 78 -4 7 -11 19 -28 -5 -30 -27 rrcurveto
+          288 129 695 rmoveto
+          -25 -12 -15 -45 13 -26 23 -49 81 14 4 54 rrcurveto
+          39 3 -23 29 -33 hhcurveto
+          -11 -12 -2 -2 -5 hvcurveto
+          31 -256 rmoveto
+          -5 -4 -7 -7 -3 -5 -12 -22 -40 -22 -33 -3 -37 -4 -7 -22 34 -5 18 -3 32 -11 6 -5 11 -11 1 -18 -3 -114 rrcurveto
+          -1 -30 -1 -38 0 -16 -1 -40 1 1 -12 -13 -9 -10 -6 -4 -20 -6 -29 -9 -6 -5 6 -7 6 -6 198 -3 10 6 17 8 -6 7 -32 9 -13 4 -7 5 -9 9 rrcurveto
+          -12 12 -2 61 rlineto
+          -1 34 -1 83 1 68 1 150 -1 3 -26 -17 rrcurveto
+          endchar
+        </CharString>
+        <CharString name="i.sc">
+          305 186 470 rmoveto
+          -1 -24 -1 -1 -27 hvcurveto
+          -41 -14 -1 -4 -17 hvcurveto
+          -30 -6 -6 -4 18 -3 rrcurveto
+          5 -1 10 -4 7 -4 29 -17 7 -28 -1 -102 rrcurveto
+          -26 -1 -29 1 -9 vhcurveto
+          -57 -1 -42 -3 -15 vhcurveto
+          -2 -8 -2 -13 -7 vvcurveto
+          -3 -25 -15 -20 -27 -13 -26 -13 -1 -9 25 -5 24 -5 128 2 18 5 11 4 6 1 14 -1 16 -1 1 1 0 4 1 6 -5 3 -17 6 rrcurveto
+          -18 7 -7 5 -10 15 -18 28 -1 1 -1 69 -1 128 0 3 5 78 3 37 0 1 16 16 15 16 19 12 14 2 22 4 2 11 -21 6 -9 3 -65 2 -2 -2 rrcurveto
           endchar
         </CharString>
         <CharString name="j">
-          358 235 683 rmoveto
-          -42 -25 1 -65 43 -21 45 -24 56 42 -10 50 -6 40 -52 23 -35 -20 rrcurveto
-          22 -261 rmoveto
-          -8 -9 -29 -18 -28 -11 -61 -28 -3 -11 46 -18 17 -8 19 -12 4 -7 13 -20 7 -305 -11 -55 -17 -82 -11 -27 -17 -5 rrcurveto
-          -26 -9 -12 11 33 vvcurveto
-          48 -16 20 -38 -65 -14 -79 -55 57 vhcurveto
-          -24 24 12 -4 48 hhcurveto
-          64 1 26 15 45 63 rrcurveto
-          29 39 1 270 rlineto
-          1 148 -4 129 -5 10 -11 21 -19 0 -18 -21 rrcurveto
+          358 250 697 rmoveto
+          -5 -1 -22 -25 -9 -14 -11 -16 16 -41 21 -9 rrcurveto
+          40 -18 50 23 36 vvcurveto
+          44 -39 31 -41 -10 vhcurveto
+          34 -257 rmoveto
+          -8 -8 -41 -31 -8 -4 -4 -1 -14 -3 -14 -2 rrcurveto
+          -48 -7 -14 -5 -13 vvcurveto
+          -10 7 -4 33 -4 vhcurveto
+          28 -3 4 -2 10 -8 19 -17 -1 4 7 -95 rrcurveto
+          1 -15 -1 -27 -2 -19 -3 -27 0 -11 3 -7 8 -18 -6 -212 -9 -31 -9 -32 -19 -15 -39 -7 -34 -7 -16 18 8 33 11 45 -5 20 -26 10 -48 20 -41 -48 20 -54 6 -16 20 -24 11 -5 rrcurveto
+          -23 52 -4 1 35 hhcurveto
+          33 -1 29 14 rlineto
+          48 23 30 37 18 55 11 35 0 19 -4 127 -3 59 0 32 3 20 2 21 0 12 -2 12 -2 10 -3 48 -1 49 -1 52 -2 40 -2 2 -5 6 -12 -2 -6 -6 rrcurveto
+          endchar
+        </CharString>
+        <CharString name="j.sc">
+          412 326 469 rmoveto
+          -1 -6 -8 0 -5 hhcurveto
+          -5 1 -9 -1 -7 -1 rrcurveto
+          -15 -3 -73 0 -21 3 -15 3 -3 -1 -4 -3 -13 -8 8 -15 22 -9 33 -13 9 -14 3 -44 1 -16 2 -24 1 -13 4 -54 1 -64 -4 -16 -2 -8 -1 -8 0 -1 3 -6 -6 -61 -4 -18 rrcurveto
+          -32 -8 -23 -22 -26 hhcurveto
+          -14 hlineto
+          -12 13 rlineto
+          -15 15 0 4 7 32 5 22 0 3 -10 13 rrcurveto
+          12 -9 -21 11 -13 hhcurveto
+          -16 -12 -10 -20 -7 hvcurveto
+          -13 -33 0 -13 13 -28 11 -22 5 -6 21 -11 8 -4 13 -6 7 -4 15 -8 17 -3 14 1 13 2 40 10 3 2 1 1 9 4 9 4 rrcurveto
+          15 5 4 3 8 9 4 6 9 6 5 3 14 6 15 20 2 13 1 6 2 7 1 4 rrcurveto
+          1 4 2 10 8 vvcurveto
+          7 1 11 2 6 vhcurveto
+          3 8 0 7 -1 13 -1 10 0 21 0 17 1 16 0 42 1 34 1 62 2 24 8 14 7 13 16 16 11 3 rrcurveto
+          12 5 14 12 6 vvcurveto
+          11 -24 5 -34 -5 vhcurveto
           endchar
         </CharString>
         <CharString name="k">
-          596 156 713 rmoveto
-          -14 -9 -17 -14 -7 -7 rrcurveto
-          -6 -6 -15 -6 -11 hhcurveto
-          -30 -28 -19 -20 -22 16 -14 36 -9 hvcurveto
-          16 -4 13 -12 3 -12 3 -11 1 -106 -1 -116 rrcurveto
-          -3 -211 -20 -27 rlineto
-          -11 -14 -17 -15 -9 -4 -10 -3 -7 -10 2 -9 3 -13 17 -4 86 -4 71 -4 38 2 15 8 12 6 14 1 8 -3 19 -11 195 -4 29 9 rrcurveto
-          33 10 -6 24 -41 18 -21 8 -35 27 -21 25 -22 24 -34 36 -20 19 -44 43 -2 19 36 36 27 25 19 12 97 42 76 34 -21 34 -98 3 -93 3 -89 -15 -12 -18 rrcurveto
-          -11 -18 33 -17 rlineto
-          22 -9 13 -13 -12 vvcurveto
-          -24 -77 -84 -21 vhcurveto
-          -17 hlineto
-          3 224 rlineto
-          1 123 -1 108 -3 10 -6 22 -26 0 -30 -22 rrcurveto
-          145 -583 rmoveto
-          36 -44 2 -7 -22 -19 rrcurveto
-          -32 -27 -70 66 58 vvcurveto
-          29 54 -18 32 -38 vhcurveto
+          596 170 704 rmoveto
+          -7 -7 -11 -13 -7 -8 -20 -24 -26 -13 -34 -3 -37 -3 -9 -9 18 -18 rrcurveto
+          8 -8 2 -1 15 2 30 3 24 -21 8 -35 7 -34 -1 -427 -8 -17 -11 -23 -15 -13 -26 -5 -25 -5 -4 -3 6 -7 11 -10 189 -3 16 10 9 7 -6 8 -18 5 -16 4 -23 24 -3 14 rrcurveto
+          -1 6 -1 17 16 vvcurveto
+          30 vlineto
+          11 13 rlineto
+          24 30 16 1 27 -29 73 -78 19 -26 -8 -13 rrcurveto
+          -5 -3 -18 -7 -9 hhcurveto
+          -17 -10 -14 -6 13 hvcurveto
+          -1 3 28 -1 31 hhcurveto
+          31 1 51 -1 32 -2 51 -3 7 0 6 4 14 10 -13 12 -29 4 -30 5 -39 32 -40 51 -8 10 -27 30 -25 26 rrcurveto
+          -57 59 1 -3 37 36 14 13 20 20 11 11 24 25 45 23 80 28 6 3 1 10 -5 4 -5 4 -249 -1 -7 -4 -14 -6 7 -6 26 -6 21 -6 39 -20 5 -9 rrcurveto
+          8 -15 -7 -17 -26 -26 rrcurveto
+          -12 -13 -11 -12 -1 vvcurveto
+          -1 -8 -7 -9 -8 vhcurveto
+          -9 -7 -19 -16 -13 -12 -29 -25 -13 -4 -8 14 -5 7 -2 92 2 72 1 9 -1 57 0 61 -1 74 1 46 2 21 5 33 -3 16 -11 14 -8 11 -5 -1 -14 -16 rrcurveto
+          endchar
+        </CharString>
+        <CharString name="k.sc">
+          585 434 470 rmoveto
+          -2 -1 -35 -4 -34 -2 -16 -1 -16 -2 -3 -1 -12 -5 2 -10 15 -12 28 -22 2 -21 -22 -30 -13 -17 -20 -21 -12 -9 rrcurveto
+          -6 -5 -7 -8 -4 -5 rrcurveto
+          -18 -10 -38 -24 -19 hhcurveto
+          -10 -9 8 11 -5 hvcurveto
+          -3 11 -2 37 2 11 1 4 2 18 0 18 1 24 1 10 2 4 5 10 16 13 9 3 57 19 -31 17 -83 -3 rrcurveto
+          -1 -17 -35 -2 -27 hhcurveto
+          -50 -2 -8 -2 -9 vvcurveto
+          -6 2 -1 29 -16 vhcurveto
+          30 -16 3 -2 10 -21 5 -9 1 -16 -4 -7 -4 -9 -1 -45 4 -21 rrcurveto
+          4 -21 0 -13 -3 -10 rrcurveto
+          -2 -9 -2 -49 -50 vvcurveto
+          -29 0 -4 -5 -14 vhcurveto
+          -7 -20 -1 0 -29 -20 -21 -14 -11 -11 4 -3 1 -1 10 -3 13 -2 12 -3 12 -3 3 -1 9 -4 111 3 11 3 5 2 10 1 7 0 35 1 -2 15 -35 12 rrcurveto
+          -23 7 -14 14 -7 21 -3 9 1 82 3 9 rrcurveto
+          7 3 17 10 10 hhcurveto
+          13 6 -3 -13 13 hvcurveto
+          7 -7 8 -7 4 -2 4 -3 9 -9 7 -9 7 -9 12 -14 7 -8 rrcurveto
+          24 -26 3 -7 -15 vvcurveto
+          -16 -3 -6 -14 -9 vhcurveto
+          -15 -8 0 -4 10 -5 14 -8 21 -3 25 0 27 1 42 0 18 -1 49 -3 34 8 6 13 rrcurveto
+          4 1 -9 9 -5 hhcurveto
+          -11 -44 29 21 -21 hvcurveto
+          -7 7 -9 8 -5 5 rrcurveto
+          -5 4 -6 7 -3 4 -2 6 -5 4 -5 3 -10 5 -8 6 -17 17 -6 7 -15 14 -12 10 -21 20 -13 16 -9 19 -10 21 5 13 24 21 8 8 13 11 7 7 rrcurveto
+          23 22 14 12 10 6 6 3 11 7 8 6 13 10 7 3 14 7 8 3 20 12 13 8 7 5 8 5 4 2 11 6 -1 16 -11 7 -4 3 -82 3 -2 -3 rrcurveto
           endchar
         </CharString>
         <CharString name="l">
-          320 149 691 rmoveto
-          -23 -16 -36 -15 -22 -4 rrcurveto
-          -52 -9 -2 -28 49 -21 20 -9 19 -16 5 -14 10 -27 4 -290 -8 -90 -5 -45 -5 -13 -25 -22 -35 -29 -3 -27 31 -5 141 -29 126 33 -62 48 -44 37 -5 33 -1 282 rrcurveto
-          249 -5 55 -23 -4 -22 -12 -16 -23 vhcurveto
+          320 189 710 rmoveto
+          -5 -4 -8 -8 -4 -6 -5 -10 -15 -14 -13 -8 -10 -5 -39 -9 -24 -3 -22 -2 -6 -1 -4 -6 -13 -16 8 -6 44 -8 rrcurveto
+          20 -4 24 -14 10 -14 15 -20 0 -433 -16 -47 -8 -28 -18 -16 -26 -5 -30 -6 -5 -4 11 -9 5 -6 220 1 13 5 rrcurveto
+          5 14 -27 20 -20 hhcurveto
+          -1 -9 7 8 -8 hvcurveto
+          -23 21 -2 22 -1 231 0 89 1 23 3 136 3 159 -1 2 -28 -17 rrcurveto
+          endchar
+        </CharString>
+        <CharString name="l.sc">
+          470 248 471 rmoveto
+          -1 -1 -10 -1 -11 -1 -11 -1 -13 -2 -6 -1 -9 -2 -6 0 -7 2 -7 1 -7 0 -10 -1 rrcurveto
+          -7 -1 -29 -2 -29 -1 rrcurveto
+          -52 -2 -5 -1 -7 vvcurveto
+          -5 3 -2 19 -7 vhcurveto
+          31 -11 14 -19 3 -34 rrcurveto
+          1 -11 2 -12 -3 vvcurveto
+          2 -5 1 -50 -76 vvcurveto
+          -21 -1 -22 -1 -6 vhcurveto
+          -2 -11 1 -40 3 -14 3 -18 -25 -34 -27 -13 -21 -12 -9 -13 13 -5 18 -6 88 -1 74 5 17 1 19 1 6 0 23 -1 14 0 15 2 12 1 9 -1 12 -2 rrcurveto
+          27 -5 43 -2 9 4 17 7 6 30 -9 33 -2 8 -3 15 -1 10 rrcurveto
+          -1 10 -2 9 2 vvcurveto
+          -1 1 -1 13 15 vvcurveto
+          33 -1 -3 10 -11 hhcurveto
+          -7 -11 -19 -21 -4 hvcurveto
+          -1 -8 -4 -11 -4 -8 -4 -7 -5 -11 -2 -6 -8 -23 -29 -30 -26 -12 -26 -12 -20 -3 -21 5 rrcurveto
+          3 -10 -10 2 -2 hhcurveto
+          -6 -11 9 5 -1 hvcurveto
+          -4 11 -3 57 2 19 1 11 1 20 -1 13 -4 93 0 -6 2 24 rrcurveto
+          1 17 2 59 20 vvcurveto
+          21 16 15 26 5 vhcurveto
+          21 3 25 16 -2 8 rrcurveto
+          5 -29 11 -6 -2 vhcurveto
           endchar
         </CharString>
         <CharString name="m">
-          841 138 458 rmoveto
-          -11 -11 -28 -15 -24 -7 -57 -20 -6 -30 50 -21 46 -19 10 -31 -6 -91 -8 -117 -9 -18 -51 -16 -12 -4 -4 -10 2 -13 rrcurveto
-          2 -23 117 2 rlineto
-          64 1 56 5 5 5 5 5 -10 17 -19 18 rrcurveto
-          -32 31 -4 78 rlineto
-          151 -7 28 63 69 hhcurveto
-          51 14 -22 -96 6 hvcurveto
-          9 -114 -15 -70 -38 -24 -62 -35 33 -20 119 3 73 2 25 4 13 13 rrcurveto
-          15 15 -29 16 rlineto
-          -40 21 -11 43 5 110 5 107 16 35 50 9 19 3 23 -1 7 -5 31 -19 12 -63 -4 -101 rrcurveto
-          -5 -98 -37 -33 rlineto
-          -49 -47 13 -9 129 -2 86 -2 23 3 10 13 rrcurveto
-          12 15 -38 32 rlineto
-          -43 36 -1 6 151 vvcurveto
-          119 -17 44 -59 23 vhcurveto
-          -22 9 -25 5 -10 -2 -10 -2 -20 -4 -15 -3 -13 -3 -27 -15 -16 -13 rrcurveto
-          -31 -27 -41 30 -61 44 -26 3 -57 -30 rlinecurve
-          -58 -28 0 0 17 vvcurveto
-          20 -27 25 -21 -9 -16 -8 -10 -12 vhcurveto
+          841 161 453 rmoveto
+          -8 -9 -13 -12 -9 -6 -9 -6 -10 -7 -4 -3 -4 -3 -13 -3 -16 -2 -43 -5 -9 -5 7 -16 6 -12 11 -6 23 -2 40 -4 18 -23 0 -47 rrcurveto
+          -1 -15 1 -32 1 -24 3 -129 -15 -47 -49 -6 -20 -3 -10 -6 1 -7 2 -11 18 -4 45 3 rrcurveto
+          1 22 45 1 34 hhcurveto
+          45 16 1 4 3 hvcurveto
+          7 5 -5 8 -15 7 -28 13 -16 13 -3 12 -7 27 -1 24 2 37 1 21 1 34 0 21 rrcurveto
+          1 97 24 48 56 20 34 11 46 -16 14 -28 17 -35 1 -220 -17 -44 -5 -14 -23 -18 -21 -8 -19 -6 -4 -5 8 -7 8 -7 203 3 7 7 7 7 -5 6 -22 8 rrcurveto
+          -18 6 -21 14 -7 10 -9 15 6 221 10 30 3 8 5 9 3 5 4 4 5 7 1 4 7 12 54 25 21 1 21 0 8 -5 18 -19 25 -29 2 -10 -1 -135 rrcurveto
+          -1 -115 -8 -17 rlineto
+          -10 -20 -20 -18 -21 -7 -15 -6 -6 -7 8 -5 8 -6 201 -3 13 6 19 8 -4 8 -25 8 -63 18 -13 44 14 146 4 42 -15 107 -11 17 -14 20 -30 19 -29 6 rrcurveto
+          -25 5 -44 -6 -10 -10 -5 -5 -10 -6 -7 -3 -8 -4 -11 -9 -9 -11 -30 -36 -14 -1 -22 33 -45 67 -90 -1 -65 -69 -25 -28 -3 1 -3 39 -4 63 -16 16 -27 -29 rrcurveto
+          endchar
+        </CharString>
+        <CharString name="m.sc">
+          638 535 470 rmoveto
+          -10 -1 -13 -2 -7 -1 rrcurveto
+          -13 -3 -24 -1 -17 3 -24 3 -9 -7 -9 -26 -2 -6 -3 -9 -3 -4 -2 -4 -2 -9 -1 -9 -1 -10 -2 -7 -3 -5 rrcurveto
+          -6 -9 -9 -24 -6 vvcurveto
+          -2 -2 -8 -3 -7 vhcurveto
+          -9 -21 -8 -23 -4 -15 -4 -16 -17 -26 -8 -2 rrcurveto
+          -16 -4 -26 26 20 vvcurveto
+          1 -3 7 -3 7 vhcurveto
+          -3 8 -4 11 -1 7 -4 22 -6 20 -5 10 rrcurveto
+          -3 6 -4 11 -1 7 -1 7 -3 11 -3 6 -2 7 -5 13 -3 10 -11 35 -2 1 -66 1 -26 0 -22 1 -2 1 -3 2 -57 -4 -3 -3 -11 -9 14 -14 25 -3 rrcurveto
+          35 -5 12 -11 6 -34 4 -26 3 -153 -3 -52 -1 -9 1 -16 1 -10 2 -18 -1 -1 -5 -8 -3 -4 -3 -7 -1 -5 -2 -13 -20 -18 -30 -16 -14 -8 -3 -5 8 -6 rrcurveto
+          5 -5 1 0 25 1 21 1 6 0 8 -3 13 -4 25 1 23 5 24 6 6 5 -11 9 -41 33 -6 17 1 69 0 12 -1 12 -1 4 -1 4 -1 18 -1 18 rrcurveto
+          34 vlineto
+          7 12 rlineto
+          3 6 3 7 3 vvcurveto
+          6 6 5 7 7 6 -8 -16 7 vhcurveto
+          2 -5 5 -9 4 -5 11 -16 5 -14 3 -23 2 -16 3 -10 6 -14 13 -29 3 -9 4 -14 1 -8 3 -10 2 -5 2 -5 3 -12 3 -10 rrcurveto
+          3 -10 4 -9 2 -3 8 -12 25 13 -2 15 -2 8 6 19 7 10 rrcurveto
+          2 3 2 5 3 vvcurveto
+          2 2 7 2 5 vhcurveto
+          3 5 1 6 2 vvcurveto
+          8 15 46 9 22 vhcurveto
+          4 9 5 13 1 7 2 7 4 13 4 9 3 9 4 11 1 4 3 9 6 11 9 10 4 5 4 7 2 4 rrcurveto
+          4 9 8 2 4 -8 8 -13 8 -37 -2 -11 -5 -15 0 -16 4 -15 3 -12 0 -3 -3 -14 -2 -12 0 -10 1 -20 2 -28 -3 -27 -7 -15 rrcurveto
+          -1 -4 -2 -7 -4 vvcurveto
+          -10 -11 -11 -21 -11 vhcurveto
+          -9 -5 -7 -5 -1 vvcurveto
+          1 -4 26 -7 17 -1 10 -1 12 -1 5 -2 rrcurveto
+          -1 6 6 0 2 hhcurveto
+          1 2 22 1 25 hhcurveto
+          39 8 0 4 13 hvcurveto
+          3 10 8 0 6 hhcurveto
+          7 -2 2 1 4 3 rrcurveto
+          8 9 -9 9 -21 3 rrcurveto
+          -19 4 -32 23 11 vvcurveto
+          1 -2 5 -3 5 vhcurveto
+          -6 12 -4 161 5 36 2 10 0 10 -2 14 -3 23 1 20 5 10 2 5 2 8 1 6 3 13 6 4 36 17 34 16 2 2 -1 7 -1 13 -31 6 -43 -4 rrcurveto
           endchar
         </CharString>
         <CharString name="n">
-          590 150 448 rmoveto
-          -9 -11 -32 -17 -29 -12 -59 -25 -10 -21 45 -9 rrcurveto
-          47 -10 7 -17 -109 vvcurveto
-          -107 -13 -38 -41 -13 vhcurveto
-          -11 -3 -8 -12 -9 vvcurveto
-          -15 9 -5 43 -5 vhcurveto
-          69 -9 91 8 19 16 rrcurveto
-          16 14 -33 26 -33 28 -5 82 rlineto
-          133 -8 33 70 69 hhcurveto
-          51 11 -25 -113 2 hvcurveto
-          2 -107 -12 -50 -35 -19 -58 -30 42 -29 102 1 rrcurveto
-          39 0 43 -2 14 -3 30 -7 32 22 -9 23 -4 8 -15 14 -15 8 -42 22 -7 20 4 104 3 101 -12 106 -15 -10 -5 -3 -7 5 -3 8 -14 36 -118 8 -44 -33 rrcurveto
-          -20 -14 -34 4 19 vvcurveto
-          12 -20 13 -18 -4 -12 -9 -10 -9 vhcurveto
+          590 175 462 rmoveto
+          -5 -4 -8 -8 -4 -8 -9 -15 -51 -25 -33 -6 -48 -8 -2 -19 47 -12 63 -16 1 -2 3 -142 rrcurveto
+          2 -115 0 0 -16 -21 -12 -14 -14 -8 -24 -5 rrcurveto
+          -18 -4 -9 -7 -8 vvcurveto
+          -10 13 -7 14 2 vhcurveto
+          20 4 48 2 73 1 rrcurveto
+          61 10 1 5 3 hvcurveto
+          6 4 -7 8 -9 hhcurveto
+          -9 1 -22 10 -13 10 -16 12 -9 32 5 36 2 18 0 18 -2 15 -2 15 0 13 2 8 2 7 2 20 1 18 2 37 9 35 9 10 rrcurveto
+          3 3 4 6 1 4 1 4 4 5 4 2 3 2 7 6 5 6 20 24 62 5 29 -20 30 -21 9 -59 -6 -128 -2 -41 -1 -39 1 -8 4 -28 -25 -25 -46 -14 rrcurveto
+          -14 -5 -4 -7 10 -5 11 -6 212 -1 7 6 11 10 -12 12 -28 7 -18 4 -17 16 -5 19 -3 8 -1 45 -1 83 -1 139 -3 19 -16 24 -29 44 -50 15 -71 -13 rrcurveto
+          -21 -4 -32 -33 -29 -29 -4 -3 -9 1 rlinecurve
+          -10 1 1 38 1 38 -9 9 -11 11 -3 0 -13 -7 rlinecurve
+          endchar
+        </CharString>
+        <CharString name="n.sc">
+          595 42 465 rmoveto
+          -18 -15 7 -15 27 -2 10 -1 13 -3 6 -3 13 -7 24 -30 4 -16 4 -16 1 -185 -3 -56 -3 -47 -1 -2 -16 -11 -6 -4 -10 -7 -6 -5 rrcurveto
+          -5 -4 -13 -5 -10 -2 rrcurveto
+          -22 -5 -10 -5 -9 vvcurveto
+          -9 5 0 120 -1 vhcurveto
+          109 3 0 6 8 -15 8 -29 8 hvcurveto
+          -41 11 -19 26 -7 54 -4 30 2 172 5 7 9 10 24 -13 18 -24 7 -9 15 -20 12 -14 12 -14 13 -18 4 -7 5 -8 13 -16 12 -12 11 -12 13 -16 4 -7 rrcurveto
+          3 -7 5 -7 2 -1 3 -1 6 -7 5 -7 4 -8 12 -15 10 -11 10 -11 10 -14 4 -5 6 -10 26 -32 5 -4 5 -4 17 1 4 4 5 5 0 9 -6 23 -4 15 0 25 1 114 rrcurveto
+          75 1 73 14 vvcurveto
+          25 vlineto
+          15 16 rlineto
+          16 18 12 7 25 8 36 11 11 14 -22 6 rrcurveto
+          -16 4 -184 -3 -8 -4 -16 -9 8 -7 43 -16 52 -20 10 -17 -2 -60 -1 -20 -1 -20 0 -6 2 -78 -2 -22 -6 -7 -15 -16 -11 7 -46 56 -9 12 -15 17 -9 9 rrcurveto
+          -8 9 -11 12 -4 6 -4 6 -8 10 -6 6 -6 7 -8 12 -4 8 -4 9 -9 14 -7 8 -7 9 -8 12 -3 6 -7 12 -43 49 -7 3 -16 6 -109 -2 -9 -6 rrcurveto
           endchar
         </CharString>
         <CharString name="nine">
-          512 211 448 rmoveto
-          -139 -31 -76 -139 55 -128 39 -91 88 -35 107 32 43 13 11 0 7 -11 22 -35 -26 -112 -40 -40 -20 -18 -61 -19 -19 8 rrcurveto
-          -10 3 -4 18 36 vvcurveto
-          29 -5 27 -7 5 vhcurveto
-          -49 39 -61 -36 2 -65 1 -32 7 -13 37 -35 45 -42 rcurveline
-          57 hlineto
-          46 20 5 20 28 hvcurveto
-          14 20 21 10 4 hhcurveto
-          10 71 111 41 15 hvcurveto
-          6 17 8 32 3 24 3 25 5 35 3 20 3 19 -3 44 -6 34 -21 110 -45 72 -71 31 -45 21 -19 1 -60 -14 rrcurveto
-          93 -72 rmoveto
-          37 -38 16 -48 -71 vvcurveto
-          -63 vlineto
-          -24 -24 -19 -19 -19 -7 -45 -4 rlinecurve
-          -58 -5 -19 28 -9 15 -10 22 -2 11 rlinecurve
-          150 -23 32 80 82 hhcurveto
-          23 19 -8 -19 19 hvcurveto
+          512 196 464 rmoveto
+          -15 -5 -18 -8 -7 -5 -7 -4 -15 -10 -12 -8 -14 -9 -13 -11 -7 -10 -7 -8 -7 -9 -3 -2 -10 -8 -10 -27 -13 -48 -8 -33 1 -12 14 -42 rrcurveto
+          -99 32 49 -34 112 hhcurveto
+          45 hlineto
+          33 17 38 20 4 0 13 -12 rlinecurve
+          9 -9 -2 -40 rlineto
+          -2 -22 -1 -29 -14 vvcurveto
+          -2 -55 -25 -47 -41 -23 -8 -4 -11 -7 -6 -4 -17 -12 -29 -3 -31 7 rrcurveto
+          -26 5 -7 14 -7 15 6 27 rlineto
+          57 14 -15 30 -41 hhcurveto
+          -39 -22 -41 -54 11 hvcurveto
+          10 -54 75 -48 67 5 29 3 45 14 16 13 35 27 51 56 7 19 3 7 5 11 4 5 rrcurveto
+          18 28 21 67 4 48 1 12 3 20 3 12 4 19 0 7 -3 15 -2 10 -3 25 -1 21 -7 100 -30 58 -72 53 -20 14 1 0 -68 14 -32 6 -16 -1 -31 -10 rrcurveto
+          89 -28 rmoveto
+          11 -4 11 -6 13 -12 32 -29 6 -8 8 -28 12 -42 1 -11 1 -59 rrcurveto
+          2 -57 -11 -19 rlineto
+          -12 -21 -18 -16 -21 -6 -7 -2 -11 -4 -7 -4 -24 -10 -37 0 -30 10 -35 11 -12 11 -7 29 -3 11 -5 16 -4 7 -10 19 -7 80 6 24 rrcurveto
+          2 9 1 11 5 vvcurveto
+          4 5 11 6 9 vhcurveto
+          6 9 4 10 3 vvcurveto
+          1 13 38 28 28 8 20 5 28 0 19 -5 rrcurveto
           endchar
         </CharString>
         <CharString name="o">
-          508 188 452 rmoveto
-          -86 -25 -87 -138 15 -88 13 -82 73 -96 68 -22 32 -11 95 4 25 14 62 33 58 66 12 48 17 70 -2 49 -21 35 rrcurveto
-          -10 20 -10 22 7 vvcurveto
-          18 -38 31 -56 30 vhcurveto
-          -50 27 -53 5 -57 -17 rrcurveto
-          92 -55 rmoveto
-          13 -4 7 -5 -3 -5 -3 -5 4 -4 7 0 46 -1 28 -159 -31 -84 -21 -53 -37 -24 -49 8 -43 8 -9 9 -23 56 -21 47 -5 112 17 17 rrcurveto
-          4 4 3 10 8 vvcurveto
-          7 9 20 12 16 vhcurveto
-          20 28 27 7 48 -13 rrcurveto
+          508 199 472 rmoveto
+          -56 -19 -57 -45 -17 -37 rrcurveto
+          -4 -9 -6 -9 -4 -2 -8 -5 -11 -31 -7 -38 -4 -19 9 -86 8 -25 17 -55 65 -71 44 -11 6 -1 18 -5 18 -5 40 -11 15 0 44 11 27 7 11 4 9 8 rrcurveto
+          7 6 17 13 14 10 rrcurveto
+          15 11 11 10 1 vvcurveto
+          2 7 11 9 12 vhcurveto
+          9 12 7 12 2 vvcurveto
+          2 6 12 6 14 vhcurveto
+          21 46 0 90 -21 34 -5 6 -4 11 -3 7 -2 7 -7 12 -6 8 -7 8 -10 13 -6 8 -6 9 -10 9 -5 4 -5 4 -9 7 -5 5 -37 33 -91 19 -47 -16 rrcurveto
+          114 -47 rmoveto
+          44 -30 22 -52 8 -95 2 -30 -10 -91 -7 -17 -33 -74 -70 -29 -70 31 -21 10 -32 37 -5 22 -2 7 -4 13 -3 9 -18 48 4 121 21 55 rrcurveto
+          55 20 39 27 59 hhcurveto
+          30 hlineto
+          26 -17 rlineto
+          endchar
+        </CharString>
+        <CharString name="o.sc">
+          504 222 475 rmoveto
+          -58 -14 -48 -29 -27 -37 -6 -8 -9 -12 -6 -7 -6 -6 -8 -15 -4 -11 -25 -68 2 8 2 -40 3 -64 8 -25 34 -49 rrcurveto
+          70 -100 92 -30 102 44 27 11 42 36 12 22 3 6 10 12 9 9 9 9 8 11 1 5 1 4 4 13 4 11 15 45 -7 81 -24 53 -43 92 -105 62 -82 -19 rrcurveto
+          78 -44 rmoveto
+          16 -8 32 -21 4 -5 15 -20 23 -165 -9 -25 -1 -3 -3 -16 -2 -15 rrcurveto
+          -79 -11 -41 -42 -70 hhcurveto
+          -37 -49 29 33 -17 hvcurveto
+          -26 51 -9 150 19 40 4 6 4 10 0 6 8 40 26 28 37 9 29 8 40 -1 18 -10 rrcurveto
           endchar
         </CharString>
         <CharString name="one">
-          350 85 451 rmoveto
-          -34 -5 -11 -13 16 -18 7 -8 9 -5 4 3 4 2 10 -6 9 -10 rrcurveto
-          18 -20 16 -190 -13 -32 -4 -10 -3 -18 1 -11 2 -17 -9 -10 -28 -12 -47 -23 -9 -12 20 -14 18 -14 186 -3 44 13 34 10 -4 21 -39 14 rrcurveto
-          -35 11 -15 25 46 14 0 57 56 vvcurveto
-          -1 109 3 7 49 16 101 34 -142 33 -157 -20 rrcurveto
+          350 44 456 rmoveto
+          -9 -15 9 -19 19 hhcurveto
+          13 25 -10 -11 14 hvcurveto
+          22 -18 1 -10 1 -176 1 -135 1 4 -36 -22 -13 -8 -15 -7 -5 -1 -33 -7 -6 -5 12 -14 rrcurveto
+          7 -8 63 2 rlineto
+          1 35 59 1 37 hhcurveto
+          68 9 1 11 10 -3 1 -56 13 hvcurveto
+          -9 2 -25 28 -6 14 -8 20 1 252 8 25 9 25 21 16 28 3 rrcurveto
+          23 3 12 6 10 vvcurveto
+          9 -9 2 -79 -42 -56 1 2 -27 vhcurveto
+          -38 2 -12 0 -5 -4 rrcurveto
           endchar
         </CharString>
         <CharString name="p">
-          558 155 458 rmoveto
-          -13 -10 -28 -14 -22 -6 rrcurveto
-          -62 -15 -2 -1 -22 vvcurveto
-          -15 11 -10 23 -9 vhcurveto
-          54 -24 2 -10 -5 -229 -4 -219 -6 -26 -41 -11 -24 -6 -16 -25 13 -13 rrcurveto
-          11 -10 219 -12 26 8 32 10 -7 32 -36 15 -47 20 -12 19 -4 68 -5 80 6 8 49 -17 51 -18 21 0 52 18 116 41 58 154 -58 116 -61 121 -85 41 -95 -45 rrcurveto
-          -35 -18 -19 28 -24 31 -4 1 -29 -26 rlinecurve
-          181 -68 rmoveto
-          18 45 -50 -20 -9 4 -11 6 -3 hvcurveto
-          14 -9 -11 -128 -18 -34 -15 -30 -28 -22 -38 -11 -37 -11 -49 58 -8 64 -12 89 13 67 39 39 21 21 18 10 9 -4 rrcurveto
-          -3 9 13 -3 7 hhcurveto
+          558 160 459 rmoveto
+          -27 -28 -41 -18 -41 -1 rrcurveto
+          -11 -12 -11 -9 -12 11 -6 23 hvcurveto
+          25 -1 19 -9 12 -17 rrcurveto
+          8 -12 3 -65 -228 vvcurveto
+          -182 -2 -18 -19 -20 vhcurveto
+          -10 -11 -7 -5 -12 -3 -23 -7 -8 -7 5 -7 rrcurveto
+          -6 5 5 -1 110 hhcurveto
+          63 55 1 1 4 hvcurveto
+          6 15 -14 15 -20 hhcurveto
+          -16 -14 7 17 -18 hvcurveto
+          -20 19 -3 19 103 vvcurveto
+          75 1 2 15 9 hhcurveto
+          5 20 -11 -9 10 hvcurveto
+          4 -4 8 -4 5 -1 5 -1 10 -5 6 -5 17 -11 53 -2 20 9 6 4 14 5 10 3 rrcurveto
+          44 12 52 68 19 69 12 46 -10 96 -19 28 -5 7 -7 10 -3 6 -3 6 -12 15 -11 13 rrcurveto
+          -12 12 -9 11 2 vvcurveto
+          9 -54 20 -31 3 vhcurveto
+          -42 4 -57 -21 -13 -24 -13 -27 -21 -1 -4 25 -1 6 -2 15 -1 13 -5 40 -14 4 -28 -29 rrcurveto
+          205 -53 rmoveto
+          23 -11 16 -14 9 -18 51 -101 -19 -167 -68 -42 -59 -37 -63 21 -32 66 -29 61 1 131 30 51 7 12 8 13 2 5 18 36 62 15 43 -21 rrcurveto
+          endchar
+        </CharString>
+        <CharString name="p.sc">
+          519 78 468 rmoveto
+          -28 -2 -18 -5 -4 -6 rrcurveto
+          -3 -5 19 -20 24 -16 30 -20 9 -46 -6 -103 -1 -28 -2 -37 0 -17 -1 -36 -7 -49 -7 -13 -2 -4 -8 -8 -7 -5 -49 -36 9 -7 96 -4 56 -2 8 0 22 5 rrcurveto
+          3 13 17 3 8 hhcurveto
+          31 0 14 27 -31 hvcurveto
+          -36 32 -19 70 18 29 rrcurveto
+          11 17 5 2 39 3 22 3 16 3 6 3 rrcurveto
+          4 7 10 2 7 hhcurveto
+          -1 7 13 0 10 hhcurveto
+          15 -1 5 2 21 10 53 25 21 21 8 34 12 47 -4 12 -47 45 -41 41 1 0 -99 9 -13 1 -24 3 -17 2 -31 3 -97 0 -47 -4 rrcurveto
+          226 -35 rmoveto
+          34 -13 20 -29 5 -46 rrcurveto
+          3 -24 -12 -26 rlineto
+          -15 -30 -8 -8 -29 -10 -26 -9 -30 0 -19 10 -18 8 -15 28 2 21 1 12 0 32 -1 22 -1 10 2 8 9 17 14 26 4 3 26 1 11 1 14 0 5 1 rrcurveto
+          6 11 -2 -3 7 hvcurveto
           endchar
         </CharString>
         <CharString name="period">
-          205 97 149 rmoveto
-          -46 -14 -15 -14 -6 -33 -8 -44 18 -36 40 -14 54 -18 48 49 -6 69 -2 30 -7 9 -23 11 -16 6 -14 6 -1 -1 rrcurveto
-          0 -8 -3 -3 -8 hvcurveto
+          205 72 118 rmoveto
+          -19 -7 -22 -31 -3 -21 -5 -57 88 -36 41 43 38 39 -6 51 -46 17 -18 7 -31 1 -17 -6 rrcurveto
           endchar
         </CharString>
         <CharString name="q">
-          539 105 398 rmoveto
-          -103 -84 0 -153 103 -90 38 -33 22 -5 77 3 rrcurveto
-          91 5 5 -46 rlineto
-          3 -29 -10 -33 -16 -18 -37 -42 8 -5 102 -13 121 -13 20 10 -32 63 -16 35 -9 81 -3 163 rrcurveto
-          -5 229 -66 4 -35 3 -67 5 -46 5 rlinecurve
-          -83 10 -62 -52 rlineto
-          205 -9 rmoveto
-          33 -37 7 -22 -4 -83 -5 -154 -68 -72 -73 73 -40 39 13 217 44 48 38 44 6 -2 49 -51 rrcurveto
+          539 397 476 rmoveto
+          -5 -2 -6 -12 -12 -26 -9 -20 -9 -17 -2 -1 -3 -1 -10 9 -14 15 -48 52 -78 18 -51 -28 rrcurveto
+          -6 -4 -12 -6 -8 -5 -13 -7 -6 -6 -26 -38 -3 -4 -7 -9 -6 -7 rrcurveto
+          -5 -6 -4 -7 -3 vvcurveto
+          -2 -4 -10 -5 -11 vhcurveto
+          -29 -63 10 -130 36 -46 3 -3 6 -10 5 -7 39 -75 120 -31 64 48 20 15 9 -1 7 -17 6 -15 0 -3 -2 -75 rrcurveto
+          -2 -77 -15 -17 -10 -12 -7 -5 -8 -1 rlinecurve
+          -31 -6 -19 -23 21 -7 7 -2 205 -1 24 2 14 2 -10 29 -16 3 -70 17 1 -7 -1 278 0 108 -2 103 -1 17 -1 20 0 33 2 30 5 62 -5 13 -23 -8 rrcurveto
+          -131 -56 rmoveto
+          17 -8 26 -26 11 -19 16 -31 3 -23 -1 -86 -1 -95 -3 -16 -24 -27 -8 -10 -10 -13 -4 -5 -28 -38 -90 24 -18 50 -4 9 -6 15 -4 8 rrcurveto
+          -5 12 -3 13 -2 21 -1 16 -3 19 -2 6 -3 8 0 6 2 12 2 8 2 19 1 15 4 55 7 18 30 40 15 20 3 1 35 4 31 4 1 -1 14 -5 rrcurveto
+          endchar
+        </CharString>
+        <CharString name="q.sc">
+          521 250 478 rmoveto
+          -128 -94 -96 -145 -134 79 -95 104 -9 hvcurveto
+          -57 -35 -95 -50 -37 vvcurveto
+          -35 35 4 24 19 vhcurveto
+          38 32 16 10 49 -18 4 -2 5 -2 5 -1 83 -30 112 -39 63 152 -10 14 rcurveline
+          -60 -59 -54 14 -56 14 -36 9 -38 9 -41 -9 69 39 rcurveline
+          105 6 99 100 131 vvcurveto
+          146 -90 97 -131 vhcurveto
+          -3 -25 rmoveto
+          93 39 -88 -134 -110 -41 -98 -86 -91 -42 101 120 111 36 98 92 hvcurveto
+          endchar
+        </CharString>
+        <CharString name="question">
+          439 169 701 rmoveto
+          -7 -3 -13 -5 -10 -3 -38 -12 -36 -42 -16 -53 rrcurveto
+          -11 -35 5 -21 rlineto
+          -45 11 19 -20 32 hhcurveto
+          50 9 48 47 -42 hvcurveto
+          -19 22 -8 25 7 17 5 13 31 24 22 8 34 11 56 -10 26 -22 37 -30 17 -88 -22 -44 -3 -5 -4 -10 -3 -7 rrcurveto
+          -7 -20 -16 -19 -36 -31 -40 -34 1 2 -5 -51 rrcurveto
+          -99 -9 4 -37 21 hhcurveto
+          12 1 2 68 4 hvcurveto
+          4 67 0 2 18 6 6 2 12 6 7 4 8 5 14 6 8 3 24 8 37 35 11 26 30 67 1 59 -28 56 rrcurveto
+          -7 13 -5 12 2 vvcurveto
+          2 -12 14 -15 15 vhcurveto
+          -26 26 -2 2 -29 11 -37 14 -56 4 -22 -8 rrcurveto
+          33 -604 rmoveto
+          -3 -7 -2 -1 -11 2 -32 5 -13 -46 25 -33 45 -58 85 49 -32 65 -13 27 -41 15 -8 -18 rrcurveto
+          endchar
+        </CharString>
+        <CharString name="quotedblleft">
+          455 122 681 rmoveto
+          -9 -10 -11 -14 -3 -7 -3 -7 -7 -11 -5 -6 -17 -22 -14 -33 -5 -29 -3 -16 -3 -17 -2 -5 rrcurveto
+          -1 -5 -1 -18 0 -17 3 -85 73 -54 42 51 23 26 -10 37 -39 37 -22 22 -4 10 0 41 1 44 6 16 34 46 24 31 2 5 -9 5 -13 7 -9 -4 -18 -18 rrcurveto
+          252 1 rmoveto
+          -5 -7 -7 -8 -3 -3 rrcurveto
+          -3 -2 -4 -8 -4 -8 -3 -8 -6 -10 -4 -4 -4 -5 -6 -12 -2 -9 -3 -9 -5 -11 -3 -5 -19 -23 -9 -76 10 -41 13 -49 35 -34 31 7 50 11 10 57 -40 38 rrcurveto
+          -46 43 0 1 42 vvcurveto
+          35 2 6 16 17 vhcurveto
+          5 6 5 10 2 7 2 8 6 8 11 10 rrcurveto
+          13 12 3 4 10 vvcurveto
+          1 12 -15 1 -14 1 -1 0 -9 -14 rlinecurve
+          endchar
+        </CharString>
+        <CharString name="quotedblright">
+          459 313 694 rmoveto
+          -35 -18 4 -41 42 -49 32 -37 2 -7 -4 -42 rrcurveto
+          -4 -34 -18 -31 rlineto
+          -11 -17 -13 -20 -6 -6 -6 -7 -4 -7 1 -3 rrcurveto
+          1 -2 1 -3 -2 vvcurveto
+          -4 9 -8 5 7 30 30 11 5 vhcurveto
+          2 6 7 9 6 7 rrcurveto
+          7 6 5 7 3 vvcurveto
+          2 5 11 6 10 vhcurveto
+          6 12 7 20 4 14 3 15 5 19 3 10 8 30 -3 32 -16 29 rrcurveto
+          -3 7 -3 7 2 vvcurveto
+          6 -21 18 -18 11 vhcurveto
+          -18 11 -14 1 -16 -8 rrcurveto
+          -245 -3 rmoveto
+          -12 -6 -18 -20 -10 vvcurveto
+          -14 20 -38 22 -28 vhcurveto
+          20 -25 6 -16 -30 vvcurveto
+          -20 -18 -48 -12 -13 vhcurveto
+          -6 -5 -6 -9 -2 -5 -3 -6 -4 -6 -3 -2 rrcurveto
+          -9 -11 8 -19 15 hhcurveto
+          13 35 43 38 17 hvcurveto
+          25 55 5 11 7 vvcurveto
+          4 2 11 3 9 vhcurveto
+          22 80 -59 94 -59 -23 rrcurveto
+          endchar
+        </CharString>
+        <CharString name="quoteright">
+          209 62 707 rmoveto
+          -36 -19 5 -62 40 -28 50 -37 -4 -95 -54 -58 rrcurveto
+          -25 -26 -3 -8 12 -7 15 -11 12 7 23 34 6 8 12 16 9 12 9 12 8 13 1 4 1 5 6 19 6 19 24 74 -3 57 -28 41 -22 32 -36 13 -28 -15 rrcurveto
           endchar
         </CharString>
         <CharString name="r">
-          437 111 438 rmoveto
-          -36 -17 -34 -17 -6 -2 -18 -6 20 -29 29 -12 35 -14 6 -23 1 -109 1 -104 -8 -26 -31 -15 -17 -8 -8 -10 2 -11 rrcurveto
-          3 -17 106 -3 rlineto
-          100 -3 34 7 25 vvcurveto
-          3 -18 14 -20 12 vhcurveto
-          -39 21 -4 40 rlineto
-          -12 113 33 128 44 8 12 3 5 -4 -3 -9 rrcurveto
-          -24 -9 39 -43 29 hhcurveto
-          36 14 19 48 7 hvcurveto
-          5 38 -27 21 -49 39 -49 1 -40 -39 rlinecurve
-          -25 -22 -17 -3 19 vvcurveto
-          6 -6 14 -6 9 vhcurveto
-          -13 16 -66 -34 rlineto
+          437 172 477 rmoveto
+          -3 -1 -12 -11 -11 -12 -10 -11 -13 -12 -5 -2 -5 -2 -11 -6 -7 -5 -13 -8 -4 -1 -14 2 -15 2 -2 -1 -9 -9 rrcurveto
+          -10 -9 11 -11 rlineto
+          -9 10 4 -2 11 hhcurveto
+          28 29 -25 -30 8 hvcurveto
+          4 -15 0 -179 -4 -25 -2 -16 -15 -28 -13 -11 -2 -2 -12 -5 -12 -3 rrcurveto
+          -28 -7 -8 -13 19 -7 10 -4 207 0 10 4 17 7 -5 13 -22 4 -35 6 -20 14 -5 22 -13 50 4 144 15 46 3 9 3 13 1 6 2 15 27 37 16 10 rrcurveto
+          24 15 14 -8 3 -31 6 -56 43 -24 35 35 27 27 -17 72 -38 20 -13 7 -37 5 -17 -4 -26 -6 -26 -26 -21 -41 -15 -29 -11 10 3 40 5 55 -11 24 -27 -7 rrcurveto
+          endchar
+        </CharString>
+        <CharString name="r.sc">
+          600 35 467 rmoveto
+          -16 -11 12 -12 25 1 33 1 25 -20 7 -35 6 -24 7 -121 -1 -55 -2 -104 -3 -21 -17 -18 rrcurveto
+          -14 -14 -2 -1 -28 -6 -33 -6 -10 -6 9 -9 8 -9 253 2 6 8 7 9 -12 7 -26 2 -12 1 -13 3 -3 2 -10 6 -17 26 -2 13 -5 25 -5 106 4 6 rrcurveto
+          8 16 45 -2 51 -20 23 -8 16 -28 5 -39 18 -124 2 -2 116 -1 rrcurveto
+          70 -1 12 2 10 vvcurveto
+          7 -8 3 -23 3 vhcurveto
+          -48 5 -23 18 -27 53 -23 44 -14 21 -12 9 -6 4 -12 9 -9 7 rrcurveto
+          -15 12 -7 8 7 vvcurveto
+          6 23 13 21 7 vhcurveto
+          15 4 12 6 11 10 rrcurveto
+          8 9 9 6 1 hhcurveto
+          10 21 46 20 50 -31 31 -76 28 hvcurveto
+          -30 11 15 -1 -202 -2 -43 -1 -43 1 -8 1 -13 2 -5 -1 -6 -4 rrcurveto
+          288 -26 rmoveto
+          26 -9 3 -3 15 -30 27 -53 -4 -37 -35 -37 -14 -16 -3 -1 -27 -6 -56 -13 -32 1 -13 15 -12 13 1 141 11 18 10 15 20 5 51 3 rrcurveto
+          7 14 -3 -3 11 hvcurveto
           endchar
         </CharString>
         <CharString name="s">
-          399 117 465 rmoveto
-          -16 -5 -12 -8 -3 vvcurveto
-          -4 -11 -14 -13 -15 vhcurveto
-          -17 -19 -10 -24 -4 -36 rrcurveto
-          -6 -53 34 -38 32 -37 89 -23 90 -23 9 -26 rlineto
-          13 -38 -17 -22 -45 -4 -55 -5 -36 20 -29 50 -27 44 -29 24 -17 -11 rrcurveto
-          -6 -3 -4 -41 -44 vvcurveto
-          -97 10 -17 45 24 vhcurveto
-          36 18 22 1 14 -17 15 -18 83 -1 37 18 82 37 21 104 -55 80 rrcurveto
-          -30 45 15 24 rlineto
-          17 24 7 107 -14 14 -4 3 -38 5 -42 1 -43 1 -41 4 -8 3 -8 3 -19 -2 -15 -6 rrcurveto
-          115 -78 rmoveto
-          32 -25 40 -73 -19 1 rrcurveto
-          -7 -39 10 13 -41 hvcurveto
-          -74 22 -1 28 rlineto
-          17 1 16 2 5 vhcurveto
-          9 16 71 -9 26 -21 rrcurveto
+          399 124 474 rmoveto
+          -39 -7 -27 -24 -14 -40 -25 -70 12 -56 48 -42 rrcurveto
+          21 -19 29 -9 70 -9 71 -10 27 -15 19 -40 7 -13 -4 -48 -8 -16 -21 -42 -125 12 -31 48 -3 4 -10 10 -10 8 -9 9 -12 14 -5 9 -5 8 -6 8 -1 1 rrcurveto
+          -2 2 -4 8 -3 9 -6 18 -10 7 -10 -5 -7 -4 -4 -51 1 -81 1 -57 12 -14 22 28 rrcurveto
+          28 22 2 1 17 hhcurveto
+          11 11 -3 -8 16 hvcurveto
+          57 -28 45 -5 42 14 52 19 37 62 -4 60 -6 71 -22 34 -52 23 -19 9 -13 3 -64 12 rrcurveto
+          -102 20 -40 54 49 51 27 28 39 6 41 -20 7 -3 11 -5 7 -3 22 -9 28 -27 7 -20 18 -48 16 -20 10 13 6 8 -2 143 -6 8 -7 9 -9 -3 -17 -15 rrcurveto
+          -9 -8 -10 -6 -4 hhcurveto
+          -3 -23 6 8 -24 hvcurveto
+          -46 16 -24 2 -34 -7 rrcurveto
+          endchar
+        </CharString>
+        <CharString name="s.sc">
+          414 116 468 rmoveto
+          -76 -32 -31 -76 31 -76 17 -44 26 -17 74 -15 134 -29 19 -10 15 -55 rrcurveto
+          5 -20 -10 -20 -9 -17 -5 -5 -18 -12 rlinecurve
+          -21 -15 -94 0 -20 14 -32 20 -24 31 -21 42 rlinecurve
+          -9 20 -8 18 1 vvcurveto
+          4 -13 12 -5 -11 -2 -18 -85 1 vhcurveto
+          1 -73 0 -9 6 -3 8 -7 2 1 12 13 rrcurveto
+          30 32 6 1 46 -22 38 -17 13 -4 37 -3 32 -3 10 3 36 21 49 29 24 40 6 61 2 17 0 4 -8 15 -5 9 -6 13 -2 8 -4 12 -6 7 -21 18 rrcurveto
+          -31 27 0 0 -42 3 -18 2 -21 3 -8 2 -53 15 -26 9 -10 7 -6 5 -11 8 -7 5 -39 26 5 45 46 32 41 27 70 -12 37 -40 rrcurveto
+          17 -19 31 -47 -8 vvcurveto
+          -14 9 -13 9 16 6 9 19 -5 vhcurveto
+          -2 9 -1 29 32 vvcurveto
+          1 75 -6 8 -31 -29 -22 -19 -7 -2 -19 11 rrcurveto
+          5 -9 -8 4 -3 hhcurveto
+          -2 -8 3 3 -7 hvcurveto
+          5 -9 -11 3 -17 hhcurveto
+          -13 -15 1 2 -4 hvcurveto
+          -5 1 -12 -3 -19 -8 rrcurveto
+          endchar
+        </CharString>
+        <CharString name="semicolon">
+          214 94 468 rmoveto
+          -25 -5 -28 -33 -25 vvcurveto
+          -1 -40 49 -38 36 12 28 9 17 25 1 35 0 24 0 1 -11 11 -18 19 -25 9 -23 -4 rrcurveto
+          -31 -336 rmoveto
+          -31 -16 -3 -59 29 -20 53 -37 13 -40 -21 -66 -5 -16 -8 -19 -5 -6 -14 -18 -12 -23 2 -5 rrcurveto
+          2 -8 22 2 8 8 10 11 12 17 8 14 3 7 8 14 6 9 6 10 7 18 4 13 3 13 5 16 3 6 8 13 2 48 -4 33 -9 59 -58 43 -44 -21 rrcurveto
           endchar
         </CharString>
         <CharString name="seven">
-          460 68 465 rmoveto
-          -6 -7 -8 -24 -3 -21 -3 -21 -5 -34 -5 -20 -18 -73 35 -30 31 64 16 36 35 9 104 -5 rrcurveto
-          81 -4 2 -12 -64 -100 rrcurveto
-          -26 -42 -22 -39 -5 vvcurveto
-          -4 -8 -16 -12 -14 vhcurveto
-          -33 -42 -56 -149 3 -39 5 -63 31 -33 47 11 33 9 18 42 6 88 6 75 32 134 17 29 5 8 17 35 16 35 17 34 16 31 5 3 rrcurveto
-          10 6 40 86 15 vvcurveto
-          22 -44 8 -119 vhcurveto
-          -95 1 -35 3 -13 11 -24 17 -15 1 -14 -16 rrcurveto
+          460 72 489 rmoveto
+          -2 -2 -3 -15 -3 -16 -3 -17 -2 -14 -1 -2 -6 -9 -16 -91 -2 -41 -1 -15 rcurveline
+          12 hlineto
+          13 -3 -5 46 14 hvcurveto
+          7 22 12 17 18 12 rrcurveto
+          15 10 104 -2 rlineto
+          114 -3 0 0 -19 vvcurveto
+          -12 -25 -53 -14 -17 vhcurveto
+          -5 -7 -7 -11 -2 -6 -3 -7 -5 -8 -3 -4 -3 -3 -7 -11 -6 -10 -5 -10 -7 -11 -3 -3 -3 -4 -7 -10 -5 -11 -61 -112 -23 -50 -15 -44 rrcurveto
+          -15 -43 2 -37 2 -37 12 -17 23 -33 40 1 23 35 rlinecurve
+          12 17 3 17 4 74 5 105 24 90 52 107 7 14 6 15 1 5 1 5 7 13 7 12 7 12 13 23 9 15 9 16 12 18 4 6 rrcurveto
+          11 15 16 32 7 vvcurveto
+          24 -1 0 -149 1 vhcurveto
+          -162 1 10 -1 -23 22 -18 19 -6 2 -6 -7 rrcurveto
           endchar
         </CharString>
         <CharString name="six">
-          512 229 657 rmoveto
-          -125 -43 -74 -146 3 -196 rrcurveto
-          2 -94 28 -56 rlineto
-          64 -130 107 -36 124 68 94 50 46 96 -26 87 -14 47 -43 56 -40 20 -30 16 -92 0 -40 -15 -15 -6 -21 -3 -11 4 rrcurveto
-          -20 6 7 36 20 110 8 22 31 32 rlinecurve
-          27 25 15 8 27 hhcurveto
-          43 7 -11 -53 -2 hvcurveto
-          -1 -23 4 -29 7 -13 rrcurveto
-          13 -24 34 5 25 4 14 9 14 24 rlinecurve
-          20 33 -14 40 -27 81 -87 31 -100 -34 rlinecurve
-          72 -316 rmoveto
-          61 -30 11 -53 -30 -132 rrcurveto
-          -59 -13 -26 -22 -61 hhcurveto
-          -36 hlineto
-          -25 40 -35 51 -12 112 20 56 rlinecurve
-          15 36 40 10 rlineto
-          23 5 21 4 2 1 3 1 19 -9 23 -11 rrcurveto
+          512 261 698 rmoveto
+          -53 -12 -61 -45 -30 -46 -7 -12 -11 -17 -6 -10 -18 -26 -5 -13 -13 -44 rrcurveto
+          -22 -76 -2 -13 -72 vvcurveto
+          -93 9 -41 35 -71 vhcurveto
+          40 -82 104 -52 80 22 69 19 -11 -6 54 51 14 13 14 13 3 2 2 2 6 11 4 10 3 10 6 16 3 9 rrcurveto
+          23 63 -14 97 -37 35 -5 5 -7 9 -4 6 -3 6 -10 8 -9 4 -8 5 -12 7 -7 4 -44 28 -101 -2 -42 -31 -14 -10 -28 -3 -7 8 -6 8 1 66 6 15 rrcurveto
+          3 7 4 17 2 15 7 63 9 16 53 47 33 30 70 6 26 -25 14 -12 1 -15 -10 -39 -12 -52 6 -20 33 -9 55 -15 38 71 -32 59 -39 70 -63 29 -77 -18 rrcurveto
+          46 -325 rmoveto
+          58 -20 22 -55 -4 -109 rrcurveto
+          -2 -80 -9 -21 -42 -33 -40 -32 -27 -5 -50 18 -36 13 -8 8 -20 41 -18 41 -4 23 2 78 1 87 22 34 61 9 11 2 10 2 1 1 3 3 59 -2 10 -3 rrcurveto
           endchar
         </CharString>
         <CharString name="space">
           244 endchar
         </CharString>
         <CharString name="t">
-          373 157 601 rmoveto
-          -7 -9 -14 -29 -10 -27 -9 -28 -18 -31 -13 -11 -13 -11 -19 -16 -12 -10 -26 -21 11 -22 41 -5 rrcurveto
-          26 -2 2 -127 rlineto
-          1 -69 1 -71 -18 vvcurveto
-          -48 1 45 -41 52 hhcurveto
-          62 50 30 49 17 hvcurveto
-          23 63 4 58 -16 20 rrcurveto
-          -13 18 -15 -19 rlineto
-          -8 -10 -7 -27 -22 vvcurveto
-          -21 -6 -28 -9 -12 vhcurveto
-          -18 -25 -39 -3 -10 23 rrcurveto
-          26 -12 -4 229 11 hhcurveto
-          6 3 6 6 -2 hvcurveto
-          -1 8 15 5 30 2 27 1 27 7 7 8 rrcurveto
-          13 13 -14 21 rlineto
-          16 -12 -14 4 -31 hhcurveto
-          -56 -11 15 65 8 hvcurveto
-          7 51 -19 18 -19 17 -13 -16 rlineto
+          373 161 584 rmoveto
+          -8 -9 -2 -4 -12 vvcurveto
+          -49 -46 -77 -38 -13 vhcurveto
+          -54 -20 2 -25 57 -3 rrcurveto
+          46 -2 -4 15 1 -157 1 -171 0 -1 4 -8 9 -25 27 -20 34 -7 67 -14 33 15 29 55 20 36 5 23 1 47 rrcurveto
+          37 -2 9 -10 -9 -3 -9 -41 -3 vhcurveto
+          -1 -20 -3 -24 -1 -9 rrcurveto
+          -3 -9 -2 -10 -4 vvcurveto
+          -17 -3 -44 -34 -19 hhcurveto
+          -16 -19 20 21 -6 hvcurveto
+          -11 37 -4 251 10 8 12 11 7 1 44 1 rrcurveto
+          49 7 2 17 19 -12 3 -43 -4 hvcurveto
+          -33 -4 -14 2 -14 11 rrcurveto
+          -7 5 1 75 rlineto
+          72 0 3 -6 8 vhcurveto
+          -8 10 -5 0 -13 -12 rrcurveto
+          endchar
+        </CharString>
+        <CharString name="t.sc">
+          498 329 467 rmoveto
+          -12 -3 -10 0 -11 2 -20 4 -231 -1 -10 -3 -9 -4 0 -13 9 -14 8 -15 5 -38 0 -65 1 -45 0 -7 5 -3 8 -5 7 9 2 16 rrcurveto
+          1 12 6 26 14 51 3 14 32 40 11 5 60 25 7 -3 10 -54 5 -26 0 -193 -5 -71 -4 -60 -15 -19 -46 -6 -22 -2 -9 -6 5 -9 3 -7 1 0 58 3 rrcurveto
+          1 33 33 1 8 hhcurveto
+          8 27 0 -1 25 hvcurveto
+          50 15 2 9 5 -4 2 -14 3 hvcurveto
+          -35 7 -20 11 -8 15 rrcurveto
+          -8 15 -2 33 153 vvcurveto
+          161 vlineto
+          8 13 rlineto
+          12 23 32 -7 35 -33 27 -27 6 -9 9 -40 5 -20 5 -23 2 -9 rrcurveto
+          -12 3 3 -4 4 hhcurveto
+          6 0 4 48 2 hvcurveto
+          1 28 3 30 2 8 19 86 4 -6 -79 2 -40 1 -22 -1 -12 -4 rrcurveto
           endchar
         </CharString>
         <CharString name="three">
-          466 176 451 rmoveto
-          -32 -9 -65 -30 12 -1 5 0 -5 -10 -11 -12 -33 -37 -9 -25 9 -31 20 -67 34 -21 43 27 rrcurveto
-          18 11 -9 65 -8 64 17 13 rlineto
-          7 10 24 6 20 hhcurveto
-          43 35 -36 -42 -3 hvcurveto
-          -1 -14 2 -16 4 -6 3 -6 -8 -26 -11 -28 rrcurveto
-          -19 -39 -12 -13 -32 -13 -63 -25 -3 -30 61 -6 37 -4 61 -71 8 -49 rrcurveto
-          -80 14 -49 -65 -75 hhcurveto
-          -56 -20 17 42 8 hvcurveto
-          16 83 -23 44 -50 -20 -43 -15 -9 -15 2 -55 2 -58 10 -16 56 -32 150 -85 186 103 -4 167 -1 54 -16 29 -57 54 rrcurveto
-          -39 36 35 36 rlineto
-          41 42 19 48 -8 45 -15 81 -121 60 -95 -26 rrcurveto
+          466 178 469 rmoveto
+          -9 -2 -12 -6 -5 -3 -5 -4 -12 -7 -9 -4 -19 -10 -25 -27 -13 -28 rrcurveto
+          -56 -27 23 -65 47 hhcurveto
+          25 8 8 33 9 hvcurveto
+          4 15 -3 7 -19 33 -19 31 4 19 28 19 30 19 56 5 31 -13 24 -10 22 -33 8 -38 rrcurveto
+          8 -37 0 -5 -4 -14 -3 -7 -3 -12 -1 -9 -2 -11 -3 -7 -8 -9 -6 -7 -8 -10 -2 -5 -7 -12 -16 -10 -51 -23 -60 -27 -1 -5 47 -9 48 -8 40 -23 24 -32 rrcurveto
+          7 -8 8 -10 3 -5 8 -10 15 -55 1 -21 0 -48 -19 -34 -44 -30 -23 -16 -51 -8 -32 6 -52 10 -18 14 2 28 2 14 1 3 15 27 4 8 3 12 1 14 rrcurveto
+          2 21 -14 14 -15 15 -9 1 -29 -8 rlinecurve
+          -34 -11 -22 -54 17 -32 3 -6 5 -11 4 -8 28 -61 97 -40 82 17 44 8 55 31 22 30 5 6 8 8 4 4 4 3 6 10 3 8 3 8 3 8 2 1 rrcurveto
+          13 8 8 72 -9 33 -18 66 -24 29 -68 42 -18 11 19 28 50 36 31 22 10 23 1 42 0 28 -1 1 -20 26 -32 43 -25 19 -40 16 -22 7 -67 1 -27 -7 rrcurveto
           endchar
         </CharString>
         <CharString name="two">
-          442 185 463 rmoveto
-          -79 -13 -73 -70 -63 vvcurveto
-          -67 47 -49 42 26 vhcurveto
-          25 16 3 26 -15 53 -8 28 -1 21 6 12 11 21 70 17 6 -17 2 -6 5 -3 4 3 5 2 11 -3 9 -8 rrcurveto
-          13 -9 4 -17 -38 vvcurveto
-          -64 -29 -49 -81 -64 vhcurveto
-          -110 -87 -26 -32 27 -17 rrcurveto
-          -3 6 56 -3 63 hhcurveto
-          117 hlineto
-          22 -20 18 -17 6 -2 12 10 rlinecurve
-          16 14 40 116 36 vvcurveto
-          31 -36 0 -25 -32 vhcurveto
-          -20 -26 -52 -13 -42 12 rrcurveto
-          -28 8 40 37 rlineto
-          21 20 34 25 19 10 95 49 4 134 -92 43 -53 25 -37 5 -52 -8 rrcurveto
+          442 228 473 rmoveto
+          -59 -3 -28 -8 -22 -17 -6 -5 -13 -10 -11 -8 rrcurveto
+          -32 -22 -15 -24 -7 -41 -7 -38 14 -32 31 -14 51 -23 35 64 -43 39 -43 40 34 59 69 5 46 4 23 -7 30 -24 31 -26 0 -75 -31 -40 -4 -5 -6 -10 -3 -6 rrcurveto
+          -6 -15 -49 -49 -14 -5 -6 -3 -8 -7 -5 -7 -5 -6 -9 -9 -7 -5 -88 -64 -7 -6 -11 -16 -17 -26 10 -9 41 5 34 4 52 3 22 -1 9 0 30 1 26 2 rrcurveto
+          64 4 3 -2 15 -33 8 -18 12 5 11 24 10 22 14 50 7 37 3 12 3 14 3 5 9 23 -21 2 -16 -23 -23 -32 -22 -11 -49 -1 -51 -2 -60 4 -3 5 rrcurveto
+          -2 6 17 22 11 6 5 2 10 7 8 6 7 6 12 8 7 4 6 4 19 14 17 12 16 12 19 13 6 3 14 7 34 36 7 15 16 38 -10 55 -27 22 -42 35 -57 28 -19 -5 rrcurveto
+          -1 -8 0 -1 -8 hvcurveto
           endchar
         </CharString>
         <CharString name="u">
-          578 143 474 rmoveto
-          -14 -11 -31 -17 -25 -11 rrcurveto
-          -24 -10 -21 -14 -5 vvcurveto
-          -5 16 -13 18 -12 vhcurveto
-          40 -25 -2 9 2 -156 1 -136 11 -28 64 -28 44 -20 23 4 62 35 21 11 18 9 2 -2 1 -2 7 -12 6 -12 rrcurveto
-          12 -23 45 7 rlineto
-          26 4 32 4 15 1 15 2 19 7 8 7 rrcurveto
-          16 12 -16 18 rlineto
-          11 -10 -13 8 -8 hhcurveto
-          -29 -8 70 229 3 hvcurveto
-          2 126 -8 12 -57 -49 -16 -14 -29 -12 -18 -4 rrcurveto
-          -47 -7 -17 -11 -21 vvcurveto
-          -12 11 -9 20 -5 vhcurveto
-          47 -13 14 -28 -4 -77 -4 -77 -16 -57 -27 -24 -24 -22 -54 0 -20 22 -16 18 rcurveline
-          178 vlineto
-          1 98 -3 85 -3 6 -11 16 -18 -3 -29 -22 rrcurveto
+          578 177 464 rmoveto
+          -8 -3 -19 -14 -15 -14 -10 -9 -30 -10 -32 -4 -36 -6 -13 -32 34 1 25 0 37 -19 8 -18 1 -2 2 -58 1 -69 rrcurveto
+          2 -123 10 -24 36 -85 108 -8 73 76 rlinecurve
+          25 27 11 -4 -37 vvcurveto
+          -28 17 -11 28 8 vhcurveto
+          7 3 28 3 27 2 69 4 6 14 -60 20 -28 9 -5 8 -7 42 -7 42 -1 17 4 13 2 7 0 19 -2 27 -2 28 0 40 2 51 5 98 0 0 -6 9 rrcurveto
+          -10 15 -8 -2 -26 -24 -21 -20 -3 -2 -21 -4 -24 -5 -11 -5 -14 -11 -8 -6 0 0 -9 6 -9 5 0 0 -7 -5 -13 -13 11 -18 17 9 8 5 3 -1 37 -18 rrcurveto
+          24 -12 13 -24 -33 vvcurveto
+          -8 2 -15 2 -10 vhcurveto
+          4 -16 0 -2 -5 -16 rrcurveto
+          -5 -14 -1 -8 0 -30 1 -31 -1 -7 -5 -10 -13 -29 -13 -19 -8 -4 -4 -3 -6 -4 -2 -3 rrcurveto
+          -8 -7 -39 -18 -11 hhcurveto
+          -11 -41 16 8 -9 hvcurveto
+          -3 2 -5 11 -4 12 -11 34 -4 281 10 21 9 17 -2 15 -14 9 -8 6 -2 0 -10 -4 rrcurveto
+          endchar
+        </CharString>
+        <CharString name="u.sc">
+          556 40 468 rmoveto
+          -24 -10 14 -19 38 -10 rrcurveto
+          14 -3 22 -16 8 -14 8 -12 1 -44 -4 -60 -5 -62 7 -112 11 -28 11 -29 36 -33 33 -11 57 -19 82 7 34 26 20 16 33 45 4 19 8 34 4 159 -7 39 rrcurveto
+          -8 44 19 33 44 20 25 12 9 10 -9 9 -6 5 -176 2 -8 -5 -11 -7 10 -10 36 -19 31 -16 13 -13 5 -22 3 -16 1 -67 -3 -5 -1 -1 1 -24 2 -29 rrcurveto
+          3 -51 -9 -34 rlineto
+          -5 -18 -4 -19 -6 vvcurveto
+          -23 -12 -17 -27 -18 vhcurveto
+          -25 -16 rlineto
+          -29 hlineto
+          -36 -26 7 17 -21 hvcurveto
+          -29 23 -6 34 1 157 1 141 4 12 49 14 rrcurveto
+          18 6 15 9 6 vvcurveto
+          7 -12 6 -11 -2 vhcurveto
+          -15 -3 -88 1 -32 4 -31 3 -46 0 -9 -4 rrcurveto
           endchar
         </CharString>
         <CharString name="v">
-          537 356 443 rmoveto
-          -37 -6 -7 -22 29 -24 rrcurveto
-          25 -19 -7 -42 rlineto
-          -55 -9 -35 -80 -17 hhcurveto
-          -16 -60 124 33 13 9 20 12 13 hvcurveto
-          34 35 -20 8 -119 -3 -117 -3 -18 -10 53 -31 23 -14 21 -28 26 -50 rrcurveto
-          20 -41 17 -38 -6 vvcurveto
-          -10 20 -50 49 -108 vhcurveto
-          14 -28 11 -13 12 2 23 5 44 69 18 60 9 29 18 46 11 28 13 28 14 34 4 11 4 13 20 29 23 22 rrcurveto
-          39 39 -15 12 -16 12 -72 4 -50 -8 rlinecurve
+          537 383 464 rmoveto
+          -37 -1 -18 -4 -7 vvcurveto
+          -8 12 -10 14 -5 vhcurveto
+          38 -12 17 -34 -16 -34 -3 -6 -3 -13 -1 -10 -1 -9 -8 -23 -9 -21 rrcurveto
+          -29 -68 -8 -19 -3 vvcurveto
+          -1 -4 -7 -5 -7 vhcurveto
+          -16 -21 -12 6 -10 33 -2 10 -5 12 -3 4 -3 5 -3 7 -1 5 rrcurveto
+          -1 4 -6 13 -5 11 -10 20 -13 37 -17 52 -16 51 8 15 52 15 17 5 0 10 -16 4 -26 6 -193 -3 -7 -7 rrcurveto
+          -13 -13 10 -15 22 hhcurveto
+          13 28 -17 -15 12 hvcurveto
+          9 -12 23 -49 6 -18 2 -7 4 -11 3 -6 3 -5 4 -11 3 -8 rrcurveto
+          2 -7 5 -11 5 -6 rrcurveto
+          7 -11 15 -38 -7 vvcurveto
+          -2 6 -17 8 -18 vhcurveto
+          7 -19 10 -23 4 -11 4 -11 7 -17 4 -9 3 -9 5 -14 3 -8 14 -44 28 4 9 48 2 13 7 23 5 13 rrcurveto
+          6 13 5 13 3 vvcurveto
+          4 5 14 6 14 vhcurveto
+          27 58 9 25 7 vvcurveto
+          4 3 10 3 9 vhcurveto
+          3 8 6 16 3 10 4 11 7 15 5 9 5 9 6 12 2 8 7 23 8 11 26 19 rrcurveto
+          32 24 8 8 9 vvcurveto
+          14 -25 2 -101 -6 vhcurveto
+          endchar
+        </CharString>
+        <CharString name="v.sc">
+          532 28 471 rmoveto
+          -20 vlineto
+          42 -4 7 -17 16 -38 rrcurveto
+          162 -397 29 0 143 377 20 54 10 21 47 4 rlinecurve
+          20 -174 -20 vlineto
+          75 -2 5 -20 -18 -59 rrcurveto
+          -88 -257 -104 280 -17 44 3 12 53 2 rlinecurve
+          20 -211 vlineto
           endchar
         </CharString>
         <CharString name="w">
-          735 70 444 rmoveto
-          -54 -8 -3 -25 51 -26 rrcurveto
-          39 -20 30 -78 rlineto
-          17 -43 13 -40 -6 vvcurveto
-          -6 6 -15 8 -11 vhcurveto
-          8 -12 9 -26 3 -18 9 -53 33 -47 24 4 16 2 11 20 24 74 18 51 20 52 7 13 rrcurveto
-          12 23 13 -19 rlineto
-          8 -9 7 -15 -8 vvcurveto
-          -9 5 -12 7 -6 vhcurveto
-          -7 6 1 -5 -4 hhcurveto
-          -4 1 -6 -6 4 hvcurveto
-          6 -7 10 -28 6 -29 7 -27 14 -31 9 -8 rrcurveto
-          19 -17 29 32 rlineto
-          17 18 11 18 -3 5 -3 4 8 32 14 33 13 34 23 60 15 40 19 52 20 33 27 26 30 29 7 11 -10 6 -19 12 -105 -1 -30 -12 rrcurveto
-          -25 -8 26 -31 rlineto
-          30 -36 0 -2 -25 -74 -37 -105 -14 1 -36 108 -24 76 0 8 20 29 19 31 -12 6 -82 4 -45 2 -27 -3 -12 -10 rrcurveto
-          -19 -13 28 -26 rlineto
-          31 -29 1 -11 -24 -75 -23 -74 -11 -11 -22 32 -8 13 -9 18 -1 8 -1 8 -6 12 -6 8 -7 8 -8 24 -4 21 rrcurveto
-          -5 39 26 18 rlineto
-          32 22 -10 16 -48 2 -18 1 -30 3 -19 3 -19 3 -33 0 -22 -4 rrcurveto
+          735 555 466 rmoveto
+          -34 -4 -7 -18 27 -16 45 -28 7 -24 -23 -53 -4 -9 -6 -19 -3 -14 -3 -14 -6 -18 -4 -8 -4 -8 -4 -13 -2 -9 rrcurveto
+          -19 -5 -9 -11 -10 hhcurveto
+          -14 -6 12 57 -18 hvcurveto
+          -6 21 -11 34 -7 22 -8 21 -7 26 -1 11 rrcurveto
+          -2 20 13 14 rlineto
+          7 7 10 9 4 3 10 7 0 9 -9 7 -7 5 -160 -3 -11 -5 -14 -6 12 -19 23 -9 38 -15 12 -47 -22 -50 rrcurveto
+          -4 -10 -6 -22 -4 -18 -3 -17 -5 -19 -3 -4 -3 -5 -4 -9 -1 -7 -7 -40 -25 9 -19 49 -5 13 -8 23 -4 15 -5 15 -7 20 -4 8 rrcurveto
+          -5 9 -3 10 5 vvcurveto
+          4 -3 12 -4 10 vhcurveto
+          -12 31 8 21 29 13 39 17 -6 12 -47 4 rrcurveto
+          -71 4 -102 1 -7 -3 -17 -11 15 -20 34 -13 19 -6 17 -17 5 -15 2 -5 7 -16 6 -14 13 -31 9 -23 9 -29 4 -12 7 -16 3 -6 4 -7 6 -16 2 -13 rrcurveto
+          3 -13 7 -23 6 -15 6 -15 8 -22 3 -11 9 -29 18 -52 4 -5 rrcurveto
+          7 -9 27 9 13 vvcurveto
+          2 5 14 6 15 vhcurveto
+          5 15 8 26 3 17 4 17 5 20 4 8 4 8 4 18 2 14 3 17 3 13 5 8 4 7 5 11 2 6 rrcurveto
+          4 13 12 11 6 -3 9 -4 12 -23 2 -17 2 -10 3 -11 4 -5 3 -5 4 -9 1 -7 1 -6 5 -18 6 -16 11 -31 12 -43 3 -17 1 -7 5 -14 5 -11 rrcurveto
+          11 -25 14 -6 13 15 6 7 28 82 5 25 1 6 5 15 5 13 5 13 9 22 4 15 4 15 11 30 9 22 8 23 9 26 3 10 9 37 24 31 31 19 45 27 -3 18 -50 1 rrcurveto
+          -16 -29 1 1 -18 hvcurveto
+          -19 -22 0 -1 -8 hvcurveto
+          endchar
+        </CharString>
+        <CharString name="w.sc">
+          768 28 471 rmoveto
+          -20 vlineto
+          39 -4 5 -11 16 -41 rrcurveto
+          157 -400 28 0 120 320 104 -320 30 0 146 397 16 42 13 15 38 2 rlinecurve
+          20 -163 -20 vlineto
+          60 -3 12 -13 -15 -50 rrcurveto
+          -90 -261 -66 253 -18 53 0 18 69 3 rlinecurve
+          20 -224 -20 vlineto
+          38 -2 11 -14 13 -40 rrcurveto
+          8 -26 -90 -248 -93 268 -10 38 0 21 56 3 rlinecurve
+          20 -210 vlineto
           endchar
         </CharString>
         <CharString name="x">
-          551 38 461 rmoveto
-          -20 -13 12 -29 30 -11 55 -21 97 -135 -10 -40 -7 -23 -93 -102 -45 -31 rrcurveto
-          -26 -20 18 -13 rlineto
-          18 -15 127 -9 35 12 26 7 -1 26 -27 14 -26 13 0 36 25 34 27 35 31 -13 21 -55 rrcurveto
-          18 -42 -18 -20 rlineto
-          -26 -30 15 -8 97 -5 147 -10 17 15 -79 64 rrcurveto
-          -27 23 -21 23 7 vvcurveto
-          7 -21 27 -26 26 vhcurveto
-          -30 29 -18 27 16 vvcurveto
-          30 61 64 69 40 vhcurveto
-          79 45 -13 17 -120 5 -107 3 -22 -13 37 -41 22 -25 -7 -44 -31 -16 -17 -8 -7 4 -24 31 rrcurveto
-          -29 38 14 26 rlineto
-          9 17 1 13 -7 7 -14 14 -170 9 -19 -12 rrcurveto
+          551 455 463 rmoveto
+          -17 -4 -10 0 -12 2 -28 6 -77 -4 -5 -7 rrcurveto
+          -7 -4 7 -11 9 hhcurveto
+          13 26 -28 -16 3 hvcurveto
+          3 -11 -11 -21 -20 -27 -10 -12 -9 -13 -2 -5 rrcurveto
+          -7 -4 -3 -1 -11 hhcurveto
+          -14 hlineto
+          -23 31 -13 17 -14 21 -5 7 rlinecurve
+          -4 8 -7 11 -4 6 -14 19 7 14 27 7 20 5 6 6 -7 8 -3 3 -6 1 -6 -1 -5 -1 -44 1 -49 2 -77 3 -12 -1 -9 -4 -15 -8 3 -7 24 -11 rrcurveto
+          41 -17 20 -17 24 -38 11 -16 19 -26 14 -17 rrcurveto
+          15 -18 11 -15 -2 vvcurveto
+          -1 7 -10 8 -10 vhcurveto
+          13 -16 2 -3 -2 -8 -3 -18 -4 -8 -7 -5 -3 -2 -9 -13 -8 -14 -35 -58 -57 -52 -51 -21 -18 -7 -5 -8 6 -8 4 -5 184 2 9 4 rrcurveto
+          12 6 -6 8 -26 16 -38 24 -2 4 11 30 6 14 8 12 22 25 2 3 5 9 4 9 17 33 25 -6 22 -42 6 -11 7 -15 3 -6 3 -7 6 -9 4 -5 11 -12 15 -35 -2 -9 rrcurveto
+          -7 -2 -14 -6 -18 hhcurveto
+          -14 -11 -9 -9 3 hvcurveto
+          2 -6 -4 0 71 -1 rrcurveto
+          34 48 -1 -2 25 hvcurveto
+          46 -2 5 9 rlineto
+          6 13 -7 7 -25 6 -11 3 -12 5 -3 2 -15 12 -132 171 -7 17 rrcurveto
+          -8 17 11 23 35 41 8 10 15 18 11 12 10 13 15 14 7 4 7 5 10 7 4 4 5 4 14 7 13 4 35 11 8 6 -3 11 -4 12 -16 2 -37 -7 rrcurveto
+          endchar
+        </CharString>
+        <CharString name="x.sc">
+          523 34 471 rmoveto
+          -20 vlineto
+          40 -4 10 -8 23 -40 rrcurveto
+          113 -179 -104 -134 -34 -42 -19 -19 -35 -5 rlinecurve
+          -20 162 20 vlineto
+          -50 2 -23 16 37 47 rrcurveto
+          83 107 70 -111 26 -41 6 -17 -67 -3 rlinecurve
+          -20 223 20 vlineto
+          -32 3 -16 9 -24 40 rrcurveto
+          -124 198 90 115 29 39 20 22 48 5 rlinecurve
+          20 -175 -20 vlineto
+          60 -3 16 -11 -30 -40 rrcurveto
+          -76 -98 -56 89 -28 45 -4 15 57 3 rlinecurve
+          20 -216 vlineto
           endchar
         </CharString>
         <CharString name="y">
-          573 342 445 rmoveto
-          -16 -17 0 -1 28 -34 rrcurveto
-          14 -16 10 -23 -14 vvcurveto
-          -29 -47 -121 -12 -12 -45 70 9 6 vhcurveto
-          2 5 -6 20 -12 22 -11 22 -5 19 6 3 5 3 2 9 -4 8 rrcurveto
-          8 -3 3 7 7 hhcurveto
-          17 21 30 15 -6 hvcurveto
-          -5 14 -194 5 -31 -12 -26 -10 7 -30 30 -11 22 -6 15 -22 30 -57 22 -43 25 -46 8 -17 rrcurveto
-          30 -55 35 -103 -32 vvcurveto
-          -36 -28 -58 -34 -31 vhcurveto
-          -25 -23 -16 41 rlineto
-          -16 38 -12 8 -44 -7 -55 -7 -12 -82 49 -48 rrcurveto
-          30 -29 39 6 76 14 37 29 37 79 rlinecurve
-          51 106 20 48 12 vvcurveto
-          14 96 227 18 27 vhcurveto
-          8 12 21 18 19 11 39 24 7 41 -35 9 -41 9 -125 -8 -14 -14 rrcurveto
+          573 34 461 rmoveto
+          -14 -14 12 -15 25 -4 29 -4 30 -23 9 -24 rrcurveto
+          2 -7 12 -25 12 -23 rrcurveto
+          28 -56 26 -59 -9 vvcurveto
+          -4 3 -9 4 -6 vhcurveto
+          8 -12 46 -101 11 -30 10 -25 -5 -42 -16 -27 -6 -10 -8 -16 -4 -10 -13 -35 -30 -44 -17 -9 -14 -8 -31 9 -5 13 -2 6 2 18 5 13 6 14 -3 9 -14 16 rrcurveto
+          -18 20 -15 4 -22 -11 rrcurveto
+          -36 -69 35 -110 81 hhcurveto
+          74 31 19 68 31 hvcurveto
+          10 22 11 21 3 5 3 4 4 13 1 11 3 14 4 11 5 7 5 6 6 16 4 16 4 15 6 18 4 8 3 8 5 11 1 6 1 6 9 23 9 21 rrcurveto
+          10 21 9 21 1 6 2 11 12 30 6 12 1 3 7 18 6 20 19 58 11 29 9 11 5 7 5 9 2 5 3 7 10 9 20 14 16 12 17 13 5 5 rrcurveto
+          8 9 -8 6 rlineto
+          -10 7 -22 1 -93 -4 -42 -2 -14 -1 -3 -4 -8 -8 8 -10 25 -11 rrcurveto
+          45 -22 10 -35 -26 -51 -4 -8 -8 -22 -6 -17 -22 -66 -3 -8 -9 -19 -10 -21 -11 -12 -7 2 -6 3 -22 30 -2 10 -4 15 -14 31 -9 12 -10 16 -8 19 -7 25 rrcurveto
+          -3 11 -6 17 -5 11 -12 25 -3 33 9 10 6 8 28 15 13 3 10 3 1 10 -10 4 -3 1 -45 1 -52 1 -51 0 -51 2 -11 1 -18 2 -3 -1 -5 -6 rrcurveto
+          endchar
+        </CharString>
+        <CharString name="y.sc">
+          614 41 468 rmoveto
+          -6 -3 -7 -12 -7 vvcurveto
+          -8 8 -3 27 -5 vhcurveto
+          44 -7 22 -18 27 -52 5 -9 9 -17 6 -10 5 -11 8 -11 3 -4 3 -4 7 -9 5 -7 rrcurveto
+          5 -8 7 -11 5 -7 5 -7 8 -15 7 -12 5 -12 8 -13 3 -5 26 -36 3 -85 -24 -11 rrcurveto
+          -5 -10 -36 -8 -12 hhcurveto
+          -21 -7 -10 -15 8 hvcurveto
+          3 -6 26 -7 12 3 18 3 114 3 57 -1 rrcurveto
+          40 -2 10 3 12 vvcurveto
+          10 -5 3 -25 4 vhcurveto
+          -42 6 -12 8 -8 26 -5 17 -1 8 2 14 1 9 2 19 1 13 rrcurveto
+          2 23 4 11 8 11 2 2 5 10 2 9 3 10 5 10 3 3 4 3 6 9 5 8 4 7 7 11 5 6 4 6 6 11 3 8 rrcurveto
+          8 3 4 7 1 hhcurveto
+          2 4 7 9 4 hvcurveto
+          13 30 43 40 32 14 26 11 10 20 -18 5 rrcurveto
+          -7 2 -91 0 -75 -1 -38 -1 -3 -19 34 -18 47 -26 15 -36 -24 -29 -12 -15 -25 -41 -3 -9 -1 -5 -4 -8 -4 -5 -4 -5 -5 -10 -3 -6 -8 -19 -23 -3 -9 18 rrcurveto
+          -2 4 -7 10 -6 6 -5 6 -9 12 -5 10 -5 9 -10 18 -7 12 -7 13 -10 18 -5 10 -5 10 -8 13 -3 4 -18 21 10 17 38 13 30 10 6 5 -8 9 rrcurveto
+          5 -4 -9 1 -54 hhcurveto
+          -34 -39 2 1 -14 hvcurveto
+          -33 4 -61 0 -9 -4 rrcurveto
           endchar
         </CharString>
         <CharString name="z">
-          432 222 436 rmoveto
-          -137 -3 -13 -27 rlineto
-          -39 -20 -10 -112 16 hhcurveto
-          19 11 10 53 34 hvcurveto
-          21 33 21 20 23 7 rrcurveto
-          34 12 33 -2 -14 vvcurveto
-          -12 -145 -215 -36 -41 vhcurveto
-          -42 -47 -12 -30 15 -18 10 -12 31 -1 132 3 88 3 76 4 4 3 rrcurveto
-          14 8 15 68 56 vvcurveto
-          46 -2 6 -19 -14 -12 -12 -31 -13 vhcurveto
-          -24 -54 -31 -28 -48 -13 -67 -19 -13 17 36 59 29 49 147 201 13 10 rrcurveto
-          9 12 9 51 -11 hhcurveto
-          -6 -10 1 2 -8 hvcurveto
-          -7 1 -68 0 -75 -2 rrcurveto
+          432 53 271 rmoveto
+          21 hlineto
+          143 27 30 20 87 hhcurveto
+          71 hlineto
+          -261 -412 rlineto
+          -22 358 vlineto
+          18 186 -22 3 rlineto
+          -130 -28 -34 -26 -94 hhcurveto
+          -90 hlineto
+          264 415 rlineto
+          19 -327 vlineto
+          -20 -196 rlineto
+          endchar
+        </CharString>
+        <CharString name="z.sc">
+          455 49 303 rmoveto
+          22 -2 rlineto
+          116 33 33 23 75 hhcurveto
+          99 hlineto
+          -283 -419 rlineto
+          -21 390 vlineto
+          9 173 -21 2 rlineto
+          -122 -45 -28 -23 -87 hhcurveto
+          -111 hlineto
+          288 423 rlineto
+          18 -365 vlineto
+          -9 -168 rlineto
           endchar
         </CharString>
         <CharString name="zero">
-          526 189 448 rmoveto
-          -43 -15 -47 -32 -14 vvcurveto
-          -6 -5 -6 -5 -20 -31 -70 -49 -4 vhcurveto
-          -17 -208 225 -124 161 128 64 52 26 49 0 73 1 91 -48 75 -86 44 -42 21 -87 7 -42 -16 rrcurveto
-          138 -70 rmoveto
-          25 -23 11 -46 -3 -82 rrcurveto
-          -2 -87 -22 -56 -36 -14 -69 -26 -49 28 -23 82 -10 34 -1 17 8 12 6 10 2 26 -3 22 -5 36 7 27 20 35 2 2 18 8 21 7 41 15 36 -4 26 -23 rrcurveto
+          526 231 465 rmoveto
+          -74 -13 -76 -59 -25 -64 -3 -9 -6 -14 -3 -9 -16 -39 2 -66 16 -34 5 -11 7 -15 3 -9 6 -16 21 -28 23 -23 55 -55 87 -25 62 20 rrcurveto
+          60 20 63 47 16 39 3 8 7 10 4 5 6 6 2 11 7 38 5 27 4 22 1 1 3 5 -15 56 -14 32 -15 39 -10 15 -39 38 -38 38 -77 23 -57 -11 rrcurveto
+          81 -45 rmoveto
+          24 -7 7 -6 21 -36 20 -32 15 -66 -6 -30 -2 -8 -3 -29 -2 -27 rrcurveto
+          -4 -47 0 -4 -12 -24 rrcurveto
+          -7 -14 -5 -13 -2 vvcurveto
+          -6 -21 -17 -19 -10 vhcurveto
+          -27 -14 -42 -3 -19 10 -7 4 -9 4 -5 1 -24 6 -29 36 -7 33 -2 6 -3 14 -3 10 -18 67 9 85 33 77 6 14 31 23 24 9 24 8 25 -1 37 -11 rrcurveto
           endchar
         </CharString>
       </CharStrings>
@@ -1749,6 +2627,132 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       <!-- The 'index' attribute is only for humans; it is ignored when parsed. -->
     </GlobalSubrs>
   </CFF>
+
+  <GSUB>
+    <Version value="0x00010000"/>
+    <ScriptList>
+      <!-- ScriptCount=1 -->
+      <ScriptRecord index="0">
+        <ScriptTag value="DFLT"/>
+        <Script>
+          <DefaultLangSys>
+            <ReqFeatureIndex value="65535"/>
+            <!-- FeatureCount=3 -->
+            <FeatureIndex index="0" value="0"/>
+            <FeatureIndex index="1" value="1"/>
+            <FeatureIndex index="2" value="2"/>
+          </DefaultLangSys>
+          <!-- LangSysCount=0 -->
+        </Script>
+      </ScriptRecord>
+    </ScriptList>
+    <FeatureList>
+      <!-- FeatureCount=3 -->
+      <FeatureRecord index="0">
+        <FeatureTag value="c2sc"/>
+        <Feature>
+          <!-- LookupCount=1 -->
+          <LookupListIndex index="0" value="1"/>
+        </Feature>
+      </FeatureRecord>
+      <FeatureRecord index="1">
+        <FeatureTag value="dlig"/>
+        <Feature>
+          <!-- LookupCount=1 -->
+          <LookupListIndex index="0" value="2"/>
+        </Feature>
+      </FeatureRecord>
+      <FeatureRecord index="2">
+        <FeatureTag value="smcp"/>
+        <Feature>
+          <!-- LookupCount=1 -->
+          <LookupListIndex index="0" value="0"/>
+        </Feature>
+      </FeatureRecord>
+    </FeatureList>
+    <LookupList>
+      <!-- LookupCount=3 -->
+      <Lookup index="0">
+        <LookupType value="1"/>
+        <LookupFlag value="0"/>
+        <!-- SubTableCount=1 -->
+        <SingleSubst index="0">
+          <Substitution in="a" out="a.sc"/>
+          <Substitution in="b" out="b.sc"/>
+          <Substitution in="c" out="c.sc"/>
+          <Substitution in="d" out="d.sc"/>
+          <Substitution in="e" out="e.sc"/>
+          <Substitution in="f" out="f.sc"/>
+          <Substitution in="g" out="g.sc"/>
+          <Substitution in="h" out="h.sc"/>
+          <Substitution in="i" out="i.sc"/>
+          <Substitution in="j" out="j.sc"/>
+          <Substitution in="k" out="k.sc"/>
+          <Substitution in="l" out="l.sc"/>
+          <Substitution in="m" out="m.sc"/>
+          <Substitution in="n" out="n.sc"/>
+          <Substitution in="o" out="o.sc"/>
+          <Substitution in="p" out="p.sc"/>
+          <Substitution in="q" out="q.sc"/>
+          <Substitution in="r" out="r.sc"/>
+          <Substitution in="s" out="s.sc"/>
+          <Substitution in="t" out="t.sc"/>
+          <Substitution in="u" out="u.sc"/>
+          <Substitution in="v" out="v.sc"/>
+          <Substitution in="w" out="w.sc"/>
+          <Substitution in="x" out="x.sc"/>
+          <Substitution in="y" out="y.sc"/>
+          <Substitution in="z" out="z.sc"/>
+        </SingleSubst>
+      </Lookup>
+      <Lookup index="1">
+        <LookupType value="1"/>
+        <LookupFlag value="0"/>
+        <!-- SubTableCount=1 -->
+        <SingleSubst index="0">
+          <Substitution in="A" out="a.sc"/>
+          <Substitution in="B" out="b.sc"/>
+          <Substitution in="C" out="c.sc"/>
+          <Substitution in="D" out="d.sc"/>
+          <Substitution in="E" out="e.sc"/>
+          <Substitution in="F" out="f.sc"/>
+          <Substitution in="G" out="g.sc"/>
+          <Substitution in="H" out="h.sc"/>
+          <Substitution in="I" out="i.sc"/>
+          <Substitution in="J" out="j.sc"/>
+          <Substitution in="K" out="k.sc"/>
+          <Substitution in="L" out="l.sc"/>
+          <Substitution in="M" out="m.sc"/>
+          <Substitution in="N" out="n.sc"/>
+          <Substitution in="O" out="o.sc"/>
+          <Substitution in="P" out="p.sc"/>
+          <Substitution in="Q" out="q.sc"/>
+          <Substitution in="R" out="r.sc"/>
+          <Substitution in="S" out="s.sc"/>
+          <Substitution in="T" out="t.sc"/>
+          <Substitution in="U" out="u.sc"/>
+          <Substitution in="V" out="v.sc"/>
+          <Substitution in="W" out="w.sc"/>
+          <Substitution in="X" out="x.sc"/>
+          <Substitution in="Y" out="y.sc"/>
+          <Substitution in="Z" out="z.sc"/>
+        </SingleSubst>
+      </Lookup>
+      <Lookup index="2">
+        <LookupType value="4"/>
+        <LookupFlag value="0"/>
+        <!-- SubTableCount=1 -->
+        <LigatureSubst index="0">
+          <LigatureSet glyph="f">
+            <Ligature components="f,i" glyph="f_f_i"/>
+            <Ligature components="f,l" glyph="f_f_l"/>
+            <Ligature components="i" glyph="f_i"/>
+            <Ligature components="f" glyph="f_f"/>
+          </LigatureSet>
+        </LigatureSubst>
+      </Lookup>
+    </LookupList>
+  </GSUB>
 
   <hmtx>
     <mtx name=".notdef" width="600" lsb="60"/>
@@ -1779,44 +2783,81 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <mtx name="Y" width="812" lsb="33"/>
     <mtx name="Z" width="659" lsb="33"/>
     <mtx name="a" width="504" lsb="28"/>
+    <mtx name="a.sc" width="548" lsb="28"/>
+    <mtx name="ampersand" width="789" lsb="38"/>
     <mtx name="b" width="536" lsb="28"/>
+    <mtx name="b.sc" width="489" lsb="28"/>
     <mtx name="c" width="453" lsb="28"/>
+    <mtx name="c.sc" width="459" lsb="28"/>
     <mtx name="colon" width="216" lsb="28"/>
     <mtx name="comma" width="210" lsb="28"/>
     <mtx name="d" width="546" lsb="28"/>
+    <mtx name="d.sc" width="560" lsb="28"/>
     <mtx name="e" width="461" lsb="28"/>
+    <mtx name="e.sc" width="529" lsb="28"/>
     <mtx name="eight" width="515" lsb="33"/>
     <mtx name="f" width="429" lsb="28"/>
+    <mtx name="f.sc" width="513" lsb="28"/>
+    <mtx name="f_f" width="719" lsb="31"/>
+    <mtx name="f_f_i" width="872" lsb="31"/>
+    <mtx name="f_f_l" width="863" lsb="31"/>
+    <mtx name="f_i" width="589" lsb="31"/>
     <mtx name="five" width="486" lsb="33"/>
     <mtx name="four" width="513" lsb="33"/>
     <mtx name="g" width="589" lsb="28"/>
+    <mtx name="g.sc" width="530" lsb="28"/>
     <mtx name="h" width="548" lsb="28"/>
+    <mtx name="h.sc" width="597" lsb="28"/>
+    <mtx name="hyphen" width="378" lsb="38"/>
     <mtx name="i" width="288" lsb="28"/>
+    <mtx name="i.sc" width="305" lsb="28"/>
     <mtx name="j" width="358" lsb="28"/>
+    <mtx name="j.sc" width="412" lsb="28"/>
     <mtx name="k" width="596" lsb="28"/>
+    <mtx name="k.sc" width="585" lsb="28"/>
     <mtx name="l" width="320" lsb="28"/>
+    <mtx name="l.sc" width="470" lsb="28"/>
     <mtx name="m" width="841" lsb="28"/>
+    <mtx name="m.sc" width="638" lsb="28"/>
     <mtx name="n" width="590" lsb="28"/>
+    <mtx name="n.sc" width="595" lsb="28"/>
     <mtx name="nine" width="512" lsb="33"/>
     <mtx name="o" width="508" lsb="28"/>
+    <mtx name="o.sc" width="504" lsb="28"/>
     <mtx name="one" width="350" lsb="33"/>
     <mtx name="p" width="558" lsb="28"/>
+    <mtx name="p.sc" width="519" lsb="28"/>
     <mtx name="period" width="205" lsb="28"/>
     <mtx name="q" width="539" lsb="28"/>
+    <mtx name="q.sc" width="521" lsb="28"/>
+    <mtx name="question" width="439" lsb="38"/>
+    <mtx name="quotedblleft" width="455" lsb="38"/>
+    <mtx name="quotedblright" width="459" lsb="38"/>
+    <mtx name="quoteright" width="209" lsb="38"/>
     <mtx name="r" width="437" lsb="28"/>
+    <mtx name="r.sc" width="600" lsb="28"/>
     <mtx name="s" width="399" lsb="28"/>
+    <mtx name="s.sc" width="414" lsb="28"/>
+    <mtx name="semicolon" width="214" lsb="38"/>
     <mtx name="seven" width="460" lsb="33"/>
     <mtx name="six" width="512" lsb="33"/>
     <mtx name="space" width="244" lsb="0"/>
     <mtx name="t" width="373" lsb="28"/>
+    <mtx name="t.sc" width="498" lsb="28"/>
     <mtx name="three" width="466" lsb="33"/>
     <mtx name="two" width="442" lsb="33"/>
     <mtx name="u" width="578" lsb="28"/>
+    <mtx name="u.sc" width="556" lsb="28"/>
     <mtx name="v" width="537" lsb="28"/>
+    <mtx name="v.sc" width="532" lsb="28"/>
     <mtx name="w" width="735" lsb="28"/>
+    <mtx name="w.sc" width="768" lsb="28"/>
     <mtx name="x" width="551" lsb="28"/>
+    <mtx name="x.sc" width="523" lsb="28"/>
     <mtx name="y" width="573" lsb="28"/>
+    <mtx name="y.sc" width="614" lsb="28"/>
     <mtx name="z" width="432" lsb="28"/>
+    <mtx name="z.sc" width="455" lsb="28"/>
     <mtx name="zero" width="526" lsb="33"/>
   </hmtx>
 

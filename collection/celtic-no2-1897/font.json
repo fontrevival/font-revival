@@ -3,7 +3,7 @@
   "id": "celtic-no2-1897",
   "name": "Celtic No. 2 1897",
   "style": "Regular",
-  "version": "1.001",
+  "version": "1.002",
   "postscript_name": "CelticNo21897-Regular",
   "year": 1897,
   "designer": "Unidentified in the consulted historical specimens",
@@ -15,36 +15,79 @@
   "character_style": "capitals-only",
   "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789.&",
   "character_set_notes": "Complete observed A–Z capitals, all ten figures, period and ampersand from the twelve-point cut. Space is a modern layout advance. Lowercase and unsupported punctuation are not encoded.",
-  "observed": "All 26 capitals, ten figures and period are directly observed in the labelled twelve-point Celtic No. 2 cut. The 1897 GPO specimen supplies QUVWXYZ; the 1900 census specimen supplies A–P and all ten figures; the 1904 document specimen supplies RST and period, and explicitly attributes the cut to Farmer. Exact crops, comparisons and measurements accompany the sources. The assembled business card on job-room printed page39 (archive leaf55) supplies the ampersand; matching native letter construction and measured physical size identify the twelve-point setting.",
-  "reconstructed": "No letter or figure forms are invented. Spacing, digital metrics, paper illumination correction and measured scan rotation are modern preparation choices.",
+  "observed": "MacKellar’s Handy Book of 1876 shows Pica Celtic No. 2 on page 149. The 1892 Compact Book repeats DESIGNERS on page 235. The 1897 Government Printing Office specimen supplies Q and U–Z. The census specimen gives A–P and all ten figures. The 1904 document specimen names Farmer and supplies R, S, T and the period. The card on page 39 of Job Room Type Faces supplies the ampersand.",
+  "reconstructed": "The revised R and S follow the twelve-point line in the Compact Book. The curves preserve the proportions and spacing of the base master. Scale, alignment and spacing are editorial.",
   "sources": [
     {
       "title": "Specimens of the job division type, Government Printing Office (1897), Celtic No. 2; printed p. 25, archive leaf 59",
       "url": "https://archive.org/details/specimensofjobdi00unit/page/n59/mode/1up",
       "file": "reference/gpo-job-1897-leaf-59.jp2",
       "rights": "1897 United States publication, public domain by age. Library of Congress scan hosted by Internet Archive; institutional metadata and exact historical JP2 retained. No modern digital typeface was traced.",
-      "rights_url": "https://archive.org/metadata/specimensofjobdi00unit"
+      "rights_url": "https://archive.org/metadata/specimensofjobdi00unit",
+      "sha256": "dc73cf0ad7f713c7488dfcb85abbf0c2fa646a9e1d5c36c0f067bdc6fc058170"
     },
     {
       "title": "Specimens of type faces, brass, rule, etc (1900), Celtic No. 2; printed p. 1, archive leaf 3",
       "url": "https://archive.org/details/specimensoftypef00unit_0/page/n3/mode/1up",
       "file": "reference/leaf-3.jp2",
       "rights": "1900 United States publication, public domain by age. Library of Congress scan hosted by Internet Archive; institutional metadata and exact historical JP2 retained. No modern digital typeface was traced.",
-      "rights_url": "https://archive.org/metadata/specimensoftypef00unit_0"
+      "rights_url": "https://archive.org/metadata/specimensoftypef00unit_0",
+      "sha256": "3b0f1740eeb14c0aa83b71cfeaced3acce5b23ff85ca423e6c695096c819f025"
     },
     {
       "title": "Specimen book of type (1904), Celtic No. 2; printed p. 39, archive leaf 83",
       "url": "https://archive.org/details/specimenbookofty00unit_0/page/n83/mode/1up",
       "file": "reference/gpo-document-1904-leaf-83.jp2",
       "rights": "1904 United States publication, public domain by age. Library of Congress scan hosted by Internet Archive; institutional metadata and exact historical JP2 retained. No modern digital typeface was traced.",
-      "rights_url": "https://archive.org/metadata/specimenbookofty00unit_0"
+      "rights_url": "https://archive.org/metadata/specimenbookofty00unit_0",
+      "sha256": "ffb1d4ad3a1a5ba70faad7ad0381861db7a72647933ca6bed8fd794dd203fba9"
     },
     {
       "title": "Job room type faces (1904), Celtic No. 2; printed p.39, archive leaf55; assembled card ampersand",
       "url": "https://archive.org/details/123459_1904/page/n55/mode/1up",
       "file": "reference/gpo-jobroom-1904-leaf-55.jp2",
       "rights": "1904 United States publication, public domain by age. Historical native scan retained for comparison; no modern digital typeface used.",
-      "rights_url": "https://archive.org/metadata/123459_1904"
+      "rights_url": "https://archive.org/metadata/123459_1904",
+      "sha256": "330f02f2867c19286a654ddbf9ac4c446c399b109afa28967cdb081ead8e669f"
+    },
+    {
+      "title": "The Printers’ Handy Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1876, archive n217, printed page 149",
+      "url": "https://archive.org/details/printershandyboo00mack/page/n217/mode/1up",
+      "rights_url": "https://archive.org/details/printershandyboo00mack",
+      "rights": "United States publication of 1876. Public domain by age.",
+      "file": "reference/mackellar-1876-n0217.jp2",
+      "archive_leaf": 217,
+      "archive_member": "printershandyboo00mack_jp2/printershandyboo00mack_0217.jp2",
+      "pdf_page": null,
+      "sha256": "28ea5e1fb6abaa285bd4bc065c0da640f56c0ad99732f5af6f0e6c58bf3ae128",
+      "pixels": [
+        2696,
+        3686
+      ],
+      "printed_page": 149
+    },
+    {
+      "title": "Compact Book of Specimens, twentieth issue, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n205, printed page 235",
+      "url": "https://archive.org/details/specimensofprint00mackrich/page/n205/mode/1up",
+      "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+      "rights": "United States publication of 1892. Public domain by age.",
+      "file": "reference/mackellar-1892-n0205-upright.png",
+      "archive_leaf": 205,
+      "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0205.jp2",
+      "pdf_page": null,
+      "sha256": "065040e7a4af909ecdc42a770cc78ab5f01b491b805e37208bea48f6ff0974af",
+      "pixels": [
+        3336,
+        5010
+      ],
+      "camera_sha256": "0761314c2166795d8b5c47ab65b6f1192ea1ea7a00493a4cbdbb5c2230c0c7b7",
+      "camera_pixels": [
+        5010,
+        3336
+      ],
+      "clockwise": 90,
+      "conversion": "Turn the original camera image clockwise through the specified angle and preserve its greyscale samples without rescaling.",
+      "printed_page": 235
     }
   ],
   "revival": {
@@ -54,6 +97,6 @@
       "Potrace 1.16",
       "fontTools 4.64.0"
     ],
-    "notes": "One uniform scale and a measured rigid rotation per source row preserve historical proportions. No missing letterforms, synthetic lowercase or punctuation companions are supplied. Native comparisons include the matching job-room specimen; the retained source decisions distinguish sharper imagery from heavier printing. Historical source sizes are archived under source/specimen-cuts. The public family uses one coherent complete alphabet and figures; source size is provenance, not a separate font product."
+    "notes": "A single scalable family preserves the selected twelve-point design. The other bodies remain source records in source/specimen-cuts. The master retains the row-by-row measurements from the Government Printing Office specimens. The edited curves and their comparison crops are indexed in source/mackellar.json."
   }
 }

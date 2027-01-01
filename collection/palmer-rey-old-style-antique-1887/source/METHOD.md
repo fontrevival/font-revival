@@ -1,41 +1,64 @@
 # Palmer and Rey Old Style Antique 1887
 
-Palmer & Rey printed Old Style Antique on page 118 of their 1887 specimen book. The Great Primer line “EVERY MAN WILL BE THY” shows the broad capitals and the rising foot of L. The next line includes the short lowercase and a single tall 8. The seven settings together lack J, Q, X and Z in both cases.
+The seven Palmer & Rey settings lack J, Q, X and Z in both cases.
+The Government Printing Office specimen of 1897 prints four full
+alphabets on page 69. The middle pair are marked “McK S & J”.
+The 12-point alphabet shares the projecting foot of L, the small
+turn at the foot of t, the ear of g and the short figures with the
+San Francisco type. The printed names alone do not identify a cutter.
 
-Page 69 of the United States Government Printing Office’s 1897 specimen carries four alphabets headed Old Style Antique. The 12 point alphabet agrees with the Palmer & Rey Pica and Great Primer settings. Compare the projecting foot of the L, the small turn at the lower end of t, the ear and lower loop of g and the position of the short figures. The two books document the same design. Their respective headings do not establish who cut the punches.
+## Impressions
 
-The 12 point alphabet supplies J, Q, X, Z, j, q and z and clear impressions of C, G, K, P, g, y, 0, 1 and 2. The Chicago specimen supplies six letters and figures and a hyphen. Palmer & Rey supply the rest. The period and semicolon are small Nonpareil impressions in “Age.” and “stage”. Long Primer supplies the comma after “despair” and Paragon supplies the apostrophe in “MAN’S”.
+Palmer & Rey supply the scale. Great Primer capitals about 70 pixels high
+stand at 700 units, with short letters about 47 pixels high. The Pica 0 in
+407 stands just above them. The feet of 4 and 7 drop below the line.
+All ten figures have an advance of 552 units. The impression in “Age.”
+gives the period. The comma follows “despair” and the apostrophe comes
+from “MAN’S”. Both apostrophe characters select the same mark.
 
-## Measurements
+In Chicago, Marder, Luse & Co. printed “HIGH-PRESSURE POETRY” on page
+212 of their 1890 guide. This is the source of the hyphen. Compare the
+inner ends of the serifs of x in “Exhibition” with the x in “Excursionists”
+on page 112 of the 1896 specimen. The latter shows the lighter crossing.
+The Chicago b comes from “Exhibition”, the 3 and M from Double English.
+The 1898 Desk Book shows the triangular counter of 4 in the line “Taken 84 Away”.
 
-The 70 pixel Great Primer caps set the 700 unit cap height. Its short lowercase stands about 47 pixels tall. On the Pica line the 0 in 407 rises a little above the short letters. The feet of 4 and 7 drop below the line. Use the corresponding levels for 1 and 2 and for the other descending figures in the Government Printing Office row. Set 6 and 8 to the tall figure line. All the figures share an advance of 552 units. The side bearings and kerning follow the projected ink edges. The pair adjustments allow extra room for the adjoining ascenders and descenders.
+The 1892 Compact Book shows the low figures in the 18-point line on
+page 78. Compare the fi crossbar in “Confidence” with the larger join
+in “Scientifically” on page 138 of the 1898 Desk Book. Enable dlig for
+the joined form. Default text keeps separate f and i. The settings of
+“Hunting Ground” and “Designer of Fashions” on page 79 of the Compact
+Book give particularly clear views of g and f.
 
-Each entry in inventory.json refers to a rectangle in the original scan. The source, line and character offsets start at zero. Count lines among the settings on the selected page for Palmer & Rey and within the 12 point alphabet for the Government Printing Office. Count letters within the indicated word or alphabet row. The government figures run from 1 through 9 followed by 0.
+The broad G in “GENEROUS” on page 112 of the American Type Founders
+Company specimen of 1896 has a square spur. The 18-point Q in “Quickly”
+shows the turn below the bowl. Compare the ends of the bars of E with
+the Palmer & Rey sample. The large impressions resolve corners that
+appear rounded in the small alphabets.
 
-Turn the Palmer & Rey crops 90 degrees counterclockwise. The Government Printing Office scan is upright. Trace from the original greyscale page with the recorded thresholds. Keep the detached dots on i, j and the semicolon. Rotate each outline through the measured page correction before scaling. For the Palmer & Rey page this is 0.74 degrees. For the government alphabet the capital line gives a correction of 0.017 degrees. Use each crop’s measured proportions at its assigned height. Round widths to whole units.
+## Registration
+
+Each entry in inventory.json counts source, line and letter offsets from
+zero. Count lines on the Palmer & Rey page from its first setting. For
+the other books count within the indicated size. The boxes use native
+pixels in the cited files. Ink bounds are relative to the turned crop.
+The Palmer & Rey camera page needs a quarter turn counterclockwise.
+The Philadelphia files for 1892 were turned upright without rescaling.
+
+Use the grey values of each original, interpolating the smaller crops
+before thresholding. Each filter width is in original pixels. The
+tracing record gives the correction for the slope of the type. On page
+112, for example, the feet of the flat letters fall near rows 1417 and
+1409 at opposite ends of “Benevolent Members”. Rotate in the positive
+y-up coordinate system before fitting the recorded ink dimensions.
+Retain the original levels and spacing throughout.
 
 ## Source preparation
 
-Run this command from the repository root with the production dependencies available.
+Run from the repository root with the production dependencies available.
 
-    PYTHONPATH=scripts python collection/palmer-rey-old-style-antique-1887/source/prepare.py --output /tmp/old-style-antique.otf --potrace potrace
+    PYTHONPATH=scripts python collection/palmer-rey-old-style-antique-1887/source/prepare.py --output workspace/old-style-antique.otf --potrace potrace
 
-The script reads the three original scans, the tracing recipes and the feature file. The editable master is source/font.ttx.
-
-## The Chicago impressions
-
-The guide of Marder, Luse & Co. for 1890 shows a hyphen in the Pica
-line “HIGH-PRESSURE POETRY” on page 212. The Great Primer x in
-“Exhibition” is 69 pixels high before filtering. Compare the short inner ends of its
-four serifs with the small alphabet impression in the government book.
-A light threshold keeps the serifs apart and leaves the thinner stroke
-open on either side of the crossing. The b and t in the same word show
-the join at the bowl and the blunt top of t. The 4 at the end of that
-line and the 3 in Double English restore the flat ends of both figures.
-The latter setting also gives the square feet of M in “MUCH”.
-
-Use the original advances and levels for these six characters. For
-the Chicago entries the word and setting identify the printed line,
-and the box gives its location on the upright page. The prior comma,
-semicolon and full stop retain their places. Both keyboard apostrophe
-and right single quotation mark select the Paragon apostrophe.
+The editable master is source/font.ttx. Individual refinements in
+source/glyphs apply at build time. The feature file contains the pair
+adjustments and the optional substitution.

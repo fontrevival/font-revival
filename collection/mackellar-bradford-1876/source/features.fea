@@ -1,0 +1,32 @@
+@uppercase = [A B C D E F G H I J K L M N O P Q R S T U V W X Y Z];
+@lowercase = [a b c d e f g h i j k l m n o p q r s t u v w x y z];
+@smallcap = [a.sc b.sc c.sc d.sc e.sc f.sc g.sc h.sc i.sc j.sc k.sc l.sc m.sc n.sc o.sc p.sc q.sc r.sc s.sc t.sc u.sc v.sc w.sc x.sc y.sc z.sc];
+
+feature smcp { sub @lowercase by @smallcap; } smcp;
+feature c2sc { sub @uppercase by @smallcap; } c2sc;
+feature dlig {
+    sub f f i by f_f_i;
+    sub f i by f_i;
+    sub c t by c_t;
+} dlig;
+
+feature kern {
+    pos A V -68;
+    pos A W -51;
+    pos A Y -62;
+    pos A T -51;
+    pos A [O Q C G] -18;
+    pos [V W] A -57;
+    pos [V W Y] [a e o u] -48;
+    pos Y A -62;
+    pos T A -45;
+    pos T [a e o r u y] -45;
+    pos L [T V W Y] -46;
+    pos [F P] A -38;
+    pos P [period comma] -50;
+    pos [V W T Y] [period comma] -56;
+    pos [v w y] [period comma] -35;
+    pos [V W] [O C G] -17;
+    pos [O C D] [V W Y] -22;
+    pos [T Y] [O C G] -27;
+} kern;

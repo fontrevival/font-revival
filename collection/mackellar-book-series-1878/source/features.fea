@@ -4,3 +4,10 @@
 
 feature smcp { sub @lowercase by @smallcap; } smcp;
 feature c2sc { sub @uppercase by @smallcap; } c2sc;
+
+feature dlig {
+    sub f f i by f_f_i;
+    sub f f by f_f;
+    sub f l by f_l;
+    sub f i by f_i;
+} dlig;

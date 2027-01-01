@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "farmer-gothic-no5-1897",
+  "name": "Farmer Gothic No. 5 1897",
+  "style": "Regular",
+  "version": "1.000",
+  "postscript_name": "FarmerGothicNo51897-Regular",
+  "year": 1897,
+  "designer": "Uncredited in the specimens",
+  "foundry": "A. D. Farmer & Son",
+  "description": "Light capitals and small capitals with a loop inside Q, a curved leg on R and a spur on G.",
+  "license": "MIT OR OFL-1.1",
+  "copyright": "Copyright (c) 2026 Harold Lehmann",
+  "sample_text": "Gothic No. 5",
+  "observed": "The Government Printing Office printed the alphabets and proportional figures in its 1897 Job Division specimen, cabinet 7. The 1904 document room book credits Farmer in cases 139 to 141 and shows the two heights together.",
+  "reconstructed": "I fitted separate capital and small-capital outlines to the printed rows, levelled the baselines and opened the counters. The hyphen and period follow the 1904 settings. Spacing and kerning are new.",
+  "sources": [
+    {
+      "title": "United States Government Printing Office, Specimens of the Job Division Type, 1897, archive n95, printed page 43",
+      "archive_member": "specimensofjobdi00unit_jp2/specimensofjobdi00unit_0095.jp2",
+      "archive_leaf": 95,
+      "printed_page": 43,
+      "url": "https://archive.org/details/specimensofjobdi00unit/page/n95/mode/1up",
+      "rights_url": "https://archive.org/details/specimensofjobdi00unit",
+      "rights": "United States Government Printing Office publication of 1897. Public domain.",
+      "file": "reference/gpo-job-1897-n0095.jp2",
+      "sha256": "7b87d54a7368271b692d2a75617cc29bd8de1dd038e3819d68f6e6c2a1dd9c6e",
+      "pixels": [
+        2674,
+        3813
+      ],
+      "metadata_page": "85"
+    },
+    {
+      "title": "United States Government Printing Office, Specimen Book of Type, 1904, archive n41, printed page 18",
+      "archive_member": "specimenbookofty00unit_0_jp2/specimenbookofty00unit_0_0041.jp2",
+      "archive_leaf": 41,
+      "printed_page": 18,
+      "url": "https://archive.org/details/specimenbookofty00unit_0/page/n41/mode/1up",
+      "rights_url": "https://archive.org/details/specimenbookofty00unit_0",
+      "rights": "United States Government Printing Office publication of 1904. Public domain.",
+      "file": "reference/gpo-document-1904-n0041.jp2",
+      "sha256": "d1319754e81de62800d491af1b8e3ca6f83cb1364f36446346a6c9ad721eb4d5",
+      "pixels": [
+        2802,
+        4107
+      ],
+      "metadata_page": "18"
+    }
+  ],
+  "revival": {
+    "author": "Harold Lehmann",
+    "tools": [
+      "skia-pathops 0.9.0",
+      "fontTools 4.64.0"
+    ],
+    "notes": "The year is the date of the earlier specimen. The original designer and date of cutting are unknown."
+  },
+  "character_style": "capitals-only",
+  "preserve_truetype_origins": true,
+  "character_set": " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz1234567890.-",
+  "character_set_notes": "A–Z, small capitals on a–z, digits 0–9, period, hyphen and space. Use c2sc to set uppercase letters as small capitals."
+}
