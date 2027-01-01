@@ -4,7 +4,7 @@
   "kind": "icons",
   "name": "Cincinnati Heading Ornaments 1888",
   "style": "Regular",
-  "version": "1.000",
+  "version": "1.001",
   "year": 1888,
   "postscript_name": "CincinnatiHeadingOrnaments1888-Regular",
   "foundry": "Cincinnati Type Foundry",
@@ -12,8 +12,8 @@
   "license": "MIT OR OFL-1.1",
   "copyright": "Copyright (c) 2026 Harold Lehmann",
   "description": "Border strokes, flourished terminals and ornaments from section headings.",
-  "observed": "Nine vertical strokes form one repeat in the Preface. Curled ornaments flank Types and Presses in the price list. The initials section opens with a palette and brushes above the title and a winged staff below it.",
-  "reconstructed": "The outlines follow the printed ornaments. The Preface supplies nine graduated strokes. Their common width, baseline and paired heights follow measurements across the repeated setting. Short gaps in the machinery banner rules are joined between surviving points. The staff and the pointed fleuron have been levelled against their measured axes.",
+  "observed": "Nine vertical strokes form one repeat in the Preface. Curled ornaments flank Types and Presses in the price list. The initials section opens with a palette and brushes above the title and a winged staff below it. Two ornaments face the Country Cylinder caption on page xxii. Five pairs recur on page 279 of the American Type Founders Company Desk Book of 1898.",
+  "reconstructed": "The outlines follow the printed ornaments. The Preface supplies nine graduated strokes. Their common width, baseline and paired heights follow measurements across the repeated setting. Short gaps in the machinery banner rules are joined between surviving points. The staff and the pointed fleuron have been levelled against their measured axes. Align the dot with the two short upright rays. Level the long horizontal stroke and match the angles of the diagonal pair.",
   "sources": [
     {
       "title": "The Seventeenth Book of Specimens from the Cincinnati Type Foundry, 1888. New York Public Library copy, HathiTrust page 9.",
@@ -146,6 +146,21 @@
       "hathi_page": 141,
       "image_object": 1022,
       "source_pdf_sha256": "aaa22dc16066947c5a113c87973515d4eeb6f0cd4386b05d64339d3112647e53"
+    },
+    {
+      "title": "American Type Founders Company, Desk Book, New York Public Library copy, 1898, archive n292, printed page 279",
+      "archive_member": "atf-1898-hathi-nyp-33433006348316-png_jp2/atf-1898-hathi-nyp-33433006348316-png_0292.jp2",
+      "archive_leaf": 292,
+      "printed_page": 279,
+      "url": "https://archive.org/details/ATF1898DeskBook/page/n292/mode/1up",
+      "rights_url": "https://archive.org/details/ATF1898DeskBook",
+      "rights": "United States publication of 1898. Public domain by age.",
+      "file": "reference/american-type-founders-company-desk-nypl-1898-n0292.jp2",
+      "sha256": "6b6bf0caacc698b1f54d3f5af21ce5e7fb988ca98deabccab80668b502a63c93",
+      "pixels": [
+        6481,
+        9491
+      ]
     }
   ],
   "icons": [
@@ -325,15 +340,15 @@
     },
     {
       "id": "cincinnati-1888-p28-country-left",
-      "name": "Ray ornament with a dot and a long stem to the right",
+      "name": "Five rays with a long right stem beside a dot",
       "specimen_number": "Country Cylinder, right terminal",
-      "source_label": "Country Cylinder, right terminal",
+      "source_label": "Country Cylinder, right terminal. Also beside NATION on page 279 of the 1898 Desk Book.",
       "tags": [
         "ornament",
         "dot",
-        "rays",
+        "five rays",
         "terminal",
-        "left"
+        "right"
       ],
       "codepoint": "E007",
       "glyph": "uniE007",

@@ -2393,6 +2393,10 @@
     <GlyphID id="2387" name="uniE254.primary"/>
     <GlyphID id="2388" name="uniE254.secondary"/>
     <GlyphID id="2389" name="uniE254.tertiary"/>
+    <GlyphID id="2390" name="uniE255"/>
+    <GlyphID id="2391" name="uniE255.primary"/>
+    <GlyphID id="2392" name="uniE255.secondary"/>
+    <GlyphID id="2393" name="uniE255.tertiary"/>
   </GlyphOrder>
 
   <head>
@@ -2438,7 +2442,7 @@
 
   <maxp>
     <tableVersion value="0x5000"/>
-    <numGlyphs value="2390"/>
+    <numGlyphs value="2394"/>
   </maxp>
 
   <OS_2>
@@ -2479,7 +2483,7 @@
     <achVendID value="????"/>
     <fsSelection value="00000000 00000000"/>
     <usFirstCharIndex value="32"/>
-    <usLastCharIndex value="57940"/>
+    <usLastCharIndex value="57941"/>
     <sTypoAscender value="1900"/>
     <sTypoDescender value="-148"/>
     <sTypoLineGap value="0"/>
@@ -3292,6 +3296,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       <map code="0xe252" name="uniE252"/><!-- ???? -->
       <map code="0xe253" name="uniE253"/><!-- ???? -->
       <map code="0xe254" name="uniE254"/><!-- ???? -->
+      <map code="0xe255" name="uniE255"/><!-- ???? -->
     </cmap_format_4>
     <cmap_format_4 platformID="3" platEncID="1" language="0">
       <map code="0x20" name="space"/><!-- SPACE -->
@@ -3892,6 +3897,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       <map code="0xe252" name="uniE252"/><!-- ???? -->
       <map code="0xe253" name="uniE253"/><!-- ???? -->
       <map code="0xe254" name="uniE254"/><!-- ???? -->
+      <map code="0xe255" name="uniE255"/><!-- ???? -->
     </cmap_format_4>
   </cmap>
 
@@ -1136412,6 +1136418,46 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         <CharString name="uniE254.tertiary">
           1928 endchar
         </CharString>
+        <CharString name="uniE255">
+          1928 64 642 rmoveto
+          244 -239 rlineto
+          1556 994 -1556 hlineto
+          -244 -239 rlineto
+          -516 vlineto
+          4 2 rmoveto
+          512 vlineto
+          242 237 rlineto
+          1550 -986 -1550 hlineto
+          -242 237 rlineto
+          257 256 rmoveto
+          50 -41 41 -50 -50 -41 -41 -50 -50 41 -41 50 50 41 41 50 vhcurveto
+          -8 hmoveto
+          -46 -37 -37 -46 -46 -37 37 46 46 37 37 46 46 37 -37 -46 vhcurveto
+          77 151 rmoveto
+          1379 2 -1379 -2 hlineto
+          11 vmoveto
+          1379 2 -1379 -2 hlineto
+          -1 -194 rmoveto
+          1208 2 -1208 -2 hlineto
+          86 -185 rmoveto
+          1206 2 -1206 -2 hlineto
+          -219 217 rmoveto
+          14 -12 12 -14 -14 -12 -12 -14 -14 12 -12 14 14 12 12 14 vhcurveto
+          634 -401 rmoveto
+          868 2 -868 -2 hlineto
+          -638 401 rmoveto
+          -12 -10 -10 -12 -12 -10 10 12 12 10 10 12 12 10 -10 -12 vhcurveto
+          endchar
+        </CharString>
+        <CharString name="uniE255.primary">
+          1928 endchar
+        </CharString>
+        <CharString name="uniE255.secondary">
+          1928 endchar
+        </CharString>
+        <CharString name="uniE255.tertiary">
+          1928 endchar
+        </CharString>
       </CharStrings>
     </CFFFont>
 
@@ -1138811,6 +1138857,10 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <mtx name="uniE254.primary" width="1928" lsb="0"/>
     <mtx name="uniE254.secondary" width="1928" lsb="0"/>
     <mtx name="uniE254.tertiary" width="1928" lsb="0"/>
+    <mtx name="uniE255" width="1928" lsb="64"/>
+    <mtx name="uniE255.primary" width="1928" lsb="0"/>
+    <mtx name="uniE255.secondary" width="1928" lsb="0"/>
+    <mtx name="uniE255.tertiary" width="1928" lsb="0"/>
   </hmtx>
 
 </ttFont>

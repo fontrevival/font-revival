@@ -4,7 +4,7 @@ Decorative corners, stops and scrolls used on the Philadelphia foundry’s front
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**14 icon(s) · Version 1.003 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**27 icon(s) · Version 1.010 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/MacKellarSpecimenPageOrnaments1885-Regular.otf) · [TTF](fonts/MacKellarSpecimenPageOrnaments1885-Regular.ttf) · [WOFF2](web/MacKellarSpecimenPageOrnaments1885-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -15,27 +15,23 @@ Decorative corners, stops and scrolls used on the Philadelphia foundry’s front
 [Download the web bundle (ZIP)](downloads/mackellar-specimen-page-ornaments-1885-web.zip), unzip it, and place
 the extracted `collection` folder beside your HTML file. Keep its subfolders
 together. The examples below then work as written; adjust the paths if you move
-the folder elsewhere. The bundle contains SVGs, PNGs, fonts, CSS, instructions
+the folder elsewhere. The bundle contains SVGs, fonts, CSS, instructions
 and license notices. No JavaScript or font installation is needed for SVG use.
 
-### Three-tone image — works from disk too
+### Monochrome image
 
-The individual SVG displays all three tones at their default strengths, with a
-transparent background. Change `height` to resize it; the proportions are retained.
+The SVG has a transparent background. Set its height to scale it proportionally.
+Use `alt=""` for a decorative image beside a text label.
 
 ```html
 <img src="collection/mackellar-specimen-page-ornaments-1885/svg/mackellar-1885-frontispiece-corner.svg"
      alt="Scrollwork and pointed leaves from the foundry frontispiece frame" height="96">
 ```
 
-An `<img>` has its own colour context: page CSS cannot recolour its internal
-regions. For a decorative image beside a text label, use `alt=""` instead.
+### Monochrome sprite
 
-### Three-tone sprite — customise every tone
-
-Copy `web/icons-multitone.svg` and use the following complete example on an
-HTTP(S) page served from the same origin as the sprite. It draws dark primary ink
-and two strengths of red. Each colour and opacity can be changed independently.
+Serve the HTML and the sprite from the same website. Set the CSS `color`
+property to change the ink. For a local file, use the individual SVG above.
 
 ```html
 <style>
@@ -45,12 +41,7 @@ and two strengths of red. Each colour and opacity can be changed independently.
     height: 1em;
     width: 0.884000em;
     vertical-align: middle;
-    --fr-primary-color: #24251f;
-    --fr-secondary-color: #a5422c;
-    --fr-tertiary-color: #a5422c;
-    --fr-primary-opacity: 1;
-    --fr-secondary-opacity: 0.55;
-    --fr-tertiary-opacity: 0.25;
+    color: #a5422c;
   }
 </style>
 <svg class="revival-cut" role="img" aria-label="Scrollwork and pointed leaves from the foundry frontispiece frame">
@@ -58,21 +49,9 @@ and two strengths of red. Each colour and opacity can be changed independently.
 </svg>
 ```
 
-Use the same secondary and tertiary colour and opacity for a two-tone appearance.
-The defaults are primary 100%, secondary 55% and tertiary 25%; these are separate
-vector regions, not a gradient. The tone assignments interpret the historical
-impression. A transparent PNG of the default tones is also provided.
-
-External SVG sprites can be blocked on `file://` pages. To customise tones on a
-page opened from disk, open the individual SVG in a text editor, copy its complete
-`<svg>…</svg>` markup into your HTML, and add `class="revival-cut"` to that SVG.
-The same CSS above then applies to its inline paths. Keep its `viewBox` and paths.
-The gallery itself uses inline SVG so its previews work directly from disk.
-
 ### Monochrome icon font
 
-Copy the whole `web/` folder, including CSS and webfonts. Standard icon fonts show
-the solid artwork; use the SVG examples above for three-tone artwork.
+Copy the whole `web/` folder, including CSS and webfonts.
 
 ```html
 <link rel="stylesheet" href="collection/mackellar-specimen-page-ornaments-1885/web/icons.css">
@@ -100,9 +79,9 @@ The fonts and editable font source data are available under your choice of the [
 
 **Designer:** Historical artists uncredited
 
-**Observed:** The frontispiece has four repetitions of its pale engraved corner. The brass-braces plate surrounds the stock with interlaced corners, small heading ornaments and a paired scroll at the lower point. Three additional designs repeat at the corners of the type specimens on pages 226, 237 and 250. Two small ornaments occur in the round settings on the Hollow Quadrates plate in both editions. Four companion ornaments appear with Glyptic on the 1878 design patent and on the foundry’s 1878, 1885 and 1892 plates.
+**Observed:** The frontispiece has four repetitions of its pale engraved corner. The brass-braces plate surrounds the stock with interlaced corners, small heading ornaments and a paired scroll at the lower point. A floral design repeats on page 250. The frames on pages 226 and 237 use Nos. 177 and 171 respectively from the Corners and Centre Pieces plate on page 593. Two small ornaments occur in the round settings on the Hollow Quadrates plate in both editions. Four companion ornaments appear with Glyptic on the 1878 design patent and on the foundry’s 1878, 1885 and 1892 plates. The Garibaldi Script setting ends in a flourished stop in both editions on page 72. Three branch border pieces form the frame around Original Old Style on page 88 and the Bradford Series on pages 95–97 of the 1878 book. The nine numbered Lady Text ornaments are printed in two sizes on page 377 of the 1892 Compact Book. No. 5 also terminates the Ronaldson dividing rules on pages 99 and 99a in 1885. A lozenge of curled branches stands between Wassail and Tankard in the Canon Black Ornate setting on page 543. The 1878 setting shows the same piece. On page 208 the heading Condensed Clarendon begins both words with a C that ends in a curl below the line.
 
-**Interpreted or new:** The Library of Congress 1878 impression supplies the pale frontispiece pattern. The black ornaments follow the Cornell 1885 edition. The foliate ending is isolated from the two adjacent ruled lines.
+**Interpreted or new:** The Library of Congress 1878 impression supplies the pale frontispiece pattern. The black ornaments follow the Cornell 1885 edition. The foliate ending is isolated from the two adjacent ruled lines. The Garibaldi stop follows the 1878 impression. The fine joins and thickness of its spiral are approximate. The branch pieces follow the engraved edges and grain. Their short joins and fine lines are fitted across repeated impressions. The Lady Text ornaments use fitted curves from the larger 1892 row, with uprights squared and fine loops checked against the 1897 printing. The divider on page 543 uses half turns of the repeated scrolls and terminals. The small triangles are fitted where adjoining lines fill in. The curled C follows four impressions. The position of the thin stroke below the bowl is fitted to their common form.
 
 - [Eleventh Book of Specimens, 1878. Foundry frontispiece. Archive n8](https://archive.org/details/eleventhbookofsp00mack/page/n8/mode/1up) — United States book published in 1878, original printing in the public domain. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
 - [Eleventh Book of Specimens, 1885. Specimen-book instructions. Archive n10](https://archive.org/details/cu31924032183760/page/n10/mode/1up) — United States book published in 1885, original printing in the public domain. [Rights basis](https://archive.org/details/cu31924032183760).
@@ -123,6 +102,21 @@ The fonts and editable font source data are available under your choice of the [
 - [Eleventh Book of Specimens (1878), preface and foundry signature](https://archive.org/details/eleventhbookofsp00mack/page/n13/mode/1up) — United States original, published 1878. Public domain by age. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
 - [The Cincinnati Type Foundry Co.’s Specimen and Price-List, 1870. New York Public Library copy, HathiTrust PDF page 195](https://hdl.handle.net/2027/nyp.33433000823397?urlappend=%3Bseq=195) — United States edition published in Cincinnati in 1870. The original printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000823397).
 - [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n116](https://archive.org/details/fifteenthbookofs00cincrich/page/n116/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
+- [Eleventh Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1878, archive n83, printed page 72](https://archive.org/details/eleventhbookofsp00mack/page/n83/mode/1up) — United States publication of 1878. Public domain by age. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
+- [Eleventh Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1885, archive n119, printed page 72](https://archive.org/details/cu31924032183760/page/n119/mode/1up) — United States publication of 1885. Public domain by age. [Rights basis](https://archive.org/details/cu31924032183760).
+- [Eleventh Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1878, archive n115, printed page 97](https://archive.org/details/eleventhbookofsp00mack/page/n115/mode/1up) — United States publication of 1878. Public domain by age. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
+- [Eleventh Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1878, archive n99, printed page 88](https://archive.org/details/eleventhbookofsp00mack/page/n99/mode/1up) — United States publication of 1878. Public domain by age. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
+- [Eleventh Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1885, archive n151, printed page 96](https://archive.org/details/cu31924032183760/page/n151/mode/1up) — United States publication of 1885. Public domain by age. [Rights basis](https://archive.org/details/cu31924032183760).
+- [Compact Book of Specimens, twentieth issue, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n313, printed page 377](https://archive.org/details/specimensofprint00mackrich/page/n313/mode/1up) — United States publication of 1892. Public domain by age. [Rights basis](https://archive.org/details/specimensofprint00mackrich).
+- [Eleventh Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1885, archive n585, printed page 515](https://archive.org/details/cu31924032183760/page/n585/mode/1up) — United States publication of 1885. Public domain by age. [Rights basis](https://archive.org/details/cu31924032183760).
+- [American Type Founders Company, Specimens of Type, 1896, part 23, printed page 538, PDF page 1](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-23-blackletter-text-german-publicdomain.pdf#page=1) — United States public domain printing of 1896. The reference reproduces an original specimen page from the Garland facsimile. [Rights basis](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-23-blackletter-text-german-publicdomain.pdf).
+- [American Type Founders Company, Specimens of Printing Types, New York, camera image, 1897, archive n452, printed page 384](https://archive.org/details/specimensofprint00amerrich/page/n452/mode/1up) — United States publication of 1897. Public domain by age. [Rights basis](https://archive.org/details/specimensofprint00amerrich).
+- [Eleventh Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1885, archive n157, printed page 99](https://archive.org/details/cu31924032183760/page/n157/mode/1up) — United States publication of 1885. Public domain by age. [Rights basis](https://archive.org/details/cu31924032183760).
+- [Eleventh Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1885, archive n159, printed page 99a](https://archive.org/details/cu31924032183760/page/n159/mode/1up) — United States publication of 1885. Public domain by age. [Rights basis](https://archive.org/details/cu31924032183760).
+- [Eleventh Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1885, archive n633, printed page 543](https://archive.org/details/cu31924032183760/page/n633/mode/1up) — United States publication of 1885. Public domain by age. [Rights basis](https://archive.org/details/cu31924032183760).
+- [Eleventh Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1878, archive n503, printed page 543](https://archive.org/details/eleventhbookofsp00mack/page/n503/mode/1up) — United States publication of 1878. Public domain by age. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
+- [Eleventh Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1885, archive n293, printed page 208](https://archive.org/details/cu31924032183760/page/n293/mode/1up) — United States publication of 1885. Public domain by age. [Rights basis](https://archive.org/details/cu31924032183760).
+- [Eleventh Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1878, archive n249, printed page 208](https://archive.org/details/eleventhbookofsp00mack/page/n249/mode/1up) — United States publication of 1878. Public domain by age. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

@@ -3,18 +3,18 @@
   "kind": "icons",
   "id": "american-type-founders-company-horse-cuts-1896",
   "name": "American Type Founders Company Horse Cuts 1896",
-  "version": "1.002",
+  "version": "1.003",
   "style": "Regular",
   "postscript_name": "AmericanTypeFoundersCompanyHorseCuts1896-Regular",
   "year": 1896,
   "designer": "Historical engravers where identified",
   "foundry": "MacKellar, Smiths & Jordan Foundry, American Type Founders Company",
   "description": "Horses, donkeys, racing and equestrian scenes from the MacKellar and American Type Founders Company plates.",
-  "observed": "Original numbered cuts, authentic lettering, and the available fine shading.",
-  "reconstructed": "Native ink is isolated with measured masks and traced with original proportions. Separate bands retain light engraving details.",
+  "observed": "Original numbered cuts, authentic lettering, and the available fine shading. No. 2057E appears in two 1897 specimens and on a ticket for the Philadelphia Horse Show set in Ronaldson in 1900.",
+  "reconstructed": "Native ink is isolated with measured masks and traced with original proportions. Separate bands retain light engraving details. The three tones of No. 2057E follow separate ink densities in the 1897 impression.",
   "license": "MIT OR OFL-1.1",
   "copyright": "Copyright (c) 2026 Harold Lehmann",
-  "sample_text": "                           ",
+  "sample_text": "                            ",
   "sources": [
     {
       "title": "American Type Founders Company Collective Specimen Book, printed p. 778, part 32 PDF page 10",
@@ -174,6 +174,36 @@
       ],
       "pdf_page": null,
       "printed_page": 141
+    },
+    {
+      "title": "American Type Founders Company, Specimens of Type, Borders, Ornaments, Brass Rules and Cuts, Brigham Young University copy, 1897, archive n744, printed page 742",
+      "archive_member": "specimensoftypeb00amer_jp2/specimensoftypeb00amer_0744.jp2",
+      "archive_leaf": 744,
+      "printed_page": 742,
+      "url": "https://archive.org/details/specimensoftypeb00amer/page/n744/mode/1up",
+      "rights_url": "https://archive.org/details/specimensoftypeb00amer",
+      "rights": "United States publication of 1897. Public domain by age.",
+      "file": "reference/american-type-founders-company-handy-byu-1897-n0744.jp2",
+      "sha256": "24ac688c4a59659710dda231e29bfd13abc7148165a15954a0eb20afebe1d953",
+      "pixels": [
+        2673,
+        4396
+      ]
+    },
+    {
+      "title": "American Type Founders Company, Handy Specimen Book, Cornell University copy, 1897, archive n472, printed page 453",
+      "archive_member": "cu31924014559730_jp2/cu31924014559730_0472.jp2",
+      "archive_leaf": 472,
+      "printed_page": 453,
+      "url": "https://archive.org/details/cu31924014559730/page/n472/mode/1up",
+      "rights_url": "https://archive.org/details/cu31924014559730",
+      "rights": "United States publication of 1897. Public domain by age.",
+      "file": "reference/american-type-founders-company-handy-1897-n0472.jp2",
+      "sha256": "29d557f5c8239556506927cb41db6f4262674883356b63f929774ee037a24445",
+      "pixels": [
+        1478,
+        2325
+      ]
     }
   ],
   "icons": [
@@ -1325,6 +1355,53 @@
         "pdf_page": 11
       },
       "source_location": "MacKellar, Smiths & Jordan 1878, printed p. 911, archive leaf n825"
+    },
+    {
+      "id": "american-type-founders-company-1897-p742-horse-2057e",
+      "name": "Horse’s head in a horseshoe with a whip, stirrups and flowers",
+      "source_index": 11,
+      "specimen_number": "2057E",
+      "source_location": "1897, printed p. 742, archive n744, Brigham Young University copy",
+      "source_label": "American Type Founders Company, 1897, p. 742, No. 2057E",
+      "printed_page": null,
+      "pdf_page": null,
+      "tags": [
+        "horse",
+        "horseshoe",
+        "equestrian",
+        "stirrup",
+        "whip",
+        "horse show",
+        "sport",
+        "engraving"
+      ],
+      "recommended_min_px": 216,
+      "multitone_layers": [
+        {
+          "glyph": "uniE01C.primary",
+          "role": "primary",
+          "opacity": 1
+        },
+        {
+          "glyph": "uniE01C.secondary",
+          "role": "secondary",
+          "opacity": 0.55
+        },
+        {
+          "glyph": "uniE01C.tertiary",
+          "role": "tertiary",
+          "opacity": 0.25
+        }
+      ],
+      "catalogue_location": {
+        "source_index": 12,
+        "source_label": "American Type Founders Company, Handy Specimen Book, No. 2057E",
+        "printed_page": 453,
+        "pdf_page": null,
+        "source_location": "1897, printed p. 453, archive n472, Cornell University copy"
+      },
+      "codepoint": "E01C",
+      "glyph": "uniE01C"
     }
   ],
   "font_export_glyphs": "encoded",
@@ -1344,7 +1421,7 @@
       "FontTools",
       "Pillow"
     ],
-    "notes": "The native page JPEG was extracted intact from the supplied historical PDF."
+    "notes": "The native page JPEG was extracted intact from the supplied historical PDF. The two 1897 references for No. 2057E are native page images from the Cornell and Brigham Young University copies."
   },
   "otf_uses_truetype_approximations": true,
   "proof_size_gap": 13,

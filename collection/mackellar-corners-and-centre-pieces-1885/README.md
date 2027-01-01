@@ -4,7 +4,7 @@ The individually priced decorative corners and centre pieces shown on two consec
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**96 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**96 icon(s) · Version 1.003 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/MacKellarCornersAndCentrePieces1885-Regular.otf) · [TTF](fonts/MacKellarCornersAndCentrePieces1885-Regular.ttf) · [WOFF2](web/MacKellarCornersAndCentrePieces1885-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -15,27 +15,23 @@ The individually priced decorative corners and centre pieces shown on two consec
 [Download the web bundle (ZIP)](downloads/mackellar-corners-and-centre-pieces-1885-web.zip), unzip it, and place
 the extracted `collection` folder beside your HTML file. Keep its subfolders
 together. The examples below then work as written; adjust the paths if you move
-the folder elsewhere. The bundle contains SVGs, PNGs, fonts, CSS, instructions
+the folder elsewhere. The bundle contains SVGs, fonts, CSS, instructions
 and license notices. No JavaScript or font installation is needed for SVG use.
 
-### Three-tone image — works from disk too
+### Monochrome image
 
-The individual SVG displays all three tones at their default strengths, with a
-transparent background. Change `height` to resize it; the proportions are retained.
+The SVG has a transparent background. Set its height to scale it proportionally.
+Use `alt=""` for a decorative image beside a text label.
 
 ```html
 <img src="collection/mackellar-corners-and-centre-pieces-1885/svg/mackellar-1885-p593-corner-117.svg"
      alt="Squared interlaced right-angle rule" height="96">
 ```
 
-An `<img>` has its own colour context: page CSS cannot recolour its internal
-regions. For a decorative image beside a text label, use `alt=""` instead.
+### Monochrome sprite
 
-### Three-tone sprite — customise every tone
-
-Copy `web/icons-multitone.svg` and use the following complete example on an
-HTTP(S) page served from the same origin as the sprite. It draws dark primary ink
-and two strengths of red. Each colour and opacity can be changed independently.
+Serve the HTML and the sprite from the same website. Set the CSS `color`
+property to change the ink. For a local file, use the individual SVG above.
 
 ```html
 <style>
@@ -45,12 +41,7 @@ and two strengths of red. Each colour and opacity can be changed independently.
     height: 1em;
     width: 0.728027em;
     vertical-align: middle;
-    --fr-primary-color: #24251f;
-    --fr-secondary-color: #a5422c;
-    --fr-tertiary-color: #a5422c;
-    --fr-primary-opacity: 1;
-    --fr-secondary-opacity: 0.55;
-    --fr-tertiary-opacity: 0.25;
+    color: #a5422c;
   }
 </style>
 <svg class="revival-cut" role="img" aria-label="Squared interlaced right-angle rule">
@@ -58,21 +49,9 @@ and two strengths of red. Each colour and opacity can be changed independently.
 </svg>
 ```
 
-Use the same secondary and tertiary colour and opacity for a two-tone appearance.
-The defaults are primary 100%, secondary 55% and tertiary 25%; these are separate
-vector regions, not a gradient. The tone assignments interpret the historical
-impression. A transparent PNG of the default tones is also provided.
-
-External SVG sprites can be blocked on `file://` pages. To customise tones on a
-page opened from disk, open the individual SVG in a text editor, copy its complete
-`<svg>…</svg>` markup into your HTML, and add `class="revival-cut"` to that SVG.
-The same CSS above then applies to its inline paths. Keep its `viewBox` and paths.
-The gallery itself uses inline SVG so its previews work directly from disk.
-
 ### Monochrome icon font
 
-Copy the whole `web/` folder, including CSS and webfonts. Standard icon fonts show
-the solid artwork; use the SVG examples above for three-tone artwork.
+Copy the whole `web/` folder, including CSS and webfonts.
 
 ```html
 <link rel="stylesheet" href="collection/mackellar-corners-and-centre-pieces-1885/web/icons.css">
@@ -100,15 +79,19 @@ The fonts and editable font source data are available under your choice of the [
 
 **Designer:** Original engravers uncredited
 
-**Observed:** The foundry names both plate roles and says its prices are for sets of four. Ink joins and plain rule continue around the page frames. The same individually numbered stock is confirmed on both corresponding 1878 original plates.
+**Observed:** The foundry names both plate roles and says its prices are for sets of four. Ink joins and plain rule continue around the page frames. The same individually numbered stock is confirmed on both corresponding 1878 original plates. The four corner pieces on page 226 in both Eleventh Books are quarter turns of No. 177, shown at the top right of a frame on the stock page. See the outward point, three-lobed drop, two diagonal bars between small round stops and two long pen loops. The four corners on the Antiques page in each Eleventh Book repeat No. 171 from page 593. The outer loop, the crossed oval and the two small inward turns line up when the pages are rotated.
 
-**Interpreted or new:** Each complete distinct engraved ornament was traced in the orientation shown on the original. The inventory relates existing same-stock pieces and opposite orientations. Each arm contains an open loop and a separate rule with a small scroll. The terminal at the junction wraps around the outer flower. Both arms follow the more legible strokes at the right of the 1878 page.
+**Interpreted or new:** Each complete distinct engraved ornament was traced in the orientation shown on the original. The inventory relates existing same-stock pieces and opposite orientations. Each arm contains an open loop and a separate rule with a small scroll. The terminal at the junction wraps around the outer flower. Both arms follow the more legible strokes at the right of the 1878 page. No. 177 follows the more open strokes on page 593 in 1878. Eight other impressions on page 226 help separate the long loops from the frame and recover the small bars and stops. No. 171 follows the fine swells of the 1878 stock page. The loop on the lower arm follows the connected strokes on page 237 in both editions.
 
 - [MacKellar, Smiths & Jordan, 1885, p. 593. Corners and Centre Pieces.](https://archive.org/details/cu31924032183760/page/n661/mode/1up) — Original United States printing published in 1885, public domain. [Rights basis](https://archive.org/details/cu31924032183760).
 - [MacKellar, Smiths & Jordan, 1885, p. 594. Corners and Centre Pieces.](https://archive.org/details/cu31924032183760/page/n663/mode/1up) — Original United States printing published in 1885, public domain. [Rights basis](https://archive.org/details/cu31924032183760).
 - [MacKellar, Smiths & Jordan, Eleventh Book of Specimens, 1878, p. 593. Original corresponding plate.](https://archive.org/details/eleventhbookofsp00mack/page/n531/mode/1up) — Original United States printing published in 1878, public domain. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
 - [MacKellar, Smiths & Jordan, Eleventh Book of Specimens, 1878, p. 594. Original corresponding plate.](https://archive.org/details/eleventhbookofsp00mack/page/n533/mode/1up) — Original United States printing published in 1878, public domain. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
 - [Eleventh Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1878, archive n91, printed page 77](https://archive.org/details/eleventhbookofsp00mack/page/n91/mode/1up) — United States publication of 1878. Public domain by age. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
+- [Eleventh Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1878, archive n271, printed page 226, Antique Condensed](https://archive.org/details/eleventhbookofsp00mack/page/n271/mode/1up) — United States publication of 1878. Public domain by age. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
+- [Eleventh Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1885, archive n315, printed page 226, Antique Condensed](https://archive.org/details/cu31924032183760/page/n315/mode/1up) — United States publication of 1885. Public domain by age. [Rights basis](https://archive.org/details/cu31924032183760).
+- [Eleventh Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1878, archive n279, printed page 237, Antiques](https://archive.org/details/eleventhbookofsp00mack/page/n279/mode/1up) — United States publication of 1878. Public domain by age. [Rights basis](https://archive.org/details/eleventhbookofsp00mack).
+- [Eleventh Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1885, archive n323, printed page 237, Antiques](https://archive.org/details/cu31924032183760/page/n323/mode/1up) — United States publication of 1885. Public domain by age. [Rights basis](https://archive.org/details/cu31924032183760).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

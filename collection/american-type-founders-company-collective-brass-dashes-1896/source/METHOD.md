@@ -47,3 +47,18 @@ For No. 16 the path in glyphs/ follows the full span and supersedes
 the short left arm in the threshold study. The slight separation
 between the diamonds and the central bead is visible in both the
 1878 and 1892 impressions.
+
+## Rules in newspaper columns
+
+The Printers’ Handy Book of Specimens shows the numbered dashes on
+page 23 and the same centres on rules of varying length in the sample
+newspapers. The `handy_book` entries in `registered-stock.json` locate
+29 impressions. Compare each group at the same scale using the outer
+stops, the central figure and the distance between them.
+
+The diamond of No. 6 is higher and broader than the beads on either
+side. Compare dashes A and H in the [Government Printing Office specimen
+of 1904, page 66](https://archive.org/details/specimenbookofty00unit_0/page/n137/mode/1up).
+Boston Job Dash No. 53 has a narrow diamond the height of its neighbours.
+In No. 18 the centre is round. The height and spacing of all three beads
+on page 23 recur on pages 71 and 79.

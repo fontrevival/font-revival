@@ -245,3 +245,31 @@ and the transform to font units. Measure native boxes from the upper
 left of each leaf. Keep the original specimen numbers, advances
 and encoded positions. The fitted paths in `glyphs/` take precedence
 over the original threshold studies.
+
+## The broad arrows in Series G
+
+The two sizes on Boston page 259 differ at the ends of the arms.
+In 36–1 the horizontal stroke flares abruptly at the outer edge.
+In 24–1 the widening is gradual. The larger pair appears again
+beside SPURNED on page 379 of the American Type Founders Company
+Desk Book of 1898. The smaller pair flanks COMFORTS.
+
+Compare the two hands at each size by turning one across the
+vertical axis. Scale the four resulting images to an ink width of
+1780 and centre the ink on (964, 900). The central axis follows
+the long stroke. Average the silhouettes above and below it.
+Use the Boston tips to check the ends of the broad strokes.
+The larger later examples show the spaces between the three
+dots, the upright and the head of each arrow. The tiny hole in
+the left Boston upright is absent in the other three examples.
+
+The outlines in glyphs/ use a separate drawing for each pair.
+Keep the original advances of 1928. The fine bands at the edge
+model the proportions of dark and light ink in the original
+scan. Measure the areas of the earlier three regions and
+average the shares across each pair. Inset the outline by
+the two distances in series-g.json. The largest inset gives
+the dark interior and the smaller inset divides the two
+lighter bands. Round the coordinates to 1/64 of a font unit.
+The scan and its tracing settings remain available alongside
+the fitted curves.

@@ -4,7 +4,7 @@ Horses, donkeys, racing and equestrian scenes from the MacKellar and American Ty
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**28 icon(s) · Version 1.002 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**29 icon(s) · Version 1.003 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/AmericanTypeFoundersCompanyHorseCuts1896-Regular.otf) · [TTF](fonts/AmericanTypeFoundersCompanyHorseCuts1896-Regular.ttf) · [WOFF2](web/AmericanTypeFoundersCompanyHorseCuts1896-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -100,9 +100,9 @@ The fonts and editable font source data are available under your choice of the [
 
 **Designer:** Historical engravers where identified
 
-**Observed:** Original numbered cuts, authentic lettering, and the available fine shading.
+**Observed:** Original numbered cuts, authentic lettering, and the available fine shading. No. 2057E appears in two 1897 specimens and on a ticket for the Philadelphia Horse Show set in Ronaldson in 1900.
 
-**Interpreted or new:** Native ink is isolated with measured masks and traced with original proportions. Separate bands retain light engraving details.
+**Interpreted or new:** Native ink is isolated with measured masks and traced with original proportions. Separate bands retain light engraving details. The three tones of No. 2057E follow separate ink densities in the 1897 impression.
 
 - [American Type Founders Company Collective Specimen Book, printed p. 778, part 32 PDF page 10](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-32-cuts-publicdomain.pdf#page=10) — Original United States plate published in 1895/6, public domain. CircuitousRoot scan from the Garland facsimile. The original historical page is retained. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
 - [American Type Founders Company Collective Specimen Book, printed p. 779, part 32 PDF page 11](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-32-cuts-publicdomain.pdf#page=11) — Original United States plate published in 1895/6, public domain. CircuitousRoot scan from the Garland facsimile. The original historical page is retained. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
@@ -115,6 +115,8 @@ The fonts and editable font source data are available under your choice of the [
 - [The Cincinnati Type Foundry Co.’s Specimen and Price-List, 1870. New York Public Library copy, HathiTrust PDF page 229](https://hdl.handle.net/2027/nyp.33433000823397?urlappend=%3Bseq=229) — United States edition published in Cincinnati in 1870. The original printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433000823397).
 - [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n174](https://archive.org/details/fifteenthbookofs00cincrich/page/n174/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
 - [Fifteenth Book of Specimens (Compact Edition), Cincinnati Type Foundry, 1882, archive leaf n175](https://archive.org/details/fifteenthbookofs00cincrich/page/n175/mode/1up) — United States edition published in Cincinnati in 1882. The original printing is in the public domain. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
+- [American Type Founders Company, Specimens of Type, Borders, Ornaments, Brass Rules and Cuts, Brigham Young University copy, 1897, archive n744, printed page 742](https://archive.org/details/specimensoftypeb00amer/page/n744/mode/1up) — United States publication of 1897. Public domain by age. [Rights basis](https://archive.org/details/specimensoftypeb00amer).
+- [American Type Founders Company, Handy Specimen Book, Cornell University copy, 1897, archive n472, printed page 453](https://archive.org/details/cu31924014559730/page/n472/mode/1up) — United States publication of 1897. Public domain by age. [Rights basis](https://archive.org/details/cu31924014559730).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

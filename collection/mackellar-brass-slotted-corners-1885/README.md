@@ -1,10 +1,10 @@
 # MacKellar Brass Slotted Corners 1885
 
-94 individually printed brass corner casts from MacKellar’s brass-rule catalogue.
+95 individually printed brass corner casts from MacKellar’s brass-rule catalogue.
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**94 icon(s) · Version 1.009 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**95 icon(s) · Version 1.010 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/MacKellarBrassSlottedCorners1885-Regular.otf) · [TTF](fonts/MacKellarBrassSlottedCorners1885-Regular.ttf) · [WOFF2](web/MacKellarBrassSlottedCorners1885-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -15,27 +15,23 @@
 [Download the web bundle (ZIP)](downloads/mackellar-brass-slotted-corners-1885-web.zip), unzip it, and place
 the extracted `collection` folder beside your HTML file. Keep its subfolders
 together. The examples below then work as written; adjust the paths if you move
-the folder elsewhere. The bundle contains SVGs, PNGs, fonts, CSS, instructions
+the folder elsewhere. The bundle contains SVGs, fonts, CSS, instructions
 and license notices. No JavaScript or font installation is needed for SVG use.
 
-### Three-tone image — works from disk too
+### Monochrome image
 
-The individual SVG displays all three tones at their default strengths, with a
-transparent background. Change `height` to resize it; the proportions are retained.
+The SVG has a transparent background. Set its height to scale it proportionally.
+Use `alt=""` for a decorative image beside a text label.
 
 ```html
 <img src="collection/mackellar-brass-slotted-corners-1885/svg/mackellar-1885-p43-brass-slotted-corner-612.svg"
      alt="Round center with opposing spearheads and shaped vertical tips, brass corner No. 612" height="96">
 ```
 
-An `<img>` has its own colour context: page CSS cannot recolour its internal
-regions. For a decorative image beside a text label, use `alt=""` instead.
+### Monochrome sprite
 
-### Three-tone sprite — customise every tone
-
-Copy `web/icons-multitone.svg` and use the following complete example on an
-HTTP(S) page served from the same origin as the sprite. It draws dark primary ink
-and two strengths of red. Each colour and opacity can be changed independently.
+Serve the HTML and the sprite from the same website. Set the CSS `color`
+property to change the ink. For a local file, use the individual SVG above.
 
 ```html
 <style>
@@ -45,12 +41,7 @@ and two strengths of red. Each colour and opacity can be changed independently.
     height: 1em;
     width: 0.843000em;
     vertical-align: middle;
-    --fr-primary-color: #24251f;
-    --fr-secondary-color: #a5422c;
-    --fr-tertiary-color: #a5422c;
-    --fr-primary-opacity: 1;
-    --fr-secondary-opacity: 0.55;
-    --fr-tertiary-opacity: 0.25;
+    color: #a5422c;
   }
 </style>
 <svg class="revival-cut" role="img" aria-label="Round center with opposing spearheads and shaped vertical tips, brass corner No. 612">
@@ -58,21 +49,9 @@ and two strengths of red. Each colour and opacity can be changed independently.
 </svg>
 ```
 
-Use the same secondary and tertiary colour and opacity for a two-tone appearance.
-The defaults are primary 100%, secondary 55% and tertiary 25%; these are separate
-vector regions, not a gradient. The tone assignments interpret the historical
-impression. A transparent PNG of the default tones is also provided.
-
-External SVG sprites can be blocked on `file://` pages. To customise tones on a
-page opened from disk, open the individual SVG in a text editor, copy its complete
-`<svg>…</svg>` markup into your HTML, and add `class="revival-cut"` to that SVG.
-The same CSS above then applies to its inline paths. Keep its `viewBox` and paths.
-The gallery itself uses inline SVG so its previews work directly from disk.
-
 ### Monochrome icon font
 
-Copy the whole `web/` folder, including CSS and webfonts. Standard icon fonts show
-the solid artwork; use the SVG examples above for three-tone artwork.
+Copy the whole `web/` folder, including CSS and webfonts.
 
 ```html
 <link rel="stylesheet" href="collection/mackellar-brass-slotted-corners-1885/web/icons.css">
@@ -100,9 +79,9 @@ The fonts and editable font source data are available under your choice of the [
 
 **Designer:** Historical engravers uncredited
 
-**Observed:** The 1885 catalogue distinguishes slotted, double-slotted and mitred stock. Most designs use four arms around a square or round stop; the mitred series joins two decorated arms. An earlier 1878 printing and selected 1892 impressions corroborate the numbered stock.
+**Observed:** The 1885 catalogue distinguishes slotted, double-slotted and mitred stock. Most designs use four arms around a square or round stop; the mitred series joins two decorated arms. An earlier 1878 printing and selected 1892 impressions corroborate the numbered stock. The large diamond lies farther from the centre than the small stop on No. 504 and closer on No. 507.
 
-**Interpreted or new:** The shapes follow the isolated castings. Letterpress labels and adjacent examples were removed before tracing.
+**Interpreted or new:** The shapes follow the isolated castings. Letterpress labels and adjacent examples were removed before tracing. The arms of Nos. 504 and 507 are squared and their fine joins fitted to the four arms on page 15 of the 1892 printing.
 
 - [Eleventh Book of Specimens, 1885, printed p. 42, archive n47 – Slotted Corners and Centre Pieces](https://archive.org/details/cu31924032183760/page/n47/mode/1up) — United States specimen book, published in 1885, public domain. [Rights basis](https://archive.org/details/cu31924032183760).
 - [Eleventh Book of Specimens, 1885, printed p. 43, archive n49 – Slotted and Mitred Corners](https://archive.org/details/cu31924032183760/page/n49/mode/1up) — United States specimen book, published in 1885, public domain. [Rights basis](https://archive.org/details/cu31924032183760).

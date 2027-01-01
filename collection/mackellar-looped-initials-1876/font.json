@@ -4,16 +4,16 @@
   "kind": "icons",
   "name": "MacKellar Looped Initials 1876",
   "style": "Regular",
-  "version": "1.000",
+  "version": "1.001",
   "year": 1876,
   "postscript_name": "MacKellarLoopedInitials1876-Regular",
   "foundry": "MacKellar, Smiths & Jordan",
   "designer": "Historical engravers uncredited",
   "license": "MIT OR OFL-1.1",
   "copyright": "Copyright (c) 2026 Harold Lehmann",
-  "description": "Roman capitals caught in fine loops and pen flourishes. The twenty larger designs run from A to T. Nine more have distinct arches, knots or pendants.",
-  "observed": "Page 344 of the Handy Book shows three related series. The Eleventh Books extend the Thirty-Fourth through T and show additional settings in the Thirty-Second Series.",
-  "reconstructed": "The outlines combine registered ink with hand-drawn guides. Thin stems, flourishes, serifs, loops and their crossings are interpreted from the impressions. The margins are modern.",
+  "description": "Roman capitals caught in fine loops and pen flourishes. The twenty larger designs run from A to T. Twelve more have distinct arches, knots or pendants.",
+  "observed": "Page 344 of the Handy Book shows three related series. The Eleventh Books extend the Thirty-Fourth through T and show additional settings in the Thirty-Second Series. The headings on pages 145 and 271 of the Handy Book show the arched capitals C, H, N and R. Compare H and N with the Thirty-Second Series on page 746 of both Eleventh Books.",
+  "reconstructed": "The outlines combine registered ink with hand-drawn guides. Thin stems, flourishes, serifs, loops and their crossings are interpreted from the impressions. The margins are modern. The arched H, N and R follow individual impressions corrected for tilt. The pale turns in R are approximate.",
   "sources": [
     {
       "title": "Compact Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n388, printed page 480",
@@ -85,6 +85,38 @@
         3150,
         4271
       ]
+    },
+    {
+      "title": "The Printers’ Handy Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1876, archive n211, printed page 145",
+      "url": "https://archive.org/details/printershandyboo00mack/page/n211/mode/1up",
+      "rights_url": "https://archive.org/details/printershandyboo00mack",
+      "rights": "United States publication of 1876. Public domain by age.",
+      "file": "reference/mackellar-1876-n0211.jp2",
+      "archive_leaf": 211,
+      "archive_member": "printershandyboo00mack_jp2/printershandyboo00mack_0211.jp2",
+      "pdf_page": null,
+      "sha256": "727a0837fd361a60fbf25d13f87854b7e1ea3362bbba9d9ffcf5c5445e764890",
+      "pixels": [
+        2696,
+        3686
+      ],
+      "printed_page": 145
+    },
+    {
+      "title": "The Printers’ Handy Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1876, archive n407, printed page 271",
+      "url": "https://archive.org/details/printershandyboo00mack/page/n407/mode/1up",
+      "rights_url": "https://archive.org/details/printershandyboo00mack",
+      "rights": "United States publication of 1876. Public domain by age.",
+      "file": "reference/mackellar-1876-n0407.jp2",
+      "archive_leaf": 407,
+      "archive_member": "printershandyboo00mack_jp2/printershandyboo00mack_0407.jp2",
+      "pdf_page": null,
+      "sha256": "34a8034bb88ffd4107efa499149ae601d76d2d8dff80f1e54ec6ff669e2456a4",
+      "pixels": [
+        2696,
+        3686
+      ],
+      "printed_page": 271
     }
   ],
   "icons": [
@@ -876,9 +908,84 @@
       "pdf_page": null,
       "recommended_min_px": 100,
       "source_location": "Eleventh Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1878, archive n651, printed page 746"
+    },
+    {
+      "id": "mackellar-1876-series-32-initial-h",
+      "name": "Arched roman initial H",
+      "specimen_number": "32 H",
+      "source_label": "Thirty-Second Series, H",
+      "source_location": "Newspaper Headings, The Printers’ Handy Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1876, archive n407, printed page 271",
+      "source_index": 5,
+      "pdf_page": null,
+      "printed_page": null,
+      "tags": [
+        "initial",
+        "H",
+        "letter",
+        "ornamental initial",
+        "roman",
+        "penwork",
+        "flourishes",
+        "scrollwork",
+        "series 32",
+        "Thirty-Second Series"
+      ],
+      "recommended_min_px": 100,
+      "codepoint": "E01D",
+      "glyph": "uniE01D"
+    },
+    {
+      "id": "mackellar-1876-series-32-initial-n",
+      "name": "Arched roman initial N",
+      "specimen_number": "32 N",
+      "source_label": "Thirty-Second Series, N",
+      "source_location": "Newspaper Headings, The Printers’ Handy Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1876, archive n407, printed page 271",
+      "source_index": 5,
+      "pdf_page": null,
+      "printed_page": null,
+      "tags": [
+        "initial",
+        "N",
+        "letter",
+        "ornamental initial",
+        "roman",
+        "penwork",
+        "flourishes",
+        "scrollwork",
+        "series 32",
+        "Thirty-Second Series"
+      ],
+      "recommended_min_px": 100,
+      "codepoint": "E01E",
+      "glyph": "uniE01E"
+    },
+    {
+      "id": "mackellar-1876-series-32-initial-r",
+      "name": "Arched roman initial R",
+      "specimen_number": "32 R",
+      "source_label": "Thirty-Second Series, R",
+      "source_location": "Condensed Runic, The Printers’ Handy Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1876, archive n211, printed page 145",
+      "source_index": 4,
+      "pdf_page": null,
+      "printed_page": null,
+      "tags": [
+        "initial",
+        "R",
+        "letter",
+        "ornamental initial",
+        "roman",
+        "penwork",
+        "flourishes",
+        "scrollwork",
+        "series 32",
+        "Thirty-Second Series"
+      ],
+      "recommended_min_px": 100,
+      "codepoint": "E01F",
+      "glyph": "uniE01F"
     }
   ],
-  "sample_text": "                            ",
+  "sample_text": "                               ",
   "font_export_glyphs": "encoded",
   "cff_charstring_chunk_bytes": 48000,
   "compact_svg_paths": true,

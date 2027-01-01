@@ -1,5 +1,9 @@
 # Changes
 
+## 1.004
+
+- Add the four Pembroke word pieces and the open four-ray divider from page 101. Correct the direction of the three-ray terminal.
+
 ## 1.003
 
 - Recover the fine coils and pointed shaft of the Utopian terminal.

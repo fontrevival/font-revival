@@ -17066,7 +17066,7 @@
       "component_min_area": 2,
       "fill_holes": 0,
       "tolerance": 0.15,
-      "notes": "Observed border component; native repeat/corner separation and duplicate comparison recorded in inventory. Uniform scaling preserves proportions. No absent ink reconstructed. Reviewed native threshold 175 preserves the observed separations or fine lines.",
+      "notes": "Guide crop for Unique Border No. 111. The contours in glyphs/ use the complete frame. See diamond-repeat.json for repeat measurements.",
       "multitone": {
         "thresholds": {
           "primary": 145,
@@ -22523,6 +22523,60 @@
         "round_inputs": false
       },
       "notes": "Complete observed Document Division ornament, printed40/archive85. Eighteen three-bladed leaf groups and two dots; no replacement leaves or filled gaps. Fourfold bilinear source sampling, paper radius48sample pixels, monochrome225, frame230 and disjoint ink-strength regions200/225/230. The crop excludes a detached paper fleck to the right. One rigid rotation +0.174271758 degrees aligns measured dot centroids; uniform scaling preserves the original oval proportions."
+    },
+    "": {
+      "file": "reference/gpo-jobroom-1904-n0101.jp2",
+      "box": [
+        1159,
+        1770,
+        2438,
+        2474
+      ],
+      "height": 1800,
+      "max_ink_dimension": 1800,
+      "center_vertical": true,
+      "y_min": 0,
+      "bearings": [
+        64,
+        64
+      ],
+      "advance_width": 1928,
+      "threshold": 209,
+      "frame_threshold": 227,
+      "blur": 0,
+      "component_min_area": 12,
+      "fill_holes": 0,
+      "tolerance": 0.15,
+      "alphamax": 1.334,
+      "erase": [
+        [
+          210,
+          22,
+          1239,
+          218
+        ],
+        [
+          0,
+          0,
+          1278,
+          2
+        ],
+        [
+          0,
+          700,
+          1278,
+          703
+        ]
+      ],
+      "multitone": {
+        "thresholds": {
+          "primary": 134,
+          "secondary": 209,
+          "tertiary": 227
+        },
+        "round_inputs": false
+      },
+      "notes": "The displayed crop contains the two sample lines. Suppress the type and neighbouring frame in the preparation guide. See address-tag.json for the measured replacement used by the master and layers."
     }
   }
 }

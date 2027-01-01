@@ -1,5 +1,13 @@
 # Changes
 
+## 1.010
+
+- Restore the fine enclosing rule and four petals of R 104 from the full frame and the 1906 Chap-Book border.
+
+## 1.009
+
+- Square the four diamonds of R 114 from the complete frame on page 368. Restore the fine links and the opening at the centre.
+
 ## 1.008
 
 - Restore the single piece, four-unit strip and corner of Nonpareil No. 29. Identify the short piece by its two leaves and round beads.

@@ -4,7 +4,7 @@ Independent flourishes, foliate terminals, radial stops and conjunctions from la
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**24 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**26 icon(s) · Version 1.002 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/DisplayTerminalsAndFlourishes1896-Regular.otf) · [TTF](fonts/DisplayTerminalsAndFlourishes1896-Regular.ttf) · [WOFF2](web/DisplayTerminalsAndFlourishes1896-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -15,27 +15,23 @@ Independent flourishes, foliate terminals, radial stops and conjunctions from la
 [Download the web bundle (ZIP)](downloads/american-type-founders-company-display-terminals-and-flourishes-1896-web.zip), unzip it, and place
 the extracted `collection` folder beside your HTML file. Keep its subfolders
 together. The examples below then work as written; adjust the paths if you move
-the folder elsewhere. The bundle contains SVGs, PNGs, fonts, CSS, instructions
+the folder elsewhere. The bundle contains SVGs, fonts, CSS, instructions
 and license notices. No JavaScript or font installation is needed for SVG use.
 
-### Three-tone image — works from disk too
+### Monochrome image
 
-The individual SVG displays all three tones at their default strengths, with a
-transparent background. Change `height` to resize it; the proportions are retained.
+The SVG has a transparent background. Set its height to scale it proportionally.
+Use `alt=""` for a decorative image beside a text label.
 
 ```html
 <img src="collection/american-type-founders-company-display-terminals-and-flourishes-1896/svg/american-type-founders-company-1896-p331-aesthetic-ringed-rosette-first.svg"
      alt="Aesthetic No. 2 ringed petal rosette" height="96">
 ```
 
-An `<img>` has its own colour context: page CSS cannot recolour its internal
-regions. For a decorative image beside a text label, use `alt=""` instead.
+### Monochrome sprite
 
-### Three-tone sprite — customise every tone
-
-Copy `web/icons-multitone.svg` and use the following complete example on an
-HTTP(S) page served from the same origin as the sprite. It draws dark primary ink
-and two strengths of red. Each colour and opacity can be changed independently.
+Serve the HTML and the sprite from the same website. Set the CSS `color`
+property to change the ink. For a local file, use the individual SVG above.
 
 ```html
 <style>
@@ -45,12 +41,7 @@ and two strengths of red. Each colour and opacity can be changed independently.
     height: 1em;
     width: 0.905000em;
     vertical-align: middle;
-    --fr-primary-color: #24251f;
-    --fr-secondary-color: #a5422c;
-    --fr-tertiary-color: #a5422c;
-    --fr-primary-opacity: 1;
-    --fr-secondary-opacity: 0.55;
-    --fr-tertiary-opacity: 0.25;
+    color: #a5422c;
   }
 </style>
 <svg class="revival-cut" role="img" aria-label="Aesthetic No. 2 ringed petal rosette">
@@ -58,21 +49,9 @@ and two strengths of red. Each colour and opacity can be changed independently.
 </svg>
 ```
 
-Use the same secondary and tertiary colour and opacity for a two-tone appearance.
-The defaults are primary 100%, secondary 55% and tertiary 25%; these are separate
-vector regions, not a gradient. The tone assignments interpret the historical
-impression. A transparent PNG of the default tones is also provided.
-
-External SVG sprites can be blocked on `file://` pages. To customise tones on a
-page opened from disk, open the individual SVG in a text editor, copy its complete
-`<svg>…</svg>` markup into your HTML, and add `class="revival-cut"` to that SVG.
-The same CSS above then applies to its inline paths. Keep its `viewBox` and paths.
-The gallery itself uses inline SVG so its previews work directly from disk.
-
 ### Monochrome icon font
 
-Copy the whole `web/` folder, including CSS and webfonts. Standard icon fonts show
-the solid artwork; use the SVG examples above for three-tone artwork.
+Copy the whole `web/` folder, including CSS and webfonts.
 
 ```html
 <link rel="stylesheet" href="collection/american-type-founders-company-display-terminals-and-flourishes-1896/web/icons.css">
@@ -100,9 +79,9 @@ The fonts and editable font source data are available under your choice of the [
 
 **Designer:** Historical engravers where identified
 
-**Observed:** Separate original display marks from Aesthetic No. 2, Typothetae, Dado, Bodwell, Concave No. 2, Campanile, Cabalistic, Newfangle, Trinal, Pilgrim, Guldee, Roundhead and Monkish.
+**Observed:** Separate original display marks from Aesthetic No. 2, Typothetae, Dado, Bodwell, Concave No. 2, Campanile, Cabalistic, Newfangle, Trinal, Pilgrim, Guldee, Roundhead and Monkish. The Campanile word dividers have four curled arms, turned diagonal strokes or a narrow upright stem with flared ends.
 
-**Interpreted or new:** Each complete, individually spaced cast is traced from its recorded native crop. The original internal apertures and separate ink elements are retained.
+**Interpreted or new:** Each complete, individually spaced cast is traced from its recorded native crop. The original internal apertures and separate ink elements are retained. The two Campanile crosses have fitted outlines. The larger 1885 impression supplies the widths of the upright and its serifs.
 
 - [American Type Founders Company Collective Specimen Book, printed p. 331, part 16 PDF page 35](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-16-devinne-etc-publicdomain.pdf#page=35) — Original United States plate published in 1895/6, public domain. CircuitousRoot scan from the Garland facsimile. The original historical page is retained. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
 - [American Type Founders Company Collective Specimen Book, printed p. 364, part 17 PDF page 17](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-17-publicdomain.pdf#page=17) — Original United States plate published in 1895/6, public domain. CircuitousRoot scan from the Garland facsimile. The original historical page is retained. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
@@ -117,6 +96,9 @@ The fonts and editable font source data are available under your choice of the [
 - [American Type Founders Company Collective Specimen Book, printed p. 436, part 20 PDF page 20](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-20-publicdomain.pdf#page=20) — Original United States plate published in 1895/6, public domain. CircuitousRoot scan from the Garland facsimile. The original historical page is retained. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
 - [American Type Founders Company Collective Specimen Book, printed p. 437, part 20 PDF page 21](https://www.circuitousroot.com/images/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/atf-1896-specimens-of-type-garland-1981-part-20-publicdomain.pdf#page=21) — Original United States plate published in 1895/6, public domain. CircuitousRoot scan from the Garland facsimile. The original historical page is retained. [Rights basis](https://www.circuitousroot.com/artifice/letters/press/noncomptype/typography/atf/atf-collective-specimen-garland-badscan/index.html).
 - [Palmer & Rey, New Specimen Book, 1884, archive leaf n140](https://archive.org/details/newspecimenbook00palmrich/page/n140/mode/1up) — Printed in San Francisco in 1884. The original printing is in the public domain in the United States. [Rights basis](https://archive.org/details/newspecimenbook00palmrich).
+- [Cincinnati Type Foundry, Fifteenth Book of Specimens, Compact Edition, 1882, archive n80, printed page 50](https://archive.org/details/fifteenthbookofs00cincrich/page/n80/mode/1up) — United States publication of 1882. Public domain by age. [Rights basis](https://archive.org/details/fifteenthbookofs00cincrich).
+- [Eleventh Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1885, archive n467, printed page 377](https://archive.org/details/cu31924032183760/page/n467/mode/1up) — United States publication of 1885. Public domain by age. [Rights basis](https://archive.org/details/cu31924032183760).
+- [Compact Book of Specimens, twentieth issue, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n217, printed page 249](https://archive.org/details/specimensofprint00mackrich/page/n217/mode/1up) — United States publication of 1892. Public domain by age. [Rights basis](https://archive.org/details/specimensofprint00mackrich).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

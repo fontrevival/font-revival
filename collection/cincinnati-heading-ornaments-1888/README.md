@@ -4,7 +4,7 @@ Border strokes, flourished terminals and ornaments from section headings.
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**8 icon(s) · Version 1.000 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**8 icon(s) · Version 1.001 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/CincinnatiHeadingOrnaments1888-Regular.otf) · [TTF](fonts/CincinnatiHeadingOrnaments1888-Regular.ttf) · [WOFF2](web/CincinnatiHeadingOrnaments1888-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -18,24 +18,20 @@ together. The examples below then work as written; adjust the paths if you move
 the folder elsewhere. The bundle contains SVGs, PNGs, fonts, CSS, instructions
 and license notices. No JavaScript or font installation is needed for SVG use.
 
-### Three-tone image — works from disk too
+### Monochrome image
 
-The individual SVG displays all three tones at their default strengths, with a
-transparent background. Change `height` to resize it; the proportions are retained.
+The SVG has a transparent background. Set its height to scale it proportionally.
+Use `alt=""` for a decorative image beside a text label.
 
 ```html
 <img src="collection/cincinnati-heading-ornaments-1888/svg/cincinnati-1888-p9-stepped-comb.svg"
      alt="Nine graduated strokes with a high central tooth" height="96">
 ```
 
-An `<img>` has its own colour context: page CSS cannot recolour its internal
-regions. For a decorative image beside a text label, use `alt=""` instead.
+### Monochrome sprite
 
-### Three-tone sprite — customise every tone
-
-Copy `web/icons-multitone.svg` and use the following complete example on an
-HTTP(S) page served from the same origin as the sprite. It draws dark primary ink
-and two strengths of red. Each colour and opacity can be changed independently.
+Serve the HTML and the sprite from the same website. Set the CSS `color`
+property to change the ink. For a local file, use the individual SVG above.
 
 ```html
 <style>
@@ -45,12 +41,7 @@ and two strengths of red. Each colour and opacity can be changed independently.
     height: 1em;
     width: 1.420000em;
     vertical-align: middle;
-    --fr-primary-color: #24251f;
-    --fr-secondary-color: #a5422c;
-    --fr-tertiary-color: #a5422c;
-    --fr-primary-opacity: 1;
-    --fr-secondary-opacity: 0.55;
-    --fr-tertiary-opacity: 0.25;
+    color: #a5422c;
   }
 </style>
 <svg class="revival-cut" role="img" aria-label="Nine graduated strokes with a high central tooth">
@@ -58,21 +49,9 @@ and two strengths of red. Each colour and opacity can be changed independently.
 </svg>
 ```
 
-Use the same secondary and tertiary colour and opacity for a two-tone appearance.
-The defaults are primary 100%, secondary 55% and tertiary 25%; these are separate
-vector regions, not a gradient. The tone assignments interpret the historical
-impression. A transparent PNG of the default tones is also provided.
-
-External SVG sprites can be blocked on `file://` pages. To customise tones on a
-page opened from disk, open the individual SVG in a text editor, copy its complete
-`<svg>…</svg>` markup into your HTML, and add `class="revival-cut"` to that SVG.
-The same CSS above then applies to its inline paths. Keep its `viewBox` and paths.
-The gallery itself uses inline SVG so its previews work directly from disk.
-
 ### Monochrome icon font
 
-Copy the whole `web/` folder, including CSS and webfonts. Standard icon fonts show
-the solid artwork; use the SVG examples above for three-tone artwork.
+Copy the whole `web/` folder, including CSS and webfonts.
 
 ```html
 <link rel="stylesheet" href="collection/cincinnati-heading-ornaments-1888/web/icons.css">
@@ -100,9 +79,9 @@ The fonts and editable font source data are available under your choice of the [
 
 **Designer:** Historical engravers uncredited
 
-**Observed:** Nine vertical strokes form one repeat in the Preface. Curled ornaments flank Types and Presses in the price list. The initials section opens with a palette and brushes above the title and a winged staff below it.
+**Observed:** Nine vertical strokes form one repeat in the Preface. Curled ornaments flank Types and Presses in the price list. The initials section opens with a palette and brushes above the title and a winged staff below it. Two ornaments face the Country Cylinder caption on page xxii. Five pairs recur on page 279 of the American Type Founders Company Desk Book of 1898.
 
-**Interpreted or new:** The outlines follow the printed ornaments. The Preface supplies nine graduated strokes. Their common width, baseline and paired heights follow measurements across the repeated setting. Short gaps in the machinery banner rules are joined between surviving points. The staff and the pointed fleuron have been levelled against their measured axes.
+**Interpreted or new:** The outlines follow the printed ornaments. The Preface supplies nine graduated strokes. Their common width, baseline and paired heights follow measurements across the repeated setting. Short gaps in the machinery banner rules are joined between surviving points. The staff and the pointed fleuron have been levelled against their measured axes. Align the dot with the two short upright rays. Level the long horizontal stroke and match the angles of the diagonal pair.
 
 - [The Seventeenth Book of Specimens from the Cincinnati Type Foundry, 1888. New York Public Library copy, HathiTrust page 9.](https://hdl.handle.net/2027/nyp.33433006348324?urlappend=%3Bseq=9) — Original United States printing published in Cincinnati in 1888. The printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433006348324).
 - [The Seventeenth Book of Specimens from the Cincinnati Type Foundry, 1888. New York Public Library copy, HathiTrust page 11, printed page v.](https://hdl.handle.net/2027/nyp.33433006348324?urlappend=%3Bseq=11) — Original United States printing published in Cincinnati in 1888. The printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433006348324).
@@ -112,6 +91,7 @@ The fonts and editable font source data are available under your choice of the [
 - [The Seventeenth Book of Specimens from the Cincinnati Type Foundry, 1888. New York Public Library copy, HathiTrust page 25, Google PDF page 26, image 167.](https://hdl.handle.net/2027/nyp.33433006348324?urlappend=%3Bseq=25) — Original United States printing published in Cincinnati in 1888. The printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433006348324).
 - [The Seventeenth Book of Specimens from the Cincinnati Type Foundry, 1888. New York Public Library copy, HathiTrust page 28, Google PDF page 29, image 187, printed page xxii.](https://hdl.handle.net/2027/nyp.33433006348324?urlappend=%3Bseq=28) — Original United States printing published in Cincinnati in 1888. The printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433006348324).
 - [The Seventeenth Book of Specimens from the Cincinnati Type Foundry, 1888. New York Public Library copy, HathiTrust page 141, Google PDF page 142, image 1022.](https://hdl.handle.net/2027/nyp.33433006348324?urlappend=%3Bseq=141) — Original United States printing published in Cincinnati in 1888. The printing is in the public domain. [Rights basis](https://hdl.handle.net/2027/nyp.33433006348324).
+- [American Type Founders Company, Desk Book, New York Public Library copy, 1898, archive n292, printed page 279](https://archive.org/details/ATF1898DeskBook/page/n292/mode/1up) — United States publication of 1898. Public domain by age. [Rights basis](https://archive.org/details/ATF1898DeskBook).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and

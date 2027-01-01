@@ -1,0 +1,123 @@
+{
+  "image": "reference/mackellar-1878-n0115.jp2",
+  "sha256": "3736c8f980ac1cd3e7c2c6c98a314b33104376dea15161e08fbcca608b4a56c9",
+  "levels": [
+    86,
+    201
+  ],
+  "sorts": [
+    {
+      "id": "mackellar-1878-p97-branch-corner",
+      "box": [
+        105,
+        160,
+        180,
+        235
+      ],
+      "quarter_turn": false,
+      "proof": "reference/branch-corner-p97.png"
+    },
+    {
+      "id": "mackellar-1878-p97-branch-long",
+      "box": [
+        181,
+        192,
+        389,
+        245
+      ],
+      "quarter_turn": false,
+      "proof": "reference/branch-long-p97.png"
+    },
+    {
+      "id": "mackellar-1878-p97-branch-short",
+      "box": [
+        139,
+        235,
+        187,
+        337
+      ],
+      "quarter_turn": true,
+      "proof": "reference/branch-short-p97.png"
+    }
+  ],
+  "top_rule": {
+    "method": "Fit an oblique line to the ink centroids in 114 pixel strips of the top rule, omitting both ends and the text below. Turn the two long edges to the horizontal and square the adjoining vertical piece at the joint.",
+    "rise_per_pixel": 0.01020382,
+    "intercept": 214.804,
+    "turn_counterclockwise": 0.58462,
+    "seams": [
+      180,
+      389,
+      598,
+      806,
+      1014,
+      1220,
+      1426,
+      1632,
+      1837,
+      2043,
+      2248,
+      2452,
+      2658,
+      2865
+    ],
+    "left_seams": [
+      234,
+      337,
+      545,
+      753,
+      961
+    ]
+  },
+  "observations": [
+    {
+      "edition": "1878",
+      "archive_leaf": 99,
+      "printed_page": 88,
+      "url": "https://archive.org/details/eleventhbookofsp00mack/page/n99/mode/1up",
+      "member_sha256": "56cfef909cd3dfb777ad805c16002d6f6f853bda5f1e2ebdf06bc47495104d54"
+    },
+    {
+      "edition": "1878",
+      "archive_leaf": 111,
+      "printed_page": 95,
+      "url": "https://archive.org/details/eleventhbookofsp00mack/page/n111/mode/1up",
+      "member_sha256": "ab4e3677d66037af4614811ccd07e1078bfe93c596ce556febd8aab0143381dd"
+    },
+    {
+      "edition": "1878",
+      "archive_leaf": 113,
+      "printed_page": 96,
+      "url": "https://archive.org/details/eleventhbookofsp00mack/page/n113/mode/1up",
+      "member_sha256": "7d81c100e7f8aefe062174b9dc0a8c74739a586942dd265dd441207fd873bcc1"
+    },
+    {
+      "edition": "1878",
+      "archive_leaf": 115,
+      "printed_page": 97,
+      "url": "https://archive.org/details/eleventhbookofsp00mack/page/n115/mode/1up",
+      "member_sha256": "3736c8f980ac1cd3e7c2c6c98a314b33104376dea15161e08fbcca608b4a56c9"
+    },
+    {
+      "edition": "1885",
+      "archive_leaf": 149,
+      "printed_page": 95,
+      "url": "https://archive.org/details/cu31924032183760/page/n149/mode/1up",
+      "member_sha256": "babeb7fcf1b53e219c1af6ad0bae6db1773892abfe067f65894bc339ff24aa5c"
+    },
+    {
+      "edition": "1885",
+      "archive_leaf": 151,
+      "printed_page": 96,
+      "url": "https://archive.org/details/cu31924032183760/page/n151/mode/1up",
+      "member_sha256": "6de837baef77945d3470fd566babfd3a042a5c981a3582b4f3df33c931d31dc0"
+    },
+    {
+      "edition": "1885",
+      "archive_leaf": 153,
+      "printed_page": 97,
+      "url": "https://archive.org/details/cu31924032183760/page/n153/mode/1up",
+      "member_sha256": "ccfaa14aa1e2ab24f40ab681b0d56fff0bd775e41761cac4c0e163569db5873f"
+    }
+  ]
+}

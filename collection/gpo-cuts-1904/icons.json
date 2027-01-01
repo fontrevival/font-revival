@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "collection": "gpo-cuts-1904",
-  "version": "1.011",
+  "version": "1.013",
   "icons": [
     {
       "id": "gpo-1904-38",
@@ -20689,7 +20689,7 @@
       "id": "gpo-1904-unique-border-111",
       "codepoint": "E1BF",
       "glyph": "uniE1BF",
-      "name": "Four trefoil arms around a white circular centre",
+      "name": "Four diamonds with curved joins around an open centre",
       "specimen_number": "6 Point Unique Border No.111",
       "printed_page": 135,
       "pdf_page": 151,
@@ -20697,7 +20697,8 @@
       "tags": [
         "border",
         "ornament",
-        "trefoil"
+        "diamond",
+        "cross"
       ],
       "recommended_min_px": 32,
       "multitone_layers": [
@@ -27727,6 +27728,56 @@
         "svg": "svg/multitone/gpo-1904-leaf-wreath-two-dots.svg",
         "png": "png/multitone/gpo-1904-leaf-wreath-two-dots.png",
         "sprite": "web/icons-multitone-7.svg#gpo-1904-leaf-wreath-two-dots"
+      }
+    },
+    {
+      "id": "gpo-1904-p85-ruled-address-tag",
+      "name": "Address tag with a reinforced eyelet and three ruled lines",
+      "specimen_number": "Unnumbered address tag",
+      "printed_page": 85,
+      "pdf_page": 101,
+      "tags": [
+        "label",
+        "mail",
+        "address",
+        "tag",
+        "eyelet",
+        "shipping",
+        "stationery",
+        "rules",
+        "parcel"
+      ],
+      "codepoint": "E255",
+      "glyph": "uniE255",
+      "source_index": 86,
+      "recommended_min_px": 384,
+      "multitone_layers": [
+        {
+          "glyph": "uniE255.primary",
+          "role": "primary",
+          "opacity": 1
+        },
+        {
+          "glyph": "uniE255.secondary",
+          "role": "secondary",
+          "opacity": 0.55
+        },
+        {
+          "glyph": "uniE255.tertiary",
+          "role": "tertiary",
+          "opacity": 0.25
+        }
+      ],
+      "advance_width": 1928,
+      "viewBox": "0 -1900 1928 2048",
+      "aspect_ratio": 0.94140625,
+      "svg": "svg/gpo-1904-p85-ruled-address-tag.svg",
+      "sprite": "web/icons.svg#gpo-1904-p85-ruled-address-tag",
+      "css_class": "fr-icon fr-gpo-1904-p85-ruled-address-tag",
+      "multitone": {
+        "svg": "svg/multitone/gpo-1904-p85-ruled-address-tag.svg",
+        "png": "png/multitone/gpo-1904-p85-ruled-address-tag.png",
+        "sprite": "web/icons-multitone-7.svg#gpo-1904-p85-ruled-address-tag"
       }
     }
   ]

@@ -32,6 +32,9 @@ def prepare(family):
                     (right-left,bottom-top),Image.Transform.EXTENT,tuple(witness["native_box"]),
                     resample=Image.Resampling.BICUBIC,fillcolor=255)
             crop.paste(piece,(left,top))
+        if "paper_white" in entry:
+            white = entry["paper_white"]
+            crop = crop.point([min(255, round(tone * 255 / white)) for tone in range(256)])
         adjusted=crop.rotate(entry["rotation"],resample=Image.Resampling.BICUBIC,expand=True,fillcolor=255)
         if entry.get("scale",1)>1:
             factor=entry["scale"]

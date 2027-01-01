@@ -4,7 +4,7 @@
   "kind": "icons",
   "name": "Ryan Printers Borders 1894",
   "style": "Regular",
-  "version": "1.008",
+  "version": "1.010",
   "year": 1894,
   "postscript_name": "RyanPrintersBorders1894-Regular",
   "designer": "Historical designers uncredited",
@@ -13,8 +13,8 @@
   "license": "MIT OR OFL-1.1",
   "description": "Central, Stellar, Ipsen, Nonpareil, Pica, Penstroke and other independently recoverable ornament stock.",
   "sample_text": "                               ",
-  "observed": "Native stock impressions and folio-level source decisions are retained with the family.",
-  "reconstructed": "The original edges were traced in one ink plane. Repeat positions, alternate witnesses and the original stock numbers are recorded in the inventory. Redraw five repeating waves and three corners from the numbered Chicago borders. Make the five wave strips meet at their ends. Stroke widths follow the long runs of the same sorts. Restore the single piece, four-unit strip and corner of Nonpareil No. 29. Identify the short piece by its two leaves and round beads. Fine rules and small openings follow the clearer impressions. Stroke weights are approximate.",
+  "observed": "Native stock impressions and folio-level source decisions are retained with the family. The border on page 368 recurs in the American Type Founders Company specimen of 1906 as Chap-Book Border No. 3J and at either end of No. 2J in the six-point group on page 773.",
+  "reconstructed": "The original edges were traced in one ink plane. Repeat positions, alternate witnesses and the original stock numbers are recorded in the inventory. Redraw five repeating waves and three corners from the numbered Chicago borders. Make the five wave strips meet at their ends. Stroke widths follow the long runs of the same sorts. Restore the single piece, four-unit strip and corner of Nonpareil No. 29. Identify the short piece by its two leaves and round beads. Fine rules and small openings follow the clearer impressions. Stroke weights are approximate. The diamonds on page 368 surround a small open diamond. Set them on the two axes and retain the fine diagonals between them. Close the fine square around the four oval petals of Nonpareil R 104. Centre the round opening between them.",
   "icons": [
     {
       "id": "ryan-1894-p358-twelve-point-58-repeat",
@@ -2500,7 +2500,7 @@
     },
     {
       "id": "ryan-1894-p368-nonpareil-r-104-repeat",
-      "name": "Open square tiles with pointed cross",
+      "name": "Four oval petals in a square, Nonpareil R 104",
       "specimen_number": "nonpareil-r, No. 104 (repeat)",
       "codepoint": "E9C5",
       "glyph": "uniE9C5",
@@ -2511,8 +2511,11 @@
       "recommended_min_px": 32,
       "tags": [
         "border",
-        "repeat"
-      ]
+        "repeat",
+        "square",
+        "petals"
+      ],
+      "source_label": "John Ryan, page 368, Nonpareil R 104. Also Chap-Book Borders, 6 point Nos. 3J and 2J (corner), page 773."
     },
     {
       "id": "ryan-1894-p368-nonpareil-r-105-repeat",
@@ -2660,7 +2663,7 @@
     },
     {
       "id": "ryan-1894-p368-nonpareil-r-114-repeat",
-      "name": "Tiny alternating four-dot crosses",
+      "name": "Four solid diamonds around an open diamond, Nonpareil R 114",
       "specimen_number": "nonpareil-r, No. 114 (repeat)",
       "codepoint": "E9D2",
       "glyph": "uniE9D2",
@@ -2671,8 +2674,11 @@
       "recommended_min_px": 32,
       "tags": [
         "border",
-        "repeat"
-      ]
+        "repeat",
+        "diamond",
+        "cross"
+      ],
+      "source_label": "John Ryan Foundry, Baltimore, 1894, page 368. Nonpareil R 114, sixty impressions in the frame."
     },
     {
       "id": "ryan-1894-p368-nonpareil-r-115-repeat",
@@ -3510,6 +3516,21 @@
       "image_object": 6140,
       "source_pdf_sha256": "543c6e563ff3ada661b3660374d4366edef063c519739b9b8133987943e1626c",
       "printed_page": 429
+    },
+    {
+      "title": "American Type Founders Company, American Line Type Book, 1906, archive n727, printed page 773",
+      "archive_member": "americanlinetype00daysrich_jp2/americanlinetype00daysrich_0727.jp2",
+      "archive_leaf": 727,
+      "printed_page": 773,
+      "url": "https://archive.org/details/americanlinetype00daysrich/page/n727/mode/1up",
+      "rights_url": "https://archive.org/details/americanlinetype00daysrich",
+      "rights": "United States publication of 1906. Public domain by age.",
+      "file": "reference/american-type-founders-company-american-line-1906-n0727.jp2",
+      "sha256": "069df1a51649ca024ab6a9cac92cc19992c6ff98d0b9acd2eb1a245747ef1ad4",
+      "pixels": [
+        2098,
+        3880
+      ]
     }
   ],
   "proof_specimen_labels": true

@@ -4,7 +4,7 @@
   "kind": "icons",
   "name": "Ryan Composition Ornaments 1894",
   "style": "Regular",
-  "version": "1.003",
+  "version": "1.004",
   "postscript_name": "RyanCompositionOrnaments1894-Regular",
   "year": 1894,
   "designer": "Historical designer where identified",
@@ -13,7 +13,7 @@
   "copyright": "Copyright (c) 2026 Harold Lehmann",
   "description": "Independent terminals, rosettes, word signs and ornaments used to compose named faces in the 1894 John Ryan Foundry specimen.",
   "observed": "Complete independent impressions from the Library of Congress copy of John Ryan Foundry’s 1894 specimen. The inventory links the original leaves, crop boxes and historical settings.",
-  "reconstructed": "Outline traces of the native ink preserve cast proportions and ornamental detail. Thresholds and removal of adjacent item numerals are recorded in the source recipes. Recover the fine coils and pointed shaft of the Utopian terminal. The widths of the fine strokes are approximate.",
+  "reconstructed": "The initial traces follow the native ink. The source recipes document thresholds and removals of adjacent numerals. The small coils and pointed shaft of the Utopian terminal and the fine strokes of the Pembroke word ornaments are fitted by hand. Stroke widths are approximate.",
   "sources": [
     {
       "title": "Latest and Standard Faces in Type, printed p. 84",
@@ -713,9 +713,9 @@
     },
     {
       "id": "ryan-1894-p101-pembroke-three-ray-terminal",
-      "name": "Pembroke. Three upward splayed hairlines on end rail",
+      "name": "Pembroke. Three leftward rays on a vertical bar",
       "specimen_number": "101.01",
-      "source_label": "Pembroke. Three upward splayed hairlines on end rail",
+      "source_label": "Pembroke. Three leftward rays on a vertical bar",
       "source_index": 8,
       "printed_page": null,
       "pdf_page": null,
@@ -1086,9 +1086,114 @@
         "source_label": "Utopian. Flared arrow, two leafy tendrils and a round stop",
         "source_location": "Printed p. 111, Internet Archive leaf 117"
       }
+    },
+    {
+      "id": "ryan-1894-p101-pembroke-and-logotype",
+      "name": "Pembroke. Lowercase and with a curled overline",
+      "specimen_number": "101.02",
+      "source_label": "Pembroke. Lowercase and with a curled overline",
+      "source_index": 8,
+      "printed_page": null,
+      "pdf_page": null,
+      "source_location": "Printed p. 101, Internet Archive leaf 107",
+      "tags": [
+        "typographic ornament",
+        "composition",
+        "logotype",
+        "word piece",
+        "and",
+        "lowercase"
+      ],
+      "recommended_min_px": 96,
+      "codepoint": "E020",
+      "glyph": "uniE020"
+    },
+    {
+      "id": "ryan-1894-p101-pembroke-of-logotype",
+      "name": "Pembroke. Lowercase of with a pointed crossbar",
+      "specimen_number": "101.03",
+      "source_label": "Pembroke. Lowercase of with a pointed crossbar",
+      "source_index": 8,
+      "printed_page": null,
+      "pdf_page": null,
+      "source_location": "Printed p. 101, Internet Archive leaf 107",
+      "tags": [
+        "typographic ornament",
+        "composition",
+        "logotype",
+        "word piece",
+        "of",
+        "lowercase"
+      ],
+      "recommended_min_px": 96,
+      "codepoint": "E021",
+      "glyph": "uniE021"
+    },
+    {
+      "id": "ryan-1894-p101-pembroke-the-logotype",
+      "name": "Pembroke. Lowercase the with a shared crossbar",
+      "specimen_number": "101.04",
+      "source_label": "Pembroke. Lowercase the with a shared crossbar",
+      "source_index": 8,
+      "printed_page": null,
+      "pdf_page": null,
+      "source_location": "Printed p. 101, Internet Archive leaf 107",
+      "tags": [
+        "typographic ornament",
+        "composition",
+        "logotype",
+        "word piece",
+        "the",
+        "lowercase"
+      ],
+      "recommended_min_px": 96,
+      "codepoint": "E022",
+      "glyph": "uniE022"
+    },
+    {
+      "id": "ryan-1894-p101-pembroke-ing-logotype",
+      "name": "Pembroke. Lowercase ing with a curled underline",
+      "specimen_number": "101.05",
+      "source_label": "Pembroke. Lowercase ing with a curled underline",
+      "source_index": 8,
+      "printed_page": null,
+      "pdf_page": null,
+      "source_location": "Printed p. 101, Internet Archive leaf 107",
+      "tags": [
+        "typographic ornament",
+        "composition",
+        "logotype",
+        "word piece",
+        "ing",
+        "lowercase"
+      ],
+      "recommended_min_px": 96,
+      "codepoint": "E023",
+      "glyph": "uniE023"
+    },
+    {
+      "id": "ryan-1894-p101-pembroke-four-ray-divider",
+      "name": "Pembroke. Four tapered rays around an open centre",
+      "specimen_number": "101.06",
+      "source_label": "Pembroke. Four tapered rays around an open centre",
+      "source_index": 8,
+      "printed_page": null,
+      "pdf_page": null,
+      "source_location": "Printed p. 101, Internet Archive leaf 107",
+      "tags": [
+        "typographic ornament",
+        "composition",
+        "word ornament",
+        "word divider",
+        "cross",
+        "four rays"
+      ],
+      "recommended_min_px": 96,
+      "codepoint": "E024",
+      "glyph": "uniE024"
     }
   ],
-  "sample_text": "                               ",
+  "sample_text": "                                    ",
   "font_export_glyphs": "encoded",
   "cff_charstring_chunk_bytes": 48000,
   "compact_svg_paths": true,

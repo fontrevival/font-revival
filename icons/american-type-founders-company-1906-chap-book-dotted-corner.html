@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Dotted wave turning a corner: monochrome SVG, icon fonts and HTML examples.">
+  <meta name="theme-color" content="#f4f0e7">
+  <title>Dotted wave turning a corner — Ornaments &amp; cuts — Font Revival</title>
+  <link rel="icon" href="../site/favicon.ico" sizes="16x16 32x32 48x48 64x64">
+  <link rel="icon" href="../site/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../site/icon-fonts/icons.css">
+  <link rel="stylesheet" href="../site/icons.css">
+  <script defer src="../site/icon-detail.js"></script>
+  <style>
+    @font-face{font-family:"erebus-1894";src:url("../collection/erebus-1894/web/Erebus1894-Regular.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"hades-1894";src:url("../collection/hades-1894/web/Hades1894-Regular.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"quaint-gothic-1894";src:url("../collection/quaint-gothic-1894/web/QuaintGothic1894-Regular.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"remington-1888";src:url("../collection/remington-1888/web/Remington1888-Regular.woff2") format("woff2");font-display:swap}
+        :root{--paper:#f4f0e7;--ink:#24251f;--muted:#68675c;--rule:#cbc6b8;--red:#a5422c;--sample-size:56px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.6}a{color:inherit;text-underline-offset:4px}a:hover{color:var(--red)}a:focus-visible,input:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:5px}.wrap{width:min(1200px,calc(100% - 80px));margin:auto}.skip{position:absolute;left:20px;top:-100px;background:var(--paper);padding:12px}.skip:focus{top:12px}header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;padding:24px 0 0;gap:18px 20px}.wordmark{display:inline-flex;align-items:center;gap:12px;white-space:nowrap;font-family:"quaint-gothic-1894",sans-serif;font-size:25px;font-weight:normal;text-decoration:none;letter-spacing:normal}nav{display:flex;gap:26px;font-size:13px}.hero{padding:32px 0 70px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px 40px;align-items:end}.eyebrow{display:grid;grid-column:1 / -1;font-family:"erebus-1894",serif;color:var(--red);font-size:clamp(24px,3vw,36px);letter-spacing:4px;text-transform:uppercase;margin:0}h1{font-family:"oriole-1894",serif;font-weight:normal;font-size:clamp(64px,8.4vw,112px);line-height:1.2;letter-spacing:normal;margin:0;position:relative;height:2.5em}h1 em{color:var(--red);font-weight:normal;font-style:normal}.intro{font-family:"remington-1888",monospace;font-size:19px;max-width:360px;justify-self:end;margin:0 0 6px;color:var(--muted)}.intro a{font-family:Arial,Helvetica,sans-serif;display:inline-block;margin-top:20px;color:var(--ink);font-size:13px}.collection-bar{border-top:1px solid var(--ink);border-bottom:1px solid var(--rule);padding:16px 0;display:flex;align-items:center;justify-content:space-between;gap:20px}.collection-bar h2{font-size:11px;font-weight:normal;letter-spacing:2px;margin:0;text-transform:uppercase}.collection-bar span{color:var(--muted);font-size:12px}.tester{display:flex;gap:32px;align-items:end;padding:28px 0 36px}.text-control{flex:1}.tester label{display:block;font-size:11px;color:var(--muted);margin-bottom:9px}input[type=text]{width:100%;border:0;border-bottom:1px solid var(--rule);border-radius:0;background:transparent;font:16px Arial;color:var(--ink);padding:10px 0}input[type=range]{accent-color:var(--red);width:160px}output{font-variant-numeric:tabular-nums}.font-card{border-top:1px solid var(--rule);padding:32px 0 36px}.card-meta{display:flex;justify-content:space-between;gap:20px;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:1.3px}.font-card h2{font-size:clamp(68px,8vw,104px);font-weight:400;line-height:1.4;margin:22px 0 8px}.description{color:var(--muted);max-width:720px;font-size:14px;margin:0 0 20px}.type-sample{font-size:var(--sample-size);line-height:1.65;padding:6px 0 20px;overflow-wrap:anywhere;min-height:130px}.coverage{font-size:11px;color:var(--muted);letter-spacing:.3px}.downloads{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.downloads a{border:1px solid var(--rule);text-decoration:none;padding:8px 14px;font-size:11px}.downloads a:hover{border-color:var(--red);background:#eee6d9}.mission{border-top:1px solid var(--ink);padding:55px 0 65px;display:grid;grid-template-columns:1fr 1fr;gap:80px;margin-top:25px}.mission h2{font-family:"quaint-gothic-1894",sans-serif;font-size:39px;line-height:1.2;font-weight:normal;letter-spacing:normal;margin:0}.mission p{font-family:"remington-1888",monospace;font-size:14px;color:var(--muted);margin:0 0 18px}.mission a{color:var(--ink)}footer{border-top:1px solid var(--rule);padding:22px 0 35px;display:flex;justify-content:space-between;gap:20px;font-size:11px;color:var(--muted)}.notice{font-size:11px!important}
+    .wordmark-stop{color:var(--red)}
+    .header-ornament{display:block;flex:none;height:40pt;width:auto;pointer-events:none}
+    .header-rule{display:flex;align-items:center;flex:0 0 100%;gap:8px}
+    .header-rule .terminal{height:28pt}
+    .header-rule > span{height:1px;background:var(--ink);flex:1}
+    .tester .field-label{display:flex;align-items:center;gap:9px}
+    .field-manicule{display:block;flex:none;width:30px;height:auto}
+    /* The generator resolves this shared ornament URL for each page's depth. */
+    details > summary{display:flex;align-items:center;gap:8px;list-style:none;cursor:pointer}
+    details > summary::marker{content:""}
+    details > summary::-webkit-details-marker{display:none}
+    details > summary::before{content:"";flex:0 0 18px;width:18px;height:18px;background:url("../collection/boston-ornaments-1889/svg/boston-1889-p258-word-1-3.svg") center / contain no-repeat;transform:rotate(0deg)}
+    details[open] > summary::before{transform:rotate(90deg)}
+    details > summary:focus-visible{outline:3px solid var(--red);outline-offset:5px}
+    .type-source-coverage{max-width:720px;color:var(--muted);font-size:13px}
+    .type-source-coverage summary{color:var(--ink);font-size:12px}
+    .type-source-coverage dl{margin:8px 0 14px 26px}
+    .type-source-coverage dt{font-weight:600}
+    .type-source-coverage dd{margin:2px 0 10px}
+    /* Hades includes its shadow offset; both faces share one origin and wrapping. */
+    .eyebrow > span{grid-area:1 / 1;min-width:0}
+    .eyebrow-shadow{font-family:"hades-1894",serif;color:var(--muted);visibility:hidden;pointer-events:none;user-select:none}
+    .eyebrow.is-layered .eyebrow-shadow{visibility:visible}
+    .eyebrow-face{position:relative}
+    .hero-face{position:absolute;inset:0;display:grid;grid-template-rows:1fr 1fr;opacity:1;transition:opacity 1.4s ease}
+    .hero-face.is-hidden{opacity:0}
+    .hero-line{display:block;width:max-content;max-width:100%;white-space:nowrap;align-self:center}
+    .hero-animation-toggle{border:0;border-bottom:1px solid var(--rule);background:none;padding:0;color:var(--muted);font:11px Arial,Helvetica,sans-serif;cursor:pointer}
+    .hero-animation-control{height:22px;margin-top:12px}
+    @media(max-width:650px){.wrap{width:calc(100% - 40px)}header{padding:20px 0 0;justify-content:center;gap:16px}nav{gap:14px}.hero{grid-template-columns:1fr;padding:28px 0 55px;gap:28px}h1{font-size:clamp(50px,16vw,64px)}.intro{justify-self:start;max-width:440px;font-size:17px}.tester{flex-direction:column;align-items:stretch;gap:20px}.size-control{display:flex;gap:20px;align-items:center}.size-control label{margin:0}.font-card h2{font-size:clamp(32px,8vw,52px);overflow-wrap:anywhere}.mission{grid-template-columns:1fr;gap:24px;padding:40px 0}.mission h2{font-size:34px}.type-sample{font-size:min(var(--sample-size),64px)}footer{flex-direction:column;gap:8px}}
+    @media(max-width:360px){.wordmark{font-size:21px;gap:8px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero-face{transition:none}}
+    .editor-section{margin-bottom:55px}.editor-section .collection-bar a{font-size:12px}.editor-intro{font-family:"remington-1888",monospace;color:var(--muted);font-size:15px;max-width:700px;margin:20px 0}.editor-preview{display:block;width:100%;height:774px;border:1px solid var(--rule);background:var(--paper)}.editor-caption{font-size:11px;color:var(--muted);margin:12px 0}.editor-caption a{white-space:nowrap}
+    @media(max-width:780px){.editor-preview{height:713px}}
+    @media(max-width:480px){.editor-preview{height:660px}.site-header nav{flex-wrap:wrap;justify-content:center;gap:10px 14px}.editor-section .collection-bar{gap:10px}.editor-section .collection-bar a{font-size:10px}.editor-intro{font-size:13px}}
+
+/* This historical cut contains capitals without lowercase aliases. */
+#celtic-no2-1897 h2,#celtic-no2-1897 .type-sample{text-transform:uppercase}
+
+  </style>
+</head>
+<body class="icon-detail-page">
+  <a class="skip" href="#icon">Skip to icon</a>
+  <div class="wrap">
+    <header class="site-header">
+  <a class="wordmark" href="../index.html">
+    <img class="header-ornament ribbon" src="../site/header-ornaments/ribbon-left.svg" width="58" height="53" alt="">
+    <span>Font Revival<span class="wordmark-stop">.</span></span>
+    <img class="header-ornament ribbon" src="../site/header-ornaments/ribbon-right.svg" width="58" height="53" alt="">
+  </a>
+  <nav aria-label="Main"><a href="../index.html#collection">Typefaces</a><a href="../icons.html" aria-current="page">Ornaments &amp; cuts</a><a href="../editor/index.html">Editor ↗</a><a href="https://github.com/fontrevival/font-revival">GitHub ↗</a></nav>
+  <div class="header-rule" aria-hidden="true">
+    <img class="header-ornament terminal" src="../site/header-ornaments/terminal-left.svg" width="91" height="53" alt="">
+    <span></span>
+    <img class="header-ornament terminal" src="../site/header-ornaments/terminal-right.svg" width="91" height="53" alt="">
+  </div>
+</header>
+    <main id="icon">
+      <p class="back-link"><a href="../icons.html#collection">← All ornaments &amp; cuts</a></p>
+      <article class="icon-card" id="american-type-founders-company-1906-chap-book-dotted-corner">
+  <p class="card-meta icon-location"><a href="../icons.html?collection=american-type-founders-company#collection">American Type Founders Company</a><a href="../icons.html?collection=american-type-founders-company&amp;plate=american-type-founders-company-borders-1906#collection">American Type Founders Company Borders 1906</a><span>Chap-Book 18 point No. 14J</span></p>
+  <h1>Dotted wave turning a corner</h1>
+  <ul class="tags" aria-label="Themes and search terms"><li>chap-book</li><li>border</li><li>ornament</li><li>corner</li><li>wave</li><li>dots</li><li>ribbon</li><li>border-repeat</li></ul>
+  <div class="section-links"><a href="../icons.html?section=ornamental-corners#collection">Ornamental corners</a><a href="../icons.html?section=borders-and-frames#collection">Borders and frames</a><a href="../icons.html?section=banners-and-scrolls#collection">Banners and scrolls</a></div>
+  <p>Printed p. 773, archive leaf n727.</p>
+  <p class="source-citation"><a href="https://archive.org/details/americanlinetype00daysrich/page/n727/mode/1up">Chap-Book Borders, American Line Type Book, 1906.</a></p>
+  <div class="tester controls">
+    <div class="size-control"><label for="icon-size">ICON SIZE / <output id="size-output" for="icon-size">192</output> PX</label><input id="icon-size" type="range" min="16" max="320" value="192"></div>
+    <div class="colour-control"><label for="icon-color">COLOUR</label><input type="color" id="icon-color" value="#24251f"></div>
+  </div>
+  <div class="renderings" role="group" aria-label="Formats for Dotted wave turning a corner">
+
+    <figure><div class="art"><svg data-icon-format="monochrome" role="img" aria-label="Dotted wave turning a corner" viewBox="0 -1920 1728 2048" style="width:0.843750em;height:1em"><path fill="currentColor" transform="scale(1,-1)" d="M825.78125 1750.59375c-1.3125 -1.3125 -19 -7.34375 -39.3125 -12.96875c-32.84375 -9.5 -70 -27.65625 -148.625 -71.71875c-27.625 -15.5625 -86.8125 -78.625 -135.1875 -144.28125C398.96875 1382.53125 337.1875 1339.75 239.125 1340.625C27 1341.90625 -25.25 1685.78125 183.8125 1703.5c57.46875 5.1875 86.84375 -9.0625 99.8125 -47.53125c16.84375 -49.25 -4.34375 -63.0625 -63.9375 -41.46875c-52.71875 19 -98.0625 -19.4375 -79.5 -67.8125c26.34375 -70 151.21875 -60.90625 187.5 13.8125c13.375 27.21875 16.84375 82.09375 6.03125 96.34375c-61.78125 84.25 -95.90625 101.5 -164.59375 82.9375c-244.9375 -65.21875 -193.09375 -442.375 67.84375 -495.0625c146 -29.8125 265.25 44.5 405.625 253.15625c50.125 74.71875 130.0625 155.0625 189.21875 190.0625c60.5 35.4375 208.65625 17.71875 228.09375 -27.21875c2.59375 -5.1875 8.65625 -15.125 13.84375 -21.59375c40.15625 -49.6875 -8.65625 -130.03125 -104.5625 -171.9375C946.75 1457.25 922.125 1446.46875 914.78125 1443C770.90625 1376.90625 783.875 1154 935.5 1081.40625c38.4375 -18.125 44.0625 -27.625 31.96875 -52.6875c-15.5625 -33.28125 -53.5625 -40.1875 -84.25 -15.5625C740.6875 1127.21875 567.4375 1172.5625 402 1138.875C265.46875 1111.21875 138.03125 1036.90625 93.96875 959.15625c-6.46875 -11.21875 -19.4375 -33.25 -28.5 -48.375C20.53125 836.90625 4.53125 744.03125 22.25 661.5C44.71875 559.125 69.78125 560.84375 77.125 665.40625C88.78125 839.5 240 947.0625 418.84375 909.03125C516.46875 888.3125 640.875 764.75 625.75 704.28125c-3 -12.09375 -82.5 -94.1875 -347.3125 -356.84375c-70 -69.53125 -142.125 -140.8125 -159.84375 -158.53125C72.375 142.6875 36.09375 99.03125 36.09375 89.125c0 -11.6875 17.6875 -10.8125 29.78125 2.15625C118.59375 147.4375 261.59375 147 403.28125 90.40625c206.0625 -82.9375 431.5625 65.65625 371.09375 244.5c-28.09375 83.375 -150.34375 127.4375 -206.9375 74.3125c-25.90625 -24.1875 -8.21875 -34.125 43.625 -23.75C715.1875 406.625 766.15625 274.4375 665.5 244.1875c-22.90625 -6.90625 -72.125 0.4375 -141.6875 21.1875C470.25 281.34375 470.25 281.34375 373.03125 281.34375C243.875 281.78125 243.875 285.65625 361.8125 396.25c16.84375 15.5625 81.65625 79.9375 145.15625 143c14.96875 15.03125 28.375 28.71875 40.40625 41.03125c52.125 53.375 78.875 80.75 100.15625 77c27.34375 -4.8125 45.625 -61.0625 97.03125 -179.8125c15.96875 -37.15625 34.125 -73.875 40.1875 -82.0625c5.59375 -7.78125 14.6875 -22.46875 19.84375 -31.96875c55.3125 -111.03125 202.1875 -244.09375 309.3125 -280.8125c12.125 -3.875 30.25 -11.65625 41.0625 -16.84375C1219.75 33.8125 1411.125 54.96875 1461.25 99.90625c3.875 3.46875 17.71875 10.8125 31.09375 16.84375c155.96875 68.6875 168.90625 356.84375 15.125 333.9375C1459.09375 443.34375 1455.625 418.28125 1501 404.90625C1604.6875 373.8125 1523.46875 240.75 1400.78125 240.75c-117.9375 0 -205.65625 116.625 -289.03125 384.46875C1067.6875 765.1875 1034.4375 838.625 981.71875 908.625c-34.5625 45.78125 -33.6875 79.90625 2.15625 103.25c23.34375 15.09375 32.84375 8.625 56.1875 -38.90625c67.375 -137.375 207.78125 -157.65625 344.28125 -49.65625c114.5 91.15625 272.15625 28.5 279.5 -110.59375C1670.34375 687.4375 1577.875 594.5625 1479.40625 627.375C1406.375 651.5625 1421.5 720.25 1500.125 720.25c88.5625 0 125.71875 70 56.15625 105.84375c-108.84375 56.59375 -228.9375 -112.75 -144.71875 -204.3125c50.96875 -56.1875 172.8125 -62.65625 212.125 -11.6875c4.75 6.5 20.71875 24.625 35 40.625c34.125 37.5625 38.4375 46.21875 46.65625 95.46875c3.875 22.46875 9.0625 46.21875 11.65625 52.6875c22.03125 54.875 -57.46875 241.5 -122.6875 287.71875c-21.1875 15.125 -76.90625 41.90625 -121.84375 59.1875c-216 82.5 -250.125 119.65625 -280.78125 308.4375C1165.34375 1613.625 1158 1636.53125 1119.53125 1673.25c-59.625 56.59375 -123.53125 79.5 -223.34375 79.5c-37.59375 0 -69.125 -0.875 -70.40625 -2.15625ZM1361.46875 1555.75c-65.25 -19.875 -95.46875 -103.25 -60.5 -167.625c48.40625 -89.40625 184.90625 -79.46875 220.75 16.4375c36.3125 97.625 -54.84375 183.59375 -160.25 151.1875ZM1605.96875 1744.53125c-87.25 -22.03125 -85.53125 -147.75 2.15625 -168.90625c52.28125 -12.53125 114.0625 50.96875 99.78125 102.8125c-12.9375 48.375 -57.875 77.34375 -101.9375 66.09375ZM931.1875 767.78125C994.6875 750.0625 935.5 648.125 850.84375 629.125c-99.8125 -22.03125 -66.53125 108.40625 34.96875 136.5c15.1875 4.21875 21.625 6.03125 28 5.78125c4.6875 -0.15625 9.3125 -1.4375 17.375 -3.625ZM856.4375 909.90625c51 -17.71875 6.9375 -109.71875 -65.65625 -136.9375c-96.34375 -36.28125 -106.6875 42.34375 -15.125 113.625C807.625 911.625 831.8125 918.5625 856.4375 909.90625ZM983.46875 598.875c63.0625 -17.28125 9.9375 -109.71875 -74.75 -128.75C851.25 457.1875 834.84375 506 879.78125 554.8125c37.59375 41.03125 68.25 54 103.6875 44.0625ZM1074.1875 430.375C1098.8125 400.59375 1029.25 322.8125 977.40625 322.8125c-45.34375 0 -55.71875 38.03125 -20.3125 76.03125c41.46875 44.9375 94.1875 59.1875 117.09375 31.53125ZM732.46875 1011C767.46875 979.46875 670.25 859.8125 630.5 885.71875c-19.84375 13.40625 -17.6875 44.0625 5.1875 77.3125C669.40625 1011.4375 710 1031.75 732.46875 1011ZM1143.71875 322.375C1186.9375 288.25 1097.9375 185.4375 1052.15625 217.40625c-26.375 18.15625 3 82.9375 48.8125 106.71875c17.71875 9.5 28.9375 9.0625 42.75 -1.75ZM571.34375 1072.78125C611.0625 1030.4375 551.875 917.25 511.71875 957.4375c-19.4375 19.4375 -19.4375 62.1875 -0.4375 99.34375c14.25 28.53125 41.46875 35.875 60.0625 16ZM1214.5625 202.28125c1.75 -18.5625 -23.3125 -44.90625 -41.03125 -42.75c-23.3125 2.59375 -16.40625 47.09375 9.0625 57.4375c18.15625 7.78125 30.25 2.1875 31.96875 -14.6875ZM1301.84375 151.75c0 -15.125 -12.09375 -26.34375 -24.1875 -21.59375c-8.65625 3.4375 -7.34375 22.875 2.59375 32.8125c11.65625 11.6875 21.59375 6.9375 21.59375 -11.21875ZM419.6875 1047.71875c12.96875 -12.96875 0.875 -37.15625 -16.40625 -31.53125c-10.375 3.4375 -11.21875 17.71875 -1.28125 28.9375c8.1875 9.0625 10.78125 9.5 17.6875 2.59375ZM326.90625 1023.53125c0 -9.0625 -6.4375 -16.40625 -14.34375 -16.40625c-7.9375 0 -14.34375 7.34375 -14.34375 16.40625c0 9.0625 6.40625 16.40625 14.34375 16.40625c7.90625 0 14.34375 -7.34375 14.34375 -16.40625Z"/></svg></div><figcaption>Monochrome SVG</figcaption></figure>
+    <figure><div class="art" role="img" aria-label="Dotted wave turning a corner"><span class="grid-icon" aria-hidden="true" style="font-family:'browse-american-type-founders-company-borders-1906'">&#xE027;</span></div><figcaption>Monochrome icon font</figcaption></figure>
+  </div>
+  <div class="downloads"><a download href="../collection/american-type-founders-company-borders-1906/downloads/american-type-founders-company-borders-1906-web.zip">Download web bundle (ZIP)</a><a download href="../collection/american-type-founders-company-borders-1906/svg/american-type-founders-company-1906-chap-book-dotted-corner.svg">Monochrome SVG</a><a download href="../collection/american-type-founders-company-borders-1906/web/icons.svg">Monochrome sprite</a><a download href="../collection/american-type-founders-company-borders-1906/fonts/AmericanTypeFoundersCompanyBorders1906-Regular.otf">OTF</a> <a download href="../collection/american-type-founders-company-borders-1906/fonts/AmericanTypeFoundersCompanyBorders1906-Regular.ttf">TTF</a> <a download href="../collection/american-type-founders-company-borders-1906/web/AmericanTypeFoundersCompanyBorders1906-Regular.woff2">WOFF2</a><a href="../collection/american-type-founders-company-borders-1906/specimens/specimen.pdf">Comparison PDF</a><a href="../collection/american-type-founders-company-borders-1906/font.json">Source record</a></div>
+  <div class="foundry-links foundry-downloads"><a href="https://github.com/fontrevival/font-revival/releases/latest/download/american-type-founders-company-icons.zip">Foundry ZIP 1 of 2</a> <a href="https://github.com/fontrevival/font-revival/releases/latest/download/american-type-founders-company-icons-2.zip">Foundry ZIP 2 of 2</a> <a href="https://github.com/fontrevival/font-revival/releases/latest/download/american-type-founders-company-icons.json">Archive manifest</a></div>
+  <details><summary>Use this icon in HTML</summary>
+    <p><a download href="../collection/american-type-founders-company-borders-1906/downloads/american-type-founders-company-borders-1906-web.zip">Download the web bundle (ZIP)</a>, unzip it, then place the extracted <code>collection</code> folder beside your HTML file. Keep its subfolders together. The examples below will then work as written; adjust the paths if you put the folder elsewhere. The bundle includes the SVGs, fonts, CSS, instructions and license notices.</p>
+    <h3>Monochrome image</h3>
+    <p>This displays the monochrome artwork with a transparent background. Set the height; the width follows the original proportions.</p>
+    <pre><code data-example="image">&lt;img src=&quot;collection/american-type-founders-company-borders-1906/svg/american-type-founders-company-1906-chap-book-dotted-corner.svg&quot;
+     alt=&quot;Dotted wave turning a corner&quot; height=&quot;96&quot;&gt;</code></pre>
+    <p>An image has its own colour context, so page CSS cannot recolour its internal regions. For a decorative image beside a text label, use <code>alt=""</code>.</p>
+    <h3>SVG with your own colours</h3>
+    <p>On an HTTP(S) page, load the sprite from the same site. Set the CSS <code>color</code> property to change the ink.</p>
+    <pre><code data-example="sprite">&lt;style&gt;
+  .revival-cut {
+    display: inline-block;
+    font-size: 96px;
+    height: 1em;
+    width: 0.843750em;
+    vertical-align: middle;
+    color: #a5422c;
+  }
+&lt;/style&gt;
+&lt;svg class=&quot;revival-cut&quot; role=&quot;img&quot; aria-label=&quot;Dotted wave turning a corner&quot;&gt;
+  &lt;use href=&quot;collection/american-type-founders-company-borders-1906/web/icons.svg#american-type-founders-company-1906-chap-book-dotted-corner&quot;&gt;&lt;/use&gt;
+&lt;/svg&gt;</code></pre>
+    <h3>Monochrome icon font</h3>
+    <p>Copy the whole <code>web/</code> folder, including CSS and webfonts. Font size and colour use ordinary CSS.</p>
+    <pre><code data-example="font">&lt;link rel=&quot;stylesheet&quot; href=&quot;collection/american-type-founders-company-borders-1906/web/icons.css&quot;&gt;
+&lt;span class=&quot;fr-icon fr-american-type-founders-company-1906-chap-book-dotted-corner&quot; aria-hidden=&quot;true&quot;
+      style=&quot;font-size:96px;color:#a5422c&quot;&gt;&lt;/span&gt;
+&lt;span&gt;Dotted wave turning a corner&lt;/span&gt;</code></pre>
+    <p>The decorative font icon is hidden from screen readers and has a visible text label. An icon conveying meaning on its own needs <code>role="img"</code> and an <code>aria-label</code> instead of <code>aria-hidden</code>.</p>
+  </details>
+  <details><summary>Compare with the historical impression</summary><img class="comparison" loading="lazy" src="../collection/american-type-founders-company-borders-1906/specimens/american-type-founders-company-1906-chap-book-dotted-corner.png" alt="Historical scan beside the monochrome vector revival"></details>
+</article>
+    </main>
+    <footer><span>© 2026 Harold Lehmann</span><span><a href="../LICENSE">Artwork: MIT</a> · <a href="../FONT-LICENSES.txt">Fonts: MIT or SIL OFL 1.1</a> · Made to be shared.</span></footer>
+  </div>
+</body>
+</html>

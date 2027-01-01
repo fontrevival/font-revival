@@ -1,0 +1,1160 @@
+{
+  "schema_version": 1,
+  "reading": "Zero-based source indices in font.json. Rectangles in original pixels, right and bottom edges excluded. L1 to L3 and R1 to R3 run from left to right within each group beside STUVWXYZ on the patent drawing.",
+  "repeat_fit": "The five numbers for each piece give the normalized correlation, horizontal and vertical scale and position of the scaled reference rectangle’s upper left corner on the target scan. Scales and angles describe the impressions, not other cuts.",
+  "stems": "Segments have end coordinates relative to the principal letter origin, followed by inclination in degrees clockwise from vertical. The median estimates the lean of the impression. The fitted type uses upright stems.",
+  "patent_source_index": 12,
+  "reference_source_index": 11,
+  "pieces": {
+    "L1": {
+      "patent_rectangle": [
+        438,
+        1187,
+        484,
+        1283
+      ],
+      "reference_rectangle": [
+        604,
+        2117,
+        815,
+        2218
+      ],
+      "turn_from_patent_to_reference_ccw": -90,
+      "turn_from_reference_to_glyph_ccw": 90,
+      "observation": "The crown above F stands on its side in the 1876 title frame. Retain the left-pointing orientation of the title piece and the small drops within the two outside curls.",
+      "id": "mackellar-1876-specimens-finial"
+    },
+    "L2": {
+      "patent_rectangle": [
+        485,
+        1178,
+        533,
+        1290
+      ],
+      "reference_rectangle": [
+        527,
+        1235,
+        730,
+        1342
+      ],
+      "turn_from_patent_to_reference_ccw": -90,
+      "turn_from_reference_to_glyph_ccw": 0,
+      "observation": "The tip bends to the left. The two arcs at its foot are unequal. Compare the smaller impression above Goodwife’s on page 526.",
+      "id": "mackellar-1892-eureka-text-turned-leaf"
+    },
+    "L3": {
+      "patent_rectangle": [
+        533,
+        1167,
+        609,
+        1297
+      ],
+      "reference_rectangle": [
+        462,
+        2219,
+        625,
+        2537
+      ],
+      "turn_from_patent_to_reference_ccw": 0,
+      "turn_from_reference_to_glyph_ccw": 0,
+      "observation": "Keep the open curl between the two small leaves on the left. A long thin stem descends from the lower leaf. Compare the sprays to the left of the title initials.",
+      "id": "mackellar-1892-eureka-text-side-spray"
+    },
+    "R1": {
+      "patent_rectangle": [
+        1259,
+        1183,
+        1317,
+        1298
+      ],
+      "reference_rectangle": [
+        2196,
+        1783,
+        2296,
+        2017
+      ],
+      "turn_from_patent_to_reference_ccw": 0,
+      "turn_from_reference_to_glyph_ccw": 0,
+      "observation": "The long curve on the left turns to a short hook above the central leaf, as in the 1876 Illuminator. The larger piece after Pictures omits part of that hook.",
+      "other_rectangle": [
+        2457,
+        2244,
+        2568,
+        2498
+      ],
+      "id": "mackellar-1876-illuminator-pendant"
+    },
+    "R2": {
+      "patent_rectangle": [
+        1318,
+        1192,
+        1368,
+        1298
+      ],
+      "reference_rectangle": [
+        828,
+        1676,
+        1022,
+        1762
+      ],
+      "turn_from_patent_to_reference_ccw": 90,
+      "turn_from_reference_to_glyph_ccw": 0,
+      "observation": "The spiral rises from the centre of an arch. The small leaf below it hangs from the right. Compare the crown above T on page 70.",
+      "id": "mackellar-1892-eureka-text-arched-spray"
+    },
+    "R3": {
+      "patent_rectangle": [
+        1368,
+        1208,
+        1414,
+        1288
+      ],
+      "reference_rectangle": [
+        852,
+        2013,
+        1000,
+        2120
+      ],
+      "turn_from_patent_to_reference_ccw": -90,
+      "turn_from_reference_to_glyph_ccw": 0,
+      "observation": "Two leaves point away from the middle. The same tail appears again below Comfort. Keep the two detached dashes above the leaves.",
+      "other_rectangle": [
+        641,
+        2545,
+        797,
+        2637
+      ],
+      "id": "mackellar-1892-eureka-text-curled-tail"
+    }
+  },
+  "assemblies": {
+    "A": {
+      "source_index": 11,
+      "letter_origin": [
+        1210,
+        1320
+      ],
+      "native_box": [
+        1074,
+        1311,
+        1370,
+        1651
+      ],
+      "word": "Angel",
+      "pieces": {
+        "L3": [
+          0.85086,
+          0.70614,
+          0.71764,
+          1095.0,
+          1330.0
+        ],
+        "R3": [
+          0.84483,
+          0.86936,
+          0.87626,
+          1210.82897,
+          1548.97985
+        ]
+      },
+      "angle": -0.244,
+      "segments": [
+        [
+          46.958,
+          100.7,
+          48.79,
+          68.092,
+          3.214
+        ],
+        [
+          91.12,
+          179.413,
+          89.037,
+          138.079,
+          -2.885
+        ],
+        [
+          77.554,
+          181.866,
+          78.824,
+          99.367,
+          0.882
+        ],
+        [
+          81.658,
+          54.364,
+          82.402,
+          121.897,
+          -0.632
+        ],
+        [
+          78.126,
+          76.875,
+          78.147,
+          44.374,
+          0.037
+        ],
+        [
+          82.281,
+          121.86,
+          82.728,
+          170.617,
+          -0.524
+        ]
+      ],
+      "id": "mackellar-1892-eureka-text-initial-a"
+    },
+    "C": {
+      "source_index": 11,
+      "letter_origin": [
+        1500,
+        1750
+      ],
+      "native_box": [
+        1366,
+        1742,
+        1675,
+        2120
+      ],
+      "word": "Comfort",
+      "pieces": {
+        "L3": [
+          0.81268,
+          0.8183,
+          0.79163,
+          1384.0,
+          1764.0
+        ],
+        "R3": [
+          0.97725,
+          0.9995,
+          1.00717,
+          1515.007,
+          2010.88533
+        ]
+      },
+      "angle": -0.156,
+      "segments": [
+        [
+          73.266,
+          140.638,
+          72.054,
+          34.344,
+          -0.654
+        ],
+        [
+          96.216,
+          38.119,
+          97.396,
+          154.42,
+          -0.581
+        ],
+        [
+          109.637,
+          49.373,
+          109.799,
+          156.874,
+          -0.086
+        ],
+        [
+          105.536,
+          156.878,
+          105.237,
+          39.382,
+          -0.146
+        ],
+        [
+          119.323,
+          139.375,
+          119.109,
+          60.622,
+          -0.156
+        ]
+      ],
+      "id": "mackellar-1892-eureka-text-initial-c"
+    },
+    "D": {
+      "source_index": 8,
+      "letter_origin": [
+        2010,
+        1400
+      ],
+      "native_box": [
+        1911,
+        1348,
+        2123,
+        1586
+      ],
+      "word": "Delight",
+      "pieces": {
+        "L3": [
+          0.82622,
+          0.49278,
+          0.50396,
+          1931.0,
+          1406.0
+        ],
+        "L1": [
+          0.83628,
+          0.50396,
+          0.4964,
+          2011.0,
+          1358.0
+        ]
+      },
+      "angle": 0.087,
+      "segments": [
+        [
+          39.853,
+          30.622,
+          39.764,
+          88.122,
+          0.089
+        ],
+        [
+          66.312,
+          76.875,
+          66.328,
+          35.624,
+          0.023
+        ],
+        [
+          81.251,
+          28.129,
+          80.781,
+          99.409,
+          0.377
+        ],
+        [
+          104.916,
+          96.891,
+          105.121,
+          58.109,
+          0.303
+        ],
+        [
+          44.474,
+          90.626,
+          44.401,
+          29.375,
+          -0.069
+        ],
+        [
+          86.695,
+          96.877,
+          86.791,
+          33.127,
+          0.086
+        ]
+      ],
+      "id": "mackellar-1876-eureka-text-initial-d"
+    },
+    "F": {
+      "source_index": 11,
+      "letter_origin": [
+        620,
+        2210
+      ],
+      "native_box": [
+        450,
+        2111,
+        829,
+        2640
+      ],
+      "word": "Fireside",
+      "pieces": {
+        "L3": [
+          0.99987,
+          0.9995,
+          0.9995,
+          462.0,
+          2219.0
+        ],
+        "L1": [
+          0.99995,
+          0.9995,
+          0.9995,
+          604.0,
+          2117.0
+        ],
+        "R3": [
+          0.76236,
+          1.22515,
+          1.13995,
+          627.84796,
+          2522.76087
+        ]
+      },
+      "angle": -0.27,
+      "segments": [
+        [
+          78.262,
+          55.625,
+          78.323,
+          160.626,
+          -0.034
+        ],
+        [
+          85.874,
+          164.399,
+          86.48,
+          61.858,
+          0.339
+        ],
+        [
+          113.789,
+          41.875,
+          113.825,
+          93.124,
+          -0.041
+        ],
+        [
+          127.129,
+          239.373,
+          126.157,
+          121.85,
+          -0.474
+        ],
+        [
+          196.307,
+          199.434,
+          195.015,
+          105.651,
+          -0.789
+        ],
+        [
+          50.388,
+          90.687,
+          48.933,
+          55.643,
+          -2.378
+        ],
+        [
+          113.527,
+          116.829,
+          115.195,
+          176.956,
+          -1.589
+        ],
+        [
+          125.608,
+          90.625,
+          125.713,
+          38.123,
+          0.114
+        ],
+        [
+          130.264,
+          125.605,
+          132.912,
+          240.63,
+          -1.319
+        ],
+        [
+          129.3,
+          48.085,
+          130.767,
+          90.706,
+          -1.971
+        ],
+        [
+          143.334,
+          244.415,
+          140.716,
+          175.574,
+          -2.178
+        ],
+        [
+          91.232,
+          343.127,
+          91.118,
+          371.877,
+          0.229
+        ],
+        [
+          141.609,
+          174.375,
+          141.569,
+          139.372,
+          -0.066
+        ],
+        [
+          2.046,
+          125.625,
+          2.084,
+          159.375,
+          -0.065
+        ]
+      ],
+      "id": "mackellar-1892-eureka-text-initial-f"
+    },
+    "G": {
+      "source_index": 9,
+      "letter_origin": [
+        440,
+        3070
+      ],
+      "native_box": [
+        336,
+        3005,
+        569,
+        3270
+      ],
+      "word": "Goodwife’s",
+      "pieces": {
+        "L3": [
+          0.8308,
+          0.5772,
+          0.55271,
+          346.0,
+          3077.0
+        ],
+        "L2": [
+          0.6408,
+          0.76438,
+          0.786,
+          411.35616,
+          2999.78195
+        ]
+      },
+      "angle": 0.049,
+      "segments": [
+        [
+          73.063,
+          113.185,
+          75.081,
+          73.098,
+          2.882
+        ],
+        [
+          57.176,
+          26.84,
+          57.648,
+          64.365,
+          -0.719
+        ],
+        [
+          91.905,
+          71.87,
+          91.971,
+          104.375,
+          -0.115
+        ],
+        [
+          57.738,
+          75.602,
+          58.092,
+          108.139,
+          -0.624
+        ],
+        [
+          63.758,
+          64.371,
+          63.97,
+          26.866,
+          0.325
+        ],
+        [
+          25.23,
+          59.448,
+          26.991,
+          99.37,
+          -2.525
+        ],
+        [
+          67.548,
+          31.872,
+          67.68,
+          64.377,
+          -0.233
+        ],
+        [
+          63.681,
+          119.377,
+          63.857,
+          71.873,
+          0.213
+        ],
+        [
+          67.763,
+          71.885,
+          67.303,
+          113.13,
+          0.639
+        ],
+        [
+          99.72,
+          109.389,
+          101.46,
+          65.559,
+          2.273
+        ]
+      ],
+      "id": "mackellar-1878-eureka-text-initial-g"
+    },
+    "L": {
+      "source_index": 8,
+      "letter_origin": [
+        1490,
+        1400
+      ],
+      "native_box": [
+        1398,
+        1345,
+        1605,
+        1582
+      ],
+      "word": "Lovers’",
+      "pieces": {
+        "L3": [
+          0.87464,
+          0.49672,
+          0.50759,
+          1412.0,
+          1406.0
+        ],
+        "L1": [
+          0.81441,
+          0.50034,
+          0.48916,
+          1489.0,
+          1358.0
+        ]
+      },
+      "angle": -0.277,
+      "segments": [
+        [
+          59.58,
+          23.147,
+          60.176,
+          84.404,
+          -0.558
+        ],
+        [
+          46.101,
+          89.37,
+          45.914,
+          29.374,
+          -0.179
+        ],
+        [
+          108.04,
+          98.099,
+          107.732,
+          54.351,
+          -0.404
+        ],
+        [
+          27.209,
+          101.877,
+          27.388,
+          63.104,
+          0.264
+        ],
+        [
+          41.501,
+          26.874,
+          41.484,
+          85.625,
+          0.017
+        ],
+        [
+          64.827,
+          84.379,
+          64.503,
+          25.624,
+          -0.316
+        ],
+        [
+          67.726,
+          26.871,
+          67.97,
+          83.131,
+          -0.249
+        ],
+        [
+          72.52,
+          83.122,
+          72.293,
+          40.623,
+          -0.306
+        ]
+      ],
+      "id": "mackellar-1876-eureka-text-initial-l"
+    },
+    "M": {
+      "source_index": 11,
+      "letter_origin": [
+        690,
+        955
+      ],
+      "native_box": [
+        577,
+        887,
+        847,
+        1216
+      ],
+      "word": "Mamma’s",
+      "pieces": {
+        "L3": [
+          0.7742,
+          0.5879,
+          0.57371,
+          591.0,
+          966.0
+        ],
+        "R2": [
+          0.77299,
+          0.70019,
+          0.74406,
+          684.0,
+          896.0
+        ],
+        "R3": [
+          0.49392,
+          0.66598,
+          0.69864,
+          706.67634,
+          1138.82172
+        ]
+      },
+      "angle": -0.67,
+      "segments": [
+        [
+          43.008,
+          78.111,
+          43.394,
+          109.402,
+          -0.706
+        ],
+        [
+          68.33,
+          124.361,
+          67.5,
+          35.643,
+          -0.536
+        ],
+        [
+          26.041,
+          110.645,
+          25.41,
+          44.365,
+          -0.545
+        ],
+        [
+          91.657,
+          86.879,
+          91.067,
+          54.344,
+          -1.039
+        ],
+        [
+          127.394,
+          30.604,
+          128.517,
+          123.151,
+          -0.695
+        ],
+        [
+          85.389,
+          30.614,
+          86.416,
+          121.894,
+          -0.645
+        ],
+        [
+          108.822,
+          64.355,
+          109.137,
+          35.609,
+          0.626
+        ],
+        [
+          110.684,
+          121.938,
+          108.82,
+          86.772,
+          -3.035
+        ],
+        [
+          61.481,
+          36.856,
+          63.443,
+          124.368,
+          -1.284
+        ],
+        [
+          60.438,
+          129.41,
+          59.264,
+          80.598,
+          -1.378
+        ],
+        [
+          94.837,
+          78.122,
+          95.098,
+          124.385,
+          -0.323
+        ],
+        [
+          93.893,
+          31.863,
+          94.37,
+          61.875,
+          -0.91
+        ],
+        [
+          92.293,
+          123.155,
+          91.04,
+          88.11,
+          -2.048
+        ],
+        [
+          58.835,
+          63.13,
+          58.544,
+          34.371,
+          -0.579
+        ],
+        [
+          136.77,
+          134.379,
+          135.396,
+          98.039,
+          -2.166
+        ],
+        [
+          135.181,
+          98.124,
+          135.231,
+          24.374,
+          0.038
+        ],
+        [
+          98.566,
+          131.875,
+          98.576,
+          84.375,
+          0.012
+        ],
+        [
+          104.957,
+          84.369,
+          105.239,
+          113.129,
+          -0.563
+        ]
+      ],
+      "id": "mackellar-1892-eureka-text-initial-m"
+    },
+    "S": {
+      "source_index": 9,
+      "letter_origin": [
+        1000,
+        3520
+      ],
+      "native_box": [
+        881,
+        3441,
+        1162,
+        3767
+      ],
+      "word": "Scenographic",
+      "pieces": {
+        "L3": [
+          0.95265,
+          0.69926,
+          0.69926,
+          893.0,
+          3524.0
+        ],
+        "L1": [
+          0.95277,
+          0.69878,
+          0.69836,
+          996.0,
+          3453.0
+        ]
+      },
+      "angle": 0.16,
+      "segments": [
+        [
+          82.922,
+          131.876,
+          82.783,
+          85.626,
+          -0.172
+        ],
+        [
+          45.947,
+          31.859,
+          45.218,
+          73.162,
+          1.01
+        ],
+        [
+          102.55,
+          83.11,
+          102.87,
+          124.367,
+          -0.444
+        ],
+        [
+          25.09,
+          75.62,
+          25.449,
+          35.623,
+          0.514
+        ],
+        [
+          135.032,
+          126.881,
+          135.116,
+          84.367,
+          0.113
+        ],
+        [
+          151.533,
+          70.625,
+          151.507,
+          120.626,
+          0.03
+        ],
+        [
+          57.054,
+          31.877,
+          56.557,
+          74.386,
+          0.67
+        ],
+        [
+          53.275,
+          74.365,
+          53.639,
+          33.118,
+          0.506
+        ],
+        [
+          56.715,
+          81.874,
+          56.743,
+          116.876,
+          -0.045
+        ],
+        [
+          53.418,
+          115.626,
+          53.544,
+          84.372,
+          0.231
+        ],
+        [
+          62.979,
+          71.866,
+          62.71,
+          38.118,
+          -0.457
+        ],
+        [
+          110.066,
+          126.873,
+          110.206,
+          88.123,
+          0.207
+        ],
+        [
+          157.309,
+          123.125,
+          157.318,
+          78.125,
+          0.013
+        ],
+        [
+          17.501,
+          70.632,
+          17.82,
+          41.872,
+          0.634
+        ],
+        [
+          20.71,
+          38.11,
+          20.273,
+          73.105,
+          0.717
+        ],
+        [
+          78.456,
+          94.371,
+          78.811,
+          125.631,
+          -0.651
+        ]
+      ],
+      "id": "mackellar-1878-eureka-text-initial-s"
+    },
+    "W": {
+      "source_index": 8,
+      "letter_origin": [
+        795,
+        3015
+      ],
+      "native_box": [
+        658,
+        3009,
+        979,
+        3317
+      ],
+      "word": "Wall",
+      "pieces": {
+        "L3": [
+          0.93741,
+          0.70365,
+          0.69882,
+          677.0,
+          3021.0
+        ],
+        "R3": [
+          0.79748,
+          0.86807,
+          0.8086,
+          814.847,
+          3232.06241
+        ]
+      },
+      "angle": -0.304,
+      "segments": [
+        [
+          133.783,
+          119.389,
+          133.188,
+          43.125,
+          -0.446
+        ],
+        [
+          151.62,
+          33.118,
+          152.269,
+          119.381,
+          -0.431
+        ],
+        [
+          49.924,
+          43.123,
+          49.728,
+          111.88,
+          0.163
+        ],
+        [
+          101.565,
+          34.37,
+          102.029,
+          121.868,
+          -0.304
+        ],
+        [
+          82.267,
+          125.646,
+          81.375,
+          36.893,
+          -0.576
+        ],
+        [
+          75.673,
+          38.122,
+          75.956,
+          153.127,
+          -0.141
+        ],
+        [
+          30.225,
+          114.348,
+          30.492,
+          73.108,
+          0.372
+        ],
+        [
+          109.623,
+          123.13,
+          109.215,
+          33.126,
+          -0.26
+        ],
+        [
+          72.697,
+          126.876,
+          72.577,
+          58.124,
+          -0.1
+        ],
+        [
+          112.534,
+          31.872,
+          112.98,
+          126.882,
+          -0.269
+        ],
+        [
+          160.067,
+          119.369,
+          159.352,
+          39.364,
+          -0.512
+        ],
+        [
+          57.974,
+          114.382,
+          57.602,
+          44.371,
+          -0.305
+        ],
+        [
+          128.792,
+          44.378,
+          129.248,
+          123.126,
+          -0.332
+        ],
+        [
+          117.402,
+          128.124,
+          117.211,
+          39.374,
+          -0.124
+        ],
+        [
+          69.775,
+          63.123,
+          70.122,
+          121.878,
+          -0.339
+        ]
+      ],
+      "id": "mackellar-1876-eureka-text-initial-w"
+    }
+  },
+  "ids": {
+    "P": "mackellar-1876-handy-initial-p",
+    "H": "mackellar-1876-handy-initial-h",
+    "B": "mackellar-1876-handy-initial-b",
+    "L1": "mackellar-1876-specimens-finial",
+    "T": "mackellar-1876-illuminator-initial-t",
+    "I": "mackellar-1876-illuminator-initial-i",
+    "R1": "mackellar-1876-illuminator-pendant",
+    "A": "mackellar-1892-eureka-text-initial-a",
+    "C": "mackellar-1892-eureka-text-initial-c",
+    "D": "mackellar-1876-eureka-text-initial-d",
+    "F": "mackellar-1892-eureka-text-initial-f",
+    "G": "mackellar-1878-eureka-text-initial-g",
+    "L": "mackellar-1876-eureka-text-initial-l",
+    "M": "mackellar-1892-eureka-text-initial-m",
+    "S": "mackellar-1878-eureka-text-initial-s",
+    "W": "mackellar-1876-eureka-text-initial-w",
+    "L2": "mackellar-1892-eureka-text-turned-leaf",
+    "L3": "mackellar-1892-eureka-text-side-spray",
+    "R2": "mackellar-1892-eureka-text-arched-spray",
+    "R3": "mackellar-1892-eureka-text-curled-tail"
+  }
+}

@@ -4,7 +4,7 @@
   "kind": "icons",
   "name": "Mortised Extensions 1884",
   "style": "Regular",
-  "version": "1.000",
+  "version": "1.001",
   "postscript_name": "MortisedExtensions1884-Regular",
   "year": 1884,
   "designer": "Herman Ihlenburg",
@@ -12,8 +12,8 @@
   "license": "MIT OR OFL-1.1",
   "copyright": "Copyright (c) 2026 Harold Lehmann",
   "description": "Herman Ihlenburg’s individually numbered ornaments for Mortised, documented by US design patent D15,556 and the John Ryan Foundry’s 1894 specimen.",
-  "observed": "Complete independent impressions from the Library of Congress copy of John Ryan Foundry’s 1894 specimen. The inventory links the original leaves, crop boxes and historical settings.",
-  "reconstructed": "Outline traces of the native ink preserve cast proportions and ornamental detail. Thresholds and removal of adjacent item numerals are recorded in the source recipes.",
+  "observed": "Mortised extension pieces on page 179 of the 1892 Compact Book and page 95 of the 1894 Ryan specimen. The auxiliary row in U.S. design patent D15,556 confirms the designs.",
+  "reconstructed": "Pen drawings follow the Philadelphia impressions. The rules are horizontal, the fan rays evenly spaced and the spiral centre solid. The original Ryan impressions and reflected companions identify the small terminals.",
   "sources": [
     {
       "title": "Latest and Standard Faces in Type, printed p. 95",
@@ -39,22 +39,47 @@
       "rights": "United States design patent, issued November 18, 1884, public domain.",
       "printed_page": null,
       "pdf_page": 1
+    },
+    {
+      "title": "Compact Book of Specimens, twentieth issue, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n165, printed page 179",
+      "url": "https://archive.org/details/specimensofprint00mackrich/page/n165/mode/1up",
+      "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+      "rights": "United States publication of 1892. Public domain by age.",
+      "file": "reference/mackellar-1892-n0165-upright.png",
+      "archive_leaf": 165,
+      "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0165.jp2",
+      "pdf_page": null,
+      "sha256": "78d2361c8fd6ef3b4036e0518a8956856d5075ebb3be1cadac6b63e668087e20",
+      "pixels": [
+        3336,
+        5010
+      ],
+      "camera_sha256": "55b01c36441e84e12a640b2b32c465db047d1646594e03d0f9ef3fddf49eb49e",
+      "camera_pixels": [
+        5010,
+        3336
+      ],
+      "clockwise": 90,
+      "conversion": "Turn the original camera image clockwise through the specified angle and preserve its greyscale samples without rescaling.",
+      "printed_page": 179
     }
   ],
   "icons": [
     {
       "id": "ryan-1894-p95-mortised-extension-2",
-      "name": "Mortised extension No. 2. Spreading fan and round bead",
+      "name": "Mortised extension No. 2. Fan with five rays and a centre bead",
       "specimen_number": "Mortised No. 2",
       "source_label": "Mortised No. 2",
-      "source_index": 0,
+      "source_index": 2,
       "printed_page": null,
       "pdf_page": null,
-      "source_location": "Printed p. 95, Internet Archive leaf 101",
+      "source_location": "Compact Book, printed p. 179, archive leaf 165",
       "tags": [
         "printing",
         "typographic ornament",
-        "mortised"
+        "mortised",
+        "extension",
+        "flourish"
       ],
       "codepoint": "E000",
       "glyph": "uniE000",
@@ -62,17 +87,19 @@
     },
     {
       "id": "ryan-1894-p95-mortised-extension-3",
-      "name": "Mortised extension No. 3. Arrow and asymmetric pointed lozenge",
+      "name": "Mortised extension No. 3. Arrow and off-centre lozenge",
       "specimen_number": "Mortised No. 3",
       "source_label": "Mortised No. 3",
-      "source_index": 0,
+      "source_index": 2,
       "printed_page": null,
       "pdf_page": null,
-      "source_location": "Printed p. 95, Internet Archive leaf 101",
+      "source_location": "Compact Book, printed p. 179, archive leaf 165",
       "tags": [
         "printing",
         "typographic ornament",
-        "mortised"
+        "mortised",
+        "extension",
+        "flourish"
       ],
       "codepoint": "E001",
       "glyph": "uniE001",
@@ -80,17 +107,19 @@
     },
     {
       "id": "ryan-1894-p95-mortised-extension-4",
-      "name": "Mortised extension No. 4. Left-directed swept finial",
+      "name": "Mortised extension No. 4. Swept curl and end stop",
       "specimen_number": "Mortised No. 4",
       "source_label": "Mortised No. 4",
-      "source_index": 0,
+      "source_index": 2,
       "printed_page": null,
       "pdf_page": null,
-      "source_location": "Printed p. 95, Internet Archive leaf 101",
+      "source_location": "Compact Book, printed p. 179, archive leaf 165",
       "tags": [
         "printing",
         "typographic ornament",
-        "mortised"
+        "mortised",
+        "extension",
+        "flourish"
       ],
       "codepoint": "E002",
       "glyph": "uniE002",
@@ -98,17 +127,19 @@
     },
     {
       "id": "ryan-1894-p95-mortised-extension-6",
-      "name": "Mortised extension No. 6. Left-directed pointed and curled finial",
+      "name": "Mortised extension No. 6. Pointed arch with a hooked curl",
       "specimen_number": "Mortised No. 6",
       "source_label": "Mortised No. 6",
-      "source_index": 0,
+      "source_index": 2,
       "printed_page": null,
       "pdf_page": null,
-      "source_location": "Printed p. 95, Internet Archive leaf 101",
+      "source_location": "Compact Book, printed p. 179, archive leaf 165",
       "tags": [
         "printing",
         "typographic ornament",
-        "mortised"
+        "mortised",
+        "extension",
+        "flourish"
       ],
       "codepoint": "E003",
       "glyph": "uniE003",
@@ -116,17 +147,19 @@
     },
     {
       "id": "ryan-1894-p95-mortised-extension-8",
-      "name": "Mortised extension No. 8. Left-directed spiral with beads",
+      "name": "Mortised extension No. 8. Spiral and three beads",
       "specimen_number": "Mortised No. 8",
       "source_label": "Mortised No. 8",
-      "source_index": 0,
+      "source_index": 2,
       "printed_page": null,
       "pdf_page": null,
-      "source_location": "Printed p. 95, Internet Archive leaf 101",
+      "source_location": "Compact Book, printed p. 179, archive leaf 165",
       "tags": [
         "printing",
         "typographic ornament",
-        "mortised"
+        "mortised",
+        "extension",
+        "flourish"
       ],
       "codepoint": "E004",
       "glyph": "uniE004",

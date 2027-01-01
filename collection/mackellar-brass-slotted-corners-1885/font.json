@@ -4,17 +4,17 @@
   "id": "mackellar-brass-slotted-corners-1885",
   "name": "MacKellar Brass Slotted Corners 1885",
   "style": "Regular",
-  "version": "1.009",
+  "version": "1.010",
   "year": 1885,
   "postscript_name": "MacKellarBrassSlottedCorners1885-Regular",
   "foundry": "MacKellar, Smiths & Jordan",
   "designer": "Historical engravers uncredited",
-  "description": "94 individually printed brass corner casts from MacKellar’s brass-rule catalogue.",
-  "observed": "The 1885 catalogue distinguishes slotted, double-slotted and mitred stock. Most designs use four arms around a square or round stop; the mitred series joins two decorated arms. An earlier 1878 printing and selected 1892 impressions corroborate the numbered stock.",
-  "reconstructed": "The shapes follow the isolated castings. Letterpress labels and adjacent examples were removed before tracing.",
+  "description": "95 individually printed brass corner casts from MacKellar’s brass-rule catalogue.",
+  "observed": "The 1885 catalogue distinguishes slotted, double-slotted and mitred stock. Most designs use four arms around a square or round stop; the mitred series joins two decorated arms. An earlier 1878 printing and selected 1892 impressions corroborate the numbered stock. The large diamond lies farther from the centre than the small stop on No. 504 and closer on No. 507.",
+  "reconstructed": "The shapes follow the isolated castings. Letterpress labels and adjacent examples were removed before tracing. The arms of Nos. 504 and 507 are squared and their fine joins fitted to the four arms on page 15 of the 1892 printing.",
   "copyright": "Copyright (c) 2026 Harold Lehmann",
   "license": "MIT OR OFL-1.1",
-  "sample_text": "                                                                                             ",
+  "sample_text": "                                                                                              ",
   "font_export_glyphs": "encoded",
   "compact_svg_paths": true,
   "sources": [
@@ -526,14 +526,14 @@
     },
     {
       "id": "mackellar-1885-p42-brass-slotted-corner-504",
-      "name": "Four broad pointed lobes with two stops per arm, brass corner No. 504",
-      "source_index": 0,
+      "name": "Four pointed lobes with a small stop before each diamond, brass corner No. 504",
+      "source_index": 5,
       "printed_page": null,
       "pdf_page": null,
       "codepoint": "E015",
       "glyph": "uniE015",
-      "source_location": "Printed p. 42, archive n47, Brass Slotted Corners No. 504",
-      "source_label": "Printed p. 42, archive n47, Brass Slotted Corners No. 504",
+      "source_location": "Compact Book p. 15, archive n17 and Eleventh Book p. 42, archive n47, No. 504",
+      "source_label": "Compact Book p. 15, archive n17 and Eleventh Book p. 42, archive n47, No. 504",
       "specimen_number": "504",
       "recommended_min_px": 80,
       "tags": [
@@ -2043,6 +2043,26 @@
         "ornament",
         "geometric"
       ]
+    },
+    {
+      "id": "mackellar-1885-p42-brass-slotted-corner-507",
+      "name": "Four pointed lobes with a diamond before each small stop, brass corner No. 507",
+      "source_index": 5,
+      "printed_page": null,
+      "pdf_page": null,
+      "source_label": "Compact Book p. 15, archive n17 and Eleventh Book p. 42, archive n47, No. 507",
+      "source_location": "Compact Book p. 15, archive n17 and Eleventh Book p. 42, archive n47, No. 507",
+      "specimen_number": "507",
+      "recommended_min_px": 80,
+      "tags": [
+        "brass",
+        "corner",
+        "slotted",
+        "ornament",
+        "geometric"
+      ],
+      "codepoint": "E05E",
+      "glyph": "uniE05E"
     }
   ]
 }

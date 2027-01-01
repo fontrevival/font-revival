@@ -15,8 +15,8 @@
   <head>
     <!-- Most of this table will be recalculated by the compiler -->
     <tableVersion value="1.0"/>
-    <fontRevision value="1.0"/>
-    <checkSumAdjustment value="0x17f5a0cc"/>
+    <fontRevision value="1.001"/>
+    <checkSumAdjustment value="0x818c882c"/>
     <magicNumber value="0x5f0f3cf5"/>
     <flags value="00000000 00000011"/>
     <unitsPerEm value="1000"/>
@@ -24,8 +24,8 @@
     <modified value="Thu Jan  1 00:00:00 2026"/>
     <xMin value="27"/>
     <yMin value="0"/>
-    <xMax value="1329"/>
-    <yMax value="830"/>
+    <xMax value="1328"/>
+    <yMax value="831"/>
     <macStyle value="00000000 00000000"/>
     <lowestRecPPEM value="3"/>
     <fontDirectionHint value="2"/>
@@ -40,8 +40,8 @@
     <lineGap value="0"/>
     <advanceWidthMax value="1356"/>
     <minLeftSideBearing value="28"/>
-    <minRightSideBearing value="26"/>
-    <xMaxExtent value="1330"/>
+    <minRightSideBearing value="27"/>
+    <xMaxExtent value="1329"/>
     <caretSlopeRise value="1"/>
     <caretSlopeRun value="0"/>
     <caretOffset value="0"/>
@@ -62,7 +62,7 @@
     <!-- The fields 'usFirstCharIndex' and 'usLastCharIndex'
          will be recalculated by the compiler -->
     <version value="3"/>
-    <xAvgCharWidth value="1101"/>
+    <xAvgCharWidth value="1096"/>
     <usWeightClass value="400"/>
     <usWidthClass value="5"/>
     <fsType value="00000000 00000000"/>
@@ -122,13 +122,13 @@
       Regular
     </namerecord>
     <namerecord nameID="3" platformID="3" platEncID="1" langID="0x409">
-      MortisedExtensions1884-Regular;1.000
+      MortisedExtensions1884-Regular;1.001
     </namerecord>
     <namerecord nameID="4" platformID="3" platEncID="1" langID="0x409">
       Mortised Extensions 1884 Regular
     </namerecord>
     <namerecord nameID="5" platformID="3" platEncID="1" langID="0x409">
-      Version 1.000
+      Version 1.001
     </namerecord>
     <namerecord nameID="6" platformID="3" platEncID="1" langID="0x409">
       MortisedExtensions1884-Regular
@@ -344,7 +344,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <major value="1"/>
     <minor value="0"/>
     <CFFFont name="MortisedExtensions1884-Regular">
-      <version value="1.000"/>
+      <version value="1.001"/>
       <Notice value="Copyright (c) 2026 Harold Lehmann. Historical design: Herman Ihlenburg."/>
       <Copyright value="Copyright (c) 2026 Harold Lehmann"/>
       <FullName value="Mortised Extensions 1884 Regular"/>
@@ -357,7 +357,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       <PaintType value="0"/>
       <CharstringType value="2"/>
       <FontMatrix value="0.001 0 0 0.001 0 0"/>
-      <FontBBox value="27 0 1329 830"/>
+      <FontBBox value="27 0 1328 831"/>
       <StrokeWidth value="0"/>
       <!-- charset is dumped separately as the 'GlyphOrder' element -->
       <Encoding name="StandardEncoding"/>
@@ -373,86 +373,107 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         <nominalWidthX value="0"/>
       </Private>
       <CharStrings>
-        <CharString name=".notdef" raw="1">
-          f8ecc716 f874f950 fc74fd50 06b3b315
-          f900f824 fd00fc24 070e 
+        <CharString name=".notdef">
+          600 60 hmoveto
+          480 700 -480 -700 hlineto
+          40 40 rmoveto
+          620 400 -620 -400 vlineto
+          endchar
         </CharString>
-        <CharString name="space" raw="1">
-          f8240e   
+        <CharString name="space">
+          400 endchar
         </CharString>
-        <CharString name="uniE000" raw="1">
-          1c0501f8 aff9ba15 736a7e3c a91b9dbf
-          fb39fb08 9b1f9cfb 17b09fa6 f73198d9
-          abe5aabf 08bfe355 a749acfb 088d606a
-          19fbd9fb 4115565c 52fb18a1 738e87b6
-          85bb88c6 85ca75d3 5f0866c6 c06d911b
-          a677bfb2 631f53be 58f37ee1 7ce24a94
-          364208f9 57761580 4b613b2b fb175e50
-          a380d3b7 08e2f71d f0b9c31b c6067ec6
-          05dd7a29 ee4b1b59 067e4305 f756fbe0
-          156655fb 0f64461b 5f646e78 9e1f9088
-          bf7ec880 c680d873 ad76e35a b090a3ce
-          9ab58bb0 7cc673e5 6f964054 08fecc71
-          15847389 548f5d92 29ae7cef c4b2a0e0
-          a1cf92f0 96a19388 a3879f71 96598f2a
-          90fb19ae 5dab57ae 6d85805b 08f8aa86
-          15666883 759564a1 29f26dcf d3bdc187
-          b954c152 c6688952 50080e 
+        <CharString name="uniE000">
+          1248 526 805 rmoveto
+          -49 -28 0 -3 45 -66 43 -64 17 -60 15 -134 16 -144 31 6 23 151 22 135 31 91 39 34 42 38 -6 26 -57 24 -66 28 -98 -3 -48 -31 rrcurveto
+          386 -169 rmoveto
+          -10 -74 -46 -92 -78 -95 -72 -89 26 -11 108 73 101 70 60 25 85 6 rrcurveto
+          55 2 -2 55 -3 85 -75 78 -102 26 rlinecurve
+          -37 8 -10 -67 rlineto
+          -665 38 rmoveto
+          -46 -20 -57 -77 -12 -56 -11 -62 7 -8 72 -4 59 -4 118 -52 76 -57 91 -70 11 35 -82 98 -70 85 -19 37 -20 89 rrcurveto
+          -16 72 -36 3 -19 2 -29 -5 -17 -6 rlinecurve
+          891 -352 rmoveto
+          -28 -49 -105 -39 -178 -29 -88 -14 32 -26 135 -26 79 -14 62 -22 37 -24 rrcurveto
+          -22 31 33 -17 10 hhcurveto
+          59 26 180 80 -48 hvcurveto
+          -27 46 -13 6 -17 -30 rrcurveto
+          -1097 -26 rmoveto
+          -13 -37 -5 -127 11 -37 9 -32 65 -3 40 27 rrcurveto
+          29 42 110 25 85 hhcurveto
+          52 23 5 16 7 hvcurveto
+          12 33 -5 2 -139 24 -121 20 -104 41 -20 31 -14 25 -22 -9 -13 -33 rrcurveto
+          528 -21 rmoveto
+          -61 -96 47 -145 116 hhcurveto
+          90 41 142 58 -74 hvcurveto
+          -46 36 -26 1 -52 -31 rrcurveto
+          endchar
         </CharString>
-        <CharString name="uniE001" raw="1">
-          1c054cfa 39f88215 7b815a7e 5f85082b
-          80fcd57d 7c95838f 8b919395 a3a77793
-          6d717b7d 717c7c86 6d7f877a a5829488
-          a27d9d7e 9c7da183 938e089a 917a9c79
-          9dc79205 df95f8cf 81b57e9d 85a48396
-          86b77996 8bcfa3b1 99d29abb 91bb91b8
-          92938d08 99907d94 05839079 8c7e896b
-          84fb28a6 46a44da2 928b6574 080e
+        <CharString name="uniE001">
+          1356 110 495 rmoveto
+          -16 -14 -26 -15 -13 -4 -35 -10 -1 -26 34 -8 14 -4 24 -15 16 -15 17 -17 16 -9 8 3 rrcurveto
+          12 5 -20 21 rlineto
+          -11 12 -9 12 3 vvcurveto
+          9 641 -10 72 -9 vhcurveto
+          30 -4 46 -13 29 -15 rrcurveto
+          52 -24 39 17 rlineto
+          57 26 51 11 103 11 113 12 4 12 -104 7 -87 6 -73 17 -65 30 rrcurveto
+          -48 22 -27 -18 rlineto
+          -39 -26 -34 -8 -106 -8 -110 -9 -341 -1 -126 7 rrcurveto
+          -86 5 21 22 rlineto
+          19 19 7 20 -12 hhcurveto
+          -4 -1 -16 -11 -16 -15 rrcurveto
+          endchar
         </CharString>
-        <CharString name="uniE002" raw="1">
-          1c054cf9 f2f90115 627f8682 9e66af46
-          483bfb0a 6c086ffb 022f7a60 1b746e87
-          867e1f7e 86398434 87fb1086 66868780
-          88838d80 90879680 f7508af7 f094f710
-          8ff7578d f7088a08 f7668aa3 7b059e7f
-          95899d94 b79f89d2 5ea00873 957e7a05
-          70775483 fb381bfb 2c06bca3 c9a9b6b9
-          9bbf1997 b476b269 c74ba749 79190e
+        <CharString name="uniE002">
+          1356 851 626 rmoveto
+          -34 -9 -7 -19 22 -19 47 -44 -47 -87 -96 -47 -88 -44 -297 -47 -220 -6 -55 -2 -46 -4 -2 -4 -2 -9 -12 1 624 -4 rrcurveto
+          566 -4 26 -12 rlineto
+          13 -8 15 -9 2 -5 9 -14 26 6 16 21 29 37 -9 39 -43 23 -11 5 -8 -3 -20 -18 rrcurveto
+          -25 -24 -395 0 32 14 rlineto
+          18 8 27 13 16 7 70 31 41 55 1 64 rrcurveto
+          91 -84 55 -99 -28 vhcurveto
+          endchar
         </CharString>
-        <CharString name="uniE003" raw="1">
-          1c054cfa 0af8fb15 617f6667 7c610881
-          6a936a99 52bf5fe3 6a199986 7f88057d
-          883d9653 994d9a40 b56daf71 aa888a68
-          69474933 6afb3077 50844184 6a8a648a
-          76888a85 8885f68a f81a8c08 f8858c9b
-          7c9c7ba5 9ca59cc3 8ce28d92 8a9f7819
-          9c7b9ea1 a3a68b8f 72a51977 a17c7c7c
-          7d054206 fb52fb05 c8e0a71f 98b4c291
-          9a669f55 b8c978c4 82a85fb1 6d917e8d
-          7d8e878c 868d7a88 7986080e 
+        <CharString name="uniE003">
+          1356 868 612 rmoveto
+          -84 -39 -20 -102 62 -73 23 -26 58 -33 47 -12 rrcurveto
+          25 -7 -12 -5 rlineto
+          -28 -10 -136 26 -58 27 -44 20 -59 44 -21 29 -16 21 -7 0 -11 -20 -16 -33 -73 -43 -85 -29 -66 -22 -194 -27 -80 3 rrcurveto
+          -39 1 -21 -7 27 -7 7 -1 216 -1 257 -1 264 0 211 -3 9 -3 10 -2 15 -9 9 -7 21 -15 4 -1 9 11 16 19 27 5 67 0 75 -1 8 -1 15 -19 rrcurveto
+          12 -14 18 21 rlineto
+          23 26 0 10 -18 18 -9 8 -8 10 -2 4 -3 7 -1 0 -3 -6 -1 -3 -7 -8 -6 -6 rrcurveto
+          -11 -11 -89 3 -142 4 -78 27 -38 56 rlinecurve
+          42 -28 23 58 45 hhcurveto
+          23 24 -17 -16 hvcurveto
+          1 -42 35 30 4 46 9 86 -100 60 -85 -40 rrcurveto
+          endchar
         </CharString>
-        <CharString name="uniE004" raw="1">
-          1c054c1c 046ff8e1 15548566 717c5f7d
-          639363a7 6e08c055 eeb0d51a b76ea763
-          871e7489 74788573 887c9c72 9c879189
-          93868d86 08908297 9005929b 8b927d1b
-          81069394 0595978d a8829687 8f838e84
-          8c087e06 9690059c 919d8598 79a16e81
-          66687508 777e728e 728c7c9d 056dab87
-          bea3b092 96969591 8ec4a5b6 86b866b8
-          658a335c 60606373 87fb8488 08fb6189
-          77957896 7d860579 84827893 7b937a9e
-          87a19708 9d95f726 8f05f799 92f73c8a
-          9a839b82 968f8f9c 92a5759c 777b087d
-          81328ba5 9cd8be91 f147ca19 829353a5
-          871a8a7e 897a891e 86fb0515 828e8682
-          841b857f 9c8f8f1f 91909989 8e8508f7
-          41fb3315 898a898c 8f1a8e8d 8d8d891e
-          8c898b88 8a8908fd ada6156f 81837d92
-          769969f6 8f99ae98 af4ba354 7708257e
-          158281fb e38b7c93 057b9488 8b8a7c87
-          679281a3 959c928c 8bf7518d e68cbc89
-          8d889778 b29391a2 92a9639f 7674080e
+        <CharString name="uniE004">
+          1356 1116 586 rmoveto
+          -85 -17 -35 -106 60 -60 45 -45 79 18 19 58 21 62 -58 52 -53 -33 -43 -26 30 -70 43 25 rrcurveto
+          13 7 1 18 1 18 -10 9 -8 6 -7 2 -8 -1 rlinecurve
+          -11 -2 9 7 rlineto
+          10 9 23 1 13 -7 26 -15 9 -40 -17 -32 -9 -18 -24 -15 -27 -3 -59 -8 -46 78 29 60 39 82 130 -6 41 -85 rrcurveto
+          6 -15 2 -11 -26 vvcurveto
+          1 -33 -12 -23 rlineto
+          -13 -26 -21 -21 -28 -12 -43 -20 -9 0 -228 1 rrcurveto
+          -213 1 -10 10 rlineto
+          -16 15 -20 -3 -9 -18 -8 -16 0 -6 12 -11 12 -13 12 0 13 13 rrcurveto
+          11 10 294 0 294 -1 11 -8 rlineto
+          21 -15 16 13 -5 28 -2 14 -16 3 -12 -11 rrcurveto
+          -8 -8 -113 0 15 9 rlineto
+          9 6 14 8 8 5 30 19 27 50 1 38 1 91 -73 58 -92 -18 rrcurveto
+          -1086 -240 rmoveto
+          -3 -13 0 -26 5 -6 rrcurveto
+          3 -6 12 7 13 7 168 0 169 -1 10 -9 rlineto
+          29 -28 36 39 -28 28 -11 12 -16 -2 -12 -15 rrcurveto
+          -8 -10 -167 2 -168 3 -9 6 rlineto
+          -5 3 -4 5 3 vvcurveto
+          9 -11 1 -3 -9 vhcurveto
+          482 4 rmoveto
+          -27 -8 -10 -17 9 -23 8 -19 68 -10 31 15 25 12 1 29 -24 15 -16 10 -44 3 -21 -7 rrcurveto
+          endchar
         </CharString>
       </CharStrings>
     </CFFFont>
@@ -465,7 +486,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
   <hmtx>
     <mtx name=".notdef" width="600" lsb="60"/>
     <mtx name="space" width="400" lsb="0"/>
-    <mtx name="uniE000" width="1281" lsb="28"/>
+    <mtx name="uniE000" width="1248" lsb="28"/>
     <mtx name="uniE001" width="1356" lsb="28"/>
     <mtx name="uniE002" width="1356" lsb="28"/>
     <mtx name="uniE003" width="1356" lsb="28"/>

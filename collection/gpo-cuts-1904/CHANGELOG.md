@@ -1,5 +1,13 @@
 # Changes
 
+## 1.013
+
+- Add the ruled address tag on page 85. Identify 206 more impressions of Unique Border No. 111 around the same setting.
+
+## 1.012
+
+- Align the four diamonds of Unique Border No. 111 on page 135. Retain the heavier curved joins. Identify the two impressions on the insurance card on page 40.
+
 ## 1.011
 
 - Straighten eight pairs of rules, recover the faint lower hairline on the broad band, and level the wave and four sets of leaders.

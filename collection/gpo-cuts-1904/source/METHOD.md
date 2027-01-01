@@ -729,3 +729,45 @@ The recorded vertical widths at these knots follow the local slope
 to keep an even pen weight, scaled for the area of the complete strip.
 Use the area ratios for the two other widths. The original sidebearings
 are still present. To repeat an edge, align the ink ends directly.
+
+## Unique Border No. 111
+
+The repeated diamonds on page 135 carry a small white centre. Square the axes and keep the heavier joins of the frame.
+
+The frame contains 80 impressions. For each one, centre the
+ink by its first moments and resample a square one repeat wide.
+The median of the impressions and their quarter turns shows the
+common outline. A single pen drawing of one arm supplies the
+other three by rotation. The white centre stays open. The
+horizontal advance is 1916 units. The three tonal layers follow the darker core and two successively broader ink boundaries. The small variations of ink density within the diamonds give no consistent evidence of a hole.
+
+The insurance card on printed page 40 uses the same mark between FIRE, ACCIDENT and LIFE. Both impressions confirm the four points. The Ryan specimen of 1894 shows the pattern as Nonpareil R 114 with lighter joins on page 368. Compare ryan-1894-p368-nonpareil-r-114-repeat.
+
+The measurements are in `diamond-repeat.json`. The source
+boxes use top-left image coordinates with exclusive right
+and lower limits. The edits in `glyphs/` replace the outline
+of the individual sample in the tracing recipe.
+
+## Address tag on page 85
+
+The Job Room example shows a tag with a clipped end, two concentric
+circles and three staggered writing lines below a double rule. The
+sender in Cabinet 10 type stays in the comparison crop. The drawing
+represents the blank tag. No separate stock number appears on the page.
+
+The native measurements in `address-tag.json` give the two long sides
+a difference in slope of about 0.001. Both upright edges shift left by
+about 0.0028 pixel per pixel down the page. Set the long edges level and
+the uprights square. Use the mean of the two bevels and the measured
+centres and radii of the eyelet. The outline spans 1,800 units. Keep
+the marked differences in line length. A minimum two-unit stroke helps
+the fine rules survive reduction. The solid drawing is in `font.ttx`
+and the corresponding edits are in `glyphs/`. The three disjoint inks
+follow the strong core of the outline and circles, the fine rules and
+remaining solid edges, then a pale fringe one unit wide. A bare trace
+of the page alone would retain the slope and lose parts of the rules.
+
+The 206 visible impressions in the surrounding frame have the same
+open centre and relatively heavy curved joins as Unique Border No. 111.
+The median agrees closely with the example on page 135. Keep a single
+drawing for these impressions.

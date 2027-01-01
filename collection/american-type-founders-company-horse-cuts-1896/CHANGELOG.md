@@ -1,5 +1,9 @@
 # Changes
 
+## 1.003
+
+- Add the horse’s head and horseshoe from the 1897 cuts, No. 2057E, also on the 1900 Belmont Driving Club ticket.
+
 ## 1.002
 
 - Recover fine lines in seven equine scenes, including the checks of a horse blanket, a line of rooftops and the reins of the racing horses.

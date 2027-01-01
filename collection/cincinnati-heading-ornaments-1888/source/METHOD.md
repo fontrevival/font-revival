@@ -13,3 +13,31 @@ The sources use the page sequences of the two digital copies. The New York Publi
 Renderer-safe font outlines for the densest engravings are in truetype-glyphs. The complete original geometry remains in the monochrome SVG and tonal artwork.
 
 For the most detailed engravings, OpenType ccmp substitutes registered sections of the complete outline. Only the final section advances. The base glyph preserves the same spacing in applications without shaping.
+
+## The Country Cylinder terminal
+
+Compare both sides of the caption on page xxii. Rotate the left
+impression 180 degrees to compare it with the right. The horizontal
+stroke is 109 pixels long on both sides. Each dot spans 22 pixels.
+The upright strokes sit slightly to one side of the dot.
+
+Page 279 of the American Type Founders Company Desk Book of 1898
+shows matching pairs beside five headings. Beside NATION the
+long rays span 343 pixels. The dot lies on the axis of the two
+upright strokes. The diagonals make angles of 38 to 40 degrees
+with the horizontal. At the smaller sizes some of the rays touch
+the centre. The two impressions beside NATION show all five gaps.
+
+The measurements in terminal.json include the bounding rectangles
+of the connected ink. The overlap scores compare the old and
+revised drawings with the two early impressions and the six
+largest later ones. Allow a shift and a uniform change of scale,
+then measure the cosine similarity of the ink masks after blurring
+by 0.9 percent of their padded height. The earlier outline follows
+the uneven edge of the 1888 printing more closely. Both larger
+pairs in 1898 favour the centred dot and even rays.
+
+The drawing keeps the original 2419 unit advance. Centre the dot
+at (279, 900) with a radius of 180 units. The horizontal stroke
+is 1774 units long and the two diagonals are 901 units long. Set
+the latter at 39 degrees above and below the horizontal.

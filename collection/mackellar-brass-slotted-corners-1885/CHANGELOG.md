@@ -1,5 +1,9 @@
 # Changes
 
+## 1.010
+
+- Separate slotted corner No. 507 from No. 504 and refine the fine lines of No. 504 using the 1892 printing.
+
 ## 1.009
 
 - Revive twenty-two double-slotted and mitred corners and link eleven further original impressions.

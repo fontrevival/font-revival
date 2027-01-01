@@ -4,7 +4,7 @@
   "kind": "icons",
   "name": "GPO Cuts 1904",
   "style": "Regular",
-  "version": "1.011",
+  "version": "1.013",
   "postscript_name": "GPOCuts1904-Regular",
   "year": 1904,
   "designer": "Historical engravers unidentified except for signatures retained in the impressions",
@@ -14,7 +14,7 @@
   "copyright": "Copyright (c) 2026 Harold Lehmann",
   "sample_text": "",
   "observed": "Complete historical compositions and measured border components, with repeated and existing-design witnesses recorded individually. Exact native source pages, measured crops and source identification evidence are retained.",
-  "reconstructed": "No new pictorial content. Crop selection, noise removal, quarter-turn orientation, curve fitting and font-unit rounding interpret the historical impressions. Three tonal regions interpret scanned ink strength, not separate historical inks. Names, tags, Private Use assignments, bearings and a blank space are new project work. The single-ink drawings of check headings 1-J and 2-J retain nineteen ruled lines, with small openings around the two Gothic marks. The Government Printing Office impressions supply the letterforms and line spacing. The hand contours use short joins and local repairs to the solid ink. For the algebraic and mathematical signs in hands-and-signs.json, small dots, outlines and bars are fitted to the centres in the printed legend and rows. Each of the thirteen brass braces uses paired edge measurements, with pinholes and short breaks closed and the original lengths distinguished. The two No. 11 drawings have independent proportions. Eight pairs of brass rules use straight strokes at their measured weights. Four leaders use regularly spaced marks. The wave follows all three printed periods together.",
+  "reconstructed": "No new pictorial content. Crop selection, noise removal, quarter-turn orientation, curve fitting and font-unit rounding interpret the historical impressions. Three tonal regions interpret scanned ink strength, not separate historical inks. Names, tags, Private Use assignments, bearings and a blank space are new project work. The single-ink drawings of check headings 1-J and 2-J retain nineteen ruled lines, with small openings around the two Gothic marks. The Government Printing Office impressions supply the letterforms and line spacing. The hand contours use short joins and local repairs to the solid ink. For the algebraic and mathematical signs in hands-and-signs.json, small dots, outlines and bars are fitted to the centres in the printed legend and rows. Each of the thirteen brass braces uses paired edge measurements, with pinholes and short breaks closed and the original lengths distinguished. The two No. 11 drawings have independent proportions. Eight pairs of brass rules use straight strokes at their measured weights. Four leaders use regularly spaced marks. The wave follows all three printed periods together. The repeated diamonds on page 135 carry a small white centre. Square the axes and keep the heavier joins of the frame. Square the clipped tag on page 85 to the two long edges. Keep the reinforcement and the piercing concentric. Level the double rule and retain the staggered writing lines. The setting in Italic Gothic Condensed belongs to the example.",
   "revival": {
     "author": "Harold Lehmann",
     "tools": [
@@ -767,6 +767,38 @@
       "rights_url": "https://archive.org/details/printershandyboo00mack",
       "printed_page": 17,
       "printed_folio": "17*"
+    },
+    {
+      "title": "United States Government Printing Office, Job Room Type Faces, 1904, archive n56, printed page 40",
+      "archive_member": "123459_1904_jp2/123459_1904_0056.jp2",
+      "archive_leaf": 56,
+      "printed_page": 40,
+      "url": "https://archive.org/details/123459_1904/page/n56/mode/1up",
+      "rights_url": "https://archive.org/details/123459_1904",
+      "rights": "United States Government Printing Office publication of 1904. Public domain.",
+      "file": "reference/gpo-jobroom-1904-n0056.jp2",
+      "sha256": "57673ac26d055867692e3fffca178571187bedb9ed6aef5934c84d4a91a8358d",
+      "pixels": [
+        2850,
+        3878
+      ],
+      "metadata_page": "40"
+    },
+    {
+      "title": "United States Government Printing Office, Job Room Type Faces, 1904, archive n101, printed page 85",
+      "archive_member": "123459_1904_jp2/123459_1904_0101.jp2",
+      "archive_leaf": 101,
+      "printed_page": 85,
+      "url": "https://archive.org/details/123459_1904/page/n101/mode/1up",
+      "rights_url": "https://archive.org/details/123459_1904",
+      "rights": "United States Government Printing Office publication of 1904. Public domain.",
+      "file": "reference/gpo-jobroom-1904-n0101.jp2",
+      "sha256": "1d9e27c623166bdb9c838dab883e36ee20debbe64d7c29e8bc9756f180789cd4",
+      "pixels": [
+        2903,
+        3878
+      ],
+      "metadata_page": "85"
     }
   ],
   "icons": [
@@ -16539,7 +16571,7 @@
       "id": "gpo-1904-unique-border-111",
       "codepoint": "E1BF",
       "glyph": "uniE1BF",
-      "name": "Four trefoil arms around a white circular centre",
+      "name": "Four diamonds with curved joins around an open centre",
       "specimen_number": "6 Point Unique Border No.111",
       "printed_page": 135,
       "pdf_page": 151,
@@ -16547,7 +16579,8 @@
       "tags": [
         "border",
         "ornament",
-        "trefoil"
+        "diamond",
+        "cross"
       ],
       "recommended_min_px": 32,
       "multitone_layers": [
@@ -21924,6 +21957,45 @@
         },
         {
           "glyph": "uniE254.tertiary",
+          "role": "tertiary",
+          "opacity": 0.25
+        }
+      ]
+    },
+    {
+      "id": "gpo-1904-p85-ruled-address-tag",
+      "name": "Address tag with a reinforced eyelet and three ruled lines",
+      "specimen_number": "Unnumbered address tag",
+      "printed_page": 85,
+      "pdf_page": 101,
+      "tags": [
+        "label",
+        "mail",
+        "address",
+        "tag",
+        "eyelet",
+        "shipping",
+        "stationery",
+        "rules",
+        "parcel"
+      ],
+      "codepoint": "E255",
+      "glyph": "uniE255",
+      "source_index": 86,
+      "recommended_min_px": 384,
+      "multitone_layers": [
+        {
+          "glyph": "uniE255.primary",
+          "role": "primary",
+          "opacity": 1
+        },
+        {
+          "glyph": "uniE255.secondary",
+          "role": "secondary",
+          "opacity": 0.55
+        },
+        {
+          "glyph": "uniE255.tertiary",
           "role": "tertiary",
           "opacity": 0.25
         }

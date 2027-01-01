@@ -114,106 +114,6 @@
       "normalized_sha256": null
     },
     {
-      "id": "mackellar-1885-p226-rule-corner",
-      "source_index": 6,
-      "source_sha256": "eead9a93cb4354031792c8d2a85a46f4385746ac3807c37e14f309046d593f07",
-      "native_treatments": [
-        {
-          "position": "top-left",
-          "native_box": [
-            209,
-            333,
-            385,
-            516
-          ],
-          "rotate_ccw_to_read_as_top_left": 0
-        },
-        {
-          "position": "top-right",
-          "native_box": [
-            2388,
-            333,
-            2573,
-            516
-          ],
-          "rotate_ccw_to_read_as_top_left": 90
-        },
-        {
-          "position": "bottom-left",
-          "native_box": [
-            207,
-            3346,
-            390,
-            3533
-          ],
-          "rotate_ccw_to_read_as_top_left": 270
-        },
-        {
-          "position": "bottom-right",
-          "native_box": [
-            2381,
-            3358,
-            2571,
-            3533
-          ],
-          "rotate_ccw_to_read_as_top_left": 180
-        }
-      ],
-      "preferred": "top-left",
-      "description": "Interlaced floral corner with two dark three-lobed leaf clusters on fine outer rules. The inner octagonal rule is independent.",
-      "decision": "One corner design repeated around the page. The source crop separates its independent neighbouring rules."
-    },
-    {
-      "id": "mackellar-1885-p237-rule-corner",
-      "source_index": 7,
-      "source_sha256": "bea0e78531e9bc506bad8f89c396505e57b97e24536450621cedea2b08c73b09",
-      "native_treatments": [
-        {
-          "position": "top-left",
-          "native_box": [
-            259,
-            216,
-            404,
-            364
-          ],
-          "rotate_ccw_to_read_as_top_left": 0
-        },
-        {
-          "position": "top-right",
-          "native_box": [
-            2433,
-            214,
-            2576,
-            366
-          ],
-          "rotate_ccw_to_read_as_top_left": 90
-        },
-        {
-          "position": "bottom-left",
-          "native_box": [
-            264,
-            3370,
-            406,
-            3514
-          ],
-          "rotate_ccw_to_read_as_top_left": 270
-        },
-        {
-          "position": "bottom-right",
-          "native_box": [
-            2421,
-            3372,
-            2573,
-            3519
-          ],
-          "rotate_ccw_to_read_as_top_left": 180
-        }
-      ],
-      "preferred": "bottom-left",
-      "description": "Open wire-scroll corner with linked circular and teardrop curls; fine outer rule and heavy inner right angle.",
-      "decision": "One corner design repeated around the page. The source crop separates its independent neighbouring rules."
-    },
-    {
       "id": "mackellar-1885-p250-rule-corner",
       "source_index": 8,
       "source_sha256": "bd6bc3a3362b27e923c48190cea66ead4e29976b80a98e39326f36987c2b46a3",
@@ -392,6 +292,1551 @@
         2890
       ],
       "note": "Matched to the three Glyptic specimen plates and the patent sheet. The 1878 preface shows the sorts in use."
+    },
+    {
+      "id": "mackellar-1878-p72-garibaldi-stop",
+      "name": "Garibaldi Script full stop under a spiral with a pointed stroke",
+      "source": "reference/mackellar-1878-n0083.jp2",
+      "comparison_sources": [
+        19,
+        20
+      ],
+      "native_box": [
+        2088,
+        3580,
+        2220,
+        3674
+      ],
+      "additional_impressions": [
+        {
+          "source_index": 20,
+          "archive_leaf": 119,
+          "printed_page": 72,
+          "native_box": [
+            1895,
+            3110,
+            2016,
+            3215
+          ]
+        }
+      ],
+      "note": "The returning inner loop leads to a fine stroke that broadens into a pointed tip. Follow the impression after Chin on page 72 of the 1878 book. The 1885 printing loses ink on the outer curve.",
+      "measurements": {
+        "baseline": {
+          "archive_leaf": 83,
+          "tone_below": 134,
+          "row_range": [
+            3620,
+            3665
+          ],
+          "intervals_and_bottoms": [
+            [
+              800,
+              849,
+              3661
+            ],
+            [
+              851,
+              929,
+              3660
+            ],
+            [
+              940,
+              1002,
+              3659
+            ],
+            [
+              1004,
+              1099,
+              3658
+            ],
+            [
+              1228,
+              1272,
+              3653
+            ],
+            [
+              1286,
+              1340,
+              3653
+            ],
+            [
+              1519,
+              1573,
+              3649
+            ],
+            [
+              1575,
+              1615,
+              3648
+            ],
+            [
+              1683,
+              1745,
+              3647
+            ],
+            [
+              1752,
+              1799,
+              3646
+            ],
+            [
+              1808,
+              1893,
+              3646
+            ],
+            [
+              1932,
+              1967,
+              3645
+            ],
+            [
+              1972,
+              2025,
+              3644
+            ],
+            [
+              2042,
+              2083,
+              3644
+            ]
+          ],
+          "turn_clockwise_degrees": 0.82623
+        },
+        "measured_from": [
+          2080,
+          3580
+        ],
+        "transform": [
+          8.461787172752418,
+          -0.1220317107714326,
+          -0.1220317107714326,
+          -8.461787172752418,
+          -18.57985050718834,
+          863.5554002847391
+        ],
+        "contours": 4
+      }
+    },
+    {
+      "id": "mackellar-1878-p97-branch-corner",
+      "name": "Crossed twigs tied with two diagonal bands",
+      "source": "reference/mackellar-1878-n0115.jp2",
+      "comparison_sources": [
+        21,
+        22,
+        23
+      ],
+      "native_box": [
+        105,
+        160,
+        180,
+        235
+      ],
+      "additional_impressions": [
+        {
+          "source_index": 22,
+          "archive_leaf": 99,
+          "printed_page": 88,
+          "native_box": [
+            77,
+            241,
+            148,
+            317
+          ]
+        },
+        {
+          "source_index": 23,
+          "archive_leaf": 151,
+          "printed_page": 96,
+          "native_box": [
+            170,
+            322,
+            232,
+            383
+          ]
+        }
+      ],
+      "note": "A corner with two short cut ends, each bearing one projecting knot. The diagonal ties cross the joint.",
+      "fitting": "branch-frame.json",
+      "advance_width": 375
+    },
+    {
+      "id": "mackellar-1878-p97-branch-long",
+      "name": "Branch border with knots on opposite sides",
+      "source": "reference/mackellar-1878-n0115.jp2",
+      "comparison_sources": [
+        21,
+        22,
+        23
+      ],
+      "native_box": [
+        181,
+        192,
+        389,
+        245
+      ],
+      "additional_impressions": [
+        {
+          "source_index": 22,
+          "archive_leaf": 99,
+          "printed_page": 88,
+          "native_box": [
+            149,
+            276,
+            354,
+            321
+          ]
+        },
+        {
+          "source_index": 23,
+          "archive_leaf": 151,
+          "printed_page": 96,
+          "native_box": [
+            233,
+            347,
+            405,
+            390
+          ]
+        }
+      ],
+      "note": "Two knots, the first below the stem and the second above it. The upper ridge has two short points.",
+      "fitting": "branch-frame.json",
+      "advance_width": 1040
+    },
+    {
+      "id": "mackellar-1878-p97-branch-short",
+      "name": "Short branch border with a single arched knot",
+      "source": "reference/mackellar-1878-n0115.jp2",
+      "comparison_sources": [
+        21,
+        22,
+        23
+      ],
+      "native_box": [
+        139,
+        235,
+        187,
+        337
+      ],
+      "additional_impressions": [
+        {
+          "source_index": 22,
+          "archive_leaf": 99,
+          "printed_page": 88,
+          "native_box": [
+            106,
+            318,
+            152,
+            421
+          ]
+        },
+        {
+          "source_index": 23,
+          "archive_leaf": 151,
+          "printed_page": 96,
+          "native_box": [
+            196,
+            384,
+            235,
+            469
+          ]
+        }
+      ],
+      "note": "The short upright piece has a rounded knot on one side and a pointed spur on the other. Opposite it the bottom right of the frame uses the same short piece.",
+      "fitting": "branch-frame.json",
+      "advance_width": 520
+    },
+    {
+      "id": "mackellar-1892-p377-lady-text-1",
+      "name": "Fleuron with an open spindle and two pairs of curled arms",
+      "source": "reference/mackellar-1892-n0313-upright.png",
+      "native_box": [
+        2161,
+        2542,
+        2261,
+        2640
+      ],
+      "additional_impressions": [
+        {
+          "source_index": 24,
+          "size": 18,
+          "number": 1,
+          "native_box": [
+            2054,
+            1584,
+            2154,
+            1738
+          ],
+          "turned_180": false
+        },
+        {
+          "source_index": 27,
+          "size": 24,
+          "number": 1,
+          "native_box": [
+            2341,
+            3202,
+            2469,
+            3361
+          ],
+          "turned_180": false
+        },
+        {
+          "source_index": 26,
+          "size": 24,
+          "number": 1,
+          "native_box": [
+            2606,
+            2354,
+            2811,
+            2587
+          ],
+          "turned_180": false
+        },
+        {
+          "source_index": 25,
+          "size": 24,
+          "number": 1,
+          "native_box": [
+            980,
+            1639,
+            1116,
+            1762
+          ],
+          "turned_180": false
+        }
+      ],
+      "note": "The spindle at the top is open. The lower pair of arms turn inward and rise to ball ends.",
+      "fitting": "lady-text.json",
+      "advance_width": 909
+    },
+    {
+      "id": "mackellar-1892-p377-lady-text-2",
+      "name": "Open triangular finial with a central bead and a hollow drop",
+      "source": "reference/mackellar-1892-n0313-upright.png",
+      "native_box": [
+        996,
+        2522,
+        1052,
+        2619
+      ],
+      "additional_impressions": [
+        {
+          "source_index": 24,
+          "size": 18,
+          "number": 2,
+          "native_box": [
+            1152,
+            1584,
+            1227,
+            1738
+          ],
+          "turned_180": false
+        },
+        {
+          "source_index": 27,
+          "size": 24,
+          "number": 2,
+          "native_box": [
+            1401,
+            3202,
+            1484,
+            3361
+          ],
+          "turned_180": false
+        },
+        {
+          "source_index": 26,
+          "size": 24,
+          "number": 2,
+          "native_box": [
+            2811,
+            2354,
+            2931,
+            2587
+          ],
+          "turned_180": false
+        },
+        {
+          "source_index": 25,
+          "size": 24,
+          "number": 2,
+          "native_box": [
+            1670,
+            1639,
+            1760,
+            1762
+          ],
+          "turned_180": false
+        }
+      ],
+      "note": "The two barbs turn into the triangle, leaving the base open in the centre. The lower stroke has a separate, elongated counter.",
+      "fitting": "lady-text.json",
+      "advance_width": 484
+    },
+    {
+      "id": "mackellar-1892-p377-lady-text-3",
+      "name": "Crossed upright and curved stem with a single returning point",
+      "source": "reference/mackellar-1892-n0313-upright.png",
+      "native_box": [
+        1091,
+        2522,
+        1146,
+        2617
+      ],
+      "additional_impressions": [
+        {
+          "source_index": 24,
+          "size": 18,
+          "number": 3,
+          "native_box": [
+            1227,
+            1584,
+            1304,
+            1738
+          ],
+          "turned_180": false
+        },
+        {
+          "source_index": 27,
+          "size": 24,
+          "number": 3,
+          "native_box": [
+            1484,
+            3202,
+            1574,
+            3361
+          ],
+          "turned_180": false
+        },
+        {
+          "source_index": 26,
+          "size": 24,
+          "number": 3,
+          "native_box": [
+            2931,
+            2354,
+            3052,
+            2587
+          ],
+          "turned_180": false
+        },
+        {
+          "source_index": 25,
+          "size": 24,
+          "number": 3,
+          "native_box": [
+            1760,
+            1639,
+            1845,
+            1762
+          ],
+          "turned_180": false
+        }
+      ],
+      "note": "The outer tip of the curved stroke returns to the foot of the upright.",
+      "fitting": "lady-text.json",
+      "advance_width": 491
+    },
+    {
+      "id": "mackellar-1892-p377-lady-text-4",
+      "name": "Upright with a hollow cap and two opposing curves",
+      "source": "reference/mackellar-1892-n0313-upright.png",
+      "native_box": [
+        1190,
+        2523,
+        1286,
+        2661
+      ],
+      "additional_impressions": [
+        {
+          "source_index": 24,
+          "size": 18,
+          "number": 4,
+          "native_box": [
+            1304,
+            1584,
+            1414,
+            1738
+          ],
+          "turned_180": false
+        },
+        {
+          "source_index": 27,
+          "size": 24,
+          "number": 4,
+          "native_box": [
+            1574,
+            3202,
+            1676,
+            3361
+          ],
+          "turned_180": false
+        },
+        {
+          "source_index": 26,
+          "size": 24,
+          "number": 4,
+          "native_box": [
+            3052,
+            2354,
+            3242,
+            2587
+          ],
+          "turned_180": false
+        },
+        {
+          "source_index": 25,
+          "size": 24,
+          "number": 4,
+          "native_box": [
+            1845,
+            1639,
+            1955,
+            1762
+          ],
+          "turned_180": false
+        }
+      ],
+      "note": "Keep the opening in the cap, the dot on the upright and the continuous turn at the lower join.",
+      "fitting": "lady-text.json",
+      "advance_width": 601
+    },
+    {
+      "id": "mackellar-1892-p377-lady-text-5",
+      "name": "Spiral finial with crossed stems and two tiny bows",
+      "source": "reference/mackellar-1892-n0313-upright.png",
+      "native_box": [
+        1999,
+        2538,
+        2118,
+        2678
+      ],
+      "additional_impressions": [
+        {
+          "source_index": 24,
+          "size": 18,
+          "number": 5,
+          "native_box": [
+            1932,
+            1584,
+            2054,
+            1738
+          ],
+          "turned_180": false
+        },
+        {
+          "source_index": 27,
+          "size": 24,
+          "number": 5,
+          "native_box": [
+            2217,
+            3202,
+            2341,
+            3361
+          ],
+          "turned_180": false
+        },
+        {
+          "source_index": 26,
+          "size": 24,
+          "number": 5,
+          "native_box": [
+            2400,
+            2354,
+            2606,
+            2587
+          ],
+          "turned_180": false
+        },
+        {
+          "source_index": 25,
+          "size": 24,
+          "number": 5,
+          "native_box": [
+            872,
+            1639,
+            980,
+            1762
+          ],
+          "turned_180": false
+        },
+        {
+          "source_index": 28,
+          "use": "At the foot of the Ronaldson dividing rule",
+          "native_box": [
+            1391,
+            3407,
+            1496,
+            3488
+          ]
+        },
+        {
+          "source_index": 29,
+          "use": "At the foot of the Ronaldson dividing rule",
+          "native_box": [
+            1338,
+            3429,
+            1436,
+            3510
+          ]
+        }
+      ],
+      "note": "The dark spot in the centre of the coil continues to two slanting strokes. Their small paired loops are open on the larger Philadelphia setting.",
+      "fitting": "lady-text.json",
+      "advance_width": 753
+    },
+    {
+      "id": "mackellar-1892-p377-lady-text-6",
+      "name": "Side flourish with crossed beaded arms and two open scrolls",
+      "source": "reference/mackellar-1892-n0313-upright.png",
+      "native_box": [
+        1326,
+        2526,
+        1425,
+        2707
+      ],
+      "additional_impressions": [
+        {
+          "source_index": 24,
+          "size": 18,
+          "number": 6,
+          "native_box": [
+            1414,
+            1584,
+            1523,
+            1738
+          ],
+          "turned_180": false
+        },
+        {
+          "source_index": 27,
+          "size": 24,
+          "number": 6,
+          "native_box": [
+            1676,
+            3202,
+            1792,
+            3361
+          ],
+          "turned_180": false
+        },
+        {
+          "source_index": 26,
+          "size": 24,
+          "number": 6,
+          "native_box": [
+            3242,
+            2354,
+            3410,
+            2587
+          ],
+          "turned_180": false
+        },
+        {
+          "source_index": 25,
+          "size": 24,
+          "number": 6,
+          "native_box": [
+            1955,
+            1639,
+            2061,
+            1762
+          ],
+          "turned_180": false
+        }
+      ],
+      "note": "The stems cross. Retain the horizontal spear end and the tiny detached bead between the scrolls.",
+      "fitting": "lady-text.json",
+      "advance_width": 484
+    },
+    {
+      "id": "mackellar-1892-p377-lady-text-7",
+      "name": "Large spiral with an open ring and two drooping arms",
+      "source": "reference/mackellar-1892-n0313-upright.png",
+      "native_box": [
+        1835,
+        2535,
+        1956,
+        2717
+      ],
+      "additional_impressions": [
+        {
+          "source_index": 24,
+          "size": 18,
+          "number": 7,
+          "native_box": [
+            1805,
+            1584,
+            1932,
+            1738
+          ],
+          "turned_180": false
+        },
+        {
+          "source_index": 27,
+          "size": 24,
+          "number": 7,
+          "native_box": [
+            2094,
+            3202,
+            2217,
+            3361
+          ],
+          "turned_180": false
+        },
+        {
+          "source_index": 26,
+          "size": 24,
+          "number": 7,
+          "native_box": [
+            2205,
+            2354,
+            2400,
+            2587
+          ],
+          "turned_180": false
+        },
+        {
+          "source_index": 25,
+          "size": 24,
+          "number": 7,
+          "native_box": [
+            771,
+            1639,
+            872,
+            1762
+          ],
+          "turned_180": false
+        },
+        {
+          "source_index": 29,
+          "use": "Related upper terminal at the head of the dividing rule. Only the drooping arms and ring appear here.",
+          "native_box": [
+            1354,
+            1870,
+            1418,
+            1949
+          ]
+        }
+      ],
+      "note": "A small ring interrupts the upright just above the large returning spiral.",
+      "fitting": "lady-text.json",
+      "advance_width": 599
+    },
+    {
+      "id": "mackellar-1892-p377-lady-text-8",
+      "name": "Looped flourish crossed by a diagonal with a pointed foot",
+      "source": "reference/mackellar-1892-n0313-upright.png",
+      "native_box": [
+        1639,
+        2531,
+        1801,
+        2716
+      ],
+      "additional_impressions": [
+        {
+          "source_index": 24,
+          "size": 18,
+          "number": 8,
+          "native_box": [
+            1665,
+            1584,
+            1805,
+            1738
+          ],
+          "turned_180": false
+        },
+        {
+          "source_index": 27,
+          "size": 24,
+          "number": 8,
+          "native_box": [
+            1934,
+            3202,
+            2094,
+            3361
+          ],
+          "turned_180": false
+        },
+        {
+          "source_index": 26,
+          "size": 24,
+          "number": 8,
+          "native_box": [
+            1978,
+            2354,
+            2205,
+            2587
+          ],
+          "turned_180": true
+        },
+        {
+          "source_index": 25,
+          "size": 24,
+          "number": 8,
+          "native_box": [
+            636,
+            1639,
+            771,
+            1762
+          ],
+          "turned_180": false
+        }
+      ],
+      "note": "Use the diagonal visible in the larger settings. The 1896 printing is turned through a half circle.",
+      "fitting": "lady-text.json",
+      "advance_width": 762
+    },
+    {
+      "id": "mackellar-1892-p377-lady-text-9",
+      "name": "Pair of incurved scrolls with two rows of dots and an open ring",
+      "source": "reference/mackellar-1892-n0313-upright.png",
+      "native_box": [
+        1462,
+        2530,
+        1605,
+        2710
+      ],
+      "additional_impressions": [
+        {
+          "source_index": 24,
+          "size": 18,
+          "number": 9,
+          "native_box": [
+            1523,
+            1584,
+            1665,
+            1738
+          ],
+          "turned_180": false
+        },
+        {
+          "source_index": 27,
+          "size": 24,
+          "number": 9,
+          "native_box": [
+            1792,
+            3202,
+            1934,
+            3361
+          ],
+          "turned_180": false
+        },
+        {
+          "source_index": 26,
+          "size": 24,
+          "number": 9,
+          "native_box": [
+            3410,
+            2354,
+            3616,
+            2587
+          ],
+          "turned_180": false
+        },
+        {
+          "source_index": 25,
+          "size": 24,
+          "number": 9,
+          "native_box": [
+            2061,
+            1639,
+            2168,
+            1762
+          ],
+          "turned_180": false
+        }
+      ],
+      "note": "Four beads on either side decrease in size outwards. The small end ring is open.",
+      "fitting": "lady-text.json",
+      "advance_width": 699
+    },
+    {
+      "source_index": 30,
+      "archive_leaf": 633,
+      "native_box": [
+        1300,
+        1574,
+        1468,
+        1926
+      ],
+      "rotation": 0,
+      "source_label": "Between Wassail and Tankard",
+      "pdf_page": null,
+      "printed_page": 543,
+      "observation": "Two opposed sprays of curling branches form the centre. The same small pointed terminal occurs over W in Wassail.",
+      "other_impressions": [
+        {
+          "source_index": 31,
+          "native_box": [
+            1373,
+            1716,
+            1559,
+            2102
+          ],
+          "printed_page": 543
+        }
+      ],
+      "id": "mackellar-1885-p543-black-ornate-divider",
+      "name": "Lozenge of curled branches with open triangles",
+      "source": "reference/mackellar-1885-n0633.jp2",
+      "advance_width": 482
+    },
+    {
+      "source_index": 32,
+      "archive_leaf": 293,
+      "native_box": [
+        1403,
+        247,
+        1458,
+        380
+      ],
+      "printed_page": 208,
+      "source_label": "Clarendon",
+      "rotation": 0,
+      "scale": [
+        0.090125,
+        0.0875
+      ],
+      "translation": [
+        1415.0,
+        291.5
+      ],
+      "source": "reference/mackellar-1885-n0293.jp2",
+      "observation": "The upright projects below the bowl and curls left to a round terminal. A short curved spur rises to the left. The upper right tip flares back up and the lower arm has an open end.",
+      "other_impressions": [
+        {
+          "source_index": 33,
+          "archive_leaf": 249,
+          "native_box": [
+            1082,
+            196,
+            1152,
+            336
+          ],
+          "printed_page": 208,
+          "source_label": "Condensed",
+          "rotation": 0,
+          "scale": [
+            0.10815,
+            0.105
+          ],
+          "translation": [
+            1099.75,
+            235.5
+          ]
+        },
+        {
+          "source_index": 33,
+          "archive_leaf": 249,
+          "native_box": [
+            1501,
+            207,
+            1571,
+            341
+          ],
+          "printed_page": 208,
+          "source_label": "Clarendon",
+          "rotation": 0,
+          "scale": [
+            0.106863,
+            0.10375
+          ],
+          "translation": [
+            1522.0,
+            238.5
+          ]
+        },
+        {
+          "source_index": 32,
+          "archive_leaf": 293,
+          "native_box": [
+            1041,
+            252,
+            1105,
+            380
+          ],
+          "printed_page": 208,
+          "source_label": "Condensed",
+          "rotation": 0,
+          "scale": [
+            0.090125,
+            0.0875
+          ],
+          "translation": [
+            1060.5,
+            293.25
+          ]
+        }
+      ],
+      "id": "mackellar-1885-p208-initial-c",
+      "name": "Initial C with a curled foot and a short left spur",
+      "pdf_page": null,
+      "advance_width": 528
+    }
+  ],
+  "reservations": [
+    {
+      "id": "mackellar-1885-p226-rule-corner",
+      "codepoint": "E007",
+      "glyph": "uniE007",
+      "canonical_family": "mackellar-corners-and-centre-pieces-1885",
+      "canonical_id": "mackellar-1885-p593-corner-177",
+      "canonical_codepoint": "E025",
+      "reason": "The four corner pieces on page 226 in both Eleventh Books are quarter turns of No. 177, shown at the top right of a frame on the stock page. See the outward point, three-lobed drop, two diagonal bars between small round stops and two long pen loops.",
+      "previous": {
+        "id": "mackellar-1885-p226-rule-corner",
+        "name": "Floral knot with interlaced loops and three-lobed leaves",
+        "source_index": 6,
+        "codepoint": "E007",
+        "glyph": "uniE007",
+        "source_location": "Printed p. 226, top left corner, archive leaf n315",
+        "source_label": "Eleventh Book of Specimens, 1885. Printed p. 226, top left corner, archive leaf n315",
+        "printed_page": null,
+        "pdf_page": null,
+        "specimen_number": "Unnumbered",
+        "recommended_min_px": 64,
+        "tags": [
+          "corner",
+          "frame",
+          "ornament",
+          "scroll"
+        ]
+      },
+      "previous_inventory": {
+        "id": "mackellar-1885-p226-rule-corner",
+        "source_index": 6,
+        "source_sha256": "eead9a93cb4354031792c8d2a85a46f4385746ac3807c37e14f309046d593f07",
+        "native_treatments": [
+          {
+            "position": "top-left",
+            "native_box": [
+              209,
+              333,
+              385,
+              516
+            ],
+            "rotate_ccw_to_read_as_top_left": 0
+          },
+          {
+            "position": "top-right",
+            "native_box": [
+              2388,
+              333,
+              2573,
+              516
+            ],
+            "rotate_ccw_to_read_as_top_left": 90
+          },
+          {
+            "position": "bottom-left",
+            "native_box": [
+              207,
+              3346,
+              390,
+              3533
+            ],
+            "rotate_ccw_to_read_as_top_left": 270
+          },
+          {
+            "position": "bottom-right",
+            "native_box": [
+              2381,
+              3358,
+              2571,
+              3533
+            ],
+            "rotate_ccw_to_read_as_top_left": 180
+          }
+        ],
+        "preferred": "top-left",
+        "description": "Interlaced floral corner with two dark three-lobed leaf clusters on fine outer rules. The inner octagonal rule is independent.",
+        "decision": "One corner design repeated around the page. The source crop separates its independent neighbouring rules."
+      },
+      "previous_recipe": {
+        "file": "reference/mackellar-eleventh-book-1885-n0315.jp2",
+        "box": [
+          209,
+          333,
+          385,
+          516
+        ],
+        "rotation": 0,
+        "erase": [
+          [
+            60,
+            178,
+            61,
+            183
+          ],
+          [
+            62,
+            176,
+            63,
+            183
+          ],
+          [
+            64,
+            174,
+            65,
+            183
+          ],
+          [
+            66,
+            172,
+            67,
+            183
+          ],
+          [
+            68,
+            170,
+            69,
+            183
+          ],
+          [
+            70,
+            168,
+            71,
+            183
+          ],
+          [
+            72,
+            166,
+            73,
+            183
+          ],
+          [
+            74,
+            164,
+            75,
+            183
+          ],
+          [
+            76,
+            162,
+            77,
+            183
+          ],
+          [
+            78,
+            160,
+            79,
+            183
+          ],
+          [
+            80,
+            158,
+            81,
+            183
+          ],
+          [
+            82,
+            156,
+            83,
+            183
+          ],
+          [
+            84,
+            154,
+            85,
+            183
+          ],
+          [
+            86,
+            152,
+            87,
+            183
+          ],
+          [
+            88,
+            150,
+            89,
+            183
+          ],
+          [
+            90,
+            148,
+            91,
+            183
+          ],
+          [
+            92,
+            146,
+            93,
+            183
+          ],
+          [
+            94,
+            144,
+            95,
+            183
+          ],
+          [
+            96,
+            142,
+            97,
+            183
+          ],
+          [
+            98,
+            140,
+            99,
+            183
+          ],
+          [
+            100,
+            138,
+            101,
+            183
+          ],
+          [
+            102,
+            136,
+            103,
+            183
+          ],
+          [
+            104,
+            134,
+            105,
+            183
+          ],
+          [
+            106,
+            132,
+            107,
+            183
+          ],
+          [
+            108,
+            130,
+            109,
+            183
+          ],
+          [
+            110,
+            128,
+            111,
+            183
+          ],
+          [
+            112,
+            126,
+            113,
+            183
+          ],
+          [
+            114,
+            124,
+            115,
+            183
+          ],
+          [
+            116,
+            122,
+            117,
+            183
+          ],
+          [
+            118,
+            120,
+            119,
+            183
+          ],
+          [
+            120,
+            118,
+            121,
+            183
+          ],
+          [
+            122,
+            116,
+            123,
+            183
+          ],
+          [
+            124,
+            114,
+            125,
+            183
+          ],
+          [
+            126,
+            112,
+            127,
+            183
+          ],
+          [
+            128,
+            110,
+            129,
+            183
+          ],
+          [
+            130,
+            108,
+            131,
+            183
+          ],
+          [
+            132,
+            106,
+            133,
+            183
+          ],
+          [
+            134,
+            104,
+            135,
+            183
+          ],
+          [
+            136,
+            102,
+            137,
+            183
+          ],
+          [
+            138,
+            100,
+            139,
+            183
+          ],
+          [
+            140,
+            98,
+            141,
+            183
+          ],
+          [
+            142,
+            96,
+            143,
+            183
+          ],
+          [
+            144,
+            94,
+            145,
+            183
+          ],
+          [
+            146,
+            92,
+            147,
+            183
+          ],
+          [
+            148,
+            90,
+            149,
+            183
+          ],
+          [
+            150,
+            88,
+            151,
+            183
+          ],
+          [
+            152,
+            86,
+            153,
+            183
+          ],
+          [
+            154,
+            84,
+            155,
+            183
+          ],
+          [
+            156,
+            82,
+            157,
+            183
+          ],
+          [
+            158,
+            80,
+            159,
+            183
+          ],
+          [
+            160,
+            78,
+            161,
+            183
+          ],
+          [
+            162,
+            76,
+            163,
+            183
+          ],
+          [
+            164,
+            74,
+            165,
+            183
+          ],
+          [
+            166,
+            72,
+            167,
+            183
+          ],
+          [
+            168,
+            70,
+            169,
+            183
+          ],
+          [
+            170,
+            68,
+            171,
+            183
+          ],
+          [
+            172,
+            66,
+            173,
+            183
+          ],
+          [
+            174,
+            64,
+            175,
+            183
+          ]
+        ],
+        "threshold": 157,
+        "blur": 0.17,
+        "component_min_area": 2,
+        "fill_holes": 0,
+        "alphamax": 0.87,
+        "tolerance": 0.2,
+        "height": 806,
+        "y_min": 43,
+        "bearings": [
+          42,
+          42
+        ],
+        "max_ink_dimension": 980
+      }
+    },
+    {
+      "id": "mackellar-1885-p237-rule-corner",
+      "codepoint": "E008",
+      "glyph": "uniE008",
+      "canonical_family": "mackellar-corners-and-centre-pieces-1885",
+      "canonical_id": "mackellar-1885-p593-corner-171",
+      "canonical_codepoint": "E018",
+      "reason": "The four corners on the Antiques page in each Eleventh Book repeat No. 171 from page 593. The outer loop, the crossed oval and the two small inward turns line up when the pages are rotated.",
+      "previous": {
+        "id": "mackellar-1885-p237-rule-corner",
+        "name": "Open circle and teardrop scroll corner",
+        "source_index": 7,
+        "codepoint": "E008",
+        "glyph": "uniE008",
+        "source_location": "Printed p. 237, bottom left corner, archive leaf n323",
+        "source_label": "Eleventh Book of Specimens, 1885. Printed p. 237, bottom left corner, archive leaf n323",
+        "printed_page": null,
+        "pdf_page": null,
+        "specimen_number": "Unnumbered",
+        "recommended_min_px": 64,
+        "tags": [
+          "corner",
+          "frame",
+          "ornament",
+          "scroll"
+        ]
+      },
+      "previous_inventory": {
+        "id": "mackellar-1885-p237-rule-corner",
+        "source_index": 7,
+        "source_sha256": "bea0e78531e9bc506bad8f89c396505e57b97e24536450621cedea2b08c73b09",
+        "native_treatments": [
+          {
+            "position": "top-left",
+            "native_box": [
+              259,
+              216,
+              404,
+              364
+            ],
+            "rotate_ccw_to_read_as_top_left": 0
+          },
+          {
+            "position": "top-right",
+            "native_box": [
+              2433,
+              214,
+              2576,
+              366
+            ],
+            "rotate_ccw_to_read_as_top_left": 90
+          },
+          {
+            "position": "bottom-left",
+            "native_box": [
+              264,
+              3370,
+              406,
+              3514
+            ],
+            "rotate_ccw_to_read_as_top_left": 270
+          },
+          {
+            "position": "bottom-right",
+            "native_box": [
+              2421,
+              3372,
+              2573,
+              3519
+            ],
+            "rotate_ccw_to_read_as_top_left": 180
+          }
+        ],
+        "preferred": "bottom-left",
+        "description": "Open wire-scroll corner with linked circular and teardrop curls; fine outer rule and heavy inner right angle.",
+        "decision": "One corner design repeated around the page. The source crop separates its independent neighbouring rules."
+      },
+      "previous_recipe": {
+        "file": "reference/mackellar-eleventh-book-1885-n0323.jp2",
+        "box": [
+          264,
+          3370,
+          406,
+          3514
+        ],
+        "rotation": 270,
+        "erase": [
+          [
+            79,
+            81,
+            144,
+            142
+          ]
+        ],
+        "threshold": 157,
+        "blur": 0.17,
+        "component_min_area": 2,
+        "fill_holes": 0,
+        "alphamax": 0.87,
+        "tolerance": 0.2,
+        "height": 806,
+        "y_min": 43,
+        "bearings": [
+          42,
+          42
+        ],
+        "max_ink_dimension": 980
+      }
     }
   ]
 }

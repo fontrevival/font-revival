@@ -3,18 +3,18 @@
   "kind": "icons",
   "id": "american-type-founders-company-display-terminals-and-flourishes-1896",
   "name": "American Type Founders Company Display Terminals and Flourishes 1896",
-  "version": "1.001",
+  "version": "1.002",
   "style": "Regular",
   "postscript_name": "DisplayTerminalsAndFlourishes1896-Regular",
   "year": 1896,
   "designer": "Historical engravers where identified",
   "foundry": "American Type Founders Company",
   "description": "Independent flourishes, foliate terminals, radial stops and conjunctions from later display settings.",
-  "observed": "Separate original display marks from Aesthetic No. 2, Typothetae, Dado, Bodwell, Concave No. 2, Campanile, Cabalistic, Newfangle, Trinal, Pilgrim, Guldee, Roundhead and Monkish.",
-  "reconstructed": "Each complete, individually spaced cast is traced from its recorded native crop. The original internal apertures and separate ink elements are retained.",
+  "observed": "Separate original display marks from Aesthetic No. 2, Typothetae, Dado, Bodwell, Concave No. 2, Campanile, Cabalistic, Newfangle, Trinal, Pilgrim, Guldee, Roundhead and Monkish. The Campanile word dividers have four curled arms, turned diagonal strokes or a narrow upright stem with flared ends.",
+  "reconstructed": "Each complete, individually spaced cast is traced from its recorded native crop. The original internal apertures and separate ink elements are retained. The two Campanile crosses have fitted outlines. The larger 1885 impression supplies the widths of the upright and its serifs.",
   "license": "MIT OR OFL-1.1",
   "copyright": "Copyright (c) 2026 Harold Lehmann",
-  "sample_text": "                       ",
+  "sample_text": "                         ",
   "sources": [
     {
       "title": "American Type Founders Company Collective Specimen Book, printed p. 331, part 16 PDF page 35",
@@ -222,6 +222,61 @@
         3336
       ],
       "pdf_page": 140
+    },
+    {
+      "title": "Cincinnati Type Foundry, Fifteenth Book of Specimens, Compact Edition, 1882, archive n80, printed page 50",
+      "url": "https://archive.org/details/fifteenthbookofs00cincrich/page/n80/mode/1up",
+      "rights_url": "https://archive.org/details/fifteenthbookofs00cincrich",
+      "rights": "United States publication of 1882. Public domain by age.",
+      "file": "reference/cincinnati-1882-n0080.jp2",
+      "archive_leaf": 80,
+      "archive_member": "fifteenthbookofs00cincrich_jp2/fifteenthbookofs00cincrich_0080.jp2",
+      "pdf_page": null,
+      "sha256": "9e2f90043f8a060769f2dc9ce5d4f3d61ca4f9a60fa8dd406ad1697f518d9c2d",
+      "pixels": [
+        2372,
+        3990
+      ],
+      "printed_page": 50
+    },
+    {
+      "title": "Eleventh Book of Specimens, MacKellar, Smiths & Jordan, Philadelphia, 1885, archive n467, printed page 377",
+      "url": "https://archive.org/details/cu31924032183760/page/n467/mode/1up",
+      "rights_url": "https://archive.org/details/cu31924032183760",
+      "rights": "United States publication of 1885. Public domain by age.",
+      "file": "reference/mackellar-1885-n0467.jp2",
+      "archive_leaf": 467,
+      "archive_member": "cu31924032183760_jp2/cu31924032183760_0467.jp2",
+      "pdf_page": null,
+      "sha256": "2c24826fce35652c1641965b50ae4fbfdcb47cdf13ac2851a27c35300ad7701c",
+      "pixels": [
+        2780,
+        3802
+      ],
+      "printed_page": 377
+    },
+    {
+      "title": "Compact Book of Specimens, twentieth issue, MacKellar, Smiths & Jordan, Philadelphia, 1892, archive n217, printed page 249",
+      "url": "https://archive.org/details/specimensofprint00mackrich/page/n217/mode/1up",
+      "rights_url": "https://archive.org/details/specimensofprint00mackrich",
+      "rights": "United States publication of 1892. Public domain by age.",
+      "file": "reference/mackellar-1892-n0217-upright.png",
+      "archive_leaf": 217,
+      "archive_member": "specimensofprint00mackrich_raw_jp2/specimensofprint00mackrich_raw_0217.jp2",
+      "pdf_page": null,
+      "sha256": "82b8427096e84e33e0b6cbe8fe90e4527eb82728becd6c9f43081972a17cee17",
+      "pixels": [
+        3336,
+        5010
+      ],
+      "camera_sha256": "e0ec0ea242433465ab5a374cbb9be9407d654232356ae07ddd6dfa9dcc48fe53",
+      "camera_pixels": [
+        5010,
+        3336
+      ],
+      "clockwise": 90,
+      "conversion": "Turn the original camera image clockwise through the specified angle and preserve its greyscale samples without rescaling.",
+      "printed_page": 249
     }
   ],
   "icons": [
@@ -464,12 +519,12 @@
     },
     {
       "id": "american-type-founders-company-1896-p393-campanile-three-curl",
-      "name": "Campanile three-scroll separator",
+      "name": "Campanile separator with four curled arms",
       "specimen_number": "36-point",
       "printed_page": 393,
       "pdf_page": 14,
       "source_index": 5,
-      "source_label": "American Type Founders Company Collective Specimen, part 18, printed p. 393, Campanile No. 36-point",
+      "source_label": "American Type Founders Company Collective Specimen, part 18, p. 393, Campanile, 36 point",
       "tags": [
         "letterpress",
         "typographic ornament",
@@ -665,6 +720,48 @@
       "codepoint": "E017",
       "glyph": "uniE017",
       "recommended_min_px": 76
+    },
+    {
+      "id": "american-type-founders-company-1896-p393-campanile-turned-cross",
+      "name": "Campanile diagonal cross with turned tips",
+      "source_index": 5,
+      "printed_page": 393,
+      "pdf_page": 14,
+      "source_label": "American Type Founders Company Collective Specimen, part 18, p. 393, Campanile, 24 point",
+      "specimen_number": "24-point",
+      "tags": [
+        "ornament",
+        "word divider",
+        "separator",
+        "cross",
+        "Campanile",
+        "diagonal",
+        "bent"
+      ],
+      "recommended_min_px": 60,
+      "codepoint": "E018",
+      "glyph": "uniE018"
+    },
+    {
+      "id": "american-type-founders-company-1896-p393-campanile-upright-cross",
+      "name": "Campanile upright cross with flared tips",
+      "source_index": 5,
+      "printed_page": 393,
+      "pdf_page": 14,
+      "source_label": "American Type Founders Company Collective Specimen, part 18, p. 393, Campanile, 12 point",
+      "specimen_number": "12-point",
+      "tags": [
+        "ornament",
+        "word divider",
+        "separator",
+        "cross",
+        "Campanile",
+        "upright",
+        "serif"
+      ],
+      "recommended_min_px": 60,
+      "codepoint": "E019",
+      "glyph": "uniE019"
     }
   ],
   "font_export_glyphs": "encoded",

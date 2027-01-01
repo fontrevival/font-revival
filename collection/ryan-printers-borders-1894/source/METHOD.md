@@ -84,3 +84,44 @@ The source boxes and transforms are in `chicago-border-comparisons.json`.
 The outlines are in `source/glyphs`. Place repeated copies side by side
 with no extra tracking. For raster output, set the line at 1,024 pixels
 per em and reduce it as a unit to avoid fractional rounding at joins.
+
+## Nonpareil R 114
+
+The diamonds on page 368 surround a small open diamond. Set them on the two axes and retain the fine diagonals between them.
+
+The frame contains 60 impressions. For each one, centre the
+ink by its first moments and resample a square one repeat wide.
+The median of the impressions and their quarter turns shows the
+common outline. A single pen drawing of one arm supplies the
+other three by rotation. The white centre stays open. The
+horizontal advance is 1650 units.
+
+The same arrangement appears on the insurance card on page 40 and as Unique Border No. 111 on page 135 of the 1904 Government Printing Office Job Room book. The joins on the Ryan page print more finely. Compare gpo-1904-unique-border-111.
+
+The measurements are in `diamond-repeat.json`. The source
+boxes use top-left image coordinates with exclusive right
+and lower limits. The edits in `glyphs/` replace the outline
+of the individual sample in the tracing recipe.
+
+## Nonpareil R 104
+
+Sixty squares enclose the R 104 label on page 368. A second setting in
+the American Line Type Book of 1906 shows 26 squares in the six-point
+row numbered 3J and one at each end of 2J. The stronger lines of the
+later impression close the gaps in the fine outer rule on the Ryan page.
+
+The entries in `square-repeat.json` give the centre of each cell and
+the correlation with a common template. The boxes include a little
+surrounding paper or the edge of the next impression. The coordinates
+start at the top left, with right and lower limits excluded. Fit the
+slope of the rows through the measured centres. Level each impression
+and sample one pitch on a 198 by 198 grid. Take the median of the
+impressions and their quarter turns separately for each book, then
+give both examples equal weight.
+
+Draw an eleven-unit rule with outer edges 94 units from the centre
+on that grid. The four petals meet on the axes around a round opening
+41 units across. Scale to the original advance of 1611 font units.
+The before and after correlations compare the rendered outlines,
+on white paper with a Gaussian of standard deviation 5.5 grid units,
+with the median for each book. Set successive squares without tracking.

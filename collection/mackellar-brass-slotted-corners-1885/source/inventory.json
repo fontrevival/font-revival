@@ -1296,8 +1296,47 @@
       "id": "mackellar-1885-p42-brass-slotted-corner-504",
       "stock_no": 504,
       "historical_body": "5 to pica",
-      "native_printed_page": 42,
+      "native_printed_page": 15,
       "primary_source": {
+        "original": "reference/mackellar-eleventh-book-1892-n0017.jp2",
+        "original_sha256": "ca3a511796c7b62e4e549737b316be8307bad8b06e6861d44c2bb74f70288ec4",
+        "native_box": [
+          1609,
+          2682,
+          1802,
+          2875
+        ],
+        "rotation": 0,
+        "exclude": [
+          [
+            0,
+            0,
+            55,
+            72
+          ],
+          [
+            0,
+            113,
+            64,
+            192
+          ]
+        ],
+        "paper_white": 168,
+        "prepared": "reference/p15-no504-isolated.png"
+      },
+      "earlier_witness": {
+        "source_index": 2,
+        "native_box": [
+          2980,
+          3917,
+          3140,
+          4056
+        ],
+        "crop_sha256": "10a5d73366092698e88e57901b7d3d151dfbb54aa099656f0ac23a5e3950b014"
+      },
+      "crop_note": "Clear the figures beside the arms in the Compact Book. The plate on page 42 of the 1885 Eleventh Book gives the same numbers at a smaller scale.",
+      "contrast": "The large diamond is beyond the small stop on each arm. Compare No. 507.",
+      "impression_1885": {
         "original": "reference/mackellar-eleventh-book-1885-n0047.jp2",
         "original_sha256": "a5bcff21fc062eca2a736aa83cfa9f10e3d4a93d357da653371f104dac85c894",
         "native_box": [
@@ -1318,32 +1357,63 @@
         "prepared": "reference/p42-no504-isolated.png",
         "scale": 4
       },
-      "earlier_witness": {
-        "source_index": 2,
+      "measurements": {
+        "source_index": 5,
         "native_box": [
-          2980,
-          3917,
-          3140,
-          4056
+          1603,
+          2670,
+          1814,
+          2889
         ],
-        "crop_sha256": "10a5d73366092698e88e57901b7d3d151dfbb54aa099656f0ac23a5e3950b014"
-      },
-      "crop_note": "The crop retains the terminal ink and removes the long fine straight continuation of the sample frame. Resampling preserves the narrow original strokes during tracing.",
-      "related_impressions": [
-        {
-          "canonical_number": 504,
-          "evidence": "Four broad pointed lobes, a pair of stops on each arm and the long surrounding rule to the other side. The two settings also face opposite ways on the 1892 plate.",
-          "stock_number": 507,
-          "source_index": 0,
-          "native_box": [
-            56,
-            3440,
-            175,
-            3559
+        "centre": [
+          1705,
+          2778
+        ],
+        "threshold_below": 139,
+        "measurements": "Native pixels from the centre to the widest part of each stop. Measure the horizontal arm to the right first and proceed clockwise. Within each pair the first stop is the nearer one.",
+        "arms": [
+          [
+            {
+              "distance": 58.0,
+              "ink_span": 10
+            },
+            {
+              "distance": 78.5,
+              "ink_span": 17
+            }
           ],
-          "original_crop_sha256": "9f6283dc5a1d2221948315a9a2b3ddcb3608551e22193ac9895c7d8caece193a"
-        }
-      ]
+          [
+            {
+              "distance": 61.0,
+              "ink_span": 9
+            },
+            {
+              "distance": 81.5,
+              "ink_span": 18
+            }
+          ],
+          [
+            {
+              "distance": 61.5,
+              "ink_span": 10
+            },
+            {
+              "distance": 82.0,
+              "ink_span": 17
+            }
+          ],
+          [
+            {
+              "distance": 59.0,
+              "ink_span": 9
+            },
+            {
+              "distance": 80.0,
+              "ink_span": 17
+            }
+          ]
+        ]
+      }
     },
     {
       "id": "mackellar-1885-p42-brass-slotted-corner-505",
@@ -5129,6 +5199,136 @@
         "crop_sha256": "97eaa8f0d3c21728f25e92a2ad82444c64a2af9f698449ecdbe2d2093dfee272"
       },
       "crop_note": "The crop retains the terminal ink and removes the long fine straight continuation of the sample frame. Resampling preserves the narrow original strokes during tracing."
+    },
+    {
+      "id": "mackellar-1885-p42-brass-slotted-corner-507",
+      "stock_no": 507,
+      "historical_body": "5 to pica",
+      "native_printed_page": 15,
+      "primary_source": {
+        "original": "reference/mackellar-eleventh-book-1892-n0017.jp2",
+        "original_sha256": "ca3a511796c7b62e4e549737b316be8307bad8b06e6861d44c2bb74f70288ec4",
+        "native_box": [
+          791,
+          2686,
+          984,
+          2879
+        ],
+        "rotation": 0,
+        "exclude": [
+          [
+            152,
+            5,
+            192,
+            52
+          ],
+          [
+            121,
+            114,
+            192,
+            171
+          ]
+        ],
+        "paper_white": 168,
+        "prepared": "reference/p15-no507-isolated.png"
+      },
+      "earlier_witness": {
+        "source_index": 2,
+        "native_box": [
+          0,
+          3929,
+          139,
+          4075
+        ],
+        "grey_sha256": "e9fb4162a3ca520a25495b38e1a24c431d2766f8e292558aa6df09336c6ba277",
+        "note": "The outer left stop lies beyond the scan edge."
+      },
+      "crop_note": "Clear the figures beside the arms in the Compact Book. The plate on page 42 of the 1885 Eleventh Book gives the same numbers at a smaller scale.",
+      "contrast": "The large diamond is inside the small stop on each arm. Compare No. 504.",
+      "impression_1885": {
+        "original": "reference/mackellar-eleventh-book-1885-n0047.jp2",
+        "original_sha256": "a5bcff21fc062eca2a736aa83cfa9f10e3d4a93d357da653371f104dac85c894",
+        "native_box": [
+          56,
+          3440,
+          175,
+          3559
+        ],
+        "exclude": [
+          [
+            63,
+            22,
+            118,
+            50
+          ],
+          [
+            0,
+            0,
+            7,
+            118
+          ]
+        ],
+        "rotation": 0,
+        "prepared": "reference/p42-no507-isolated.png",
+        "scale": 4
+      },
+      "measurements": {
+        "source_index": 5,
+        "native_box": [
+          789,
+          2684,
+          984,
+          2889
+        ],
+        "centre": [
+          887,
+          2782
+        ],
+        "threshold_below": 139,
+        "measurements": "Native pixels from the centre to the widest part of each stop. Measure the horizontal arm to the right first and proceed clockwise. Within each pair the first stop is the nearer one.",
+        "arms": [
+          [
+            {
+              "distance": 56.5,
+              "ink_span": 17
+            },
+            {
+              "distance": 86.0,
+              "ink_span": 11
+            }
+          ],
+          [
+            {
+              "distance": 55.0,
+              "ink_span": 16
+            },
+            {
+              "distance": 84.0,
+              "ink_span": 11
+            }
+          ],
+          [
+            {
+              "distance": 54.0,
+              "ink_span": 17
+            },
+            {
+              "distance": 83.5,
+              "ink_span": 11
+            }
+          ],
+          [
+            {
+              "distance": 57.0,
+              "ink_span": 17
+            },
+            {
+              "distance": 86.0,
+              "ink_span": 11
+            }
+          ]
+        ]
+      }
     }
   ]
 }

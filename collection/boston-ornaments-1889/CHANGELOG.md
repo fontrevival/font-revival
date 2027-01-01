@@ -1,5 +1,9 @@
 # Changes
 
+## 1.021
+
+- Restore both Series G pairs of broad arrows from the Boston and Victoria settings. Close the small break in the upright of the left 36-point terminal.
+
 ## 1.020
 
 - Restore the crossed curves and diagonal shading of the paired leaves of Boston corner No. 62.

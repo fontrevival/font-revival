@@ -28,3 +28,24 @@ The established entry and its source impression remain in place. Fit
 the measured strokes to the same frame at a uniform scale. The six
 coefficients record the transformation from drawing to font coordinates.
 The editable paths are in `source/glyphs`.
+
+## Pembroke
+
+Ryan’s specimen names a German foundry, Flinsch, in the type sample on
+page 101. The next line calls attention to the word ornaments and logotypes.
+The small settings use a long crossbar through the first two letters of
+*the*. In *of* the bar extends over the preceding letter. The curled strokes
+above *and* and below *ing* are related. The components recur within longer
+words on the same page.
+
+The boxes in `inventory.json` give each principal impression and the repeats
+in the original page coordinates. Start with the larger printing where the
+decoration survives. The two examples of *the* occur only in the smaller
+setting. Compare the thin joins and follow the printed spine through the
+faint ink. The editable paths in `glyphs` preserve the pointed serifs, small
+loops and changes in weight. Identical examples in a smaller setting share
+the same drawing.
+
+The open centre of the divider appears in both the BILL OF FARE and CYLINDER
+PRESS lines. Each pair of arms narrows away from the centre. The three-ray
+terminals at the ends of MOUNTAINOUS are reflections of one another.

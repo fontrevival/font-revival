@@ -4,7 +4,7 @@ Central, Stellar, Ipsen, Nonpareil, Pica, Penstroke and other independently reco
 
 ![Historical scan beside the vector revival](specimens/preview.png)
 
-**161 icon(s) · Version 1.008 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
+**161 icon(s) · Version 1.010 · Artwork: MIT · Fonts: MIT or SIL OFL 1.1**
 
 [SVG files](svg/) · [SVG sprite](web/icons.svg) · [OTF](fonts/RyanPrintersBorders1894-Regular.otf) · [TTF](fonts/RyanPrintersBorders1894-Regular.ttf) · [WOFF2](web/RyanPrintersBorders1894-Regular.woff2) · [Comparison and size proof](specimens/specimen.pdf) · [Icon manifest](icons.json) · [Changes](CHANGELOG.md)
 
@@ -15,27 +15,23 @@ Central, Stellar, Ipsen, Nonpareil, Pica, Penstroke and other independently reco
 [Download the web bundle (ZIP)](downloads/ryan-printers-borders-1894-web.zip), unzip it, and place
 the extracted `collection` folder beside your HTML file. Keep its subfolders
 together. The examples below then work as written; adjust the paths if you move
-the folder elsewhere. The bundle contains SVGs, PNGs, fonts, CSS, instructions
+the folder elsewhere. The bundle contains SVGs, fonts, CSS, instructions
 and license notices. No JavaScript or font installation is needed for SVG use.
 
-### Three-tone image — works from disk too
+### Monochrome image
 
-The individual SVG displays all three tones at their default strengths, with a
-transparent background. Change `height` to resize it; the proportions are retained.
+The SVG has a transparent background. Set its height to scale it proportionally.
+Use `alt=""` for a decorative image beside a text label.
 
 ```html
 <img src="collection/ryan-printers-borders-1894/svg/ryan-1894-p358-twelve-point-58-repeat.svg"
      alt="Star rosettes with diamond centres" height="96">
 ```
 
-An `<img>` has its own colour context: page CSS cannot recolour its internal
-regions. For a decorative image beside a text label, use `alt=""` instead.
+### Monochrome sprite
 
-### Three-tone sprite — customise every tone
-
-Copy `web/icons-multitone.svg` and use the following complete example on an
-HTTP(S) page served from the same origin as the sprite. It draws dark primary ink
-and two strengths of red. Each colour and opacity can be changed independently.
+Serve the HTML and the sprite from the same website. Set the CSS `color`
+property to change the ink. For a local file, use the individual SVG above.
 
 ```html
 <style>
@@ -45,12 +41,7 @@ and two strengths of red. Each colour and opacity can be changed independently.
     height: 1em;
     width: 0.834961em;
     vertical-align: middle;
-    --fr-primary-color: #24251f;
-    --fr-secondary-color: #a5422c;
-    --fr-tertiary-color: #a5422c;
-    --fr-primary-opacity: 1;
-    --fr-secondary-opacity: 0.55;
-    --fr-tertiary-opacity: 0.25;
+    color: #a5422c;
   }
 </style>
 <svg class="revival-cut" role="img" aria-label="Star rosettes with diamond centres">
@@ -58,21 +49,9 @@ and two strengths of red. Each colour and opacity can be changed independently.
 </svg>
 ```
 
-Use the same secondary and tertiary colour and opacity for a two-tone appearance.
-The defaults are primary 100%, secondary 55% and tertiary 25%; these are separate
-vector regions, not a gradient. The tone assignments interpret the historical
-impression. A transparent PNG of the default tones is also provided.
-
-External SVG sprites can be blocked on `file://` pages. To customise tones on a
-page opened from disk, open the individual SVG in a text editor, copy its complete
-`<svg>…</svg>` markup into your HTML, and add `class="revival-cut"` to that SVG.
-The same CSS above then applies to its inline paths. Keep its `viewBox` and paths.
-The gallery itself uses inline SVG so its previews work directly from disk.
-
 ### Monochrome icon font
 
-Copy the whole `web/` folder, including CSS and webfonts. Standard icon fonts show
-the solid artwork; use the SVG examples above for three-tone artwork.
+Copy the whole `web/` folder, including CSS and webfonts.
 
 ```html
 <link rel="stylesheet" href="collection/ryan-printers-borders-1894/web/icons.css">
@@ -100,9 +79,9 @@ The fonts and editable font source data are available under your choice of the [
 
 **Designer:** Historical designers uncredited
 
-**Observed:** Native stock impressions and folio-level source decisions are retained with the family.
+**Observed:** Native stock impressions and folio-level source decisions are retained with the family. The border on page 368 recurs in the American Type Founders Company specimen of 1906 as Chap-Book Border No. 3J and at either end of No. 2J in the six-point group on page 773.
 
-**Interpreted or new:** The original edges were traced in one ink plane. Repeat positions, alternate witnesses and the original stock numbers are recorded in the inventory. Redraw five repeating waves and three corners from the numbered Chicago borders. Make the five wave strips meet at their ends. Stroke widths follow the long runs of the same sorts. Restore the single piece, four-unit strip and corner of Nonpareil No. 29. Identify the short piece by its two leaves and round beads. Fine rules and small openings follow the clearer impressions. Stroke weights are approximate.
+**Interpreted or new:** The original edges were traced in one ink plane. Repeat positions, alternate witnesses and the original stock numbers are recorded in the inventory. Redraw five repeating waves and three corners from the numbered Chicago borders. Make the five wave strips meet at their ends. Stroke widths follow the long runs of the same sorts. Restore the single piece, four-unit strip and corner of Nonpareil No. 29. Identify the short piece by its two leaves and round beads. Fine rules and small openings follow the clearer impressions. Stroke weights are approximate. The diamonds on page 368 surround a small open diamond. Set them on the two axes and retain the fine diagonals between them. Close the fine square around the four oval petals of Nonpareil R 104. Centre the round opening between them.
 
 - [John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 358, archive leaf 264](https://archive.org/details/lateststandardfa00ryan/page/n264/mode/1up) — 1894 United States foundry publication in the public domain. Library of Congress copy digitized by Internet Archive. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
 - [John Ryan Foundry, Latest and Standard Faces in Type (1894), printed p. 359, archive leaf 265](https://archive.org/details/lateststandardfa00ryan/page/n265/mode/1up) — 1894 United States foundry publication in the public domain. Library of Congress copy digitized by Internet Archive. [Rights basis](https://archive.org/metadata/lateststandardfa00ryan).
@@ -131,6 +110,7 @@ The fonts and editable font source data are available under your choice of the [
 - [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 435, printed page 425.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=435) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
 - [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 438, printed page 428.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=438) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
 - [Price List and Printers’ Purchasing Guide Showing Specimens of Printing Type Manufactured by Marder, Luse & Co., Chicago, 1890. University of Michigan copy, HathiTrust page 439, printed page 429.](https://hdl.handle.net/2027/mdp.39015033790497?urlappend=%3Bseq=439) — Original 1890 Chicago printing in the public domain in the United States. [Rights basis](https://catalog.hathitrust.org/Record/000772993).
+- [American Type Founders Company, American Line Type Book, 1906, archive n727, printed page 773](https://archive.org/details/americanlinetype00daysrich/page/n727/mode/1up) — United States publication of 1906. Public domain by age. [Rights basis](https://archive.org/details/americanlinetype00daysrich).
 
 Copyright (c) 2026 Harold Lehmann. Historical public-domain material retains its status.
 Read [the method](source/METHOD.md), [inventory](source/inventory.json) and
