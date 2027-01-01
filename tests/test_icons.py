@@ -54,6 +54,24 @@ class CommittedIconProofTests(unittest.TestCase):
         revival.draw_proof_title(proof, 'Short title', {'printed_page': 693})
         self.assertEqual(proof.stringWidth('Short title'), revival.pdfmetrics.stringWidth('Short title', 'Helvetica', 18))
 
+    def test_wide_proofs_keep_actual_sizes_within_the_page(self):
+        default = [16, 24, 32, 48, 64, 96, 192]
+        self.assertEqual(revival.icon_proof_steps({}, 1), (default, 22))
+        for width in (1.42, 1.453125, 2.25, 2.968):
+            with self.subTest(width=width):
+                steps, gap = revival.icon_proof_steps({}, width)
+                self.assertEqual((steps[0], steps[-1]), (16, 192))
+                self.assertGreaterEqual(len(steps), 3)
+                self.assertEqual(steps, sorted(set(steps)))
+                self.assertGreaterEqual(gap, 8)
+                self.assertLessEqual(sum(steps) * width + gap * (len(steps) - 1), 770)
+        sizes = [16, 24, 32, 48, 192]
+        chosen = dict(proof_sizes=sizes, proof_size_gap=16)
+        self.assertEqual(revival.icon_proof_steps(chosen, 2.25), (sizes, 16))
+        with self.assertRaisesRegex(ValueError, 'proof_sizes'):
+            revival.icon_proof_steps(chosen, 2.968)
+        self.assertEqual(chosen['proof_sizes'], sizes)
+
     def test_small_collection_proofs_match_committed_outputs(self):
         # Most icon tests build their fixture first. Keep a committed family as
         # a reference so shared proof changes cannot silently stale old releases.
@@ -292,6 +310,43 @@ class IconWorkflowTests(unittest.TestCase):
         self.assertEqual(['icons.svg', 'icons-2.svg', 'icons-3.svg'], [r['_sprite_file'] for r in records])
         self.assertIn('icons-multitone-3.svg#test-2', revival.icon_html_examples(records[2], 'collection/test')['sprite'])
         self.assertNotIn('_sprite_file', revival.public_icon(records[2]))
+
+    def test_monochrome_examples_and_proof_without_a_source_label(self):
+        from unittest.mock import patch
+        m = revival.metadata(self.family)
+        icon = m['icons'][0]
+        icon.pop('source_label', None)
+        icon.pop('multitone_layers')
+        proof = revival.canvas.Canvas(io.BytesIO(), pagesize=(842, 595))
+        with revival.load_source(self.family, m) as font:
+            records = revival.icon_records(m, font)
+            with patch.object(revival.canvas, 'Canvas', return_value=proof), \
+                    patch.object(proof, 'drawString', wraps=proof.drawString) as draw:
+                revival.icon_proofs(self.family, m, font)
+        captions = [call.args[2] for call in draw.call_args_list if call.args[:2] == (36, 102)]
+        self.assertEqual(len(captions), 1)
+        self.assertIn('monochrome impression', captions[0])
+        revival.build_icon_download(self.family, m)
+        with zipfile.ZipFile(self.family / 'downloads' / (m['id'] + '-web.zip')) as bundle:
+            instructions = bundle.read('README.md').decode()
+        page = revival.icon_catalog_outputs([(m, records)])[f'icons/{icon["id"]}.html']
+        for doc in (instructions, revival.icon_family_readme(m, records), page):
+            self.assertIn('web/icons.svg#' + icon['id'], doc)
+            self.assertIn('color: #a5422c', doc)
+            self.assertNotRegex(doc.lower(), r'three-tone|two-tone|multitone|--fr-secondary|pngs')
+
+    def test_mixed_plate_matches_its_example_icon(self):
+        m = revival.metadata(self.family)
+        with revival.load_source(self.family, m) as font:
+            tone = revival.icon_records(m, font)[0]
+        mono = tone | {'id': 'single-ink', 'tones': []}
+        readme = revival.icon_family_readme(m, [mono, tone])
+        self.assertIn('[Three-tone sprite](web/icons-multitone.svg)', readme)
+        self.assertIn('web/icons.svg#single-ink', readme)
+        self.assertNotIn('--fr-secondary-color', readme)
+        readme = revival.icon_family_readme(m, [tone, mono])
+        self.assertIn('web/icons-multitone.svg#' + tone['id'], readme)
+        self.assertIn('--fr-secondary-color', readme)
 
     def test_conversion_validation_ignores_invisible_isolated_points(self):
         revival.export_glyph(Namespace(id=self.family.name, character='uniE000'))

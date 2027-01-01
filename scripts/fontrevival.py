@@ -1130,6 +1130,21 @@ def draw_proof_title(c, title, icon):
         c.drawString(36, 553, title)
 
 
+def icon_proof_steps(m, width_per_point):
+    """Fit both size proofs to the same 770-point measure at actual size."""
+    sizes = list(m.get('proof_sizes', (16, 24, 32, 48, 64, 96, 192)))
+    gap = m.get('proof_size_gap', 22)
+    while True:
+        available = 770 - sum(sizes) * width_per_point
+        spacing = math.floor(available / (len(sizes) - 1))
+        if spacing >= min(8, gap):
+            return sizes, min(gap, spacing)
+        if 'proof_sizes' in m or len(sizes) == 2:
+            raise ValueError("Icon proof row too wide. Choose fewer or smaller proof_sizes.")
+        # Preserve the smallest and largest examples, including their true scale.
+        sizes.pop(-2)
+
+
 def icon_proofs(path, m, font):
     recipe = json.loads((path / "source/tracing.json").read_text())
     file = path / "fonts" / f'{m["postscript_name"]}.ttf'
@@ -1215,12 +1230,15 @@ def icon_proofs(path, m, font):
         draw_icon(mono_x - x0 * scale, 145 - y0 * scale, font["head"].unitsPerEm * scale)
         c.setFont("Helvetica", 10)
         c.drawString(36, 102, ("Observed monochrome impression; no inferred letterform. Proportions are retained."
-                              if icon.get('source_label') and gray is None else
+                              if gray is None else
                               "Three distinct ink tones interpret the engraving; the solid version remains available. Proportions are retained."))
         c.drawString(36, 83, "Paper, specimen number and price are excluded. See source/METHOD.md for measured cleanup settings.")
         c.showPage()
-        proof_gap = m.get('proof_size_gap', 22)
-        proof_sizes = m.get('proof_sizes', (16, 24, 32, 48, 64, 96, 192))
+        width_per_point = (font['hmtx'][icon['glyph']][0] / font['head'].unitsPerEm
+                           if vector_font is not None else pdfmetrics.stringWidth(ch, name, 1))
+        if gray is not None:
+            width_per_point = max(width_per_point, full_gray.width / full_gray.height)
+        proof_sizes, proof_gap = icon_proof_steps(m, width_per_point)
         if gray is not None:
             size_title = icon["name"] + " / Three-tone at different sizes"
             draw_proof_title(c, size_title, icon)
@@ -1298,6 +1316,12 @@ def icon_html_examples(record, base):
     variant = "multitone/" if record["tones"] else ""
     sprite = (record.get('_tone_sprite_file', 'icons-multitone.svg') if record['tones']
               else record.get('_sprite_file', 'icons.svg'))
+    ink = ("""--fr-primary-color: #24251f;
+    --fr-secondary-color: #a5422c;
+    --fr-tertiary-color: #a5422c;
+    --fr-primary-opacity: 1;
+    --fr-secondary-opacity: 0.55;
+    --fr-tertiary-opacity: 0.25;""" if record['tones'] else 'color: #a5422c;')
     return {
         "image": f'<img src="{base}/svg/{variant}{icon_id}.svg"\n     alt="{name}" height="96">',
         "font": f'<link rel="stylesheet" href="{base}/web/icons.css">\n<span class="fr-icon fr-{icon_id}" aria-hidden="true"\n      style="font-size:96px;color:#a5422c"></span>\n<span>{name}</span>',
@@ -1308,12 +1332,7 @@ def icon_html_examples(record, base):
     height: 1em;
     width: {record["aspect_ratio"]:.6f}em;
     vertical-align: middle;
-    --fr-primary-color: #24251f;
-    --fr-secondary-color: #a5422c;
-    --fr-tertiary-color: #a5422c;
-    --fr-primary-opacity: 1;
-    --fr-secondary-opacity: 0.55;
-    --fr-tertiary-opacity: 0.25;
+    {ink}
   }}
 </style>
 <svg class="revival-cut" role="img" aria-label="{name}">
@@ -1391,6 +1410,7 @@ def icon_family_readme(m, records):
     gray_symbols = any(record['tones'] for record in records)
     first = records[0]; ps = m["postscript_name"]
     examples = icon_html_examples(first, f'collection/{m["id"]}')
+    contents = 'SVGs, PNGs, fonts' if gray_symbols else 'SVGs, fonts'
     sources = '\n'.join(f'- [{s["title"]}]({s["url"]}) — {s["rights"]} [Rights basis]({s["rights_url"]}).' for s in m["sources"])
     readme = f'''# {m["name"]}
 
@@ -1409,9 +1429,12 @@ def icon_family_readme(m, records):
 [Download the web bundle (ZIP)](downloads/{m["id"]}-web.zip), unzip it, and place
 the extracted `collection` folder beside your HTML file. Keep its subfolders
 together. The examples below then work as written; adjust the paths if you move
-the folder elsewhere. The bundle contains SVGs, PNGs, fonts, CSS, instructions
+the folder elsewhere. The bundle contains {contents}, CSS, instructions
 and license notices. No JavaScript or font installation is needed for SVG use.
 
+'''
+    if first['tones']:
+        readme += f'''\
 ### Three-tone image — works from disk too
 
 The individual SVG displays all three tones at their default strengths, with a
@@ -1449,7 +1472,32 @@ The gallery itself uses inline SVG so its previews work directly from disk.
 
 Copy the whole `web/` folder, including CSS and webfonts. Standard icon fonts show
 the solid artwork; use the SVG examples above for three-tone artwork.
+'''
+    else:
+        readme += f'''\
+### Monochrome image
 
+The SVG has a transparent background. Set its height to scale it proportionally.
+Use `alt=""` for a decorative image beside a text label.
+
+```html
+{examples["image"]}
+```
+
+### Monochrome sprite
+
+Serve the HTML and the sprite from the same website. Set the CSS `color`
+property to change the ink. For a local file, use the individual SVG above.
+
+```html
+{examples["sprite"]}
+```
+
+### Monochrome icon font
+
+Copy the whole `web/` folder, including CSS and webfonts.
+'''
+    readme += f'''
 ```html
 {examples["font"]}
 ```
@@ -1528,7 +1576,10 @@ def build_icon_download(path, m):
     """Ship a self-contained web folder with the same paths as the gallery examples."""
     base = f'collection/{m["id"]}'
     with TTFont(path / "fonts" / f'{m["postscript_name"]}.otf') as font:
-        example = icon_html_examples(gallery_icon_records(path, m | {'icons': m['icons'][:1]}, font)[0], base)
+        first = gallery_icon_records(path, m | {'icons': m['icons'][:1]}, font)[0]
+    example = icon_html_examples(first, base)
+    sprite_tip = ("Set each region's colour and\nopacity independently. Use matching secondary and tertiary values for two tones."
+                  if first['tones'] else "Use the CSS `color` property to choose the ink.")
     readme = f'''# {m["name"]} — Web bundle
 
 Unzip this download and place the extracted `collection` folder beside your HTML
@@ -1543,8 +1594,7 @@ adjust their paths if you put the folder elsewhere.
 
 ## SVG sprite with custom colours
 
-Serve the HTML and assets from the same website. Set each region's colour and
-opacity independently. Use matching secondary and tertiary values for two tones.
+Serve the HTML and assets from the same website. {sprite_tip}
 
 ```html
 {example["sprite"]}
@@ -1556,7 +1606,7 @@ opacity independently. Use matching secondary and tertiary values for two tones.
 {example["font"]}
 ```
 
-The font uses the solid artwork. SVG provides the three-tone version.
+The font uses the solid artwork.{' SVG provides the three-tone version.' if first['tones'] else ''}
 Keep `collection/{m["id"]}/LICENSE` with the assets when redistributing them.
 {m["copyright"]}. Artwork and CSS use MIT. Fonts are available under your choice
 of MIT or SIL OFL 1.1 (`MIT OR OFL-1.1`), with no Reserved Font Names.
@@ -2103,6 +2153,9 @@ def icon_detail(m, r, sections, foundry=None):
     tone_links = (f'<a download href="{base}/svg/multitone/{r["id"]}.svg">Three-tone SVG</a><a download href="{base}/png/multitone/{r["id"]}.png">Three-tone PNG</a><a download href="{base}/web/{r.get("_tone_sprite_file", "icons-multitone.svg")}">Three-tone sprite</a>' if r['tones'] else '')
     image_title = 'Three-tone image' if r['tones'] else 'Monochrome image'
     image_description = ('This displays all three tones with a transparent background.' if r['tones'] else 'This displays the monochrome artwork with a transparent background.')
+    sprite_tip = ('This complete example uses dark primary ink and two strengths of red. Each region has an independent colour and opacity; set the secondary and tertiary values alike for a two-tone appearance.'
+                  if r['tones'] else 'Set the CSS <code>color</code> property to change the ink.')
+    comparison = ('three-tone and monochrome vector revivals' if r['tones'] else 'monochrome vector revival')
     delivery_note = (f'  <p>{html.escape(m["font_delivery_note"])}</p>\n' if m.get('font_delivery_note') else '')
     source = m['sources'][r['source_index']]
     source_label = r.get('source_label', source['title'])
@@ -2125,12 +2178,13 @@ def icon_detail(m, r, sections, foundry=None):
                         f'<a href="{html.escape(witness["url"], quote=True)}">'
                         f'{html.escape(witness["title"])}</a></p>\n')
     bundle_links = f'<a download href="{base}/downloads/{m["id"]}-web.zip">Download web bundle (ZIP)</a>'
-    bundle_instruction = f'<a download href="{base}/downloads/{m["id"]}-web.zip">Download the web bundle (ZIP)</a>, unzip it, then place the extracted <code>collection</code> folder beside your HTML file. Keep its subfolders together. The examples below will then work as written; adjust the paths if you put the folder elsewhere. The bundle includes the SVGs, PNGs, fonts, CSS, instructions and license notices.'
+    images = 'SVGs, PNGs' if r['tones'] else 'SVGs'
+    bundle_instruction = f'<a download href="{base}/downloads/{m["id"]}-web.zip">Download the web bundle (ZIP)</a>, unzip it, then place the extracted <code>collection</code> folder beside your HTML file. Keep its subfolders together. The examples below will then work as written; adjust the paths if you put the folder elsewhere. The bundle includes the {images}, fonts, CSS, instructions and license notices.'
     if len(m.get('web_bundle_parts', [])) > 1:
         bundle_links = ' '.join(f'<a download href="{base}/downloads/{part["file"]}">Web bundle ZIP {i} of {len(m["web_bundle_parts"])}</a>'
                                 for i, part in enumerate(m['web_bundle_parts'], 1))
         bundle_instruction = ('Download every part: ' + bundle_links + '. Extract all parts into the same folder, then place the '
-                              '<code>collection</code> folder beside your HTML file. Together the parts include all SVGs, PNGs, '
+                              f'<code>collection</code> folder beside your HTML file. Together the parts include all {images}, '
                               'fonts, CSS, instructions and license notices. Keep the subfolders together for these examples.')
     collection_links = ''
     foundry_downloads = ''
@@ -2162,14 +2216,14 @@ def icon_detail(m, r, sections, foundry=None):
     <pre><code data-example="image">{html.escape(examples['image'])}</code></pre>
     <p>An image has its own colour context, so page CSS cannot recolour its internal regions. For a decorative image beside a text label, use <code>alt=""</code>.</p>
     <h3>{'Three-tone' if r['tones'] else 'SVG'} with your own colours</h3>
-    <p>On an HTTP(S) page, load the sprite from the same site. This complete example uses dark primary ink and two strengths of red. Each region has an independent colour and opacity; set the secondary and tertiary values alike for a two-tone appearance.</p>
+    <p>On an HTTP(S) page, load the sprite from the same site. {sprite_tip}</p>
     <pre><code data-example="sprite">{html.escape(examples['sprite'])}</code></pre>
     <h3>Monochrome icon font</h3>
-    <p>Copy the whole <code>web/</code> folder, including CSS and webfonts. Font size and colour use ordinary CSS. The icon font draws the solid version; use SVG for three-tone artwork.</p>
+    <p>Copy the whole <code>web/</code> folder, including CSS and webfonts. Font size and colour use ordinary CSS.{' The icon font draws the solid version; use SVG for three-tone artwork.' if r['tones'] else ''}</p>
     <pre><code data-example="font">{html.escape(examples['font'])}</code></pre>
     <p>The decorative font icon is hidden from screen readers and has a visible text label. An icon conveying meaning on its own needs <code>role="img"</code> and an <code>aria-label</code> instead of <code>aria-hidden</code>.</p>
   </details>
-  <details><summary>Compare with the historical impression</summary><img class="comparison" loading="lazy" src="{base}/specimens/{r['id']}.png" alt="Historical scan beside the three-tone and monochrome vector revivals"></details>
+  <details><summary>Compare with the historical impression</summary><img class="comparison" loading="lazy" src="{base}/specimens/{r['id']}.png" alt="Historical scan beside the {comparison}"></details>
 </article>'''
 
 
@@ -2226,7 +2280,8 @@ def iter_icon_catalog_outputs(collections, brand_styles=(), *, load_artwork=Fals
             section_ids = ' '.join(s['id'] for s in sections)
             tiles.append(f'<a class="icon-tile" href="{detail_path}" aria-label="{title}" data-id="{r["id"]}" data-search="{search}" data-collection="{owner}" data-plate="{m["id"]}" data-type="{category}" data-section="{section_ids}"{ " hidden" if len(icons) > 96 else ""}>{icon_font_span(m, r)}<span class="tile-name" aria-hidden="true">{title}</span></a>')
             detail = detail_template
-            for token, replacement in {'@@TITLE@@': title, '@@DESCRIPTION@@': f'{title}: three-tone and monochrome SVGs, icon fonts and HTML examples.',
+            formats = 'three-tone and monochrome SVGs' if r['tones'] else 'monochrome SVG'
+            for token, replacement in {'@@TITLE@@': title, '@@DESCRIPTION@@': f'{title}: {formats}, icon fonts and HTML examples.',
                                        '@@ICON_DETAIL@@': icon_detail(m, r, sections, foundry),
                                        '@@SITE_CSS@@': shared_css.replace('url("collection/', 'url("../collection/'),
                                        '@@BRAND_FONTS@@': '\n'.join(brand_styles).replace('url("collection/', 'url("../collection/')}.items():

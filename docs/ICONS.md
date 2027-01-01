@@ -277,10 +277,14 @@ the paper on both sides. The tracing step clears those margins and sets the
 measured band to black. Use separate bands for separate runs. This option
 is for monochrome crops without repeated ink or added joins.
 
-For wide icons, set `proof_size_gap` in `font.json` to the number of points
-between examples on each size page of the specimen PDF. The default is 22.
-Check that the largest example fits on the page and adjacent size labels
-remain easy to read. This setting leaves the font advances unchanged.
+For wide icons, `proof_size_gap` in `font.json` sets the preferred space
+between examples on each size page of the specimen PDF. The default is 22
+points. The generator fits both rows to the wider of the solid and tonal
+examples. It tightens the gap to as little as eight points, or less if
+requested. When the default row is still too wide it omits intermediate
+sizes, starting with the largest. The first and last sizes keep their
+printed dimensions. A custom `proof_sizes` list must fit in full.
+Check adjacent size labels for legibility. Font advances stay unchanged.
 
 For multi-tone artwork, unencoded `.primary`, `.secondary` and optional `.tertiary`
 glyphs in the same master hold the separate regions. `font.json` stores ordered
